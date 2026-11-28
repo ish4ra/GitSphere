@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/zhm-real"><img src="https://avatars.githubusercontent.com/u/64300713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhm-real"><b>Huiming Zhou</b></a><br><sub>&#64;zhm-real</sub></td>
-<td align="right"><b>959</b></td>
+<td align="right"><b>958</b></td>
 <td align="right">3</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sosedoff"><img src="https://avatars.githubusercontent.com/u/71051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sosedoff"><b>Dan Sosedoff</b></a><br><sub>&#64;sosedoff</sub></td>
-<td align="right"><b>557</b></td>
+<td align="right"><b>558</b></td>
 <td align="right">160</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/thebug404"><img src="https://avatars.githubusercontent.com/u/64434514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebug404"><b>Ivan</b></a><br><sub>&#64;thebug404</sub></td>
-<td align="right"><b>51</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">48</td>
 <td><sub>San Salvador, El Salvador.</sub></td>
 </tr>
@@ -647,7 +647,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/JCarterJohnson"><img src="https://avatars.githubusercontent.com/u/122135351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JCarterJohnson"><b>Carter Johnson</b></a><br><sub>&#64;JCarterJohnson</sub></td>
-<td align="right"><b>10</b></td>
+<td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>California, US</sub></td>
 </tr>

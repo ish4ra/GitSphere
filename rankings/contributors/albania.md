@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 22 Nov 2026 | <a href="../../data/contributors/AL.json">JSON</a> |
+| 🟡 Provisional | **40** | 22 Nov 2026 | <a href="../../data/contributors/AL.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniscerri"><b>Denis Çerri</b></a><br><sub>&#64;deniscerri · 738 followers</sub></td>
+<td><a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniscerri"><b>Denis Çerri</b></a><br><sub>&#64;deniscerri · 739 followers</sub></td>
 <td align="right"><b>531</b></td>
 <td align="right">516</td>
 <td align="right">5</td>
@@ -196,7 +196,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/vasilirigels"><img src="https://avatars.githubusercontent.com/u/50117809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasilirigels"><b>Vasili Rigels</b></a><br><sub>&#64;vasilirigels · 3,799 followers</sub></td>
+<td><a href="https://github.com/vasilirigels"><img src="https://avatars.githubusercontent.com/u/50117809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasilirigels"><b>Vasili Rigels</b></a><br><sub>&#64;vasilirigels · 3,801 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">39</td>
 <td align="right">2</td>
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/jbaci"><img src="https://avatars.githubusercontent.com/u/60344290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbaci"><b>J.Baci</b></a><br><sub>&#64;jbaci · 1,889 followers</sub></td>
+<td><a href="https://github.com/jbaci"><img src="https://avatars.githubusercontent.com/u/60344290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbaci"><b>J.Baci</b></a><br><sub>&#64;jbaci · 1,888 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
 <td align="right">1</td>
@@ -340,6 +340,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/realmarkoprifti"><img src="https://avatars.githubusercontent.com/u/50911439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realmarkoprifti"><b>Marko Prifti</b></a><br><sub>&#64;realmarkoprifti · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/klendi"><img src="https://avatars.githubusercontent.com/u/20234738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klendi"><b>Klendi Goci</b></a><br><sub>&#64;klendi · 100 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -348,7 +357,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
+<td><a href="https://github.com/StefanXhunga"><img src="https://avatars.githubusercontent.com/u/15867310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanXhunga"><b>Stefan Xhunga</b></a><br><sub>&#64;StefanXhunga · 44 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/Omega-me"><img src="https://avatars.githubusercontent.com/u/40502479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Omega-me"><b>Olken Merxira</b></a><br><sub>&#64;Omega-me · 9 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -357,7 +375,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><a href="https://github.com/1klajdipriska"><img src="https://avatars.githubusercontent.com/u/47832393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1klajdipriska"><b>Klajdi Priska</b></a><br><sub>&#64;1klajdipriska · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -372,7 +390,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 48 of 411 discovered developers (363 awaiting measurement).
+- **Measured:** 51 of 411 discovered developers (360 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

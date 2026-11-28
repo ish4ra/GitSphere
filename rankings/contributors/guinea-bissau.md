@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 22 Nov 2026 | <a href="../../data/contributors/GW.json">JSON</a> |
+| 🟡 Provisional | **20** | 22 Nov 2026 | <a href="../../data/contributors/GW.json">JSON</a> |
 
 </div>
 
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/bruyby"><img src="https://avatars.githubusercontent.com/u/32962373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bruyby"><b>Caitson Canpintam</b></a><br><sub>&#64;bruyby · 0 followers</sub></td>
+<td><a href="https://github.com/jrzeus919-eng"><img src="https://avatars.githubusercontent.com/u/285050292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrzeus919-eng"><b>Zeusjr</b></a><br><sub>&#64;jrzeus919-eng · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -187,6 +187,15 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/bruyby"><img src="https://avatars.githubusercontent.com/u/32962373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bruyby"><b>Caitson Canpintam</b></a><br><sub>&#64;bruyby · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/ItchonDev"><img src="https://avatars.githubusercontent.com/u/214507122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItchonDev"><b>Itchon Cardoso</b></a><br><sub>&#64;ItchonDev · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -201,7 +210,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 41 of 57 discovered developers (16 awaiting measurement).
+- **Measured:** 44 of 57 discovered developers (13 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 9 of 49 in round 1.

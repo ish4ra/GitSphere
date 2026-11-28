@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,643</b></td>
+<td align="right"><b>15,644</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/ihuaylupo"><img src="https://avatars.githubusercontent.com/u/37988463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihuaylupo"><b>Illary Huaylupo</b></a><br><sub>&#64;ihuaylupo</sub></td>
 <td align="right"><b>101</b></td>
-<td align="right">0</td>
+<td align="right">7</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/cafali"><img src="https://avatars.githubusercontent.com/u/77307171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cafali"><b>cafali</b></a><br><sub>&#64;cafali</sub></td>
-<td align="right"><b>21</b></td>
+<td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Andromeda</sub></td>
 </tr>

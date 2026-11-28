@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 25 Nov 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟡 Provisional | **93** | 25 Nov 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/NawfalMotii79.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NawfalMotii79/PLFM_RADAR"><b>NawfalMotii79/PLFM&#95;RADAR</b></a><br><sub>Open-source, low-cost 10.5 GHz PLFM phased array RADAR system</sub></td>
-<td align="right"><b>27,529</b></td>
-<td align="right">6,164</td>
+<td align="right"><b>27,556</b></td>
+<td align="right">6,172</td>
 <td>PLSQL</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/benweet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benweet/stackedit"><b>benweet/stackedit</b></a><br><sub>In-browser Markdown editor</sub></td>
-<td align="right"><b>23,104</b></td>
+<td align="right"><b>23,109</b></td>
 <td align="right">2,811</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Abdenasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdenasser/neohtop"><b>Abdenasser/neohtop</b></a><br><sub>💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri &amp; Svelte)</sub></td>
-<td align="right"><b>9,536</b></td>
-<td align="right">319</td>
+<td align="right"><b>9,544</b></td>
+<td align="right">320</td>
 <td>Svelte</td>
 </tr>
 <tr>
@@ -226,22 +226,22 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
+<td align="right"><b>563</b></td>
+<td align="right">11</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/seuros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seuros/capistrano-sidekiq"><b>seuros/capistrano-sidekiq</b></a><br><sub>Sidekiq integration for Capistrano</sub></td>
 <td align="right"><b>561</b></td>
 <td align="right">301</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
-<td align="right"><b>558</b></td>
-<td align="right">10</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">32</td>
 <td><img src="https://github.com/itisnajim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itisnajim/SocketIOUnity"><b>itisnajim/SocketIOUnity</b></a><br><sub>A Wrapper for socket.io-client-csharp to work with Unity.</sub></td>
-<td align="right"><b>509</b></td>
+<td align="right"><b>510</b></td>
 <td align="right">87</td>
 <td>C#</td>
 </tr>
@@ -623,6 +623,55 @@
 <td align="right">37</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/said-ohamouddou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/said-ohamouddou/LIDARLearn"><b>said-ohamouddou/LIDARLearn</b></a><br><sub>LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Repres…</sub></td>
+<td align="right"><b>250</b></td>
+<td align="right">29</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/HeapCrypt"><b>SaadAhla/HeapCrypt</b></a><br><sub>Encypting the Heap while sleeping by hooking and modifying Sleep with our own sleep that encrypts the heap</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">43</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/devaslanphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaslanphp/help-desk"><b>devaslanphp/help-desk</b></a><br><sub>An open source Help desk based on Laravel</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">88</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/Forstman1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forstman1/inception-42"><b>Forstman1/inception-42</b></a><br><sub>🖥️ Docker images with services such as MariaDB, Nginx, WordPress, Redis, FTP-server, Adminer and cadvisor in virtual…</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">9</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/aminebenkeroum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aminebenkeroum/toggle-switch-react-native"><b>aminebenkeroum/toggle-switch-react-native</b></a><br><sub>Toggle Switch React Native Component works on both iOS and Android</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">71</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/dockerboard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dockerboard/dockerboard"><b>dockerboard/dockerboard</b></a><br><sub>Refactor, beginning with 2015-12-01T00:00:00Z</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">22</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/medbounaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medbounaga/deftERP"><b>medbounaga/deftERP</b></a><br><sub>deftERP - Jakarta EE Web Profile (Java EE 7 : JSF, JPA, EJB, CDI, Bean Validation)</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">122</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -631,8 +680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 251 stars; 86 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 234 stars; 93 attributed candidates are tracked.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

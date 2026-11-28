@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 22 Nov 2026 | <a href="../../data/contributors/MM.json">JSON</a> |
+| 🟡 Provisional | **33** | 22 Nov 2026 | <a href="../../data/contributors/MM.json">JSON</a> |
 
 </div>
 
@@ -277,6 +277,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/phyohtetarkar"><img src="https://avatars.githubusercontent.com/u/17765971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phyohtetarkar"><b>Phyo Htet Arkar</b></a><br><sub>&#64;phyohtetarkar · 130 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">8</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/winhtut"><img src="https://avatars.githubusercontent.com/u/29735267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winhtut"><b>WinHtut</b></a><br><sub>&#64;winhtut · 426 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
@@ -285,7 +294,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/BrillianceOsprey"><img src="https://avatars.githubusercontent.com/u/56672040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrillianceOsprey"><b>Brilliance Osprey(MyatSoe)</b></a><br><sub>&#64;BrillianceOsprey · 119 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
@@ -294,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/trhura"><img src="https://avatars.githubusercontent.com/u/420541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trhura"><b>Thura Hlaing</b></a><br><sub>&#64;trhura · 264 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -303,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Dr-404"><img src="https://avatars.githubusercontent.com/u/71588308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dr-404"><b>Dr.404</b></a><br><sub>&#64;Dr-404 · 114 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -318,7 +327,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 37 of 281 discovered developers (244 awaiting measurement).
+- **Measured:** 40 of 283 discovered developers (243 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 5 of 161 in round 1.

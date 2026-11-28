@@ -5,12 +5,12 @@
 "country": {"code":"MQ","name":"Martinique","slug":"martinique"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":547,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":23,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":555,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":23,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOUFiidg","name":"qwen3.8-Flash-DGX","nameWithOwner":"blazux/qwen3.8-Flash-DGX","url":"https://github.com/blazux/qwen3.8-Flash-DGX","description":"recipe for running Qwen3.8-Flash-Next on a single DGX Spark","stars":547,"forks":77,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-08-27T02:29:15Z","pushedAt":"2026-11-16T01:39:30Z","archived":false,"owner":{"login":"blazux","name":"Vincent B.","type":"User","url":"https://github.com/blazux","location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-25"}
+  {"rank":1,"id":"R_kgDOUFiidg","name":"qwen3.8-Flash-DGX","nameWithOwner":"blazux/qwen3.8-Flash-DGX","url":"https://github.com/blazux/qwen3.8-Flash-DGX","description":"recipe for running Qwen3.8-Flash-Next on a single DGX Spark","stars":555,"forks":78,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-08-27T02:29:15Z","pushedAt":"2026-11-16T01:39:30Z","archived":false,"owner":{"login":"blazux","name":"Vincent B.","type":"User","url":"https://github.com/blazux","location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "2aed723a80650a47",
-"updatedAt": "2026-11-28T12:22:54.128Z",
-"verifiedOn": "2026-11-25",
-"generatedAt": "2026-11-28T12:22:54.128Z"
+"contentHash": "b1ec5c8afbc79d9e",
+"updatedAt": "2026-11-28T20:39:58.171Z",
+"verifiedOn": "2026-11-28",
+"generatedAt": "2026-11-28T20:39:58.171Z"
 }

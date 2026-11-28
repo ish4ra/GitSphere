@@ -214,7 +214,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/RoyGeova07"><img src="https://avatars.githubusercontent.com/u/169411859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoyGeova07"><b>Roy Umaña</b></a><br><sub>&#64;RoyGeova07</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 22 Nov 2026 | <a href="../../data/contributors/KH.json">JSON</a> |
+| 🟡 Provisional | **39** | 22 Nov 2026 | <a href="../../data/contributors/KH.json">JSON</a> |
 
 </div>
 
@@ -331,6 +331,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/TaiNgonheng"><img src="https://avatars.githubusercontent.com/u/141310795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaiNgonheng"><b>Marine</b></a><br><sub>&#64;TaiNgonheng · 114 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/chunlee-thong"><img src="https://avatars.githubusercontent.com/u/44610456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chunlee-thong"><b>Chunlee Thong</b></a><br><sub>&#64;chunlee-thong · 81 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
@@ -339,7 +348,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/pinmonyvicheaa"><img src="https://avatars.githubusercontent.com/u/82379492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinmonyvicheaa"><b>Pin Monyvichea</b></a><br><sub>&#64;pinmonyvicheaa · 214 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -348,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Ankeara"><img src="https://avatars.githubusercontent.com/u/121712057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ankeara"><b>Hout Ankeara</b></a><br><sub>&#64;Ankeara · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -357,7 +366,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/nouenthary"><img src="https://avatars.githubusercontent.com/u/54056498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nouenthary"><b>Nouen Thary</b></a><br><sub>&#64;nouenthary · 236 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -372,7 +381,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 47 of 405 discovered developers (358 awaiting measurement).
+- **Measured:** 50 of 406 discovered developers (356 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 174 in round 1.

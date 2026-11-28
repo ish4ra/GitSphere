@@ -24,21 +24,21 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/haad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haad/proxychains"><b>haad/proxychains</b></a><br><sub>proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or a…</sub></td>
-<td align="right"><b>8,000</b></td>
-<td align="right">680</td>
+<td align="right"><b>8,005</b></td>
+<td align="right">681</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ondrajz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondrajz/go-callvis"><b>ondrajz/go-callvis</b></a><br><sub>Visualize call graph of a Go program using Graphviz</sub></td>
-<td align="right"><b>6,527</b></td>
+<td align="right"><b>6,526</b></td>
 <td align="right">429</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/itsgoingd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsgoingd/clockwork"><b>itsgoingd/clockwork</b></a><br><sub>Clockwork - php dev tools in your browser - server-side component</sub></td>
-<td align="right"><b>5,947</b></td>
+<td align="right"><b>5,946</b></td>
 <td align="right">331</td>
 <td>PHP</td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/web3coach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/web3coach/the-blockchain-bar"><b>web3coach/the-blockchain-bar</b></a> <sub>archived</sub><br><sub>The source-code for: &quot;Build a Blockchain from Scratch in Go&quot; eBook.</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">185</td>
 <td>Go</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 348 stars; 130 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 348 stars; 135 attributed candidates are tracked.
 - 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/bukosabino"><img src="https://avatars.githubusercontent.com/u/4375209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bukosabino"><b>Darío López Padial</b></a><br><sub>&#64;bukosabino</sub></td>
-<td align="right"><b>679</b></td>
+<td align="right"><b>680</b></td>
 <td align="right">53</td>
 <td><sub>Granada</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 25 Nov 2026 | <a href="../data/TT.json">JSON</a> |
+| 🟡 Provisional | **22** | 25 Nov 2026 | <a href="../data/TT.json">JSON</a> |
 
 </div>
 
@@ -24,21 +24,21 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echo"><b>labstack/echo</b></a><br><sub>High performance, minimalist Go web framework</sub></td>
-<td align="right"><b>32,841</b></td>
-<td align="right">2,889</td>
+<td align="right"><b>32,850</b></td>
+<td align="right">2,892</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/toniblyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools"><b>toniblyx/my-arsenal-of-aws-security-tools</b></a><br><sub>List of open source tools for AWS security: defensive, offensive, auditing, DFIR, etc.</sub></td>
-<td align="right"><b>9,541</b></td>
+<td align="right"><b>9,543</b></td>
 <td align="right">1,585</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/Linux-Bash-Commands"><b>trinib/Linux-Bash-Commands</b></a><br><sub>:godmode: Ultimate list of Linux bash commands, cheatsheets and resources</sub></td>
-<td align="right"><b>4,180</b></td>
+<td align="right"><b>4,186</b></td>
 <td align="right">318</td>
 <td>—</td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/trinib"><b>trinib/trinib</b></a><br><sub>Don&#39;t just be a forker🔱...Hit that 🅂🆃🄰🆁⭐...........( ͡° ͜ʖ ͡°)-︻デ┳═ー - - - - - - - - - -💥¦̵̱ ̵̱ ̵̱ ̵̱ ̵̱(̢ ̡͇̅└͇̅…</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">121</td>
 <td>Markdown</td>
 </tr>
@@ -168,6 +168,13 @@
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/etano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etano/productner"><b>etano/productner</b></a><br><sub>Algorithms to categorize products and do named entity recognition on words in product descriptions</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">86</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,8 +183,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 264 stars; 21 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 247 stars; 22 attributed candidates are tracked.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

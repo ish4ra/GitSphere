@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/AR.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/AR.json">JSON</a> |
 
 </div>
 
@@ -24,36 +24,36 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/aseprite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aseprite/aseprite"><b>aseprite/aseprite</b></a><br><sub>Animated sprite editor &amp; pixel art tool (Windows, macOS, Linux)</sub></td>
-<td align="right"><b>41,151</b></td>
-<td align="right">9,566</td>
+<td align="right"><b>41,222</b></td>
+<td align="right">9,581</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/dragula"><b>bevacqua/dragula</b></a><br><sub>:ok&#95;hand: Drag and drop so simple it hurts</sub></td>
-<td align="right"><b>22,113</b></td>
+<td align="right"><b>22,112</b></td>
 <td align="right">1,910</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/maurosoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurosoria/dirsearch"><b>maurosoria/dirsearch</b></a><br><sub>Web path scanner</sub></td>
-<td align="right"><b>15,126</b></td>
+<td align="right"><b>15,132</b></td>
 <td align="right">2,467</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/guarinogabriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guarinogabriel/Mac-CLI"><b>guarinogabriel/Mac-CLI</b></a><br><sub> macOS command line tool for developers – The ultimate tool to manage your Mac. It provides a huge set of command line…</sub></td>
-<td align="right"><b>9,138</b></td>
+<td align="right"><b>9,139</b></td>
 <td align="right">327</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Mango.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mango/slideout"><b>Mango/slideout</b></a><br><sub>A touch slideout navigation menu for your mobile web apps.</sub></td>
-<td align="right"><b>7,858</b></td>
-<td align="right">1,102</td>
+<td align="right"><b>7,857</b></td>
+<td align="right">1,101</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/software-papers"><b>facundoolano/software-papers</b></a><br><sub>📚 A curated list of papers for Software Engineers</sub></td>
-<td align="right"><b>6,636</b></td>
+<td align="right"><b>6,637</b></td>
 <td align="right">339</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/devlooped.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlooped/moq"><b>devlooped/moq</b></a><br><sub>The most popular and friendly mocking framework for .NET</sub></td>
-<td align="right"><b>6,410</b></td>
+<td align="right"><b>6,409</b></td>
 <td align="right">829</td>
 <td>C#</td>
 </tr>
@@ -87,21 +87,21 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/gerardog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardog/gsudo"><b>gerardog/gsudo</b></a><br><sub>Sudo for Windows</sub></td>
-<td align="right"><b>6,082</b></td>
+<td align="right"><b>6,086</b></td>
 <td align="right">165</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/sammwyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sammwyy/MikuMikuBeam"><b>sammwyy/MikuMikuBeam</b></a><br><sub>An open-source network stresser tool but it&#39;s Hatsune Miku</sub></td>
-<td align="right"><b>5,881</b></td>
-<td align="right">538</td>
+<td align="right"><b>5,879</b></td>
+<td align="right">536</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/andmarti1424.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andmarti1424/sc-im"><b>andmarti1424/sc-im</b></a><br><sub>sc-im - Spreadsheet Calculator Improvised -- An ncurses spreadsheet program for terminal</sub></td>
-<td align="right"><b>5,718</b></td>
+<td align="right"><b>5,721</b></td>
 <td align="right">236</td>
 <td>C</td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/andresriancho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresriancho/w3af"><b>andresriancho/w3af</b></a><br><sub>w3af: web application attack and audit framework, the open source web vulnerability scanner.</sub></td>
-<td align="right"><b>4,916</b></td>
+<td align="right"><b>4,913</b></td>
 <td align="right">1,241</td>
 <td>Python</td>
 </tr>

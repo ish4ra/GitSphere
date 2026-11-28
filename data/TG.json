@@ -3,12 +3,14 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"TG","name":"Togo","slug":"togo"},
-"status": "building",
+"status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":112,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":37,"unresolved":0},"exhaustive":false},
-"repositories": [],
-"contentHash": "055187521da4e27e",
-"updatedAt": "2026-11-28T12:22:54.128Z",
-"verifiedOn": null,
-"generatedAt": "2026-11-28T12:22:54.128Z"
+"coverage": {"basis":"partial","cutoffStars":236,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":99,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":37,"unresolved":0},"exhaustive":false},
+"repositories": [
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjM1MTk0MjI=","name":"is-Engine","nameWithOwner":"Is-Daouda/is-Engine","url":"https://github.com/Is-Daouda/is-Engine","description":"C++, SDL 2 and SFML game engine that allows to create games on Nintendo Switch, Web (HTML 5), Mobile and PC.","stars":236,"forks":22,"primaryLanguage":"C","license":{"spdxId":"Zlib"},"createdAt":"2018-12-29T15:01:27Z","pushedAt":"2026-09-14T16:48:45Z","archived":false,"owner":{"login":"Is-Daouda","name":"Is Daouda","type":"User","url":"https://github.com/Is-Daouda","location":"Lomé","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-11-28"}
+],
+"contentHash": "f44d8d082333f5e4",
+"updatedAt": "2026-11-28T20:39:58.171Z",
+"verifiedOn": "2026-11-28",
+"generatedAt": "2026-11-28T20:39:58.171Z"
 }

@@ -331,70 +331,70 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/silva7dollar"><img src="https://avatars.githubusercontent.com/u/165094025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silva7dollar"><b>Silva7 &#124; busy.</b></a><br><sub>&#64;silva7dollar</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Curaçao</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/sunliferealtyllc-creator"><img src="https://avatars.githubusercontent.com/u/230305017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunliferealtyllc-creator"><b>Sunlife Realty</b></a><br><sub>&#64;sunliferealtyllc-creator</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Mambo Beach Blvd. 38‑A, Bapor Kibra, Willemstad…</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/apythondev"><img src="https://avatars.githubusercontent.com/u/50848411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apythondev"><b>apythondev</b></a><br><sub>&#64;apythondev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/ArmandoGalviz"><img src="https://avatars.githubusercontent.com/u/63063732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArmandoGalviz"><b>ArmandoGalviz</b></a><br><sub>&#64;ArmandoGalviz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/betvast"><img src="https://avatars.githubusercontent.com/u/155686405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/betvast"><b>betvast</b></a><br><sub>&#64;betvast</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Color4You"><img src="https://avatars.githubusercontent.com/u/1476219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Color4You"><b>Color4You</b></a><br><sub>&#64;Color4You</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/DataMinded"><img src="https://avatars.githubusercontent.com/u/77164467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DataMinded"><b>I.C.E.C</b></a><br><sub>&#64;DataMinded</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Willemstad, Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/dleetz"><img src="https://avatars.githubusercontent.com/u/11914069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dleetz"><b>Desmond-George Leetz</b></a><br><sub>&#64;dleetz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Willemstad, Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/kavdb"><img src="https://avatars.githubusercontent.com/u/48603758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kavdb"><b>Katharina van den Berkmortel</b></a><br><sub>&#64;kavdb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
-<td><a href="https://github.com/rekorbetbaglanti"><img src="https://avatars.githubusercontent.com/u/265398236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rekorbetbaglanti"><b>Rekorbet - Doğrulanmış Bağlantı 2026</b></a><br><sub>&#64;rekorbetbaglanti</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Curaçao</sub></td>
-</tr>
-<tr>
 <td align="right">54</td>
-<td><a href="https://github.com/silva7dollar"><img src="https://avatars.githubusercontent.com/u/165094025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silva7dollar"><b>Silva7 &#124; busy.</b></a><br><sub>&#64;silva7dollar</sub></td>
+<td><a href="https://github.com/rekorbetbaglanti"><img src="https://avatars.githubusercontent.com/u/265398236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rekorbetbaglanti"><b>Rekorbet - Doğrulanmış Bağlantı 2026</b></a><br><sub>&#64;rekorbetbaglanti</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Curaçao</sub></td>

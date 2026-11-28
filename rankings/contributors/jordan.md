@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 22 Nov 2026 | <a href="../../data/contributors/JO.json">JSON</a> |
+| 🟡 Provisional | **36** | 22 Nov 2026 | <a href="../../data/contributors/JO.json">JSON</a> |
 
 </div>
 
@@ -313,6 +313,15 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/abd5514"><img src="https://avatars.githubusercontent.com/u/115322904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abd5514"><b>Abdallah Ahmad</b></a><br><sub>&#64;abd5514 · 0 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/OmarSalhab"><img src="https://avatars.githubusercontent.com/u/79935424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarSalhab"><b>Omar Marouf</b></a><br><sub>&#64;OmarSalhab · 366 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -321,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/NSAntoine"><img src="https://avatars.githubusercontent.com/u/48022799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NSAntoine"><b>NSAntoine</b></a><br><sub>&#64;NSAntoine · 385 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -330,8 +339,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
-<td><a href="https://github.com/eqbal"><img src="https://avatars.githubusercontent.com/u/81959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eqbal"><b>Eqbal Eki</b></a><br><sub>&#64;eqbal · 101 followers</sub></td>
+<td align="right">36</td>
+<td><a href="https://github.com/eqbal"><img src="https://avatars.githubusercontent.com/u/81959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eqbal"><b>Eqbal Eki</b></a><br><sub>&#64;eqbal · 102 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
@@ -345,7 +354,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 40 of 418 discovered developers (378 awaiting measurement).
+- **Measured:** 43 of 420 discovered developers (377 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 106 in round 1.

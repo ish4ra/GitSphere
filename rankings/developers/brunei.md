@@ -58,17 +58,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/abizarleman"><img src="https://avatars.githubusercontent.com/u/56353860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abizarleman"><b>Abizar Leman</b></a><br><sub>&#64;abizarleman</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">11</td>
-<td><sub>Brunei Darussalam</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/sk8teroy"><img src="https://avatars.githubusercontent.com/u/4666262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sk8teroy"><b>sk8teroy</b></a><br><sub>&#64;sk8teroy</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">16</td>
 <td><sub>Brunei</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/abizarleman"><img src="https://avatars.githubusercontent.com/u/56353860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abizarleman"><b>Abizar Leman</b></a><br><sub>&#64;abizarleman</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">11</td>
+<td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>

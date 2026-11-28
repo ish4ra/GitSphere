@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 22 Nov 2026 | <a href="../../data/developers/PR.json">JSON</a> |
+| 🟡 Provisional | **410** | 23 Nov 2026 | <a href="../../data/developers/PR.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/shawntabrizi"><img src="https://avatars.githubusercontent.com/u/1860335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawntabrizi"><b>Shawn Tabrizi</b></a><br><sub>&#64;shawntabrizi</sub></td>
-<td align="right"><b>1,111</b></td>
+<td align="right"><b>1,110</b></td>
 <td align="right">149</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>

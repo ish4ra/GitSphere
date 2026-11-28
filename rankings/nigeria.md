@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **71** | 25 Nov 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟡 Provisional | **83** | 25 Nov 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -24,43 +24,43 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/colima"><b>abiosoft/colima</b></a><br><sub>Container runtimes on macOS (and Linux) with minimal setup</sub></td>
-<td align="right"><b>31,830</b></td>
-<td align="right">647</td>
+<td align="right"><b>31,867</b></td>
+<td align="right">650</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative</sub></td>
-<td align="right"><b>13,240</b></td>
-<td align="right">642</td>
+<td align="right"><b>14,175</b></td>
+<td align="right">679</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/webshell"><b>tennc/webshell</b></a><br><sub>This is a webshell open source project</sub></td>
-<td align="right"><b>10,808</b></td>
-<td align="right">5,534</td>
+<td align="right"><b>10,811</b></td>
+<td align="right">5,533</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-mcp-servers"><b>appcypher/awesome-mcp-servers</b></a> <sub>archived</sub><br><sub>Awesome MCP Servers - A curated list of Model Context Protocol servers</sub></td>
-<td align="right"><b>5,845</b></td>
-<td align="right">2,871</td>
+<td align="right"><b>5,849</b></td>
+<td align="right">2,906</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cgzirim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cgzirim/seek-tune"><b>cgzirim/seek-tune</b></a><br><sub>An implementation of Shazam&#39;s song recognition algorithm.</sub></td>
-<td align="right"><b>5,605</b></td>
+<td align="right"><b>5,603</b></td>
 <td align="right">607</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-wasm-langs"><b>appcypher/awesome-wasm-langs</b></a><br><sub>😎 A curated list of languages that compile directly to or have their VMs in WebAssembly</sub></td>
-<td align="right"><b>4,456</b></td>
-<td align="right">218</td>
+<td align="right"><b>4,455</b></td>
+<td align="right">219</td>
 <td>—</td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/amirsanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirsanni/Mini-Inventory-and-Sales-Management-System"><b>amirsanni/Mini-Inventory-and-Sales-Management-System</b></a><br><sub>An Inventory and Sales Management System written in PHP (codeIgniter) with support for MySQL and Sqlite3 databases</sub></td>
 <td align="right"><b>563</b></td>
-<td align="right">280</td>
+<td align="right">279</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -518,6 +518,90 @@
 <td align="right">58</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/bolorundurowb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolorundurowb/shortid"><b>bolorundurowb/shortid</b></a><br><sub>🆔 A csharp library to generate short id&#39;s. they can be used as primary keys or unique identifiers</sub></td>
+<td align="right"><b>250</b></td>
+<td align="right">36</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/react-serve"><b>xt42io/react-serve</b></a><br><sub>The missing backend framework for React.</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">20</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/ikechukwukalu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikechukwukalu/requirepin"><b>ikechukwukalu/requirepin</b></a><br><sub>A laravel package for pin confirmation and validation before processing requests to a specified route</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">17</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/calistus-igwilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calistus-igwilo/html-css-javascript-website"><b>calistus-igwilo/html-css-javascript-website</b></a><br><sub>A basic E-commerce website built with HTML, CSS, and Javascript</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">116</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/victorcodess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/victorcodess/folio-v1"><b>victorcodess/folio-v1</b></a><br><sub>The first version of my portfolio website. Launched in March, 2023.</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">36</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/amirsanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirsanni/Video-Call-App"><b>amirsanni/Video-Call-App</b></a><br><sub>A text, audio and video chat application built with webRTC and Ratchet (PHP WebSocket)</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">140</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/ncjoes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncjoes/office-converter"><b>ncjoes/office-converter</b></a><br><sub>PHP Wrapper for LibreOffice</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">86</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/dharmelolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dharmelolar/technical-writing-resources"><b>dharmelolar/technical-writing-resources</b></a><br><sub>A compilation of technical writing resources</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">59</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/FreeAccHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FreeAccHub/qaa-airtype"><b>FreeAccHub/qaa-airtype</b></a><br><sub>QAA AirType 是一个轻量级的局域网输入板，让你可以通过手机端的输入法（如豆包语音输入）来实现电脑端的文字输入（与Agent对话）。</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/timigod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timigod/android-chat-ui"><b>timigod/android-chat-ui</b></a><br><sub>A messages UI library for Android</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">101</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/Bennykillua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bennykillua/Getting-started-in-Technical-Writing"><b>Bennykillua/Getting-started-in-Technical-Writing</b></a><br><sub>A compilation of useful resources for anyone who wants to get started in technical writing.</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">71</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/TheNoobInventor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheNoobInventor/lidarbot"><b>TheNoobInventor/lidarbot</b></a><br><sub>A differential drive robot is controlled using ROS2 Jazzy running on a Raspberry Pi 4 (running Ubuntu Server 24.04). Th…</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -526,8 +610,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 254 stars; 71 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 236 stars; 83 attributed candidates are tracked.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

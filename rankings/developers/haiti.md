@@ -394,38 +394,38 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/creaturefeaturelarry"><img src="https://avatars.githubusercontent.com/u/289495189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creaturefeaturelarry"><b>Larry</b></a><br><sub>&#64;creaturefeaturelarry</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td><sub>Larry</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/Softmatech"><img src="https://avatars.githubusercontent.com/u/29921959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Softmatech"><b>Joseph Andy Feidje</b></a><br><sub>&#64;Softmatech</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">263</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/jnermano"><img src="https://avatars.githubusercontent.com/u/6181258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnermano"><b>Ermano Nicolas Joseph</b></a><br><sub>&#64;jnermano</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">71</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/cterogene"><img src="https://avatars.githubusercontent.com/u/37662844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cterogene"><b>Claudio Terogene</b></a><br><sub>&#64;cterogene</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">28</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbob9"><b>Jean Baptiste Berlensky O.</b></a><br><sub>&#64;jbob9</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">19</td>
 <td><sub>Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/creaturefeaturelarry"><img src="https://avatars.githubusercontent.com/u/289495189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creaturefeaturelarry"><b>Larry</b></a><br><sub>&#64;creaturefeaturelarry</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td><sub>Larry</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>

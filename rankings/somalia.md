@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 28 Nov 2026 | <a href="../data/SO.json">JSON</a> |
+| 🟡 Provisional | **2** | 28 Nov 2026 | <a href="../data/SO.json">JSON</a> |
 
 </div>
 
@@ -28,6 +28,13 @@
 <td align="right">76</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/rgranadino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rgranadino/mage2_vagrant"><b>rgranadino/mage2&#95;vagrant</b></a><br><sub>Simple Magento 2 Vagrant Box</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">68</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -36,8 +43,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 262 stars; 1 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 249 stars; 2 attributed candidates are tracked.
+- 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 99 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

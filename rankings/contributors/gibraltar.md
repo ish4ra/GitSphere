@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 22 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
+| 🟡 Provisional | **31** | 22 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
 
 </div>
 
@@ -223,6 +223,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/vishco"><img src="https://avatars.githubusercontent.com/u/209035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vishco"><b>Vishal Patel</b></a><br><sub>&#64;vishco · 11 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/complex857"><img src="https://avatars.githubusercontent.com/u/131617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/complex857"><b>complex857</b></a><br><sub>&#64;complex857 · 10 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
@@ -231,7 +240,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/VladimirHumeniuk"><img src="https://avatars.githubusercontent.com/u/20288162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladimirHumeniuk"><b>vhmnk</b></a><br><sub>&#64;VladimirHumeniuk · 27 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -240,7 +249,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/JoeJacques"><img src="https://avatars.githubusercontent.com/u/55589750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoeJacques"><b>JoeJacques</b></a><br><sub>&#64;JoeJacques · 1 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
@@ -249,7 +258,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/mnunes01"><img src="https://avatars.githubusercontent.com/u/6908949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnunes01"><b>Mario Nunes</b></a><br><sub>&#64;mnunes01 · 5 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -258,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/psamagal"><img src="https://avatars.githubusercontent.com/u/2006092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psamagal"><b>Paulo Sérgio Magalhães</b></a><br><sub>&#64;psamagal · 4 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -267,7 +276,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/adrimus"><img src="https://avatars.githubusercontent.com/u/37830358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrimus"><b>adrimus</b></a><br><sub>&#64;adrimus · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -276,7 +285,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
+<td><a href="https://github.com/padreputativo"><img src="https://avatars.githubusercontent.com/u/495093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/padreputativo"><b>Padre Putativo</b></a><br><sub>&#64;padreputativo · 3 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/TomHowarth"><img src="https://avatars.githubusercontent.com/u/18209389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomHowarth"><b>Tom Howarth</b></a><br><sub>&#64;TomHowarth · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -291,7 +309,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 41 of 272 discovered developers (231 awaiting measurement).
+- **Measured:** 44 of 272 discovered developers (228 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 6 of 14 in round 1.

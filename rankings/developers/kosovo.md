@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 22 Nov 2026 | <a href="../../data/developers/XK.json">JSON</a> |
+| 🟡 Provisional | **401** | 23 Nov 2026 | <a href="../../data/developers/XK.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz</sub></td>
-<td align="right"><b>8,983</b></td>
+<td align="right"><b>8,980</b></td>
 <td align="right">20</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>

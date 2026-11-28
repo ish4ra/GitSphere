@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/joakim-ha"><img src="https://avatars.githubusercontent.com/u/68053006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakim-ha"><b>Joakim Isaksson</b></a><br><sub>&#64;joakim-ha</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><sub>Åland Islands</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 25 Nov 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **12** | 26 Nov 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/anasty17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasty17/mirror-leech-telegram-bot"><b>anasty17/mirror-leech-telegram-bot</b></a><br><sub>Official Repository: Telegram bot which can download direct links, torrents, nzb, google drive, telegram document, any…</sub></td>
-<td align="right"><b>4,373</b></td>
-<td align="right">5,131</td>
+<td align="right"><b>4,374</b></td>
+<td align="right">5,129</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -77,6 +77,34 @@
 <td align="right">55</td>
 <td>PowerShell</td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/AppData"><b>FouadRaheb/AppData</b></a><br><sub>View &amp; Access Applications Data from Home Screen</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">55</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/hadiidbouk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadiidbouk/ChartProgressBar-Android"><b>hadiidbouk/ChartProgressBar-Android</b></a> <sub>archived</sub><br><sub>Draw a chart with progress bar style</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">44</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/KABBOUCHI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KABBOUCHI/nova-impersonate"><b>KABBOUCHI/nova-impersonate</b></a><br><sub>A Laravel Nova field allows you to authenticate as your users.</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">37</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/kernel-callback-removal"><b>V-i-x-x/kernel-callback-removal</b></a><br><sub>kernel callback removal (Bypassing EDR Detections)</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">43</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -85,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 341 stars; 8 attributed candidates are tracked.
-- 118 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 234 stars; 12 attributed candidates are tracked.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

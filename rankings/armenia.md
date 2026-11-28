@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **91** | 25 Nov 2026 | <a href="../data/AM.json">JSON</a> |
+| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nopSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nopSolutions/nopCommerce"><b>nopSolutions/nopCommerce</b></a><br><sub>ASP.NET Core eCommerce software. nopCommerce is a free and open-source shopping cart.</sub></td>
-<td align="right"><b>10,188</b></td>
+<td align="right"><b>10,191</b></td>
 <td align="right">6,053</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/monaco-react"><b>suren-atoyan/monaco-react</b></a><br><sub>Monaco Editor for React - use the monaco-editor in any React application without needing to use webpack (or rollup/parc…</sub></td>
-<td align="right"><b>4,757</b></td>
+<td align="right"><b>4,761</b></td>
 <td align="right">322</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/USearch"><b>unum-cloud/USearch</b></a><br><sub>One proximity graph for vector search, sparse products &amp; attention across RAM, VRAM &amp; NVMe, over dense vectors, sequenc…</sub></td>
-<td align="right"><b>4,392</b></td>
-<td align="right">378</td>
+<td align="right"><b>4,393</b></td>
+<td align="right">380</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -276,21 +276,21 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/ivbeg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivbeg/awesome-forensicstools"><b>ivbeg/awesome-forensicstools</b></a><br><sub>Awesome list of digital forensic tools</sub></td>
-<td align="right"><b>564</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">92</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/alexeyco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyco/simpletable"><b>alexeyco/simpletable</b></a><br><sub>Simple tables in terminal with Go</sub></td>
-<td align="right"><b>554</b></td>
+<td align="right"><b>553</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Forichok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forichok/TelegramOnlineSpy"><b>Forichok/TelegramOnlineSpy</b></a><br><sub>Simple telegram online spy logger bot</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">99</td>
 <td>Python</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/maloyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maloyan/manim-web"><b>maloyan/manim-web</b></a><br><sub>Mathematical animations for the web — Manim in TypeScript</sub></td>
-<td align="right"><b>524</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -658,15 +658,78 @@
 <td align="right">210</td>
 <td>PLpgSQL</td>
 </tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/donbarbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donbarbos/awesome-standards"><b>donbarbos/awesome-standards</b></a><br><sub>A curated list of technical standards, they may be called requests for comments, proposals, drafts, notes, specificatio…</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">14</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/maximkoretskiy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maximkoretskiy/postcss-autoreset"><b>maximkoretskiy/postcss-autoreset</b></a><br><sub>PostCSS plugin for automatic rules isolation</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">11</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/bhovhannes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhovhannes/svg-url-loader"><b>bhovhannes/svg-url-loader</b></a><br><sub>A webpack loader which loads SVG file as utf-8 encoded DataUrl string.</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">33</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/awesome-datajournalism"><b>infoculture/awesome-datajournalism</b></a><br><sub>Awesome list for data journalists and future data journalists</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">41</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/monaco-loader"><b>suren-atoyan/monaco-loader</b></a><br><sub>The utility to easy setup monaco-editor into your browser</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">46</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/MohammedRashad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohammedRashad/Crypto-Copy-Trader"><b>MohammedRashad/Crypto-Copy-Trader</b></a><br><sub>A copy trading tool for cryptocurrencies - Binance Exchange</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">81</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/armgabrielyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/armgabrielyan/deadbranch"><b>armgabrielyan/deadbranch</b></a><br><sub>Clean up stale git branches safely.</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">13</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/easyp-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/easyp-tech/easyp"><b>easyp-tech/easyp</b></a><br><sub>Protocol Buffers CLI: lint, breaking-change detection, code generation and package management</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">21</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/lotsoftick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lotsoftick/hermes_client"><b>lotsoftick/hermes&#95;client</b></a><br><sub>Web client for Hermes agent</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">16</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 250 stars; 91 attributed candidates are tracked.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 234 stars; 101 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

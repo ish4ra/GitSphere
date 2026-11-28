@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **668** | 22 Nov 2026 | <a href="../../data/developers/SL.json">JSON</a> |
+| 🟡 Provisional | **816** | 24 Nov 2026 | <a href="../../data/developers/SL.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/lshariprasad"><img src="https://avatars.githubusercontent.com/u/169222607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lshariprasad"><b>HARI PRASAD L S</b></a><br><sub>&#64;lshariprasad</sub></td>
-<td align="right"><b>1,802</b></td>
+<td align="right"><b>1,793</b></td>
 <td align="right">63</td>
 <td><sub>First Floor, 6C, CTA Garden, 1st Ave, Mangadu,…</sub></td>
 </tr>
@@ -2725,63 +2725,63 @@
 </tr>
 <tr>
 <td align="right">387</td>
+<td><a href="https://github.com/MARK2430"><img src="https://avatars.githubusercontent.com/u/225864958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MARK2430"><b>MARK MAKAVORE</b></a><br><sub>&#64;MARK2430</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">42</td>
+<td><sub>Sierra Leone, BO City</sub></td>
+</tr>
+<tr>
+<td align="right">388</td>
 <td><a href="https://github.com/Sids-web01"><img src="https://avatars.githubusercontent.com/u/179045585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sids-web01"><b>Sid&#95;Kamz</b></a><br><sub>&#64;Sids-web01</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">40</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">388</td>
+<td align="right">389</td>
 <td><a href="https://github.com/johnkamara"><img src="https://avatars.githubusercontent.com/u/77782894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnkamara"><b>johnkamara</b></a><br><sub>&#64;johnkamara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">28</td>
 <td><sub>Makeni. Northern Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">389</td>
+<td align="right">390</td>
 <td><a href="https://github.com/daramyibrahimsorie6-bot"><img src="https://avatars.githubusercontent.com/u/296643666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daramyibrahimsorie6-bot"><b>Ibrahim Sorie Daramy</b></a><br><sub>&#64;daramyibrahimsorie6-bot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">27</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">390</td>
+<td align="right">391</td>
 <td><a href="https://github.com/KDiall"><img src="https://avatars.githubusercontent.com/u/206636385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KDiall"><b>Kadiatou Diallo</b></a><br><sub>&#64;KDiall</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">27</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">391</td>
+<td align="right">392</td>
 <td><a href="https://github.com/codelyA23"><img src="https://avatars.githubusercontent.com/u/152579493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codelyA23"><b>mohamed sow</b></a><br><sub>&#64;codelyA23</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">26</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">392</td>
+<td align="right">393</td>
 <td><a href="https://github.com/sankoh-2000"><img src="https://avatars.githubusercontent.com/u/220916032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sankoh-2000"><b>David Alusine Jeremiah Sankoh</b></a><br><sub>&#64;sankoh-2000</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">26</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">393</td>
+<td align="right">394</td>
 <td><a href="https://github.com/Aliyaconteh"><img src="https://avatars.githubusercontent.com/u/186465639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aliyaconteh"><b>Aliya Conteh</b></a><br><sub>&#64;Aliyaconteh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">24</td>
 <td><sub>Makeni, Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">394</td>
-<td><a href="https://github.com/alhajimansaray"><img src="https://avatars.githubusercontent.com/u/77783676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alhajimansaray"><b>Alhaji Mansaray</b></a><br><sub>&#64;alhajimansaray</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">20</td>
-<td><sub>Sierra Leone</sub></td>
-</tr>
-<tr>
 <td align="right">395</td>
-<td><a href="https://github.com/BillohMBarry"><img src="https://avatars.githubusercontent.com/u/196953513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BillohMBarry"><b>Mohamed Billoh Barry</b></a><br><sub>&#64;BillohMBarry</sub></td>
+<td><a href="https://github.com/alhajimansaray"><img src="https://avatars.githubusercontent.com/u/77783676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alhajimansaray"><b>Alhaji Mansaray</b></a><br><sub>&#64;alhajimansaray</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>Sierra Leone</sub></td>
@@ -2795,1903 +2795,2939 @@
 </tr>
 <tr>
 <td align="right">397</td>
-<td><a href="https://github.com/bmaellet"><img src="https://avatars.githubusercontent.com/u/56239680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmaellet"><b>Maellet Bundu</b></a><br><sub>&#64;bmaellet</sub></td>
+<td><a href="https://github.com/BillohMBarry"><img src="https://avatars.githubusercontent.com/u/196953513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BillohMBarry"><b>Mohamed Billoh Barry</b></a><br><sub>&#64;BillohMBarry</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">398</td>
-<td><a href="https://github.com/koromaalhajiabu"><img src="https://avatars.githubusercontent.com/u/207446783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koromaalhajiabu"><b>Alhaji Abu Koroma</b></a><br><sub>&#64;koromaalhajiabu</sub></td>
+<td><a href="https://github.com/bmaellet"><img src="https://avatars.githubusercontent.com/u/56239680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmaellet"><b>Maellet Bundu</b></a><br><sub>&#64;bmaellet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
-<td><sub>Freetown, Sierra Leone.</sub></td>
+<td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">399</td>
-<td><a href="https://github.com/MajorSyl"><img src="https://avatars.githubusercontent.com/u/105920551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MajorSyl"><b>Sylvanus Fannah</b></a><br><sub>&#64;MajorSyl</sub></td>
+<td><a href="https://github.com/kargbodmohamed23-netizen"><img src="https://avatars.githubusercontent.com/u/277233346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kargbodmohamed23-netizen"><b>Mohamed Kargbo</b></a><br><sub>&#64;kargbodmohamed23-netizen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">400</td>
+<td><a href="https://github.com/koromaalhajiabu"><img src="https://avatars.githubusercontent.com/u/207446783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koromaalhajiabu"><b>Alhaji Abu Koroma</b></a><br><sub>&#64;koromaalhajiabu</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">19</td>
+<td><sub>Freetown, Sierra Leone.</sub></td>
+</tr>
+<tr>
+<td align="right">401</td>
+<td><a href="https://github.com/MajorSyl"><img src="https://avatars.githubusercontent.com/u/105920551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MajorSyl"><b>Sylvanus Fannah</b></a><br><sub>&#64;MajorSyl</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">19</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">402</td>
 <td><a href="https://github.com/Kallon-Tech-savvy"><img src="https://avatars.githubusercontent.com/u/146038759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kallon-Tech-savvy"><b>Alhaji C M Kallon</b></a><br><sub>&#64;Kallon-Tech-savvy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">401</td>
+<td align="right">403</td>
 <td><a href="https://github.com/Adamssmomoh"><img src="https://avatars.githubusercontent.com/u/188376497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adamssmomoh"><b>Adams Momoh</b></a><br><sub>&#64;Adamssmomoh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">402</td>
+<td align="right">404</td>
 <td><a href="https://github.com/Osmanabasskay"><img src="https://avatars.githubusercontent.com/u/136797056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Osmanabasskay"><b>Osman Abass Kamara</b></a><br><sub>&#64;Osmanabasskay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">403</td>
+<td align="right">405</td>
 <td><a href="https://github.com/Alpheous10"><img src="https://avatars.githubusercontent.com/u/215855637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alpheous10"><b>Alpheous Conteh</b></a><br><sub>&#64;Alpheous10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Sierra Leone, Freetown</sub></td>
 </tr>
 <tr>
-<td align="right">404</td>
+<td align="right">406</td>
+<td><a href="https://github.com/kingabdulai001"><img src="https://avatars.githubusercontent.com/u/215762593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingabdulai001"><b>Abdul Aziz Abdulai</b></a><br><sub>&#64;kingabdulai001</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">15</td>
+<td><sub>Freetown Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">407</td>
 <td><a href="https://github.com/nulliejames"><img src="https://avatars.githubusercontent.com/u/216416989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nulliejames"><b>NULLIE JAMES</b></a><br><sub>&#64;nulliejames</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">405</td>
+<td align="right">408</td>
 <td><a href="https://github.com/Saffa00"><img src="https://avatars.githubusercontent.com/u/159662385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saffa00"><b>Peter Saffa</b></a><br><sub>&#64;Saffa00</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Freetown sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">406</td>
+<td align="right">409</td>
 <td><a href="https://github.com/HassanProject"><img src="https://avatars.githubusercontent.com/u/62753899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HassanProject"><b>Hassan Kamara</b></a><br><sub>&#64;HassanProject</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">407</td>
+<td align="right">410</td>
 <td><a href="https://github.com/laminkamara"><img src="https://avatars.githubusercontent.com/u/118353047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laminkamara"><b>Lamin Kamara</b></a><br><sub>&#64;laminkamara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>22 Paloko Road, Waterloo, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">408</td>
+<td align="right">411</td>
 <td><a href="https://github.com/momohosmankawusu-cmyk"><img src="https://avatars.githubusercontent.com/u/238516157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/momohosmankawusu-cmyk"><b>OsmanKawusuMomoh</b></a><br><sub>&#64;momohosmankawusu-cmyk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">409</td>
+<td align="right">412</td>
+<td><a href="https://github.com/Moses-Lamin-Massaquoi"><img src="https://avatars.githubusercontent.com/u/218972079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moses-Lamin-Massaquoi"><b>Moses Lamin Massaquoi</b></a><br><sub>&#64;Moses-Lamin-Massaquoi</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">13</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">413</td>
 <td><a href="https://github.com/osehgrant"><img src="https://avatars.githubusercontent.com/u/194022991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osehgrant"><b>Oseh Grant</b></a><br><sub>&#64;osehgrant</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">410</td>
+<td align="right">414</td>
 <td><a href="https://github.com/bantonkoroma"><img src="https://avatars.githubusercontent.com/u/107073031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bantonkoroma"><b>Ahmed Banton Koroma</b></a><br><sub>&#64;bantonkoroma</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">411</td>
+<td align="right">415</td>
+<td><a href="https://github.com/kabbajk"><img src="https://avatars.githubusercontent.com/u/201594874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kabbajk"><b>kabbajk</b></a><br><sub>&#64;kabbajk</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">12</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">416</td>
+<td><a href="https://github.com/SalieuBabah14-ux"><img src="https://avatars.githubusercontent.com/u/276930121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalieuBabah14-ux"><b>Salieu Babah</b></a><br><sub>&#64;SalieuBabah14-ux</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">12</td>
+<td><sub>Imatt Hill Station Freetown Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">417</td>
+<td><a href="https://github.com/TWOGSL1"><img src="https://avatars.githubusercontent.com/u/79336273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TWOGSL1"><b>MOMOH MANSARAY</b></a><br><sub>&#64;TWOGSL1</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">12</td>
+<td><sub>sierra leone</sub></td>
+</tr>
+<tr>
+<td align="right">418</td>
 <td><a href="https://github.com/Benson10-git"><img src="https://avatars.githubusercontent.com/u/220653980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benson10-git"><b>Peter Benson Kargbo</b></a><br><sub>&#64;Benson10-git</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">412</td>
+<td align="right">419</td>
+<td><a href="https://github.com/Mustas01"><img src="https://avatars.githubusercontent.com/u/216772509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mustas01"><b>Mustas01</b></a><br><sub>&#64;Mustas01</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">11</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">420</td>
 <td><a href="https://github.com/umarujustinrogers"><img src="https://avatars.githubusercontent.com/u/198462269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umarujustinrogers"><b>Umaru Justin Rogers</b></a><br><sub>&#64;umarujustinrogers</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">413</td>
+<td align="right">421</td>
 <td><a href="https://github.com/Wisdom-Idris-code"><img src="https://avatars.githubusercontent.com/u/202461301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wisdom-Idris-code"><b>Wisdom-Idris</b></a><br><sub>&#64;Wisdom-Idris-code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Freetown, Sierra Leone.</sub></td>
 </tr>
 <tr>
-<td align="right">414</td>
+<td align="right">422</td>
 <td><a href="https://github.com/alhajifodaykoroma-prog"><img src="https://avatars.githubusercontent.com/u/265520141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alhajifodaykoroma-prog"><b>Alhaji Foday Koroma</b></a><br><sub>&#64;alhajifodaykoroma-prog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">415</td>
+<td align="right">423</td>
 <td><a href="https://github.com/christianlalugba"><img src="https://avatars.githubusercontent.com/u/214665753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christianlalugba"><b>Christian Lalugba</b></a><br><sub>&#64;christianlalugba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">416</td>
+<td align="right">424</td>
 <td><a href="https://github.com/CodeWithSawi"><img src="https://avatars.githubusercontent.com/u/190853878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeWithSawi"><b>Momoh Sawi</b></a><br><sub>&#64;CodeWithSawi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">417</td>
+<td align="right">425</td>
 <td><a href="https://github.com/EcoTraces"><img src="https://avatars.githubusercontent.com/u/306343061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EcoTraces"><b>Davidson David</b></a><br><sub>&#64;EcoTraces</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Freetown Sierra Leone 🇸🇱</sub></td>
 </tr>
 <tr>
-<td align="right">418</td>
+<td align="right">426</td>
 <td><a href="https://github.com/IssaKoroma"><img src="https://avatars.githubusercontent.com/u/332299018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IssaKoroma"><b>Issa Koroma</b></a><br><sub>&#64;IssaKoroma</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">419</td>
+<td align="right">427</td>
+<td><a href="https://github.com/kargbomohameda44-hue"><img src="https://avatars.githubusercontent.com/u/349071441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kargbomohameda44-hue"><b>Vision</b></a><br><sub>&#64;kargbomohameda44-hue</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">10</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">428</td>
 <td><a href="https://github.com/medrahmanz-max"><img src="https://avatars.githubusercontent.com/u/250016720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medrahmanz-max"><b>Mansaray Fathelae Morlai</b></a><br><sub>&#64;medrahmanz-max</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">420</td>
+<td align="right">429</td>
 <td><a href="https://github.com/titustbangura"><img src="https://avatars.githubusercontent.com/u/172992499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/titustbangura"><b>Titus T. Bangura</b></a><br><sub>&#64;titustbangura</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">421</td>
+<td align="right">430</td>
 <td><a href="https://github.com/davidhassanbangura2-pixel"><img src="https://avatars.githubusercontent.com/u/281777115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidhassanbangura2-pixel"><b>David Hassan Bangura</b></a><br><sub>&#64;davidhassanbangura2-pixel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">422</td>
+<td align="right">431</td>
 <td><a href="https://github.com/fatormabannister671-ux"><img src="https://avatars.githubusercontent.com/u/245692430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatormabannister671-ux"><b>Abdul Bannister Fatorma</b></a><br><sub>&#64;fatormabannister671-ux</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Freetown - Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">423</td>
+<td align="right">432</td>
 <td><a href="https://github.com/Francis0496"><img src="https://avatars.githubusercontent.com/u/190278135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Francis0496"><b>Francis Sesay</b></a><br><sub>&#64;Francis0496</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">424</td>
+<td align="right">433</td>
 <td><a href="https://github.com/Jamesamadu"><img src="https://avatars.githubusercontent.com/u/177326547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jamesamadu"><b>PlusCodeAJ</b></a><br><sub>&#64;Jamesamadu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">425</td>
+<td align="right">434</td>
+<td><a href="https://github.com/Kingballer028"><img src="https://avatars.githubusercontent.com/u/215540305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kingballer028"><b>Alpha Hamidu Jalloh ID 5193</b></a><br><sub>&#64;Kingballer028</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">9</td>
+<td><sub>Rokel, Freetown Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">435</td>
+<td><a href="https://github.com/samuellukegbla"><img src="https://avatars.githubusercontent.com/u/210459362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuellukegbla"><b>Samuel Luke Gbla</b></a><br><sub>&#64;samuellukegbla</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">9</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">436</td>
 <td><a href="https://github.com/abdulrahimj"><img src="https://avatars.githubusercontent.com/u/143444893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulrahimj"><b>Abdulrahim Jalloh</b></a><br><sub>&#64;abdulrahimj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Sierra Leone, West Africa</sub></td>
 </tr>
 <tr>
-<td align="right">426</td>
+<td align="right">437</td>
 <td><a href="https://github.com/chief172"><img src="https://avatars.githubusercontent.com/u/215723605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chief172"><b>chief</b></a><br><sub>&#64;chief172</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">427</td>
+<td align="right">438</td>
 <td><a href="https://github.com/davidhenrysam1-create"><img src="https://avatars.githubusercontent.com/u/262859781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidhenrysam1-create"><b>DAVID HENRY SAM</b></a><br><sub>&#64;davidhenrysam1-create</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>SIERRA LEONE, MAKENI.</sub></td>
 </tr>
 <tr>
-<td align="right">428</td>
+<td align="right">439</td>
 <td><a href="https://github.com/ishmealfofanah414-blip"><img src="https://avatars.githubusercontent.com/u/248485115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ishmealfofanah414-blip"><b>Ishmeal fofanah</b></a><br><sub>&#64;ishmealfofanah414-blip</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">429</td>
+<td align="right">440</td>
 <td><a href="https://github.com/j06352811-cell"><img src="https://avatars.githubusercontent.com/u/252248547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j06352811-cell"><b>Joshau Claude Thompson</b></a><br><sub>&#64;j06352811-cell</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">430</td>
+<td align="right">441</td>
 <td><a href="https://github.com/Jesse-122"><img src="https://avatars.githubusercontent.com/u/32437447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jesse-122"><b>Jesse Kargbo</b></a><br><sub>&#64;Jesse-122</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">431</td>
+<td align="right">442</td>
 <td><a href="https://github.com/kambiaboy"><img src="https://avatars.githubusercontent.com/u/161202232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kambiaboy"><b>Adikalie Bangura</b></a><br><sub>&#64;kambiaboy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">432</td>
-<td><a href="https://github.com/Kingballer028"><img src="https://avatars.githubusercontent.com/u/215540305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kingballer028"><b>Alpha Hamidu Jalloh ID 5193</b></a><br><sub>&#64;Kingballer028</sub></td>
+<td align="right">443</td>
+<td><a href="https://github.com/KSBMOMOH"><img src="https://avatars.githubusercontent.com/u/57213024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KSBMOMOH"><b>Karim SB Momoh</b></a><br><sub>&#64;KSBMOMOH</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
-<td><sub>Rokel, Freetown Sierra Leone</sub></td>
+<td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">433</td>
+<td align="right">444</td>
 <td><a href="https://github.com/KwakuFrimpong230"><img src="https://avatars.githubusercontent.com/u/205687272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KwakuFrimpong230"><b>Kwaku Agyemang Frimpong</b></a><br><sub>&#64;KwakuFrimpong230</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">434</td>
+<td align="right">445</td>
 <td><a href="https://github.com/mabinty2025"><img src="https://avatars.githubusercontent.com/u/226081943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabinty2025"><b>mabinty2025</b></a><br><sub>&#64;mabinty2025</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">435</td>
+<td align="right">446</td>
+<td><a href="https://github.com/Mohamed-Bangura"><img src="https://avatars.githubusercontent.com/u/288311592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Bangura"><b>Mohamed Bangura</b></a><br><sub>&#64;Mohamed-Bangura</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">8</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">447</td>
+<td><a href="https://github.com/noahtarawallie"><img src="https://avatars.githubusercontent.com/u/239218229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahtarawallie"><b>NOAH</b></a><br><sub>&#64;noahtarawallie</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">8</td>
+<td><sub>FREETOWN, SIERRA LEONE</sub></td>
+</tr>
+<tr>
+<td align="right">448</td>
 <td><a href="https://github.com/sydneyhuntalone"><img src="https://avatars.githubusercontent.com/u/213718257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sydneyhuntalone"><b>Sydney Renner-Thomas</b></a><br><sub>&#64;sydneyhuntalone</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">436</td>
+<td align="right">449</td>
 <td><a href="https://github.com/alieusbangura055-coder"><img src="https://avatars.githubusercontent.com/u/302534555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alieusbangura055-coder"><b>Alieu Sulaiman Bangura</b></a><br><sub>&#64;alieusbangura055-coder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">437</td>
+<td align="right">450</td>
 <td><a href="https://github.com/chillidon"><img src="https://avatars.githubusercontent.com/u/219158897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillidon"><b>Philip Kpaleyea</b></a><br><sub>&#64;chillidon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">438</td>
+<td align="right">451</td>
 <td><a href="https://github.com/hantoskintus"><img src="https://avatars.githubusercontent.com/u/183297533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hantoskintus"><b>hantoskintus</b></a><br><sub>&#64;hantoskintus</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Sierra Leone (SL)</sub></td>
 </tr>
 <tr>
-<td align="right">439</td>
+<td align="right">452</td>
 <td><a href="https://github.com/Lex2222774"><img src="https://avatars.githubusercontent.com/u/211679486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex2222774"><b>Edmondson&#95;Alex&#95;Bangura</b></a><br><sub>&#64;Lex2222774</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Sierra Leone, freetown</sub></td>
 </tr>
 <tr>
-<td align="right">440</td>
+<td align="right">453</td>
+<td><a href="https://github.com/MONRIESHA"><img src="https://avatars.githubusercontent.com/u/113603750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MONRIESHA"><b>Solomon Amara</b></a><br><sub>&#64;MONRIESHA</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">7</td>
+<td><sub>Freetown Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">454</td>
 <td><a href="https://github.com/nulador1998-star"><img src="https://avatars.githubusercontent.com/u/261470439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nulador1998-star"><b>Mamadu Bah</b></a><br><sub>&#64;nulador1998-star</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">441</td>
+<td align="right">455</td>
 <td><a href="https://github.com/abbangs006"><img src="https://avatars.githubusercontent.com/u/195971934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbangs006"><b>institute</b></a><br><sub>&#64;abbangs006</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>8A Alphonson Lane, Portee, Free Town, Sierra Le…</sub></td>
 </tr>
 <tr>
-<td align="right">442</td>
+<td align="right">456</td>
 <td><a href="https://github.com/BigSam8"><img src="https://avatars.githubusercontent.com/u/95347374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BigSam8"><b>Samuel Kamara Jr</b></a><br><sub>&#64;BigSam8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Sierra Leone, West Africa</sub></td>
 </tr>
 <tr>
-<td align="right">443</td>
+<td align="right">457</td>
 <td><a href="https://github.com/diamondonkerozerol"><img src="https://avatars.githubusercontent.com/u/183111340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diamondonkerozerol"><b>diamondonkerozerol</b></a><br><sub>&#64;diamondonkerozerol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Sierra Leone (SL)</sub></td>
 </tr>
 <tr>
-<td align="right">444</td>
+<td align="right">458</td>
 <td><a href="https://github.com/JonathanDecker1333"><img src="https://avatars.githubusercontent.com/u/280549113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonathanDecker1333"><b>Jonathan Decker</b></a><br><sub>&#64;JonathanDecker1333</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Freetown,Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">445</td>
+<td align="right">459</td>
 <td><a href="https://github.com/Lansana4231"><img src="https://avatars.githubusercontent.com/u/191218383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lansana4231"><b>magnifico</b></a><br><sub>&#64;Lansana4231</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">446</td>
+<td align="right">460</td>
 <td><a href="https://github.com/LetticiaKamara"><img src="https://avatars.githubusercontent.com/u/216451139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LetticiaKamara"><b>Letticia</b></a><br><sub>&#64;LetticiaKamara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">447</td>
+<td align="right">461</td>
 <td><a href="https://github.com/MustaphaKoroma"><img src="https://avatars.githubusercontent.com/u/213000009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MustaphaKoroma"><b>Mustapha Koroma</b></a><br><sub>&#64;MustaphaKoroma</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">448</td>
+<td align="right">462</td>
 <td><a href="https://github.com/Senesie-foday"><img src="https://avatars.githubusercontent.com/u/144913333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Senesie-foday"><b>Foday Senesie</b></a><br><sub>&#64;Senesie-foday</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">449</td>
+<td align="right">463</td>
+<td><a href="https://github.com/THAIMU95"><img src="https://avatars.githubusercontent.com/u/231946433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/THAIMU95"><b>Thaimu Bangura</b></a><br><sub>&#64;THAIMU95</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">464</td>
 <td><a href="https://github.com/victorwalker-builds"><img src="https://avatars.githubusercontent.com/u/231225185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorwalker-builds"><b>Victor Walker</b></a><br><sub>&#64;victorwalker-builds</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">450</td>
+<td align="right">465</td>
+<td><a href="https://github.com/yodamanhappynight"><img src="https://avatars.githubusercontent.com/u/183289021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yodamanhappynight"><b>yodamanhappynight</b></a><br><sub>&#64;yodamanhappynight</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>Sierra Leone (SL)</sub></td>
+</tr>
+<tr>
+<td align="right">466</td>
 <td><a href="https://github.com/z-tech-os"><img src="https://avatars.githubusercontent.com/u/309286150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z-tech-os"><b>Mustapha Gbanie</b></a><br><sub>&#64;z-tech-os</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kenema, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">451</td>
+<td align="right">467</td>
 <td><a href="https://github.com/Alikalie1"><img src="https://avatars.githubusercontent.com/u/253328164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alikalie1"><b>Alikalie Fofanah</b></a><br><sub>&#64;Alikalie1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">452</td>
+<td align="right">468</td>
 <td><a href="https://github.com/Amadu-Jawara"><img src="https://avatars.githubusercontent.com/u/207895007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amadu-Jawara"><b>Amadu Jawara</b></a><br><sub>&#64;Amadu-Jawara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">453</td>
+<td align="right">469</td>
 <td><a href="https://github.com/amayei"><img src="https://avatars.githubusercontent.com/u/134495470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amayei"><b>Alhassan Mayei</b></a><br><sub>&#64;amayei</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">454</td>
+<td align="right">470</td>
 <td><a href="https://github.com/amrogers21"><img src="https://avatars.githubusercontent.com/u/51484331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amrogers21"><b>Amara Rogers</b></a><br><sub>&#64;amrogers21</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Koidu City, Kono, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">455</td>
+<td align="right">471</td>
 <td><a href="https://github.com/Christex323"><img src="https://avatars.githubusercontent.com/u/201122570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Christex323"><b>Nematulai Barrie</b></a><br><sub>&#64;Christex323</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">456</td>
+<td align="right">472</td>
 <td><a href="https://github.com/codewithaugu"><img src="https://avatars.githubusercontent.com/u/225586075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewithaugu"><b>Augustine Allieu</b></a><br><sub>&#64;codewithaugu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">457</td>
+<td align="right">473</td>
 <td><a href="https://github.com/cyb3rwize"><img src="https://avatars.githubusercontent.com/u/280731188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyb3rwize"><b>Cyb3rwize</b></a><br><sub>&#64;cyb3rwize</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">458</td>
+<td align="right">474</td>
 <td><a href="https://github.com/Daniel32-spec"><img src="https://avatars.githubusercontent.com/u/205598451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniel32-spec"><b>Daniel Kamara</b></a><br><sub>&#64;Daniel32-spec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">459</td>
+<td align="right">475</td>
+<td><a href="https://github.com/emmanuelpewa1-sudo"><img src="https://avatars.githubusercontent.com/u/310329557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuelpewa1-sudo"><b>emmanuelpewa</b></a><br><sub>&#64;emmanuelpewa1-sudo</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Sierra Leone, Freetown</sub></td>
+</tr>
+<tr>
+<td align="right">476</td>
 <td><a href="https://github.com/emricb888-jpg"><img src="https://avatars.githubusercontent.com/u/277634299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emricb888-jpg"><b>Eng. Emric Albert Bangura</b></a><br><sub>&#64;emricb888-jpg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">460</td>
+<td align="right">477</td>
 <td><a href="https://github.com/ibrahimmohamedsesay"><img src="https://avatars.githubusercontent.com/u/216423185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimmohamedsesay"><b>Ibrahim Mohamed Sesay</b></a><br><sub>&#64;ibrahimmohamedsesay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">461</td>
+<td align="right">478</td>
 <td><a href="https://github.com/J00543"><img src="https://avatars.githubusercontent.com/u/153731445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/J00543"><b>James Beale</b></a><br><sub>&#64;J00543</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">462</td>
+<td align="right">479</td>
 <td><a href="https://github.com/KELUZ358-art"><img src="https://avatars.githubusercontent.com/u/330860226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KELUZ358-art"><b>KELUZ WEBSITE</b></a><br><sub>&#64;KELUZ358-art</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Free Town Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">463</td>
+<td align="right">480</td>
 <td><a href="https://github.com/mkk2025"><img src="https://avatars.githubusercontent.com/u/248449192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkk2025"><b>MOMODU KAMARA-KOLLEH</b></a><br><sub>&#64;mkk2025</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>SIERRA LEONE</sub></td>
 </tr>
 <tr>
-<td align="right">464</td>
+<td align="right">481</td>
+<td><a href="https://github.com/mohamedtailybah"><img src="https://avatars.githubusercontent.com/u/324447018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedtailybah"><b>Mohamed Taily Bah</b></a><br><sub>&#64;mohamedtailybah</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">482</td>
+<td><a href="https://github.com/Paul-com"><img src="https://avatars.githubusercontent.com/u/101402294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paul-com"><b>Paul Munda Beah</b></a><br><sub>&#64;Paul-com</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Sierra Leone, Freetown</sub></td>
+</tr>
+<tr>
+<td align="right">483</td>
+<td><a href="https://github.com/Reema27-ai"><img src="https://avatars.githubusercontent.com/u/239379745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reema27-ai"><b>Kxreemaa</b></a><br><sub>&#64;Reema27-ai</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">484</td>
+<td><a href="https://github.com/Shaheedabdul"><img src="https://avatars.githubusercontent.com/u/227668924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shaheedabdul"><b>Abdul Sahid Jalloh</b></a><br><sub>&#64;Shaheedabdul</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">485</td>
+<td><a href="https://github.com/SierraLoneDeveloper"><img src="https://avatars.githubusercontent.com/u/203786961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SierraLoneDeveloper"><b>Edith Edward</b></a><br><sub>&#64;SierraLoneDeveloper</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">486</td>
+<td><a href="https://github.com/SKamara84"><img src="https://avatars.githubusercontent.com/u/59774682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SKamara84"><b>Sahid Kamara</b></a><br><sub>&#64;SKamara84</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">487</td>
+<td><a href="https://github.com/vambalolleh"><img src="https://avatars.githubusercontent.com/u/60394386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vambalolleh"><b>vambalolleh</b></a><br><sub>&#64;vambalolleh</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">488</td>
+<td><a href="https://github.com/whytekay2020"><img src="https://avatars.githubusercontent.com/u/63228634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whytekay2020"><b>Alusine Whyte Koroma</b></a><br><sub>&#64;whytekay2020</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">489</td>
 <td><a href="https://github.com/Wisdom-Kayode"><img src="https://avatars.githubusercontent.com/u/199100546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wisdom-Kayode"><b>Wisdom Femi Kayode</b></a><br><sub>&#64;Wisdom-Kayode</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">465</td>
+<td align="right">490</td>
 <td><a href="https://github.com/22Andrew"><img src="https://avatars.githubusercontent.com/u/77627880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/22Andrew"><b>Alhaji Mohamed Kanu</b></a><br><sub>&#64;22Andrew</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">466</td>
+<td align="right">491</td>
 <td><a href="https://github.com/abu2023200"><img src="https://avatars.githubusercontent.com/u/166733125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abu2023200"><b>Abu Sankoh</b></a><br><sub>&#64;abu2023200</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Mile 91, Northern Province, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">467</td>
+<td align="right">492</td>
 <td><a href="https://github.com/apexdanyamirny"><img src="https://avatars.githubusercontent.com/u/182708829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apexdanyamirny"><b>apexdanyamirny</b></a><br><sub>&#64;apexdanyamirny</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone (SL)</sub></td>
 </tr>
 <tr>
-<td align="right">468</td>
+<td align="right">493</td>
 <td><a href="https://github.com/bakarrsillah"><img src="https://avatars.githubusercontent.com/u/242708076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakarrsillah"><b>Abu Bakarr Sillah</b></a><br><sub>&#64;bakarrsillah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">469</td>
+<td align="right">494</td>
 <td><a href="https://github.com/bbindi"><img src="https://avatars.githubusercontent.com/u/57943076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbindi"><b>Brixavier</b></a><br><sub>&#64;bbindi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">470</td>
+<td align="right">495</td>
 <td><a href="https://github.com/Code4good2025"><img src="https://avatars.githubusercontent.com/u/220393360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Code4good2025"><b>Code4Good&#64;etusl</b></a><br><sub>&#64;Code4good2025</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">471</td>
+<td align="right">496</td>
 <td><a href="https://github.com/Dainkeh2000"><img src="https://avatars.githubusercontent.com/u/78445514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dainkeh2000"><b>Abdul Dainkeh</b></a><br><sub>&#64;Dainkeh2000</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">472</td>
+<td align="right">497</td>
 <td><a href="https://github.com/Denis-jk"><img src="https://avatars.githubusercontent.com/u/219966695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denis-jk"><b>Denis Sowa</b></a><br><sub>&#64;Denis-jk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">473</td>
+<td align="right">498</td>
 <td><a href="https://github.com/Dominic-Tomking"><img src="https://avatars.githubusercontent.com/u/98216443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dominic-Tomking"><b>Dominic Tomking</b></a><br><sub>&#64;Dominic-Tomking</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">474</td>
+<td align="right">499</td>
 <td><a href="https://github.com/edu-sl"><img src="https://avatars.githubusercontent.com/u/291402111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edu-sl"><b>Abu Bakarr Bangura</b></a><br><sub>&#64;edu-sl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>8A Alphonson Lane, Portee, Free Town, Sierra Le…</sub></td>
 </tr>
 <tr>
-<td align="right">475</td>
+<td align="right">500</td>
 <td><a href="https://github.com/elohimtechlab"><img src="https://avatars.githubusercontent.com/u/94615358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elohimtechlab"><b>Elohim Tech Lab</b></a><br><sub>&#64;elohimtechlab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">476</td>
-<td><a href="https://github.com/emmanuelpewa1-sudo"><img src="https://avatars.githubusercontent.com/u/310329557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuelpewa1-sudo"><b>emmanuelpewa</b></a><br><sub>&#64;emmanuelpewa1-sudo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Sierra Leone, Freetown</sub></td>
-</tr>
-<tr>
-<td align="right">477</td>
+<td align="right">501</td>
 <td><a href="https://github.com/FayiaForay"><img src="https://avatars.githubusercontent.com/u/67648431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FayiaForay"><b>Fayia Foray</b></a><br><sub>&#64;FayiaForay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">478</td>
+<td align="right">502</td>
 <td><a href="https://github.com/ibrahimkoroma251-byte"><img src="https://avatars.githubusercontent.com/u/235087914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimkoroma251-byte"><b>LEKAD VISION-SL</b></a><br><sub>&#64;ibrahimkoroma251-byte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">479</td>
+<td align="right">503</td>
 <td><a href="https://github.com/jessestephent-gif"><img src="https://avatars.githubusercontent.com/u/245723933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jessestephent-gif"><b>STEVEN IBRAHIM TURAY</b></a><br><sub>&#64;jessestephent-gif</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">480</td>
+<td align="right">504</td>
 <td><a href="https://github.com/jkmarah"><img src="https://avatars.githubusercontent.com/u/169947011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkmarah"><b>Jude Konjo Marah</b></a><br><sub>&#64;jkmarah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">481</td>
+<td align="right">505</td>
 <td><a href="https://github.com/Kpakama"><img src="https://avatars.githubusercontent.com/u/63907379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kpakama"><b>Daniel Kpakama</b></a><br><sub>&#64;Kpakama</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">482</td>
+<td align="right">506</td>
+<td><a href="https://github.com/MAK1026"><img src="https://avatars.githubusercontent.com/u/205369645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAK1026"><b>MOMOH KARGBO</b></a><br><sub>&#64;MAK1026</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">507</td>
+<td><a href="https://github.com/medmans28280-svg"><img src="https://avatars.githubusercontent.com/u/233740446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medmans28280-svg"><b>Mohamed I. Mansaray</b></a><br><sub>&#64;medmans28280-svg</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">508</td>
 <td><a href="https://github.com/pirroneredtears"><img src="https://avatars.githubusercontent.com/u/183169015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pirroneredtears"><b>pirroneredtears</b></a><br><sub>&#64;pirroneredtears</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone (SL)</sub></td>
 </tr>
 <tr>
-<td align="right">483</td>
+<td align="right">509</td>
 <td><a href="https://github.com/qaboautomation-tech"><img src="https://avatars.githubusercontent.com/u/293081677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qaboautomation-tech"><b>MUSA QABO</b></a><br><sub>&#64;qaboautomation-tech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">484</td>
+<td align="right">510</td>
 <td><a href="https://github.com/Salam-Tec"><img src="https://avatars.githubusercontent.com/u/246540339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Salam-Tec"><b>Tejan Salam Kamara</b></a><br><sub>&#64;Salam-Tec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">485</td>
+<td align="right">511</td>
 <td><a href="https://github.com/samuelsillah"><img src="https://avatars.githubusercontent.com/u/194388855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelsillah"><b>Samuel Sillah</b></a><br><sub>&#64;samuelsillah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">486</td>
+<td align="right">512</td>
+<td><a href="https://github.com/Settasl"><img src="https://avatars.githubusercontent.com/u/187389573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Settasl"><b>David Abdulai Mansallay</b></a><br><sub>&#64;Settasl</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">513</td>
 <td><a href="https://github.com/Simeon-n"><img src="https://avatars.githubusercontent.com/u/140088067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simeon-n"><b>Simeon N Bangura</b></a><br><sub>&#64;Simeon-n</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">487</td>
+<td align="right">514</td>
 <td><a href="https://github.com/webspideronlywins"><img src="https://avatars.githubusercontent.com/u/183456747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webspideronlywins"><b>webspideronlywins</b></a><br><sub>&#64;webspideronlywins</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Sierra Leone (SL)</sub></td>
 </tr>
 <tr>
-<td align="right">488</td>
+<td align="right">515</td>
+<td><a href="https://github.com/WorpioSK"><img src="https://avatars.githubusercontent.com/u/124746540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WorpioSK"><b>Wahid Skaikay</b></a><br><sub>&#64;WorpioSK</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Bo, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">516</td>
 <td><a href="https://github.com/abdulkargbo"><img src="https://avatars.githubusercontent.com/u/226685208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulkargbo"><b>Abdul Salam Kargbo</b></a><br><sub>&#64;abdulkargbo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>30B Low-cost Housing, Kissy, Freetown, Sierra L…</sub></td>
 </tr>
 <tr>
-<td align="right">489</td>
+<td align="right">517</td>
 <td><a href="https://github.com/alisonidrissashaad-stack"><img src="https://avatars.githubusercontent.com/u/228211973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alisonidrissashaad-stack"><b>MOHAMED Alison IDRISS</b></a><br><sub>&#64;alisonidrissashaad-stack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>IPAM University of Sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">490</td>
+<td align="right">518</td>
 <td><a href="https://github.com/AlphaGandorBah"><img src="https://avatars.githubusercontent.com/u/260249241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlphaGandorBah"><b>ALPHA BAH</b></a><br><sub>&#64;AlphaGandorBah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">491</td>
+<td align="right">519</td>
 <td><a href="https://github.com/aposuwa273-del"><img src="https://avatars.githubusercontent.com/u/282108494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aposuwa273-del"><b>Abdulai Posuwa</b></a><br><sub>&#64;aposuwa273-del</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">492</td>
+<td align="right">520</td>
 <td><a href="https://github.com/babae19"><img src="https://avatars.githubusercontent.com/u/109725747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babae19"><b>Abdulai Barrie</b></a><br><sub>&#64;babae19</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">493</td>
+<td align="right">521</td>
 <td><a href="https://github.com/BabsJ"><img src="https://avatars.githubusercontent.com/u/35337266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BabsJ"><b>Babs Johnson</b></a><br><sub>&#64;BabsJ</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">494</td>
+<td align="right">522</td>
 <td><a href="https://github.com/bakarr-dev"><img src="https://avatars.githubusercontent.com/u/197031566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakarr-dev"><b>Abubakarrkargbo.com</b></a><br><sub>&#64;bakarr-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Freetown,Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">495</td>
+<td align="right">523</td>
 <td><a href="https://github.com/bangura1987"><img src="https://avatars.githubusercontent.com/u/85643541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bangura1987"><b>Gibrilla Bangura</b></a><br><sub>&#64;bangura1987</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">496</td>
+<td align="right">524</td>
 <td><a href="https://github.com/chester-7777"><img src="https://avatars.githubusercontent.com/u/205440516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chester-7777"><b>Edward chester</b></a><br><sub>&#64;chester-7777</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">497</td>
+<td align="right">525</td>
 <td><a href="https://github.com/CodeMateAfrica"><img src="https://avatars.githubusercontent.com/u/174542354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeMateAfrica"><b>Code Mate Africa</b></a><br><sub>&#64;CodeMateAfrica</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">498</td>
+<td align="right">526</td>
 <td><a href="https://github.com/cody-oos"><img src="https://avatars.githubusercontent.com/u/73004532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cody-oos"><b>Francis E. A Brima</b></a><br><sub>&#64;cody-oos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">499</td>
+<td align="right">527</td>
 <td><a href="https://github.com/Derek-webapp"><img src="https://avatars.githubusercontent.com/u/115490845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Derek-webapp"><b>Derek Pratt</b></a><br><sub>&#64;Derek-webapp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">500</td>
+<td align="right">528</td>
 <td><a href="https://github.com/EdwardSKamara"><img src="https://avatars.githubusercontent.com/u/240993498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdwardSKamara"><b>Edward S Kamara</b></a><br><sub>&#64;EdwardSKamara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">501</td>
+<td align="right">529</td>
 <td><a href="https://github.com/en-learning-centre"><img src="https://avatars.githubusercontent.com/u/217375841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/en-learning-centre"><b>ESTHERNANA LEARNING CENTRE (ELC)</b></a><br><sub>&#64;en-learning-centre</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone, West Africa</sub></td>
 </tr>
 <tr>
-<td align="right">502</td>
+<td align="right">530</td>
 <td><a href="https://github.com/Francissannoh"><img src="https://avatars.githubusercontent.com/u/79293506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Francissannoh"><b>GHOST-BAKI07</b></a><br><sub>&#64;Francissannoh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>FREETOWN-SIERRA LEONE</sub></td>
 </tr>
 <tr>
-<td align="right">503</td>
+<td align="right">531</td>
 <td><a href="https://github.com/gblason"><img src="https://avatars.githubusercontent.com/u/164357623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gblason"><b>Gblason</b></a><br><sub>&#64;gblason</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">504</td>
+<td align="right">532</td>
 <td><a href="https://github.com/gidi-innovations"><img src="https://avatars.githubusercontent.com/u/214384251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gidi-innovations"><b>GPB</b></a><br><sub>&#64;gidi-innovations</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">505</td>
+<td align="right">533</td>
 <td><a href="https://github.com/hassantis"><img src="https://avatars.githubusercontent.com/u/192045735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassantis"><b>Tis Hassan</b></a><br><sub>&#64;hassantis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>SIERRA LEONE</sub></td>
 </tr>
 <tr>
-<td align="right">506</td>
+<td align="right">534</td>
 <td><a href="https://github.com/henrybobay"><img src="https://avatars.githubusercontent.com/u/69176388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrybobay"><b>Henry Bobson Sesay</b></a><br><sub>&#64;henrybobay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">507</td>
+<td align="right">535</td>
 <td><a href="https://github.com/hostsl"><img src="https://avatars.githubusercontent.com/u/107472991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hostsl"><b>Heuristic of Science and Technology (HOST) SL Ltd.</b></a><br><sub>&#64;hostsl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">508</td>
+<td align="right">536</td>
 <td><a href="https://github.com/Ina-Johnson"><img src="https://avatars.githubusercontent.com/u/73610559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ina-Johnson"><b>Ina Johnson</b></a><br><sub>&#64;Ina-Johnson</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">509</td>
+<td align="right">537</td>
 <td><a href="https://github.com/Jimmy-11"><img src="https://avatars.githubusercontent.com/u/189365272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jimmy-11"><b>James Beale</b></a><br><sub>&#64;Jimmy-11</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">510</td>
+<td align="right">538</td>
 <td><a href="https://github.com/jlkanu"><img src="https://avatars.githubusercontent.com/u/248546553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlkanu"><b>lovix</b></a><br><sub>&#64;jlkanu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">511</td>
+<td align="right">539</td>
+<td><a href="https://github.com/KALOKOH026"><img src="https://avatars.githubusercontent.com/u/219645686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KALOKOH026"><b>HASSAN KALOKOH</b></a><br><sub>&#64;KALOKOH026</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">540</td>
 <td><a href="https://github.com/lamzeenoah001"><img src="https://avatars.githubusercontent.com/u/202951936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamzeenoah001"><b>ALHASSAN MOHAMED BARRIE</b></a><br><sub>&#64;lamzeenoah001</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">512</td>
+<td align="right">541</td>
 <td><a href="https://github.com/Lukas-Hassantii"><img src="https://avatars.githubusercontent.com/u/216359266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lukas-Hassantii"><b>Lukas-Hassantii</b></a><br><sub>&#64;Lukas-Hassantii</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kenema Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">513</td>
+<td align="right">542</td>
 <td><a href="https://github.com/manasseh2024"><img src="https://avatars.githubusercontent.com/u/224979473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manasseh2024"><b>Abubakarr Mansaray</b></a><br><sub>&#64;manasseh2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">514</td>
+<td align="right">543</td>
 <td><a href="https://github.com/matmovesl-oss"><img src="https://avatars.githubusercontent.com/u/276712161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matmovesl-oss"><b>MatMove</b></a><br><sub>&#64;matmovesl-oss</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">515</td>
+<td align="right">544</td>
 <td><a href="https://github.com/mbekaysamara"><img src="https://avatars.githubusercontent.com/u/77781270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbekaysamara"><b>Mbekay S Amara</b></a><br><sub>&#64;mbekaysamara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">516</td>
+<td align="right">545</td>
 <td><a href="https://github.com/Momoh-Sowa35"><img src="https://avatars.githubusercontent.com/u/198492898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Momoh-Sowa35"><b>MOMOH SOWA</b></a><br><sub>&#64;Momoh-Sowa35</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">517</td>
+<td align="right">546</td>
 <td><a href="https://github.com/PrinceE-cyber"><img src="https://avatars.githubusercontent.com/u/116150403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinceE-cyber"><b>Prince Edison Bangura</b></a><br><sub>&#64;PrinceE-cyber</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">518</td>
+<td align="right">547</td>
 <td><a href="https://github.com/Prof-Docal"><img src="https://avatars.githubusercontent.com/u/158041167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prof-Docal"><b>Alie Samba Mansaray</b></a><br><sub>&#64;Prof-Docal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">519</td>
+<td align="right">548</td>
+<td><a href="https://github.com/Rahim94-max"><img src="https://avatars.githubusercontent.com/u/178194536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rahim94-max"><b>Ibrahim Sorie Koroma</b></a><br><sub>&#64;Rahim94-max</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Freetown Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">549</td>
+<td><a href="https://github.com/Rahimfodmans"><img src="https://avatars.githubusercontent.com/u/279975771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rahimfodmans"><b>Ibrahim F Mansaray</b></a><br><sub>&#64;Rahimfodmans</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>51 Regent Road, Hill Station, Freetown, Sierra…</sub></td>
+</tr>
+<tr>
+<td align="right">550</td>
+<td><a href="https://github.com/SaiduDumbuya"><img src="https://avatars.githubusercontent.com/u/123392229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaiduDumbuya"><b>Saidu Dumbuya</b></a><br><sub>&#64;SaiduDumbuya</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">551</td>
+<td><a href="https://github.com/sawanehsedek"><img src="https://avatars.githubusercontent.com/u/297124029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sawanehsedek"><b>Alhaji Sedek Sawaneh</b></a><br><sub>&#64;sawanehsedek</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">552</td>
 <td><a href="https://github.com/sesaymohameds"><img src="https://avatars.githubusercontent.com/u/208895196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sesaymohameds"><b>Mohamed Sunday Sesay</b></a><br><sub>&#64;sesaymohameds</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">520</td>
+<td align="right">553</td>
 <td><a href="https://github.com/simeonmichael"><img src="https://avatars.githubusercontent.com/u/263001411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simeonmichael"><b>Simeon Michael</b></a><br><sub>&#64;simeonmichael</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Freetown, Sierra Leone.</sub></td>
 </tr>
 <tr>
-<td align="right">521</td>
+<td align="right">554</td>
+<td><a href="https://github.com/Suahib803"><img src="https://avatars.githubusercontent.com/u/189150551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suahib803"><b>MoneyBank</b></a><br><sub>&#64;Suahib803</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Freetown Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">555</td>
+<td><a href="https://github.com/Sulaiman897"><img src="https://avatars.githubusercontent.com/u/220622844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sulaiman897"><b>Sulaiman Albert Sesay</b></a><br><sub>&#64;Sulaiman897</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Freetown Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">556</td>
+<td><a href="https://github.com/turaylogic"><img src="https://avatars.githubusercontent.com/u/100118096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turaylogic"><b>Thaimu Turay</b></a><br><sub>&#64;turaylogic</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Tombo Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">557</td>
 <td><a href="https://github.com/Abdulai-Caleb"><img src="https://avatars.githubusercontent.com/u/197878877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulai-Caleb"><b>Abdulai Caleb Koroma</b></a><br><sub>&#64;Abdulai-Caleb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">522</td>
+<td align="right">558</td>
 <td><a href="https://github.com/ABYILLAH"><img src="https://avatars.githubusercontent.com/u/99224439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABYILLAH"><b>ABDUL BUNDU YILLAH</b></a><br><sub>&#64;ABYILLAH</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Lives in Freetown, Sierra Leone From Rokupr, No…</sub></td>
 </tr>
 <tr>
-<td align="right">523</td>
+<td align="right">559</td>
 <td><a href="https://github.com/Adeel876"><img src="https://avatars.githubusercontent.com/u/112148415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adeel876"><b>Adeel Sanwal</b></a><br><sub>&#64;Adeel876</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">524</td>
+<td align="right">560</td>
 <td><a href="https://github.com/Alhajialpha001"><img src="https://avatars.githubusercontent.com/u/120426568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alhajialpha001"><b>Alhajialpha001</b></a><br><sub>&#64;Alhajialpha001</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">525</td>
+<td align="right">561</td>
 <td><a href="https://github.com/AlieuZaine"><img src="https://avatars.githubusercontent.com/u/47763292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlieuZaine"><b>Phyber Obtik</b></a><br><sub>&#64;AlieuZaine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">526</td>
+<td align="right">562</td>
 <td><a href="https://github.com/ANSU117"><img src="https://avatars.githubusercontent.com/u/218243745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ANSU117"><b>Ansu bartholomew</b></a><br><sub>&#64;ANSU117</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Freetown, Sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">527</td>
+<td align="right">563</td>
 <td><a href="https://github.com/Ansumanasheriff"><img src="https://avatars.githubusercontent.com/u/77355996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ansumanasheriff"><b>ANSUMANA SHERIFF</b></a><br><sub>&#64;Ansumanasheriff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>SIERRA LEONE</sub></td>
 </tr>
 <tr>
-<td align="right">528</td>
+<td align="right">564</td>
 <td><a href="https://github.com/Bah548"><img src="https://avatars.githubusercontent.com/u/217963709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bah548"><b>maru Bah</b></a><br><sub>&#64;Bah548</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kenema,Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">529</td>
+<td align="right">565</td>
 <td><a href="https://github.com/bahrajj"><img src="https://avatars.githubusercontent.com/u/36127670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahrajj"><b>Ibrahim Bah</b></a><br><sub>&#64;bahrajj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">530</td>
+<td align="right">566</td>
 <td><a href="https://github.com/Christopher6611"><img src="https://avatars.githubusercontent.com/u/222436762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Christopher6611"><b>Christopher Tucker</b></a><br><sub>&#64;Christopher6611</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone Freetown</sub></td>
 </tr>
 <tr>
-<td align="right">531</td>
+<td align="right">567</td>
 <td><a href="https://github.com/CodeMondu21"><img src="https://avatars.githubusercontent.com/u/327547724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeMondu21"><b>JONATHAN GIBRILL KARGBO</b></a><br><sub>&#64;CodeMondu21</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>WESTERN RURAL, FREETOWN, SIERRA LEONE</sub></td>
 </tr>
 <tr>
-<td align="right">532</td>
+<td align="right">568</td>
 <td><a href="https://github.com/daboha06-svg"><img src="https://avatars.githubusercontent.com/u/242699507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daboha06-svg"><b>Alie Daboh</b></a><br><sub>&#64;daboha06-svg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>SIERRA LEONE</sub></td>
 </tr>
 <tr>
-<td align="right">533</td>
+<td align="right">569</td>
 <td><a href="https://github.com/Dankay9"><img src="https://avatars.githubusercontent.com/u/300076300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dankay9"><b>Dankay</b></a><br><sub>&#64;Dankay9</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">534</td>
+<td align="right">570</td>
 <td><a href="https://github.com/Deen1984"><img src="https://avatars.githubusercontent.com/u/214886209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deen1984"><b>Smartcharcoalbriquetteproduction</b></a><br><sub>&#64;Deen1984</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">535</td>
+<td align="right">571</td>
 <td><a href="https://github.com/Engineer-Yamba"><img src="https://avatars.githubusercontent.com/u/241811271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Engineer-Yamba"><b>Emmanuel Yamba</b></a><br><sub>&#64;Engineer-Yamba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">536</td>
+<td align="right">572</td>
 <td><a href="https://github.com/favourcole9"><img src="https://avatars.githubusercontent.com/u/209655992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/favourcole9"><b>Favour Cole</b></a><br><sub>&#64;favourcole9</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">537</td>
+<td align="right">573</td>
 <td><a href="https://github.com/G-coder402"><img src="https://avatars.githubusercontent.com/u/208982475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G-coder402"><b>Gibrilla</b></a><br><sub>&#64;G-coder402</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">538</td>
+<td align="right">574</td>
 <td><a href="https://github.com/illinoisinstituteof"><img src="https://avatars.githubusercontent.com/u/101652668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/illinoisinstituteof"><b>Thaimu Turay</b></a><br><sub>&#64;illinoisinstituteof</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">539</td>
+<td align="right">575</td>
 <td><a href="https://github.com/itzphillipziggi-tech"><img src="https://avatars.githubusercontent.com/u/265279587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzphillipziggi-tech"><b>itzphillipziggi-tech</b></a><br><sub>&#64;itzphillipziggi-tech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">540</td>
+<td align="right">576</td>
 <td><a href="https://github.com/jamesjohnbundu-gif"><img src="https://avatars.githubusercontent.com/u/253682849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesjohnbundu-gif"><b>John James Bundu</b></a><br><sub>&#64;jamesjohnbundu-gif</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">541</td>
+<td align="right">577</td>
 <td><a href="https://github.com/jenkbockuthman"><img src="https://avatars.githubusercontent.com/u/284790581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jenkbockuthman"><b>Jenkins Bockarie Mansaray</b></a><br><sub>&#64;jenkbockuthman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">542</td>
+<td align="right">578</td>
 <td><a href="https://github.com/jkamara-sketch"><img src="https://avatars.githubusercontent.com/u/223247315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkamara-sketch"><b>John Abdul Kamara</b></a><br><sub>&#64;jkamara-sketch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone, Makeni.</sub></td>
 </tr>
 <tr>
-<td align="right">543</td>
+<td align="right">579</td>
 <td><a href="https://github.com/Joseph-Kanu"><img src="https://avatars.githubusercontent.com/u/74576935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph-Kanu"><b>Joseph Kanu</b></a><br><sub>&#64;Joseph-Kanu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>14 Sumaila Town Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">544</td>
+<td align="right">580</td>
 <td><a href="https://github.com/jTeh95"><img src="https://avatars.githubusercontent.com/u/189391159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jTeh95"><b>Aiah Joshua Teh</b></a><br><sub>&#64;jTeh95</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">545</td>
+<td align="right">581</td>
+<td><a href="https://github.com/Kargbo90"><img src="https://avatars.githubusercontent.com/u/297663435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kargbo90"><b>Colegbay Maraka Kargbo</b></a><br><sub>&#64;Kargbo90</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">582</td>
+<td><a href="https://github.com/Kingkamarasl"><img src="https://avatars.githubusercontent.com/u/153751680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kingkamarasl"><b>Shiaka Mustapha</b></a><br><sub>&#64;Kingkamarasl</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Kenema, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">583</td>
+<td><a href="https://github.com/kisimikayleemasakamara"><img src="https://avatars.githubusercontent.com/u/34205390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kisimikayleemasakamara"><b>Kisimi Kayleemasa Kamara</b></a><br><sub>&#64;kisimikayleemasakamara</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>59 &amp;^ 86 Rogbaneh Road, Makeni City, Sierra Leo…</sub></td>
+</tr>
+<tr>
+<td align="right">584</td>
 <td><a href="https://github.com/lrk17"><img src="https://avatars.githubusercontent.com/u/180276893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lrk17"><b>Robert</b></a><br><sub>&#64;lrk17</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">546</td>
+<td align="right">585</td>
+<td><a href="https://github.com/Mansaray001"><img src="https://avatars.githubusercontent.com/u/195120629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mansaray001"><b>Momodu Alie Mansaray</b></a><br><sub>&#64;Mansaray001</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Makeni, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">586</td>
+<td><a href="https://github.com/mari-rauf"><img src="https://avatars.githubusercontent.com/u/307190351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mari-rauf"><b>Maria Amatul Rauf</b></a><br><sub>&#64;mari-rauf</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">587</td>
 <td><a href="https://github.com/mceffect11"><img src="https://avatars.githubusercontent.com/u/81941110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mceffect11"><b>Mamadi Conteh</b></a><br><sub>&#64;mceffect11</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Freetown, Sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">547</td>
+<td align="right">588</td>
+<td><a href="https://github.com/mjfofanah001"><img src="https://avatars.githubusercontent.com/u/204479212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjfofanah001"><b>stemkidd</b></a><br><sub>&#64;mjfofanah001</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>sierra leone</sub></td>
+</tr>
+<tr>
+<td align="right">589</td>
 <td><a href="https://github.com/Mohameddakiyai"><img src="https://avatars.githubusercontent.com/u/322756243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohameddakiyai"><b>Mohamed Dakiyai</b></a><br><sub>&#64;Mohameddakiyai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">548</td>
+<td align="right">590</td>
 <td><a href="https://github.com/MOSESALEXCONTEH"><img src="https://avatars.githubusercontent.com/u/78930773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MOSESALEXCONTEH"><b>VESSEL</b></a><br><sub>&#64;MOSESALEXCONTEH</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone, Freetown</sub></td>
 </tr>
 <tr>
-<td align="right">549</td>
+<td align="right">591</td>
+<td><a href="https://github.com/MosesBK"><img src="https://avatars.githubusercontent.com/u/151388072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MosesBK"><b>Moses Bockarie Koroma</b></a><br><sub>&#64;MosesBK</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Makeni, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">592</td>
+<td><a href="https://github.com/nasirabdallah00-ctrl"><img src="https://avatars.githubusercontent.com/u/228452624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nasirabdallah00-ctrl"><b>abdallah icon</b></a><br><sub>&#64;nasirabdallah00-ctrl</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>sierra leone</sub></td>
+</tr>
+<tr>
+<td align="right">593</td>
+<td><a href="https://github.com/Odumz1"><img src="https://avatars.githubusercontent.com/u/196471836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Odumz1"><b>Emmanuel Dumbuya</b></a><br><sub>&#64;Odumz1</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">594</td>
 <td><a href="https://github.com/Sampha-cloud"><img src="https://avatars.githubusercontent.com/u/205957833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sampha-cloud"><b>Sampha-cloud</b></a><br><sub>&#64;Sampha-cloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Freetown sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">550</td>
+<td align="right">595</td>
+<td><a href="https://github.com/Sheku154"><img src="https://avatars.githubusercontent.com/u/192750140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sheku154"><b>Sheku Zainab Sesay</b></a><br><sub>&#64;Sheku154</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">596</td>
+<td><a href="https://github.com/shekumorovia325-code"><img src="https://avatars.githubusercontent.com/u/312547574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shekumorovia325-code"><b>Sheku M.Morovia</b></a><br><sub>&#64;shekumorovia325-code</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Sierra Leone/ Freetown</sub></td>
+</tr>
+<tr>
+<td align="right">597</td>
+<td><a href="https://github.com/sheriffdauda259-cloud"><img src="https://avatars.githubusercontent.com/u/281479678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheriffdauda259-cloud"><b>Dauda sheriff</b></a><br><sub>&#64;sheriffdauda259-cloud</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Sierra leone</sub></td>
+</tr>
+<tr>
+<td align="right">598</td>
+<td><a href="https://github.com/sierraflixx"><img src="https://avatars.githubusercontent.com/u/114034733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sierraflixx"><b>Idrissa Barry Jalloh</b></a><br><sub>&#64;sierraflixx</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">599</td>
+<td><a href="https://github.com/sulaimancarokabba-sketch"><img src="https://avatars.githubusercontent.com/u/282980049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sulaimancarokabba-sketch"><b>BIG&#95;CARO</b></a><br><sub>&#64;sulaimancarokabba-sketch</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">600</td>
+<td><a href="https://github.com/TechTJ"><img src="https://avatars.githubusercontent.com/u/175220013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechTJ"><b>Ishmael Ibrahim Tejan</b></a><br><sub>&#64;TechTJ</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">601</td>
 <td><a href="https://github.com/Timothy93MK"><img src="https://avatars.githubusercontent.com/u/87833962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timothy93MK"><b>MOHAMED TIMOTHY KABBA</b></a><br><sub>&#64;Timothy93MK</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">551</td>
+<td align="right">602</td>
 <td><a href="https://github.com/Vaama232"><img src="https://avatars.githubusercontent.com/u/128847002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaama232"><b>Mohamed Koroma V</b></a><br><sub>&#64;Vaama232</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>48 Main Motor Road Calaba, Freetown, Sierra Leo…</sub></td>
 </tr>
 <tr>
-<td align="right">552</td>
+<td align="right">603</td>
+<td><a href="https://github.com/Yondah232"><img src="https://avatars.githubusercontent.com/u/113600784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yondah232"><b>Joseph Fallah Yondah</b></a><br><sub>&#64;Yondah232</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">604</td>
 <td><a href="https://github.com/1122admin"><img src="https://avatars.githubusercontent.com/u/92357819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1122admin"><b>Mohamed Alie Koroma</b></a><br><sub>&#64;1122admin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone, Freetown, New England, Vile</sub></td>
 </tr>
 <tr>
-<td align="right">553</td>
+<td align="right">605</td>
 <td><a href="https://github.com/3333L"><img src="https://avatars.githubusercontent.com/u/105042614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3333L"><b>Ambrose Sesay</b></a><br><sub>&#64;3333L</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">554</td>
+<td align="right">606</td>
 <td><a href="https://github.com/abdulahibarry3"><img src="https://avatars.githubusercontent.com/u/252088682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulahibarry3"><b>Abdulahi Barry</b></a><br><sub>&#64;abdulahibarry3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">555</td>
+<td align="right">607</td>
 <td><a href="https://github.com/alhajilaminlamara-spec"><img src="https://avatars.githubusercontent.com/u/260589133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alhajilaminlamara-spec"><b>Alhaji lamin kamara</b></a><br><sub>&#64;alhajilaminlamara-spec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Free town, sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">556</td>
+<td align="right">608</td>
 <td><a href="https://github.com/alphagit1"><img src="https://avatars.githubusercontent.com/u/215719736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alphagit1"><b>Alpha Kamara</b></a><br><sub>&#64;alphagit1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">557</td>
+<td align="right">609</td>
 <td><a href="https://github.com/amadubangura163"><img src="https://avatars.githubusercontent.com/u/340373893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amadubangura163"><b>AmaduDev</b></a><br><sub>&#64;amadubangura163</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">558</td>
+<td align="right">610</td>
 <td><a href="https://github.com/amaduwuriejalloh"><img src="https://avatars.githubusercontent.com/u/223590962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amaduwuriejalloh"><b>Amadu Jalloh</b></a><br><sub>&#64;amaduwuriejalloh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">559</td>
+<td align="right">611</td>
 <td><a href="https://github.com/amiduobangura890-alt"><img src="https://avatars.githubusercontent.com/u/355029102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amiduobangura890-alt"><b>Amadu O Bangura</b></a><br><sub>&#64;amiduobangura890-alt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">560</td>
+<td align="right">612</td>
 <td><a href="https://github.com/Andrew-Ansu"><img src="https://avatars.githubusercontent.com/u/74679666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrew-Ansu"><b>Andrew Ansu Conteh</b></a><br><sub>&#64;Andrew-Ansu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">561</td>
+<td align="right">613</td>
 <td><a href="https://github.com/andrewjoe96"><img src="https://avatars.githubusercontent.com/u/98534902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewjoe96"><b>andrewjoe96</b></a><br><sub>&#64;andrewjoe96</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">562</td>
+<td align="right">614</td>
 <td><a href="https://github.com/Appleadstec"><img src="https://avatars.githubusercontent.com/u/108234502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Appleadstec"><b>Ibrahim A Jalloh</b></a><br><sub>&#64;Appleadstec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">563</td>
+<td align="right">615</td>
 <td><a href="https://github.com/Arunamark"><img src="https://avatars.githubusercontent.com/u/78624036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arunamark"><b>Aruna Mark Sesay</b></a><br><sub>&#64;Arunamark</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown,Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">564</td>
+<td align="right">616</td>
 <td><a href="https://github.com/augustinesesay"><img src="https://avatars.githubusercontent.com/u/50189937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/augustinesesay"><b>Augustine Sesay&#96;</b></a><br><sub>&#64;augustinesesay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">565</td>
+<td align="right">617</td>
 <td><a href="https://github.com/bakarrdansa-dotcom"><img src="https://avatars.githubusercontent.com/u/265171693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakarrdansa-dotcom"><b>Abu Bakarr Dansa Kamara</b></a><br><sub>&#64;bakarrdansa-dotcom</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">566</td>
+<td align="right">618</td>
 <td><a href="https://github.com/banfatormagithub"><img src="https://avatars.githubusercontent.com/u/150601654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banfatormagithub"><b>ABDUL BANNISTER FATORMA</b></a><br><sub>&#64;banfatormagithub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone, West Africa</sub></td>
 </tr>
 <tr>
-<td align="right">567</td>
+<td align="right">619</td>
 <td><a href="https://github.com/benzescapular414-source"><img src="https://avatars.githubusercontent.com/u/282242697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benzescapular414-source"><b>Benze</b></a><br><sub>&#64;benzescapular414-source</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">568</td>
+<td align="right">620</td>
 <td><a href="https://github.com/bigsahr"><img src="https://avatars.githubusercontent.com/u/270804420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bigsahr"><b>Kamara Mohamed Kiss</b></a><br><sub>&#64;bigsahr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">569</td>
+<td align="right">621</td>
 <td><a href="https://github.com/BOBSON225"><img src="https://avatars.githubusercontent.com/u/230906131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BOBSON225"><b>AUGUSTINE LAHAI</b></a><br><sub>&#64;BOBSON225</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">570</td>
+<td align="right">622</td>
 <td><a href="https://github.com/BobsonDTechSavvy"><img src="https://avatars.githubusercontent.com/u/329008517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BobsonDTechSavvy"><b>Bobson D Tech Savvy</b></a><br><sub>&#64;BobsonDTechSavvy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">571</td>
+<td align="right">623</td>
 <td><a href="https://github.com/briankarnue"><img src="https://avatars.githubusercontent.com/u/170085552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/briankarnue"><b>Brian Karnue</b></a><br><sub>&#64;briankarnue</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">572</td>
+<td align="right">624</td>
 <td><a href="https://github.com/brivint"><img src="https://avatars.githubusercontent.com/u/289857476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brivint"><b>BRIVINT LTD</b></a><br><sub>&#64;brivint</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">573</td>
+<td align="right">625</td>
 <td><a href="https://github.com/codyjazzy778-crypto"><img src="https://avatars.githubusercontent.com/u/251484674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codyjazzy778-crypto"><b>codyjazzy778-crypto</b></a><br><sub>&#64;codyjazzy778-crypto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">574</td>
+<td align="right">626</td>
 <td><a href="https://github.com/cutetom406-byte"><img src="https://avatars.githubusercontent.com/u/260159089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cutetom406-byte"><b>cutetom406-byte</b></a><br><sub>&#64;cutetom406-byte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown,Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">575</td>
+<td align="right">627</td>
 <td><a href="https://github.com/dawahamadub"><img src="https://avatars.githubusercontent.com/u/223370977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawahamadub"><b>Amadu Bockarie Dawah</b></a><br><sub>&#64;dawahamadub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kenema Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">576</td>
+<td align="right">628</td>
 <td><a href="https://github.com/dennis-issa"><img src="https://avatars.githubusercontent.com/u/313949933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennis-issa"><b>Dennis Issa Mansaray</b></a><br><sub>&#64;dennis-issa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown Western Area Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">577</td>
+<td align="right">629</td>
 <td><a href="https://github.com/Destiny-John-Foundation"><img src="https://avatars.githubusercontent.com/u/340911505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Destiny-John-Foundation"><b>Destiny-John-Foundation (Destiny-John-Foundation)</b></a><br><sub>&#64;Destiny-John-Foundation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone, Freetown</sub></td>
 </tr>
 <tr>
-<td align="right">578</td>
+<td align="right">630</td>
 <td><a href="https://github.com/Deszii"><img src="https://avatars.githubusercontent.com/u/117054702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deszii"><b>Desmond D.F Cole</b></a><br><sub>&#64;Deszii</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">579</td>
+<td align="right">631</td>
 <td><a href="https://github.com/dmkanu19"><img src="https://avatars.githubusercontent.com/u/238524444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmkanu19"><b>David Massa Kanu</b></a><br><sub>&#64;dmkanu19</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">580</td>
+<td align="right">632</td>
+<td><a href="https://github.com/Emmanuelvenn"><img src="https://avatars.githubusercontent.com/u/207854925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuelvenn"><b>Power Emmanuel</b></a><br><sub>&#64;Emmanuelvenn</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">633</td>
 <td><a href="https://github.com/ernestkumuyi"><img src="https://avatars.githubusercontent.com/u/214417283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestkumuyi"><b>Ernest Brima Kamara</b></a><br><sub>&#64;ernestkumuyi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone, Northwest Region, Kambia District</sub></td>
 </tr>
 <tr>
-<td align="right">581</td>
+<td align="right">634</td>
 <td><a href="https://github.com/fenwoke"><img src="https://avatars.githubusercontent.com/u/308846065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fenwoke"><b>fenwoke</b></a><br><sub>&#64;fenwoke</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">582</td>
+<td align="right">635</td>
 <td><a href="https://github.com/fineboynomoney12"><img src="https://avatars.githubusercontent.com/u/218695434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fineboynomoney12"><b>fineboynomoney12</b></a><br><sub>&#64;fineboynomoney12</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">583</td>
+<td align="right">636</td>
 <td><a href="https://github.com/Fof-djali34"><img src="https://avatars.githubusercontent.com/u/198758298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fof-djali34"><b>FOFANAH UMARU</b></a><br><sub>&#64;Fof-djali34</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown Sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">584</td>
+<td align="right">637</td>
 <td><a href="https://github.com/gassim666"><img src="https://avatars.githubusercontent.com/u/127963084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gassim666"><b>ALGACIMU JALLOH</b></a><br><sub>&#64;gassim666</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>22 Main Freetown Rd Grass Field Lumley Freetown…</sub></td>
 </tr>
 <tr>
-<td align="right">585</td>
+<td align="right">638</td>
 <td><a href="https://github.com/Harding1"><img src="https://avatars.githubusercontent.com/u/118202540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Harding1"><b>James Harding</b></a><br><sub>&#64;Harding1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>6 Kogbo Road Ogoo Farm Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">586</td>
+<td align="right">639</td>
 <td><a href="https://github.com/Hotagua"><img src="https://avatars.githubusercontent.com/u/142630995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hotagua"><b>Yusf Hotagua</b></a><br><sub>&#64;Hotagua</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">587</td>
+<td align="right">640</td>
 <td><a href="https://github.com/ibrahimbee"><img src="https://avatars.githubusercontent.com/u/219785782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimbee"><b>KiB Research &amp; Innovation Services</b></a><br><sub>&#64;ibrahimbee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">588</td>
+<td align="right">641</td>
 <td><a href="https://github.com/ibrahimccr154"><img src="https://avatars.githubusercontent.com/u/264308165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimccr154"><b>Ree100</b></a><br><sub>&#64;ibrahimccr154</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">589</td>
+<td align="right">642</td>
 <td><a href="https://github.com/IngAhmad"><img src="https://avatars.githubusercontent.com/u/123421078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IngAhmad"><b>Mohamed Ahmad Conteh</b></a><br><sub>&#64;IngAhmad</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">590</td>
+<td align="right">643</td>
 <td><a href="https://github.com/internationalconsortiumofempir"><img src="https://avatars.githubusercontent.com/u/319763043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/internationalconsortiumofempir"><b>International consortium of empirical analysis</b></a><br><sub>&#64;internationalconsortiumofempir</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">591</td>
+<td align="right">644</td>
 <td><a href="https://github.com/Jagitay"><img src="https://avatars.githubusercontent.com/u/98949011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jagitay"><b>Jagitay</b></a><br><sub>&#64;Jagitay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">592</td>
+<td align="right">645</td>
 <td><a href="https://github.com/JannehA1"><img src="https://avatars.githubusercontent.com/u/197233010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JannehA1"><b>ISHMEAL M JANNEH</b></a><br><sub>&#64;JannehA1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">593</td>
+<td align="right">646</td>
 <td><a href="https://github.com/jjhardingnjalaedusl"><img src="https://avatars.githubusercontent.com/u/177427877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjhardingnjalaedusl"><b>JJHARDING</b></a><br><sub>&#64;jjhardingnjalaedusl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Njala Campus, &#124;Kori Chiefdom Moyamba District &#124;…</sub></td>
 </tr>
 <tr>
-<td align="right">594</td>
+<td align="right">647</td>
+<td><a href="https://github.com/Jkingsleyvandi"><img src="https://avatars.githubusercontent.com/u/222958620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jkingsleyvandi"><b>Jkingsleyvandi</b></a><br><sub>&#64;Jkingsleyvandi</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">648</td>
 <td><a href="https://github.com/Joe192011"><img src="https://avatars.githubusercontent.com/u/94044616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joe192011"><b>Joseph Yusifu Conteh</b></a><br><sub>&#64;Joe192011</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">595</td>
+<td align="right">649</td>
 <td><a href="https://github.com/JonahTambaYarjah1"><img src="https://avatars.githubusercontent.com/u/212038382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonahTambaYarjah1"><b>Jonah Tamba Yarjah</b></a><br><sub>&#64;JonahTambaYarjah1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kailahun Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">596</td>
+<td align="right">650</td>
 <td><a href="https://github.com/Joshp7"><img src="https://avatars.githubusercontent.com/u/102690445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshp7"><b>Joshua Peters</b></a><br><sub>&#64;Joshp7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">597</td>
+<td align="right">651</td>
+<td><a href="https://github.com/Kamara1986-keh"><img src="https://avatars.githubusercontent.com/u/195259376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kamara1986-keh"><b>ALHAJI MUSTAPHA KAMARA</b></a><br><sub>&#64;Kamara1986-keh</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">652</td>
+<td><a href="https://github.com/kbediri77"><img src="https://avatars.githubusercontent.com/u/60967882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbediri77"><b>Khaled Bediri</b></a><br><sub>&#64;kbediri77</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">653</td>
 <td><a href="https://github.com/kelfala2021"><img src="https://avatars.githubusercontent.com/u/96782990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelfala2021"><b>Kelfala Mansaray</b></a><br><sub>&#64;kelfala2021</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">598</td>
+<td align="right">654</td>
+<td><a href="https://github.com/kizzb77-eng"><img src="https://avatars.githubusercontent.com/u/252248897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kizzb77-eng"><b>Idrissa</b></a><br><sub>&#64;kizzb77-eng</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Freetown, Sierra Leone 🇸🇱</sub></td>
+</tr>
+<tr>
+<td align="right">655</td>
 <td><a href="https://github.com/kpukumudavid-source"><img src="https://avatars.githubusercontent.com/u/357405261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpukumudavid-source"><b>David Kpukumu</b></a><br><sub>&#64;kpukumudavid-source</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown,Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">599</td>
+<td align="right">656</td>
+<td><a href="https://github.com/kurwa-1984217"><img src="https://avatars.githubusercontent.com/u/208514932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurwa-1984217"><b>kurwa-1984217</b></a><br><sub>&#64;kurwa-1984217</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">657</td>
+<td><a href="https://github.com/laplorna"><img src="https://avatars.githubusercontent.com/u/200209008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laplorna"><b>Lahai Papah Fornah</b></a><br><sub>&#64;laplorna</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">658</td>
+<td><a href="https://github.com/luffiratian"><img src="https://avatars.githubusercontent.com/u/126274014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luffiratian"><b>Mohamed&#95;Wurrie&#95;Bah</b></a><br><sub>&#64;luffiratian</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">659</td>
+<td><a href="https://github.com/m-kanu"><img src="https://avatars.githubusercontent.com/u/218882138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-kanu"><b>Max kanu</b></a><br><sub>&#64;m-kanu</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra leone</sub></td>
+</tr>
+<tr>
+<td align="right">660</td>
+<td><a href="https://github.com/Mamadu-bah"><img src="https://avatars.githubusercontent.com/u/183952882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamadu-bah"><b>Mamadu Bah</b></a><br><sub>&#64;Mamadu-bah</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">661</td>
+<td><a href="https://github.com/MB1960"><img src="https://avatars.githubusercontent.com/u/359261974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MB1960"><b>Mahmoud Barrie</b></a><br><sub>&#64;MB1960</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">662</td>
+<td><a href="https://github.com/mdyphan"><img src="https://avatars.githubusercontent.com/u/225068985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdyphan"><b>Mohamed Dyphan Massaquoi</b></a><br><sub>&#64;mdyphan</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">663</td>
+<td><a href="https://github.com/mohameddkconteh3-lab"><img src="https://avatars.githubusercontent.com/u/235408948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohameddkconteh3-lab"><b>Mohamed Conteh</b></a><br><sub>&#64;mohameddkconteh3-lab</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone, Freetown, IMATT</sub></td>
+</tr>
+<tr>
+<td align="right">664</td>
 <td><a href="https://github.com/mohamedjuniormoray-netizen"><img src="https://avatars.githubusercontent.com/u/309788397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedjuniormoray-netizen"><b>Exclusive-Prescilla</b></a><br><sub>&#64;mohamedjuniormoray-netizen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">600</td>
+<td align="right">665</td>
 <td><a href="https://github.com/MrCee-website"><img src="https://avatars.githubusercontent.com/u/275507882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrCee-website"><b>Mr.Cee</b></a><br><sub>&#64;MrCee-website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">601</td>
+<td align="right">666</td>
 <td><a href="https://github.com/Mufasa2002"><img src="https://avatars.githubusercontent.com/u/282322555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mufasa2002"><b>Joseph Amara Gbondo</b></a><br><sub>&#64;Mufasa2002</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">602</td>
+<td align="right">667</td>
 <td><a href="https://github.com/mysteryengineer7"><img src="https://avatars.githubusercontent.com/u/174313779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mysteryengineer7"><b>Taisia Hathaway</b></a><br><sub>&#64;mysteryengineer7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">603</td>
+<td align="right">668</td>
 <td><a href="https://github.com/naiahcom-regent-news-team"><img src="https://avatars.githubusercontent.com/u/242807324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naiahcom-regent-news-team"><b>Dazai</b></a><br><sub>&#64;naiahcom-regent-news-team</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">604</td>
+<td align="right">669</td>
+<td><a href="https://github.com/osmantarawally19-glitch"><img src="https://avatars.githubusercontent.com/u/248697777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osmantarawally19-glitch"><b>Osman Tarawally</b></a><br><sub>&#64;osmantarawally19-glitch</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">670</td>
 <td><a href="https://github.com/pakerrah-2026fk"><img src="https://avatars.githubusercontent.com/u/319627870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pakerrah-2026fk"><b>FODAY KERRAH</b></a><br><sub>&#64;pakerrah-2026fk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">605</td>
+<td align="right">671</td>
+<td><a href="https://github.com/patiko4bayern"><img src="https://avatars.githubusercontent.com/u/105367097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patiko4bayern"><b>Patrick Balboa</b></a><br><sub>&#64;patiko4bayern</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">672</td>
 <td><a href="https://github.com/prozeegroup"><img src="https://avatars.githubusercontent.com/u/266183280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prozeegroup"><b>ProZee Multimedia House (SL) Ltd</b></a><br><sub>&#64;prozeegroup</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Bo, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">606</td>
+<td align="right">673</td>
 <td><a href="https://github.com/reachmejulio-JC"><img src="https://avatars.githubusercontent.com/u/263786321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reachmejulio-JC"><b>Julio John Cole</b></a><br><sub>&#64;reachmejulio-JC</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">607</td>
+<td align="right">674</td>
+<td><a href="https://github.com/robbykam"><img src="https://avatars.githubusercontent.com/u/84521576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robbykam"><b>Roberta Fofanah</b></a><br><sub>&#64;robbykam</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">675</td>
+<td><a href="https://github.com/rootandbrush"><img src="https://avatars.githubusercontent.com/u/190497581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rootandbrush"><b>ROOTNBRUSH</b></a><br><sub>&#64;rootandbrush</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">676</td>
+<td><a href="https://github.com/Samuellamei-cmd"><img src="https://avatars.githubusercontent.com/u/230142716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samuellamei-cmd"><b>Samuella</b></a><br><sub>&#64;Samuellamei-cmd</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">677</td>
+<td><a href="https://github.com/samuellavalie0"><img src="https://avatars.githubusercontent.com/u/111980964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuellavalie0"><b>Samuel S N Lavalie</b></a><br><sub>&#64;samuellavalie0</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">678</td>
+<td><a href="https://github.com/samurameshella38956-spec"><img src="https://avatars.githubusercontent.com/u/279318411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samurameshella38956-spec"><b>Meshella Samura</b></a><br><sub>&#64;samurameshella38956-spec</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">679</td>
+<td><a href="https://github.com/Sidiqueo"><img src="https://avatars.githubusercontent.com/u/114843028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sidiqueo"><b>sidique</b></a><br><sub>&#64;Sidiqueo</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>sierra leone</sub></td>
+</tr>
+<tr>
+<td align="right">680</td>
+<td><a href="https://github.com/Sieh-Mans"><img src="https://avatars.githubusercontent.com/u/194396305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sieh-Mans"><b>Darklight</b></a><br><sub>&#64;Sieh-Mans</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">681</td>
+<td><a href="https://github.com/smart-H2O"><img src="https://avatars.githubusercontent.com/u/115885232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smart-H2O"><b>Smart H20</b></a><br><sub>&#64;smart-H2O</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>sierra leone</sub></td>
+</tr>
+<tr>
+<td align="right">682</td>
 <td><a href="https://github.com/smithalmond96-cyber"><img src="https://avatars.githubusercontent.com/u/227496635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smithalmond96-cyber"><b>Almond Smith</b></a><br><sub>&#64;smithalmond96-cyber</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">608</td>
+<td align="right">683</td>
+<td><a href="https://github.com/staugustinemethodistchurch-coder"><img src="https://avatars.githubusercontent.com/u/238606926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/staugustinemethodistchurch-coder"><b>St. Augustine Methodist church</b></a><br><sub>&#64;staugustinemethodistchurch-coder</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">684</td>
+<td><a href="https://github.com/swedishdanielj-sys"><img src="https://avatars.githubusercontent.com/u/348281274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swedishdanielj-sys"><b>Jack.swedish</b></a><br><sub>&#64;swedishdanielj-sys</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">685</td>
 <td><a href="https://github.com/syedbashirahmmed"><img src="https://avatars.githubusercontent.com/u/359821833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syedbashirahmmed"><b>Syed Bashir Ahmmed</b></a><br><sub>&#64;syedbashirahmmed</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">609</td>
+<td align="right">686</td>
+<td><a href="https://github.com/Tech-kairo"><img src="https://avatars.githubusercontent.com/u/223119295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tech-kairo"><b>Mohamed Kabia</b></a><br><sub>&#64;Tech-kairo</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">687</td>
 <td><a href="https://github.com/teekay1996"><img src="https://avatars.githubusercontent.com/u/216173149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teekay1996"><b>Thaimu Kamara</b></a><br><sub>&#64;teekay1996</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">610</td>
+<td align="right">688</td>
+<td><a href="https://github.com/temple1"><img src="https://avatars.githubusercontent.com/u/13544885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temple1"><b>Peter Temple</b></a><br><sub>&#64;temple1</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Freetown - Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">689</td>
 <td><a href="https://github.com/tomayoringa"><img src="https://avatars.githubusercontent.com/u/234568082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomayoringa"><b>Inga5150-limkok</b></a><br><sub>&#64;tomayoringa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">611</td>
+<td align="right">690</td>
 <td><a href="https://github.com/vbmo"><img src="https://avatars.githubusercontent.com/u/14352247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vbmo"><b>Moses VB</b></a><br><sub>&#64;vbmo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Freetown, Sierra Leone.</sub></td>
 </tr>
 <tr>
-<td align="right">612</td>
+<td align="right">691</td>
+<td><a href="https://github.com/victor5672866"><img src="https://avatars.githubusercontent.com/u/223699158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victor5672866"><b>Samuel Bangura</b></a><br><sub>&#64;victor5672866</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">692</td>
 <td><a href="https://github.com/victorkamara992-commits"><img src="https://avatars.githubusercontent.com/u/309865499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorkamara992-commits"><b>Victor kamara</b></a><br><sub>&#64;victorkamara992-commits</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">613</td>
+<td align="right">693</td>
+<td><a href="https://github.com/ZanoTechEmpire"><img src="https://avatars.githubusercontent.com/u/335534146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZanoTechEmpire"><b>Zano-Tech Empire</b></a><br><sub>&#64;ZanoTechEmpire</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Makeni, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">694</td>
+<td><a href="https://github.com/abassjohnsonk"><img src="https://avatars.githubusercontent.com/u/203481463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abassjohnsonk"><b>Abass Johnson Koroma</b></a><br><sub>&#64;abassjohnsonk</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Makeni Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">695</td>
 <td><a href="https://github.com/Aberham-Codex"><img src="https://avatars.githubusercontent.com/u/218959193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aberham-Codex"><b>Aberham</b></a><br><sub>&#64;Aberham-Codex</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">614</td>
+<td align="right">696</td>
+<td><a href="https://github.com/abuawwazbah232"><img src="https://avatars.githubusercontent.com/u/112315052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuawwazbah232"><b>Abu Bakarr Awwaz Bah</b></a><br><sub>&#64;abuawwazbah232</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">697</td>
+<td><a href="https://github.com/Abubakarr05"><img src="https://avatars.githubusercontent.com/u/222862203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abubakarr05"><b>Abubakarr Bangura</b></a><br><sub>&#64;Abubakarr05</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone Freetown</sub></td>
+</tr>
+<tr>
+<td align="right">698</td>
+<td><a href="https://github.com/adebayosmdaviesso6081"><img src="https://avatars.githubusercontent.com/u/39958191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adebayosmdaviesso6081"><b>Samuel</b></a><br><sub>&#64;adebayosmdaviesso6081</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">699</td>
+<td><a href="https://github.com/Adikalie092003352"><img src="https://avatars.githubusercontent.com/u/96649877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adikalie092003352"><b>Adikalie kholifa Kamara</b></a><br><sub>&#64;Adikalie092003352</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">700</td>
+<td><a href="https://github.com/ADIXON565"><img src="https://avatars.githubusercontent.com/u/182135485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ADIXON565"><b>ADIXON565</b></a><br><sub>&#64;ADIXON565</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">701</td>
 <td><a href="https://github.com/Afiepat"><img src="https://avatars.githubusercontent.com/u/213709289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Afiepat"><b>Patrick Freeman</b></a><br><sub>&#64;Afiepat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown,Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">615</td>
+<td align="right">702</td>
+<td><a href="https://github.com/Alexsewa"><img src="https://avatars.githubusercontent.com/u/232811165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexsewa"><b>Sewa marrah</b></a><br><sub>&#64;Alexsewa</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">703</td>
 <td><a href="https://github.com/amarabockariejr-ab"><img src="https://avatars.githubusercontent.com/u/329943915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarabockariejr-ab"><b>Amara Bockarie</b></a><br><sub>&#64;amarabockariejr-ab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">616</td>
+<td align="right">704</td>
 <td><a href="https://github.com/Anlisa-crypto287"><img src="https://avatars.githubusercontent.com/u/317168892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anlisa-crypto287"><b>Anisatu Rashid</b></a><br><sub>&#64;Anlisa-crypto287</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">617</td>
+<td align="right">705</td>
 <td><a href="https://github.com/Augustine381"><img src="https://avatars.githubusercontent.com/u/90809282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Augustine381"><b>Augustine Jusu Monzon</b></a><br><sub>&#64;Augustine381</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">618</td>
+<td align="right">706</td>
+<td><a href="https://github.com/Augustus-Osborne"><img src="https://avatars.githubusercontent.com/u/174146806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Augustus-Osborne"><b>Augustus Osborne</b></a><br><sub>&#64;Augustus-Osborne</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">707</td>
 <td><a href="https://github.com/Bayoh-nikz"><img src="https://avatars.githubusercontent.com/u/217454150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bayoh-nikz"><b>Bayoh-nikz</b></a><br><sub>&#64;Bayoh-nikz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone, Freetown, Goodrich.</sub></td>
 </tr>
 <tr>
-<td align="right">619</td>
+<td align="right">708</td>
+<td><a href="https://github.com/bitflowx"><img src="https://avatars.githubusercontent.com/u/134709104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bitflowx"><b>bitflowx</b></a><br><sub>&#64;bitflowx</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra leone</sub></td>
+</tr>
+<tr>
+<td align="right">709</td>
+<td><a href="https://github.com/blackbirdincsl"><img src="https://avatars.githubusercontent.com/u/203056845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackbirdincsl"><b>BLACKBIRD INC</b></a><br><sub>&#64;blackbirdincsl</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">710</td>
+<td><a href="https://github.com/Boing2"><img src="https://avatars.githubusercontent.com/u/83175430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boing2"><b>Sheku Tarawally</b></a><br><sub>&#64;Boing2</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">711</td>
 <td><a href="https://github.com/bubakarr"><img src="https://avatars.githubusercontent.com/u/26389198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bubakarr"><b>Abu Bakarr Sillah</b></a><br><sub>&#64;bubakarr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">620</td>
+<td align="right">712</td>
 <td><a href="https://github.com/d-only-shaun"><img src="https://avatars.githubusercontent.com/u/349555191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d-only-shaun"><b>Shaun</b></a><br><sub>&#64;d-only-shaun</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Koidu City, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">621</td>
+<td align="right">713</td>
 <td><a href="https://github.com/dalphacompanysl"><img src="https://avatars.githubusercontent.com/u/284092442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalphacompanysl"><b>dalphacompanysl</b></a><br><sub>&#64;dalphacompanysl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">622</td>
+<td align="right">714</td>
 <td><a href="https://github.com/danielbiadiek"><img src="https://avatars.githubusercontent.com/u/352235563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielbiadiek"><b>Daniel Komba Biadie</b></a><br><sub>&#64;danielbiadiek</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">623</td>
+<td align="right">715</td>
+<td><a href="https://github.com/deekaymi"><img src="https://avatars.githubusercontent.com/u/37493623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deekaymi"><b>Deekay</b></a><br><sub>&#64;deekaymi</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">716</td>
+<td><a href="https://github.com/deepakvarwani786-art"><img src="https://avatars.githubusercontent.com/u/266982640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deepakvarwani786-art"><b>Deepak Varwani</b></a><br><sub>&#64;deepakvarwani786-art</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">717</td>
+<td><a href="https://github.com/ebkustDev"><img src="https://avatars.githubusercontent.com/u/129198619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebkustDev"><b>EBKUST DEV</b></a><br><sub>&#64;ebkustDev</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">718</td>
+<td><a href="https://github.com/edwardmomoh"><img src="https://avatars.githubusercontent.com/u/91305175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwardmomoh"><b>Edward Momoh Turay</b></a><br><sub>&#64;edwardmomoh</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">719</td>
 <td><a href="https://github.com/Em3on"><img src="https://avatars.githubusercontent.com/u/295278318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Em3on"><b>EMERSON GBLA</b></a><br><sub>&#64;Em3on</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">624</td>
+<td align="right">720</td>
+<td><a href="https://github.com/eminemakc"><img src="https://avatars.githubusercontent.com/u/100465730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eminemakc"><b>Eminem AKC Bockarie</b></a><br><sub>&#64;eminemakc</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">721</td>
+<td><a href="https://github.com/encbityeartwo-create"><img src="https://avatars.githubusercontent.com/u/246579751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encbityeartwo-create"><b>ENC BIT YEAR TWO</b></a><br><sub>&#64;encbityeartwo-create</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">722</td>
+<td><a href="https://github.com/ensman"><img src="https://avatars.githubusercontent.com/u/72210890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ensman"><b>Abu Ensah</b></a><br><sub>&#64;ensman</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">723</td>
+<td><a href="https://github.com/ernestmsdumbuya-prog"><img src="https://avatars.githubusercontent.com/u/227343307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestmsdumbuya-prog"><b>Ernest Dumbuya</b></a><br><sub>&#64;ernestmsdumbuya-prog</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone.</sub></td>
+</tr>
+<tr>
+<td align="right">724</td>
 <td><a href="https://github.com/FBLIMPRESSIVE"><img src="https://avatars.githubusercontent.com/u/309090339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FBLIMPRESSIVE"><b>FBL&#95;IMPRESSIVE</b></a><br><sub>&#64;FBLIMPRESSIVE</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">625</td>
+<td align="right">725</td>
 <td><a href="https://github.com/Freetonics232"><img src="https://avatars.githubusercontent.com/u/333566364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freetonics232"><b>Freetonics</b></a><br><sub>&#64;Freetonics232</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">626</td>
+<td align="right">726</td>
+<td><a href="https://github.com/futureleadersinitiative6-rgb"><img src="https://avatars.githubusercontent.com/u/350372108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/futureleadersinitiative6-rgb"><b>futureleadersinitiative6-rgb</b></a><br><sub>&#64;futureleadersinitiative6-rgb</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Lungi, Port Loko District, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">727</td>
+<td><a href="https://github.com/ghulver18-rgb"><img src="https://avatars.githubusercontent.com/u/234034927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghulver18-rgb"><b>GHULAM FEIKA</b></a><br><sub>&#64;ghulver18-rgb</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>SIERRA LEONE</sub></td>
+</tr>
+<tr>
+<td align="right">728</td>
 <td><a href="https://github.com/gibrieljalloh106-sys"><img src="https://avatars.githubusercontent.com/u/288030138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gibrieljalloh106-sys"><b>Gibriel Jalloh</b></a><br><sub>&#64;gibrieljalloh106-sys</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">627</td>
+<td align="right">729</td>
 <td><a href="https://github.com/gls-space"><img src="https://avatars.githubusercontent.com/u/336169257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gls-space"><b>Andrew Brima</b></a><br><sub>&#64;gls-space</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">628</td>
+<td align="right">730</td>
 <td><a href="https://github.com/gulama01"><img src="https://avatars.githubusercontent.com/u/65563841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gulama01"><b>Francis Juma Gulama</b></a><br><sub>&#64;gulama01</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">629</td>
+<td align="right">731</td>
 <td><a href="https://github.com/GV-tech01"><img src="https://avatars.githubusercontent.com/u/221827664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GV-tech01"><b>Groove Tech</b></a><br><sub>&#64;GV-tech01</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">630</td>
+<td align="right">732</td>
 <td><a href="https://github.com/hamza23665"><img src="https://avatars.githubusercontent.com/u/222699940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamza23665"><b>Hamza Alusine Bundaud Sesay</b></a><br><sub>&#64;hamza23665</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">631</td>
+<td align="right">733</td>
+<td><a href="https://github.com/himkam"><img src="https://avatars.githubusercontent.com/u/199387962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/himkam"><b>Ibrahim Kamara</b></a><br><sub>&#64;himkam</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">734</td>
 <td><a href="https://github.com/iamlordperry"><img src="https://avatars.githubusercontent.com/u/220686793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamlordperry"><b>Abdul Kassim Bangura</b></a><br><sub>&#64;iamlordperry</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, Sierra Leone.</sub></td>
 </tr>
 <tr>
-<td align="right">632</td>
+<td align="right">735</td>
 <td><a href="https://github.com/IbrahimAbdulaiKargbo"><img src="https://avatars.githubusercontent.com/u/112476605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbrahimAbdulaiKargbo"><b>Ibrahim Abdulai Kargbo</b></a><br><sub>&#64;IbrahimAbdulaiKargbo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">633</td>
+<td align="right">736</td>
 <td><a href="https://github.com/Ing-Rica"><img src="https://avatars.githubusercontent.com/u/171677293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ing-Rica"><b>Paul Rica</b></a><br><sub>&#64;Ing-Rica</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">634</td>
+<td align="right">737</td>
 <td><a href="https://github.com/isaacabulawson4-pixel"><img src="https://avatars.githubusercontent.com/u/317030989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaacabulawson4-pixel"><b>Isaac Abu Lawson</b></a><br><sub>&#64;isaacabulawson4-pixel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone 🇸🇱</sub></td>
 </tr>
 <tr>
-<td align="right">635</td>
+<td align="right">738</td>
 <td><a href="https://github.com/Isaacfoday1995"><img src="https://avatars.githubusercontent.com/u/83794307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Isaacfoday1995"><b>Isaac Foday</b></a><br><sub>&#64;Isaacfoday1995</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">636</td>
+<td align="right">739</td>
+<td><a href="https://github.com/Jabbie982"><img src="https://avatars.githubusercontent.com/u/66743970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jabbie982"><b>Ibrahim Jabbie</b></a><br><sub>&#64;Jabbie982</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">740</td>
+<td><a href="https://github.com/Jacobtritech"><img src="https://avatars.githubusercontent.com/u/352404832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jacobtritech"><b>Jacob John</b></a><br><sub>&#64;Jacobtritech</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>F26 Bayconfields Complex, Freetown- Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">741</td>
 <td><a href="https://github.com/JCHTECHHUB"><img src="https://avatars.githubusercontent.com/u/357818851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JCHTECHHUB"><b>James C. Harding Tech Hub</b></a><br><sub>&#64;JCHTECHHUB</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">637</td>
+<td align="right">742</td>
+<td><a href="https://github.com/Jerrysuccess"><img src="https://avatars.githubusercontent.com/u/216531671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerrysuccess"><b>Jeremiah Brewah</b></a><br><sub>&#64;Jerrysuccess</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone, Freetown</sub></td>
+</tr>
+<tr>
+<td align="right">743</td>
 <td><a href="https://github.com/JesseNicky232SL"><img src="https://avatars.githubusercontent.com/u/196723713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JesseNicky232SL"><b>Jesse Nicky Kamara</b></a><br><sub>&#64;JesseNicky232SL</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">638</td>
+<td align="right">744</td>
+<td><a href="https://github.com/jibao278"><img src="https://avatars.githubusercontent.com/u/179396435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jibao278"><b>Jibao Hassan Quee</b></a><br><sub>&#64;jibao278</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">745</td>
+<td><a href="https://github.com/jig20117"><img src="https://avatars.githubusercontent.com/u/75029375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jig20117"><b>Jeremiah Ibrahim Gbenga</b></a><br><sub>&#64;jig20117</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">746</td>
 <td><a href="https://github.com/kabiaalhajibai-stack"><img src="https://avatars.githubusercontent.com/u/357770091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kabiaalhajibai-stack"><b>e: Kabia Gift Card</b></a><br><sub>&#64;kabiaalhajibai-stack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">639</td>
+<td align="right">747</td>
+<td><a href="https://github.com/kaimbay1985-debug"><img src="https://avatars.githubusercontent.com/u/258215042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaimbay1985-debug"><b>Sahr Mulmin Kaimbay</b></a><br><sub>&#64;kaimbay1985-debug</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">748</td>
 <td><a href="https://github.com/Kaitheo"><img src="https://avatars.githubusercontent.com/u/92542842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaitheo"><b>Isaiah Pessima</b></a><br><sub>&#64;Kaitheo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">640</td>
+<td align="right">749</td>
 <td><a href="https://github.com/KamaraAbdulaiAruna"><img src="https://avatars.githubusercontent.com/u/124463017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamaraAbdulaiAruna"><b>Abdulai Aruna Kamara</b></a><br><sub>&#64;KamaraAbdulaiAruna</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">641</td>
+<td align="right">750</td>
+<td><a href="https://github.com/kamaraabdulaiosman0-dot"><img src="https://avatars.githubusercontent.com/u/304895651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamaraabdulaiosman0-dot"><b>abdulai Osman Kamara</b></a><br><sub>&#64;kamaraabdulaiosman0-dot</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">751</td>
 <td><a href="https://github.com/kamaraemmanuelf"><img src="https://avatars.githubusercontent.com/u/358436044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamaraemmanuelf"><b>Emmanuel Foday Kamara</b></a><br><sub>&#64;kamaraemmanuelf</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">642</td>
+<td align="right">752</td>
+<td><a href="https://github.com/kamaraishaabie-hue"><img src="https://avatars.githubusercontent.com/u/284652012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamaraishaabie-hue"><b>Fatima A.I Kamara</b></a><br><sub>&#64;kamaraishaabie-hue</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>FreeTown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">753</td>
 <td><a href="https://github.com/kamarasambasorie8990-lgtm"><img src="https://avatars.githubusercontent.com/u/228629908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamarasambasorie8990-lgtm"><b>Samba Sorie Kamara</b></a><br><sub>&#64;kamarasambasorie8990-lgtm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone, West Africa</sub></td>
 </tr>
 <tr>
-<td align="right">643</td>
+<td align="right">754</td>
 <td><a href="https://github.com/kargboa"><img src="https://avatars.githubusercontent.com/u/215694431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kargboa"><b>Alpha Sorie Kargbo</b></a><br><sub>&#64;kargboa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">644</td>
+<td align="right">755</td>
 <td><a href="https://github.com/KemTech5510"><img src="https://avatars.githubusercontent.com/u/160151370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KemTech5510"><b>Kemoh Koroma</b></a><br><sub>&#64;KemTech5510</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>West Africa-Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">645</td>
+<td align="right">756</td>
 <td><a href="https://github.com/kenfred258-code"><img src="https://avatars.githubusercontent.com/u/265050654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenfred258-code"><b>Agnes Monica Conteh</b></a><br><sub>&#64;kenfred258-code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">646</td>
+<td align="right">757</td>
 <td><a href="https://github.com/Killmonger-Fadika"><img src="https://avatars.githubusercontent.com/u/116269466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Killmonger-Fadika"><b>Anonymous</b></a><br><sub>&#64;Killmonger-Fadika</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, Sierra Leone.</sub></td>
 </tr>
 <tr>
-<td align="right">647</td>
+<td align="right">758</td>
 <td><a href="https://github.com/kinnimomoh"><img src="https://avatars.githubusercontent.com/u/291186956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinnimomoh"><b>Abdul Micheal Kamara</b></a><br><sub>&#64;kinnimomoh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">648</td>
+<td align="right">759</td>
+<td><a href="https://github.com/KSLP"><img src="https://avatars.githubusercontent.com/u/20559954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KSLP"><b>Sorie Ironn-Sky Turay</b></a><br><sub>&#64;KSLP</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">760</td>
+<td><a href="https://github.com/KUBMASS"><img src="https://avatars.githubusercontent.com/u/107405525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KUBMASS"><b>Mohamed K. Massaquoi</b></a><br><sub>&#64;KUBMASS</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">761</td>
+<td><a href="https://github.com/lemueljamesfofanah"><img src="https://avatars.githubusercontent.com/u/94551908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemueljamesfofanah"><b>Lemuel james fofanah</b></a><br><sub>&#64;lemueljamesfofanah</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">762</td>
+<td><a href="https://github.com/LionCode123"><img src="https://avatars.githubusercontent.com/u/240289367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LionCode123"><b>Lion Code Innovation</b></a><br><sub>&#64;LionCode123</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">763</td>
 <td><a href="https://github.com/LolaAforo"><img src="https://avatars.githubusercontent.com/u/77402876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LolaAforo"><b>Lola Aforo</b></a><br><sub>&#64;LolaAforo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>SIERRA LEONE</sub></td>
 </tr>
 <tr>
-<td align="right">649</td>
+<td align="right">764</td>
 <td><a href="https://github.com/Maadalumeh"><img src="https://avatars.githubusercontent.com/u/210596525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maadalumeh"><b>Maada Baimba Adam Lumeh</b></a><br><sub>&#64;Maadalumeh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">650</td>
+<td align="right">765</td>
 <td><a href="https://github.com/mandebvub"><img src="https://avatars.githubusercontent.com/u/79581985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandebvub"><b>Brian Mandebvu</b></a><br><sub>&#64;mandebvub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">651</td>
+<td align="right">766</td>
 <td><a href="https://github.com/Markellie01"><img src="https://avatars.githubusercontent.com/u/167811327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Markellie01"><b>Mark Ellie</b></a><br><sub>&#64;Markellie01</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>15 Baila Leigh Drive hill station freetown sier…</sub></td>
 </tr>
 <tr>
-<td align="right">652</td>
+<td align="right">767</td>
 <td><a href="https://github.com/Mart1961"><img src="https://avatars.githubusercontent.com/u/79550245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mart1961"><b>Mart1961</b></a><br><sub>&#64;Mart1961</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Makeni,sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">653</td>
+<td align="right">768</td>
 <td><a href="https://github.com/masvizier-hue"><img src="https://avatars.githubusercontent.com/u/246736658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masvizier-hue"><b>Mohamed Adams Sesay</b></a><br><sub>&#64;masvizier-hue</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">654</td>
+<td align="right">769</td>
+<td><a href="https://github.com/mazatrading7-bit"><img src="https://avatars.githubusercontent.com/u/262122899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mazatrading7-bit"><b>Awet Gerrard</b></a><br><sub>&#64;mazatrading7-bit</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">770</td>
+<td><a href="https://github.com/Med-Jay"><img src="https://avatars.githubusercontent.com/u/111161085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Med-Jay"><b>Med Jay</b></a><br><sub>&#64;Med-Jay</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">771</td>
+<td><a href="https://github.com/MHK220"><img src="https://avatars.githubusercontent.com/u/229016848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MHK220"><b>Mohamed Hashim Kamara</b></a><br><sub>&#64;MHK220</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">772</td>
 <td><a href="https://github.com/mkamarachernor"><img src="https://avatars.githubusercontent.com/u/78469375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkamarachernor"><b>mkamarachernor</b></a><br><sub>&#64;mkamarachernor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">655</td>
+<td align="right">773</td>
+<td><a href="https://github.com/mohamed101swa-ops"><img src="https://avatars.githubusercontent.com/u/339384336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed101swa-ops"><b>Mohamed Fomba Swaray</b></a><br><sub>&#64;mohamed101swa-ops</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">774</td>
+<td><a href="https://github.com/MohamedKabiaLAB"><img src="https://avatars.githubusercontent.com/u/268642390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedKabiaLAB"><b>Mohamed Kabia</b></a><br><sub>&#64;MohamedKabiaLAB</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">775</td>
+<td><a href="https://github.com/mohamedkeitasamura"><img src="https://avatars.githubusercontent.com/u/70651444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedkeitasamura"><b>Mohamed Keita Samura</b></a><br><sub>&#64;mohamedkeitasamura</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone Freetown</sub></td>
+</tr>
+<tr>
+<td align="right">776</td>
+<td><a href="https://github.com/mohamedkormohdev-ops"><img src="https://avatars.githubusercontent.com/u/287270560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedkormohdev-ops"><b>Mohamed Mustapha Kormoh</b></a><br><sub>&#64;mohamedkormohdev-ops</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">777</td>
 <td><a href="https://github.com/mohamedmkamara1818-gif"><img src="https://avatars.githubusercontent.com/u/248257847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedmkamara1818-gif"><b>Mohamed Musa Kamara</b></a><br><sub>&#64;mohamedmkamara1818-gif</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">656</td>
+<td align="right">778</td>
+<td><a href="https://github.com/mohamedsannoh173"><img src="https://avatars.githubusercontent.com/u/188457340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedsannoh173"><b>Mohamed Sannoh</b></a><br><sub>&#64;mohamedsannoh173</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">779</td>
+<td><a href="https://github.com/mus95-dass"><img src="https://avatars.githubusercontent.com/u/186512738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mus95-dass"><b>Mustapha Dassama</b></a><br><sub>&#64;mus95-dass</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">780</td>
+<td><a href="https://github.com/Must1998"><img src="https://avatars.githubusercontent.com/u/104539737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Must1998"><b>Mustapha</b></a><br><sub>&#64;Must1998</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Kenema, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">781</td>
 <td><a href="https://github.com/Mustapha-byte"><img src="https://avatars.githubusercontent.com/u/239167224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mustapha-byte"><b>Mustapha Gbanie</b></a><br><sub>&#64;Mustapha-byte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kenema Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">657</td>
+<td align="right">782</td>
 <td><a href="https://github.com/odoupeasuccess"><img src="https://avatars.githubusercontent.com/u/194521433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odoupeasuccess"><b>MOHAMED SUCCESS MUSA</b></a><br><sub>&#64;odoupeasuccess</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>FREETOWN, SIERRA LEONE</sub></td>
 </tr>
 <tr>
-<td align="right">658</td>
+<td align="right">783</td>
 <td><a href="https://github.com/okomkamara100"><img src="https://avatars.githubusercontent.com/u/234093112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okomkamara100"><b>Okom Kamara</b></a><br><sub>&#64;okomkamara100</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">659</td>
+<td align="right">784</td>
+<td><a href="https://github.com/opendigitallabs"><img src="https://avatars.githubusercontent.com/u/127447979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opendigitallabs"><b>OpenDigital Labs</b></a><br><sub>&#64;opendigitallabs</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">785</td>
 <td><a href="https://github.com/osmanbangura50"><img src="https://avatars.githubusercontent.com/u/111192267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osmanbangura50"><b>Osman Bangura</b></a><br><sub>&#64;osmanbangura50</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>free towm,sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">660</td>
+<td align="right">786</td>
+<td><a href="https://github.com/Otogu26"><img src="https://avatars.githubusercontent.com/u/318661583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Otogu26"><b>Otogu26</b></a><br><sub>&#64;Otogu26</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">787</td>
+<td><a href="https://github.com/patrickbrandon19-glitch"><img src="https://avatars.githubusercontent.com/u/248867365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrickbrandon19-glitch"><b>Patrick J Brandon</b></a><br><sub>&#64;patrickbrandon19-glitch</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">788</td>
+<td><a href="https://github.com/Quincytee1969"><img src="https://avatars.githubusercontent.com/u/178185875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quincytee1969"><b>SOLOMON PHILIP QUINCY-TUCKER</b></a><br><sub>&#64;Quincytee1969</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">789</td>
+<td><a href="https://github.com/RDGBIAZO"><img src="https://avatars.githubusercontent.com/u/107117216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RDGBIAZO"><b>RAYBIAZO</b></a><br><sub>&#64;RDGBIAZO</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">790</td>
+<td><a href="https://github.com/richardadelfahad-sketch"><img src="https://avatars.githubusercontent.com/u/239273756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richardadelfahad-sketch"><b>Adel Richard Fahad</b></a><br><sub>&#64;richardadelfahad-sketch</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">791</td>
+<td><a href="https://github.com/robin01-blip"><img src="https://avatars.githubusercontent.com/u/334568615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robin01-blip"><b>Ekundayo Robin-Scott</b></a><br><sub>&#64;robin01-blip</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">792</td>
+<td><a href="https://github.com/rolandjmansaray"><img src="https://avatars.githubusercontent.com/u/286710983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolandjmansaray"><b>Roland Mansaray</b></a><br><sub>&#64;rolandjmansaray</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone, Freetown.</sub></td>
+</tr>
+<tr>
+<td align="right">793</td>
 <td><a href="https://github.com/saidukanugba26-tech"><img src="https://avatars.githubusercontent.com/u/274518904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saidukanugba26-tech"><b>Saidu Kanugba</b></a><br><sub>&#64;saidukanugba26-tech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">661</td>
+<td align="right">794</td>
 <td><a href="https://github.com/SAMAI-99"><img src="https://avatars.githubusercontent.com/u/202119727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SAMAI-99"><b>SAMAI-99</b></a><br><sub>&#64;SAMAI-99</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">662</td>
+<td align="right">795</td>
 <td><a href="https://github.com/Samuel1bit"><img src="https://avatars.githubusercontent.com/u/219850714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samuel1bit"><b>Paul Samuel Kargbo</b></a><br><sub>&#64;Samuel1bit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">663</td>
+<td align="right">796</td>
 <td><a href="https://github.com/samuram2018-ux"><img src="https://avatars.githubusercontent.com/u/229258202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuram2018-ux"><b>Momoh Samura</b></a><br><sub>&#64;samuram2018-ux</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone, West Africa.</sub></td>
 </tr>
 <tr>
-<td align="right">664</td>
+<td align="right">797</td>
 <td><a href="https://github.com/sbah335-arch"><img src="https://avatars.githubusercontent.com/u/316698304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbah335-arch"><b>Chernor Sulaiman Bah</b></a><br><sub>&#64;sbah335-arch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">665</td>
+<td align="right">798</td>
+<td><a href="https://github.com/sesayalpha949-p"><img src="https://avatars.githubusercontent.com/u/114367972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sesayalpha949-p"><b>Jackie Paolo Sierra Leone</b></a><br><sub>&#64;sesayalpha949-p</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">799</td>
+<td><a href="https://github.com/Slimdon"><img src="https://avatars.githubusercontent.com/u/91804970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Slimdon"><b>Chernor Alusine Barrie</b></a><br><sub>&#64;Slimdon</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">800</td>
+<td><a href="https://github.com/stealth-technologies-sl"><img src="https://avatars.githubusercontent.com/u/343024837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stealth-technologies-sl"><b>Tamba Francis Morsay</b></a><br><sub>&#64;stealth-technologies-sl</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown-Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">801</td>
+<td><a href="https://github.com/sylvesterghamoi-rbsl"><img src="https://avatars.githubusercontent.com/u/268241493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sylvesterghamoi-rbsl"><b>Sylvester Abu Gbamoi</b></a><br><sub>&#64;sylvesterghamoi-rbsl</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">802</td>
+<td><a href="https://github.com/TabempaEngineering"><img src="https://avatars.githubusercontent.com/u/271516112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TabempaEngineering"><b>Tabempa Engineering</b></a><br><sub>&#64;TabempaEngineering</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Waterloo, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">803</td>
+<td><a href="https://github.com/TomconiceDeMovie"><img src="https://avatars.githubusercontent.com/u/194251492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomconiceDeMovie"><b>Thomas James Silver</b></a><br><sub>&#64;TomconiceDeMovie</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">804</td>
 <td><a href="https://github.com/Tommyconteh"><img src="https://avatars.githubusercontent.com/u/127130927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tommyconteh"><b>Tommy Conteh</b></a><br><sub>&#64;Tommyconteh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">666</td>
+<td align="right">805</td>
+<td><a href="https://github.com/Turayissamasalatee"><img src="https://avatars.githubusercontent.com/u/332277308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Turayissamasalatee"><b>Turay Issa Masalatee</b></a><br><sub>&#64;Turayissamasalatee</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Northern province Mile 91 sierra leone</sub></td>
+</tr>
+<tr>
+<td align="right">806</td>
+<td><a href="https://github.com/turayjeremiah076-cell"><img src="https://avatars.githubusercontent.com/u/250592855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turayjeremiah076-cell"><b>JEREMIAH</b></a><br><sub>&#64;turayjeremiah076-cell</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>SIERRA LEONE</sub></td>
+</tr>
+<tr>
+<td align="right">807</td>
 <td><a href="https://github.com/uzoma24"><img src="https://avatars.githubusercontent.com/u/188402303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uzoma24"><b>Uzoma Duru</b></a><br><sub>&#64;uzoma24</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">667</td>
+<td align="right">808</td>
+<td><a href="https://github.com/Vandi5000"><img src="https://avatars.githubusercontent.com/u/106624550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vandi5000"><b>Vandi Ngombulango</b></a><br><sub>&#64;Vandi5000</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">809</td>
+<td><a href="https://github.com/winniej745"><img src="https://avatars.githubusercontent.com/u/82916461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winniej745"><b>Winifred Harolda Jones</b></a><br><sub>&#64;winniej745</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">810</td>
+<td><a href="https://github.com/WurieBarrie"><img src="https://avatars.githubusercontent.com/u/47109610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WurieBarrie"><b>Amadu Wurie Barrie</b></a><br><sub>&#64;WurieBarrie</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">811</td>
+<td><a href="https://github.com/xocharrc"><img src="https://avatars.githubusercontent.com/u/225537252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xocharrc"><b>Charlotte</b></a><br><sub>&#64;xocharrc</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">812</td>
+<td><a href="https://github.com/Yansaneh-01"><img src="https://avatars.githubusercontent.com/u/220581371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yansaneh-01"><b>Yans Aly Al</b></a><br><sub>&#64;Yansaneh-01</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">813</td>
 <td><a href="https://github.com/Young-Ghost-byte"><img src="https://avatars.githubusercontent.com/u/177399754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Young-Ghost-byte"><b>Young Ghost</b></a><br><sub>&#64;Young-Ghost-byte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">668</td>
+<td align="right">814</td>
+<td><a href="https://github.com/youngawaken0-jcg-inc"><img src="https://avatars.githubusercontent.com/u/251997966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youngawaken0-jcg-inc"><b>AWAKEN-YOUNG-Inc</b></a><br><sub>&#64;youngawaken0-jcg-inc</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Bo Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">815</td>
+<td><a href="https://github.com/Yussifsam131870"><img src="https://avatars.githubusercontent.com/u/116066614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yussifsam131870"><b>Yussif Sam</b></a><br><sub>&#64;Yussifsam131870</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Kenema city, eastern Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">816</td>
 <td><a href="https://github.com/Zlynq"><img src="https://avatars.githubusercontent.com/u/286013219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zlynq"><b>ZLYNQ (SL) LIMITED</b></a><br><sub>&#64;Zlynq</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -4705,7 +5741,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 668 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 816 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

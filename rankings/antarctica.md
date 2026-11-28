@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **48** | 25 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **49** | 25 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -24,36 +24,36 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a><br><sub>Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all commo…</sub></td>
-<td align="right"><b>17,684</b></td>
-<td align="right">19,709</td>
+<td align="right"><b>17,687</b></td>
+<td align="right">19,718</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/single_file_libs"><b>r-lyeh/single&#95;file&#95;libs</b></a><br><sub>List of single-file C/C++ libraries, with emphasis on clause-less licenses.</sub></td>
-<td align="right"><b>10,043</b></td>
+<td align="right"><b>10,041</b></td>
 <td align="right">647</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite"><b>ublue-os/bazzite</b></a><br><sub>Bazzite makes gaming and everyday use smoother and simpler across desktop PCs, handhelds, tablets, and home theater PCs.</sub></td>
-<td align="right"><b>9,410</b></td>
-<td align="right">1,171</td>
+<td align="right"><b>9,427</b></td>
+<td align="right">1,176</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub><br><sub>&#91;Unmaintained, see README&#93; An ecosystem of Rust libraries for working with large language models</sub></td>
-<td align="right"><b>6,141</b></td>
+<td align="right"><b>6,140</b></td>
 <td align="right">380</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a><br><sub>Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and ot…</sub></td>
-<td align="right"><b>5,981</b></td>
-<td align="right">299</td>
+<td align="right"><b>6,004</b></td>
+<td align="right">303</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/TerraFirmaGreg-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern"><b>TerraFirmaGreg-Team/Modpack-Modern</b></a><br><sub>An innovative modpack that contains GregTech and TerraFirmaCraft on 1.20.x.</sub></td>
-<td align="right"><b>556</b></td>
+<td align="right"><b>560</b></td>
 <td align="right">265</td>
 <td>JavaScript</td>
 </tr>
@@ -357,6 +357,13 @@
 <td align="right">105</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/pancake-swap-periphery"><b>pancakeswap/pancake-swap-periphery</b></a></td>
+<td align="right"><b>240</b></td>
+<td align="right">455</td>
+<td>Solidity</td>
+</tr>
 </tbody>
 </table>
 
@@ -365,7 +372,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 254 stars; 48 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 240 stars; 49 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

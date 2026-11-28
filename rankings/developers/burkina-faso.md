@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/honokini"><img src="https://avatars.githubusercontent.com/u/104803215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honokini"><b>KINI Biè Honoré</b></a><br><sub>&#64;honokini</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">26</td>
 <td><sub>Burkina Faso(Bobo-Dioulasso)</sub></td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Lionel3107"><img src="https://avatars.githubusercontent.com/u/128485263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lionel3107"><b>lima</b></a><br><sub>&#64;Lionel3107</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">36</td>
 <td><sub>Burkina Faso, Koudougou</sub></td>
 </tr>

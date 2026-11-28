@@ -5,12 +5,12 @@
 "country": {"code":"RE","name":"Réunion","slug":"reunion"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":485,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":127,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":1,"terms":24,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":485,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":124,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":24,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORUbedw","name":"snip","nameWithOwner":"edouard-claude/snip","url":"https://github.com/edouard-claude/snip","description":"CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.","stars":485,"forks":50,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2026-02-20T04:01:26Z","pushedAt":"2026-11-05T14:15:31Z","archived":false,"owner":{"login":"edouard-claude","name":"Edouard CLAUDE","type":"User","url":"https://github.com/edouard-claude","location":"La Réunion","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-25"}
 ],
-"contentHash": "13af02db13c949a4",
-"updatedAt": "2026-11-28T12:22:54.128Z",
+"contentHash": "e3543c53488f75b2",
+"updatedAt": "2026-11-28T20:39:58.171Z",
 "verifiedOn": "2026-11-25",
-"generatedAt": "2026-11-28T12:22:54.128Z"
+"generatedAt": "2026-11-28T20:39:58.171Z"
 }

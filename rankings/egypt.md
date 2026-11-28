@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/EG.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/EG.json">JSON</a> |
 
 </div>
 
@@ -24,56 +24,56 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Scrapling"><b>D4Vinci/Scrapling</b></a><br><sub>🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy,…</sub></td>
-<td align="right"><b>105,715</b></td>
-<td align="right">11,080</td>
+<td align="right"><b>106,781</b></td>
+<td align="right">11,217</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/aboul3la.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aboul3la/Sublist3r"><b>aboul3la/Sublist3r</b></a><br><sub>Fast subdomains enumeration tool for penetration testers</sub></td>
-<td align="right"><b>11,102</b></td>
-<td align="right">2,208</td>
+<td align="right"><b>11,100</b></td>
+<td align="right">2,207</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dodyg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dodyg/practical-aspnetcore"><b>dodyg/practical-aspnetcore</b></a><br><sub>Practical samples of ASP.NET Core 11, 10, 9, 8.0, 7.0, 6.0, 5.0, 3.1, 2.2, and 2.1,projects you can use. Readme contain…</sub></td>
 <td align="right"><b>10,418</b></td>
-<td align="right">1,405</td>
+<td align="right">1,403</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/streaming-llm"><b>mit-han-lab/streaming-llm</b></a><br><sub>&#91;ICLR 2024&#93; Efficient Streaming Language Models with Attention Sinks</sub></td>
 <td align="right"><b>7,273</b></td>
-<td align="right">401</td>
+<td align="right">402</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/moudey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moudey/Shell"><b>moudey/Shell</b></a><br><sub>Powerful context menu manager for Windows File Explorer</sub></td>
-<td align="right"><b>6,980</b></td>
+<td align="right"><b>6,982</b></td>
 <td align="right">281</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadIbrahiim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadIbrahiim/Website-downloader"><b>AhmadIbrahiim/Website-downloader</b></a><br><sub>💡 Download the complete source code of any website (including all assets). &#91; Javascripts, Stylesheets, Images &#93; using…</sub></td>
-<td align="right"><b>6,497</b></td>
-<td align="right">1,464</td>
+<td align="right"><b>6,613</b></td>
+<td align="right">1,473</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/DeepLearning.ai-Summary"><b>mbadry1/DeepLearning.ai-Summary</b></a><br><sub>This repository contains my personal notes and summaries on DeepLearning.ai specialization courses. I&#39;ve enjoyed every…</sub></td>
-<td align="right"><b>5,358</b></td>
+<td align="right"><b>5,360</b></td>
 <td align="right">2,419</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Moataz-Elmesmary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moataz-Elmesmary/Data-Science-Roadmap"><b>Moataz-Elmesmary/Data-Science-Roadmap</b></a><br><sub>Data Science Roadmap from A to Z</sub></td>
-<td align="right"><b>4,431</b></td>
+<td align="right"><b>4,432</b></td>
 <td align="right">632</td>
 <td>—</td>
 </tr>

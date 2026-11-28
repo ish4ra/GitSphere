@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **74** | 25 Nov 2026 | <a href="../data/IS.json">JSON</a> |
+| 🟡 Provisional | **80** | 25 Nov 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
 
@@ -24,29 +24,29 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/asgeirtj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asgeirtj/system_prompts_leaks"><b>asgeirtj/system&#95;prompts&#95;leaks</b></a><br><sub>Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full,…</sub></td>
-<td align="right"><b>72,629</b></td>
-<td align="right">11,698</td>
+<td align="right"><b>73,382</b></td>
+<td align="right">12,005</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/sveinbjornt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sveinbjornt/Sloth"><b>sveinbjornt/Sloth</b></a><br><sub>Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI fo…</sub></td>
-<td align="right"><b>9,003</b></td>
+<td align="right"><b>9,005</b></td>
 <td align="right">177</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/technomancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technomancy/leiningen"><b>technomancy/leiningen</b></a><br><sub>Moved to Codeberg; this is a temporary convenience mirror</sub></td>
-<td align="right"><b>7,293</b></td>
+<td align="right"><b>7,291</b></td>
 <td align="right">1,553</td>
 <td>Clojure</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/unidoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unidoc/unioffice"><b>unidoc/unioffice</b></a><br><sub>Pure go library for creating and processing Office Word (.docx), Excel (.xlsx) and Powerpoint (.pptx) documents</sub></td>
-<td align="right"><b>4,947</b></td>
-<td align="right">509</td>
+<td align="right"><b>4,946</b></td>
+<td align="right">508</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/sverrirs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sverrirs/jekyll-paginate-v2"><b>sverrirs/jekyll-paginate-v2</b></a><br><sub>Pagination Generator for Jekyll 3 (enhanced replacement for the old built-in jekyll-paginate gem) ⛺</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">277</td>
 <td>Ruby</td>
 </tr>
@@ -535,9 +535,51 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/lid-plane"><b>jh3y/lid-plane</b></a><br><sub>Your MacBook has the folding animation at home. A lid-angle-driven progressive blur for macOS.</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">15</td>
 <td>Swift</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/application-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/application-research/estuary"><b>application-research/estuary</b></a><br><sub>A custom IPFS/Filecoin node that makes it easy to pin IPFS content and make Filecoin deals.</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">64</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/RoiArthurB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoiArthurB/Side-Auto_Sci-Hub"><b>RoiArthurB/Side-Auto&#95;Sci-Hub</b></a><br><sub>Cross-Browser Plugin to open Sci-Hub 🗝 page with the article from your current tab</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">15</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/optional-is.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/optional-is/Meyrin"><b>optional-is/Meyrin</b></a><br><sub>The Terminal font-face we created at the CERN Hackday</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/no_JIT"><b>imbue-bit/no&#95;JIT</b></a><br><sub>Leverage the novel features and advanced financial mathematics introduced in Uniswap V4 to effectively mitigate just-in…</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">159</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/aranja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aranja/rakning-c19-app"><b>aranja/rakning-c19-app</b></a><br><sub>App that helps to analyse individuals’ travel and trace their movements when cases of infection arise.</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">31</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/Ruvikm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruvikm/Wangdao-Data-Structures"><b>Ruvikm/Wangdao-Data-Structures</b></a><br><sub>2021王道数据结构课后大题代码全部实现</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">35</td>
+<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -547,8 +589,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 250 stars; 74 attributed candidates are tracked.
-- 59 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 235 stars; 80 attributed candidates are tracked.
+- 55 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

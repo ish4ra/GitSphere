@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Frosmin"><img src="https://avatars.githubusercontent.com/u/97764798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frosmin"><b>Simon Abasto Martinis</b></a><br><sub>&#64;Frosmin</sub></td>
-<td align="right"><b>2,478</b></td>
+<td align="right"><b>2,479</b></td>
 <td align="right">110</td>
 <td><sub>Bolivia</sub></td>
 </tr>

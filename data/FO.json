@@ -5,12 +5,12 @@
 "country": {"code":"FO","name":"Faroe Islands","slug":"faroe-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":362,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":50,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":362,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":50,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMJBQfQ","name":"hygg","nameWithOwner":"kruseio/hygg","url":"https://github.com/kruseio/hygg","description":"📚 Simplifying the way you read. Minimalistic Vim-like TUI document reader.","stars":362,"forks":17,"primaryLanguage":"Rust","license":{"spdxId":"AGPL-3.0"},"createdAt":"2024-06-13T16:51:05Z","pushedAt":"2026-10-30T02:32:55Z","archived":false,"owner":{"login":"kruseio","name":"Ragnar Kruse","type":"User","url":"https://github.com/kruseio","location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-27"}
 ],
-"contentHash": "90ad4d9f42be9f5d",
-"updatedAt": "2026-11-28T03:23:20.276Z",
+"contentHash": "fb32f7b39d909762",
+"updatedAt": "2026-11-28T20:39:58.171Z",
 "verifiedOn": "2026-11-27",
-"generatedAt": "2026-11-28T03:23:20.276Z"
+"generatedAt": "2026-11-28T20:39:58.171Z"
 }

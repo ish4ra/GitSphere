@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 25 Nov 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **44** | 25 Nov 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/adnanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanh/webhook"><b>adnanh/webhook</b></a><br><sub>webhook is a lightweight incoming webhook server to run shell commands</sub></td>
-<td align="right"><b>12,236</b></td>
+<td align="right"><b>12,241</b></td>
 <td align="right">884</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-linux"><b>inputsh/awesome-linux</b></a> <sub>archived</sub><br><sub>:penguin: A list of awesome projects and resources that make Linux even more awesome. :penguin:</sub></td>
-<td align="right"><b>5,215</b></td>
+<td align="right"><b>5,217</b></td>
 <td align="right">426</td>
 <td>—</td>
 </tr>
@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/vladotesanovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladotesanovic/angular2-express-starter"><b>vladotesanovic/angular2-express-starter</b></a><br><sub>Angular 8 and Express :family: ( Heroku ready )</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">225</td>
+<td align="right">226</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -315,6 +315,20 @@
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/remix-client-cache"><b>code-forge-io/remix-client-cache</b></a><br><sub>Utility library to cache your client data in Remix.run</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/kklisura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kklisura/chrome-devtools-java-client"><b>kklisura/chrome-devtools-java-client</b></a><br><sub>Chrome DevTools java client.</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">83</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -323,8 +337,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 260 stars; 42 attributed candidates are tracked.
-- 16 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 239 stars; 44 attributed candidates are tracked.
+- 8 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

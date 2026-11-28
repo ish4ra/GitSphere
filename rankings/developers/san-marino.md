@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Wentianlong"><img src="https://avatars.githubusercontent.com/u/19715856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wentianlong"><b>Erma O&#39;Conner</b></a><br><sub>&#64;Wentianlong</sub></td>
-<td align="right"><b>11</b></td>
+<td align="right"><b>10</b></td>
 <td align="right">6</td>
 <td><sub>505 ,Gaynelle Locks ,Carleneland ,Texas ,San Ma…</sub></td>
 </tr>
@@ -940,7 +940,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 130 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 4 of 21 in round 1.
+- **Location discovery:** term 7 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -1,8 +1,9 @@
 {
 "schemaVersion": 3,
 "country": {"code":"GQ","name":"Equatorial Guinea","slug":"equatorial-guinea"},
-"count": 1,
+"count": 2,
 "repositories": [
-  {"id":"R_kgDOKRsgYg","name":"ntu-aris/MMAUD","stars":295,"forks":28,"language":"SCSS","license":"MIT","description":"[ICRA-2024] MMAUD: A comprehensive multi-modal anti-UAV dataset for modern miniature drone threats","archived":false,"createdAt":"2023-09-10T13:15:30Z","pushedAt":"2026-10-27T19:53:13Z","owner":{"id":"MDEyOk9yZ2FuaXphdGlvbjc4NDY1Mzg4","login":"ntu-aris","type":"Organization","name":"NTU ARIS","location":"S1-B4C-14, NTU, 50 Nanyang Avenue, Singapore 639798"},"attribution":{"code":"GQ","confidence":"medium","evidence":"recognized-place"},"seenAt":"2026-11-27T20:07:43.186Z","verifiedAt":"2026-11-27T20:07:43.186Z","cycle":1}
+  {"id":"R_kgDOKRsgYg","name":"ntu-aris/MMAUD","stars":295,"forks":28,"language":"SCSS","license":"MIT","description":"[ICRA-2024] MMAUD: A comprehensive multi-modal anti-UAV dataset for modern miniature drone threats","archived":false,"createdAt":"2023-09-10T13:15:30Z","pushedAt":"2026-10-27T19:53:13Z","owner":{"id":"MDEyOk9yZ2FuaXphdGlvbjc4NDY1Mzg4","login":"ntu-aris","type":"Organization","name":"NTU ARIS","location":"S1-B4C-14, NTU, 50 Nanyang Avenue, Singapore 639798"},"attribution":{"code":"GQ","confidence":"medium","evidence":"recognized-place"},"seenAt":"2026-11-27T20:07:43.186Z","verifiedAt":"2026-11-27T20:07:43.186Z","cycle":1},
+  {"id":"MDEwOlJlcG9zaXRvcnkzMzU1Mzc2ODc=","name":"ntu-aris/ntu_viral_dataset","stars":238,"forks":19,"language":"SCSS","license":"MIT","archived":false,"createdAt":"2021-02-03T07:07:17Z","pushedAt":"2026-10-25T20:27:37Z","owner":{"id":"MDEyOk9yZ2FuaXphdGlvbjc4NDY1Mzg4","login":"ntu-aris","type":"Organization","name":"NTU ARIS","location":"S1-B4C-14, NTU, 50 Nanyang Avenue, Singapore 639798"},"attribution":{"code":"GQ","confidence":"medium","evidence":"recognized-place"},"seenAt":"2026-11-28T20:07:26.285Z","verifiedAt":"2026-11-28T20:07:26.285Z","cycle":1}
 ]
 }

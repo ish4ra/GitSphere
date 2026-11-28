@@ -1,10 +1,6 @@
 {
 "schemaVersion": 3,
 "country": {"code":"UM","name":"U.S. Outlying Islands","slug":"u-s-outlying-islands"},
-"count": 3,
-"repositories": [
-  {"name":"Doge-Linux/Doge-Logos","stars":0,"forks":0,"archived":false,"createdAt":"2021-08-18T09:27:05Z","pushedAt":"2021-08-18T09:34:29Z","owner":{"login":"Doge-Linux","type":"Organization","name":"Doge Linux","location":"美国本土外小岛屿"},"attribution":{"code":"UM","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-10-27T22:21:43.553Z","id":"legacy:doge-linux/doge-logos","legacy":true},
-  {"name":"faykhet/cokies.xyz","stars":0,"forks":0,"language":"JavaScript","archived":false,"createdAt":"2025-02-06T12:29:49Z","pushedAt":"2025-02-15T17:37:05Z","owner":{"login":"faykhet","type":"User","name":"fay","location":"Wake Island"},"attribution":{"code":"UM","confidence":"medium","evidence":"recognized-place"},"seenAt":"2026-10-27T22:21:43.553Z","id":"legacy:faykhet/cokies.xyz","legacy":true},
-  {"name":"IiDxmon/Yinn","stars":0,"forks":0,"archived":false,"createdAt":"2023-05-29T10:24:40Z","pushedAt":"2023-05-29T10:24:41Z","owner":{"login":"IiDxmon","type":"User","name":"Isolated Island Demon 𓄋","location":"Wake Island"},"attribution":{"code":"UM","confidence":"medium","evidence":"recognized-place"},"seenAt":"2026-10-27T22:21:43.553Z","id":"legacy:iidxmon/yinn","legacy":true}
-]
+"count": 0,
+"repositories": []
 }

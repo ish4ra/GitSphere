@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 25 Nov 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **18** | 26 Nov 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/react-native-template-obytes"><b>obytes/react-native-template-obytes</b></a><br><sub>📱 A template for your next React Native project: Expo, PNPM, TypeScript, TailwindCSS, Husky, EAS, GitHub Actions, Env…</sub></td>
-<td align="right"><b>4,381</b></td>
-<td align="right">682</td>
+<td align="right"><b>4,385</b></td>
+<td align="right">684</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Crypter"><b>NYAN-x-CAT/Lime-Crypter</b></a><br><sub>Simple obfuscation tool</sub></td>
-<td align="right"><b>557</b></td>
+<td align="right"><b>556</b></td>
 <td align="right">196</td>
 <td>C#</td>
 </tr>
@@ -140,6 +140,13 @@
 <td align="right">89</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/smokeme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smokeme/payloadGenerator"><b>smokeme/payloadGenerator</b></a><br><sub>Generate obfuscated meterpreter shells</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +155,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 256 stars; 17 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 233 stars; 18 attributed candidates are tracked.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

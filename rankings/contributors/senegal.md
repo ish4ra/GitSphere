@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 22 Nov 2026 | <a href="../../data/contributors/SN.json">JSON</a> |
+| 🟡 Provisional | **30** | 22 Nov 2026 | <a href="../../data/contributors/SN.json">JSON</a> |
 
 </div>
 
@@ -106,6 +106,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/christogonus"><img src="https://avatars.githubusercontent.com/u/1922494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christogonus"><b>Obasi Christogonus</b></a><br><sub>&#64;christogonus · 16 followers</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">98</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/djirotechno"><img src="https://avatars.githubusercontent.com/u/13524804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djirotechno"><b>Moussa TAMBA</b></a><br><sub>&#64;djirotechno · 4 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">59</td>
@@ -114,7 +123,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
+<td><a href="https://github.com/tonux"><img src="https://avatars.githubusercontent.com/u/882254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonux"><b>Tonux SAMB</b></a><br><sub>&#64;tonux · 129 followers</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">75</td>
+<td align="right">27</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/khadetou"><img src="https://avatars.githubusercontent.com/u/67600641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadetou"><b>khadetou</b></a><br><sub>&#64;khadetou · 9 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">63</td>
@@ -123,7 +141,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Denver-sn"><img src="https://avatars.githubusercontent.com/u/50638006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denver-sn"><b>DℰℕVℰℛ</b></a><br><sub>&#64;Denver-sn · 46 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">81</td>
@@ -132,7 +150,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">15</td>
 <td><a href="https://github.com/aimerou"><img src="https://avatars.githubusercontent.com/u/56626060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimerou"><b>Aïmérou Ndiaye</b></a><br><sub>&#64;aimerou · 70 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">80</td>
@@ -141,7 +159,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">16</td>
+<td><a href="https://github.com/thiareMohamed"><img src="https://avatars.githubusercontent.com/u/92308305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiareMohamed"><b>THIARE</b></a><br><sub>&#64;thiareMohamed · 44 followers</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">44</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/Kepsondiaz"><img src="https://avatars.githubusercontent.com/u/67605105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kepsondiaz"><b>Kepson Diaz</b></a><br><sub>&#64;Kepsondiaz · 69 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">48</td>
@@ -150,7 +177,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Bakarseck"><img src="https://avatars.githubusercontent.com/u/86267786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bakarseck"><b>Bakarseck</b></a><br><sub>&#64;Bakarseck · 98 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">39</td>
@@ -159,7 +186,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">19</td>
 <td><a href="https://github.com/49maodo"><img src="https://avatars.githubusercontent.com/u/185433581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/49maodo"><b>Maodo Ndiaye</b></a><br><sub>&#64;49maodo · 9 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">27</td>
@@ -168,7 +195,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">20</td>
 <td><a href="https://github.com/PapiHack"><img src="https://avatars.githubusercontent.com/u/26209571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PapiHack"><b>Meissa (Papi) Mbaye</b></a><br><sub>&#64;PapiHack · 198 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">27</td>
@@ -177,7 +204,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">21</td>
 <td><a href="https://github.com/bmaxtar"><img src="https://avatars.githubusercontent.com/u/57157288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmaxtar"><b>Moctar Mamadou</b></a><br><sub>&#64;bmaxtar · 62 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">22</td>
@@ -186,7 +213,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">22</td>
 <td><a href="https://github.com/sir-kain"><img src="https://avatars.githubusercontent.com/u/8977909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sir-kain"><b>Ahmadou Waly NDIAYE</b></a><br><sub>&#64;sir-kain · 37 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">13</td>
@@ -195,7 +222,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">23</td>
 <td><a href="https://github.com/134130U"><img src="https://avatars.githubusercontent.com/u/35166259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/134130U"><b>Mbaye Babou</b></a><br><sub>&#64;134130U · 3 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">11</td>
@@ -204,7 +231,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">24</td>
 <td><a href="https://github.com/katakeynii"><img src="https://avatars.githubusercontent.com/u/6898114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katakeynii"><b>Mohamed Camara GUEYE</b></a><br><sub>&#64;katakeynii · 29 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
@@ -213,7 +240,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">25</td>
 <td><a href="https://github.com/ridwanediallo"><img src="https://avatars.githubusercontent.com/u/89228743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridwanediallo"><b>Ridwan Diallo</b></a><br><sub>&#64;ridwanediallo · 147 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
@@ -222,7 +249,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">26</td>
 <td><a href="https://github.com/kayode-adechinan"><img src="https://avatars.githubusercontent.com/u/28058096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayode-adechinan"><b>Kayode Adechinan</b></a><br><sub>&#64;kayode-adechinan · 7 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
@@ -231,7 +258,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">27</td>
 <td><a href="https://github.com/xarala221"><img src="https://avatars.githubusercontent.com/u/28984071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xarala221"><b>Ousseynou Diop</b></a><br><sub>&#64;xarala221 · 110 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
@@ -240,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">28</td>
 <td><a href="https://github.com/ManuSquall"><img src="https://avatars.githubusercontent.com/u/29026887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManuSquall"><b>Charles Emmanuel S. Ndiaye</b></a><br><sub>&#64;ManuSquall · 531 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -249,7 +276,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">29</td>
 <td><a href="https://github.com/orbitturner"><img src="https://avatars.githubusercontent.com/u/39173514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orbitturner"><b>Orbit Turner</b></a><br><sub>&#64;orbitturner · 272 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -258,7 +285,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">30</td>
 <td><a href="https://github.com/ngorseck"><img src="https://avatars.githubusercontent.com/u/34801411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngorseck"><b>Ngor SECK</b></a><br><sub>&#64;ngorseck · 145 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -273,7 +300,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 34 of 410 discovered developers (376 awaiting measurement).
+- **Measured:** 37 of 410 discovered developers (373 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 124 in round 1.

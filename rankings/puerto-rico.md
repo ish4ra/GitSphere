@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 25 Nov 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **33** | 25 Nov 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/kryo"><b>EsotericSoftware/kryo</b></a><br><sub>Java binary serialization and cloning: fast, efficient, automatic</sub></td>
-<td align="right"><b>6,551</b></td>
+<td align="right"><b>6,552</b></td>
 <td align="right">848</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-runtimes"><b>EsotericSoftware/spine-runtimes</b></a><br><sub>2D skeletal animation runtimes for Spine.</sub></td>
-<td align="right"><b>5,381</b></td>
-<td align="right">3,153</td>
+<td align="right"><b>5,384</b></td>
+<td align="right">3,155</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/yamlbeans"><b>EsotericSoftware/yamlbeans</b></a><br><sub>Java object graphs, to and from YAML automatically</sub></td>
 <td align="right"><b>567</b></td>
-<td align="right">146</td>
+<td align="right">145</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/sontek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sontek/homies"><b>sontek/homies</b></a><br><sub>My configuration files (.screenrc, .vimrc, .weechat, .bashrc, .gitconfig, etc)</sub></td>
-<td align="right"><b>538</b></td>
+<td align="right"><b>539</b></td>
 <td align="right">229</td>
 <td>Shell</td>
 </tr>
@@ -238,6 +238,20 @@
 <td align="right">66</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/powershell_scripts"><b>darkoperator/powershell&#95;scripts</b></a><br><sub>Powershell Scripts</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">56</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/shawntabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawntabrizi/substrate-collectables-workshop"><b>shawntabrizi/substrate-collectables-workshop</b></a><br><sub>A guided tutorial for building an NFT marketplace with the Polkadot SDK</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">111</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,7 +260,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 292 stars; 31 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 237 stars; 33 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

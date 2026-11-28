@@ -107,66 +107,66 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/MiguelCard0so"><img src="https://avatars.githubusercontent.com/u/131684593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelCard0so"><b>MiguelCard0so</b></a><br><sub>&#64;MiguelCard0so</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">6</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/forkh"><img src="https://avatars.githubusercontent.com/u/2886212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forkh"><b>forkh</b></a><br><sub>&#64;forkh</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">11</td>
 <td><sub>Føroyar</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/thorgisl"><img src="https://avatars.githubusercontent.com/u/9323723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thorgisl"><b>Dreki Þórgísl</b></a><br><sub>&#64;thorgisl</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td><sub>Tórshavn, Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Theoistic"><img src="https://avatars.githubusercontent.com/u/3510805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theoistic"><b>Theodor Solbjorg</b></a><br><sub>&#64;Theoistic</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">38</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/olavurellefsen"><img src="https://avatars.githubusercontent.com/u/2902110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olavurellefsen"><b>Olavur Ellefsen</b></a><br><sub>&#64;olavurellefsen</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">50</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/shishpt"><img src="https://avatars.githubusercontent.com/u/8984291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shishpt"><b>Shishir Patel</b></a><br><sub>&#64;shishpt</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">25</td>
 <td><sub>Torshavn, Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Marimuda"><img src="https://avatars.githubusercontent.com/u/24231136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marimuda"><b>Jákup Svøðstein</b></a><br><sub>&#64;Marimuda</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">23</td>
 <td><sub>Faroe islands</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/suuunly"><img src="https://avatars.githubusercontent.com/u/3743913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suuunly"><b>Jóhann Østerø</b></a><br><sub>&#64;suuunly</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">19</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/RudiPersson"><img src="https://avatars.githubusercontent.com/u/12712893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RudiPersson"><b>Rudi Persson</b></a><br><sub>&#64;RudiPersson</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Tórshavn, Faroe Islands</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/MiguelCard0so"><img src="https://avatars.githubusercontent.com/u/131684593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelCard0so"><b>MiguelCard0so</b></a><br><sub>&#64;MiguelCard0so</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">6</td>
+<td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

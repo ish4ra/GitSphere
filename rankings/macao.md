@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 25 Nov 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **15** | 26 Nov 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/ecs"><b>spiritLHLS/ecs</b></a><br><sub>VPS 融合怪服务器测评脚本 —— 更推荐使用无环境依赖的 Go 版本：https://github.com/oneclickvirt/ecs VPS Fusion Monster Server Test Script — we now…</sub></td>
-<td align="right"><b>7,334</b></td>
+<td align="right"><b>7,348</b></td>
 <td align="right">558</td>
 <td>Shell</td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/one-click-installation-script"><b>spiritLHLS/one-click-installation-script</b></a><br><sub>一键修复与安装脚本(各种linux系统修复与服务器环境安装脚本) One-click repair and installation scripts (various linux system repair and server envi…</sub></td>
-<td align="right"><b>560</b></td>
+<td align="right"><b>559</b></td>
 <td align="right">73</td>
 <td>Shell</td>
 </tr>
@@ -119,6 +119,13 @@
 <td align="right">13</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/clinplayer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clinplayer/Point2Skeleton"><b>clinplayer/Point2Skeleton</b></a><br><sub>Point2Skeleton: Learning Skeletal Representations from Point Clouds (CVPR2021)</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">43</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 250 stars; 14 attributed candidates are tracked.
-- 22 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 242 stars; 15 attributed candidates are tracked.
+- 9 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

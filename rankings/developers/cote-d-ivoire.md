@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Chesterkxng"><img src="https://avatars.githubusercontent.com/u/98062548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chesterkxng"><b>Chesterkxng</b></a><br><sub>&#64;Chesterkxng</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">21</td>
 <td><sub>Abidjan</sub></td>
 </tr>

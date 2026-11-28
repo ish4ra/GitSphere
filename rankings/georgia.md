@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **77** | 25 Nov 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟡 Provisional | **84** | 25 Nov 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/databasus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/databasus/databasus"><b>databasus/databasus</b></a><br><sub>PostgreSQL backup tool with Point-In-Time-Recovery and restore verification</sub></td>
-<td align="right"><b>9,334</b></td>
-<td align="right">622</td>
+<td align="right"><b>9,351</b></td>
+<td align="right">623</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/gokadzev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokadzev/Musify"><b>gokadzev/Musify</b></a><br><sub>Unlock the full potential of music: Stream effortlessly with one app!</sub></td>
-<td align="right"><b>4,485</b></td>
-<td align="right">437</td>
+<td align="right"><b>4,488</b></td>
+<td align="right">438</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -560,6 +560,55 @@
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">39</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/nickberckley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickberckley/kabadoni"><b>nickberckley/kabadoni</b></a><br><sub>Feature-rich light &amp; dark Obsidian theme that prioritizes readability &amp; simplicity over excessive design. Designed for…</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">7</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/m-burst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-burst/flake8-pytest-style"><b>m-burst/flake8-pytest-style</b></a><br><sub>A flake8 plugin checking common style issues or inconsistencies with pytest-based tests.</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">22</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/andreyvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyvit/ScrollingMadness"><b>andreyvit/ScrollingMadness</b></a> <sub>archived</sub><br><sub>A catalog of UIScrollView samples (iPhone)</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">23</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/Heyosseus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Heyosseus/sloppy"><b>Heyosseus/sloppy</b></a><br><sub>Static analysis for the debt AI agents leave in PHP: 34 rules, Claude Code hooks, git-diff review, a Rector and Pint fi…</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">4</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/dgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgk/django-business-logic"><b>dgk/django-business-logic</b></a><br><sub>Visual DSL framework for django</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">40</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/php-crash-course-2020"><b>thecodeholic/php-crash-course-2020</b></a></td>
+<td align="right"><b>234</b></td>
+<td align="right">224</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -568,7 +617,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 251 stars; 77 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 234 stars; 84 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

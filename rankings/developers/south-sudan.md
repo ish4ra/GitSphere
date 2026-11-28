@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/samccone"><img src="https://avatars.githubusercontent.com/u/883126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samccone"><b>Sam Saccone</b></a><br><sub>&#64;samccone</sub></td>
-<td align="right"><b>2,263</b></td>
+<td align="right"><b>2,264</b></td>
 <td align="right">415</td>
 <td><sub>∆∆∆&lt;script&gt;alert(prompt(&#39;why&#39;))&lt;/script&gt;</sub></td>
 </tr>
@@ -2599,7 +2599,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 367 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 2 of 47 in round 1.
+- **Location discovery:** term 5 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

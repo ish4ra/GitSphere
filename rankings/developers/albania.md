@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/vasilirigels"><img src="https://avatars.githubusercontent.com/u/50117809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasilirigels"><b>Vasili Rigels</b></a><br><sub>&#64;vasilirigels</sub></td>
-<td align="right"><b>3,799</b></td>
+<td align="right"><b>3,801</b></td>
 <td align="right">139</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/jbaci"><img src="https://avatars.githubusercontent.com/u/60344290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbaci"><b>J.Baci</b></a><br><sub>&#64;jbaci</sub></td>
-<td align="right"><b>1,889</b></td>
+<td align="right"><b>1,888</b></td>
 <td align="right">20</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniscerri"><b>Denis Çerri</b></a><br><sub>&#64;deniscerri</sub></td>
-<td align="right"><b>738</b></td>
+<td align="right"><b>739</b></td>
 <td align="right">26</td>
 <td><sub>Albania</sub></td>
 </tr>
@@ -317,17 +317,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/StefanXhunga"><img src="https://avatars.githubusercontent.com/u/15867310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanXhunga"><b>Stefan Xhunga</b></a><br><sub>&#64;StefanXhunga</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">47</td>
-<td><sub>Rruga Frosina Plaku, Kompleksi i Kontakt, Palla…</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/ilirhushi"><img src="https://avatars.githubusercontent.com/u/10850562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilirhushi"><b>Ilir Hushi</b></a><br><sub>&#64;ilirhushi</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">30</td>
 <td><sub>Tirana, Albania</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/StefanXhunga"><img src="https://avatars.githubusercontent.com/u/15867310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanXhunga"><b>Stefan Xhunga</b></a><br><sub>&#64;StefanXhunga</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">47</td>
+<td><sub>Rruga Frosina Plaku, Kompleksi i Kontakt, Palla…</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

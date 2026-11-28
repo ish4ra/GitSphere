@@ -58,24 +58,24 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/xcycx"><img src="https://avatars.githubusercontent.com/u/332356225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcycx"><b>xCy</b></a><br><sub>&#64;xcycx</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td><sub>Triadic Cres, Christmas Island</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/Johnlyq"><img src="https://avatars.githubusercontent.com/u/33657623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johnlyq"><b>QQ强</b></a><br><sub>&#64;Johnlyq</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">146</td>
 <td><sub>圣诞岛</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/louis1204"><img src="https://avatars.githubusercontent.com/u/1689575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louis1204"><b>louis1204</b></a><br><sub>&#64;louis1204</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">57</td>
 <td><sub>Christmas Island</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/xcycx"><img src="https://avatars.githubusercontent.com/u/332356225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcycx"><b>xCy</b></a><br><sub>&#64;xcycx</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td><sub>Triadic Cres, Christmas Island</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>

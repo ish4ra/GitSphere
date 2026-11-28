@@ -25,14 +25,14 @@
 <td align="right">1</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-admin"><b>epicmaxco/vuestic-admin</b></a><br><sub>Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, an…</sub></td>
 <td align="right"><b>10,954</b></td>
-<td align="right">1,780</td>
+<td align="right">1,778</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/DATA-DOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DATA-DOG/go-sqlmock"><b>DATA-DOG/go-sqlmock</b></a><br><sub>Sql mock driver for golang to test database interactions</sub></td>
-<td align="right"><b>6,575</b></td>
-<td align="right">423</td>
+<td align="right"><b>6,574</b></td>
+<td align="right">424</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -347,21 +347,21 @@
 <td align="right">47</td>
 <td><img src="https://github.com/UgnisSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UgnisSoftware/react-spreadsheet-import"><b>UgnisSoftware/react-spreadsheet-import</b></a><br><sub>Import flow for Excel (.xlsx) and CSV file with automated column matching and validation.</sub></td>
 <td align="right"><b>560</b></td>
-<td align="right">156</td>
+<td align="right">157</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/remrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/remrc/Self-Balancing-Cube"><b>remrc/Self-Balancing-Cube</b></a></td>
-<td align="right"><b>553</b></td>
+<td align="right"><b>556</b></td>
 <td align="right">99</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/gytis-ivaskevicius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gytis-ivaskevicius/flake-utils-plus"><b>gytis-ivaskevicius/flake-utils-plus</b></a><br><sub>Use Nix flakes without any fluff.</sub></td>
-<td align="right"><b>545</b></td>
-<td align="right">55</td>
+<td align="right"><b>546</b></td>
+<td align="right">56</td>
 <td>Nix</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 287 stars; 115 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 287 stars; 119 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

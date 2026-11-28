@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **63** | 25 Nov 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟡 Provisional | **65** | 26 Nov 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/lohanidamodar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lohanidamodar/flutter_ui_challenges"><b>lohanidamodar/flutter&#95;ui&#95;challenges</b></a> <sub>archived</sub><br><sub>Updated for Flutter 3.x &#42;&#42; 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux…</sub></td>
-<td align="right"><b>4,738</b></td>
-<td align="right">1,380</td>
+<td align="right"><b>4,739</b></td>
+<td align="right">1,379</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -462,6 +462,20 @@
 <td align="right">188</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/sunil9813.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunil9813/Bonik-Ecommerice-Website-in-React"><b>sunil9813/Bonik-Ecommerice-Website-in-React</b></a></td>
+<td align="right"><b>238</b></td>
+<td align="right">237</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/rubiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubiin/tsumiki"><b>rubiin/tsumiki</b></a><br><sub>modular panel written on fabric</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">19</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -470,7 +484,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 253 stars; 63 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 237 stars; 65 attributed candidates are tracked.
 - 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

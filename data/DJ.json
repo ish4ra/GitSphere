@@ -5,10 +5,10 @@
 "country": {"code":"DJ","name":"Djibouti","slug":"djibouti"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":149,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":147,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "f9e22024ec299587",
-"updatedAt": "2026-11-28T03:23:20.276Z",
+"contentHash": "a9776b1cd65232fb",
+"updatedAt": "2026-11-28T20:39:58.171Z",
 "verifiedOn": null,
-"generatedAt": "2026-11-28T03:23:20.276Z"
+"generatedAt": "2026-11-28T20:39:58.171Z"
 }

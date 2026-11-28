@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 25 Nov 2026 | <a href="../data/SI.json">JSON</a> |
+| 🟡 Provisional | **93** | 26 Nov 2026 | <a href="../data/SI.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Niko1221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br><sub>Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Ant…</sub></td>
-<td align="right"><b>48,050</b></td>
-<td align="right">5,414</td>
+<td align="right"><b>48,937</b></td>
+<td align="right">5,543</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/gto76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gto76/python-cheatsheet"><b>gto76/python-cheatsheet</b></a><br><sub>Comprehensive Python Cheatsheet</sub></td>
-<td align="right"><b>39,019</b></td>
+<td align="right"><b>39,028</b></td>
 <td align="right">6,684</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/decap-cms"><b>decaporg/decap-cms</b></a><br><sub>A Git-based CMS for static site generators (formerly Netlify CMS)</sub></td>
-<td align="right"><b>19,502</b></td>
-<td align="right">3,144</td>
+<td align="right"><b>19,507</b></td>
+<td align="right">3,145</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -51,15 +51,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/buresdv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buresdv/Cork"><b>buresdv/Cork</b></a><br><sub>&#91;NO AI&#93; Fast GUI for Homebrew written in SwiftUI</sub></td>
-<td align="right"><b>4,734</b></td>
-<td align="right">280</td>
+<td><img src="https://github.com/buresdv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buresdv/Cork"><b>buresdv/Cork</b></a><br><sub>Fast GUI for Homebrew written in SwiftUI - NO AI</sub></td>
+<td align="right"><b>4,740</b></td>
+<td align="right">281</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AndrewStetsenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation"><b>AndrewStetsenko/tech-jobs-with-relocation</b></a><br><sub>All-in-one guide to getting a tech job abroad 🌎</sub></td>
-<td align="right"><b>4,602</b></td>
+<td align="right"><b>4,600</b></td>
 <td align="right">475</td>
 <td>—</td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/CANopenNode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CANopenNode/CanOpenSTM32"><b>CANopenNode/CanOpenSTM32</b></a><br><sub>CANopenNode on STM32 microcontrollers.</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">193</td>
 <td>C</td>
 </tr>
@@ -623,6 +623,55 @@
 <td align="right">50</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/tinrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinrab/go-tensorflow-image-recognition"><b>tinrab/go-tensorflow-image-recognition</b></a><br><sub>Image Recognition API in Go using TensorFlow</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">75</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/canimus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/canimus/cuallee"><b>canimus/cuallee</b></a><br><sub>Possibly the fastest DataFrame-agnostic quality check library in town.</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">23</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/titpetric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titpetric/netdata"><b>titpetric/netdata</b></a> <sub>archived</sub><br><sub>Dockerfile for building netdata</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">78</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/damogranlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damogranlabs/classy_blocks"><b>damogranlabs/classy&#95;blocks</b></a><br><sub>Python classes for easier creation of OpenFOAM&#39;s blockMesh dictionaries.</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">56</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/tadejmagajna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadejmagajna/HereIsWally"><b>tadejmagajna/HereIsWally</b></a><br><sub>Deep learning project that solves Where&#39;s Wally puzzles by finding Wally in an image</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">50</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/xlab-si.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xlab-si/emmy"><b>xlab-si/emmy</b></a><br><sub>Library for zero-knowledge proof based applications (like anonymous credentials)</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">55</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/cufarvid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cufarvid/lazy-idea"><b>cufarvid/lazy-idea</b></a><br><sub>LazyVim key mappings for JetBrains IDEs. Making IdeaVim feel like home.</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">31</td>
+<td>Vim Script</td>
+</tr>
 </tbody>
 </table>
 
@@ -631,8 +680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 254 stars; 86 attributed candidates are tracked.
-- 71 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 236 stars; 93 attributed candidates are tracked.
+- 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

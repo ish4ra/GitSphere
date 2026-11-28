@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/distributions"><b>nodesource/distributions</b></a><br><sub>NodeSource Node.js Binary Distributions</sub></td>
 <td align="right"><b>13,863</b></td>
-<td align="right">3,094</td>
+<td align="right">3,091</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/johmsalas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johmsalas/text-case.nvim"><b>johmsalas/text-case.nvim</b></a><br><sub>An all in one plugin for converting text case in Neovim</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>568</b></td>
 <td align="right">28</td>
 <td>Lua</td>
 </tr>
@@ -305,13 +305,13 @@
 <td align="right">41</td>
 <td><img src="https://github.com/judero01col.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judero01col/GMap.NET"><b>judero01col/GMap.NET</b></a><br><sub>GMap.NET Windows Forms &amp; Presentation is an excellent open source, powerful, free and cross-platform .NET control. Allo…</sub></td>
 <td align="right"><b>517</b></td>
-<td align="right">219</td>
+<td align="right">220</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/botero-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botero-dev/bl_datasmith"><b>botero-dev/bl&#95;datasmith</b></a><br><sub>UE Datasmith importer/exporter for Blender</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 283 stars; 109 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 283 stars; 122 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

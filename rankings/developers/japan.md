@@ -24,29 +24,29 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>40,801</b></td>
-<td align="right">408</td>
+<td align="right"><b>40,835</b></td>
+<td align="right">391</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/keijiro"><img src="https://avatars.githubusercontent.com/u/343936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keijiro"><b>Keijiro Takahashi</b></a><br><sub>&#64;keijiro</sub></td>
-<td align="right"><b>23,983</b></td>
-<td align="right">954</td>
+<td align="right"><b>23,982</b></td>
+<td align="right">957</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/kenjinote"><img src="https://avatars.githubusercontent.com/u/2605401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenjinote"><b>kenji</b></a><br><sub>&#64;kenjinote</sub></td>
-<td align="right"><b>23,623</b></td>
+<td align="right"><b>23,627</b></td>
 <td align="right">680</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattn"><b>mattn</b></a><br><sub>&#64;mattn</sub></td>
-<td align="right"><b>13,527</b></td>
-<td align="right">2,236</td>
+<td align="right"><b>13,525</b></td>
+<td align="right">2,237</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
 <tr>
@@ -59,14 +59,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/XiaomingX"><img src="https://avatars.githubusercontent.com/u/5387930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XiaomingX"><b>Y11</b></a><br><sub>&#64;XiaomingX</sub></td>
-<td align="right"><b>11,327</b></td>
+<td align="right"><b>11,324</b></td>
 <td align="right">67</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/matz"><img src="https://avatars.githubusercontent.com/u/30733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matz"><b>Yukihiro &quot;Matz&quot; Matsumoto</b></a><br><sub>&#64;matz</sub></td>
-<td align="right"><b>10,759</b></td>
+<td align="right"><b>10,781</b></td>
 <td align="right">16</td>
 <td><sub>Matsue, Japan</sub></td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/wasabeef"><img src="https://avatars.githubusercontent.com/u/1833474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wasabeef"><b>Daichi Furiya</b></a><br><sub>&#64;wasabeef</sub></td>
-<td align="right"><b>9,726</b></td>
+<td align="right"><b>9,722</b></td>
 <td align="right">66</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/dai-shi"><img src="https://avatars.githubusercontent.com/u/490574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dai-shi"><b>Daishi Kato</b></a><br><sub>&#64;dai-shi</sub></td>
-<td align="right"><b>8,224</b></td>
+<td align="right"><b>8,225</b></td>
 <td align="right">130</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -102,35 +102,35 @@
 <td align="right">12</td>
 <td><a href="https://github.com/drakeet"><img src="https://avatars.githubusercontent.com/u/5214214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drakeet"><b>Drakeet</b></a><br><sub>&#64;drakeet</sub></td>
 <td align="right"><b>8,013</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Kyoto, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/zcbenz"><img src="https://avatars.githubusercontent.com/u/639601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zcbenz"><b>Cheng</b></a><br><sub>&#64;zcbenz</sub></td>
-<td align="right"><b>7,984</b></td>
+<td align="right"><b>7,987</b></td>
 <td align="right">39</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/rui314"><img src="https://avatars.githubusercontent.com/u/47400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rui314"><b>Rui Ueyama</b></a><br><sub>&#64;rui314</sub></td>
-<td align="right"><b>6,851</b></td>
+<td align="right"><b>6,853</b></td>
 <td align="right">51</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/guo-yu"><img src="https://avatars.githubusercontent.com/u/1269537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guo-yu"><b>Guo Yu</b></a><br><sub>&#64;guo-yu</sub></td>
-<td align="right"><b>6,673</b></td>
+<td align="right"><b>6,674</b></td>
 <td align="right">214</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/manman4"><img src="https://avatars.githubusercontent.com/u/7023566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manman4"><b>manman4</b></a><br><sub>&#64;manman4</sub></td>
-<td align="right"><b>6,010</b></td>
-<td align="right">41</td>
+<td align="right"><b>6,163</b></td>
+<td align="right">42</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
@@ -143,28 +143,28 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/hardmaru"><img src="https://avatars.githubusercontent.com/u/6318110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hardmaru"><b>hardmaru</b></a><br><sub>&#64;hardmaru</sub></td>
-<td align="right"><b>5,332</b></td>
+<td align="right"><b>5,331</b></td>
 <td align="right">75</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/cpojer"><img src="https://avatars.githubusercontent.com/u/13352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpojer"><b>Christoph Nakazawa</b></a><br><sub>&#64;cpojer</sub></td>
-<td align="right"><b>5,271</b></td>
-<td align="right">108</td>
+<td align="right"><b>5,278</b></td>
+<td align="right">110</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/peppy"><img src="https://avatars.githubusercontent.com/u/191335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peppy"><b>Dean Herbert</b></a><br><sub>&#64;peppy</sub></td>
-<td align="right"><b>5,265</b></td>
+<td align="right"><b>5,278</b></td>
 <td align="right">89</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/marcan"><img src="https://avatars.githubusercontent.com/u/98387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcan"><b>Hector Martin</b></a><br><sub>&#64;marcan</sub></td>
-<td align="right"><b>5,146</b></td>
+<td align="right"><b>5,147</b></td>
 <td align="right">92</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -192,42 +192,42 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/kazupon"><img src="https://avatars.githubusercontent.com/u/72989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kazupon"><b>kazuya kawaguchi</b></a><br><sub>&#64;kazupon</sub></td>
-<td align="right"><b>4,376</b></td>
+<td align="right"><b>4,375</b></td>
 <td align="right">354</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/TaroYamada08"><img src="https://avatars.githubusercontent.com/u/26717838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaroYamada08"><b>Taro Yamada</b></a><br><sub>&#64;TaroYamada08</sub></td>
-<td align="right"><b>4,283</b></td>
-<td align="right">193</td>
-<td><sub>Tokyo, Japan</sub></td>
+<td><a href="https://github.com/yusukebe"><img src="https://avatars.githubusercontent.com/u/10682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusukebe"><b>Yusuke Wada</b></a><br><sub>&#64;yusukebe</sub></td>
+<td align="right"><b>4,148</b></td>
+<td align="right">380</td>
+<td><sub>Yokohama, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/yusukebe"><img src="https://avatars.githubusercontent.com/u/10682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusukebe"><b>Yusuke Wada</b></a><br><sub>&#64;yusukebe</sub></td>
-<td align="right"><b>4,149</b></td>
-<td align="right">379</td>
-<td><sub>Yokohama, Japan</sub></td>
+<td><a href="https://github.com/hoshinolina"><img src="https://avatars.githubusercontent.com/u/102031928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoshinolina"><b>Hoshino Lina</b></a><br><sub>&#64;hoshinolina</sub></td>
+<td align="right"><b>4,141</b></td>
+<td align="right">52</td>
+<td><sub>Tokyo</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/neuecc"><img src="https://avatars.githubusercontent.com/u/46207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neuecc"><b>Yoshifumi Kawai</b></a><br><sub>&#64;neuecc</sub></td>
-<td align="right"><b>4,142</b></td>
+<td align="right"><b>4,139</b></td>
 <td align="right">60</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/hoshinolina"><img src="https://avatars.githubusercontent.com/u/102031928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoshinolina"><b>Hoshino Lina</b></a><br><sub>&#64;hoshinolina</sub></td>
-<td align="right"><b>4,140</b></td>
-<td align="right">52</td>
-<td><sub>Tokyo</sub></td>
+<td><a href="https://github.com/TaroYamada08"><img src="https://avatars.githubusercontent.com/u/26717838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaroYamada08"><b>Taro Yamada</b></a><br><sub>&#64;TaroYamada08</sub></td>
+<td align="right"><b>4,130</b></td>
+<td align="right">194</td>
+<td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/blueimp"><img src="https://avatars.githubusercontent.com/u/244586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blueimp"><b>Sebastian Tschan</b></a><br><sub>&#64;blueimp</sub></td>
-<td align="right"><b>4,067</b></td>
+<td align="right"><b>4,066</b></td>
 <td align="right">35</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -241,28 +241,28 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/kevinzhow"><img src="https://avatars.githubusercontent.com/u/1156192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinzhow"><b>Kevin</b></a><br><sub>&#64;kevinzhow</sub></td>
-<td align="right"><b>3,917</b></td>
+<td align="right"><b>3,916</b></td>
 <td align="right">120</td>
 <td><sub>Koshigaya, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/unhappychoice"><img src="https://avatars.githubusercontent.com/u/5608948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unhappychoice"><b>Yuji Ueki</b></a><br><sub>&#64;unhappychoice</sub></td>
-<td align="right"><b>3,734</b></td>
+<td align="right"><b>3,735</b></td>
 <td align="right">56</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/shu223"><img src="https://avatars.githubusercontent.com/u/587614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shu223"><b>Shuichi Tsutsumi</b></a><br><sub>&#64;shu223</sub></td>
-<td align="right"><b>3,529</b></td>
+<td align="right"><b>3,530</b></td>
 <td align="right">77</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/pilcrowonpaper"><img src="https://avatars.githubusercontent.com/u/80624252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pilcrowonpaper"><b>Pilcrow</b></a><br><sub>&#64;pilcrowonpaper</sub></td>
-<td align="right"><b>3,132</b></td>
+<td align="right"><b>3,151</b></td>
 <td align="right">61</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/mame"><img src="https://avatars.githubusercontent.com/u/21557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mame"><b>Yusuke Endoh</b></a><br><sub>&#64;mame</sub></td>
 <td align="right"><b>3,000</b></td>
-<td align="right">205</td>
+<td align="right">206</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/Sen-Takatsuki"><img src="https://avatars.githubusercontent.com/u/68904509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sen-Takatsuki"><b>Yoshimura Eto</b></a><br><sub>&#64;Sen-Takatsuki</sub></td>
-<td align="right"><b>2,826</b></td>
+<td align="right"><b>2,824</b></td>
 <td align="right">12</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -331,17 +331,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/mariotaku"><img src="https://avatars.githubusercontent.com/u/830358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariotaku"><b>Mariotaku</b></a><br><sub>&#64;mariotaku</sub></td>
-<td align="right"><b>2,314</b></td>
-<td align="right">158</td>
-<td><sub>Tokyo, Japan</sub></td>
+<td><a href="https://github.com/bee-san"><img src="https://avatars.githubusercontent.com/u/10378052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bee-san"><b>Autumn (Bee)</b></a><br><sub>&#64;bee-san</sub></td>
+<td align="right"><b>2,318</b></td>
+<td align="right">272</td>
+<td><sub>Tokyo</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/bee-san"><img src="https://avatars.githubusercontent.com/u/10378052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bee-san"><b>Autumn (Bee)</b></a><br><sub>&#64;bee-san</sub></td>
-<td align="right"><b>2,310</b></td>
-<td align="right">270</td>
-<td><sub>Tokyo</sub></td>
+<td><a href="https://github.com/mariotaku"><img src="https://avatars.githubusercontent.com/u/830358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariotaku"><b>Mariotaku</b></a><br><sub>&#64;mariotaku</sub></td>
+<td align="right"><b>2,313</b></td>
+<td align="right">158</td>
+<td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/ClaerDev"><img src="https://avatars.githubusercontent.com/u/296335545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClaerDev"><b>Takashi Hagiwara</b></a><br><sub>&#64;ClaerDev</sub></td>
-<td align="right"><b>2,261</b></td>
+<td align="right"><b>2,269</b></td>
 <td align="right">14</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -381,14 +381,14 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/unmitra"><img src="https://avatars.githubusercontent.com/u/8395463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unmitra"><b>unmitra</b></a><br><sub>&#64;unmitra</sub></td>
-<td align="right"><b>2,109</b></td>
+<td align="right"><b>2,107</b></td>
 <td align="right">5</td>
 <td><sub>京都市</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/brettwooldridge"><img src="https://avatars.githubusercontent.com/u/1538661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brettwooldridge"><b>Brett Wooldridge</b></a><br><sub>&#64;brettwooldridge</sub></td>
-<td align="right"><b>2,005</b></td>
+<td align="right"><b>2,006</b></td>
 <td align="right">96</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -402,57 +402,57 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/rhysd"><img src="https://avatars.githubusercontent.com/u/823277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhysd"><b>Linda&#95;pp</b></a><br><sub>&#64;rhysd</sub></td>
-<td align="right"><b>1,953</b></td>
+<td align="right"><b>1,954</b></td>
 <td align="right">595</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/eltociear"><img src="https://avatars.githubusercontent.com/u/22633385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltociear"><b>Ikko Eltociear Ashimine</b></a><br><sub>&#64;eltociear</sub></td>
+<td align="right"><b>1,920</b></td>
+<td align="right">372</td>
+<td><sub>Tokyo, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/rikusato0"><img src="https://avatars.githubusercontent.com/u/61879623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rikusato0"><b>Riku Sato</b></a><br><sub>&#64;rikusato0</sub></td>
 <td align="right"><b>1,917</b></td>
 <td align="right">42</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
-<td><a href="https://github.com/eltociear"><img src="https://avatars.githubusercontent.com/u/22633385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltociear"><b>Ikko Eltociear Ashimine</b></a><br><sub>&#64;eltociear</sub></td>
-<td align="right"><b>1,909</b></td>
-<td align="right">323</td>
-<td><sub>Tokyo, Japan</sub></td>
-</tr>
-<tr>
 <td align="right">58</td>
 <td><a href="https://github.com/mizchi"><img src="https://avatars.githubusercontent.com/u/73962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mizchi"><b>Kotaro Chikuba</b></a><br><sub>&#64;mizchi</sub></td>
 <td align="right"><b>1,903</b></td>
-<td align="right">705</td>
+<td align="right">707</td>
 <td><sub>Tokyo/Japan</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/SAWARATSUKI"><img src="https://avatars.githubusercontent.com/u/64746703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SAWARATSUKI"><b>SAWARATSUKI</b></a><br><sub>&#64;SAWARATSUKI</sub></td>
-<td align="right"><b>1,903</b></td>
+<td align="right"><b>1,902</b></td>
 <td align="right">5</td>
 <td><sub>JP</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/gkjohnson"><img src="https://avatars.githubusercontent.com/u/734200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gkjohnson"><b>Garrett Johnson</b></a><br><sub>&#64;gkjohnson</sub></td>
-<td align="right"><b>1,873</b></td>
+<td align="right"><b>1,874</b></td>
 <td align="right">120</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/reyani-dev"><img src="https://avatars.githubusercontent.com/u/43996450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reyani-dev"><b>Reyani</b></a><br><sub>&#64;reyani-dev</sub></td>
-<td align="right"><b>1,847</b></td>
-<td align="right">0</td>
+<td><a href="https://github.com/seratch"><img src="https://avatars.githubusercontent.com/u/19658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seratch"><b>Kazuhiro Sera</b></a><br><sub>&#64;seratch</sub></td>
+<td align="right"><b>1,845</b></td>
+<td align="right">299</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/seratch"><img src="https://avatars.githubusercontent.com/u/19658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seratch"><b>Kazuhiro Sera</b></a><br><sub>&#64;seratch</sub></td>
-<td align="right"><b>1,845</b></td>
-<td align="right">299</td>
+<td><a href="https://github.com/reyani-dev"><img src="https://avatars.githubusercontent.com/u/43996450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reyani-dev"><b>Reyani</b></a><br><sub>&#64;reyani-dev</sub></td>
+<td align="right"><b>1,842</b></td>
+<td align="right">0</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/AkihiroSuda"><img src="https://avatars.githubusercontent.com/u/9248427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkihiroSuda"><b>Akihiro Suda</b></a><br><sub>&#64;AkihiroSuda</sub></td>
-<td align="right"><b>1,799</b></td>
+<td align="right"><b>1,802</b></td>
 <td align="right">331</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/TapXWorld"><img src="https://avatars.githubusercontent.com/u/3353541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TapXWorld"><b>TapXWorld</b></a><br><sub>&#64;TapXWorld</sub></td>
-<td align="right"><b>1,729</b></td>
+<td align="right"><b>1,731</b></td>
 <td align="right">15</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -521,7 +521,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/glzjin"><img src="https://avatars.githubusercontent.com/u/7975407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glzjin"><b>glzjin</b></a><br><sub>&#64;glzjin</sub></td>
-<td align="right"><b>1,679</b></td>
+<td align="right"><b>1,682</b></td>
 <td align="right">214</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/kazuho"><img src="https://avatars.githubusercontent.com/u/41567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kazuho"><b>Kazuho Oku</b></a><br><sub>&#64;kazuho</sub></td>
-<td align="right"><b>1,603</b></td>
+<td align="right"><b>1,602</b></td>
 <td align="right">165</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -619,7 +619,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/baku89"><img src="https://avatars.githubusercontent.com/u/2124392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baku89"><b>Baku Hashimoto</b></a><br><sub>&#64;baku89</sub></td>
-<td align="right"><b>1,346</b></td>
+<td align="right"><b>1,347</b></td>
 <td align="right">118</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -661,7 +661,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/itchyny"><img src="https://avatars.githubusercontent.com/u/375258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itchyny"><b>itchyny</b></a><br><sub>&#64;itchyny</sub></td>
-<td align="right"><b>1,265</b></td>
+<td align="right"><b>1,266</b></td>
 <td align="right">264</td>
 <td><sub>Kyoto, Japan</sub></td>
 </tr>
@@ -682,7 +682,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/sumimakito"><img src="https://avatars.githubusercontent.com/u/5277268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sumimakito"><b>Makito</b></a><br><sub>&#64;sumimakito</sub></td>
-<td align="right"><b>1,257</b></td>
+<td align="right"><b>1,258</b></td>
 <td align="right">151</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -898,16 +898,16 @@
 </tr>
 <tr>
 <td align="right">126</td>
-<td><a href="https://github.com/plouc"><img src="https://avatars.githubusercontent.com/u/501642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plouc"><b>Raphaël Benitte</b></a><br><sub>&#64;plouc</sub></td>
+<td><a href="https://github.com/BrambleXu"><img src="https://avatars.githubusercontent.com/u/10768193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrambleXu"><b>Ryo</b></a><br><sub>&#64;BrambleXu</sub></td>
 <td align="right"><b>1,045</b></td>
-<td align="right">101</td>
+<td align="right">44</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
 <td align="right">127</td>
-<td><a href="https://github.com/BrambleXu"><img src="https://avatars.githubusercontent.com/u/10768193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrambleXu"><b>Ryo</b></a><br><sub>&#64;BrambleXu</sub></td>
-<td align="right"><b>1,045</b></td>
-<td align="right">44</td>
+<td><a href="https://github.com/plouc"><img src="https://avatars.githubusercontent.com/u/501642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plouc"><b>Raphaël Benitte</b></a><br><sub>&#64;plouc</sub></td>
+<td align="right"><b>1,043</b></td>
+<td align="right">101</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
@@ -920,7 +920,7 @@
 <tr>
 <td align="right">129</td>
 <td><a href="https://github.com/cambecc"><img src="https://avatars.githubusercontent.com/u/3368530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cambecc"><b>Cameron Beccario</b></a><br><sub>&#64;cambecc</sub></td>
-<td align="right"><b>1,035</b></td>
+<td align="right"><b>1,036</b></td>
 <td align="right">12</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -1011,7 +1011,7 @@
 <tr>
 <td align="right">142</td>
 <td><a href="https://github.com/ryo-ma"><img src="https://avatars.githubusercontent.com/u/6661165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryo-ma"><b>ryo-ma</b></a><br><sub>&#64;ryo-ma</sub></td>
-<td align="right"><b>973</b></td>
+<td align="right"><b>972</b></td>
 <td align="right">79</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -1115,17 +1115,17 @@
 </tr>
 <tr>
 <td align="right">157</td>
-<td><a href="https://github.com/vvakame"><img src="https://avatars.githubusercontent.com/u/125332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vvakame"><b>Masahiro Wakame</b></a><br><sub>&#64;vvakame</sub></td>
-<td align="right"><b>892</b></td>
-<td align="right">204</td>
-<td><sub>Tokyo, Japan</sub></td>
-</tr>
-<tr>
-<td align="right">158</td>
 <td><a href="https://github.com/HlaingTinHtun"><img src="https://avatars.githubusercontent.com/u/16604219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HlaingTinHtun"><b>Hlaing Tin Htun</b></a><br><sub>&#64;HlaingTinHtun</sub></td>
 <td align="right"><b>891</b></td>
 <td align="right">112</td>
 <td><sub>Osaka</sub></td>
+</tr>
+<tr>
+<td align="right">158</td>
+<td><a href="https://github.com/vvakame"><img src="https://avatars.githubusercontent.com/u/125332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vvakame"><b>Masahiro Wakame</b></a><br><sub>&#64;vvakame</sub></td>
+<td align="right"><b>889</b></td>
+<td align="right">204</td>
+<td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">159</td>
@@ -1249,7 +1249,7 @@
 <tr>
 <td align="right">176</td>
 <td><a href="https://github.com/kitao"><img src="https://avatars.githubusercontent.com/u/678802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitao"><b>Takashi Kitao</b></a><br><sub>&#64;kitao</sub></td>
-<td align="right"><b>841</b></td>
+<td align="right"><b>839</b></td>
 <td align="right">41</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -1360,24 +1360,24 @@
 </tr>
 <tr>
 <td align="right">192</td>
-<td><a href="https://github.com/miurla"><img src="https://avatars.githubusercontent.com/u/3412179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miurla"><b>Yoshiki Miura</b></a><br><sub>&#64;miurla</sub></td>
-<td align="right"><b>796</b></td>
-<td align="right">13</td>
-<td><sub>Tokyo</sub></td>
-</tr>
-<tr>
-<td align="right">193</td>
 <td><a href="https://github.com/zchee"><img src="https://avatars.githubusercontent.com/u/6366270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zchee"><b>Koichi Shiraishi</b></a><br><sub>&#64;zchee</sub></td>
 <td align="right"><b>795</b></td>
 <td align="right">904</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">194</td>
+<td align="right">193</td>
 <td><a href="https://github.com/marty-suzuki"><img src="https://avatars.githubusercontent.com/u/2082134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marty-suzuki"><b>Taiki Suzuki</b></a><br><sub>&#64;marty-suzuki</sub></td>
 <td align="right"><b>795</b></td>
 <td align="right">80</td>
 <td><sub>Tokyo, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">194</td>
+<td><a href="https://github.com/miurla"><img src="https://avatars.githubusercontent.com/u/3412179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miurla"><b>Yoshiki Miura</b></a><br><sub>&#64;miurla</sub></td>
+<td align="right"><b>794</b></td>
+<td align="right">13</td>
+<td><sub>Tokyo</sub></td>
 </tr>
 <tr>
 <td align="right">195</td>
@@ -1402,17 +1402,17 @@
 </tr>
 <tr>
 <td align="right">198</td>
-<td><a href="https://github.com/ota-meshi"><img src="https://avatars.githubusercontent.com/u/16508807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ota-meshi"><b>Yosuke Ota</b></a><br><sub>&#64;ota-meshi</sub></td>
-<td align="right"><b>780</b></td>
-<td align="right">190</td>
-<td><sub>Kanagawa, Japan</sub></td>
-</tr>
-<tr>
-<td align="right">199</td>
 <td><a href="https://github.com/Kazuhito00"><img src="https://avatars.githubusercontent.com/u/37477845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kazuhito00"><b>KazuhitoTakahashi</b></a><br><sub>&#64;Kazuhito00</sub></td>
 <td align="right"><b>779</b></td>
 <td align="right">354</td>
 <td><sub>Aichi, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">199</td>
+<td><a href="https://github.com/ota-meshi"><img src="https://avatars.githubusercontent.com/u/16508807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ota-meshi"><b>Yosuke Ota</b></a><br><sub>&#64;ota-meshi</sub></td>
+<td align="right"><b>778</b></td>
+<td align="right">190</td>
+<td><sub>Kanagawa, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">200</td>
@@ -1437,52 +1437,52 @@
 </tr>
 <tr>
 <td align="right">203</td>
-<td><a href="https://github.com/andrewmd5"><img src="https://avatars.githubusercontent.com/u/1297077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewmd5"><b>Andrew Sampson</b></a><br><sub>&#64;andrewmd5</sub></td>
-<td align="right"><b>766</b></td>
-<td align="right">131</td>
-<td><sub>Japan</sub></td>
-</tr>
-<tr>
-<td align="right">204</td>
 <td><a href="https://github.com/farseerfc"><img src="https://avatars.githubusercontent.com/u/861563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farseerfc"><b>Jiachen Yang</b></a><br><sub>&#64;farseerfc</sub></td>
 <td align="right"><b>766</b></td>
 <td align="right">97</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">204</td>
 <td><a href="https://github.com/tachibanana"><img src="https://avatars.githubusercontent.com/u/11882869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tachibanana"><b>Tachiba Nana</b></a><br><sub>&#64;tachibanana</sub></td>
 <td align="right"><b>766</b></td>
 <td align="right">35</td>
 <td><sub>Kyoto, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">205</td>
 <td><a href="https://github.com/yusugomori"><img src="https://avatars.githubusercontent.com/u/770299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusugomori"><b>Yusuke Sugomori</b></a><br><sub>&#64;yusugomori</sub></td>
 <td align="right"><b>764</b></td>
 <td align="right">47</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
-<td align="right">207</td>
-<td><a href="https://github.com/k1LoW"><img src="https://avatars.githubusercontent.com/u/57114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k1LoW"><b>Ken’ichiro Oyama</b></a><br><sub>&#64;k1LoW</sub></td>
-<td align="right"><b>762</b></td>
-<td align="right">375</td>
-<td><sub>Fukuoka, JAPAN</sub></td>
+<td align="right">206</td>
+<td><a href="https://github.com/andrewmd5"><img src="https://avatars.githubusercontent.com/u/1297077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewmd5"><b>Andrew Sampson</b></a><br><sub>&#64;andrewmd5</sub></td>
+<td align="right"><b>763</b></td>
+<td align="right">131</td>
+<td><sub>Japan</sub></td>
 </tr>
 <tr>
-<td align="right">208</td>
+<td align="right">207</td>
 <td><a href="https://github.com/norbusan"><img src="https://avatars.githubusercontent.com/u/1735589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norbusan"><b>Norbert Preining</b></a><br><sub>&#64;norbusan</sub></td>
 <td align="right"><b>762</b></td>
 <td align="right">103</td>
 <td><sub>Vienna, Austria and Ishikawa, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
+<td align="right">208</td>
 <td><a href="https://github.com/hewigovens"><img src="https://avatars.githubusercontent.com/u/360470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hewigovens"><b>Tao Xu</b></a><br><sub>&#64;hewigovens</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">170</td>
 <td><sub>Tokyo</sub></td>
+</tr>
+<tr>
+<td align="right">209</td>
+<td><a href="https://github.com/k1LoW"><img src="https://avatars.githubusercontent.com/u/57114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k1LoW"><b>Ken’ichiro Oyama</b></a><br><sub>&#64;k1LoW</sub></td>
+<td align="right"><b>759</b></td>
+<td align="right">375</td>
+<td><sub>Fukuoka, JAPAN</sub></td>
 </tr>
 <tr>
 <td align="right">210</td>
@@ -1683,7 +1683,7 @@
 <tr>
 <td align="right">238</td>
 <td><a href="https://github.com/heruoxin"><img src="https://avatars.githubusercontent.com/u/1999794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heruoxin"><b>little&#95;cup</b></a><br><sub>&#64;heruoxin</sub></td>
-<td align="right"><b>705</b></td>
+<td align="right"><b>707</b></td>
 <td align="right">31</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -1794,17 +1794,17 @@
 </tr>
 <tr>
 <td align="right">254</td>
-<td><a href="https://github.com/cjwirth"><img src="https://avatars.githubusercontent.com/u/1579644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjwirth"><b>Caesar Wirth</b></a><br><sub>&#64;cjwirth</sub></td>
-<td align="right"><b>667</b></td>
-<td align="right">39</td>
-<td><sub>Sapporo, Japan</sub></td>
-</tr>
-<tr>
-<td align="right">255</td>
 <td><a href="https://github.com/giginet"><img src="https://avatars.githubusercontent.com/u/147051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giginet"><b>Kohki Miki</b></a><br><sub>&#64;giginet</sub></td>
 <td align="right"><b>666</b></td>
 <td align="right">324</td>
 <td><sub>Tokyo, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">255</td>
+<td><a href="https://github.com/cjwirth"><img src="https://avatars.githubusercontent.com/u/1579644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjwirth"><b>Caesar Wirth</b></a><br><sub>&#64;cjwirth</sub></td>
+<td align="right"><b>666</b></td>
+<td align="right">39</td>
+<td><sub>Sapporo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">256</td>
@@ -1850,45 +1850,45 @@
 </tr>
 <tr>
 <td align="right">262</td>
+<td><a href="https://github.com/rukamori"><img src="https://avatars.githubusercontent.com/u/107134739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rukamori"><b>morieeattonkatsu</b></a><br><sub>&#64;rukamori</sub></td>
+<td align="right"><b>652</b></td>
+<td align="right">28</td>
+<td><sub>Osaka Prefecture, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">263</td>
 <td><a href="https://github.com/asukaminato0721"><img src="https://avatars.githubusercontent.com/u/30024051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asukaminato0721"><b>Asuka Minato</b></a><br><sub>&#64;asukaminato0721</sub></td>
 <td align="right"><b>651</b></td>
 <td align="right">208</td>
 <td><sub>kanagawa</sub></td>
 </tr>
 <tr>
-<td align="right">263</td>
+<td align="right">264</td>
 <td><a href="https://github.com/try0"><img src="https://avatars.githubusercontent.com/u/17096601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/try0"><b>try0</b></a><br><sub>&#64;try0</sub></td>
 <td align="right"><b>651</b></td>
 <td align="right">53</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
-<td align="right">264</td>
+<td align="right">265</td>
 <td><a href="https://github.com/tmk"><img src="https://avatars.githubusercontent.com/u/424590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmk"><b>hasu&#64;tmk</b></a><br><sub>&#64;tmk</sub></td>
 <td align="right"><b>648</b></td>
 <td align="right">49</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">265</td>
-<td><a href="https://github.com/rukamori"><img src="https://avatars.githubusercontent.com/u/107134739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rukamori"><b>morieeattonkatsu</b></a><br><sub>&#64;rukamori</sub></td>
-<td align="right"><b>644</b></td>
-<td align="right">28</td>
-<td><sub>Osaka Prefecture, Japan</sub></td>
-</tr>
-<tr>
 <td align="right">266</td>
-<td><a href="https://github.com/hadashiA"><img src="https://avatars.githubusercontent.com/u/727159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadashiA"><b>hadashiA</b></a><br><sub>&#64;hadashiA</sub></td>
-<td align="right"><b>642</b></td>
-<td align="right">136</td>
-<td><sub>Japan</sub></td>
-</tr>
-<tr>
-<td align="right">267</td>
 <td><a href="https://github.com/kou"><img src="https://avatars.githubusercontent.com/u/27350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kou"><b>Sutou Kouhei</b></a><br><sub>&#64;kou</sub></td>
 <td align="right"><b>641</b></td>
 <td align="right">443</td>
 <td><sub>Tokyo, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">267</td>
+<td><a href="https://github.com/hadashiA"><img src="https://avatars.githubusercontent.com/u/727159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadashiA"><b>hadashiA</b></a><br><sub>&#64;hadashiA</sub></td>
+<td align="right"><b>641</b></td>
+<td align="right">136</td>
+<td><sub>Japan</sub></td>
 </tr>
 <tr>
 <td align="right">268</td>
@@ -1969,17 +1969,17 @@
 </tr>
 <tr>
 <td align="right">279</td>
-<td><a href="https://github.com/dreamhunter2333"><img src="https://avatars.githubusercontent.com/u/32295532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreamhunter2333"><b>Dream Hunter</b></a><br><sub>&#64;dreamhunter2333</sub></td>
-<td align="right"><b>619</b></td>
-<td align="right">123</td>
-<td><sub>Tokyo</sub></td>
-</tr>
-<tr>
-<td align="right">280</td>
 <td><a href="https://github.com/RenaudRohlinger"><img src="https://avatars.githubusercontent.com/u/15867665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RenaudRohlinger"><b>Renaud Rohlinger</b></a><br><sub>&#64;RenaudRohlinger</sub></td>
 <td align="right"><b>619</b></td>
 <td align="right">47</td>
 <td><sub>Japan</sub></td>
+</tr>
+<tr>
+<td align="right">280</td>
+<td><a href="https://github.com/dreamhunter2333"><img src="https://avatars.githubusercontent.com/u/32295532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreamhunter2333"><b>Dream Hunter</b></a><br><sub>&#64;dreamhunter2333</sub></td>
+<td align="right"><b>618</b></td>
+<td align="right">123</td>
+<td><sub>Tokyo</sub></td>
 </tr>
 <tr>
 <td align="right">281</td>
@@ -2067,31 +2067,31 @@
 </tr>
 <tr>
 <td align="right">293</td>
-<td><a href="https://github.com/huydx"><img src="https://avatars.githubusercontent.com/u/535718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huydx"><b>huydx</b></a><br><sub>&#64;huydx</sub></td>
-<td align="right"><b>597</b></td>
-<td align="right">133</td>
-<td><sub>Tokyo</sub></td>
-</tr>
-<tr>
-<td align="right">294</td>
 <td><a href="https://github.com/hiyohiyo"><img src="https://avatars.githubusercontent.com/u/3816714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiyohiyo"><b>Noriyuki Miyazaki</b></a><br><sub>&#64;hiyohiyo</sub></td>
 <td align="right"><b>597</b></td>
 <td align="right">13</td>
 <td><sub>Sappporo, Hokkaido, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">295</td>
+<td align="right">294</td>
 <td><a href="https://github.com/proppy"><img src="https://avatars.githubusercontent.com/u/5268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/proppy"><b>Johan Euphrosine</b></a><br><sub>&#64;proppy</sub></td>
 <td align="right"><b>596</b></td>
 <td align="right">288</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
-<td align="right">296</td>
+<td align="right">295</td>
 <td><a href="https://github.com/mizzy"><img src="https://avatars.githubusercontent.com/u/3620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mizzy"><b>Gosuke Miyashita</b></a><br><sub>&#64;mizzy</sub></td>
 <td align="right"><b>596</b></td>
 <td align="right">252</td>
 <td><sub>Kanagawa, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">296</td>
+<td><a href="https://github.com/huydx"><img src="https://avatars.githubusercontent.com/u/535718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huydx"><b>huydx</b></a><br><sub>&#64;huydx</sub></td>
+<td align="right"><b>596</b></td>
+<td align="right">133</td>
+<td><sub>Tokyo</sub></td>
 </tr>
 <tr>
 <td align="right">297</td>
@@ -2256,24 +2256,24 @@
 </tr>
 <tr>
 <td align="right">320</td>
-<td><a href="https://github.com/shirou"><img src="https://avatars.githubusercontent.com/u/177213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shirou"><b>shirou</b></a><br><sub>&#64;shirou</sub></td>
-<td align="right"><b>559</b></td>
-<td align="right">175</td>
-<td><sub>Tokyo</sub></td>
-</tr>
-<tr>
-<td align="right">321</td>
 <td><a href="https://github.com/kenjis"><img src="https://avatars.githubusercontent.com/u/87955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenjis"><b>kenjis</b></a><br><sub>&#64;kenjis</sub></td>
 <td align="right"><b>558</b></td>
 <td align="right">250</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
+<td align="right">321</td>
 <td><a href="https://github.com/shinh"><img src="https://avatars.githubusercontent.com/u/29770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shinh"><b>Shinichiro Hamaji</b></a><br><sub>&#64;shinh</sub></td>
 <td align="right"><b>558</b></td>
 <td align="right">84</td>
 <td><sub>Tokyo, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">322</td>
+<td><a href="https://github.com/shirou"><img src="https://avatars.githubusercontent.com/u/177213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shirou"><b>shirou</b></a><br><sub>&#64;shirou</sub></td>
+<td align="right"><b>557</b></td>
+<td align="right">175</td>
+<td><sub>Tokyo</sub></td>
 </tr>
 <tr>
 <td align="right">323</td>
@@ -2313,7 +2313,7 @@
 <tr>
 <td align="right">328</td>
 <td><a href="https://github.com/shimat"><img src="https://avatars.githubusercontent.com/u/4434824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shimat"><b>shimat</b></a><br><sub>&#64;shimat</sub></td>
-<td align="right"><b>555</b></td>
+<td align="right"><b>554</b></td>
 <td align="right">83</td>
 <td><sub>Sapporo, Japan</sub></td>
 </tr>
@@ -2417,31 +2417,31 @@
 </tr>
 <tr>
 <td align="right">343</td>
-<td><a href="https://github.com/yamadashy"><img src="https://avatars.githubusercontent.com/u/5019072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yamadashy"><b>Kazuki Yamada</b></a><br><sub>&#64;yamadashy</sub></td>
-<td align="right"><b>537</b></td>
-<td align="right">54</td>
-<td><sub>Tokyo/Japan</sub></td>
-</tr>
-<tr>
-<td align="right">344</td>
 <td><a href="https://github.com/1024jp"><img src="https://avatars.githubusercontent.com/u/1165044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1024jp"><b>1024jp</b></a><br><sub>&#64;1024jp</sub></td>
 <td align="right"><b>537</b></td>
 <td align="right">43</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">345</td>
+<td align="right">344</td>
 <td><a href="https://github.com/Hiroshiba"><img src="https://avatars.githubusercontent.com/u/4987327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hiroshiba"><b>Hiroshiba</b></a><br><sub>&#64;Hiroshiba</sub></td>
 <td align="right"><b>536</b></td>
 <td align="right">209</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
-<td align="right">346</td>
+<td align="right">345</td>
 <td><a href="https://github.com/t-matsudate"><img src="https://avatars.githubusercontent.com/u/41981585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t-matsudate"><b>松舘 剛志</b></a><br><sub>&#64;t-matsudate</sub></td>
 <td align="right"><b>535</b></td>
 <td align="right">8</td>
 <td><sub>Japan</sub></td>
+</tr>
+<tr>
+<td align="right">346</td>
+<td><a href="https://github.com/yamadashy"><img src="https://avatars.githubusercontent.com/u/5019072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yamadashy"><b>Kazuki Yamada</b></a><br><sub>&#64;yamadashy</sub></td>
+<td align="right"><b>534</b></td>
+<td align="right">54</td>
+<td><sub>Tokyo/Japan</sub></td>
 </tr>
 <tr>
 <td align="right">347</td>
@@ -2466,17 +2466,17 @@
 </tr>
 <tr>
 <td align="right">350</td>
-<td><a href="https://github.com/mooz"><img src="https://avatars.githubusercontent.com/u/40159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mooz"><b>Masafumi Oyamada</b></a><br><sub>&#64;mooz</sub></td>
-<td align="right"><b>529</b></td>
-<td align="right">73</td>
-<td><sub>Japan</sub></td>
-</tr>
-<tr>
-<td align="right">351</td>
 <td><a href="https://github.com/shuiRong"><img src="https://avatars.githubusercontent.com/u/16076993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shuiRong"><b>shuirong</b></a><br><sub>&#64;shuiRong</sub></td>
 <td align="right"><b>529</b></td>
 <td align="right">55</td>
 <td><sub>Tokyo, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">351</td>
+<td><a href="https://github.com/mooz"><img src="https://avatars.githubusercontent.com/u/40159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mooz"><b>Masafumi Oyamada</b></a><br><sub>&#64;mooz</sub></td>
+<td align="right"><b>528</b></td>
+<td align="right">73</td>
+<td><sub>Japan</sub></td>
 </tr>
 <tr>
 <td align="right">352</td>
@@ -2509,7 +2509,7 @@
 <tr>
 <td align="right">356</td>
 <td><a href="https://github.com/KOBA789"><img src="https://avatars.githubusercontent.com/u/239637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KOBA789"><b>KOBA789</b></a><br><sub>&#64;KOBA789</sub></td>
-<td align="right"><b>518</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">239</td>
 <td><sub>Ibaraki, Japan</sub></td>
 </tr>
@@ -2908,7 +2908,7 @@
 <tr>
 <td align="right">413</td>
 <td><a href="https://github.com/piroor"><img src="https://avatars.githubusercontent.com/u/70062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piroor"><b>YUKI &quot;Piro&quot; Hiroshi</b></a><br><sub>&#64;piroor</sub></td>
-<td align="right"><b>462</b></td>
+<td align="right"><b>461</b></td>
 <td align="right">179</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -2998,17 +2998,17 @@
 </tr>
 <tr>
 <td align="right">426</td>
-<td><a href="https://github.com/AAkira"><img src="https://avatars.githubusercontent.com/u/3386962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AAkira"><b>Akira Aratani</b></a><br><sub>&#64;AAkira</sub></td>
-<td align="right"><b>441</b></td>
-<td align="right">54</td>
-<td><sub>Tokyo, Japan</sub></td>
-</tr>
-<tr>
-<td align="right">427</td>
 <td><a href="https://github.com/hokaccha"><img src="https://avatars.githubusercontent.com/u/39471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hokaccha"><b>Kazuhito Hokamura</b></a><br><sub>&#64;hokaccha</sub></td>
 <td align="right"><b>440</b></td>
 <td align="right">224</td>
 <td><sub>Tokyo. Japan</sub></td>
+</tr>
+<tr>
+<td align="right">427</td>
+<td><a href="https://github.com/AAkira"><img src="https://avatars.githubusercontent.com/u/3386962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AAkira"><b>Akira Aratani</b></a><br><sub>&#64;AAkira</sub></td>
+<td align="right"><b>440</b></td>
+<td align="right">54</td>
+<td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">428</td>
@@ -3068,17 +3068,17 @@
 </tr>
 <tr>
 <td align="right">436</td>
-<td><a href="https://github.com/fujiwara"><img src="https://avatars.githubusercontent.com/u/67804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fujiwara"><b>FUJIWARA Shunichiro</b></a><br><sub>&#64;fujiwara</sub></td>
-<td align="right"><b>432</b></td>
-<td align="right">257</td>
-<td><sub>Kanagawa, Japan</sub></td>
-</tr>
-<tr>
-<td align="right">437</td>
 <td><a href="https://github.com/YuriSizuku"><img src="https://avatars.githubusercontent.com/u/15275959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuriSizuku"><b>DevSeed</b></a><br><sub>&#64;YuriSizuku</sub></td>
 <td align="right"><b>432</b></td>
 <td align="right">37</td>
 <td><sub>Tokyo</sub></td>
+</tr>
+<tr>
+<td align="right">437</td>
+<td><a href="https://github.com/fujiwara"><img src="https://avatars.githubusercontent.com/u/67804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fujiwara"><b>FUJIWARA Shunichiro</b></a><br><sub>&#64;fujiwara</sub></td>
+<td align="right"><b>431</b></td>
+<td align="right">257</td>
+<td><sub>Kanagawa, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">438</td>
@@ -3124,17 +3124,17 @@
 </tr>
 <tr>
 <td align="right">444</td>
-<td><a href="https://github.com/kazeburo"><img src="https://avatars.githubusercontent.com/u/46764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kazeburo"><b>Masahiro Nagano</b></a><br><sub>&#64;kazeburo</sub></td>
-<td align="right"><b>428</b></td>
-<td align="right">227</td>
-<td><sub>yokohama, japan</sub></td>
-</tr>
-<tr>
-<td align="right">445</td>
 <td><a href="https://github.com/koki0702"><img src="https://avatars.githubusercontent.com/u/515809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koki0702"><b>Koki Saitoh</b></a><br><sub>&#64;koki0702</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">22</td>
 <td><sub>Tokyo</sub></td>
+</tr>
+<tr>
+<td align="right">445</td>
+<td><a href="https://github.com/kazeburo"><img src="https://avatars.githubusercontent.com/u/46764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kazeburo"><b>Masahiro Nagano</b></a><br><sub>&#64;kazeburo</sub></td>
+<td align="right"><b>427</b></td>
+<td align="right">227</td>
+<td><sub>yokohama, japan</sub></td>
 </tr>
 <tr>
 <td align="right">446</td>
@@ -3265,7 +3265,7 @@
 <tr>
 <td align="right">464</td>
 <td><a href="https://github.com/iAJue"><img src="https://avatars.githubusercontent.com/u/32321958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iAJue"><b>阿珏</b></a><br><sub>&#64;iAJue</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">27</td>
 <td><sub>Akihabara, Japan</sub></td>
 </tr>
@@ -4300,31 +4300,31 @@
 </tr>
 <tr>
 <td align="right">612</td>
-<td><a href="https://github.com/sachaos"><img src="https://avatars.githubusercontent.com/u/6121271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sachaos"><b>Takumasa Sakao</b></a><br><sub>&#64;sachaos</sub></td>
-<td align="right"><b>329</b></td>
-<td align="right">135</td>
-<td><sub>Tokyo</sub></td>
-</tr>
-<tr>
-<td align="right">613</td>
 <td><a href="https://github.com/ShisatoYano"><img src="https://avatars.githubusercontent.com/u/40762735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShisatoYano"><b>Shisato Yano</b></a><br><sub>&#64;ShisatoYano</sub></td>
 <td align="right"><b>329</b></td>
 <td align="right">115</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
-<td align="right">614</td>
+<td align="right">613</td>
 <td><a href="https://github.com/egisatoshi"><img src="https://avatars.githubusercontent.com/u/753926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egisatoshi"><b>Satoshi Egi</b></a><br><sub>&#64;egisatoshi</sub></td>
 <td align="right"><b>329</b></td>
 <td align="right">76</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">615</td>
+<td align="right">614</td>
 <td><a href="https://github.com/KyoheiG3"><img src="https://avatars.githubusercontent.com/u/5707132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KyoheiG3"><b>Kyohei Ito</b></a><br><sub>&#64;KyoheiG3</sub></td>
 <td align="right"><b>329</b></td>
 <td align="right">59</td>
 <td><sub>Tokyo, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">615</td>
+<td><a href="https://github.com/sachaos"><img src="https://avatars.githubusercontent.com/u/6121271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sachaos"><b>Takumasa Sakao</b></a><br><sub>&#64;sachaos</sub></td>
+<td align="right"><b>328</b></td>
+<td align="right">135</td>
+<td><sub>Tokyo</sub></td>
 </tr>
 <tr>
 <td align="right">616</td>
@@ -4461,66 +4461,66 @@
 </tr>
 <tr>
 <td align="right">635</td>
-<td><a href="https://github.com/mopemope"><img src="https://avatars.githubusercontent.com/u/22645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mopemope"><b>Yutaka Matsubara</b></a><br><sub>&#64;mopemope</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">140</td>
-<td><sub>Tokyo, Japan</sub></td>
-</tr>
-<tr>
-<td align="right">636</td>
 <td><a href="https://github.com/pwim"><img src="https://avatars.githubusercontent.com/u/30756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwim"><b>Paul McMahon</b></a><br><sub>&#64;pwim</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">117</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">637</td>
+<td align="right">636</td>
 <td><a href="https://github.com/takayama-lily"><img src="https://avatars.githubusercontent.com/u/12014361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takayama-lily"><b>takayama</b></a><br><sub>&#64;takayama-lily</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">35</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
-<td align="right">638</td>
+<td align="right">637</td>
 <td><a href="https://github.com/kodai100"><img src="https://avatars.githubusercontent.com/u/20334444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodai100"><b>Kodai Takao</b></a><br><sub>&#64;kodai100</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">118</td>
 <td><sub>Shibuya, Tokyo</sub></td>
 </tr>
 <tr>
-<td align="right">639</td>
+<td align="right">638</td>
 <td><a href="https://github.com/yukinaga"><img src="https://avatars.githubusercontent.com/u/1712826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yukinaga"><b>yuky&#95;az</b></a><br><sub>&#64;yukinaga</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">76</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">640</td>
+<td align="right">639</td>
 <td><a href="https://github.com/spinute"><img src="https://avatars.githubusercontent.com/u/6639012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spinute"><b>Pin</b></a><br><sub>&#64;spinute</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">66</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">641</td>
+<td align="right">640</td>
 <td><a href="https://github.com/Aixile"><img src="https://avatars.githubusercontent.com/u/4770853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aixile"><b>Yanghua Jin</b></a><br><sub>&#64;Aixile</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">33</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
-<td align="right">642</td>
+<td align="right">641</td>
 <td><a href="https://github.com/Pitu"><img src="https://avatars.githubusercontent.com/u/7425261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pitu"><b>Kana</b></a><br><sub>&#64;Pitu</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">23</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">643</td>
+<td align="right">642</td>
 <td><a href="https://github.com/wusyong"><img src="https://avatars.githubusercontent.com/u/8409985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wusyong"><b>Wu Yuwei</b></a><br><sub>&#64;wusyong</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">210</td>
 <td><sub>Tokyo</sub></td>
+</tr>
+<tr>
+<td align="right">643</td>
+<td><a href="https://github.com/mopemope"><img src="https://avatars.githubusercontent.com/u/22645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mopemope"><b>Yutaka Matsubara</b></a><br><sub>&#64;mopemope</sub></td>
+<td align="right"><b>319</b></td>
+<td align="right">140</td>
+<td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">644</td>
@@ -4986,24 +4986,24 @@
 </tr>
 <tr>
 <td align="right">710</td>
-<td><a href="https://github.com/takano32"><img src="https://avatars.githubusercontent.com/u/16088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takano32"><b>TAKANO Mitsuhiro</b></a><br><sub>&#64;takano32</sub></td>
-<td align="right"><b>297</b></td>
-<td align="right">508</td>
-<td><sub>Sakura, Chiba, Japan</sub></td>
-</tr>
-<tr>
-<td align="right">711</td>
 <td><a href="https://github.com/LISA-KOREA"><img src="https://avatars.githubusercontent.com/u/106958298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LISA-KOREA"><b>Lisa</b></a><br><sub>&#64;LISA-KOREA</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">44</td>
 <td><sub>Osaka 🇯🇵</sub></td>
 </tr>
 <tr>
-<td align="right">712</td>
+<td align="right">711</td>
 <td><a href="https://github.com/sotarok"><img src="https://avatars.githubusercontent.com/u/29064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sotarok"><b>Sotaro Karasawa</b></a><br><sub>&#64;sotarok</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">28</td>
 <td><sub>Tokyo, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">712</td>
+<td><a href="https://github.com/takano32"><img src="https://avatars.githubusercontent.com/u/16088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takano32"><b>TAKANO Mitsuhiro</b></a><br><sub>&#64;takano32</sub></td>
+<td align="right"><b>296</b></td>
+<td align="right">509</td>
+<td><sub>Sakura, Chiba, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">713</td>
@@ -5021,31 +5021,31 @@
 </tr>
 <tr>
 <td align="right">715</td>
-<td><a href="https://github.com/matanki-saito"><img src="https://avatars.githubusercontent.com/u/35730970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matanki-saito"><b>(&#42;&#96;・∀・´&#42;)</b></a><br><sub>&#64;matanki-saito</sub></td>
-<td align="right"><b>296</b></td>
-<td align="right">55</td>
-<td><sub>Japan Kanto-</sub></td>
-</tr>
-<tr>
-<td align="right">716</td>
 <td><a href="https://github.com/rdiankov"><img src="https://avatars.githubusercontent.com/u/343057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rdiankov"><b>Ross Diankov</b></a><br><sub>&#64;rdiankov</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">12</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">717</td>
+<td align="right">716</td>
 <td><a href="https://github.com/akameco"><img src="https://avatars.githubusercontent.com/u/4002137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akameco"><b>akameco</b></a><br><sub>&#64;akameco</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">243</td>
 <td><sub>Japan, Tokyo</sub></td>
 </tr>
 <tr>
-<td align="right">718</td>
+<td align="right">717</td>
 <td><a href="https://github.com/masui"><img src="https://avatars.githubusercontent.com/u/140553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masui"><b>Toshiyuki Masui</b></a><br><sub>&#64;masui</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">238</td>
 <td><sub>Fujisawa, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">718</td>
+<td><a href="https://github.com/matanki-saito"><img src="https://avatars.githubusercontent.com/u/35730970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matanki-saito"><b>(&#42;&#96;・∀・´&#42;)</b></a><br><sub>&#64;matanki-saito</sub></td>
+<td align="right"><b>295</b></td>
+<td align="right">55</td>
+<td><sub>Japan Kanto-</sub></td>
 </tr>
 <tr>
 <td align="right">719</td>
@@ -5875,129 +5875,129 @@
 </tr>
 <tr>
 <td align="right">837</td>
+<td><a href="https://github.com/lnkiai"><img src="https://avatars.githubusercontent.com/u/187016380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lnkiai"><b>inori</b></a><br><sub>&#64;lnkiai</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">5</td>
+<td><sub>Japan</sub></td>
+</tr>
+<tr>
+<td align="right">838</td>
 <td><a href="https://github.com/yoshiori"><img src="https://avatars.githubusercontent.com/u/78609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoshiori"><b>Yoshiori Shoji</b></a><br><sub>&#64;yoshiori</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">147</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">838</td>
+<td align="right">839</td>
 <td><a href="https://github.com/ikeike443"><img src="https://avatars.githubusercontent.com/u/159452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikeike443"><b>Takafumi Ikeda</b></a><br><sub>&#64;ikeike443</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">109</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
-<td align="right">839</td>
+<td align="right">840</td>
 <td><a href="https://github.com/IloveNooodles"><img src="https://avatars.githubusercontent.com/u/63847012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IloveNooodles"><b>Muhammad Garebaldhie Er Rahman</b></a><br><sub>&#64;IloveNooodles</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">84</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
-<td align="right">840</td>
+<td align="right">841</td>
 <td><a href="https://github.com/kurone-kito"><img src="https://avatars.githubusercontent.com/u/44661432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurone-kito"><b>Kuroné Kito (黒音キト)</b></a><br><sub>&#64;kurone-kito</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">68</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">841</td>
+<td align="right">842</td>
 <td><a href="https://github.com/LanceMoe"><img src="https://avatars.githubusercontent.com/u/18505474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LanceMoe"><b>Lance.Moe</b></a><br><sub>&#64;LanceMoe</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">62</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">842</td>
+<td align="right">843</td>
 <td><a href="https://github.com/cmod"><img src="https://avatars.githubusercontent.com/u/47892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmod"><b>Craig Mod</b></a><br><sub>&#64;cmod</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">16</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
-<td align="right">843</td>
+<td align="right">844</td>
 <td><a href="https://github.com/magicalmirai-procon"><img src="https://avatars.githubusercontent.com/u/71248975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magicalmirai-procon"><b>magicalmirai-procon</b></a><br><sub>&#64;magicalmirai-procon</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">0</td>
 <td><sub>SAPPORO</sub></td>
 </tr>
 <tr>
-<td align="right">844</td>
+<td align="right">845</td>
 <td><a href="https://github.com/konn"><img src="https://avatars.githubusercontent.com/u/21860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konn"><b>Hiromi Ishii</b></a><br><sub>&#64;konn</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">272</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
-<td align="right">845</td>
+<td align="right">846</td>
 <td><a href="https://github.com/uzulla"><img src="https://avatars.githubusercontent.com/u/870716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uzulla"><b>uzulla / Junichi Ishida</b></a><br><sub>&#64;uzulla</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">204</td>
 <td><sub>Hachioji, Tokyo, JAPAN.</sub></td>
 </tr>
 <tr>
-<td align="right">846</td>
+<td align="right">847</td>
 <td><a href="https://github.com/yhara"><img src="https://avatars.githubusercontent.com/u/12285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yhara"><b>Yutaka HARA</b></a><br><sub>&#64;yhara</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">199</td>
 <td><sub>Matsue, JAPAN</sub></td>
 </tr>
 <tr>
-<td align="right">847</td>
+<td align="right">848</td>
 <td><a href="https://github.com/harawata"><img src="https://avatars.githubusercontent.com/u/149268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harawata"><b>Iwao AVE!</b></a><br><sub>&#64;harawata</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">87</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
-<td align="right">848</td>
+<td align="right">849</td>
 <td><a href="https://github.com/bea4dev"><img src="https://avatars.githubusercontent.com/u/34712108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bea4dev"><b>bea4dev</b></a><br><sub>&#64;bea4dev</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">84</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
-<td align="right">849</td>
+<td align="right">850</td>
 <td><a href="https://github.com/NalaGinrut"><img src="https://avatars.githubusercontent.com/u/19734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NalaGinrut"><b>Roy Mu</b></a><br><sub>&#64;NalaGinrut</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">71</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
-<td align="right">850</td>
+<td align="right">851</td>
 <td><a href="https://github.com/peterzhu2118"><img src="https://avatars.githubusercontent.com/u/15860699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterzhu2118"><b>Peter Zhu</b></a><br><sub>&#64;peterzhu2118</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">61</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">851</td>
+<td align="right">852</td>
 <td><a href="https://github.com/uezo"><img src="https://avatars.githubusercontent.com/u/19625242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uezo"><b>uezo</b></a><br><sub>&#64;uezo</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">57</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
-<td align="right">852</td>
+<td align="right">853</td>
 <td><a href="https://github.com/takuya-takeuchi"><img src="https://avatars.githubusercontent.com/u/6241854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takuya-takeuchi"><b>Takuya Takeuchi</b></a><br><sub>&#64;takuya-takeuchi</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">32</td>
 <td><sub>Aichi, Japan</sub></td>
 </tr>
 <tr>
-<td align="right">853</td>
+<td align="right">854</td>
 <td><a href="https://github.com/Richard-Burns"><img src="https://avatars.githubusercontent.com/u/3763399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richard-Burns"><b>Richard Burns</b></a><br><sub>&#64;Richard-Burns</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">30</td>
 <td><sub>Tokyo</sub></td>
-</tr>
-<tr>
-<td align="right">854</td>
-<td><a href="https://github.com/lnkiai"><img src="https://avatars.githubusercontent.com/u/187016380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lnkiai"><b>inori</b></a><br><sub>&#64;lnkiai</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">5</td>
-<td><sub>Japan</sub></td>
 </tr>
 <tr>
 <td align="right">855</td>
@@ -6827,10 +6827,10 @@
 </tr>
 <tr>
 <td align="right">973</td>
-<td><a href="https://github.com/youpy"><img src="https://avatars.githubusercontent.com/u/9128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youpy"><b>youpy</b></a><br><sub>&#64;youpy</sub></td>
+<td><a href="https://github.com/tototoshi"><img src="https://avatars.githubusercontent.com/u/264469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tototoshi"><b>Toshiyuki Takahashi</b></a><br><sub>&#64;tototoshi</sub></td>
 <td align="right"><b>235</b></td>
-<td align="right">161</td>
-<td><sub>Japan</sub></td>
+<td align="right">229</td>
+<td><sub>Sendai, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">974</td>
@@ -6855,17 +6855,17 @@
 </tr>
 <tr>
 <td align="right">977</td>
-<td><a href="https://github.com/tototoshi"><img src="https://avatars.githubusercontent.com/u/264469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tototoshi"><b>Toshiyuki Takahashi</b></a><br><sub>&#64;tototoshi</sub></td>
-<td align="right"><b>234</b></td>
-<td align="right">229</td>
-<td><sub>Sendai, Japan</sub></td>
-</tr>
-<tr>
-<td align="right">978</td>
 <td><a href="https://github.com/yude"><img src="https://avatars.githubusercontent.com/u/14804458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yude"><b>Takehiro Ogura</b></a><br><sub>&#64;yude</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">196</td>
 <td><sub>Chiba, Japan</sub></td>
+</tr>
+<tr>
+<td align="right">978</td>
+<td><a href="https://github.com/youpy"><img src="https://avatars.githubusercontent.com/u/9128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youpy"><b>youpy</b></a><br><sub>&#64;youpy</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">161</td>
+<td><sub>Japan</sub></td>
 </tr>
 <tr>
 <td align="right">979</td>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,668 attributed developers are tracked; the cutoff is 228 followers.
+- Organizations are excluded. 1,680 attributed developers are tracked; the cutoff is 228 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

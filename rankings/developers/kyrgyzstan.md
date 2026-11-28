@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/temirovazat"><img src="https://avatars.githubusercontent.com/u/79245174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temirovazat"><b>Temirov Azat</b></a><br><sub>&#64;temirovazat</sub></td>
-<td align="right"><b>2,216</b></td>
+<td align="right"><b>2,214</b></td>
 <td align="right">18</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
@@ -774,7 +774,7 @@
 <td align="right">108</td>
 <td><a href="https://github.com/DanilkaCrazy"><img src="https://avatars.githubusercontent.com/u/95550202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanilkaCrazy"><b>Danil</b></a><br><sub>&#64;DanilkaCrazy</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>

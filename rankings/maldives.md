@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 25 Nov 2026 | <a href="../data/MV.json">JSON</a> |
+| 🟡 Provisional | **5** | 26 Nov 2026 | <a href="../data/MV.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/seerr"><b>seerr-team/seerr</b></a><br><sub>Open-source media request and discovery manager for Jellyfin, Plex, and Emby.</sub></td>
-<td align="right"><b>13,349</b></td>
-<td align="right">1,165</td>
+<td align="right"><b>13,376</b></td>
+<td align="right">1,172</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -65,7 +65,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 387 stars; 5 attributed candidates are tracked.
-- 80 multi-repository owners are queued for expansion.
+- 72 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

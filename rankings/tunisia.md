@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 25 Nov 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **50** | 25 Nov 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/rayenghanmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayenghanmi/RyTuneX"><b>rayenghanmi/RyTuneX</b></a><br><sub>RyTuneX is an advanced system tuning engine built with WinUI 3 and .NET, designed to debloat, optimize, and maximize pe…</sub></td>
-<td align="right"><b>5,654</b></td>
+<td align="right"><b>5,659</b></td>
 <td align="right">187</td>
 <td>C#</td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/compose-dnd"><b>MohamedRejeb/compose-dnd</b></a><br><sub>Compose DND is a library that allows you to easily add drag and drop functionality to your Jetpack Compose or Compose M…</sub></td>
-<td align="right"><b>558</b></td>
+<td align="right"><b>559</b></td>
 <td align="right">24</td>
 <td>Kotlin</td>
 </tr>
@@ -329,6 +329,48 @@
 <td align="right">85</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/ispy"><b>Cyb0r9/ispy</b></a><br><sub>ispy V1.0 - Eternalblue(ms17-010)/Bluekeep(CVE-2019-0708) Scanner and exploit ( Metasploit automation )</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">68</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/Afif13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Afif13/CSS-Pattern"><b>Afif13/CSS-Pattern</b></a><br><sub>A collection of background patterns powered by CSS gradients</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">8</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/YassWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YassWorks/Ally"><b>YassWorks/Ally</b></a><br><sub>A private, provider-agnostic AI agent for your terminal.</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">18</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/RiadhAdrani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte"><b>RiadhAdrani/slick-portfolio-svelte</b></a><br><sub>Vercel-like style portfolio template for developers.</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">116</td>
+<td>Svelte</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/hamedbaatour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamedbaatour/angularfire-lite"><b>hamedbaatour/angularfire-lite</b></a><br><sub>:zap: Lightweight library to use Firebase API with Angular</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">39</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/Safemood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Safemood/discountify"><b>Safemood/discountify</b></a><br><sub>Laravel package for dynamic discounts with custom conditions.</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">20</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -337,8 +379,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 250 stars; 44 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 235 stars; 50 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

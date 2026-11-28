@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **54** | 25 Nov 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **57** | 25 Nov 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -25,20 +25,20 @@
 <td align="right">1</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/pyspider"><b>binux/pyspider</b></a> <sub>archived</sub><br><sub>A Powerful Spider(Web Crawler) System in Python.</sub></td>
 <td align="right"><b>16,742</b></td>
-<td align="right">3,607</td>
+<td align="right">3,604</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/pgweb"><b>sosedoff/pgweb</b></a><br><sub>Cross-platform client for PostgreSQL databases</sub></td>
-<td align="right"><b>9,561</b></td>
-<td align="right">876</td>
+<td align="right"><b>9,565</b></td>
+<td align="right">877</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/PathPlanning"><b>zhm-real/PathPlanning</b></a><br><sub>Common used path planning algorithms with animations.</sub></td>
-<td align="right"><b>9,389</b></td>
+<td align="right"><b>9,387</b></td>
 <td align="right">1,768</td>
 <td>Python</td>
 </tr>
@@ -399,6 +399,27 @@
 <td align="right">40</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/goodreads"><b>sosedoff/goodreads</b></a><br><sub>Goodreads API wrapper</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">53</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/CurvesGenerator"><b>zhm-real/CurvesGenerator</b></a><br><sub>Common used curves for motion planning.</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">68</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-logs"><b>Androz2091/discord-logs</b></a><br><sub>📝Framework that simplify the usage of advanced Discord logs</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">21</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -407,8 +428,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 250 stars; 54 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 238 stars; 57 attributed candidates are tracked.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

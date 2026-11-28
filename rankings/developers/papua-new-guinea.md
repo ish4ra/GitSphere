@@ -191,17 +191,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/jm0535"><img src="https://avatars.githubusercontent.com/u/11036831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jm0535"><b>Jimmy Moses</b></a><br><sub>&#64;jm0535</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">15</td>
+<td><sub>Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/Void074"><img src="https://avatars.githubusercontent.com/u/121650157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Void074"><b>Gedare Dorke</b></a><br><sub>&#64;Void074</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">15</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/jm0535"><img src="https://avatars.githubusercontent.com/u/11036831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jm0535"><b>Jimmy Moses</b></a><br><sub>&#64;jm0535</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">14</td>
-<td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **73** | 25 Nov 2026 | <a href="../data/KZ.json">JSON</a> |
+| 🟡 Provisional | **83** | 25 Nov 2026 | <a href="../data/KZ.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/linux-insides"><b>0xAX/linux-insides</b></a><br><sub>A book-in-progress about the Linux kernel and its insides.</sub></td>
-<td align="right"><b>33,784</b></td>
-<td align="right">3,579</td>
+<td align="right"><b>33,790</b></td>
+<td align="right">3,578</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/memreduct"><b>henrypp/memreduct</b></a><br><sub>Lightweight real-time memory management application to monitor and clean system memory on your computer.</sub></td>
-<td align="right"><b>11,367</b></td>
-<td align="right">645</td>
+<td align="right"><b>11,389</b></td>
+<td align="right">648</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/simplewall"><b>henrypp/simplewall</b></a><br><sub>Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer.</sub></td>
-<td align="right"><b>9,369</b></td>
-<td align="right">679</td>
+<td align="right"><b>9,381</b></td>
+<td align="right">680</td>
 <td>C</td>
 </tr>
 <tr>
@@ -248,14 +248,14 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/ru-local-communities"><b>Hexlet/ru-local-communities</b></a><br><sub>Список русскоязычных it-комьюнити по городам</sub></td>
-<td align="right"><b>542</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">174</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/rodion-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodion-m/self_taught_programming"><b>rodion-m/self&#95;taught&#95;programming</b></a><br><sub>База знаний по изучению программирования. Преимущественно на русском языке.</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">40</td>
 <td>—</td>
 </tr>
@@ -268,22 +268,22 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/MontereyRainmeter"><b>creewick/MontereyRainmeter</b></a> <sub>archived</sub><br><sub>MacOS style widget pack for Windows</sub></td>
-<td align="right"><b>524</b></td>
-<td align="right">62</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/xcode-27-system-prompts"><b>artemnovichkov/xcode-27-system-prompts</b></a><br><sub>Xcode 27 system prompts and internal documentation</sub></td>
-<td align="right"><b>524</b></td>
+<td align="right"><b>525</b></td>
 <td align="right">28</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">37</td>
+<td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/MontereyRainmeter"><b>creewick/MontereyRainmeter</b></a> <sub>archived</sub><br><sub>MacOS style widget pack for Windows</sub></td>
+<td align="right"><b>524</b></td>
+<td align="right">61</td>
+<td>C++</td>
+</tr>
+<tr>
 <td align="right">38</td>
 <td><img src="https://github.com/shinovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shinovon/KEmulator"><b>shinovon/KEmulator</b></a><br><sub>KEmulator nnmod</sub></td>
-<td align="right"><b>512</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">49</td>
 <td>Java</td>
 </tr>
@@ -532,6 +532,76 @@
 <td align="right">37</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/freeshooter"><b>henrypp/freeshooter</b></a><br><sub>This is old-school tool for taking screenshots without bloatware features, simple as life, light as air (same as my oth…</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">39</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/Jurager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jurager/teams"><b>Jurager/teams</b></a><br><sub>Laravel package for managing teams and user permissions.</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">31</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-geo"><b>icerockdev/moko-geo</b></a><br><sub>Geolocation access for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">21</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/hexlet-components.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexlet-components/ru-my-first-pullrequest"><b>hexlet-components/ru-my-first-pullrequest</b></a><br><sub>Репозиторий, который автоматически мержит пулреквесты. Создан для тренировки в курсе по git</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">4,023</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/almassapargali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almassapargali/LocationPicker"><b>almassapargali/LocationPicker</b></a><br><sub>iOS location picker view controller</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">83</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/tulskiy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tulskiy/jkeymaster"><b>tulskiy/jkeymaster</b></a><br><sub>A library for registering global hotkeys in java with JNA. The goal is to support X11-based platforms, Windows and MacO…</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">48</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/AnourValar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnourValar/office"><b>AnourValar/office</b></a><br><sub>Generate Excel, Word, PDF</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">22</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/tokkozhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokkozhin/react-native-qrcode-styled"><b>tokkozhin/react-native-qrcode-styled</b></a><br><sub>Fully customizable QR Codes generator for React Native</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">14</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/binchik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binchik/SubscriptionPrompt"><b>binchik/SubscriptionPrompt</b></a><br><sub>Subscription View Controller like the Tinder uses</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">17</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/roxy-wi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roxy-wi/IncidentRelay"><b>roxy-wi/IncidentRelay</b></a><br><sub>Open-source self-hosted on-call scheduling, alert routing, escalation, and incident response platform for SRE and DevOp…</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">22</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -540,8 +610,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 255 stars; 73 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 236 stars; 83 attributed candidates are tracked.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

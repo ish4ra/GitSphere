@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 25 Nov 2026 | <a href="../data/NE.json">JSON</a> |
+| 🟡 Provisional | **2** | 27 Nov 2026 | <a href="../data/NE.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/kodjodevf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kodjodevf/mangayomi"><b>kodjodevf/mangayomi</b></a><br><sub>Free and open source application for reading manga, novels, and watching animes available on Android, iOS, macOS, Linux…</sub></td>
-<td align="right"><b>4,562</b></td>
-<td align="right">217</td>
+<td align="right"><b>4,575</b></td>
+<td align="right">223</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -44,7 +44,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 363 stars; 2 attributed candidates are tracked.
-- 133 multi-repository owners are queued for expansion.
+- 131 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

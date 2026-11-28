@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 26 Nov 2026 | <a href="../data/GG.json">JSON</a> |
+| 🟡 Provisional | **4** | 26 Nov 2026 | <a href="../data/GG.json">JSON</a> |
 
 </div>
 
@@ -42,6 +42,13 @@
 <td align="right">6</td>
 <td>Lua</td>
 </tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/patsytau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patsytau/anki_german_a1_vocab"><b>patsytau/anki&#95;german&#95;a1&#95;vocab</b></a> <sub>archived</sub><br><sub>Source for Anki deck &quot;Goethe Institute A1 Wordlist&quot;</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">42</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -50,7 +57,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 251 stars; 3 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 236 stars; 4 attributed candidates are tracked.
 - 85 multi-repository owners are queued for expansion.
 - **Location discovery:** term 8 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

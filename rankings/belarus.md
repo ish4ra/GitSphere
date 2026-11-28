@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **55** | 25 Nov 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟡 Provisional | **61** | 25 Nov 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -24,30 +24,30 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyPS5"><b>boykopovar/AnyPS5</b></a><br><sub>Tool for automatic PS5 executables porting to Linux and Windows</sub></td>
-<td align="right"><b>61,412</b></td>
-<td align="right">5,967</td>
+<td align="right"><b>63,089</b></td>
+<td align="right">6,163</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/asaskevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asaskevich/govalidator"><b>asaskevich/govalidator</b></a><br><sub>&#91;Go&#93; Package of validators and sanitizers for strings, numerics, slices and structs</sub></td>
 <td align="right"><b>6,199</b></td>
-<td align="right">576</td>
+<td align="right">577</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dillidon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dillidon/alerts-and-pickers"><b>dillidon/alerts-and-pickers</b></a><br><sub>Advanced usage of UIAlertController and pickers based on it: Telegram, Contacts, Location, PhotoLibrary, Country, Phone…</sub></td>
 <td align="right"><b>5,755</b></td>
-<td align="right">695</td>
+<td align="right">694</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/YauhenKavalchuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YauhenKavalchuk/interview-questions"><b>YauhenKavalchuk/interview-questions</b></a><br><sub>Популярные HTML / CSS / JavaScript / ECMAScript / TypeScript / React / Vue / Angular / Node вопросы на интервью и ответ…</sub></td>
-<td align="right"><b>4,567</b></td>
+<td align="right"><b>4,566</b></td>
 <td align="right">596</td>
-<td>—</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -220,8 +220,8 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/qrose"><b>alexzhirkevich/qrose</b></a><br><sub>A pure-Kotlin barcode generation library with a customizable graphical implementation for Compose Multiplatform</sub></td>
-<td align="right"><b>549</b></td>
-<td align="right">32</td>
+<td align="right"><b>550</b></td>
+<td align="right">31</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/SEVA77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEVA77/circuitjs1"><b>SEVA77/circuitjs1</b></a><br><sub>Standalone (offline) version of the Circuit Simulator with small modifications based on modified NW.js.</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">77</td>
 <td>Java</td>
 </tr>
@@ -406,6 +406,48 @@
 <td align="right">46</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/qqq3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qqq3/good-weather"><b>qqq3/good-weather</b></a><br><sub>Open source weather app for Android</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">97</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/NexiusTailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NexiusTailer/Nex-AC"><b>NexiusTailer/Nex-AC</b></a><br><sub>Anticheat system</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">165</td>
+<td>Pawn</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/djgreeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djgreeb/CDJ-1000mk3_new_life_project"><b>djgreeb/CDJ-1000mk3&#95;new&#95;life&#95;project</b></a><br><sub>CDJ-1000mk3 mod, which allows SD-card playback</sub></td>
+<td align="right"><b>246</b></td>
+<td align="right">40</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/srceng-android"><b>nillerusr/srceng-android</b></a><br><sub>Android launcher for source engine</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">78</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/BasheerSience.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BasheerSience/BROptionsButton"><b>BasheerSience/BROptionsButton</b></a><br><sub>Amazing options button for your UITabBar, with very beautiful dynamic animation. Pimp your tabBar</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">39</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/custom-qr-generator"><b>alexzhirkevich/custom-qr-generator</b></a><br><sub>Android library for creating QR codes with logo, custom shapes, colors, background image. Powered by ZXing</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">26</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -414,8 +456,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 254 stars; 55 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 234 stars; 61 attributed candidates are tracked.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

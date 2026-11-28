@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 22 Nov 2026 | <a href="../../data/contributors/EC.json">JSON</a> |
+| 🟡 Provisional | **38** | 22 Nov 2026 | <a href="../../data/contributors/EC.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/eythaann"><img src="https://avatars.githubusercontent.com/u/76607907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eythaann"><b>Eythan David</b></a><br><sub>&#64;eythaann · 409 followers</sub></td>
+<td><a href="https://github.com/eythaann"><img src="https://avatars.githubusercontent.com/u/76607907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eythaann"><b>Eythan David</b></a><br><sub>&#64;eythaann · 410 followers</sub></td>
 <td align="right"><b>938</b></td>
 <td align="right">901</td>
 <td align="right">6</td>
@@ -304,6 +304,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/JosephASG"><img src="https://avatars.githubusercontent.com/u/87735943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosephASG"><b>Joseph Santamaria</b></a><br><sub>&#64;JosephASG · 87 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/vasanza"><img src="https://avatars.githubusercontent.com/u/12642226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasanza"><b>vasanza</b></a><br><sub>&#64;vasanza · 92 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">12</td>
@@ -312,7 +321,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/mateo951"><img src="https://avatars.githubusercontent.com/u/15807343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateo951"><b>Mateo Villagomez</b></a><br><sub>&#64;mateo951 · 89 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -321,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/mrluc"><img src="https://avatars.githubusercontent.com/u/38204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrluc"><b>Luc Fueston</b></a><br><sub>&#64;mrluc · 40 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
@@ -330,7 +339,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/asantibanez"><img src="https://avatars.githubusercontent.com/u/5126648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asantibanez"><b>Andrés Santibáñez</b></a><br><sub>&#64;asantibanez · 514 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -339,7 +348,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/monster555"><img src="https://avatars.githubusercontent.com/u/32662133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monster555"><b>Daniel Coyula</b></a><br><sub>&#64;monster555 · 626 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -348,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/GataNina-Li"><img src="https://avatars.githubusercontent.com/u/96250885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GataNina-Li"><b>Gata Dios</b></a><br><sub>&#64;GataNina-Li · 590 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -363,7 +372,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 46 of 410 discovered developers (364 awaiting measurement).
+- **Measured:** 49 of 410 discovered developers (361 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 117 in round 1.

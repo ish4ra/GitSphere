@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/GrayMamoru"><img src="https://avatars.githubusercontent.com/u/161590789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrayMamoru"><b>GrayMamoru</b></a><br><sub>&#64;GrayMamoru</sub></td>
-<td align="right"><b>5,193</b></td>
+<td align="right"><b>5,183</b></td>
 <td align="right">5</td>
 <td><sub>Riga</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/puikinsh"><img src="https://avatars.githubusercontent.com/u/3451398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puikinsh"><b>Aigars Silkalns</b></a><br><sub>&#64;puikinsh</sub></td>
-<td align="right"><b>2,412</b></td>
+<td align="right"><b>2,411</b></td>
 <td align="right">37</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/wonderwhy-er"><img src="https://avatars.githubusercontent.com/u/1150639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonderwhy-er"><b>Eduard Ruzga</b></a><br><sub>&#64;wonderwhy-er</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">63</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nezvers"><b>Agnis Aldiņš &quot;NeZvērs&quot;</b></a><br><sub>&#64;nezvers</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">65</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/TheWhisp"><img src="https://avatars.githubusercontent.com/u/969416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheWhisp"><b>Dāvis Mālnieks</b></a><br><sub>&#64;TheWhisp</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">39</td>
 <td><sub>Latvia</sub></td>
 </tr>

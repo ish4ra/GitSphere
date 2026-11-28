@@ -324,17 +324,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/pamzak"><img src="https://avatars.githubusercontent.com/u/145165779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pamzak"><b>Ahmad Pamir</b></a><br><sub>&#64;pamzak</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">27</td>
-<td><sub>Kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/SharokhAtaie"><img src="https://avatars.githubusercontent.com/u/94289484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharokhAtaie"><b>Sharo&#95;k&#95;h</b></a><br><sub>&#64;SharokhAtaie</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">12</td>
 <td><sub>Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/pamzak"><img src="https://avatars.githubusercontent.com/u/145165779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pamzak"><b>Ahmad Pamir</b></a><br><sub>&#64;pamzak</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">27</td>
+<td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/TH.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/TH.json">JSON</a> |
 
 </div>
 
@@ -24,50 +24,50 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/elysiajs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elysiajs/elysia"><b>elysiajs/elysia</b></a><br><sub>Ergonomic Framework for Humans</sub></td>
-<td align="right"><b>19,400</b></td>
+<td align="right"><b>19,425</b></td>
 <td align="right">615</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/shadcn-admin"><b>satnaing/shadcn-admin</b></a><br><sub>Admin Dashboard UI built with Shadcn and Vite.</sub></td>
-<td align="right"><b>16,985</b></td>
-<td align="right">2,545</td>
+<td align="right"><b>17,015</b></td>
+<td align="right">2,548</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/StockSharp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StockSharp/StockSharp"><b>StockSharp/StockSharp</b></a><br><sub>Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, cryp…</sub></td>
-<td align="right"><b>11,156</b></td>
-<td align="right">2,324</td>
+<td align="right"><b>11,169</b></td>
+<td align="right">2,323</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/danyuchn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danyuchn/asd-ste100-skill"><b>danyuchn/asd-ste100-skill</b></a><br><sub>ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing E…</sub></td>
-<td align="right"><b>6,901</b></td>
-<td align="right">396</td>
+<td align="right"><b>6,977</b></td>
+<td align="right">402</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules"><b>Aethersailor/Custom&#95;OpenClash&#95;Rules</b></a><br><sub>面向 OpenClash 用户的配置、订阅转换模板、YAML、规则、覆写模块、脚本与中文教程。</sub></td>
-<td align="right"><b>6,884</b></td>
-<td align="right">1,426</td>
+<td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules"><b>Aethersailor/Custom&#95;OpenClash&#95;Rules</b></a><br><sub>Configuration resources for OpenClash on OpenWrt, including subscription conversion templates, YAML files, routing rule…</sub></td>
+<td align="right"><b>6,894</b></td>
+<td align="right">1,427</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Aikoyori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aikoyori/ProgrammingVTuberLogos"><b>Aikoyori/ProgrammingVTuberLogos</b></a><br><sub>High-quality PNGs for logos I made for fun</sub></td>
-<td align="right"><b>6,246</b></td>
+<td align="right"><b>6,247</b></td>
 <td align="right">298</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/astro-paper"><b>satnaing/astro-paper</b></a><br><sub>A minimal, accessible and SEO-friendly Astro blog theme.</sub></td>
-<td align="right"><b>5,230</b></td>
-<td align="right">1,133</td>
+<td align="right"><b>5,235</b></td>
+<td align="right">1,135</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -696,14 +696,14 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/TheAuditorTool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAuditorTool/Auditor"><b>TheAuditorTool/Auditor</b></a><br><sub>Release channel for TheAuditor — see blog.theauditortool.com</sub></td>
-<td align="right"><b>550</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">58</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/norsez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norsez/BDDynamicGridViewController"><b>norsez/BDDynamicGridViewController</b></a><br><sub>Data-aware view-controller that displays a UIView list in an automatically laid out grid</sub></td>
-<td align="right"><b>548</b></td>
+<td align="right"><b>547</b></td>
 <td align="right">110</td>
 <td>Objective-C</td>
 </tr>

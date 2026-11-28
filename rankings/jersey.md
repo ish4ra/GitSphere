@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 25 Nov 2026 | <a href="../data/JE.json">JSON</a> |
+| 🟡 Provisional | **5** | 26 Nov 2026 | <a href="../data/JE.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/structurizr"><b>structurizr/structurizr</b></a><br><sub>Structurizr is a &quot;models as code&quot; tool designed for the C4 model.</sub></td>
-<td align="right"><b>568</b></td>
-<td align="right">82</td>
+<td align="right"><b>576</b></td>
+<td align="right">83</td>
 <td>Java</td>
 </tr>
 <tr>

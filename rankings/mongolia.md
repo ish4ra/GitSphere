@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 25 Nov 2026 | <a href="../data/MN.json">JSON</a> |
+| 🟡 Provisional | **9** | 25 Nov 2026 | <a href="../data/MN.json">JSON</a> |
 
 </div>
 
@@ -25,14 +25,14 @@
 <td align="right">1</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/open-apps"><b>tortuvshin/open-apps</b></a><br><sub>A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn…</sub></td>
 <td align="right"><b>4,510</b></td>
-<td align="right">862</td>
+<td align="right">864</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/flow-mn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flow-mn/flow"><b>flow-mn/flow</b></a><br><sub>A personal finance tracker app built with love, and Flutter</sub></td>
 <td align="right"><b>524</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -70,6 +70,20 @@
 <td align="right">35</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/shinebayar-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shinebayar-g/ufw-docker-automated"><b>shinebayar-g/ufw-docker-automated</b></a><br><sub>Manage UFW (Uncomplicated Firewall) rules for Docker containers.</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">32</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/bilguunint.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bilguunint/movieapp"><b>bilguunint/movieapp</b></a><br><sub>Flutter Movie app using rest api, bloc pattern</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">59</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -78,8 +92,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 251 stars; 7 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 238 stars; 9 attributed candidates are tracked.
+- 121 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

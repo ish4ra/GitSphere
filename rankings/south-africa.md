@@ -24,49 +24,49 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/cobusgreyling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cobusgreyling/loop-engineering"><b>cobusgreyling/loop-engineering</b></a><br><sub>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orc…</sub></td>
-<td align="right"><b>11,834</b></td>
-<td align="right">1,586</td>
+<td align="right"><b>11,848</b></td>
+<td align="right">1,583</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/olivernn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olivernn/lunr.js"><b>olivernn/lunr.js</b></a><br><sub>A bit like Solr, but much smaller and not as bright</sub></td>
-<td align="right"><b>9,200</b></td>
+<td align="right"><b>9,199</b></td>
 <td align="right">555</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Paolujichang"><b>limbopro/Paolujichang</b></a><br><sub>科学上网🕸️之跑路机场名单收集（2020-2026），欢迎投稿。💡&#91;72小时内&#93;遇到问题建议先查看机场公告，尝试联系机场客服或提交工单；客观描述，保持友善；Ad 🔗 🈲🙅❌</sub></td>
-<td align="right"><b>8,054</b></td>
-<td align="right">108</td>
+<td align="right"><b>8,102</b></td>
+<td align="right">109</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/Notepad3"><b>rizonesoft/Notepad3</b></a><br><sub>Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code…</sub></td>
-<td align="right"><b>6,803</b></td>
-<td align="right">419</td>
+<td align="right"><b>6,808</b></td>
+<td align="right">420</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker"><b>mitchellkrogza/nginx-ultimate-bad-bot-blocker</b></a><br><sub>Nginx Block Bad Bots, Spam Referrer Blocker, Vulnerability Scanners, User-Agents, Malware, Adware, Ransomware, Maliciou…</sub></td>
-<td align="right"><b>4,847</b></td>
-<td align="right">527</td>
+<td align="right"><b>4,849</b></td>
+<td align="right">528</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/flutter-tutorials"><b>FilledStacks/flutter-tutorials</b></a><br><sub>The repo contains the source code for all the tutorials on the FilledStacks Youtube channel.</sub></td>
-<td align="right"><b>4,766</b></td>
-<td align="right">1,690</td>
+<td align="right"><b>4,768</b></td>
+<td align="right">1,689</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Adblock4limbo"><b>limbopro/Adblock4limbo</b></a><br><sub>毒奶去网页广告计划用户脚本 For Quantumult X &amp; Surge &amp; Shadowrocket &amp; Loon &amp; Stash &amp; 油猴 ；1.导航 2.通过 JS/CSS 移除特定网站网页广告 —— 搜索引擎（Bing/Goo…</sub></td>
-<td align="right"><b>4,586</b></td>
+<td align="right"><b>4,591</b></td>
 <td align="right">239</td>
 <td>JavaScript</td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/eliasjudin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliasjudin/oai-skills"><b>eliasjudin/oai-skills</b></a> <sub>archived</sub><br><sub>The contents of /home/oai/skills in ChatGPT&#39;s code interpreter environment</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>519</b></td>
 <td align="right">108</td>
 <td>Python</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 335 stars; 142 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 335 stars; 150 attributed candidates are tracked.
 - 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

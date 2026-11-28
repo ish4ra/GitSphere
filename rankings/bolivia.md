@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 25 Nov 2026 | <a href="../data/BO.json">JSON</a> |
+| 🟡 Provisional | **10** | 25 Nov 2026 | <a href="../data/BO.json">JSON</a> |
 
 </div>
 
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/alphaonex86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alphaonex86/Ultracopier"><b>alphaonex86/Ultracopier</b></a><br><sub>Ultracopier acts as a replacement for files copy dialogs. Features: play/pause, speed limitation, on-error resume, erro…</sub></td>
 <td align="right"><b>519</b></td>
-<td align="right">96</td>
+<td align="right">95</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -84,6 +84,13 @@
 <td align="right">24</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/vitiko98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitiko98/kinobot"><b>vitiko98/kinobot</b></a><br><sub>World&#39;s sharpest frame generator for cinephiles</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -92,8 +99,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 272 stars; 9 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 242 stars; 10 attributed candidates are tracked.
+- 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 25 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **31** | 25 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/keylase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keylase/nvidia-patch"><b>keylase/nvidia-patch</b></a><br><sub>This patch removes restriction on maximum number of simultaneous NVENC video encoding sessions imposed by Nvidia to con…</sub></td>
-<td align="right"><b>4,904</b></td>
-<td align="right">390</td>
+<td align="right"><b>4,908</b></td>
+<td align="right">391</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/agent-second-brain"><b>smixs/agent-second-brain</b></a><br><sub>An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 2…</sub></td>
-<td align="right"><b>510</b></td>
-<td align="right">235</td>
+<td align="right"><b>513</b></td>
+<td align="right">236</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -217,6 +217,27 @@
 <td align="right">32</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/akhatkulov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akhatkulov/InstaCracker-CLI"><b>akhatkulov/InstaCracker-CLI</b></a><br><sub>Instagram password cracker - CLI</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">97</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/XusinboyBekchanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XusinboyBekchanov/VisualFBEditor"><b>XusinboyBekchanov/VisualFBEditor</b></a><br><sub>IDE for FreeBasic</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">49</td>
+<td>FreeBASIC</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/mukhriddin-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mukhriddin-dev/mukhriddin-dev"><b>mukhriddin-dev/mukhriddin-dev</b></a></td>
+<td align="right"><b>234</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -225,8 +246,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 271 stars; 28 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 234 stars; 31 attributed candidates are tracked.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

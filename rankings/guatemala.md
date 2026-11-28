@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/SHAdd0WTAka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHAdd0WTAka/Zen-Ai-Pentest"><b>SHAdd0WTAka/Zen-Ai-Pentest</b></a><br><sub>🛡⚔️AI-Powered Penetration Testing Framework with automated vulnerability scanning, multi-agent system, and compliance…</sub></td>
-<td align="right"><b>512</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">89</td>
 <td>Python</td>
 </tr>
@@ -142,7 +142,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 261 stars; 16 attributed candidates are tracked.
-- 120 multi-repository owners are queued for expansion.
+- 119 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

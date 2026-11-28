@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 26 Nov 2026 | <a href="../data/MM.json">JSON</a> |
+| 🟡 Provisional | **11** | 26 Nov 2026 | <a href="../data/MM.json">JSON</a> |
 
 </div>
 
@@ -91,6 +91,13 @@
 <td align="right">48</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/myokyawhtun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myokyawhtun/PDFMerger"><b>myokyawhtun/PDFMerger</b></a><br><sub>PDFMerger compatible for PHP 5, PHP 7, and PHP 8</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">265</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +106,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 255 stars; 10 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 248 stars; 11 attributed candidates are tracked.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

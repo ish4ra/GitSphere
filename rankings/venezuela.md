@@ -14,9 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **31** | 03 Nov 2026 | <a href="../data/VE.json">JSON</a> |
-
-> **Not yet re-verified.** 9 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+| 🟡 Provisional | **23** | 25 Nov 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -26,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuesax"><b>lusaxweb/vuesax</b></a><br><sub>New Framework Components for Vue.js 2</sub></td>
-<td align="right"><b>5,567</b></td>
+<td align="right"><b>5,566</b></td>
 <td align="right">711</td>
 <td>Vue</td>
 </tr>
@@ -179,66 +177,10 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/Ccubik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ccubik/Curso-de-Wordpress-Base"><b>Ccubik/Curso-de-Wordpress-Base</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/Aileen-Moreno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aileen-Moreno/ArToolKit"><b>Aileen-Moreno/ArToolKit</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/angele1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angele1996/escuela"><b>angele1996/escuela</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/asah-software.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asah-software/sparc-kolbe"><b>asah-software/sparc-kolbe</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/DoubleBeast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoubleBeast/Cacti_Doc"><b>DoubleBeast/Cacti&#95;Doc</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/ferjyanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ferjyanez/Medina-Yanez-ThesisUNIMET2018"><b>ferjyanez/Medina-Yanez-ThesisUNIMET2018</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/fjasis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fjasis/la-vieja-a2018"><b>fjasis/la-vieja-a2018</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/HillaryMarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HillaryMarian/python-ipysheet"><b>HillaryMarian/python-ipysheet</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/ItsMylifeBaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ItsMylifeBaby/Proyecto_3_Java"><b>ItsMylifeBaby/Proyecto&#95;3&#95;Java</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>Java</td>
+<td><img src="https://github.com/DtxdF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DtxdF/AppJail"><b>DtxdF/AppJail</b></a><br><sub>Simple and easy-to-use tool for creating portable jails.</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">18</td>
+<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -246,11 +188,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 31 attributed candidates are tracked.
-- 9 entries were carried over from the previous dataset and are pending revalidation.
-- 115 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 242 stars; 23 attributed candidates are tracked.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

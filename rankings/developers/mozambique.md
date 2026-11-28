@@ -352,17 +352,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">72</td>
+<td><sub>Beira, Sofala, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/edsonmichaque"><img src="https://avatars.githubusercontent.com/u/6823987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsonmichaque"><b>Edson Michaque</b></a><br><sub>&#64;edsonmichaque</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">157</td>
 <td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">72</td>
-<td><sub>Beira, Sofala, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 25 Nov 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **14** | 26 Nov 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/circle"><b>ln-dev7/circle</b></a><br><sub>UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows trackin…</sub></td>
-<td align="right"><b>4,771</b></td>
-<td align="right">507</td>
+<td align="right"><b>4,775</b></td>
+<td align="right">506</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yunweneric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunweneric/flutter-open-ui"><b>yunweneric/flutter-open-ui</b></a><br><sub>Flutter open-source project that&#39;s all about pushing the boundaries of User Interfaces! 🌟✨ If you&#39;re a Flutter enthusi…</sub></td>
-<td align="right"><b>525</b></td>
+<td align="right"><b>523</b></td>
 <td align="right">133</td>
 <td>C++</td>
 </tr>
@@ -105,6 +105,20 @@
 <td align="right">31</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/laravelcm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laravelcm/laravel-subscriptions"><b>laravelcm/laravel-subscriptions</b></a><br><sub>Laravel Subscriptions is a flexible plans and subscription management system for Laravel.</sub></td>
+<td align="right"><b>246</b></td>
+<td align="right">37</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/elliottminns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elliottminns/dotfiles"><b>elliottminns/dotfiles</b></a></td>
+<td align="right"><b>242</b></td>
+<td align="right">11</td>
+<td>Nix</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,8 +127,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 291 stars; 12 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 242 stars; 14 attributed candidates are tracked.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

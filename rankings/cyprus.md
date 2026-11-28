@@ -24,43 +24,43 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardHome"><b>AdguardTeam/AdGuardHome</b></a><br><sub>Network-wide ads &amp; trackers blocking DNS server</sub></td>
-<td align="right"><b>38,835</b></td>
-<td align="right">2,639</td>
+<td align="right"><b>38,914</b></td>
+<td align="right">2,643</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/zloirock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zloirock/core-js"><b>zloirock/core-js</b></a><br><sub>Standard Library</sub></td>
-<td align="right"><b>25,510</b></td>
-<td align="right">1,674</td>
+<td align="right"><b>25,515</b></td>
+<td align="right">1,672</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/cognitive-load"><b>zakirullin/cognitive-load</b></a><br><sub>🧠 Cognitive load is what matters</sub></td>
-<td align="right"><b>12,549</b></td>
-<td align="right">310</td>
+<td align="right"><b>12,554</b></td>
+<td align="right">311</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifugo"><b>centrifugal/centrifugo</b></a><br><sub>Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably, socket…</sub></td>
-<td align="right"><b>11,032</b></td>
-<td align="right">759</td>
+<td align="right"><b>11,051</b></td>
+<td align="right">762</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/pikvm"><b>pikvm/pikvm</b></a><br><sub>Open and inexpensive DIY IP-KVM based on Raspberry Pi</sub></td>
-<td align="right"><b>10,500</b></td>
-<td align="right">578</td>
+<td align="right"><b>10,533</b></td>
+<td align="right">581</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/gosom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gosom/google-maps-scraper"><b>gosom/google-maps-scraper</b></a><br><sub>scrape data from Google Maps. Extracts data such as the name, address, phone number, website URL, rating, reviews numbe…</sub></td>
-<td align="right"><b>8,412</b></td>
-<td align="right">1,335</td>
+<td><img src="https://github.com/gosom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gosom/google-maps-scraper"><b>gosom/google-maps-scraper</b></a><br><sub>Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or J…</sub></td>
+<td align="right"><b>8,469</b></td>
+<td align="right">1,347</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -73,22 +73,22 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardFilters"><b>AdguardTeam/AdguardFilters</b></a><br><sub>AdGuard Content Blocking Filters</sub></td>
-<td align="right"><b>4,636</b></td>
-<td align="right">832</td>
+<td align="right"><b>4,637</b></td>
+<td align="right">834</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardBrowserExtension"><b>AdguardTeam/AdguardBrowserExtension</b></a><br><sub>AdGuard browser extension</sub></td>
-<td align="right"><b>4,585</b></td>
-<td align="right">463</td>
+<td align="right"><b>4,587</b></td>
+<td align="right">462</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/files.md"><b>zakirullin/files.md</b></a><br><sub>🌱 Private, quiet space for thinking. Simple app for .md files.</sub></td>
-<td align="right"><b>4,189</b></td>
-<td align="right">221</td>
+<td align="right"><b>4,194</b></td>
+<td align="right">220</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifuge-js"><b>centrifugal/centrifuge-js</b></a><br><sub>JavaScript client SDK to communicate with Centrifugo and Centrifuge-based server from browser, NodeJS and React Native.…</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">119</td>
 <td>TypeScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 327 stars; 129 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 327 stars; 134 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 25 Nov 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **23** | 25 Nov 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -168,6 +168,20 @@
 <td align="right">27</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/sgermosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgermosen/Denunciado"><b>sgermosen/Denunciado</b></a><br><sub>This project born from the need from people to have a way of communication between municipalities and communities. Some…</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">190</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/xUber"><b>CrossGeeks/xUber</b></a><br><sub>Uber Clone using Xamarin Forms</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">152</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,8 +190,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 253 stars; 21 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 233 stars; 23 attributed candidates are tracked.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

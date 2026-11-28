@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **75** | 23 Nov 2026 | <a href="../../data/developers/SB.json">JSON</a> |
+| 🟡 Provisional | **79** | 23 Nov 2026 | <a href="../../data/developers/SB.json">JSON</a> |
 
 </div>
 
@@ -191,356 +191,384 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/crazyladyleon"><img src="https://avatars.githubusercontent.com/u/182382479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crazyladyleon"><b>crazyladyleon</b></a><br><sub>&#64;crazyladyleon</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>Salomonseilanden (SB)</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/blueberryfrank"><img src="https://avatars.githubusercontent.com/u/183095873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blueberryfrank"><b>blueberryfrank</b></a><br><sub>&#64;blueberryfrank</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Salomonseilanden (SB)</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/sweetypiesnoxj"><img src="https://avatars.githubusercontent.com/u/183158797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweetypiesnoxj"><b>sweetypiesnoxj</b></a><br><sub>&#64;sweetypiesnoxj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Solomon Islands (SB)</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">28</td>
+<td><a href="https://github.com/bradmyfirstname"><img src="https://avatars.githubusercontent.com/u/183167401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bradmyfirstname"><b>bradmyfirstname</b></a><br><sub>&#64;bradmyfirstname</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Salomonseilanden (SB)</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/duindoorn15esbrosas"><img src="https://avatars.githubusercontent.com/u/154048277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duindoorn15esbrosas"><b>duindoorn15esbrosas</b></a><br><sub>&#64;duindoorn15esbrosas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">30</td>
 <td><a href="https://github.com/etech20"><img src="https://avatars.githubusercontent.com/u/218368999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/etech20"><b>etech20</b></a><br><sub>&#64;etech20</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>SOLOMON ISLANDS</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">31</td>
 <td><a href="https://github.com/dimdumon"><img src="https://avatars.githubusercontent.com/u/154694415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimdumon"><b>374At0micNumber0small</b></a><br><sub>&#64;dimdumon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">32</td>
 <td><a href="https://github.com/vude0001"><img src="https://avatars.githubusercontent.com/u/106153546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vude0001"><b>Simeon Pitukolo</b></a><br><sub>&#64;vude0001</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">33</td>
 <td><a href="https://github.com/7EX1U5"><img src="https://avatars.githubusercontent.com/u/31913866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7EX1U5"><b>7EX1U5</b></a><br><sub>&#64;7EX1U5</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">34</td>
 <td><a href="https://github.com/aelantek6-eng"><img src="https://avatars.githubusercontent.com/u/263503873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aelantek6-eng"><b>AELANTEK SOLUTIONS</b></a><br><sub>&#64;aelantek6-eng</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>HONIARA</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Aziel-Orihao"><img src="https://avatars.githubusercontent.com/u/95199091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziel-Orihao"><b>AzureBlueSapphire</b></a><br><sub>&#64;Aziel-Orihao</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Solomon Islands, Honiara</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">36</td>
+<td><a href="https://github.com/bambinakrasavchik"><img src="https://avatars.githubusercontent.com/u/181534423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bambinakrasavchik"><b>bambinakrasavchik</b></a><br><sub>&#64;bambinakrasavchik</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Salomonseilanden (SB)</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/BeJlukuuEHOTmonth"><img src="https://avatars.githubusercontent.com/u/154734325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeJlukuuEHOTmonth"><b>BeJlukuuEHOTmonth</b></a><br><sub>&#64;BeJlukuuEHOTmonth</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Honiara</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">38</td>
 <td><a href="https://github.com/floomeerduck"><img src="https://avatars.githubusercontent.com/u/183214256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/floomeerduck"><b>floomeerduck</b></a><br><sub>&#64;floomeerduck</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Solomon Islands (SB)</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">39</td>
 <td><a href="https://github.com/JPapao"><img src="https://avatars.githubusercontent.com/u/70123175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JPapao"><b>JPapao</b></a><br><sub>&#64;JPapao</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">40</td>
 <td><a href="https://github.com/62crook"><img src="https://avatars.githubusercontent.com/u/31922412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/62crook"><b>eddy crook</b></a><br><sub>&#64;62crook</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Solomon Islands/ Honiara</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">41</td>
 <td><a href="https://github.com/AARAHA"><img src="https://avatars.githubusercontent.com/u/94809811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AARAHA"><b>Andrew Araha</b></a><br><sub>&#64;AARAHA</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">42</td>
 <td><a href="https://github.com/ace-real-property"><img src="https://avatars.githubusercontent.com/u/345368613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ace-real-property"><b>Ace Real Estate Property</b></a><br><sub>&#64;ace-real-property</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Honiara Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">43</td>
 <td><a href="https://github.com/arotevakaofficial-cell"><img src="https://avatars.githubusercontent.com/u/339655095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arotevakaofficial-cell"><b>AroTevaka</b></a><br><sub>&#64;arotevakaofficial-cell</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Honiara Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">44</td>
 <td><a href="https://github.com/clearheadednervok"><img src="https://avatars.githubusercontent.com/u/184595923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clearheadednervok"><b>clearheadednervok</b></a><br><sub>&#64;clearheadednervok</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Solomon Islands (SB)</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Feigel007"><img src="https://avatars.githubusercontent.com/u/53843529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Feigel007"><b>Colin Ernser</b></a><br><sub>&#64;Feigel007</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>35331 ,Kristin Green ,North Laree ,Vermont ,Sol…</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">46</td>
 <td><a href="https://github.com/hz1g1evj3v5"><img src="https://avatars.githubusercontent.com/u/321600630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hz1g1evj3v5"><b>Alexandria Shaw</b></a><br><sub>&#64;hz1g1evj3v5</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Dustinmouth, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">47</td>
 <td><a href="https://github.com/ianma50"><img src="https://avatars.githubusercontent.com/u/99943544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianma50"><b>ian marty</b></a><br><sub>&#64;ianma50</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>honiara</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">48</td>
 <td><a href="https://github.com/jmfomai-arch"><img src="https://avatars.githubusercontent.com/u/345345760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmfomai-arch"><b>Junior Fomai</b></a><br><sub>&#64;jmfomai-arch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Joey2002"><img src="https://avatars.githubusercontent.com/u/58949262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joey2002"><b>Dominic</b></a><br><sub>&#64;Joey2002</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Maesua22"><img src="https://avatars.githubusercontent.com/u/104746335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maesua22"><b>Pacific stack</b></a><br><sub>&#64;Maesua22</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Honiara</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">51</td>
 <td><a href="https://github.com/maesuajoe92"><img src="https://avatars.githubusercontent.com/u/228478562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maesuajoe92"><b>Joe Maesua</b></a><br><sub>&#64;maesuajoe92</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">52</td>
 <td><a href="https://github.com/SeremaKwatoo"><img src="https://avatars.githubusercontent.com/u/73982297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeremaKwatoo"><b>Serema Kwato&#39;o</b></a><br><sub>&#64;SeremaKwatoo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">53</td>
 <td><a href="https://github.com/simionabobai"><img src="https://avatars.githubusercontent.com/u/70103690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simionabobai"><b>Simiona Bobai</b></a><br><sub>&#64;simionabobai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Tanuli, Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">54</td>
 <td><a href="https://github.com/baemoana"><img src="https://avatars.githubusercontent.com/u/6635339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baemoana"><b>George Dennis</b></a><br><sub>&#64;baemoana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">55</td>
 <td><a href="https://github.com/bkere"><img src="https://avatars.githubusercontent.com/u/157450134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkere"><b>bkere</b></a><br><sub>&#64;bkere</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">56</td>
 <td><a href="https://github.com/brianmangi"><img src="https://avatars.githubusercontent.com/u/88473212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianmangi"><b>brianmangi&#95;catalpa</b></a><br><sub>&#64;brianmangi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">57</td>
 <td><a href="https://github.com/brilliantbulletsfc"><img src="https://avatars.githubusercontent.com/u/286102947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brilliantbulletsfc"><b>Brilliant Bullets Futsal Club</b></a><br><sub>&#64;brilliantbulletsfc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Honiara/Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">58</td>
 <td><a href="https://github.com/cbsihub"><img src="https://avatars.githubusercontent.com/u/276781841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbsihub"><b>Knoxly Oto</b></a><br><sub>&#64;cbsihub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Cfilia"><img src="https://avatars.githubusercontent.com/u/168460483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cfilia"><b>Chris filia</b></a><br><sub>&#64;Cfilia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Honiara Solomon islands</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Edevesi"><img src="https://avatars.githubusercontent.com/u/16656421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edevesi"><b>Edmund Devesi</b></a><br><sub>&#64;Edevesi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">61</td>
 <td><a href="https://github.com/gberet57"><img src="https://avatars.githubusercontent.com/u/42427117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gberet57"><b>James Baura</b></a><br><sub>&#64;gberet57</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Gideon54bouro"><img src="https://avatars.githubusercontent.com/u/70127710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gideon54bouro"><b>Gideon Bouro</b></a><br><sub>&#64;Gideon54bouro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">63</td>
 <td><a href="https://github.com/gloriousmanongi"><img src="https://avatars.githubusercontent.com/u/65584394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gloriousmanongi"><b>Dickson manongi</b></a><br><sub>&#64;gloriousmanongi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Honiara, Solomon islands</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">64</td>
 <td><a href="https://github.com/hollisz8k0pw"><img src="https://avatars.githubusercontent.com/u/331272909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hollisz8k0pw"><b>Riksai Tahir</b></a><br><sub>&#64;hollisz8k0pw</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Jayspan14"><img src="https://avatars.githubusercontent.com/u/7059710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jayspan14"><b>Jayspan14</b></a><br><sub>&#64;Jayspan14</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon islands</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">66</td>
 <td><a href="https://github.com/JerryoftheIslands"><img src="https://avatars.githubusercontent.com/u/38098212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerryoftheIslands"><b>Jerry Smith</b></a><br><sub>&#64;JerryoftheIslands</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Jupita69"><img src="https://avatars.githubusercontent.com/u/25921032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jupita69"><b>Junior Pitia</b></a><br><sub>&#64;Jupita69</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">68</td>
 <td><a href="https://github.com/kariifred"><img src="https://avatars.githubusercontent.com/u/45917617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kariifred"><b>Fred Fakarii</b></a><br><sub>&#64;kariifred</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">69</td>
 <td><a href="https://github.com/kingsonoto"><img src="https://avatars.githubusercontent.com/u/167504620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingsonoto"><b>Hugo Oto</b></a><br><sub>&#64;kingsonoto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">70</td>
 <td><a href="https://github.com/miromlubim"><img src="https://avatars.githubusercontent.com/u/185979658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miromlubim"><b>miromlubim</b></a><br><sub>&#64;miromlubim</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Nara5ia"><img src="https://avatars.githubusercontent.com/u/229238951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nara5ia"><b>Sosimo Narasia</b></a><br><sub>&#64;Nara5ia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">72</td>
 <td><a href="https://github.com/opwaso"><img src="https://avatars.githubusercontent.com/u/36467339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opwaso"><b>opwaso</b></a><br><sub>&#64;opwaso</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">73</td>
 <td><a href="https://github.com/osenipitu"><img src="https://avatars.githubusercontent.com/u/230266788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osenipitu"><b>Obed</b></a><br><sub>&#64;osenipitu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">74</td>
 <td><a href="https://github.com/pac-myk"><img src="https://avatars.githubusercontent.com/u/281548309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pac-myk"><b>pac-man</b></a><br><sub>&#64;pac-myk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands, Honiara</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">75</td>
 <td><a href="https://github.com/RJS-MC4164"><img src="https://avatars.githubusercontent.com/u/61486366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RJS-MC4164"><b>Reuben Sulu</b></a><br><sub>&#64;RJS-MC4164</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">76</td>
 <td><a href="https://github.com/ronnieyet"><img src="https://avatars.githubusercontent.com/u/28071480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronnieyet"><b>Ronnie Raraihuru</b></a><br><sub>&#64;ronnieyet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">77</td>
 <td><a href="https://github.com/RotaAB"><img src="https://avatars.githubusercontent.com/u/33560772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RotaAB"><b>Rothur</b></a><br><sub>&#64;RotaAB</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Auki Malaita Province Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">78</td>
 <td><a href="https://github.com/S11217949"><img src="https://avatars.githubusercontent.com/u/115675401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/S11217949"><b>Clerabate</b></a><br><sub>&#64;S11217949</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">79</td>
 <td><a href="https://github.com/tokenteamhub"><img src="https://avatars.githubusercontent.com/u/75658505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokenteamhub"><b>Token</b></a><br><sub>&#64;tokenteamhub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -554,8 +582,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 75 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 5 of 37 in round 1.
+- Organizations are excluded. 79 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 8 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

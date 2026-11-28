@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 26 Nov 2026 | <a href="../data/RW.json">JSON</a> |
+| 🟡 Provisional | **12** | 26 Nov 2026 | <a href="../data/RW.json">JSON</a> |
 
 </div>
 
@@ -98,6 +98,13 @@
 <td align="right">68</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/kin-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kin-lang/kin"><b>kin-lang/kin</b></a><br><sub>The Kin Programming Language ( Write computer programs in Kinyarwanda - native language for Rwandans )</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -106,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 262 stars; 11 attributed candidates are tracked.
-- 115 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 241 stars; 12 attributed candidates are tracked.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

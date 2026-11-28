@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **70** | 25 Nov 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟡 Provisional | **76** | 25 Nov 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/maxwellito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwellito/vivus"><b>maxwellito/vivus</b></a><br><sub>JavaScript library to make drawing animation on SVG</sub></td>
-<td align="right"><b>15,487</b></td>
-<td align="right">1,123</td>
+<td align="right"><b>15,489</b></td>
+<td align="right">1,122</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/dan1471.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dan1471/FREE-openai-api-keys"><b>dan1471/FREE-openai-api-keys</b></a><br><sub>collection for free openai keys to use in your projects</sub></td>
-<td align="right"><b>5,938</b></td>
-<td align="right">601</td>
+<td align="right"><b>5,950</b></td>
+<td align="right">602</td>
 <td>—</td>
 </tr>
 <tr>
@@ -199,8 +199,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/etemesi254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etemesi254/zune-image"><b>etemesi254/zune-image</b></a><br><sub>A fast and memory efficient image library in Rust</sub></td>
-<td align="right"><b>509</b></td>
-<td align="right">100</td>
+<td align="right"><b>511</b></td>
+<td align="right">101</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -511,6 +511,48 @@
 <td align="right">919</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/nextjs-dashboard"><b>JohnMwendwa/nextjs-dashboard</b></a><br><sub>An admin dashboard built with Next.js and Tailwind css</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">36</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/xhclintohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhclintohn/Toxic-MD"><b>xhclintohn/Toxic-MD</b></a><br><sub>Simple, Fast Lightweight Baileys Powerd WhatsApp bot multidevice</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">1,695</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/michaelbukachi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelbukachi/django-vuejs-tutorial"><b>michaelbukachi/django-vuejs-tutorial</b></a><br><sub>A tutorial to integrate Vue.js with django</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">51</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/V1V1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V1V1/DecryptTeamViewer"><b>V1V1/DecryptTeamViewer</b></a><br><sub>Enumerate and decrypt TeamViewer credentials from Windows registry</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">55</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/joelkanyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelkanyi/sain"><b>joelkanyi/sain</b></a><br><sub>&#91;サイン&#93; A Compose Multiplatform library for capturing and exporting signatures as ImageBitmap with customizable options.…</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">9</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/chr0n1k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chr0n1k/AH2021Workshop"><b>chr0n1k/AH2021Workshop</b></a><br><sub>Malware development for red teaming workshop</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">42</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -519,8 +561,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 250 stars; 70 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 233 stars; 76 attributed candidates are tracked.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

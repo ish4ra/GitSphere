@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **57** | 25 Nov 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟡 Provisional | **61** | 25 Nov 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/planify"><b>alainm23/planify</b></a><br><sub>Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME</sub></td>
-<td align="right"><b>5,820</b></td>
-<td align="right">354</td>
+<td align="right"><b>5,823</b></td>
+<td align="right">353</td>
 <td>Vala</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dcajasn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcajasn/Riskfolio-Lib"><b>dcajasn/Riskfolio-Lib</b></a><br><sub>Portfolio Optimization in Python</sub></td>
-<td align="right"><b>4,624</b></td>
-<td align="right">741</td>
+<td align="right"><b>4,626</b></td>
+<td align="right">743</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -198,16 +198,16 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-hono"><b>sergiodxa/remix-hono</b></a><br><sub>Hono middlewares for Remix</sub></td>
-<td align="right"><b>552</b></td>
-<td align="right">9</td>
+<td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
+<td align="right"><b>554</b></td>
+<td align="right">36</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
-<td align="right"><b>551</b></td>
-<td align="right">36</td>
+<td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-hono"><b>sergiodxa/remix-hono</b></a><br><sub>Hono middlewares for Remix</sub></td>
+<td align="right"><b>552</b></td>
+<td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -420,6 +420,34 @@
 <td align="right">60</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/jaime-olivares.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaime-olivares/yuml-diagram"><b>jaime-olivares/yuml-diagram</b></a><br><sub>UML diagramming package based on the yUML syntax</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">28</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Special_Configurations"><b>mriscoc/Special&#95;Configurations</b></a><br><sub>In this repository there are the configuration files and releases for the Professional firmware with several features e…</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">101</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/bregydoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bregydoc/gtranslate"><b>bregydoc/gtranslate</b></a><br><sub>Google translate API for unlimited and free translations, gtranslate generates the necessary token to use the Google Tr…</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">53</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/jdiegodcp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdiegodcp/ramlfications"><b>jdiegodcp/ramlfications</b></a><br><sub>Python parser for RAML</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">47</td>
+<td>RAML</td>
+</tr>
 </tbody>
 </table>
 
@@ -428,8 +456,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 251 stars; 57 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 233 stars; 61 attributed candidates are tracked.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

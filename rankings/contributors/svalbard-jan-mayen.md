@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 22 Nov 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
+| 🟡 Provisional | **23** | 22 Nov 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
 
 </div>
 
@@ -169,6 +169,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/SantiChoped"><img src="https://avatars.githubusercontent.com/u/236779326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SantiChoped"><b>Santiago Gonzalez</b></a><br><sub>&#64;SantiChoped · 3 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/86fyko"><img src="https://avatars.githubusercontent.com/u/66004335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/86fyko"><b>Merle</b></a><br><sub>&#64;86fyko · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -177,7 +186,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/einarjenssen"><img src="https://avatars.githubusercontent.com/u/307541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/einarjenssen"><b>Einar Jenssen</b></a><br><sub>&#64;einarjenssen · 5 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -186,7 +195,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/r-daytonoxland"><img src="https://avatars.githubusercontent.com/u/66672019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r-daytonoxland"><b>Rowan Dayton-Oxland</b></a><br><sub>&#64;r-daytonoxland · 4 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
@@ -195,7 +204,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/slipeer"><img src="https://avatars.githubusercontent.com/u/2050934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slipeer"><b>Pavel</b></a><br><sub>&#64;slipeer · 2 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
@@ -204,7 +213,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/p-rudence"><img src="https://avatars.githubusercontent.com/u/340760203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p-rudence"><b>Prudence Richmond</b></a><br><sub>&#64;p-rudence · 2 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -213,7 +222,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/sabersp1ce"><img src="https://avatars.githubusercontent.com/u/155406142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabersp1ce"><b>Lina</b></a><br><sub>&#64;sabersp1ce · 3 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -228,10 +237,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 32 of 56 discovered developers (24 awaiting measurement).
+- **Measured:** 35 of 56 discovered developers (21 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 5 of 13 in round 1.
+- **Location discovery:** term 8 of 13 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

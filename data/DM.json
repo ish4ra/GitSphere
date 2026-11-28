@@ -5,10 +5,10 @@
 "country": {"code":"DM","name":"Dominica","slug":"dominica"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":60,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":18,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":59,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":18,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "0d445c83ad5cc30f",
-"updatedAt": "2026-11-28T03:23:20.276Z",
+"contentHash": "571954e421a4e550",
+"updatedAt": "2026-11-28T20:39:58.171Z",
 "verifiedOn": null,
-"generatedAt": "2026-11-28T03:23:20.276Z"
+"generatedAt": "2026-11-28T20:39:58.171Z"
 }

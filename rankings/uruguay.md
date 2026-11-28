@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | 25 Nov 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟡 Provisional | **64** | 25 Nov 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/diegomura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegomura/react-pdf"><b>diegomura/react-pdf</b></a><br><sub>📄 Create PDF files using React</sub></td>
-<td align="right"><b>16,861</b></td>
-<td align="right">1,357</td>
+<td align="right"><b>16,866</b></td>
+<td align="right">1,359</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/pythonlover02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonlover02/volt-gui"><b>pythonlover02/volt-gui</b></a><br><sub>My AMD Adrenaline / NVIDIA Settings Linux Alternative</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>539</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
@@ -427,6 +427,48 @@
 <td align="right">148</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/grazianobolla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grazianobolla/godot-monke-net"><b>grazianobolla/godot-monke-net</b></a><br><sub>Client/Server Authoritative Multiplayer Addon for the Godot Engine</sub></td>
+<td align="right"><b>250</b></td>
+<td align="right">23</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/nicoache1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicoache1/reanimated-2-animations-challenges"><b>nicoache1/reanimated-2-animations-challenges</b></a><br><sub>React Native animations challenges using the new Reanimated2 API.</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">21</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/devnacho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devnacho/react-native-music-player"><b>devnacho/react-native-music-player</b></a><br><sub>Practising React Native</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">75</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/SideBarGit"><b>titoBouzout/SideBarGit</b></a><br><sub>Provides Git commands for the Side Bar of Sublime Text.</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">26</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/kohesive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kohesive/injekt"><b>kohesive/injekt</b></a> <sub>archived</sub><br><sub>Dependency Injection for Kotlin</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">22</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/RodrigoEspinosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RodrigoEspinosa/gitter-cli"><b>RodrigoEspinosa/gitter-cli</b></a><br><sub>An extremely simple Gitter client for your terminal</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">19</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -435,7 +477,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 251 stars; 58 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 235 stars; 64 attributed candidates are tracked.
 - 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

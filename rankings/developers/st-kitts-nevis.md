@@ -86,220 +86,220 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/SimpledPro"><img src="https://avatars.githubusercontent.com/u/116081833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimpledPro"><b>Simpled</b></a><br><sub>&#64;SimpledPro</sub></td>
+<td><a href="https://github.com/lgayc"><img src="https://avatars.githubusercontent.com/u/15094938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lgayc"><b>Luis Gay Caraballo</b></a><br><sub>&#64;lgayc</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Saint Kitts and Nevis</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/SimpledPro"><img src="https://avatars.githubusercontent.com/u/116081833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimpledPro"><b>Simpled</b></a><br><sub>&#64;SimpledPro</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td><sub>Saint Kitts and Nevis</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/EVOLVE-Evolutionofgaming"><img src="https://avatars.githubusercontent.com/u/98921899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EVOLVE-Evolutionofgaming"><b>&#64;CaseyWhiting</b></a><br><sub>&#64;EVOLVE-Evolutionofgaming</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>St. Kitts &amp; Nevis, West Indies</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/tbxcorp"><img src="https://avatars.githubusercontent.com/u/273403764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbxcorp"><b>TBX&#95;admin</b></a><br><sub>&#64;tbxcorp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Saint Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Dore133"><img src="https://avatars.githubusercontent.com/u/20208231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dore133"><b>Rovin Dore</b></a><br><sub>&#64;Dore133</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>St. Kitts &amp; Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/nnaajones"><img src="https://avatars.githubusercontent.com/u/47745522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nnaajones"><b>Neilal Isaac</b></a><br><sub>&#64;nnaajones</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>St. Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/bankcoincapital"><img src="https://avatars.githubusercontent.com/u/299340316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bankcoincapital"><b>BankCoin Admin</b></a><br><sub>&#64;bankcoincapital</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Saint Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/boesequeenie"><img src="https://avatars.githubusercontent.com/u/183178449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boesequeenie"><b>boesequeenie</b></a><br><sub>&#64;boesequeenie</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>St. Kitts &amp; Nevis (KN)</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Daesha777"><img src="https://avatars.githubusercontent.com/u/137809875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daesha777"><b>Mayte Daesha</b></a><br><sub>&#64;Daesha777</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Saint Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/dimonvordamiones"><img src="https://avatars.githubusercontent.com/u/182603054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimonvordamiones"><b>dimonvordamiones</b></a><br><sub>&#64;dimonvordamiones</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>St. Kitts &amp; Nevis (KN)</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/notryhardfirsglad"><img src="https://avatars.githubusercontent.com/u/182407356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notryhardfirsglad"><b>notryhardfirsglad</b></a><br><sub>&#64;notryhardfirsglad</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>St. Kitts &amp; Nevis (KN)</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/HarpoMarx-Inc"><img src="https://avatars.githubusercontent.com/u/114661417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HarpoMarx-Inc"><b>Harpo Marx</b></a><br><sub>&#64;HarpoMarx-Inc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Saint Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/mercedesbenzley"><img src="https://avatars.githubusercontent.com/u/182720502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mercedesbenzley"><b>mercedesbenzley</b></a><br><sub>&#64;mercedesbenzley</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>St. Kitts &amp; Nevis (KN)</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/shadriandancingman"><img src="https://avatars.githubusercontent.com/u/183242871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadriandancingman"><b>shadriandancingman</b></a><br><sub>&#64;shadriandancingman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>St. Kitts &amp; Nevis (KN)</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/GabriellaLaPlace"><img src="https://avatars.githubusercontent.com/u/43936566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GabriellaLaPlace"><b>Gabriella LaPlace</b></a><br><sub>&#64;GabriellaLaPlace</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Basseterre, St. Kitts. St. Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/koepp92260"><img src="https://avatars.githubusercontent.com/u/27891471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koepp92260"><b>Mable Koepp</b></a><br><sub>&#64;koepp92260</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Saint Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/leshiyfulula"><img src="https://avatars.githubusercontent.com/u/183385514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leshiyfulula"><b>leshiyfulula</b></a><br><sub>&#64;leshiyfulula</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Saint Kitts en Nevis (KN)</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/SusuChief"><img src="https://avatars.githubusercontent.com/u/89018211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SusuChief"><b>SusuChief</b></a><br><sub>&#64;SusuChief</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/wuddlyronaldinio"><img src="https://avatars.githubusercontent.com/u/183143081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wuddlyronaldinio"><b>wuddlyronaldinio</b></a><br><sub>&#64;wuddlyronaldinio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Saint Kitts en Nevis (KN)</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/25x-casino"><img src="https://avatars.githubusercontent.com/u/70426473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/25x-casino"><b>25x</b></a><br><sub>&#64;25x-casino</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Saint Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/JL-Scorpion"><img src="https://avatars.githubusercontent.com/u/25160284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JL-Scorpion"><b>JL.Scorpion</b></a><br><sub>&#64;JL-Scorpion</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Saint Kitts &amp; Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/ky-martin"><img src="https://avatars.githubusercontent.com/u/79098424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ky-martin"><b>Kareem Martin</b></a><br><sub>&#64;ky-martin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Saint Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/lubberayescobar"><img src="https://avatars.githubusercontent.com/u/183276705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lubberayescobar"><b>lubberayescobar</b></a><br><sub>&#64;lubberayescobar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>St. Kitts &amp; Nevis (KN)</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/PatcharaGun"><img src="https://avatars.githubusercontent.com/u/51184745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PatcharaGun"><b>Little</b></a><br><sub>&#64;PatcharaGun</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>St. Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/aba443"><img src="https://avatars.githubusercontent.com/u/105154355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aba443"><b>aba443</b></a><br><sub>&#64;aba443</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Basseterre, St Kitts &amp; Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Aloapollo"><img src="https://avatars.githubusercontent.com/u/148084623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aloapollo"><b>Allondrae Fyfield</b></a><br><sub>&#64;Aloapollo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Saint Kitts</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/cryptodeposit"><img src="https://avatars.githubusercontent.com/u/272075982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cryptodeposit"><b>CryptoDeposit</b></a><br><sub>&#64;cryptodeposit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>St Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/CryptoSoftwareInc"><img src="https://avatars.githubusercontent.com/u/59388293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CryptoSoftwareInc"><b>CryptoSoftwareIncorporated</b></a><br><sub>&#64;CryptoSoftwareInc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Ste 3 Horsford&#39;s Business Centre, Long Point Ro…</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/dparis164"><img src="https://avatars.githubusercontent.com/u/128984851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dparis164"><b>Dwayne Paris</b></a><br><sub>&#64;dparis164</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>St. Kitts &amp; Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/GiggyDragoon"><img src="https://avatars.githubusercontent.com/u/154738165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiggyDragoon"><b>GiggyDragoon</b></a><br><sub>&#64;GiggyDragoon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Basseterre</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/gildercoin"><img src="https://avatars.githubusercontent.com/u/34689424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gildercoin"><b>Gilder Ledger Project</b></a><br><sub>&#64;gildercoin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Nevis</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/lgayc"><img src="https://avatars.githubusercontent.com/u/15094938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lgayc"><b>Luis Gay Caraballo</b></a><br><sub>&#64;lgayc</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Kitts and Nevis</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>

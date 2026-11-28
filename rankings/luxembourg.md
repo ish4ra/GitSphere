@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 25 Nov 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟡 Provisional | **69** | 25 Nov 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -24,35 +24,35 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/RunaCapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunaCapital/awesome-oss-alternatives"><b>RunaCapital/awesome-oss-alternatives</b></a><br><sub>Awesome list of open-source startup alternatives to well-known SaaS products 🚀</sub></td>
-<td align="right"><b>19,894</b></td>
-<td align="right">1,130</td>
+<td align="right"><b>19,905</b></td>
+<td align="right">1,132</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/255kb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/255kb/stack-on-a-budget"><b>255kb/stack-on-a-budget</b></a><br><sub>A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the best mock API tool…</sub></td>
-<td align="right"><b>12,496</b></td>
-<td align="right">617</td>
+<td align="right"><b>12,498</b></td>
+<td align="right">620</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/jesse"><b>jesse-ai/jesse</b></a><br><sub>An advanced trading bot written in Python</sub></td>
-<td align="right"><b>8,832</b></td>
-<td align="right">1,296</td>
+<td align="right"><b>8,845</b></td>
+<td align="right">1,298</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mockoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mockoon/mockoon"><b>mockoon/mockoon</b></a><br><sub>Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open sourc…</sub></td>
-<td align="right"><b>8,498</b></td>
+<td align="right"><b>8,503</b></td>
 <td align="right">495</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/andreafabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreafabrizi/Dropbox-Uploader"><b>andreafabrizi/Dropbox-Uploader</b></a><br><sub>Dropbox Uploader is a BASH script which can be used to upload, download, list or delete files from Dropbox, an online f…</sub></td>
-<td align="right"><b>6,601</b></td>
+<td align="right"><b>6,600</b></td>
 <td align="right">1,044</td>
 <td>Shell</td>
 </tr>
@@ -192,8 +192,8 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/sourcentis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sourcentis/mercator"><b>sourcentis/mercator</b></a><br><sub>Mapping the information system / Cartographie du système d&#39;information</sub></td>
-<td align="right"><b>565</b></td>
-<td align="right">80</td>
+<td align="right"><b>566</b></td>
+<td align="right">81</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -483,6 +483,27 @@
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/GOVCERT-LU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GOVCERT-LU/eml_parser"><b>GOVCERT-LU/eml&#95;parser</b></a><br><sub>python eml parser module</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">62</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/gillesheinesch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesheinesch/LenoxBot"><b>gillesheinesch/LenoxBot</b></a> <sub>archived</sub><br><sub>🖥️ LenoxBot is a Discord bot that offers many cool new features to your Discord server!</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">145</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/prowide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prowide/prowide-iso20022"><b>prowide/prowide-iso20022</b></a><br><sub>Comprehensive business model and parser for all ISO 20022 messages</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">99</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -491,8 +512,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 250 stars; 66 attributed candidates are tracked.
-- 81 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 240 stars; 69 attributed candidates are tracked.
+- 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

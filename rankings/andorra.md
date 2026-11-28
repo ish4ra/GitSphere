@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 25 Nov 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **19** | 26 Nov 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/jmpsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmpsec/osctrl"><b>jmpsec/osctrl</b></a><br><sub>Fast and efficient osquery management</sub></td>
-<td align="right"><b>550</b></td>
+<td align="right"><b>551</b></td>
 <td align="right">75</td>
 <td>Go</td>
 </tr>
@@ -140,6 +140,20 @@
 <td align="right">34</td>
 <td>Cuda</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/nucleus"><b>AlexAltea/nucleus</b></a> <sub>archived</sub><br><sub>High-performance retargetable emulator</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">39</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/django-sse"><b>niwinz/django-sse</b></a><br><sub>HTML5 Server-Sent Events integration for Django</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">35</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +162,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 258 stars; 17 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 235 stars; 19 attributed candidates are tracked.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 3 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

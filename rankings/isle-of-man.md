@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 25 Nov 2026 | <a href="../data/IM.json">JSON</a> |
+| 🟡 Provisional | **5** | 26 Nov 2026 | <a href="../data/IM.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/braydie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/braydie/HowToBeAProgrammer"><b>braydie/HowToBeAProgrammer</b></a><br><sub>A guide on how to be a Programmer - originally published by Robert L Read</sub></td>
-<td align="right"><b>16,322</b></td>
-<td align="right">1,349</td>
+<td align="right"><b>16,323</b></td>
+<td align="right">1,348</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/jackmoore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackmoore/autosize"><b>jackmoore/autosize</b></a> <sub>archived</sub><br><sub>Autosize is a small, stand-alone script to automatically adjust textarea height to fit text.</sub></td>
-<td align="right"><b>5,079</b></td>
+<td align="right"><b>5,078</b></td>
 <td align="right">689</td>
 <td>JavaScript</td>
 </tr>
@@ -65,7 +65,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 343 stars; 5 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- 120 multi-repository owners are queued for expansion.
 - **Location discovery:** term 4 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

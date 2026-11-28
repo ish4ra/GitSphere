@@ -5,12 +5,13 @@
 "country": {"code":"SO","name":"Somalia","slug":"somalia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":262,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":99,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":249,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":99,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTI5MzA3Njk=","name":"pish","nameWithOwner":"Cabdulahi/pish","url":"https://github.com/Cabdulahi/pish","description":null,"stars":262,"forks":76,"primaryLanguage":"Python","license":null,"createdAt":"2019-06-20T14:04:07Z","pushedAt":"2023-11-17T03:21:58Z","archived":false,"owner":{"login":"Cabdulahi","name":"Cabdulahi Sharif","type":"User","url":"https://github.com/Cabdulahi","location":"Mogadishu","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-28"}
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTI5MzA3Njk=","name":"pish","nameWithOwner":"Cabdulahi/pish","url":"https://github.com/Cabdulahi/pish","description":null,"stars":262,"forks":76,"primaryLanguage":"Python","license":null,"createdAt":"2019-06-20T14:04:07Z","pushedAt":"2023-11-17T03:21:58Z","archived":false,"owner":{"login":"Cabdulahi","name":"Cabdulahi Sharif","type":"User","url":"https://github.com/Cabdulahi","location":"Mogadishu","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-28"},
+  {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzM4ODE1Nw==","name":"mage2_vagrant","nameWithOwner":"rgranadino/mage2_vagrant","url":"https://github.com/rgranadino/mage2_vagrant","description":"Simple Magento 2 Vagrant Box","stars":249,"forks":68,"primaryLanguage":"PHP","license":null,"createdAt":"2013-10-07T15:53:39Z","pushedAt":"2017-05-31T23:16:12Z","archived":false,"owner":{"login":"rgranadino","name":"beeplogic","type":"User","url":"https://github.com/rgranadino","location":"So. Cal","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "bb28ab6af44bf6cf",
-"updatedAt": "2026-11-28T12:22:54.128Z",
+"contentHash": "04a18f38c86f6e14",
+"updatedAt": "2026-11-28T20:39:58.171Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-28T12:22:54.128Z"
+"generatedAt": "2026-11-28T20:39:58.171Z"
 }

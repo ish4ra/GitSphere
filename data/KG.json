@@ -5,7 +5,7 @@
 "country": {"code":"KG","name":"Kyrgyzstan","slug":"kyrgyzstan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":258,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":111,"candidates":7,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":89,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":258,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":7,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":89,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDcwMzA2NTk=","name":"PhotonCamera","nameWithOwner":"eszdman/PhotonCamera","url":"https://github.com/eszdman/PhotonCamera","description":"Android Camera that uses Enhanced image processing","stars":1128,"forks":110,"primaryLanguage":"Java","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-09-07T22:03:02Z","pushedAt":"2026-11-23T21:18:22Z","archived":false,"owner":{"login":"eszdman","name":null,"type":"User","url":"https://github.com/eszdman","location":"Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-27"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNjA2OTkyMA==","name":"vim-javacomplete2","nameWithOwner":"artur-shaik/vim-javacomplete2","url":"https://github.com/artur-shaik/vim-javacomplete2","description":"DEPRECATED in favor of jc.nvim","stars":962,"forks":79,"primaryLanguage":"Vim Script","license":{"spdxId":"Vim"},"createdAt":"2015-05-22T11:57:45Z","pushedAt":"2023-04-25T11:09:16Z","archived":false,"owner":{"login":"artur-shaik","name":"Artur Shaik","type":"User","url":"https://github.com/artur-shaik","location":"Bishkek, KG","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-11-27"},
@@ -15,8 +15,8 @@
   {"rank":6,"id":"MDEwOlJlcG9zaXRvcnk3ODg3MDg5","name":"subrion","nameWithOwner":"intelliants/subrion","url":"https://github.com/intelliants/subrion","description":"Subrion CMS - open source php content management system.","stars":284,"forks":118,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2013-01-29T06:57:00Z","pushedAt":"2023-08-24T14:49:52Z","archived":false,"owner":{"login":"intelliants","name":"Intelliants","type":"Organization","url":"https://github.com/intelliants","location":"Bishkek, KG","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-11-28"},
   {"rank":7,"id":"MDEwOlJlcG9zaXRvcnkxNzU5MTMyOA==","name":"gulp-front","nameWithOwner":"zoxon/gulp-front","url":"https://github.com/zoxon/gulp-front","description":"Frontend boilerplate and framework based on gulp, pug, stylus and babel","stars":258,"forks":52,"primaryLanguage":"Pug","license":{"spdxId":"MIT"},"createdAt":"2014-03-10T12:04:22Z","pushedAt":"2022-12-08T00:55:30Z","archived":false,"owner":{"login":"zoxon","name":"Zoxon","type":"User","url":"https://github.com/zoxon","location":"Bishkek, KG","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "ed90912655653d97",
-"updatedAt": "2026-11-28T12:22:54.128Z",
+"contentHash": "58af6b703a48de8f",
+"updatedAt": "2026-11-28T20:39:58.171Z",
 "verifiedOn": "2026-11-27",
-"generatedAt": "2026-11-28T12:22:54.128Z"
+"generatedAt": "2026-11-28T20:39:58.171Z"
 }

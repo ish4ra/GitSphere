@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 26 Nov 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **18** | 26 Nov 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -133,6 +133,20 @@
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Streaming-Service-App-UI"><b>devefy/Flutter-Streaming-Service-App-UI</b></a></td>
+<td align="right"><b>242</b></td>
+<td align="right">96</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/37214728aaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/37214728aaa/android_key_logger"><b>37214728aaa/android&#95;key&#95;logger</b></a></td>
+<td align="right"><b>242</b></td>
+<td align="right">24</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,8 +155,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 270 stars; 16 attributed candidates are tracked.
-- 116 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 242 stars; 18 attributed candidates are tracked.
+- 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

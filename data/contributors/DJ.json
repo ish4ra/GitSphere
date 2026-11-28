@@ -5,7 +5,7 @@
 "country": {"code":"DJ","name":"Djibouti","slug":"djibouti"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":203,"measuredAccounts":47,"measurementBacklog":156,"window":{"from":"2025-11-26T00:00:00Z","to":"2026-11-26T00:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":37,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":203,"measuredAccounts":50,"measurementBacklog":153,"window":{"from":"2025-11-26T00:00:00Z","to":"2026-11-26T00:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":37,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDODQkR4Q","login":"djama77","name":"Djama Ali Houssein","url":"https://github.com/djama77","avatarUrl":"https://avatars.githubusercontent.com/u/218698209?s=80&v=4","followers":3,"publicRepos":16,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-26","contributions":{"public":423,"commits":321,"pullRequests":85,"reviews":0,"issues":0,"repositories":16,"windowFrom":"2025-11-26T00:00:00Z","windowTo":"2026-11-26T00:00:00Z","measuredOn":"2026-11-26"}},
   {"rank":2,"id":"U_kgDOCC8-Rg","login":"hamoudabass","name":"Hamoud Abass","url":"https://github.com/hamoudabass","avatarUrl":"https://avatars.githubusercontent.com/u/137313862?s=80&v=4","followers":11,"publicRepos":18,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-25","contributions":{"public":291,"commits":272,"pullRequests":0,"reviews":0,"issues":2,"repositories":17,"windowFrom":"2025-11-25T15:00:00Z","windowTo":"2026-11-25T15:00:00Z","measuredOn":"2026-11-25"}},
@@ -34,8 +34,8 @@
   {"rank":25,"id":"MDQ6VXNlcjc2ODg0MDA3","login":"alitani253","name":"Tani Ali","url":"https://github.com/alitani253","avatarUrl":"https://avatars.githubusercontent.com/u/76884007?s=80&v=4","followers":3,"publicRepos":17,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-26","contributions":{"public":2,"commits":1,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-11-26T00:00:00Z","windowTo":"2026-11-26T00:00:00Z","measuredOn":"2026-11-26"}},
   {"rank":26,"id":"U_kgDOB2a5Hw","login":"zeynabhabib","name":"Zeinab Habib Hassan","url":"https://github.com/zeynabhabib","avatarUrl":"https://avatars.githubusercontent.com/u/124172575?s=80&v=4","followers":11,"publicRepos":7,"location":"Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-28","contributions":{"public":1,"commits":1,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-11-28T12:00:00Z","windowTo":"2026-11-28T12:00:00Z","measuredOn":"2026-11-28"}}
 ],
-"contentHash": "29d890c0282923ef",
-"updatedAt": "2026-11-28T12:22:54.128Z",
+"contentHash": "07a74968177a3ff4",
+"updatedAt": "2026-11-28T20:39:58.171Z",
 "verifiedOn": "2026-11-22",
-"generatedAt": "2026-11-28T12:22:54.128Z"
+"generatedAt": "2026-11-28T20:39:58.171Z"
 }

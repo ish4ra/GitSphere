@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/giannisanni"><img src="https://avatars.githubusercontent.com/u/115853836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giannisanni"><b>Gianni Sanrochman</b></a><br><sub>&#64;giannisanni · 20 followers</sub></td>
+<td><a href="https://github.com/giannisanni"><img src="https://avatars.githubusercontent.com/u/115853836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giannisanni"><b>Gianni Sanrochman</b></a><br><sub>&#64;giannisanni · 21 followers</sub></td>
 <td align="right"><b>660</b></td>
 <td align="right">611</td>
 <td align="right">19</td>
@@ -219,10 +219,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 33 of 259 discovered developers (226 awaiting measurement).
+- **Measured:** 36 of 259 discovered developers (223 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 4 of 33 in round 1.
+- **Location discovery:** term 7 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

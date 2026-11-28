@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 25 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **21** | 26 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ringlesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ringlesoft/laravel-process-approval"><b>ringlesoft/laravel-process-approval</b></a><br><sub>Laravel Process Approval is a Laravel package that makes it easy to add approvals to your Laravel application. It allow…</sub></td>
-<td align="right"><b>555</b></td>
-<td align="right">55</td>
+<td align="right"><b>556</b></td>
+<td align="right">57</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -147,6 +147,27 @@
 <td align="right">64</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/MMGIS"><b>NASA-AMMOS/MMGIS</b></a><br><sub>Multi-Mission Geographic Information System - A Web-based Mapping and Spatial Data Infrastructure for Earth, Lunar and…</sub></td>
+<td align="right"><b>242</b></td>
+<td align="right">86</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/yezyilomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezyilomo/odoo-rest-api"><b>yezyilomo/odoo-rest-api</b></a><br><sub>Module which expose Odoo as a REST API</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">182</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/lykmapipo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lykmapipo/kue-scheduler"><b>lykmapipo/kue-scheduler</b></a><br><sub>A job scheduler utility for kue, backed by redis and built for node.js</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">47</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,8 +176,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 254 stars; 18 attributed candidates are tracked.
-- 115 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 240 stars; 21 attributed candidates are tracked.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 25 Nov 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **31** | 25 Nov 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/free-for-dev"><b>ripienaar/free-for-dev</b></a><br><sub>A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev</sub></td>
-<td align="right"><b>143,629</b></td>
-<td align="right">15,471</td>
+<td align="right"><b>144,207</b></td>
+<td align="right">15,572</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/cargo-packager"><b>crabnebula-dev/cargo-packager</b></a><br><sub>Rust executable packager, bundler and updater.</sub></td>
-<td align="right"><b>510</b></td>
+<td align="right"><b>512</b></td>
 <td align="right">53</td>
 <td>Rust</td>
 </tr>
@@ -196,6 +196,48 @@
 <td align="right">78</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/mccxiv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mccxiv/torrent-web"><b>mccxiv/torrent-web</b></a><br><sub>Stream and download torrents directly over http with a web UI</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">265</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/ethernity-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ethernity-cloud/mvp-pox-node"><b>ethernity-cloud/mvp-pox-node</b></a><br><sub>Ethernity Cloud Node</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/ethernity-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ethernity-cloud/mvp-pox-client"><b>ethernity-cloud/mvp-pox-client</b></a><br><sub>Ethernity Cloud Client</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/onmotion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onmotion/react-native-autocomplete-dropdown"><b>onmotion/react-native-autocomplete-dropdown</b></a><br><sub>Dropdown Item picker with search and autocomplete (typeahead) functionality for react native</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">89</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/melihberberolu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melihberberolu/react-native-scaling-drawer"><b>melihberberolu/react-native-scaling-drawer</b></a><br><sub>React Native Scaling Drawer</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">61</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/sandorTuranszky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandorTuranszky/production-ready-expressjs-server"><b>sandorTuranszky/production-ready-expressjs-server</b></a><br><sub>Express.js server that implements production-ready error handling and logging following latest best practices.</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">31</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,8 +246,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 252 stars; 25 attributed candidates are tracked.
-- 73 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 235 stars; 31 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

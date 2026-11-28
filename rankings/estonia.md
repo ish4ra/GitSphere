@@ -24,70 +24,70 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia"><b>AvaloniaUI/Avalonia</b></a><br><sub>Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI</sub></td>
-<td align="right"><b>31,871</b></td>
-<td align="right">2,913</td>
+<td align="right"><b>31,890</b></td>
+<td align="right">2,916</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/nodemailer"><b>nodemailer/nodemailer</b></a><br><sub>✉️ Send e-mails with Node.JS – easy as cake!</sub></td>
-<td align="right"><b>17,718</b></td>
-<td align="right">1,450</td>
+<td align="right"><b>17,721</b></td>
+<td align="right">1,451</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/organicmaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/organicmaps/organicmaps"><b>organicmaps/organicmaps</b></a><br><sub>🍃 Organic Maps is a free Android &amp; iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. I…</sub></td>
-<td align="right"><b>16,128</b></td>
-<td align="right">1,739</td>
+<td align="right"><b>16,179</b></td>
+<td align="right">1,749</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/bxcodec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bxcodec/go-clean-arch"><b>bxcodec/go-clean-arch</b></a><br><sub>Go (Golang) Clean Architecture based on Reading Uncle Bob&#39;s Clean Architecture</sub></td>
-<td align="right"><b>10,194</b></td>
-<td align="right">1,317</td>
+<td align="right"><b>10,195</b></td>
+<td align="right">1,316</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">5</td>
+<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/phonebox"><b>ersinkoc/phonebox</b></a><br><sub>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widge…</sub></td>
+<td align="right"><b>8,234</b></td>
+<td align="right">911</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><img src="https://github.com/joe-bell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-bell/cva"><b>joe-bell/cva</b></a><br><sub>Class Variance Authority</sub></td>
 <td align="right"><b>6,917</b></td>
 <td align="right">146</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/iconify"><b>iconify/iconify</b></a><br><sub>Universal icon framework. One syntax for FontAwesome, Material Design Icons, DashIcons, Feather Icons, EmojiOne, Noto E…</sub></td>
-<td align="right"><b>6,416</b></td>
+<td align="right"><b>6,424</b></td>
 <td align="right">211</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/phonebox"><b>ersinkoc/phonebox</b></a><br><sub>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widge…</sub></td>
-<td align="right"><b>6,338</b></td>
-<td align="right">754</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Wolg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wolg/awesome-swift"><b>Wolg/awesome-swift</b></a><br><sub>A curated list of awesome Swift frameworks, libraries and software.</sub></td>
 <td align="right"><b>5,908</b></td>
-<td align="right">538</td>
+<td align="right">537</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/surveyjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/surveyjs/survey-library"><b>surveyjs/survey-library</b></a><br><sub>Open-source JavaScript form library for React, Angular, Vue, and plain JavaScript. Render dynamic JSON-driven forms, mu…</sub></td>
-<td align="right"><b>4,942</b></td>
-<td align="right">930</td>
+<td align="right"><b>4,944</b></td>
+<td align="right">929</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/s4kibs4mi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4kibs4mi/java-developer-roadmap"><b>s4kibs4mi/java-developer-roadmap</b></a><br><sub>Roadmap to becoming a Java developer in 2026</sub></td>
-<td align="right"><b>4,549</b></td>
+<td align="right"><b>4,552</b></td>
 <td align="right">561</td>
 <td>Java</td>
 </tr>
@@ -639,17 +639,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/moll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moll/json-stringify-safe"><b>moll/json-stringify-safe</b></a><br><sub>Like JSON.stringify, but doesn&#39;t throw on circular references</sub></td>
-<td align="right"><b>555</b></td>
-<td align="right">55</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
+<td align="right"><b>563</b></td>
+<td align="right">60</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
-<td align="right"><b>553</b></td>
-<td align="right">58</td>
-<td>Rust</td>
+<td><img src="https://github.com/moll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moll/json-stringify-safe"><b>moll/json-stringify-safe</b></a><br><sub>Like JSON.stringify, but doesn&#39;t throw on circular references</sub></td>
+<td align="right"><b>556</b></td>
+<td align="right">55</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -674,17 +674,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/LumexUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumexUI/lumexui"><b>LumexUI/lumexui</b></a> <sub>archived</sub><br><sub>🚀 A versatile Blazor UI library built using Tailwind CSS.</sub></td>
-<td align="right"><b>526</b></td>
-<td align="right">31</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/matterport-dl"><b>rebane2001/matterport-dl</b></a><br><sub>A downloader for matterport virtual tours</sub></td>
 <td align="right"><b>525</b></td>
 <td align="right">146</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/LumexUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumexUI/lumexui"><b>LumexUI/lumexui</b></a> <sub>archived</sub><br><sub>🚀 A versatile Blazor UI library built using Tailwind CSS.</sub></td>
+<td align="right"><b>525</b></td>
+<td align="right">31</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/ria-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ria-com/nomeroff-net"><b>ria-com/nomeroff-net</b></a><br><sub>Nomeroff Net. Automatic numberplate recognition system.</sub></td>
 <td align="right"><b>521</b></td>
-<td align="right">168</td>
+<td align="right">169</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

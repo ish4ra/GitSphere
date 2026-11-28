@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/tsheringdendup77"><img src="https://avatars.githubusercontent.com/u/126681788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsheringdendup77"><b>Tshering Dendup</b></a><br><sub>&#64;tsheringdendup77</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">1</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>

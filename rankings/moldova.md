@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 25 Nov 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **34** | 25 Nov 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/bun"><b>uptrace/bun</b></a><br><sub>SQL-first Golang ORM</sub></td>
-<td align="right"><b>5,003</b></td>
-<td align="right">323</td>
+<td align="right"><b>5,005</b></td>
+<td align="right">325</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/uptrace"><b>uptrace/uptrace</b></a><br><sub>Open source APM: OpenTelemetry traces, metrics, and logs</sub></td>
-<td align="right"><b>4,324</b></td>
+<td align="right"><b>4,322</b></td>
 <td align="right">223</td>
 <td>Go</td>
 </tr>
@@ -238,6 +238,27 @@
 <td align="right">63</td>
 <td>Svelte</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/andrei-zgirvaci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrei-zgirvaci/Arbitrage-Bot"><b>andrei-zgirvaci/Arbitrage-Bot</b></a> <sub>archived</sub><br><sub>A bot that makes profit of the best crypto Arbitrage opportunities on the market</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">64</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/gophertuts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gophertuts/go-basics"><b>gophertuts/go-basics</b></a><br><sub>Go Basics</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">79</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/vova07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vova07/yii2-imperavi-widget"><b>vova07/yii2-imperavi-widget</b></a><br><sub>Imperavi Redactor widget for Yii 2</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">94</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,8 +267,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 251 stars; 31 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 237 stars; 34 attributed candidates are tracked.
+- 84 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

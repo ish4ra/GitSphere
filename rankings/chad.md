@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 25 Nov 2026 | <a href="../data/TD.json">JSON</a> |
+| 🟡 Provisional | **3** | 26 Nov 2026 | <a href="../data/TD.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Trusted-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trusted-AI/adversarial-robustness-toolbox"><b>Trusted-AI/adversarial-robustness-toolbox</b></a><br><sub>Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, I…</sub></td>
-<td align="right"><b>6,330</b></td>
-<td align="right">1,357</td>
+<td align="right"><b>6,331</b></td>
+<td align="right">1,359</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -51,8 +51,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,810 stars; 3 attributed candidates are tracked.
-- 138 multi-repository owners are queued for expansion.
-- **Location discovery:** term 4 of 74 in round 1.
+- 134 multi-repository owners are queued for expansion.
+- **Location discovery:** term 6 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
