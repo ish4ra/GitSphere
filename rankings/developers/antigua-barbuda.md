@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **61** | 22 Nov 2026 | <a href="../../data/developers/AG.json">JSON</a> |
+| 🟡 Provisional | **60** | 22 Nov 2026 | <a href="../../data/developers/AG.json">JSON</a> |
 
 </div>
 
@@ -441,13 +441,6 @@
 <td align="right">0</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/s2j3za9v4ln"><img src="https://avatars.githubusercontent.com/u/321613386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s2j3za9v4ln"><b>Mary Elliott</b></a><br><sub>&#64;s2j3za9v4ln</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>East Christina, Antigua and Barbuda</sub></td>
-</tr>
 </tbody>
 </table>
 
@@ -456,7 +449,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 61 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 60 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 11 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

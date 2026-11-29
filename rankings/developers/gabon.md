@@ -282,24 +282,24 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Coulon-H"><img src="https://avatars.githubusercontent.com/u/66695585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coulon-H"><b>ThyHost</b></a><br><sub>&#64;Coulon-H</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">25</td>
-<td><sub>Libreville, Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/yannickaboh"><img src="https://avatars.githubusercontent.com/u/23084185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yannickaboh"><b>Yannick ABOH</b></a><br><sub>&#64;yannickaboh</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glennNTM"><b>Glenn Ntoutoume</b></a><br><sub>&#64;glennNTM</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">32</td>
 <td><sub>Libreville - Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/Coulon-H"><img src="https://avatars.githubusercontent.com/u/66695585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coulon-H"><b>ThyHost</b></a><br><sub>&#64;Coulon-H</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">25</td>
+<td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>

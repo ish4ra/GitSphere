@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 22 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
+| 🟡 Provisional | **32** | 22 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
 
 </div>
 
@@ -133,6 +133,15 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/heavenaruba"><img src="https://avatars.githubusercontent.com/u/163279880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heavenaruba"><b>Heaven Massage Aruba</b></a><br><sub>&#64;heavenaruba · 0 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">25</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/lemonzests"><img src="https://avatars.githubusercontent.com/u/60851866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemonzests"><b>lemonzests</b></a><br><sub>&#64;lemonzests · 2 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
@@ -141,7 +150,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/ludwigfun-gitit"><img src="https://avatars.githubusercontent.com/u/273267604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ludwigfun-gitit"><b>Ludwig Fun</b></a><br><sub>&#64;ludwigfun-gitit · 0 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
@@ -150,7 +159,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/cristiansotogarciaxatech"><img src="https://avatars.githubusercontent.com/u/292857994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristiansotogarciaxatech"><b>Cristian Soto Garcia</b></a><br><sub>&#64;cristiansotogarciaxatech · 0 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
@@ -159,7 +168,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/AUADigitalTech"><img src="https://avatars.githubusercontent.com/u/231566551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AUADigitalTech"><b>Halifatfinest</b></a><br><sub>&#64;AUADigitalTech · 0 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">9</td>
@@ -168,7 +177,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/XBrewyn"><img src="https://avatars.githubusercontent.com/u/42366713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XBrewyn"><b>Brewyn Frederick Espinal Mercado</b></a><br><sub>&#64;XBrewyn · 5 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
@@ -177,7 +186,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/johnhodgearuba"><img src="https://avatars.githubusercontent.com/u/242648167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnhodgearuba"><b>John F Hodge</b></a><br><sub>&#64;johnhodgearuba · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
@@ -186,7 +195,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/freemunga"><img src="https://avatars.githubusercontent.com/u/24352168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freemunga"><b>Adonis Anthony Richards</b></a><br><sub>&#64;freemunga · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
@@ -195,7 +204,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/JunTechWebSolutions"><img src="https://avatars.githubusercontent.com/u/87913699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JunTechWebSolutions"><b>Juny Engelhart (AWS Aruba)</b></a><br><sub>&#64;JunTechWebSolutions · 15 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -204,7 +213,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
+<td><a href="https://github.com/ivanq1"><img src="https://avatars.githubusercontent.com/u/246840439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanq1"><b>Ivan C</b></a><br><sub>&#64;ivanq1 · 0 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/AyrtonAG"><img src="https://avatars.githubusercontent.com/u/239433632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AyrtonAG"><b>Ayrton Geerman</b></a><br><sub>&#64;AyrtonAG · 1 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
@@ -213,7 +231,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">24</td>
 <td><a href="https://github.com/febrij"><img src="https://avatars.githubusercontent.com/u/111466766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/febrij"><b>Fabianjc</b></a><br><sub>&#64;febrij · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
@@ -222,7 +240,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">25</td>
 <td><a href="https://github.com/hendrytromp"><img src="https://avatars.githubusercontent.com/u/77128918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hendrytromp"><b>Hendry Tromp</b></a><br><sub>&#64;hendrytromp · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
@@ -231,7 +249,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Ike-AUA"><img src="https://avatars.githubusercontent.com/u/190985941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ike-AUA"><b>Ike Haakmeester</b></a><br><sub>&#64;Ike-AUA · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -240,7 +258,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><a href="https://github.com/gams007"><img src="https://avatars.githubusercontent.com/u/30786135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gams007"><b>Gabriel Arturo Machado Sanchez</b></a><br><sub>&#64;gams007 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -249,7 +267,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><a href="https://github.com/aarends"><img src="https://avatars.githubusercontent.com/u/19356060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aarends"><b>Alan A.</b></a><br><sub>&#64;aarends · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -258,7 +276,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">29</td>
 <td><a href="https://github.com/piedraplat"><img src="https://avatars.githubusercontent.com/u/45322316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piedraplat"><b>piedraplat</b></a><br><sub>&#64;piedraplat · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -267,7 +285,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><a href="https://github.com/ITSMKalpa"><img src="https://avatars.githubusercontent.com/u/84850734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ITSMKalpa"><b>BigDH75</b></a><br><sub>&#64;ITSMKalpa · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -276,7 +294,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><a href="https://github.com/thiel3"><img src="https://avatars.githubusercontent.com/u/57898169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiel3"><b>Edwin Thiel</b></a><br><sub>&#64;thiel3 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -285,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><a href="https://github.com/erwinras"><img src="https://avatars.githubusercontent.com/u/13416634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erwinras"><b>Erwin Ras</b></a><br><sub>&#64;erwinras · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -300,10 +318,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 57 of 156 discovered developers (99 awaiting measurement).
+- **Measured:** 63 of 156 discovered developers (93 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 7 of 20 in round 1.
+- **Location discovery:** term 10 of 20 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

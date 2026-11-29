@@ -3,7 +3,7 @@
 "country": {"code":"NA","name":"Namibia","slug":"namibia"},
 "count": 2,
 "repositories": [
-  {"id":"MDEwOlJlcG9zaXRvcnk1NTczMzgyNg==","name":"dolotech/ebook","stars":2096,"forks":743,"language":"Vim Script","description":"学习资料","archived":false,"createdAt":"2016-04-07T23:03:04Z","pushedAt":"2021-12-02T03:11:16Z","owner":{"id":"MDQ6VXNlcjEzMTQ3OTM=","login":"dolotech","type":"User","name":"photo","location":"photo"},"attribution":{"code":"NA","confidence":"medium","evidence":"recognized-place"},"seenAt":"2026-11-26T08:42:23.306Z","verifiedAt":"2026-11-26T08:42:23.306Z","cycle":1,"revalidatedAt":"2026-11-26T08:42:23.306Z"},
+  {"id":"MDEwOlJlcG9zaXRvcnk1NTczMzgyNg==","name":"dolotech/ebook","stars":2096,"forks":743,"language":"Vim Script","description":"学习资料","archived":false,"createdAt":"2016-04-07T23:03:04Z","pushedAt":"2021-12-02T03:11:16Z","owner":{"id":"MDQ6VXNlcjEzMTQ3OTM=","login":"dolotech","type":"User","name":"photo","location":"photo"},"attribution":{"code":"NA","confidence":"medium","evidence":"recognized-place"},"seenAt":"2026-11-29T10:46:54.956Z","verifiedAt":"2026-11-29T10:46:54.956Z","cycle":1,"revalidatedAt":"2026-11-29T10:46:54.956Z"},
   {"id":"R_kgDOL-7ZRg","name":"longsizhuo/BossZhiPin_Job_Search","stars":223,"forks":29,"language":"Python","license":"MIT","description":"BOSS直聘自动打招呼工具——自动过滤非相关岗位","archived":false,"createdAt":"2024-05-22T05:39:22Z","pushedAt":"2026-10-31T08:44:02Z","owner":{"id":"U_kgDOBtnVQQ","login":"longsizhuo","type":"User","name":"Siz Long","location":"Aus"},"attribution":{"code":"NA","confidence":"medium","evidence":"recognized-place"},"seenAt":"2026-11-29T01:22:49.726Z","verifiedAt":"2026-11-29T01:22:49.726Z","cycle":1}
 ]
 }

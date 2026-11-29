@@ -192,14 +192,14 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/snowarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowarch/iNiR"><b>snowarch/iNiR</b></a><br><sub>// A Shell // now with less bloat and more stuff!</sub></td>
-<td align="right"><b>1,993</b></td>
-<td align="right">117</td>
+<td align="right"><b>2,000</b></td>
+<td align="right">116</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ambxst"><b>Axenide/Ambxst</b></a><br><sub>An Axtremely customizable shell.</sub></td>
-<td align="right"><b>1,900</b></td>
+<td align="right"><b>1,903</b></td>
 <td align="right">129</td>
 <td>QML</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/cosme12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cosme12/SimpleCoin"><b>cosme12/SimpleCoin</b></a><br><sub>Just a really simple, insecure and incomplete implementation of a blockchain for a cryptocurrency made in Python as edu…</sub></td>
-<td align="right"><b>1,781</b></td>
+<td align="right"><b>1,780</b></td>
 <td align="right">388</td>
 <td>Python</td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/ecode"><b>SpartanJ/ecode</b></a><br><sub>Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance.</sub></td>
-<td align="right"><b>1,708</b></td>
+<td align="right"><b>1,709</b></td>
 <td align="right">32</td>
 <td>Lua</td>
 </tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/linuxmobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxmobile/hyprland-dots"><b>linuxmobile/hyprland-dots</b></a> <sub>archived</sub><br><sub>A soft-spoken desktop environment. Harmonizing Hyprland’s logic with a gentle, minimalist aesthetic.</sub></td>
-<td align="right"><b>1,698</b></td>
+<td align="right"><b>1,697</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/fbht"><b>chinoogawa/fbht</b></a><br><sub>Facebook Hacking Tool</sub></td>
-<td align="right"><b>1,638</b></td>
+<td align="right"><b>1,639</b></td>
 <td align="right">496</td>
 <td>Python</td>
 </tr>
@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/neitanod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neitanod/forceutf8"><b>neitanod/forceutf8</b></a><br><sub>PHP Class Encoding featuring popular Encoding::toUTF8() function --formerly known as forceUTF8()-- that fixes mixed enc…</sub></td>
 <td align="right"><b>1,627</b></td>
-<td align="right">353</td>
+<td align="right">352</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -284,14 +284,14 @@
 <td align="right">38</td>
 <td><img src="https://github.com/jknack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jknack/handlebars.java"><b>jknack/handlebars.java</b></a><br><sub>Logic-less and semantic Mustache templates with Java</sub></td>
 <td align="right"><b>1,564</b></td>
-<td align="right">402</td>
+<td align="right">403</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ax-Shell"><b>Axenide/Ax-Shell</b></a> <sub>archived</sub><br><sub>A hackable shell for Hyprland, powered by Fabric.</sub></td>
 <td align="right"><b>1,561</b></td>
-<td align="right">129</td>
+<td align="right">128</td>
 <td>Python</td>
 </tr>
 <tr>

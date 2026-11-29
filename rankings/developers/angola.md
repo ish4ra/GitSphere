@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/EmenegildoMarques0"><img src="https://avatars.githubusercontent.com/u/161217126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmenegildoMarques0"><b>Emenegildo Marques</b></a><br><sub>&#64;EmenegildoMarques0</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">26</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/kurogai"><img src="https://avatars.githubusercontent.com/u/46345585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurogai"><b>Héber Júlio</b></a><br><sub>&#64;kurogai</sub></td>
-<td align="right"><b>476</b></td>
+<td align="right"><b>475</b></td>
 <td align="right">84</td>
 <td><sub>Luanda / Angola</sub></td>
 </tr>

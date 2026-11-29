@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 26 Nov 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **26** | 26 Nov 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -23,192 +23,185 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/RightNow-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RightNow-AI/picolm"><b>RightNow-AI/picolm</b></a><br><sub>Run a 1-billion parameter LLM on a $10 board with 256MB RAM</sub></td>
-<td align="right"><b>2,222</b></td>
-<td align="right">274</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">2</td>
-<td><img src="https://github.com/RightNow-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RightNow-AI/autokernel"><b>RightNow-AI/autokernel</b></a><br><sub>Autoresearch for GPU kernels. Give it any PyTorch model, go to sleep, wake up to optimized Triton kernels.</sub></td>
-<td align="right"><b>1,639</b></td>
-<td align="right">169</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">3</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/AngularJSAuthentication"><b>tjoudeh/AngularJSAuthentication</b></a><br><sub>Tutorial shows Authentication in AngularJS with ASP.NET Web API 2 and Owin Middle-ware using access tokens and refresh…</sub></td>
 <td align="right"><b>1,167</b></td>
 <td align="right">737</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">2</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-zod-generator"><b>omar-dulaimi/prisma-zod-generator</b></a><br><sub>Prisma 2+ generator to emit Zod schemas from your Prisma schema</sub></td>
 <td align="right"><b>829</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">3</td>
 <td><img src="https://github.com/Abdallah-Alwarawreh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdallah-Alwarawreh/Syrup"><b>Abdallah-Alwarawreh/Syrup</b></a> <sub>archived</sub><br><sub>Syrup, a Honey alternative</sub></td>
 <td align="right"><b>764</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">4</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-trpc-generator"><b>omar-dulaimi/prisma-trpc-generator</b></a><br><sub>Prisma 2+ generator to emit fully implemented tRPC routers</sub></td>
 <td align="right"><b>739</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">5</td>
 <td><img src="https://github.com/Ahmadalsofi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmadalsofi/SOTabBar"><b>Ahmadalsofi/SOTabBar</b></a><br><sub>Light way to add Fancy bottom bar 📲</sub></td>
 <td align="right"><b>676</b></td>
 <td align="right">72</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">6</td>
 <td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/ListPlaceholder"><b>malkouz/ListPlaceholder</b></a><br><sub>ListPlaceholder is a swift library allows you to easily add facebook style animated loading placeholder to your tablevi…</sub></td>
 <td align="right"><b>630</b></td>
 <td align="right">70</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">7</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Santander"><b>NSAntoine/Santander</b></a><br><sub>Unsandboxed File System manager for iOS devices</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">187</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">8</td>
 <td><img src="https://github.com/AlaaMezian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlaaMezian/NodeJs-backend-structure"><b>AlaaMezian/NodeJs-backend-structure</b></a><br><sub>This is a basic project structure for a node js project contain a full support for async/await , proper error handling,…</sub></td>
 <td align="right"><b>567</b></td>
 <td align="right">136</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">9</td>
 <td><img src="https://github.com/hussc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussc/PTCardTabBar"><b>hussc/PTCardTabBar</b></a> <sub>archived</sub><br><sub>Card-Style TabBarController for iOS</sub></td>
 <td align="right"><b>486</b></td>
 <td align="right">62</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">10</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/AspNetIdentity.WebApi"><b>tjoudeh/AspNetIdentity.WebApi</b></a><br><sub>Tutorial for Building Simple Membership System using ASP.NET Identity 2.1, ASP.NET Web API, and AngularJS</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">269</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">11</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Samra"><b>NSAntoine/Samra</b></a><br><sub>Proper, full-fledged native Asset Catalog explorer &amp; editor for macOS.</sub></td>
 <td align="right"><b>430</b></td>
 <td align="right">34</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">12</td>
 <td><img src="https://github.com/yazanbaker94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazanbaker94/AntiGravity-AutoAccept"><b>yazanbaker94/AntiGravity-AutoAccept</b></a><br><sub>AntiGravity AutoAccept that actually works and safe</sub></td>
 <td align="right"><b>399</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">13</td>
 <td><img src="https://github.com/Revxrsal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Revxrsal/Lamp"><b>Revxrsal/Lamp</b></a><br><sub>A modern annotations-driven commands framework for Java and Kotlin</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">61</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">14</td>
 <td><img src="https://github.com/hani-momanii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hani-momanii/SuperNova-Emoji"><b>hani-momanii/SuperNova-Emoji</b></a><br><sub>library to implement and render emojis For Android</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">109</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">15</td>
 <td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack"><b>DefinetlyNotAI/Solidworks-Crack</b></a><br><sub>Guide/Cheatsheet to install Solidworks</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">23</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">16</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/JWTAspNetWebApi"><b>tjoudeh/JWTAspNetWebApi</b></a><br><sub>Tutorial shows how to Issue JSON Web Token in ASP.NET Web API 2 and Owin middleware, then build list of Resource Server…</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">153</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">17</td>
 <td><img src="https://github.com/SaifAqqad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaifAqqad/AHK_MicMute"><b>SaifAqqad/AHK&#95;MicMute</b></a><br><sub>Super simple mic control with all the tweaks you could ever want</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">23</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">18</td>
 <td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/MKMagneticProgress"><b>malkouz/MKMagneticProgress</b></a><br><sub>A circular progress bar for iOS written in Swift</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">49</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">19</td>
 <td><img src="https://github.com/talalmajali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talalmajali/react-native-countdown-component"><b>talalmajali/react-native-countdown-component</b></a><br><sub>React Native CountDown</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">236</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">20</td>
 <td><img src="https://github.com/YahyaOdeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahyaOdeh/HealthWatcher"><b>YahyaOdeh/HealthWatcher</b></a><br><sub>Android Application that can estimate Heart rate, Blood pressure, Respiration rate and Oxygen rate from only the camera…</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">117</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">21</td>
 <td><img src="https://github.com/zrashwani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zrashwani/arachnid"><b>zrashwani/arachnid</b></a><br><sub>Crawl all unique internal links found on a given website, and extract SEO related information - supports javascript bas…</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">59</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">22</td>
 <td><img src="https://github.com/tamerthamoqa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k"><b>tamerthamoqa/facenet-pytorch-glint360k</b></a><br><sub>A PyTorch implementation of the &#39;FaceNet&#39; paper for training a facial recognition model with Triplet Loss using the gli…</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">62</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">23</td>
 <td><img src="https://github.com/DominoKit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DominoKit/domino-ui"><b>DominoKit/domino-ui</b></a><br><sub>Domino-ui</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">47</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">24</td>
 <td><img src="https://github.com/TRoboto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TRoboto/datacamp-downloader"><b>TRoboto/datacamp-downloader</b></a><br><sub>Download your completed courses on Datacamp easily!</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">25</td>
 <td><img src="https://github.com/TRoboto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TRoboto/Maha"><b>TRoboto/Maha</b></a><br><sub>Maha is a text processing library specially developed to deal with Arabic text.</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">19</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/Adel-Nasim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adel-Nasim/Data-Structures"><b>Adel-Nasim/Data-Structures</b></a><br><sub>data structure code files</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">119</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -218,8 +211,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 217 stars; 27 attributed candidates are tracked.
-- 113 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 212 stars; 26 attributed candidates are tracked.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

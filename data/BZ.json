@@ -5,10 +5,10 @@
 "country": {"code":"BZ","name":"Belize","slug":"belize"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":137,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":5,"terms":48,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":134,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":48,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "d1be60db3421dec2",
-"updatedAt": "2026-11-29T01:56:31.100Z",
+"contentHash": "c47fdc8d6c663dc9",
+"updatedAt": "2026-11-29T10:59:55.695Z",
 "verifiedOn": null,
-"generatedAt": "2026-11-29T01:56:31.100Z"
+"generatedAt": "2026-11-29T10:59:55.695Z"
 }

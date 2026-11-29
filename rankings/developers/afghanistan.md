@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/imranmalakzai"><img src="https://avatars.githubusercontent.com/u/207894927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imranmalakzai"><b>Imran Malakzai</b></a><br><sub>&#64;imranmalakzai</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>668</b></td>
 <td align="right">10</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/rahila-hussaini"><img src="https://avatars.githubusercontent.com/u/184545628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahila-hussaini"><b>Rahila Hussaini</b></a><br><sub>&#64;rahila-hussaini</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">16</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/SharokhAtaie"><img src="https://avatars.githubusercontent.com/u/94289484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharokhAtaie"><b>Sharo&#95;k&#95;h</b></a><br><sub>&#64;SharokhAtaie</sub></td>
-<td align="right"><b>74</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">12</td>
 <td><sub>Afghanistan</sub></td>
 </tr>

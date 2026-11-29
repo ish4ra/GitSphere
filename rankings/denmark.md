@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/DK.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/DK.json">JSON</a> |
 
 </div>
 
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/VisualEffectGraph-Samples"><b>Unity-Technologies/VisualEffectGraph-Samples</b></a><br><sub>Visual Effect Graph - Samples Project</sub></td>
-<td align="right"><b>2,142</b></td>
+<td align="right"><b>2,145</b></td>
 <td align="right">432</td>
 <td>C#</td>
 </tr>
@@ -563,23 +563,23 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/mountebank-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mountebank-testing/mountebank"><b>mountebank-testing/mountebank</b></a><br><sub>Over the wire test doubles</sub></td>
-<td align="right"><b>2,112</b></td>
-<td align="right">294</td>
+<td align="right"><b>2,111</b></td>
+<td align="right">295</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/rosenbjerg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rosenbjerg/FFMpegCore"><b>rosenbjerg/FFMpegCore</b></a><br><sub>A .NET FFMpeg/FFProbe wrapper for easily integrating media analysis and conversion into your C# applications</sub></td>
+<td align="right"><b>2,110</b></td>
+<td align="right">346</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/tyilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyilo/insert_dylib"><b>tyilo/insert&#95;dylib</b></a><br><sub>Command line utility for inserting a dylib load command into a Mach-O binary</sub></td>
 <td align="right"><b>2,109</b></td>
 <td align="right">379</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/rosenbjerg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rosenbjerg/FFMpegCore"><b>rosenbjerg/FFMpegCore</b></a><br><sub>A .NET FFMpeg/FFProbe wrapper for easily integrating media analysis and conversion into your C# applications</sub></td>
-<td align="right"><b>2,109</b></td>
-<td align="right">346</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -612,14 +612,14 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop"><b>Unity-Technologies/com.unity.multiplayer.samples.coop</b></a><br><sub>A small-scale cooperative game sample built on the new, Unity networking framework to teach developers about creating a…</sub></td>
-<td align="right"><b>2,006</b></td>
-<td align="right">606</td>
+<td align="right"><b>2,007</b></td>
+<td align="right">605</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/thomasp85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasp85/gganimate"><b>thomasp85/gganimate</b></a><br><sub>A Grammar of Animated Graphics</sub></td>
-<td align="right"><b>1,984</b></td>
+<td align="right"><b>1,985</b></td>
 <td align="right">317</td>
 <td>R</td>
 </tr>
@@ -633,8 +633,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/PhilipK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilipK/BoilR"><b>PhilipK/BoilR</b></a><br><sub>Synchronize games from other platforms into your Steam library</sub></td>
-<td align="right"><b>1,942</b></td>
-<td align="right">74</td>
+<td align="right"><b>1,945</b></td>
+<td align="right">75</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -654,21 +654,21 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/DanielLavrushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanielLavrushin/b4"><b>DanielLavrushin/b4</b></a><br><sub>Network packet processor with a friendly UI for circumventing Deep Packet Inspection (DPI) systems.</sub></td>
-<td align="right"><b>1,899</b></td>
-<td align="right">82</td>
+<td align="right"><b>1,910</b></td>
+<td align="right">84</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/larsenwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larsenwork/Gidole"><b>larsenwork/Gidole</b></a><br><sub>Gidole - Open Source Modern DIN</sub></td>
-<td align="right"><b>1,896</b></td>
+<td align="right"><b>1,895</b></td>
 <td align="right">69</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/Inochi2D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Inochi2D/inochi2d"><b>Inochi2D/inochi2d</b></a><br><sub>Inochi2D SDK - Bring your characters to life</sub></td>
-<td align="right"><b>1,887</b></td>
+<td align="right"><b>1,889</b></td>
 <td align="right">76</td>
 <td>D</td>
 </tr>
@@ -689,7 +689,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/pixop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pixop/video-compare"><b>pixop/video-compare</b></a><br><sub>Split-screen video comparison tool using FFmpeg and SDL2</sub></td>
-<td align="right"><b>1,828</b></td>
+<td align="right"><b>1,830</b></td>
 <td align="right">78</td>
 <td>C++</td>
 </tr>
@@ -717,8 +717,8 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/Animation-Instancing"><b>Unity-Technologies/Animation-Instancing</b></a><br><sub>This technique is designed to instance Characters(SkinnedMeshRender).</sub></td>
-<td align="right"><b>1,788</b></td>
-<td align="right">307</td>
+<td align="right"><b>1,789</b></td>
+<td align="right">308</td>
 <td>C#</td>
 </tr>
 </tbody>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,788 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,789 stars; 150 attributed candidates are tracked.
 - 128 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

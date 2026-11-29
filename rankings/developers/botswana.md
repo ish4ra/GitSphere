@@ -58,24 +58,24 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">42</td>
-<td><sub>Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/VioletShards"><img src="https://avatars.githubusercontent.com/u/47992390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VioletShards"><b>Leon N.</b></a><br><sub>&#64;VioletShards</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">8</td>
 <td><sub>Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/Timbar09"><img src="https://avatars.githubusercontent.com/u/90119799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timbar09"><b>Miles Mosweu</b></a><br><sub>&#64;Timbar09</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">63</td>
 <td><sub>Palapye, Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">42</td>
+<td><sub>Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>

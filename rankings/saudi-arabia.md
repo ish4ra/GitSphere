@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 26 Nov 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟡 Provisional | **71** | 26 Nov 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Matrix07ksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matrix07ksa/Brute_Force"><b>Matrix07ksa/Brute&#95;Force</b></a><br><sub>Brute&#95;Force&#95;Attack Gmail Hotmail Twitter Facebook Netflix</sub></td>
-<td align="right"><b>1,843</b></td>
+<td align="right"><b>1,844</b></td>
 <td align="right">272</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ialhashim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ialhashim/DenseDepth"><b>ialhashim/DenseDepth</b></a><br><sub>High Quality Monocular Depth Estimation via Transfer Learning</sub></td>
-<td align="right"><b>1,608</b></td>
+<td align="right"><b>1,609</b></td>
 <td align="right">345</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/aniskoubaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aniskoubaa/rosgpt"><b>aniskoubaa/rosgpt</b></a><br><sub>ROSGPT is a pioneering approach that combines the power of ChatGPT and ROS (Robot Operating System) to redefine human-r…</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>449</b></td>
 <td align="right">87</td>
 <td>Python</td>
 </tr>
@@ -497,6 +497,27 @@
 <td align="right">124</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/xlmnxp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xlmnxp/Qocker"><b>xlmnxp/Qocker</b></a><br><sub>Qocker is a user-friendly GUI application for managing Docker containers. Built with PyQt5, it provides an intuitive in…</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/mengdi-li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mengdi-li/awesome-RLAIF"><b>mengdi-li/awesome-RLAIF</b></a><br><sub>A continually updated list of literature on Reinforcement Learning from AI Feedback (RLAIF)</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">8</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/bint"><b>BotolMehedi/bint</b></a><br><sub>INTERNATIONAL FACEBOOK ACCOUNT CRACKER</sub></td>
+<td align="right"><b>206</b></td>
+<td align="right">34</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -505,8 +526,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 220 stars; 68 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 206 stars; 71 attributed candidates are tracked.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

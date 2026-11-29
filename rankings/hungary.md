@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/patrikx3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrikx3/onenote"><b>patrikx3/onenote</b></a><br><sub>📚 Linux Electron Onenote - A Linux compatible version of OneNote</sub></td>
-<td align="right"><b>2,080</b></td>
+<td align="right"><b>2,081</b></td>
 <td align="right">114</td>
 <td>JavaScript</td>
 </tr>
@@ -170,17 +170,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/mmatyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmatyas/pegasus-frontend"><b>mmatyas/pegasus-frontend</b></a><br><sub>A cross platform, customizable graphical frontend for launching emulators and managing your game collection.</sub></td>
+<td align="right"><b>1,944</b></td>
+<td align="right">182</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/sagikazarmark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sagikazarmark/modern-go-application"><b>sagikazarmark/modern-go-application</b></a><br><sub>Modern Go Application example</sub></td>
 <td align="right"><b>1,944</b></td>
 <td align="right">177</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/mmatyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmatyas/pegasus-frontend"><b>mmatyas/pegasus-frontend</b></a><br><sub>A cross platform, customizable graphical frontend for launching emulators and managing your game collection.</sub></td>
-<td align="right"><b>1,942</b></td>
-<td align="right">182</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -192,14 +192,14 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/dyrector-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dyrector-io/dyrectorio"><b>dyrector-io/dyrectorio</b></a><br><sub>dyrector.io is a self-hosted continuous delivery &amp; deployment platform with version management.</sub></td>
-<td align="right"><b>1,845</b></td>
+<td align="right"><b>1,844</b></td>
 <td align="right">130</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/akosbalasko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akosbalasko/yarle"><b>akosbalasko/yarle</b></a><br><sub>Yarle - The ultimate converter of Evernote notes to Markdown</sub></td>
-<td align="right"><b>1,815</b></td>
+<td align="right"><b>1,816</b></td>
 <td align="right">113</td>
 <td>TypeScript</td>
 </tr>
@@ -214,7 +214,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/Hiflylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiflylabs/awesome-dbt"><b>Hiflylabs/awesome-dbt</b></a><br><sub>A curated list of awesome dbt resources</sub></td>
 <td align="right"><b>1,758</b></td>
-<td align="right">197</td>
+<td align="right">199</td>
 <td>—</td>
 </tr>
 <tr>
@@ -227,15 +227,15 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/open-dronelog"><b>arpanghosh8453/open-dronelog</b></a><br><sub>Drone Log analyzer: A high-performance universal dashboard application for organizing and analyzing DJI/Litchi flight l…</sub></td>
-<td align="right"><b>1,607</b></td>
+<td align="right"><b>1,608</b></td>
 <td align="right">225</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/relatedcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/relatedcode/RelatedChat"><b>relatedcode/RelatedChat</b></a><br><sub>RelatedChat</sub></td>
-<td align="right"><b>1,588</b></td>
-<td align="right">388</td>
+<td align="right"><b>1,586</b></td>
+<td align="right">387</td>
 <td>—</td>
 </tr>
 <tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Gargaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gargaj/Bonzomatic"><b>Gargaj/Bonzomatic</b></a><br><sub>Live shader coding tool and Shader Showdown workhorse</sub></td>
-<td align="right"><b>1,508</b></td>
+<td align="right"><b>1,509</b></td>
 <td align="right">123</td>
 <td>C++</td>
 </tr>

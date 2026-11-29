@@ -535,14 +535,14 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/MordechaiHadad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MordechaiHadad/bob"><b>MordechaiHadad/bob</b></a><br><sub>A version manager for neovim</sub></td>
-<td align="right"><b>2,157</b></td>
+<td align="right"><b>2,158</b></td>
 <td align="right">65</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/itaysk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itaysk/kubectl-neat"><b>itaysk/kubectl-neat</b></a><br><sub>Clean up Kubernetes yaml and json output to make it readable</sub></td>
-<td align="right"><b>2,116</b></td>
+<td align="right"><b>2,115</b></td>
 <td align="right">136</td>
 <td>Go</td>
 </tr>
@@ -550,21 +550,21 @@
 <td align="right">76</td>
 <td><img src="https://github.com/groundcover-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/groundcover-com/caretta"><b>groundcover-com/caretta</b></a><br><sub>Instant K8s service dependency map, right to your Grafana.</sub></td>
 <td align="right"><b>2,074</b></td>
-<td align="right">80</td>
+<td align="right">81</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/is-website-vulnerable"><b>lirantal/is-website-vulnerable</b></a><br><sub>finds publicly known security vulnerabilities in a website&#39;s frontend JavaScript libraries</sub></td>
-<td align="right"><b>2,043</b></td>
+<td align="right"><b>2,044</b></td>
 <td align="right">127</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/szabgab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szabgab/awesome-for-non-programmers"><b>szabgab/awesome-for-non-programmers</b></a></td>
-<td align="right"><b>2,033</b></td>
-<td align="right">189</td>
+<td align="right"><b>2,034</b></td>
+<td align="right">188</td>
 <td>—</td>
 </tr>
 <tr>
@@ -578,20 +578,20 @@
 <td align="right">80</td>
 <td><img src="https://github.com/MorDavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MorDavid/BruteForceAI"><b>MorDavid/BruteForceAI</b></a><br><sub>Advanced LLM-powered brute-force tool combining AI intelligence with automated login attacks</sub></td>
 <td align="right"><b>1,945</b></td>
-<td align="right">393</td>
+<td align="right">394</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/amantinband.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amantinband/clean-architecture"><b>amantinband/clean-architecture</b></a><br><sub>The ultimate clean architecture template for .NET applications 💪</sub></td>
-<td align="right"><b>1,930</b></td>
-<td align="right">331</td>
+<td align="right"><b>1,931</b></td>
+<td align="right">330</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/alexpusch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexpusch/rust-magic-patterns"><b>alexpusch/rust-magic-patterns</b></a><br><sub>Magical Rust patterns laid out and simplified</sub></td>
-<td align="right"><b>1,919</b></td>
+<td align="right"><b>1,923</b></td>
 <td align="right">55</td>
 <td>Rust</td>
 </tr>
@@ -633,15 +633,15 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/kourgeorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kourgeorge/arxiv-style"><b>kourgeorge/arxiv-style</b></a><br><sub>A Latex style and template for paper preprints (based on NIPS style)</sub></td>
-<td align="right"><b>1,625</b></td>
-<td align="right">379</td>
+<td align="right"><b>1,628</b></td>
+<td align="right">380</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/cyberark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberark/FuzzyAI"><b>cyberark/FuzzyAI</b></a><br><sub>A powerful tool for automated LLM fuzzing. It is designed to help developers and security researchers identify and miti…</sub></td>
-<td align="right"><b>1,616</b></td>
-<td align="right">222</td>
+<td align="right"><b>1,617</b></td>
+<td align="right">223</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

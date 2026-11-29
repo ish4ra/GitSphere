@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 26 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **36** | 26 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -31,22 +31,22 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_VNCCS"><b>AHEKOT/ComfyUI&#95;VNCCS</b></a><br><sub>Visual Novel Character Creation Suite is a comprehensive tool for creating character sprites for visual novels. It allo…</sub></td>
-<td align="right"><b>1,805</b></td>
-<td align="right">120</td>
+<td align="right"><b>1,812</b></td>
+<td align="right">121</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dilshod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilshod/xlsx2csv"><b>dilshod/xlsx2csv</b></a><br><sub>Convert xslx to csv, it is fast, and works for huge xlsx files</sub></td>
 <td align="right"><b>1,783</b></td>
-<td align="right">310</td>
+<td align="right">311</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/arsLan4k1390.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arsLan4k1390/Cherrygram"><b>arsLan4k1390/Cherrygram</b></a></td>
 <td align="right"><b>1,531</b></td>
-<td align="right">102</td>
+<td align="right">104</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -266,6 +266,13 @@
 <td align="right">39</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/skill-conductor"><b>smixs/skill-conductor</b></a><br><sub>Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, cross-family-calibrated…</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">27</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -274,8 +281,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 222 stars; 35 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 213 stars; 36 attributed candidates are tracked.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 22 Nov 2026 | <a href="../../data/contributors/PF.json">JSON</a> |
+| 🟡 Provisional | **31** | 22 Nov 2026 | <a href="../../data/contributors/PF.json">JSON</a> |
 
 </div>
 
@@ -241,6 +241,24 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/DLTBryan"><img src="https://avatars.githubusercontent.com/u/70251144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DLTBryan"><b>DLTBryan</b></a><br><sub>&#64;DLTBryan · 3 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/Heinux"><img src="https://avatars.githubusercontent.com/u/10948412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heinux"><b>Heinux</b></a><br><sub>&#64;Heinux · 5 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/rputoa"><img src="https://avatars.githubusercontent.com/u/9744516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rputoa"><b>Rowan PUTOA</b></a><br><sub>&#64;rputoa · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -249,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><a href="https://github.com/sysnux"><img src="https://avatars.githubusercontent.com/u/6288570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sysnux"><b>Jean-Denis Girard</b></a><br><sub>&#64;sysnux · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -258,7 +276,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">29</td>
 <td><a href="https://github.com/teuna"><img src="https://avatars.githubusercontent.com/u/312506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teuna"><b>Teuna Ferrand</b></a><br><sub>&#64;teuna · 9 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -267,13 +285,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><a href="https://github.com/jade-md"><img src="https://avatars.githubusercontent.com/u/61438952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jade-md"><b>Jade MS Delevaux</b></a><br><sub>&#64;jade-md · 4 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/ffolituu"><img src="https://avatars.githubusercontent.com/u/63270361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ffolituu"><b>ffolituu</b></a><br><sub>&#64;ffolituu · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 </tbody>
 </table>
@@ -282,7 +309,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 50 of 127 discovered developers (77 awaiting measurement).
+- **Measured:** 55 of 127 discovered developers (72 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 8 of 55 in round 1.

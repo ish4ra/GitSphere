@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 26 Nov 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟡 Provisional | **69** | 26 Nov 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ermig1979.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermig1979/AntiDupl"><b>ermig1979/AntiDupl</b></a><br><sub>A program to search similar and defect pictures on the disk</sub></td>
-<td align="right"><b>1,704</b></td>
+<td align="right"><b>1,705</b></td>
 <td align="right">118</td>
 <td>C#</td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/Jagailo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jagailo/YetAnotherKeyDisplayer"><b>Jagailo/YetAnotherKeyDisplayer</b></a><br><sub>Key displayer for Windows that shows pressed keyboard and mouse keys on screen - in a separate window or as an RTSS ove…</sub></td>
-<td align="right"><b>449</b></td>
+<td align="right"><b>448</b></td>
 <td align="right">20</td>
 <td>C#</td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/reVCDOS"><b>Lolendor/reVCDOS</b></a><br><sub>Web-based port of GTA: Vice City running in browser via WebAssembly.</sub></td>
-<td align="right"><b>429</b></td>
+<td align="right"><b>430</b></td>
 <td align="right">193</td>
 <td>Python</td>
 </tr>
@@ -476,6 +476,34 @@
 <td align="right">20</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/zhiburt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiburt/expectrl"><b>zhiburt/expectrl</b></a><br><sub>A rust library for controlling interactive programs in a pseudo-terminal</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">18</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/xsltdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsltdev/reactdev.ru"><b>xsltdev/reactdev.ru</b></a><br><sub>Справочник React и экосистемы</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">37</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/SecondThundeR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SecondThundeR/DokiDoki-RenPy"><b>SecondThundeR/DokiDoki-RenPy</b></a><br><sub>Decompiled and formatted code of old DDLC for RenPy Launcher (Only for modding and internal use)</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">41</td>
+<td>Ren&#39;Py</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/barbushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbushin/javascript-errors-notifier"><b>barbushin/javascript-errors-notifier</b></a><br><sub>Google Chrome and Firefox extension that notifies about JavaScritp errors by icon in address bar &amp; popups</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">56</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -484,8 +512,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 218 stars; 65 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 205 stars; 69 attributed candidates are tracked.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

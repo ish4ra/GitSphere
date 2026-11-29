@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **88** | 26 Nov 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟡 Provisional | **94** | 26 Nov 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -60,41 +60,41 @@
 <td align="right">6</td>
 <td><img src="https://github.com/Stichoza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stichoza/google-translate-php"><b>Stichoza/google-translate-php</b></a><br><sub>🔤 Free Google Translate API PHP Package. Translates totally free of charge.</sub></td>
 <td align="right"><b>1,942</b></td>
-<td align="right">385</td>
+<td align="right">384</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/malbiruk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malbiruk/driftwm"><b>malbiruk/driftwm</b></a><br><sub>A trackpad-first infinite canvas Wayland compositor.</sub></td>
-<td align="right"><b>1,933</b></td>
+<td align="right"><b>1,941</b></td>
 <td align="right">85</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EntityFramework.Exceptions"><b>Giorgi/EntityFramework.Exceptions</b></a><br><sub>Strongly typed exceptions for Entity Framework Core. Supports SQLServer, PostgreSQL, SQLite, Oracle and MySql.</sub></td>
-<td align="right"><b>1,740</b></td>
+<td align="right"><b>1,739</b></td>
 <td align="right">87</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/ViktorUJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViktorUJ/cks"><b>ViktorUJ/cks</b></a><br><sub>Open-source Platform for learning kubernetes and aws eks and preparation for for Certified Kubernetes exams (CKA ,CKS ,…</sub></td>
+<td align="right"><b>1,703</b></td>
+<td align="right">343</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/n7olkachev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n7olkachev/imgdiff"><b>n7olkachev/imgdiff</b></a><br><sub>Faster than the fastest in the world pixel-by-pixel image difference tool.</sub></td>
 <td align="right"><b>1,701</b></td>
 <td align="right">69</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><img src="https://github.com/ViktorUJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViktorUJ/cks"><b>ViktorUJ/cks</b></a><br><sub>Open-source Platform for learning kubernetes and aws eks and preparation for for Certified Kubernetes exams (CKA ,CKS ,…</sub></td>
-<td align="right"><b>1,698</b></td>
-<td align="right">343</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Paxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paxa/postbird"><b>Paxa/postbird</b></a><br><sub>Open source PostgreSQL GUI client for macOS, Linux and Windows</sub></td>
-<td align="right"><b>1,644</b></td>
+<td align="right"><b>1,645</b></td>
 <td align="right">129</td>
 <td>JavaScript</td>
 </tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/asmyshlyaev177.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmyshlyaev177/state-in-url"><b>asmyshlyaev177/state-in-url</b></a><br><sub>Store any user state in query parameters; imagine JSON in a browser URL, while keeping types and structure of data, e.g…</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>419</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
@@ -637,6 +637,48 @@
 <td align="right">49</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/jkomyno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkomyno/react-native-user-inactivity"><b>jkomyno/react-native-user-inactivity</b></a><br><sub>Simple component that alerts when the user is inactive (i.e. when the App surface hasn&#39;t been touched for X ms)</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">54</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/serhiicherepanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serhiicherepanov/homebrew-docker-virtualbox"><b>serhiicherepanov/homebrew-docker-virtualbox</b></a><br><sub>Docker workaround for Ryzentosh (AMD based Hackintosh)</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">19</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/fest"><b>DimiMikadze/fest</b></a><br><sub>SaaS boilerplate built with Node.js &amp; React.</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">22</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/GiLight2D"><b>NullTale/GiLight2D</b></a><br><sub>⚪ Experimental ✨ 2D Raytracing for Unity Urp</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">13</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/ssbb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssbb/tako"><b>ssbb/tako</b></a><br><sub>34 key EC split keyboard</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">16</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/paufau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paufau/react-native-multiple-modals"><b>paufau/react-native-multiple-modals</b></a><br><sub>Native implementation with the ability to display multiple Modals</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">12</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -645,7 +687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 222 stars; 88 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 205 stars; 94 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

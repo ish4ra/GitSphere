@@ -325,8 +325,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/bitshifter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitshifter/glam-rs"><b>bitshifter/glam-rs</b></a><br><sub>A simple and fast linear algebra library for games and graphics</sub></td>
-<td align="right"><b>2,100</b></td>
-<td align="right">209</td>
+<td align="right"><b>2,099</b></td>
+<td align="right">210</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -367,21 +367,21 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/severity1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/severity1/claude-code-prompt-improver"><b>severity1/claude-code-prompt-improver</b></a><br><sub>Intelligent prompt improver hook for Claude Code. Type vibes, ship precision.</sub></td>
-<td align="right"><b>1,973</b></td>
+<td align="right"><b>1,976</b></td>
 <td align="right">157</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/meganz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meganz/MEGAsync"><b>meganz/MEGAsync</b></a><br><sub>Easy automated syncing between your computers and your MEGA Cloud Drive</sub></td>
-<td align="right"><b>1,930</b></td>
+<td align="right"><b>1,931</b></td>
 <td align="right">312</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/dominictarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dominictarr/JSONStream"><b>dominictarr/JSONStream</b></a> <sub>archived</sub><br><sub>rawStream.pipe(JSONStream.parse()).pipe(streamOfObjects)</sub></td>
-<td align="right"><b>1,928</b></td>
+<td align="right"><b>1,929</b></td>
 <td align="right">163</td>
 <td>JavaScript</td>
 </tr>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/meganz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meganz/android"><b>meganz/android</b></a><br><sub>MEGA Android App</sub></td>
-<td align="right"><b>1,903</b></td>
+<td align="right"><b>1,905</b></td>
 <td align="right">409</td>
 <td>Kotlin</td>
 </tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/jchanvfx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jchanvfx/NodeGraphQt"><b>jchanvfx/NodeGraphQt</b></a><br><sub>A node graph UI framework written in python using Qt.</sub></td>
-<td align="right"><b>1,843</b></td>
+<td align="right"><b>1,844</b></td>
 <td align="right">347</td>
 <td>Python</td>
 </tr>
@@ -431,7 +431,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/Zaneham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zaneham/Booth"><b>Zaneham/Booth</b></a><br><sub>Open-source CUDA, Triton and HIP compiler targeting multiple GPU and CPU architectures.</sub></td>
 <td align="right"><b>1,759</b></td>
-<td align="right">92</td>
+<td align="right">93</td>
 <td>C</td>
 </tr>
 <tr>
@@ -445,7 +445,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/jesselau76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesselau76/ebook-GPT-translator"><b>jesselau76/ebook-GPT-translator</b></a><br><sub>Enjoy reading with your favorite style.</sub></td>
 <td align="right"><b>1,736</b></td>
-<td align="right">204</td>
+<td align="right">203</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/mikespook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikespook/gorbac"><b>mikespook/gorbac</b></a><br><sub>goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.</sub></td>
-<td align="right"><b>1,675</b></td>
+<td align="right"><b>1,674</b></td>
 <td align="right">180</td>
 <td>Go</td>
 </tr>
@@ -486,28 +486,28 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/awesome-fantasy"><b>RichardLitt/awesome-fantasy</b></a><br><sub>:european&#95;castle: Fantasy literature worth reading</sub></td>
-<td align="right"><b>1,629</b></td>
+<td align="right"><b>1,631</b></td>
 <td align="right">164</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/hardbyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardbyte/python-can"><b>hardbyte/python-can</b></a><br><sub>The can package provides controller area network support for Python developers</sub></td>
-<td align="right"><b>1,619</b></td>
-<td align="right">715</td>
+<td align="right"><b>1,627</b></td>
+<td align="right">722</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/thenickdude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thenickdude/wacom-driver-fix"><b>thenickdude/wacom-driver-fix</b></a><br><sub>Fixes the Wacom Bamboo, Graphire, Intuos 1+2+3 and Cintiq 1st gen tablet drivers for macOS Catalina, Big Sur, Monterey…</sub></td>
-<td align="right"><b>1,619</b></td>
+<td align="right"><b>1,620</b></td>
 <td align="right">70</td>
 <td>Makefile</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/mwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwh/dragon"><b>mwh/dragon</b></a><br><sub>Drag and drop source/target for X</sub></td>
-<td align="right"><b>1,574</b></td>
+<td align="right"><b>1,575</b></td>
 <td align="right">50</td>
 <td>C</td>
 </tr>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/username-anarchy"><b>urbanadventurer/username-anarchy</b></a><br><sub>Username tools for penetration testing</sub></td>
-<td align="right"><b>1,505</b></td>
+<td align="right"><b>1,508</b></td>
 <td align="right">164</td>
 <td>Ruby</td>
 </tr>

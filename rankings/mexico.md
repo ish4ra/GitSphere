@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nanochess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nanochess/bootOS"><b>nanochess/bootOS</b></a><br><sub>bootOS is a monolithic operating system in 512 bytes of x86 machine code.</sub></td>
-<td align="right"><b>2,162</b></td>
+<td align="right"><b>2,165</b></td>
 <td align="right">121</td>
 <td>Assembly</td>
 </tr>
@@ -108,14 +108,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/AdrMXR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrMXR/KitHack"><b>AdrMXR/KitHack</b></a><br><sub>Hacking tools pack &amp; backdoors generator.</sub></td>
-<td align="right"><b>2,113</b></td>
-<td align="right">266</td>
+<td align="right"><b>2,115</b></td>
+<td align="right">267</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Sweet"><b>EliverLara/Sweet</b></a><br><sub>A beautiful theme with neon vibes for GNOME</sub></td>
-<td align="right"><b>1,714</b></td>
+<td align="right"><b>1,715</b></td>
 <td align="right">102</td>
 <td>CSS</td>
 </tr>
@@ -654,7 +654,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-audio-visualizer"><b>luisbocanegra/plasma-audio-visualizer</b></a><br><sub>Audio visualizer widget powered by CAVA for the KDE Plasma Desktop</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">23</td>
 <td>QML</td>
 </tr>

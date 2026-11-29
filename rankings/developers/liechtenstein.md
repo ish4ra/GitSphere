@@ -891,7 +891,7 @@
 </tr>
 <tr>
 <td align="right">125</td>
-<td><a href="https://github.com/Coinetic-AI-Security"><img src="https://avatars.githubusercontent.com/u/353310906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coinetic-AI-Security"><b>Coinetic AI Security</b></a><br><sub>&#64;Coinetic-AI-Security</sub></td>
+<td><a href="https://github.com/Coinetic-AI-Security"><img src="https://avatars.githubusercontent.com/u/353310906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coinetic-AI-Security"><b>Coinetic AI Security - Windows Firewall Manager</b></a><br><sub>&#64;Coinetic-AI-Security</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Liechtenstein</sub></td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 26 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **54** | 26 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -88,21 +88,21 @@
 <td align="right">10</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/BestSub"><b>bestruirui/BestSub</b></a><br><sub>Best Sub, Best for Your Net</sub></td>
 <td align="right"><b>2,137</b></td>
-<td align="right">1,424</td>
+<td align="right">1,422</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Amog-OS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amog-OS/AmogOS"><b>Amog-OS/AmogOS</b></a><br><sub>ඞ Among-us themed OS.</sub></td>
-<td align="right"><b>1,824</b></td>
+<td align="right"><b>1,823</b></td>
 <td align="right">79</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/llm-wiki"><b>nvk/llm-wiki</b></a><br><sub>LLM-compiled knowledge bases for any AI agent. Parallel multi-agent research, thesis-driven investigation, source inges…</sub></td>
-<td align="right"><b>1,572</b></td>
-<td align="right">145</td>
+<td align="right"><b>1,573</b></td>
+<td align="right">147</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -220,29 +220,29 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/zirconium-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zirconium-dev/zirconium"><b>zirconium-dev/zirconium</b></a><br><sub>Opinionated Niri bootc image</sub></td>
-<td align="right"><b>439</b></td>
+<td align="right"><b>444</b></td>
 <td align="right">51</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/DawVert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DawVert/DawVert"><b>DawVert/DawVert</b></a><br><sub>DawVert - The DAW ConVERTer</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">25</td>
+<td align="right"><b>440</b></td>
+<td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/state-machines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/state-machines/state_machines-activerecord"><b>state-machines/state&#95;machines-activerecord</b></a><br><sub>StateMachines Active Record Integration</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">84</td>
+<td align="right"><b>436</b></td>
+<td align="right">85</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/paulaime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulaime/awesome-privacy"><b>paulaime/awesome-privacy</b></a><br><sub>A curated list of tools and services that respect your privacy.</sub></td>
-<td align="right"><b>417</b></td>
-<td align="right">80</td>
+<td align="right"><b>418</b></td>
+<td align="right">84</td>
 <td>—</td>
 </tr>
 <tr>
@@ -378,6 +378,27 @@
 <td align="right">10</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/dakota"><b>projectbluefin/dakota</b></a><br><sub>The buildstream for making Bluefin.</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">40</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/pancake-swap-sdk"><b>pancakeswap/pancake-swap-sdk</b></a></td>
+<td align="right"><b>207</b></td>
+<td align="right">458</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/DenzelPenzel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DenzelPenzel/fn"><b>DenzelPenzel/fn</b></a><br><sub>Type-safe functional programming primitives for Go</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">12</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,7 +407,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 217 stars; 51 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 204 stars; 54 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -499,31 +499,31 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/AvdylKrasniqi"><img src="https://avatars.githubusercontent.com/u/29227772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AvdylKrasniqi"><b>Avdyl Krasniqi</b></a><br><sub>&#64;AvdylKrasniqi</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">31</td>
-<td><sub>Pristina, Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/durimkryeziu"><img src="https://avatars.githubusercontent.com/u/11609385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/durimkryeziu"><b>Durim Kryeziu</b></a><br><sub>&#64;durimkryeziu</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">14</td>
 <td><sub>Kosovo / Lipjan</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/ismajl-ramadani"><img src="https://avatars.githubusercontent.com/u/18295983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismajl-ramadani"><b>Ismajl Ramadani</b></a><br><sub>&#64;ismajl-ramadani</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">9</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/lorikmustafa"><img src="https://avatars.githubusercontent.com/u/77617510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorikmustafa"><b>Lorik Mustafa</b></a><br><sub>&#64;lorikmustafa</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">2</td>
 <td><sub>Mitrovica , Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/AvdylKrasniqi"><img src="https://avatars.githubusercontent.com/u/29227772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AvdylKrasniqi"><b>Avdyl Krasniqi</b></a><br><sub>&#64;AvdylKrasniqi</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">31</td>
+<td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

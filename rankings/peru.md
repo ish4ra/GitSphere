@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 26 Nov 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟡 Provisional | **70** | 26 Nov 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -94,8 +94,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/SearchPhone"><b>HackUnderway/SearchPhone</b></a><br><sub>Phone number OSINT toolkit with multi-API search (Google, GitHub, Numverify, Reddit, DuckDuckGo), Hudson Rock infosteal…</sub></td>
-<td align="right"><b>2,188</b></td>
-<td align="right">290</td>
+<td align="right"><b>2,193</b></td>
+<td align="right">289</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/devaige.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaige/DatePicker"><b>devaige/DatePicker</b></a><br><sub>Useful and powerful date picker for android</sub></td>
 <td align="right"><b>1,850</b></td>
-<td align="right">414</td>
+<td align="right">413</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openhero"><b>CristianOlivera1/openhero</b></a><br><sub>The free, open collection of cinematic video hero sections Browse, preview, copy &amp; download production-ready background…</sub></td>
-<td align="right"><b>421</b></td>
-<td align="right">40</td>
+<td align="right"><b>422</b></td>
+<td align="right">39</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -483,6 +483,34 @@
 <td align="right">23</td>
 <td>Jupyter Notebook</td>
 </tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/joelibaceta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelibaceta/video-keyframe-detector"><b>joelibaceta/video-keyframe-detector</b></a><br><sub>It is a simple python tool to extract key-frames from a video file using peak estimation from frame difference.</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">32</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/Enriquefft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Enriquefft/openclaw-kapso-whatsapp"><b>Enriquefft/openclaw-kapso-whatsapp</b></a><br><sub>Give your OpenClaw AI agent a WhatsApp number. Official Meta Cloud API via Kapso. No ban risk.</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">24</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/heygonzalocaira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heygonzalocaira/Machine-Learning-Deep-Learning-Resources"><b>heygonzalocaira/Machine-Learning-Deep-Learning-Resources</b></a><br><sub>Completely free access list of resources to learn machine learning and deep learning👨🏻💻🚀</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">56</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/bitmakerla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitmakerla/estela"><b>bitmakerla/estela</b></a><br><sub>estela, an elastic web scraping cluster 🕸</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -491,8 +519,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 217 stars; 66 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 204 stars; 70 attributed candidates are tracked.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

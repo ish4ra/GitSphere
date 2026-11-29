@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/vladimir-cicovic"><img src="https://avatars.githubusercontent.com/u/10092723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimir-cicovic"><b>Vladimir Cicovic</b></a><br><sub>&#64;vladimir-cicovic</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">35</td>
 <td><sub>&#64;Bosnia and Herzegovina</sub></td>
 </tr>

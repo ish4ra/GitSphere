@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 27 Nov 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **11** | 27 Nov 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -91,6 +91,13 @@
 <td align="right">27</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/atick-faisal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atick-faisal/Jetpack-Android-Starter"><b>atick-faisal/Jetpack-Android-Starter</b></a><br><sub>Starter code for Android Kotlin Project with Jetpack Compose 🚀</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">43</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +106,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 220 stars; 10 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 210 stars; 11 attributed candidates are tracked.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

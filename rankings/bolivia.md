@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 26 Nov 2026 | <a href="../data/BO.json">JSON</a> |
+| 🟡 Provisional | **12** | 26 Nov 2026 | <a href="../data/BO.json">JSON</a> |
 
 </div>
 
@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Mats2208.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mats2208/MCP-Packet-Tracer"><b>Mats2208/MCP-Packet-Tracer</b></a><br><sub>AI-powered Cisco Packet Tracer automation over MCP. Describe a network in natural language and it generates, validates…</sub></td>
-<td align="right"><b>424</b></td>
-<td align="right">33</td>
+<td align="right"><b>434</b></td>
+<td align="right">34</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -98,6 +98,13 @@
 <td align="right">76</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/VictorRancesCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VictorRancesCode/flutter_dialogflow"><b>VictorRancesCode/flutter&#95;dialogflow</b></a><br><sub>Flutter package for makes it easy to integrate dialogflow and support dialogflow v2</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">74</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -106,7 +113,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 227 stars; 11 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 211 stars; 12 attributed candidates are tracked.
 - 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

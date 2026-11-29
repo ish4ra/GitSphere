@@ -5,7 +5,7 @@
 "country": {"code":"OM","name":"Oman","slug":"oman"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":283,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":41,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":283,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":41,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOUpnk2g","name":"DiPlay","nameWithOwner":"shihabal3amri/DiPlay","url":"https://github.com/shihabal3amri/DiPlay","description":"Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.","stars":14290,"forks":1834,"primaryLanguage":"Kotlin","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-09-24T15:36:38Z","pushedAt":"2026-11-27T10:27:45Z","archived":false,"owner":{"login":"shihabal3amri","name":"Shihab","type":"User","url":"https://github.com/shihabal3amri","location":"Oman","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
   {"rank":2,"id":"R_kgDON64kbQ","name":"awesome-cursor-rules-mdc","nameWithOwner":"sanjeed5/awesome-cursor-rules-mdc","url":"https://github.com/sanjeed5/awesome-cursor-rules-mdc","description":"Curated list of awesome Cursor Rules .mdc files","stars":3588,"forks":456,"primaryLanguage":"Python","license":{"spdxId":"CC0-1.0"},"createdAt":"2025-02-17T11:23:04Z","pushedAt":"2026-11-23T09:49:55Z","archived":false,"owner":{"login":"sanjeed5","name":"Sanjeed","type":"User","url":"https://github.com/sanjeed5","location":"Bangalore / Oman","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
@@ -18,8 +18,8 @@
   {"rank":9,"id":"R_kgDOVGjF7w","name":"tekken-tag-tournament-2-pc","nameWithOwner":"shihabal3amri/tekken-tag-tournament-2-pc","url":"https://github.com/shihabal3amri/tekken-tag-tournament-2-pc","description":"Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data - the installer builds the game from you…","stars":298,"forks":31,"primaryLanguage":"C++","license":null,"createdAt":"2026-10-12T21:33:56Z","pushedAt":"2026-11-09T16:20:15Z","archived":false,"owner":{"login":"shihabal3amri","name":"Shihab","type":"User","url":"https://github.com/shihabal3amri","location":"Oman","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-27"},
   {"rank":10,"id":"R_kgDOGiasvw","name":"vite-plugin-cloudflare","nameWithOwner":"Aslemammad/vite-plugin-cloudflare","url":"https://github.com/Aslemammad/vite-plugin-cloudflare","description":"🔥 Easier and better experience writing Cloudflare workers in Vite","stars":283,"forks":9,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2021-12-15T19:02:40Z","pushedAt":"2023-07-01T20:08:16Z","archived":true,"owner":{"login":"Aslemammad","name":"Mohammad Bagher Abiyat","type":"User","url":"https://github.com/Aslemammad","location":"🇴🇲","attribution":{"confidence":"high","evidence":"flag-emoji"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "e76719b196c702fc",
-"updatedAt": "2026-11-29T01:56:31.100Z",
+"contentHash": "71bcc93d6e3402cc",
+"updatedAt": "2026-11-29T10:59:55.695Z",
 "verifiedOn": "2026-11-26",
-"generatedAt": "2026-11-29T01:56:31.100Z"
+"generatedAt": "2026-11-29T10:59:55.695Z"
 }

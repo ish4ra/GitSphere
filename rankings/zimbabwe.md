@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 26 Nov 2026 | <a href="../data/ZW.json">JSON</a> |
+| 🟡 Provisional | **5** | 28 Nov 2026 | <a href="../data/ZW.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/MalvinTechInfo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MalvinTechInfo/MALVIN-XD"><b>MalvinTechInfo/MALVIN-XD</b></a><br><sub>MALVIN XD Whatsapp Bot &#124; World Best Whatsapp Bot &#124; Made In Zimbabwe ɓy Malvin King</sub></td>
 <td align="right"><b>1,591</b></td>
-<td align="right">3,757</td>
+<td align="right">3,758</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -42,6 +42,20 @@
 <td align="right">37</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/Loydtafireyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce"><b>Loydtafireyi/ZimCart-Laravel-Ecommerce</b></a><br><sub>ZimCart is an Open Source eCommerce platform by Loyd Tafireyi using Laravel and it is available as a free and paid vers…</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">65</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/who0sy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/who0sy/jd_kill"><b>who0sy/jd&#95;kill</b></a><br><sub>老老实实手抢吧，被京东安全团队警告了，东哥是我哥</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">209</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -50,8 +64,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 275 stars; 3 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 208 stars; 5 attributed candidates are tracked.
+- 112 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

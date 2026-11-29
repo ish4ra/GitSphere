@@ -436,17 +436,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/assanlaye"><img src="https://avatars.githubusercontent.com/u/187187735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assanlaye"><b>Alassan Saine</b></a><br><sub>&#64;assanlaye</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">23</td>
+<td><sub>The Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/deeshacodes"><img src="https://avatars.githubusercontent.com/u/105361587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deeshacodes"><b>Isatou Demba</b></a><br><sub>&#64;deeshacodes</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">23</td>
 <td><sub>Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/assanlaye"><img src="https://avatars.githubusercontent.com/u/187187735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assanlaye"><b>Alassan Saine</b></a><br><sub>&#64;assanlaye</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">22</td>
-<td><sub>The Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

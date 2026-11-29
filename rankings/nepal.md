@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **70** | 26 Nov 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟡 Provisional | **75** | 26 Nov 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/rubiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubiin/ultimate-nest"><b>rubiin/ultimate-nest</b></a><br><sub>Starter template with blog clone as project</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">56</td>
 <td>TypeScript</td>
 </tr>
@@ -219,24 +219,24 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/shishir0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shishir0x/GoogleUnlimited"><b>shishir0x/GoogleUnlimited</b></a><br><sub>Unlimited Google Photos auto-sync on Windows with Pixel original quality spoofing,native, portable, and zero-quota.</sub></td>
+<td align="right"><b>430</b></td>
+<td align="right">71</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/sujit-baniya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sujit-baniya/fiber-boilerplate"><b>sujit-baniya/fiber-boilerplate</b></a><br><sub>This is the go boilerplate on the top of fiber web framework. With simple setup you can use many features out of the box</sub></td>
 <td align="right"><b>430</b></td>
 <td align="right">52</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/gtiwari333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example"><b>gtiwari333/spring-boot-real-world-web-application-example</b></a><br><sub>Real World Spring Boot Web Application Example with tons of ready to use features</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">147</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/shishir0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shishir0x/GoogleUnlimited"><b>shishir0x/GoogleUnlimited</b></a><br><sub>Unlimited Google Photos auto-sync on Windows with Pixel original quality spoofing,native, portable, and zero-quota.</sub></td>
-<td align="right"><b>424</b></td>
-<td align="right">68</td>
-<td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -511,6 +511,41 @@
 <td align="right">36</td>
 <td>CSS</td>
 </tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/rajendra7169.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajendra7169/blazify"><b>rajendra7169/blazify</b></a><br><sub>Blazify. A free, open-source music player and YouTube Music client for Android: millions of songs, offline downloads, w…</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">11</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/Nabinji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabinji/100-DaysOf-Futter"><b>Nabinji/100-DaysOf-Futter</b></a><br><sub>Flutter UI design, API, Animation, Firebase with video on Youtube.</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">143</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/prajwalch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prajwalch/yazap"><b>prajwalch/yazap</b></a><br><sub>🔧 The ultimate Zig library for seamless command line argument parsing.</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">25</td>
+<td>Zig</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/dhakalnirajan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhakalnirajan/Books-Collection"><b>dhakalnirajan/Books-Collection</b></a><br><sub>These are the collection of my books I read and my suggestions to others.</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">30</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/iamtekson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamtekson/leaflet-geoserver-request"><b>iamtekson/leaflet-geoserver-request</b></a><br><sub>This is the leaflet plugin for GeoServer. Using this plugin user can have access to wms and wfs request easily.</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">33</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -519,8 +554,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 218 stars; 70 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 204 stars; 75 attributed candidates are tracked.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

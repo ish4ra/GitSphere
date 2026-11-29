@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/BE.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/BE.json">JSON</a> |
 
 </div>
 
@@ -500,8 +500,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/dreeveapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreeveapp/dreeve"><b>dreeveapp/dreeve</b></a><br><sub>Dreeve is a self-hosted, open-source dashboard for your sports and fitness data</sub></td>
-<td align="right"><b>2,224</b></td>
-<td align="right">150</td>
+<td align="right"><b>2,228</b></td>
+<td align="right">148</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -514,7 +514,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/scambier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scambier/obsidian-omnisearch"><b>scambier/obsidian-omnisearch</b></a><br><sub>A search engine that &quot;just works&quot; for Obsidian.</sub></td>
-<td align="right"><b>2,204</b></td>
+<td align="right"><b>2,205</b></td>
 <td align="right">123</td>
 <td>TypeScript</td>
 </tr>
@@ -522,34 +522,34 @@
 <td align="right">72</td>
 <td><img src="https://github.com/JorenSix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JorenSix/TarsosDSP"><b>JorenSix/TarsosDSP</b></a><br><sub>A Real-Time Audio Processing Framework in Java</sub></td>
 <td align="right"><b>2,194</b></td>
-<td align="right">494</td>
+<td align="right">495</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/zen-mode.nvim"><b>folke/zen-mode.nvim</b></a><br><sub>🧘 Distraction-free coding for Neovim</sub></td>
-<td align="right"><b>2,165</b></td>
+<td align="right"><b>2,166</b></td>
 <td align="right">77</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/probberechts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/probberechts/soccerdata"><b>probberechts/soccerdata</b></a><br><sub>⛏⚽ Scrape soccer data from Club Elo, ESPN, FBref, Football-Data.co.uk, Sofascore, SoFIFA, Understat and WhoScored.</sub></td>
-<td align="right"><b>2,148</b></td>
-<td align="right">334</td>
+<td align="right"><b>2,149</b></td>
+<td align="right">333</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/nicoverbruggen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicoverbruggen/libron"><b>nicoverbruggen/libron</b></a><br><sub>A manually tuned font revision of Readerly, with reduced and altered serifs, optimized for digital reading and e-reader…</sub></td>
-<td align="right"><b>2,095</b></td>
+<td align="right"><b>2,097</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/francoismassart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francoismassart/eslint-plugin-tailwindcss"><b>francoismassart/eslint-plugin-tailwindcss</b></a><br><sub>ESLint plugin for Tailwind CSS usage</sub></td>
-<td align="right"><b>2,071</b></td>
+<td align="right"><b>2,072</b></td>
 <td align="right">117</td>
 <td>TypeScript</td>
 </tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/neodev.nvim"><b>folke/neodev.nvim</b></a> <sub>archived</sub><br><sub>💻 Neovim setup for init.lua and plugin development with full signature help, docs and completion for the nvim lua API.</sub></td>
-<td align="right"><b>1,983</b></td>
+<td align="right"><b>1,982</b></td>
 <td align="right">47</td>
 <td>Lua</td>
 </tr>
@@ -578,13 +578,13 @@
 <td align="right">80</td>
 <td><img src="https://github.com/gotcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gotcha/ipdb"><b>gotcha/ipdb</b></a><br><sub>Integration of IPython pdb</sub></td>
 <td align="right"><b>1,973</b></td>
-<td align="right">153</td>
+<td align="right">154</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/AndrewRadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewRadev/splitjoin.vim"><b>AndrewRadev/splitjoin.vim</b></a><br><sub>Switch between single-line and multiline forms of code</sub></td>
-<td align="right"><b>1,970</b></td>
+<td align="right"><b>1,971</b></td>
 <td align="right">91</td>
 <td>Vim Script</td>
 </tr>
@@ -592,27 +592,27 @@
 <td align="right">82</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/dashboard.spatie.be"><b>spatie/dashboard.spatie.be</b></a><br><sub>The source code of dashboard.spatie.be</sub></td>
 <td align="right"><b>1,959</b></td>
-<td align="right">408</td>
+<td align="right">407</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/itext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itext/itext-dotnet"><b>itext/itext-dotnet</b></a><br><sub>iText for .NET is the .NET version of the iText library, formerly known as iTextSharp, which it replaces. iText represe…</sub></td>
 <td align="right"><b>1,941</b></td>
-<td align="right">346</td>
+<td align="right">344</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/AikidoSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AikidoSec/safe-chain"><b>AikidoSec/safe-chain</b></a><br><sub>Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Fre…</sub></td>
-<td align="right"><b>1,930</b></td>
-<td align="right">126</td>
+<td align="right"><b>1,935</b></td>
+<td align="right">128</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/sleeyax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sleeyax/burp-awesome-tls"><b>sleeyax/burp-awesome-tls</b></a><br><sub>Burp extension to evade TLS fingerprinting. Bypass WAF, spoof any browser.</sub></td>
-<td align="right"><b>1,920</b></td>
+<td align="right"><b>1,919</b></td>
 <td align="right">120</td>
 <td>Go</td>
 </tr>
@@ -640,28 +640,28 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/TimefoldAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimefoldAI/timefold-solver"><b>TimefoldAI/timefold-solver</b></a><br><sub>The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, em…</sub></td>
-<td align="right"><b>1,881</b></td>
+<td align="right"><b>1,886</b></td>
 <td align="right">245</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/KasperZutterman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KasperZutterman/Second-Brain"><b>KasperZutterman/Second-Brain</b></a><br><sub>A curated list of awesome Public Zettelkastens 🗄️ / Second Brains 🧠 / Digital Gardens 🌱</sub></td>
-<td align="right"><b>1,864</b></td>
-<td align="right">102</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><img src="https://github.com/kubb-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubb-labs/kubb"><b>kubb-labs/kubb</b></a><br><sub>🧡 Turn your API spec into type-safe code. Generate TypeScript types, API clients, hooks, validators and mocks from a s…</sub></td>
-<td align="right"><b>1,860</b></td>
+<td align="right"><b>1,864</b></td>
 <td align="right">152</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">91</td>
+<td><img src="https://github.com/KasperZutterman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KasperZutterman/Second-Brain"><b>KasperZutterman/Second-Brain</b></a><br><sub>A curated list of awesome Public Zettelkastens 🗄️ / Second Brains 🧠 / Digital Gardens 🌱</sub></td>
+<td align="right"><b>1,863</b></td>
+<td align="right">102</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">92</td>
 <td><img src="https://github.com/emweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emweb/wt"><b>emweb/wt</b></a><br><sub>Wt, C++ Web Toolkit</sub></td>
-<td align="right"><b>1,858</b></td>
+<td align="right"><b>1,857</b></td>
 <td align="right">392</td>
 <td>C</td>
 </tr>
@@ -696,7 +696,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/intika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intika/Librefox"><b>intika/Librefox</b></a><br><sub>Librefox: Firefox with privacy enhancements</sub></td>
-<td align="right"><b>1,783</b></td>
+<td align="right"><b>1,784</b></td>
 <td align="right">85</td>
 <td>JavaScript</td>
 </tr>

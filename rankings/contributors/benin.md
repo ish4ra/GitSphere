@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/yusions"><img src="https://avatars.githubusercontent.com/u/223691277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusions"><b>not very active rn</b></a><br><sub>&#64;yusions · 566 followers</sub></td>
+<td><a href="https://github.com/yusions"><img src="https://avatars.githubusercontent.com/u/223691277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusions"><b>not very active rn</b></a><br><sub>&#64;yusions · 585 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">116</td>
 <td align="right">0</td>

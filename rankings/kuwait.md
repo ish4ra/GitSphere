@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 26 Nov 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **23** | 26 Nov 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/arabcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabcoders/watchstate"><b>arabcoders/watchstate</b></a><br><sub>Self-hosted service to sync your plex, jellyfin and emby play state. without relying on 3rd-party external services.</sub></td>
-<td align="right"><b>1,621</b></td>
+<td align="right"><b>1,622</b></td>
 <td align="right">31</td>
 <td>PHP</td>
 </tr>
@@ -161,6 +161,27 @@
 <td align="right">50</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/mohammedgmgn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohammedgmgn/MovieApp-Clean-Architecture"><b>mohammedgmgn/MovieApp-Clean-Architecture</b></a><br><sub>Learning Project (Movie App) For Applying Android Architecture Components And Clean Architecture Using MVVM With Kotlin</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">38</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/iZaL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iZaL/real-estate-app-ui"><b>iZaL/real-estate-app-ui</b></a><br><sub>Real Estate Property Listing App Built With React Native</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">140</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/iZaL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iZaL/my-appointment"><b>iZaL/my-appointment</b></a><br><sub>ReactNative App for booking Appointment</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">96</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,8 +190,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 223 stars; 20 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 208 stars; 23 attributed candidates are tracked.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

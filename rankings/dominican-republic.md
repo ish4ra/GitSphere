@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 26 Nov 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **26** | 26 Nov 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -189,6 +189,20 @@
 <td align="right">179</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/PushNotificationPlugin"><b>CrossGeeks/PushNotificationPlugin</b></a><br><sub>Push Notification Plugin for Xamarin iOS and Android</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">95</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/developersdo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developersdo/empleo-dot-net"><b>developersdo/empleo-dot-net</b></a><br><sub>ASP.NET MVC5 - Iniciativa de aprendizaje mediante ejemplos</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">105</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -197,8 +211,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 221 stars; 24 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 209 stars; 26 attributed candidates are tracked.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

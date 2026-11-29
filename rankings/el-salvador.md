@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **60** | 26 Nov 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **63** | 26 Nov 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -94,14 +94,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/deviantfero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deviantfero/wpgtk"><b>deviantfero/wpgtk</b></a><br><sub>:flower&#95;playing&#95;cards: a colorscheme, wallpaper and template manager for &#42;nix</sub></td>
-<td align="right"><b>2,194</b></td>
+<td align="right"><b>2,195</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/gokceneraslan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokceneraslan/awesome-deepbio"><b>gokceneraslan/awesome-deepbio</b></a><br><sub>A curated list of awesome deep learning applications in the field of computational biology</sub></td>
-<td align="right"><b>1,996</b></td>
+<td align="right"><b>1,995</b></td>
 <td align="right">310</td>
 <td>—</td>
 </tr>
@@ -441,6 +441,27 @@
 <td align="right">78</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/azeroth-js"><b>huytd/azeroth-js</b></a><br><sub>:beer: Yet another Static blog engine. Built with :heart: for Github</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">49</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/liangxianzhe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liangxianzhe/creator"><b>liangxianzhe/creator</b></a><br><sub>A state management library that enables concise, fluid, readable and testable business logic code.</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">20</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-giveaways-bot"><b>Androz2091/discord-giveaways-bot</b></a><br><sub>🎁Giveways Bot using the discord-giveaways package</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">163</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -449,8 +470,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 217 stars; 60 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 209 stars; 63 attributed candidates are tracked.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

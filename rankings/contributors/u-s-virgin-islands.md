@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 22 Nov 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
+| 🟡 Provisional | **14** | 22 Nov 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
 
 </div>
 
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/ASN219412"><img src="https://avatars.githubusercontent.com/u/302217131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASN219412"><b>AS219412</b></a><br><sub>&#64;ASN219412 · 0 followers</sub></td>
+<td><a href="https://github.com/cp9p1lyzwce"><img src="https://avatars.githubusercontent.com/u/321563706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cp9p1lyzwce"><b>Brooke Burns</b></a><br><sub>&#64;cp9p1lyzwce · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -133,6 +133,15 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/ASN219412"><img src="https://avatars.githubusercontent.com/u/302217131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASN219412"><b>AS219412</b></a><br><sub>&#64;ASN219412 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/majesticlimo"><img src="https://avatars.githubusercontent.com/u/336293356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majesticlimo"><b>Majestic Limo and Tour</b></a><br><sub>&#64;majesticlimo · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -147,7 +156,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 36 of 38 discovered developers (2 awaiting measurement).
+- **Measured:** 38 of 38 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 8 of 24 in round 1.

@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/zarfadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zarfadev/MobaXterm-Keygen"><b>zarfadev/MobaXterm-Keygen</b></a><br><sub>MobaXterm Key Generate</sub></td>
-<td align="right"><b>2,064</b></td>
-<td align="right">393</td>
+<td align="right"><b>2,077</b></td>
+<td align="right">394</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -388,23 +388,23 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/sld-columbia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sld-columbia/esp"><b>sld-columbia/esp</b></a><br><sub>Embedded Scalable Platforms: Heterogeneous SoC architecture and IP integration made easy</sub></td>
-<td align="right"><b>439</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">147</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/fabirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabirt/podcast-app"><b>fabirt/podcast-app</b></a><br><sub>Podcast App</sub></td>
-<td align="right"><b>431</b></td>
-<td align="right">72</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/DragonJAR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DragonJAR/Android-Pentesting-Skill"><b>DragonJAR/Android-Pentesting-Skill</b></a><br><sub>Skill de Pentesting para Android</sub></td>
+<td align="right"><b>432</b></td>
+<td align="right">68</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/DragonJAR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DragonJAR/Android-Pentesting-Skill"><b>DragonJAR/Android-Pentesting-Skill</b></a><br><sub>Skill de Pentesting para Android</sub></td>
-<td align="right"><b>431</b></td>
-<td align="right">68</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/fabirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabirt/podcast-app"><b>fabirt/podcast-app</b></a><br><sub>Podcast App</sub></td>
+<td align="right"><b>430</b></td>
+<td align="right">72</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 283 stars; 129 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 283 stars; 138 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

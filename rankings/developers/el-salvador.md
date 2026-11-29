@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **444** | 22 Nov 2026 | <a href="../../data/developers/SV.json">JSON</a> |
+| 🟡 Provisional | **444** | 23 Nov 2026 | <a href="../../data/developers/SV.json">JSON</a> |
 
 </div>
 
@@ -52,15 +52,15 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/max"><img src="https://avatars.githubusercontent.com/u/111631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max"><b>Max Schoening</b></a><br><sub>&#64;max</sub></td>
-<td align="right"><b>676</b></td>
+<td align="right"><b>673</b></td>
 <td align="right">226</td>
 <td><sub>San Francisco, US</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/KazuCocoa"><img src="https://avatars.githubusercontent.com/u/5511591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KazuCocoa"><b>Kazuaki Matsuo</b></a><br><sub>&#64;KazuCocoa</sub></td>
-<td align="right"><b>634</b></td>
-<td align="right">365</td>
+<td align="right"><b>631</b></td>
+<td align="right">366</td>
 <td><sub>California, US</sub></td>
 </tr>
 <tr>
@@ -81,20 +81,20 @@
 <td align="right">9</td>
 <td><a href="https://github.com/anthonyshort"><img src="https://avatars.githubusercontent.com/u/36125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonyshort"><b>Anthony Short</b></a><br><sub>&#64;anthonyshort</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">142</td>
+<td align="right">143</td>
 <td><sub>San Francisco, US</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/gokceneraslan"><img src="https://avatars.githubusercontent.com/u/1140359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokceneraslan"><b>Gökçen Eraslan</b></a><br><sub>&#64;gokceneraslan</sub></td>
-<td align="right"><b>501</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">105</td>
 <td><sub>San Francisco, US</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/MelvinAguilar"><img src="https://avatars.githubusercontent.com/u/90595158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelvinAguilar"><b>Melvin Aguilar</b></a><br><sub>&#64;MelvinAguilar</sub></td>
-<td align="right"><b>490</b></td>
+<td align="right"><b>489</b></td>
 <td align="right">52</td>
 <td><sub>El Salvador</sub></td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/ever1509"><img src="https://avatars.githubusercontent.com/u/2957653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ever1509"><b>Ever Orellana</b></a><br><sub>&#64;ever1509</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">31</td>
 <td><sub>El Salvador</sub></td>
 </tr>
@@ -492,17 +492,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/racsoraul"><img src="https://avatars.githubusercontent.com/u/5303740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/racsoraul"><b>Raúl Pleitez</b></a><br><sub>&#64;racsoraul</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">33</td>
+<td><sub>San Salvador, El Salvador</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/chrisft25"><img src="https://avatars.githubusercontent.com/u/42223477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisft25"><b>Christopher Fuentes</b></a><br><sub>&#64;chrisft25</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">55</td>
 <td><sub>El Salvador</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/racsoraul"><img src="https://avatars.githubusercontent.com/u/5303740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/racsoraul"><b>Raúl Pleitez</b></a><br><sub>&#64;racsoraul</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">33</td>
-<td><sub>San Salvador, El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

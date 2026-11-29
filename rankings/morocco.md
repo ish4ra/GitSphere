@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **99** | 26 Nov 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/melbahja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melbahja/goph"><b>melbahja/goph</b></a><br><sub>🤘 The native golang ssh client to execute your commands over ssh connection. 🚀🚀</sub></td>
-<td align="right"><b>2,039</b></td>
+<td align="right"><b>2,041</b></td>
 <td align="right">141</td>
 <td>Go</td>
 </tr>
@@ -303,17 +303,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/mouadessalim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouadessalim/CookedGrabber"><b>mouadessalim/CookedGrabber</b></a> <sub>archived</sub><br><sub>Discord, Twitter, Instagram, Netflix cookies, token grabber and also password grabber. Grabbing from all web browsers !</sub></td>
-<td align="right"><b>443</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/Shellcode-Hide"><b>SaadAhla/Shellcode-Hide</b></a><br><sub>This repo contains : simple shellcode Loader , Encoders (base64 - custom - UUID - IPv4 - MAC), Encryptors (AES), Filele…</sub></td>
 <td align="right"><b>442</b></td>
 <td align="right">109</td>
 <td>C++</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/mouadessalim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouadessalim/CookedGrabber"><b>mouadessalim/CookedGrabber</b></a> <sub>archived</sub><br><sub>Discord, Twitter, Instagram, Netflix cookies, token grabber and also password grabber. Grabbing from all web browsers !</sub></td>
+<td align="right"><b>442</b></td>
+<td align="right">1</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -714,15 +714,22 @@
 <td align="right">20</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/salahhusa9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salahhusa9/laravel-updater"><b>salahhusa9/laravel-updater</b></a><br><sub>Laravel Updater is a simple yet powerful package for updater your Laravel applications. It makes it easy to upgrade you…</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">19</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 217 stars; 99 attributed candidates are tracked.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 216 stars; 109 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

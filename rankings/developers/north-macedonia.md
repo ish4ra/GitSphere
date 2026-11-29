@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/henryruhs"><img src="https://avatars.githubusercontent.com/u/1835397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henryruhs"><b>Henry Ruhs</b></a><br><sub>&#64;henryruhs</sub></td>
-<td align="right"><b>649</b></td>
+<td align="right"><b>646</b></td>
 <td align="right">11</td>
 <td><sub>North Macedonia</sub></td>
 </tr>

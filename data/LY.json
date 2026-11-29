@@ -5,12 +5,13 @@
 "country": {"code":"LY","name":"Libya","slug":"libya"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":664,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":57,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":213,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":43,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":108,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzE5MzgwOTU=","name":"AdvancedPageControl","nameWithOwner":"mohn93/AdvancedPageControl","url":"https://github.com/mohn93/AdvancedPageControl","description":"A simple yet powerful animated page control indicator for iOS.","stars":664,"forks":79,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2020-01-05T15:34:56Z","pushedAt":"2026-04-16T17:44:15Z","archived":false,"owner":{"login":"mohn93","name":"Mohaned Benmesken","type":"User","url":"https://github.com/mohn93","location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"}
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzE5MzgwOTU=","name":"AdvancedPageControl","nameWithOwner":"mohn93/AdvancedPageControl","url":"https://github.com/mohn93/AdvancedPageControl","description":"A simple yet powerful animated page control indicator for iOS.","stars":664,"forks":79,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2020-01-05T15:34:56Z","pushedAt":"2026-04-16T17:44:15Z","archived":false,"owner":{"login":"mohn93","name":"Mohaned Benmesken","type":"User","url":"https://github.com/mohn93","location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
+  {"rank":2,"id":"R_kgDOHlL6tA","name":"Farhan","nameWithOwner":"tahaak67/Farhan","url":"https://github.com/tahaak67/Farhan","description":"An Android app to help you with phone addiction.","stars":213,"forks":9,"primaryLanguage":"Kotlin","license":{"spdxId":"Apache-2.0"},"createdAt":"2022-06-29T15:49:07Z","pushedAt":"2026-07-12T16:00:14Z","archived":false,"owner":{"login":"tahaak67","name":"Taha Ben Ashur","type":"User","url":"https://github.com/tahaak67","location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "1f5a8f0492392f6a",
-"updatedAt": "2026-11-29T01:56:31.100Z",
+"contentHash": "6f98b68806a5b701",
+"updatedAt": "2026-11-29T10:59:55.695Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-29T01:56:31.100Z"
+"generatedAt": "2026-11-29T10:59:55.695Z"
 }

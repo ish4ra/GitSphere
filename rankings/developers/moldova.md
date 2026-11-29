@@ -39,13 +39,13 @@
 <td align="right">3</td>
 <td><a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberShadow"><b>Vladimir Panteleev</b></a><br><sub>&#64;CyberShadow</sub></td>
 <td align="right"><b>520</b></td>
-<td align="right">437</td>
+<td align="right">438</td>
 <td><sub>Moldova, Eastern Europe</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/messsimo"><img src="https://avatars.githubusercontent.com/u/163902601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/messsimo"><b>Daniel Mihai</b></a><br><sub>&#64;messsimo</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">33</td>
 <td><sub>Republic of Moldova</sub></td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Eclips4"><img src="https://avatars.githubusercontent.com/u/80244920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eclips4"><b>Kirill Podoprigora</b></a><br><sub>&#64;Eclips4</sub></td>
-<td align="right"><b>215</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">31</td>
 <td><sub>Tiraspol</sub></td>
 </tr>

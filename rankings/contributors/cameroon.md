@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **53** | 22 Nov 2026 | <a href="../../data/contributors/CM.json">JSON</a> |
+| 🟡 Provisional | **57** | 22 Nov 2026 | <a href="../../data/contributors/CM.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/chojuninengu"><img src="https://avatars.githubusercontent.com/u/180976849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chojuninengu"><b>JU-NINE NGU CHO</b></a><br><sub>&#64;chojuninengu · 699 followers</sub></td>
+<td><a href="https://github.com/chojuninengu"><img src="https://avatars.githubusercontent.com/u/180976849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chojuninengu"><b>JU-NINE NGU CHO</b></a><br><sub>&#64;chojuninengu · 696 followers</sub></td>
 <td align="right"><b>5,181</b></td>
 <td align="right">4,610</td>
 <td align="right">193</td>
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit · 526 followers</sub></td>
+<td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit · 522 followers</sub></td>
 <td align="right"><b>1,693</b></td>
 <td align="right">1,188</td>
 <td align="right">204</td>
@@ -439,7 +439,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/djonmaila"><img src="https://avatars.githubusercontent.com/u/165961723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djonmaila"><b>DJONMAILA PYTHAGORE</b></a><br><sub>&#64;djonmaila · 490 followers</sub></td>
+<td><a href="https://github.com/djonmaila"><img src="https://avatars.githubusercontent.com/u/165961723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djonmaila"><b>DJONMAILA PYTHAGORE</b></a><br><sub>&#64;djonmaila · 482 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
 <td align="right">0</td>
@@ -466,6 +466,15 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/sheiguey"><img src="https://avatars.githubusercontent.com/u/40198193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheiguey"><b>shiti Franky</b></a><br><sub>&#64;sheiguey · 0 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/tatahnoellimnyuy"><img src="https://avatars.githubusercontent.com/u/36627358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatahnoellimnyuy"><b>toxicmoel</b></a><br><sub>&#64;tatahnoellimnyuy · 4 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
@@ -474,7 +483,25 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
+<td><a href="https://github.com/yengobilly4063"><img src="https://avatars.githubusercontent.com/u/30008339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yengobilly4063"><b>Bill YENGO</b></a><br><sub>&#64;yengobilly4063 · 4 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/miamo19"><img src="https://avatars.githubusercontent.com/u/80036233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miamo19"><b>Hyacinthe</b></a><br><sub>&#64;miamo19 · 4 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/SherlockHolmes2045"><img src="https://avatars.githubusercontent.com/u/44544420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SherlockHolmes2045"><b>Lemovou Ivan</b></a><br><sub>&#64;SherlockHolmes2045 · 80 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -483,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">55</td>
 <td><a href="https://github.com/epegase"><img src="https://avatars.githubusercontent.com/u/19345165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/epegase"><b>Duverger PETGA</b></a><br><sub>&#64;epegase · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -492,7 +519,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">56</td>
+<td><a href="https://github.com/Chenwi32"><img src="https://avatars.githubusercontent.com/u/65793206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chenwi32"><b>Chenwi Eugene</b></a><br><sub>&#64;Chenwi32 · 4 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/Suprememajor"><img src="https://avatars.githubusercontent.com/u/86281552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suprememajor"><b>Nobert Etta</b></a><br><sub>&#64;Suprememajor · 169 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -507,7 +543,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 55 of 414 discovered developers (359 awaiting measurement).
+- **Measured:** 60 of 414 discovered developers (354 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 115 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 26 Nov 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **17** | 26 Nov 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -126,6 +126,20 @@
 <td align="right">42</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/Steams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Steams/ra-data-hasura-graphql"><b>Steams/ra-data-hasura-graphql</b></a><br><sub>React-admin data provider for Hasura GraphQL endpoints</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">31</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/Gr1mmie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gr1mmie/AtlasC2"><b>Gr1mmie/AtlasC2</b></a><br><sub>C# C2 Framework centered around Stage 1 operations</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">40</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -134,8 +148,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 232 stars; 15 attributed candidates are tracked.
-- 73 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 211 stars; 17 attributed candidates are tracked.
+- 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

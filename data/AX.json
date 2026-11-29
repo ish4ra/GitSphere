@@ -5,13 +5,14 @@
 "country": {"code":"AX","name":"Åland Islands","slug":"aland-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":359,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":208,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":33,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMTM3MjYwNDQ=","name":"mynlp","nameWithOwner":"mayabot/mynlp","url":"https://github.com/mayabot/mynlp","description":"一个生产级、高性能、模块化、可扩展的中文NLP工具包。（中文分词、平均感知机、fastText、拼音、新词发现、分词纠错、BM25、人名识别、命名实体、自定义词典）","stars":686,"forks":87,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-12-10T05:35:01Z","pushedAt":"2025-09-14T03:52:47Z","archived":true,"owner":{"login":"mayabot","name":"m","type":"Organization","url":"https://github.com/mayabot","location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
-  {"rank":2,"id":"R_kgDOHV4xlw","name":"choc_keycaps","nameWithOwner":"namnlos-io/choc_keycaps","url":"https://github.com/namnlos-io/choc_keycaps","description":"Collected keycaps for Choc switches.","stars":359,"forks":29,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2022-05-16T06:37:44Z","pushedAt":"2024-01-30T11:05:57Z","archived":false,"owner":{"login":"namnlos-io","name":"Namnlos Custom Electronics","type":"Organization","url":"https://github.com/namnlos-io","location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-27"}
+  {"rank":2,"id":"R_kgDOHV4xlw","name":"choc_keycaps","nameWithOwner":"namnlos-io/choc_keycaps","url":"https://github.com/namnlos-io/choc_keycaps","description":"Collected keycaps for Choc switches.","stars":359,"forks":29,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2022-05-16T06:37:44Z","pushedAt":"2024-01-30T11:05:57Z","archived":false,"owner":{"login":"namnlos-io","name":"Namnlos Custom Electronics","type":"Organization","url":"https://github.com/namnlos-io","location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-27"},
+  {"rank":3,"id":"MDEwOlJlcG9zaXRvcnk1MjAxNjA3Ng==","name":"active_record_upsert","nameWithOwner":"jesjos/active_record_upsert","url":"https://github.com/jesjos/active_record_upsert","description":"Upsert for Rails 5 / Active Record 5","stars":208,"forks":49,"primaryLanguage":"Ruby","license":{"spdxId":"MIT"},"createdAt":"2016-02-18T15:13:01Z","pushedAt":"2026-07-29T07:49:08Z","archived":false,"owner":{"login":"jesjos","name":"Jesper Josefsson","type":"User","url":"https://github.com/jesjos","location":"Mariehamn, Åland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "dbb34bd5a2e2d54b",
-"updatedAt": "2026-11-29T01:56:31.100Z",
+"contentHash": "95b86ff0d883075f",
+"updatedAt": "2026-11-29T10:59:55.695Z",
 "verifiedOn": "2026-11-27",
-"generatedAt": "2026-11-29T01:56:31.100Z"
+"generatedAt": "2026-11-29T10:59:55.695Z"
 }

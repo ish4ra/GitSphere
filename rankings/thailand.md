@@ -179,14 +179,14 @@
 <td align="right">23</td>
 <td><img src="https://github.com/ratiw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ratiw/vuetable-2"><b>ratiw/vuetable-2</b></a><br><sub>data table simplify! -- datatable component for Vue 2.x. See documentation at</sub></td>
 <td align="right"><b>2,136</b></td>
-<td align="right">391</td>
+<td align="right">390</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/reverse-shell"><b>lukechilds/reverse-shell</b></a><br><sub>Reverse Shell as a Service</sub></td>
-<td align="right"><b>2,077</b></td>
-<td align="right">249</td>
+<td align="right"><b>2,078</b></td>
+<td align="right">248</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/merge-images"><b>lukechilds/merge-images</b></a><br><sub>Easily compose images together without messing around with canvas</sub></td>
-<td align="right"><b>1,710</b></td>
+<td align="right"><b>1,709</b></td>
 <td align="right">163</td>
 <td>JavaScript</td>
 </tr>
@@ -248,21 +248,21 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unreal"><b>insthync/awesome-unreal</b></a><br><sub>A categorized collection of awesome opensource Unreal Engine 4 and 5 repos</sub></td>
-<td align="right"><b>1,642</b></td>
-<td align="right">139</td>
+<td align="right"><b>1,640</b></td>
+<td align="right">140</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/Gramformer"><b>PrithivirajDamodaran/Gramformer</b></a><br><sub>A framework for detecting, highlighting and correcting grammatical errors on natural language text. Created by Prithivi…</sub></td>
 <td align="right"><b>1,582</b></td>
-<td align="right">172</td>
+<td align="right">171</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/NotPrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NotPrab/.NET-Deobfuscator"><b>NotPrab/.NET-Deobfuscator</b></a><br><sub>Lists of .NET Deobfuscator and Unpacker (Open Source)</sub></td>
-<td align="right"><b>1,531</b></td>
+<td align="right"><b>1,532</b></td>
 <td align="right">296</td>
 <td>—</td>
 </tr>

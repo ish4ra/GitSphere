@@ -59,14 +59,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Hameds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hameds/APIs-made-in-Iran"><b>Hameds/APIs-made-in-Iran</b></a><br><sub>A list of APIs from Iran</sub></td>
-<td align="right"><b>2,168</b></td>
-<td align="right">226</td>
+<td align="right"><b>2,169</b></td>
+<td align="right">227</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/The404Hacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The404Hacking/AndroRAT"><b>The404Hacking/AndroRAT</b></a><br><sub>AndroRAT &#124; Remote Administrator Tool for Android OS Hacking</sub></td>
-<td align="right"><b>1,759</b></td>
+<td align="right"><b>1,760</b></td>
 <td align="right">390</td>
 <td>Java</td>
 </tr>
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/bezzad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bezzad/Downloader"><b>bezzad/Downloader</b></a><br><sub>Fast, cross-platform and reliable multipart downloader with asynchronous progress events for .NET applications.</sub></td>
 <td align="right"><b>1,730</b></td>
-<td align="right">252</td>
+<td align="right">253</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -471,38 +471,38 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/Dashboard-Design.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dashboard-Design/Power-BI-Design-Files"><b>Dashboard-Design/Power-BI-Design-Files</b></a><br><sub>A library of Power BI dashboards, design files, datasets, and visualization resources. Learn dashboard design, explore…</sub></td>
+<td align="right"><b>455</b></td>
+<td align="right">133</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/ErfanRht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ErfanRht/MovieLab"><b>ErfanRht/MovieLab</b></a><br><sub>An open source movie tracker and movie finder.</sub></td>
 <td align="right"><b>455</b></td>
 <td align="right">103</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/macan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macan-dev/EasySNI"><b>macan-dev/EasySNI</b></a><br><sub>Bypass censorships using Go Lang</sub></td>
 <td align="right"><b>454</b></td>
 <td align="right">83</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/a-shygun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-shygun/Terrascope"><b>a-shygun/Terrascope</b></a><br><sub>Braille-rendered terminal world map with live weather, aircraft, earthquakes, and day/night layers.</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/HirbodBehnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HirbodBehnam/Shadowsocks-Cloak-Installer"><b>HirbodBehnam/Shadowsocks-Cloak-Installer</b></a><br><sub>A one-key script to setup Cloak plugin with Shadowsocks on your server</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">96</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/Dashboard-Design.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dashboard-Design/Power-BI-Design-Files"><b>Dashboard-Design/Power-BI-Design-Files</b></a><br><sub>A library of Power BI dashboards, design files, datasets, and visualization resources. Learn dashboard design, explore…</sub></td>
-<td align="right"><b>449</b></td>
-<td align="right">131</td>
-<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -527,17 +527,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/saeedmasoudie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeedmasoudie/pywarp"><b>saeedmasoudie/pywarp</b></a><br><sub>Pywarp is a powerful replacement for the official Cloudflare WARP app, offering an intuitive UI and extended options, i…</sub></td>
+<td align="right"><b>432</b></td>
+<td align="right">36</td>
+<td>QML</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/maktoobgar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maktoobgar/scene_manager"><b>maktoobgar/scene&#95;manager</b></a><br><sub>A tool to manage, organize and ease transitions between different scenes.</sub></td>
 <td align="right"><b>432</b></td>
 <td align="right">21</td>
 <td>GDScript</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/saeedmasoudie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeedmasoudie/pywarp"><b>saeedmasoudie/pywarp</b></a><br><sub>Pywarp is a powerful replacement for the official Cloudflare WARP app, offering an intuitive UI and extended options, i…</sub></td>
-<td align="right"><b>431</b></td>
-<td align="right">36</td>
-<td>QML</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -549,15 +549,15 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
-<td align="right"><b>415</b></td>
-<td align="right">19</td>
+<td align="right"><b>418</b></td>
+<td align="right">20</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/B3hnamR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B3hnamR/XHTTPRelayECO"><b>B3hnamR/XHTTPRelayECO</b></a><br><sub>Low-overhead hardened XHTTP relay on Vercel Node runtime</sub></td>
 <td align="right"><b>413</b></td>
-<td align="right">201</td>
+<td align="right">202</td>
 <td>PowerShell</td>
 </tr>
 <tr>

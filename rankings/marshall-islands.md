@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-codex-plugins"><b>hashgraph-online/awesome-codex-plugins</b></a><br><sub>A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See live plu…</sub></td>
-<td align="right"><b>1,613</b></td>
-<td align="right">544</td>
+<td align="right"><b>1,625</b></td>
+<td align="right">556</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -86,7 +86,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 282 stars; 8 attributed candidates are tracked.
-- 44 multi-repository owners are queued for expansion.
+- 43 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

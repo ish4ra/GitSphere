@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **87** | 26 Nov 2026 | <a href="../data/IS.json">JSON</a> |
+| 🟡 Provisional | **93** | 26 Nov 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/einaregilsson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/einaregilsson/Redirector"><b>einaregilsson/Redirector</b></a><br><sub>Browser extension (Firefox, Chrome, Opera, Edge) to redirect urls based on regex patterns, like a client side mod&#95;rewri…</sub></td>
-<td align="right"><b>2,111</b></td>
+<td align="right"><b>2,110</b></td>
 <td align="right">200</td>
 <td>JavaScript</td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/birkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/birkir/prime"><b>birkir/prime</b></a><br><sub>✨Open Source GraphQL CMS</sub></td>
-<td align="right"><b>1,713</b></td>
+<td align="right"><b>1,714</b></td>
 <td align="right">114</td>
 <td>TypeScript</td>
 </tr>
@@ -324,17 +324,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/klimeryk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klimeryk/recalendar.js"><b>klimeryk/recalendar.js</b></a><br><sub>ReCalendar - create your personalized calendar PDF for ReMarkable tablets</sub></td>
+<td align="right"><b>425</b></td>
+<td align="right">106</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/Mr-Bossman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mr-Bossman/pi-pico2-linux"><b>Mr-Bossman/pi-pico2-linux</b></a><br><sub>RISC-V linux on the raspberry pi pico 2</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">42</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/klimeryk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klimeryk/recalendar.js"><b>klimeryk/recalendar.js</b></a><br><sub>ReCalendar - create your personalized calendar PDF for ReMarkable tablets</sub></td>
-<td align="right"><b>424</b></td>
-<td align="right">105</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -630,6 +630,48 @@
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/borgar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borgar/textile-js"><b>borgar/textile-js</b></a><br><sub>A fully featured Textile parser in JavaScript</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">48</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/darrikonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darrikonn/td-cli"><b>darrikonn/td-cli</b></a><br><sub>A todo command line todo manager ✔️</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/technomancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technomancy/grenchman"><b>technomancy/grenchman</b></a> <sub>archived</sub><br><sub>Sorry about the name</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">8</td>
+<td>OCaml</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/klimeryk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klimeryk/recalendar"><b>klimeryk/recalendar</b></a> <sub>archived</sub><br><sub>ReCalendar - highly customizable calendar for ReMarkable tablets</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">23</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/yybawang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yybawang/laravel-ebank"><b>yybawang/laravel-ebank</b></a><br><sub>:robot: 电商类站内虚拟积分与聚合支付解决方案</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">74</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/plskz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plskz/100-days-of-productivity"><b>plskz/100-days-of-productivity</b></a><br><sub>becoming one percent better everyday.</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">21</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -638,8 +680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 220 stars; 87 attributed candidates are tracked.
-- 49 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 207 stars; 93 attributed candidates are tracked.
+- 43 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

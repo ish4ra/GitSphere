@@ -171,14 +171,14 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/LumePart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumePart/Explo"><b>LumePart/Explo</b></a><br><sub>Spotify&#39;s &quot;Discover Weekly&quot; for self-hosted music systems</sub></td>
-<td align="right"><b>2,110</b></td>
-<td align="right">58</td>
+<td align="right"><b>2,114</b></td>
+<td align="right">60</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/bxcodec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bxcodec/faker"><b>bxcodec/faker</b></a> <sub>archived</sub><br><sub>Go (Golang) Fake Data Generator for Struct. &#91;Notes&#93;This repository is archived, moved to the new repository https://git…</sub></td>
-<td align="right"><b>2,076</b></td>
+<td align="right"><b>2,075</b></td>
 <td align="right">144</td>
 <td>Go</td>
 </tr>
@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/carlrobertoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrobertoh/ProxyAI"><b>carlrobertoh/ProxyAI</b></a><br><sub>The leading open-source AI copilot for JetBrains. Connect to any model in any environment, and customize your coding ex…</sub></td>
 <td align="right"><b>1,938</b></td>
-<td align="right">405</td>
+<td align="right">406</td>
 <td>Kotlin</td>
 </tr>
 <tr>

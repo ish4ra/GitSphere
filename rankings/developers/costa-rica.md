@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,644</b></td>
+<td align="right"><b>15,643</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/r0r0x-xx"><img src="https://avatars.githubusercontent.com/u/55760024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r0r0x-xx"><b>r0r0x</b></a><br><sub>&#64;r0r0x-xx</sub></td>
-<td align="right"><b>461</b></td>
+<td align="right"><b>462</b></td>
 <td align="right">21</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Jeffser"><img src="https://avatars.githubusercontent.com/u/69224322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeffser"><b>Jeffry Samuel</b></a><br><sub>&#64;Jeffser</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">23</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -254,38 +254,38 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/DuncanDPS"><img src="https://avatars.githubusercontent.com/u/96219296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DuncanDPS"><b>Duncan</b></a><br><sub>&#64;DuncanDPS</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">9</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/Benjamin-Solano"><img src="https://avatars.githubusercontent.com/u/71620534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjamin-Solano"><b>Benjamín</b></a><br><sub>&#64;Benjamin-Solano</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">14</td>
 <td><sub>San Jose / Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/carlfm01"><img src="https://avatars.githubusercontent.com/u/32177100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlfm01"><b>Carlos Fonseca</b></a><br><sub>&#64;carlfm01</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">68</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/dbejarano820"><img src="https://avatars.githubusercontent.com/u/58019353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbejarano820"><b>Daniel Bejarano</b></a><br><sub>&#64;dbejarano820</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">76</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/get-itips"><img src="https://avatars.githubusercontent.com/u/36666927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/get-itips"><b>Andres Mariano Gorzelany</b></a><br><sub>&#64;get-itips</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">42</td>
 <td><sub>Argentinian in Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/DuncanDPS"><img src="https://avatars.githubusercontent.com/u/96219296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DuncanDPS"><b>Duncan</b></a><br><sub>&#64;DuncanDPS</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">9</td>
+<td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>

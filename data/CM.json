@@ -5,7 +5,7 @@
 "country": {"code":"CM","name":"Cameroon","slug":"cameroon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":230,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":230,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOODWSNw","name":"circle","nameWithOwner":"ln-dev7/circle","url":"https://github.com/ln-dev7/circle","description":"UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows tracking of issues, projects and teams.","stars":4775,"forks":506,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-03-05T04:21:49Z","pushedAt":"2026-09-04T13:42:14Z","archived":false,"owner":{"login":"ln-dev7","name":"LN","type":"User","url":"https://github.com/ln-dev7","location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzQ5NDA0ODk=","name":"NexoPOS","nameWithOwner":"Blair2004/NexoPOS","url":"https://github.com/Blair2004/NexoPOS","description":"Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, reports, and modular extension support.","stars":1311,"forks":588,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-06-25T14:40:59Z","pushedAt":"2026-11-22T17:14:30Z","archived":false,"owner":{"login":"Blair2004","name":"Blair Jersyer","type":"User","url":"https://github.com/Blair2004","location":"Cameroon. Yaoundé","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-26"},
@@ -23,8 +23,8 @@
   {"rank":14,"id":"MDEwOlJlcG9zaXRvcnkzMzY4Nzk0Njg=","name":"dotfiles","nameWithOwner":"elliottminns/dotfiles","url":"https://github.com/elliottminns/dotfiles","description":null,"stars":242,"forks":11,"primaryLanguage":"Nix","license":null,"createdAt":"2021-02-07T20:11:43Z","pushedAt":"2026-11-27T18:17:48Z","archived":false,"owner":{"login":"elliottminns","name":"Elliott Minns","type":"User","url":"https://github.com/elliottminns","location":"About","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-28"},
   {"rank":15,"id":"MDEwOlJlcG9zaXRvcnk1MzM1Mzg1Mw==","name":"react-text-editor","nameWithOwner":"andrewcoelho/react-text-editor","url":"https://github.com/andrewcoelho/react-text-editor","description":"React rich text editor built using Draft.js. Similar to Facebook Notes editor","stars":230,"forks":39,"primaryLanguage":"JavaScript","license":null,"createdAt":"2016-03-07T19:45:45Z","pushedAt":"2018-03-22T21:58:08Z","archived":false,"owner":{"login":"andrewcoelho","name":"Andrew Coelho","type":"User","url":"https://github.com/andrewcoelho","location":"WEST","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "e10e2650a0e46744",
-"updatedAt": "2026-11-29T01:56:31.100Z",
+"contentHash": "b7537a5f30fb2a31",
+"updatedAt": "2026-11-29T10:59:55.695Z",
 "verifiedOn": "2026-11-26",
-"generatedAt": "2026-11-29T01:56:31.100Z"
+"generatedAt": "2026-11-29T10:59:55.695Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 26 Nov 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **12** | 26 Nov 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/web"><b>gitcoinco/web</b></a><br><sub>Grow Open Source</sub></td>
-<td align="right"><b>1,825</b></td>
+<td align="right"><b>1,824</b></td>
 <td align="right">772</td>
 <td>JavaScript</td>
 </tr>
@@ -98,6 +98,13 @@
 <td align="right">120</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/gitcoin-grants-dash"><b>gitcoinco/gitcoin-grants-dash</b></a></td>
+<td align="right"><b>215</b></td>
+<td align="right">178</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -106,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 231 stars; 11 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 215 stars; 12 attributed candidates are tracked.
+- 85 multi-repository owners are queued for expansion.
 - **Location discovery:** term 4 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

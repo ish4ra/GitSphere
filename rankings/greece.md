@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/brightio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightio/penelope"><b>brightio/penelope</b></a><br><sub>Penelope Shell Handler</sub></td>
-<td align="right"><b>2,216</b></td>
+<td align="right"><b>2,222</b></td>
 <td align="right">247</td>
 <td>Python</td>
 </tr>
@@ -304,15 +304,15 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/charkost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charkost/prosopite"><b>charkost/prosopite</b></a><br><sub>Rails N+1 queries auto-detection with zero false positives / false negatives</sub></td>
-<td align="right"><b>1,922</b></td>
+<td align="right"><b>1,923</b></td>
 <td align="right">63</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/PS5SX2"><b>Swordpdf/PS5SX2</b></a><br><sub>A port of PCSX2 for PS5</sub></td>
-<td align="right"><b>1,706</b></td>
-<td align="right">152</td>
+<td align="right"><b>1,712</b></td>
+<td align="right">154</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/gasmask"><b>twelvesec/gasmask</b></a><br><sub>Information gathering tool - OSINT</sub></td>
-<td align="right"><b>1,521</b></td>
+<td align="right"><b>1,524</b></td>
 <td align="right">179</td>
 <td>Python</td>
 </tr>

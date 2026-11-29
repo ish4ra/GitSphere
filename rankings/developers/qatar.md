@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 22 Nov 2026 | <a href="../../data/developers/QA.json">JSON</a> |
+| 🟡 Provisional | **399** | 24 Nov 2026 | <a href="../../data/developers/QA.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/maljefairi"><img src="https://avatars.githubusercontent.com/u/45969744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maljefairi"><b>Mohammed Al-Jefairi</b></a><br><sub>&#64;maljefairi</sub></td>
-<td align="right"><b>577</b></td>
+<td align="right"><b>578</b></td>
 <td align="right">5</td>
 <td><sub>Qatar</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/TarikKaanKoc"><img src="https://avatars.githubusercontent.com/u/83168207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TarikKaanKoc"><b>Tarık Kaan Koç</b></a><br><sub>&#64;TarikKaanKoc</sub></td>
-<td align="right"><b>564</b></td>
+<td align="right"><b>565</b></td>
 <td align="right">53</td>
 <td><sub>Qatar</sub></td>
 </tr>
@@ -576,21 +576,21 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/Idris7umed"><img src="https://avatars.githubusercontent.com/u/45285120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Idris7umed"><b>Idriss</b></a><br><sub>&#64;Idris7umed</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">41</td>
+<td><sub>Qatar</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/almostafa0338"><img src="https://avatars.githubusercontent.com/u/76785712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almostafa0338"><b>Ahmed Almostafa Omer</b></a><br><sub>&#64;almostafa0338</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">40</td>
 <td><sub>Qatar, Doha</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><a href="https://github.com/Daazee"><img src="https://avatars.githubusercontent.com/u/12958279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daazee"><b>Daazee</b></a><br><sub>&#64;Daazee</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">40</td>
-<td><sub>Qatar</sub></td>
-</tr>
-<tr>
 <td align="right">82</td>
-<td><a href="https://github.com/Idris7umed"><img src="https://avatars.githubusercontent.com/u/45285120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Idris7umed"><b>Idriss</b></a><br><sub>&#64;Idris7umed</sub></td>
+<td><a href="https://github.com/Daazee"><img src="https://avatars.githubusercontent.com/u/12958279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daazee"><b>Daazee</b></a><br><sub>&#64;Daazee</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">40</td>
 <td><sub>Qatar</sub></td>

@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/me-shaon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-shaon/bangla-programming-resources"><b>me-shaon/bangla-programming-resources</b></a><br><sub>Bangla tutorial, reference and resource list on programming topics</sub></td>
 <td align="right"><b>2,021</b></td>
-<td align="right">1,540</td>
+<td align="right">1,541</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -178,15 +178,15 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/ZhFahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhFahim/anchor"><b>ZhFahim/anchor</b></a><br><sub>Offline first, self hostable note taking application</sub></td>
-<td align="right"><b>1,834</b></td>
-<td align="right">77</td>
+<td align="right"><b>1,841</b></td>
+<td align="right">79</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/MShawon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MShawon/YouTube-Viewer"><b>MShawon/YouTube-Viewer</b></a><br><sub>A multithreaded view bot for YouTube</sub></td>
-<td align="right"><b>1,679</b></td>
-<td align="right">794</td>
+<td align="right"><b>1,680</b></td>
+<td align="right">795</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -199,14 +199,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/anon-ecommerce-website"><b>codewithsadee/anon-ecommerce-website</b></a><br><sub>Fully responsive ecommerce website, built using HTML CSS and JavaScript.</sub></td>
-<td align="right"><b>1,636</b></td>
-<td align="right">1,104</td>
+<td align="right"><b>1,638</b></td>
+<td align="right">1,103</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/nahid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nahid/talk"><b>nahid/talk</b></a><br><sub>Talk is a real-time users messaging and chatting system for Laravel.</sub></td>
-<td align="right"><b>1,619</b></td>
+<td align="right"><b>1,618</b></td>
 <td align="right">311</td>
 <td>PHP</td>
 </tr>
@@ -214,7 +214,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/faahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faahim/happy-birthday"><b>faahim/happy-birthday</b></a><br><sub>Wish your friend/loved-ones happy birthday in a nerdy way.</sub></td>
 <td align="right"><b>1,561</b></td>
-<td align="right">2,431</td>
+<td align="right">2,430</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -100,29 +100,29 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/tyron12233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyron12233/CodeAssist"><b>tyron12233/CodeAssist</b></a><br><sub>An IDE for building Android applicatons on Android.</sub></td>
+<td align="right"><b>2,237</b></td>
+<td align="right">445</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/benborla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benborla/mcp-server-mysql"><b>benborla/mcp-server-mysql</b></a><br><sub>A Model Context Protocol server that provides read-only access to MySQL databases. This server enables LLMs to inspect…</sub></td>
 <td align="right"><b>2,229</b></td>
 <td align="right">272</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/tyron12233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyron12233/CodeAssist"><b>tyron12233/CodeAssist</b></a><br><sub>An IDE for building Android applicatons on Android.</sub></td>
-<td align="right"><b>2,224</b></td>
-<td align="right">440</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">14</td>
 <td><img src="https://github.com/lodev09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lodev09/react-native-true-sheet"><b>lodev09/react-native-true-sheet</b></a><br><sub>The true native bottom sheet experience 💩</sub></td>
-<td align="right"><b>2,112</b></td>
-<td align="right">134</td>
+<td align="right"><b>2,114</b></td>
+<td align="right">136</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/sauron"><b>ivanceras/sauron</b></a><br><sub>A versatile web framework and library for building client-side and server-side web applications</sub></td>
-<td align="right"><b>2,065</b></td>
+<td align="right"><b>2,064</b></td>
 <td align="right">61</td>
 <td>Rust</td>
 </tr>
@@ -130,14 +130,14 @@
 <td align="right">16</td>
 <td><img src="https://github.com/junedomingo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junedomingo/movieapp"><b>junedomingo/movieapp</b></a><br><sub>Discover Movies and TV shows - React Native</sub></td>
 <td align="right"><b>1,830</b></td>
-<td align="right">453</td>
+<td align="right">452</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/AeolusUX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AeolusUX/ArkOS-R3XS"><b>AeolusUX/ArkOS-R3XS</b></a> <sub>archived</sub><br><sub>Community Maintained Image of ArkOS for the RetroBox Console / Game Station / Game Consoie R35S / R36S / PowKiddy RGB20S</sub></td>
-<td align="right"><b>1,598</b></td>
-<td align="right">85</td>
+<td align="right"><b>1,599</b></td>
+<td align="right">86</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/dlarroder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlarroder/dalelarroder"><b>dlarroder/dalelarroder</b></a><br><sub>⚡️ My website built with Next.js, TypeScript, Tailwind, MDX</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">68</td>
 <td>TypeScript</td>
 </tr>
@@ -598,7 +598,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">218</td>
 <td>—</td>
 </tr>

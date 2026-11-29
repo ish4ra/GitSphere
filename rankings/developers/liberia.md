@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Massaquoi716"><img src="https://avatars.githubusercontent.com/u/67973221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Massaquoi716"><b>Massaquoi L Dehmie</b></a><br><sub>&#64;Massaquoi716</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">28</td>
 <td><sub>Liberia</sub></td>
 </tr>
@@ -170,17 +170,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/galakpaigates"><img src="https://avatars.githubusercontent.com/u/118209119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galakpaigates"><b>Jee-do Gbozee Arkoi</b></a><br><sub>&#64;galakpaigates</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">28</td>
-<td><sub>Monrovia, Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/francisfmassaquoijr"><img src="https://avatars.githubusercontent.com/u/25088851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisfmassaquoijr"><b>Francis F. Massaquoi Jr.</b></a><br><sub>&#64;francisfmassaquoijr</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">22</td>
 <td><sub>Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/galakpaigates"><img src="https://avatars.githubusercontent.com/u/118209119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galakpaigates"><b>Jee-do Gbozee Arkoi</b></a><br><sub>&#64;galakpaigates</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">28</td>
+<td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -828,17 +828,17 @@
 </tr>
 <tr>
 <td align="right">116</td>
+<td><a href="https://github.com/FitzgeraldChallar"><img src="https://avatars.githubusercontent.com/u/67168506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FitzgeraldChallar"><b>Fitzgerald Challar</b></a><br><sub>&#64;FitzgeraldChallar</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">30</td>
+<td><sub>Ontario, Canada &amp; Monrovia, Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">117</td>
 <td><a href="https://github.com/colemanvictor25"><img src="https://avatars.githubusercontent.com/u/141645829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colemanvictor25"><b>Victor Edet Coleman</b></a><br><sub>&#64;colemanvictor25</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">28</td>
 <td><sub>Monrovia, Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/FitzgeraldChallar"><img src="https://avatars.githubusercontent.com/u/67168506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FitzgeraldChallar"><b>Fitzgerald Challar</b></a><br><sub>&#64;FitzgeraldChallar</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">28</td>
-<td><sub>Ontario, Canada &amp; Monrovia, Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">118</td>

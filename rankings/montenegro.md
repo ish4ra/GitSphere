@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 26 Nov 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **20** | 27 Nov 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/captcha"><b>dchest/captcha</b></a><br><sub>Go package captcha implements generation and verification of image and audio CAPTCHAs.</sub></td>
-<td align="right"><b>2,066</b></td>
+<td align="right"><b>2,067</b></td>
 <td align="right">305</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/tweetnacl-js"><b>dchest/tweetnacl-js</b></a><br><sub>Port of TweetNaCl cryptographic library to JavaScript</sub></td>
-<td align="right"><b>1,923</b></td>
+<td align="right"><b>1,924</b></td>
 <td align="right">295</td>
 <td>JavaScript</td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/olegkoval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites"><b>olegkoval/magento2-regenerate&#95;url&#95;rewrites</b></a><br><sub>Magento 2 extension which add feature of regenerating a url rewrites of products/categories</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">124</td>
 <td>PHP</td>
 </tr>
@@ -170,7 +170,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 226 stars; 20 attributed candidates are tracked.
-- 12 multi-repository owners are queued for expansion.
+- 6 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

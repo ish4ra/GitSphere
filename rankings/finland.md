@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/FI.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/FI.json">JSON</a> |
 
 </div>
 
@@ -577,14 +577,14 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-LivePortraitKJ"><b>kijai/ComfyUI-LivePortraitKJ</b></a><br><sub>ComfyUI nodes for LivePortrait</sub></td>
-<td align="right"><b>2,210</b></td>
+<td align="right"><b>2,209</b></td>
 <td align="right">176</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/jarikomppa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jarikomppa/soloud"><b>jarikomppa/soloud</b></a><br><sub>Free, easy, portable audio engine for games</sub></td>
-<td align="right"><b>2,200</b></td>
+<td align="right"><b>2,202</b></td>
 <td align="right">357</td>
 <td>C</td>
 </tr>
@@ -597,29 +597,29 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/marzer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marzer/tomlplusplus"><b>marzer/tomlplusplus</b></a><br><sub>Header-only TOML config file parser and serializer for C++17.</sub></td>
+<td align="right"><b>2,193</b></td>
+<td align="right">228</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/arielsalminen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arielsalminen/vue-design-system"><b>arielsalminen/vue-design-system</b></a><br><sub>An open source tool for building UI Design Systems with Vue.js</sub></td>
 <td align="right"><b>2,193</b></td>
 <td align="right">210</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/marzer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marzer/tomlplusplus"><b>marzer/tomlplusplus</b></a><br><sub>Header-only TOML config file parser and serializer for C++17.</sub></td>
-<td align="right"><b>2,190</b></td>
-<td align="right">227</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">85</td>
 <td><img src="https://github.com/memononen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/memononen/nanosvg"><b>memononen/nanosvg</b></a><br><sub>Simple stupid SVG parser</sub></td>
-<td align="right"><b>2,042</b></td>
+<td align="right"><b>2,043</b></td>
 <td align="right">425</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/CoderGamester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoderGamester/mcp-unity"><b>CoderGamester/mcp-unity</b></a><br><sub>Model Context Protocol (MCP) plugin to connect with Unity Editor — designed for Cursor, Claude Code, Codex, Windsurf an…</sub></td>
-<td align="right"><b>2,022</b></td>
+<td align="right"><b>2,020</b></td>
 <td align="right">249</td>
 <td>C#</td>
 </tr>
@@ -655,20 +655,20 @@
 <td align="right">91</td>
 <td><img src="https://github.com/Vexu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vexu/arocc"><b>Vexu/arocc</b></a><br><sub>A modern fully featured C compiler.</sub></td>
 <td align="right"><b>1,870</b></td>
-<td align="right">118</td>
+<td align="right">119</td>
 <td>Zig</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/vergoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vergoh/vnstat"><b>vergoh/vnstat</b></a><br><sub>vnStat - a network traffic monitor for Linux and BSD</sub></td>
-<td align="right"><b>1,813</b></td>
+<td align="right"><b>1,815</b></td>
 <td align="right">143</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/10-days-of-git-and-github"><b>Asabeneh/10-days-of-git-and-github</b></a><br><sub>Some video lessons on YouTube: This videos may help too: https://www.youtube.com/watch?v=9cCApTLb&#95;Io&amp;t=3s&amp;ab&#95;channel=Wa…</sub></td>
-<td align="right"><b>1,805</b></td>
+<td align="right"><b>1,806</b></td>
 <td align="right">417</td>
 <td>HTML</td>
 </tr>
@@ -683,13 +683,13 @@
 <td align="right">95</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/typeguard"><b>agronholm/typeguard</b></a><br><sub>Run-time type checker for Python</sub></td>
 <td align="right"><b>1,796</b></td>
-<td align="right">161</td>
+<td align="right">162</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/metosin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metosin/malli"><b>metosin/malli</b></a><br><sub>High-performance data-driven data specification library for Clojure/Script.</sub></td>
-<td align="right"><b>1,777</b></td>
+<td align="right"><b>1,778</b></td>
 <td align="right">247</td>
 <td>Clojure</td>
 </tr>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/sebbbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebbbi/NoGraphicsAPI"><b>sebbbi/NoGraphicsAPI</b></a><br><sub>Minimal graphics API. Built on top of latest Vulkan extensions. As close as possibly to my &quot;No Graphics API&quot; blog post…</sub></td>
-<td align="right"><b>1,750</b></td>
+<td align="right"><b>1,753</b></td>
 <td align="right">64</td>
 <td>C++</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,750 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,753 stars; 150 attributed candidates are tracked.
 - 131 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

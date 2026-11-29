@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/Mohamed-Beirouk"><img src="https://avatars.githubusercontent.com/u/77806015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Beirouk"><b>Mohamed Mohamed Beirouk</b></a><br><sub>&#64;Mohamed-Beirouk</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
@@ -331,23 +331,23 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/bayedieng"><img src="https://avatars.githubusercontent.com/u/58934805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayedieng"><b>Baye Dieng</b></a><br><sub>&#64;bayedieng</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">27</td>
+<td><sub>Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/medsabbar"><img src="https://avatars.githubusercontent.com/u/69307808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsabbar"><b>Mohamed Sabbar</b></a><br><sub>&#64;medsabbar</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/ahmedouvadel"><img src="https://avatars.githubusercontent.com/u/100805939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedouvadel"><b>Ahmedou Vadel</b></a><br><sub>&#64;ahmedouvadel</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">61</td>
-<td><sub>Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/bayedieng"><img src="https://avatars.githubusercontent.com/u/58934805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayedieng"><b>Baye Dieng</b></a><br><sub>&#64;bayedieng</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">27</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>

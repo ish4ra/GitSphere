@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 26 Nov 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **27** | 26 Nov 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -182,6 +182,34 @@
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-vetur"><b>neoclide/coc-vetur</b></a><br><sub>Vue language server extension for coc.nvim</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-sources"><b>neoclide/coc-sources</b></a><br><sub>Additional common sources of coc.nvim</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">11</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-html"><b>neoclide/coc-html</b></a><br><sub>Html language server extension for coc.nvim.</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">6</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-solargraph"><b>neoclide/coc-solargraph</b></a><br><sub>Solargraph extension for coc.nvim</sub></td>
+<td align="right"><b>206</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -190,8 +218,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 226 stars; 23 attributed candidates are tracked.
-- 44 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 206 stars; 27 attributed candidates are tracked.
+- 42 multi-repository owners are queued for expansion.
 - **Location discovery:** term 10 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

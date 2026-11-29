@@ -219,31 +219,31 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/pacisauctor"><img src="https://avatars.githubusercontent.com/u/30581844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacisauctor"><b>Axel Garcia</b></a><br><sub>&#64;pacisauctor</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">47</td>
-<td><sub>Managua, Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/franccesco"><img src="https://avatars.githubusercontent.com/u/6962824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franccesco"><b>Franccesco Orozco</b></a><br><sub>&#64;franccesco</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">46</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/eveevans"><img src="https://avatars.githubusercontent.com/u/109561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eveevans"><b>Erick Vanegas</b></a><br><sub>&#64;eveevans</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">30</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Orrv2904"><img src="https://avatars.githubusercontent.com/u/82064182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orrv2904"><b>Omar Rodríguez</b></a><br><sub>&#64;Orrv2904</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">67</td>
 <td><sub>Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/pacisauctor"><img src="https://avatars.githubusercontent.com/u/30581844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacisauctor"><b>Axel Garcia</b></a><br><sub>&#64;pacisauctor</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">47</td>
+<td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

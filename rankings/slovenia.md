@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/CANopenNode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CANopenNode/CANopenNode"><b>CANopenNode/CANopenNode</b></a><br><sub>CANopen protocol stack</sub></td>
-<td align="right"><b>2,058</b></td>
-<td align="right">823</td>
+<td align="right"><b>2,059</b></td>
+<td align="right">825</td>
 <td>C</td>
 </tr>
 <tr>
@@ -115,14 +115,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/luksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luksa/kubernetes-in-action"><b>luksa/kubernetes-in-action</b></a><br><sub>Code from the Kubernetes in Action book</sub></td>
-<td align="right"><b>1,986</b></td>
+<td align="right"><b>1,985</b></td>
 <td align="right">1,484</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ambrop72.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ambrop72/badvpn"><b>ambrop72/badvpn</b></a> <sub>archived</sub><br><sub>NCD scripting language, tun2socks proxifier, P2P VPN</sub></td>
-<td align="right"><b>1,927</b></td>
+<td align="right"><b>1,925</b></td>
 <td align="right">650</td>
 <td>C</td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/andrejbauer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrejbauer/plzoo"><b>andrejbauer/plzoo</b></a><br><sub>Programming Languages Zoo</sub></td>
-<td align="right"><b>1,601</b></td>
+<td align="right"><b>1,602</b></td>
 <td align="right">104</td>
 <td>OCaml</td>
 </tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/jure.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jure/webphysics"><b>jure/webphysics</b></a><br><sub>WebGPU physics engine based on the AVBD solver</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 228 stars; 108 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 228 stars; 113 attributed candidates are tracked.
 - 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

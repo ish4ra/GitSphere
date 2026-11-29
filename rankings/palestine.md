@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 27 Nov 2026 | <a href="../data/PS.json">JSON</a> |
+| 🟡 Provisional | **7** | 27 Nov 2026 | <a href="../data/PS.json">JSON</a> |
 
 </div>
 
@@ -49,6 +49,27 @@
 <td align="right">94</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/blshaer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blshaer/python-by-example"><b>blshaer/python-by-example</b></a><br><sub>A complete, folder-based guide to the Python language, from basics to advanced concepts, explained through clear, runna…</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/izadoesdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/izadoesdev/keypal"><b>izadoesdev/keypal</b></a><br><sub>A TypeScript library for secure API key management with cryptographic hashing, expiration, scopes, and pluggable storage</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/ahmedasmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedasmar/devops-claude-skills"><b>ahmedasmar/devops-claude-skills</b></a><br><sub>A Claude Code Skills Marketplace for DevOps workflows</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">40</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -57,8 +78,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 256 stars; 4 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 207 stars; 7 attributed candidates are tracked.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

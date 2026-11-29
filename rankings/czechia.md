@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ApiGen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApiGen/ApiGen"><b>ApiGen/ApiGen</b></a><br><sub>PHP 7.1 ready Smart and Simple Documentation for your PHP project</sub></td>
-<td align="right"><b>2,164</b></td>
+<td align="right"><b>2,163</b></td>
 <td align="right">310</td>
 <td>PHP</td>
 </tr>
@@ -445,7 +445,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/Prusa-Firmware"><b>prusa3d/Prusa-Firmware</b></a><br><sub>Firmware for Original Prusa i3 3D printer by PrusaResearch</sub></td>
 <td align="right"><b>2,123</b></td>
-<td align="right">1,091</td>
+<td align="right">1,092</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/vslavik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vslavik/poedit"><b>vslavik/poedit</b></a><br><sub>Simple translation editor for PO, XLIFF, JSON etc. for Mac/Windows/Unix</sub></td>
-<td align="right"><b>2,061</b></td>
+<td align="right"><b>2,063</b></td>
 <td align="right">307</td>
 <td>C++</td>
 </tr>
@@ -493,91 +493,91 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/MichaelGrafnetter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MichaelGrafnetter/DSInternals"><b>MichaelGrafnetter/DSInternals</b></a><br><sub>Directory Services Internals (DSInternals) PowerShell Module and Framework</sub></td>
-<td align="right"><b>1,984</b></td>
+<td align="right"><b>1,986</b></td>
 <td align="right">276</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/Mimino666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mimino666/langdetect"><b>Mimino666/langdetect</b></a><br><sub>Port of Google&#39;s language-detection library to Python.</sub></td>
-<td align="right"><b>1,905</b></td>
-<td align="right">211</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><img src="https://github.com/Chleba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chleba/netscanner"><b>Chleba/netscanner</b></a><br><sub>Terminal Network scanner &amp; diagnostic tool with modern TUI</sub></td>
-<td align="right"><b>1,905</b></td>
+<td align="right"><b>1,908</b></td>
 <td align="right">62</td>
 <td>Rust</td>
 </tr>
 <tr>
+<td align="right">70</td>
+<td><img src="https://github.com/Mimino666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mimino666/langdetect"><b>Mimino666/langdetect</b></a><br><sub>Port of Google&#39;s language-detection library to Python.</sub></td>
+<td align="right"><b>1,905</b></td>
+<td align="right">212</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">71</td>
-<td><img src="https://github.com/trezor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trezor/trezor-firmware"><b>trezor/trezor-firmware</b></a><br><sub>:lock: Trezor Firmware Monorepo</sub></td>
-<td align="right"><b>1,872</b></td>
-<td align="right">837</td>
-<td>C</td>
+<td><img src="https://github.com/ViceVerse-cz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViceVerse-cz/Serein"><b>ViceVerse-cz/Serein</b></a><br><sub>Tiny, Performant &amp; 100% Native client for Discord made in Rust</sub></td>
+<td align="right"><b>1,904</b></td>
+<td align="right">215</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/karmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karmi/retire"><b>karmi/retire</b></a> <sub>archived</sub><br><sub>A rich Ruby API and DSL for the Elasticsearch search engine</sub></td>
-<td align="right"><b>1,847</b></td>
-<td align="right">516</td>
-<td>Ruby</td>
+<td><img src="https://github.com/trezor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trezor/trezor-firmware"><b>trezor/trezor-firmware</b></a><br><sub>:lock: Trezor Firmware Monorepo</sub></td>
+<td align="right"><b>1,874</b></td>
+<td align="right">839</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/karmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karmi/retire"><b>karmi/retire</b></a> <sub>archived</sub><br><sub>A rich Ruby API and DSL for the Elasticsearch search engine</sub></td>
+<td align="right"><b>1,847</b></td>
+<td align="right">515</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/kvaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kvaps/kubectl-node-shell"><b>kvaps/kubectl-node-shell</b></a><br><sub>Exec into node via kubectl</sub></td>
 <td align="right"><b>1,835</b></td>
 <td align="right">196</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/infi-pc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infi-pc/locatorjs"><b>infi-pc/locatorjs</b></a></td>
 <td align="right"><b>1,829</b></td>
 <td align="right">99</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
-<td><img src="https://github.com/ViceVerse-cz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViceVerse-cz/Serein"><b>ViceVerse-cz/Serein</b></a><br><sub>Tiny, Performant &amp; 100% Native client for Discord made in Rust</sub></td>
-<td align="right"><b>1,809</b></td>
-<td align="right">191</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">76</td>
 <td><img src="https://github.com/swift502.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swift502/Sketchbook"><b>swift502/Sketchbook</b></a> <sub>archived</sub><br><sub>3D playground built on three.js and cannon.js.</sub></td>
-<td align="right"><b>1,754</b></td>
-<td align="right">521</td>
+<td align="right"><b>1,755</b></td>
+<td align="right">522</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/sakalond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sakalond/StableGen"><b>sakalond/StableGen</b></a><br><sub>Transform your 3D texturing workflow with the power of generative AI, directly within Blender!</sub></td>
+<td align="right"><b>1,748</b></td>
+<td align="right">177</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/Brightify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brightify/Cuckoo"><b>Brightify/Cuckoo</b></a><br><sub>Boilerplate-free mocking framework for Swift!</sub></td>
 <td align="right"><b>1,743</b></td>
 <td align="right">201</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><img src="https://github.com/sakalond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sakalond/StableGen"><b>sakalond/StableGen</b></a><br><sub>Transform your 3D texturing workflow with the power of generative AI, directly within Blender!</sub></td>
-<td align="right"><b>1,732</b></td>
-<td align="right">176</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">79</td>
 <td><img src="https://github.com/urbandroid-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbandroid-team/dont-kill-my-app"><b>urbandroid-team/dont-kill-my-app</b></a><br><sub>Android vendors, don&#39;t kill my app!</sub></td>
-<td align="right"><b>1,731</b></td>
-<td align="right">12,709</td>
+<td align="right"><b>1,733</b></td>
+<td align="right">12,769</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/dqbd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dqbd/tiktokenizer"><b>dqbd/tiktokenizer</b></a><br><sub>Online playground for OpenAPI tokenizers</sub></td>
-<td align="right"><b>1,730</b></td>
+<td align="right"><b>1,731</b></td>
 <td align="right">188</td>
 <td>TypeScript</td>
 </tr>
@@ -620,14 +620,14 @@
 <td align="right">86</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/Prusa-Firmware-Buddy"><b>prusa3d/Prusa-Firmware-Buddy</b></a><br><sub>Firmware for the Original Prusa MINI, Original Prusa MK4, Original Prusa XL and Prusa CORE One 3D printers by Prusa Res…</sub></td>
 <td align="right"><b>1,638</b></td>
-<td align="right">415</td>
+<td align="right">419</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/minexew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minexew/Shrine"><b>minexew/Shrine</b></a> <sub>archived</sub><br><sub>A TempleOS distro for heretics</sub></td>
-<td align="right"><b>1,593</b></td>
-<td align="right">82</td>
+<td align="right"><b>1,595</b></td>
+<td align="right">83</td>
 <td>HolyC</td>
 </tr>
 <tr>
@@ -640,14 +640,14 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/phpstan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpstan/phpdoc-parser"><b>phpstan/phpdoc-parser</b></a><br><sub>Next-gen phpDoc parser with support for intersection types and generics</sub></td>
-<td align="right"><b>1,544</b></td>
+<td align="right"><b>1,547</b></td>
 <td align="right">81</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/JakubMelka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubMelka/PDF4QT"><b>JakubMelka/PDF4QT</b></a><br><sub>PDF4QT is an open-source PDF toolkit for Windows and Linux, combining powerful desktop applications, command-line tools…</sub></td>
-<td align="right"><b>1,536</b></td>
+<td align="right"><b>1,543</b></td>
 <td align="right">162</td>
 <td>C++</td>
 </tr>
@@ -661,22 +661,22 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/mity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mity/md4c"><b>mity/md4c</b></a><br><sub>Fast, compact, dependency-free Markdown parser for C.</sub></td>
-<td align="right"><b>1,518</b></td>
-<td align="right">233</td>
+<td align="right"><b>1,521</b></td>
+<td align="right">235</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/agent0ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agent0ai/dox"><b>agent0ai/dox</b></a><br><sub>Self-documenting AGENTS.md</sub></td>
-<td align="right"><b>1,515</b></td>
+<td align="right"><b>1,514</b></td>
 <td align="right">204</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/vavkamil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vavkamil/awesome-vulnerable-apps"><b>vavkamil/awesome-vulnerable-apps</b></a><br><sub>Awesome Vulnerable Applications</sub></td>
-<td align="right"><b>1,511</b></td>
-<td align="right">234</td>
+<td align="right"><b>1,513</b></td>
+<td align="right">233</td>
 <td>—</td>
 </tr>
 <tr>

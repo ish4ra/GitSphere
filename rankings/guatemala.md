@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/robertodevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertodevs/flutter_ecommerce_template"><b>robertodevs/flutter&#95;ecommerce&#95;template</b></a><br><sub>This is an eCommerce minimalist template with a clean and beautiful design for Flutter.</sub></td>
-<td align="right"><b>1,590</b></td>
-<td align="right">714</td>
+<td align="right"><b>1,589</b></td>
+<td align="right">713</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -94,14 +94,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/andrescv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrescv/jupiter"><b>andrescv/jupiter</b></a><br><sub>RISC-V Assembler and Runtime Simulator</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">40</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/jcardama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcardama/LeopardWM"><b>jcardama/LeopardWM</b></a><br><sub>A tiling window manager for Windows</sub></td>
-<td align="right"><b>434</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">20</td>
 <td>Rust</td>
 </tr>
@@ -142,7 +142,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 261 stars; 16 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
+- 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

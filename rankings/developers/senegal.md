@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/ManuSquall"><img src="https://avatars.githubusercontent.com/u/29026887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManuSquall"><b>Charles Emmanuel S. Ndiaye</b></a><br><sub>&#64;ManuSquall</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">134</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>

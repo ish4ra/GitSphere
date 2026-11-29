@@ -248,15 +248,15 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Tavris1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tavris1/ComfyUI-Easy-Install"><b>Tavris1/ComfyUI-Easy-Install</b></a><br><sub>One-click Portable ComfyUI with EZi Desktop - install, manage and customize ComfyUI in one place. 🔹 Nvidia GPU support…</sub></td>
-<td align="right"><b>2,136</b></td>
-<td align="right">191</td>
+<td align="right"><b>2,140</b></td>
+<td align="right">193</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/dev-labs-bg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dev-labs-bg/transitioner"><b>dev-labs-bg/transitioner</b></a><br><sub>A library for dynamic view-to-view transitions</sub></td>
 <td align="right"><b>2,043</b></td>
-<td align="right">142</td>
+<td align="right">141</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/gsamokovarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamokovarov/jump"><b>gsamokovarov/jump</b></a><br><sub>Jump helps you navigate faster by learning your habits. ✌️</sub></td>
-<td align="right"><b>1,950</b></td>
+<td align="right"><b>1,949</b></td>
 <td align="right">65</td>
 <td>Go</td>
 </tr>
@@ -277,7 +277,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/bobeff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobeff/programming-math-science"><b>bobeff/programming-math-science</b></a><br><sub>This is a list of links to different freely available learning resources about computer programming, math, and science.</sub></td>
 <td align="right"><b>1,929</b></td>
-<td align="right">147</td>
+<td align="right">145</td>
 <td>—</td>
 </tr>
 <tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/gigobyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gigobyte/purify"><b>gigobyte/purify</b></a><br><sub>Functional programming library for TypeScript - https://gigobyte.github.io/purify/</sub></td>
-<td align="right"><b>1,604</b></td>
+<td align="right"><b>1,603</b></td>
 <td align="right">62</td>
 <td>TypeScript</td>
 </tr>
@@ -319,7 +319,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/OLIMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OLIMEX/OLINUXINO"><b>OLIMEX/OLINUXINO</b></a><br><sub>OLINUXINO is Open Source / Open Hardware, low cost from EUR 24 Linux Industrial grade Single Board Computer capable to…</sub></td>
 <td align="right"><b>1,506</b></td>
-<td align="right">769</td>
+<td align="right">767</td>
 <td>C</td>
 </tr>
 <tr>

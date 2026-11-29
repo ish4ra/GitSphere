@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 26 Nov 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **55** | 26 Nov 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -45,15 +45,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/anouarbensaad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anouarbensaad/vulnx"><b>anouarbensaad/vulnx</b></a><br><sub>vulnx 🕷️ an intelligent Bot, Shell can achieve automatic injection, and help researchers detect security vulnerabiliti…</sub></td>
-<td align="right"><b>2,171</b></td>
+<td align="right"><b>2,172</b></td>
 <td align="right">365</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/SocialBox"><b>Cyb0r9/SocialBox</b></a><br><sub>SocialBox is a Bruteforce Attack Framework &#91; Facebook , Gmail , Instagram ,Twitter &#93; , Coded By Belahsan Ouerghi</sub></td>
-<td align="right"><b>2,106</b></td>
-<td align="right">544</td>
+<td align="right"><b>2,107</b></td>
+<td align="right">545</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/compose-rich-editor"><b>MohamedRejeb/compose-rich-editor</b></a><br><sub>A Rich text editor library for both Jetpack Compose and Compose Multiplatform, fully customizable, supports HTML and Ma…</sub></td>
-<td align="right"><b>1,873</b></td>
-<td align="right">162</td>
+<td align="right"><b>1,874</b></td>
+<td align="right">161</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/MD-This-Page"><b>Ademking/MD-This-Page</b></a><br><sub>Convert any web page to clean, readable Markdown with just one click.</sub></td>
-<td align="right"><b>1,667</b></td>
+<td align="right"><b>1,669</b></td>
 <td align="right">174</td>
 <td>TypeScript</td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/StreamLabsTikTokStreamKeyGenerator"><b>Loukious/StreamLabsTikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio using Streamlabs API</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">90</td>
 <td>Python</td>
 </tr>
@@ -378,6 +378,34 @@
 <td align="right">68</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/hxrofo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hxrofo/hotspotphisher"><b>hxrofo/hotspotphisher</b></a> <sub>archived</sub><br><sub>Turn Your Smart Phone into a Phishing Tool</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">40</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/Safemood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Safemood/laravel-workflow"><b>Safemood/laravel-workflow</b></a><br><sub>Laravel package that simplifies workflows with clear actions definition and event tracking.</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">9</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/winspy"><b>Cyb0r9/winspy</b></a><br><sub>WinSpy a Windows reverse shell Backdoor creator with an Automatic IP Poisener</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">64</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/Kirazul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirazul/Verome-API"><b>Kirazul/Verome-API</b></a><br><sub>A music API built with Deno for searching, streaming, and exploring music data from YouTube Music, YouTube, and Last.fm.</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">47</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,8 +414,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 229 stars; 51 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 205 stars; 55 attributed candidates are tracked.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **439** | 22 Nov 2026 | <a href="../../data/developers/AZ.json">JSON</a> |
+| 🟡 Provisional | **439** | 23 Nov 2026 | <a href="../../data/developers/AZ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56</sub></td>
-<td align="right"><b>2,033</b></td>
+<td align="right"><b>2,038</b></td>
 <td align="right">129</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -45,42 +45,42 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/qafaraz"><img src="https://avatars.githubusercontent.com/u/135150451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qafaraz"><b>Qafar Qəmbərzadə</b></a><br><sub>&#64;qafaraz</sub></td>
-<td align="right"><b>678</b></td>
+<td align="right"><b>670</b></td>
 <td align="right">35</td>
 <td><sub>Azerbaijan baku</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/EminHaziyev"><img src="https://avatars.githubusercontent.com/u/113848558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EminHaziyev"><b>emin</b></a><br><sub>&#64;EminHaziyev</sub></td>
-<td align="right"><b>601</b></td>
+<td align="right"><b>594</b></td>
 <td align="right">49</td>
 <td><sub>Baku</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/hasanbakhtiar"><img src="https://avatars.githubusercontent.com/u/52384595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasanbakhtiar"><b>Hasan</b></a><br><sub>&#64;hasanbakhtiar</sub></td>
-<td align="right"><b>588</b></td>
-<td align="right">110</td>
-<td><sub>Azerbaijan, Baku</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/yuskraft"><img src="https://avatars.githubusercontent.com/u/89844466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuskraft"><b>Nurlan Yusifli</b></a><br><sub>&#64;yuskraft</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>584</b></td>
 <td align="right">11</td>
 <td><sub>Baku</sub></td>
 </tr>
 <tr>
+<td align="right">7</td>
+<td><a href="https://github.com/hasanbakhtiar"><img src="https://avatars.githubusercontent.com/u/52384595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasanbakhtiar"><b>Hasan</b></a><br><sub>&#64;hasanbakhtiar</sub></td>
+<td align="right"><b>579</b></td>
+<td align="right">110</td>
+<td><sub>Azerbaijan, Baku</sub></td>
+</tr>
+<tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MuradIsazade777"><img src="https://avatars.githubusercontent.com/u/202436042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuradIsazade777"><b>Murad</b></a><br><sub>&#64;MuradIsazade777</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>518</b></td>
 <td align="right">38</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/orkhan-muradov-dev"><img src="https://avatars.githubusercontent.com/u/182366040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orkhan-muradov-dev"><b>Orkhan</b></a><br><sub>&#64;orkhan-muradov-dev</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">3</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hmd37"><img src="https://avatars.githubusercontent.com/u/168060829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmd37"><b>Ahmad Allahverdiyev</b></a><br><sub>&#64;hmd37</sub></td>
-<td align="right"><b>324</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">24</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/thisisyusub"><img src="https://avatars.githubusercontent.com/u/44983544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisisyusub"><b>Kanan Yusubov</b></a><br><sub>&#64;thisisyusub</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">25</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -324,17 +324,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/ibrahimov13"><img src="https://avatars.githubusercontent.com/u/69716805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimov13"><b>Sayyad Ibrahimov</b></a><br><sub>&#64;ibrahimov13</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">21</td>
-<td><sub>Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/Eagle9461"><img src="https://avatars.githubusercontent.com/u/127758614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eagle9461"><b>Dylan Devera Galera</b></a><br><sub>&#64;Eagle9461</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">68</td>
 <td><sub>Baku, Azerbaijan, AZ1005</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/ibrahimov13"><img src="https://avatars.githubusercontent.com/u/69716805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimov13"><b>Sayyad Ibrahimov</b></a><br><sub>&#64;ibrahimov13</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">21</td>
+<td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

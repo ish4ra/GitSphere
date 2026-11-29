@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/NO.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/NO.json">JSON</a> |
 
 </div>
 
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/0Chencc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0Chencc/CTFCrackTools"><b>0Chencc/CTFCrackTools</b></a><br><sub>The next-generation CTF Swiss Army Knife powered by Rust &amp; Tauri. Features a visual node-based workflow and local AI in…</sub></td>
-<td align="right"><b>2,172</b></td>
+<td align="right"><b>2,175</b></td>
 <td align="right">303</td>
 <td>Rust</td>
 </tr>
@@ -592,7 +592,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/haraldk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haraldk/TwelveMonkeys"><b>haraldk/TwelveMonkeys</b></a><br><sub>TwelveMonkeys ImageIO: Additional plug-ins and extensions for Java&#39;s ImageIO</sub></td>
 <td align="right"><b>2,156</b></td>
-<td align="right">337</td>
+<td align="right">338</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -605,15 +605,15 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/bensadeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bensadeh/circumflex"><b>bensadeh/circumflex</b></a><br><sub>🌿 It&#39;s Hacker News in your terminal</sub></td>
-<td align="right"><b>2,111</b></td>
+<td align="right"><b>2,112</b></td>
 <td align="right">49</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/shcherbak-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shcherbak-ai/contextgem"><b>shcherbak-ai/contextgem</b></a><br><sub>Extract structured data and insights from documents using LLMs and decision models</sub></td>
-<td align="right"><b>2,098</b></td>
-<td align="right">189</td>
+<td align="right"><b>2,099</b></td>
+<td align="right">190</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -647,35 +647,35 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/kimjoar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimjoar/writings"><b>kimjoar/writings</b></a><br><sub>My blog posts</sub></td>
-<td align="right"><b>1,976</b></td>
+<td align="right"><b>1,975</b></td>
 <td align="right">114</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/Themaister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Themaister/Granite"><b>Themaister/Granite</b></a><br><sub>My personal Vulkan renderer</sub></td>
-<td align="right"><b>1,971</b></td>
+<td align="right"><b>1,972</b></td>
 <td align="right">176</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/atmoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atmoz/sftp"><b>atmoz/sftp</b></a><br><sub>Securely share your files</sub></td>
-<td align="right"><b>1,919</b></td>
+<td align="right"><b>1,920</b></td>
 <td align="right">830</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/notro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notro/fbtft"><b>notro/fbtft</b></a> <sub>archived</sub><br><sub>Linux Framebuffer drivers for small TFT LCD display modules. Development has moved to https://git.kernel.org/cgit/linux…</sub></td>
-<td align="right"><b>1,874</b></td>
+<td align="right"><b>1,873</b></td>
 <td align="right">486</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/domenicosolazzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domenicosolazzo/awesome-okr"><b>domenicosolazzo/awesome-okr</b></a><br><sub>A curated list about OKR (Objective - Key Results)</sub></td>
-<td align="right"><b>1,820</b></td>
+<td align="right"><b>1,823</b></td>
 <td align="right">187</td>
 <td>—</td>
 </tr>
@@ -689,7 +689,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/jenslys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenslys/opencode-gemini-auth"><b>jenslys/opencode-gemini-auth</b></a><br><sub>Gemini auth plugin for opencode</sub></td>
-<td align="right"><b>1,778</b></td>
+<td align="right"><b>1,777</b></td>
 <td align="right">120</td>
 <td>TypeScript</td>
 </tr>
@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/gnab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnab/rtl8812au"><b>gnab/rtl8812au</b></a><br><sub>Realtek 802.11n WLAN Adapter Linux driver</sub></td>
 <td align="right"><b>1,746</b></td>
-<td align="right">551</td>
+<td align="right">550</td>
 <td>C</td>
 </tr>
 <tr>

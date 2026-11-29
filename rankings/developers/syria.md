@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/meory101"><img src="https://avatars.githubusercontent.com/u/113821964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meory101"><b>Nour Othman</b></a><br><sub>&#64;meory101</sub></td>
-<td align="right"><b>719</b></td>
+<td align="right"><b>726</b></td>
 <td align="right">49</td>
 <td><sub>Damascus Syria</sub></td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/zaher"><img src="https://avatars.githubusercontent.com/u/287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaher"><b>Zaher Dirkey</b></a><br><sub>&#64;zaher</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">34</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
@@ -541,24 +541,24 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/AmroDarwiesh"><img src="https://avatars.githubusercontent.com/u/242942188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmroDarwiesh"><b>Amro darwiesh</b></a><br><sub>&#64;AmroDarwiesh</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">37</td>
+<td><sub>syria</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/KingSlayer3x"><img src="https://avatars.githubusercontent.com/u/50849812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingSlayer3x"><b>Ali Alomar</b></a><br><sub>&#64;KingSlayer3x</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">37</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/AymanAlhaik"><img src="https://avatars.githubusercontent.com/u/38873195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanAlhaik"><b>Ayman Alhaik Sy</b></a><br><sub>&#64;AymanAlhaik</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">36</td>
 <td><sub>Syria</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/AmroDarwiesh"><img src="https://avatars.githubusercontent.com/u/242942188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmroDarwiesh"><b>Amro darwiesh</b></a><br><sub>&#64;AmroDarwiesh</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">35</td>
-<td><sub>syria</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>

@@ -388,8 +388,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/syxanash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syxanash/awesome-web-desktops"><b>syxanash/awesome-web-desktops</b></a><br><sub>Websites, web apps, portfolios that look like desktop operating systems</sub></td>
-<td align="right"><b>2,163</b></td>
-<td align="right">127</td>
+<td align="right"><b>2,165</b></td>
+<td align="right">126</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -416,37 +416,37 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/n00bcodr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n00bcodr/Jellyfin-Enhanced"><b>n00bcodr/Jellyfin-Enhanced</b></a><br><sub>A comprehensive enhancement layer for the Jellyfin web UI with keyboard shortcuts, subtitle styling, TMDB and User revi…</sub></td>
-<td align="right"><b>2,082</b></td>
-<td align="right">115</td>
+<td align="right"><b>2,090</b></td>
+<td align="right">116</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mjs"><b>cesanta/mjs</b></a><br><sub>Embedded JavaScript engine for C/C++</sub></td>
-<td align="right"><b>2,070</b></td>
+<td align="right"><b>2,071</b></td>
 <td align="right">186</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
+<td align="right"><b>2,044</b></td>
+<td align="right">112</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/Keyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Keyang/node-csvtojson"><b>Keyang/node-csvtojson</b></a><br><sub>Blazing fast and Comprehensive CSV Parser for Node.JS / Browser / Command Line.</sub></td>
 <td align="right"><b>2,032</b></td>
 <td align="right">267</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/DKirwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DKirwan/calendar-heatmap"><b>DKirwan/calendar-heatmap</b></a><br><sub>A d3 heatmap for representing time series data similar to github&#39;s contribution chart</sub></td>
 <td align="right"><b>2,032</b></td>
 <td align="right">139</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
-<td align="right"><b>2,026</b></td>
-<td align="right">111</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -465,15 +465,15 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/elk"><b>cesanta/elk</b></a><br><sub>A low footprint JavaScript engine for embedded systems</sub></td>
-<td align="right"><b>1,905</b></td>
-<td align="right">98</td>
+<td align="right"><b>1,907</b></td>
+<td align="right">99</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/walterhiggins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterhiggins/ScriptCraft"><b>walterhiggins/ScriptCraft</b></a><br><sub>Write Minecraft Plugins in JavaScript.</sub></td>
-<td align="right"><b>1,902</b></td>
-<td align="right">377</td>
+<td align="right"><b>1,901</b></td>
+<td align="right">378</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -493,21 +493,21 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/SierraSoftworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SierraSoftworks/tailscale-unifi"><b>SierraSoftworks/tailscale-unifi</b></a><br><sub>Run Tailscale on your UniFi OS device</sub></td>
-<td align="right"><b>1,820</b></td>
+<td align="right"><b>1,822</b></td>
 <td align="right">81</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/ciar4n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ciar4n/imagehover.css"><b>ciar4n/imagehover.css</b></a><br><sub>Pure CSS Image Hover Effect Library</sub></td>
-<td align="right"><b>1,816</b></td>
+<td align="right"><b>1,815</b></td>
 <td align="right">225</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/12Knocksinna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12Knocksinna/Office365itpros"><b>12Knocksinna/Office365itpros</b></a><br><sub>PowerShell examples for articles published on https://office365itpros.com and https://practical365.com. See https://o36…</sub></td>
-<td align="right"><b>1,806</b></td>
+<td align="right"><b>1,807</b></td>
 <td align="right">673</td>
 <td>PowerShell</td>
 </tr>
@@ -521,7 +521,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/jaksi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaksi/sshesame"><b>jaksi/sshesame</b></a><br><sub>An easy to set up and use SSH honeypot, a fake SSH server that lets anyone in and logs their activity</sub></td>
-<td align="right"><b>1,777</b></td>
+<td align="right"><b>1,780</b></td>
 <td align="right">112</td>
 <td>Go</td>
 </tr>
@@ -536,14 +536,14 @@
 <td align="right">74</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/libxlsxwriter"><b>jmcnamara/libxlsxwriter</b></a><br><sub>A C library for creating Excel XLSX files.</sub></td>
 <td align="right"><b>1,767</b></td>
-<td align="right">387</td>
+<td align="right">388</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/npgall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npgall/cqengine"><b>npgall/cqengine</b></a><br><sub>Ultra-fast SQL-like queries on Java collections</sub></td>
 <td align="right"><b>1,766</b></td>
-<td align="right">253</td>
+<td align="right">252</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/boramalper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boramalper/himawaripy"><b>boramalper/himawaripy</b></a> <sub>archived</sub><br><sub>Set near-realtime picture of Earth as your desktop background</sub></td>
-<td align="right"><b>1,680</b></td>
+<td align="right"><b>1,679</b></td>
 <td align="right">236</td>
 <td>Python</td>
 </tr>
@@ -592,13 +592,13 @@
 <td align="right">82</td>
 <td><img src="https://github.com/lyuchenyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lyuchenyang/Macaw-LLM"><b>lyuchenyang/Macaw-LLM</b></a><br><sub>Macaw-LLM: Multi-Modal Language Modeling with Image, Video, Audio, and Text Integration</sub></td>
 <td align="right"><b>1,591</b></td>
-<td align="right">130</td>
+<td align="right">129</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/cliphist"><b>sentriz/cliphist</b></a><br><sub>Wayland clipboard manager with support for multimedia</sub></td>
-<td align="right"><b>1,583</b></td>
+<td align="right"><b>1,584</b></td>
 <td align="right">47</td>
 <td>Go</td>
 </tr>
@@ -612,7 +612,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/mdibaiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdibaiee/awesome-lite-websites"><b>mdibaiee/awesome-lite-websites</b></a><br><sub>A list of awesome lightweight websites without all the bloat</sub></td>
-<td align="right"><b>1,505</b></td>
+<td align="right"><b>1,506</b></td>
 <td align="right">52</td>
 <td>—</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 26 Nov 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **17** | 26 Nov 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/ken0225.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ken0225/RIS-Codes-Collection"><b>ken0225/RIS-Codes-Collection</b></a><br><sub>RIS-Codes-Collection: A Complete Collection contains the Codes for RIS(IRS) Researches.</sub></td>
-<td align="right"><b>1,526</b></td>
-<td align="right">268</td>
+<td align="right"><b>1,528</b></td>
+<td align="right">267</td>
 <td>—</td>
 </tr>
 <tr>
@@ -133,6 +133,13 @@
 <td align="right">6</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/ecsspeed"><b>spiritLHLS/ecsspeed</b></a><br><sub>自动更新测试服务器节点列表的网络基准测试脚本(Network benchmarking script that automatically updates the list of the measurement server nodes)</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">25</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,7 +148,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 219 stars; 16 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 215 stars; 17 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 26 Nov 2026 | <a href="../data/GD.json">JSON</a> |
+| 🟡 Provisional | **8** | 27 Nov 2026 | <a href="../data/GD.json">JSON</a> |
 
 </div>
 

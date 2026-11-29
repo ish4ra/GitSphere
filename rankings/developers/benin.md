@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/yusions"><img src="https://avatars.githubusercontent.com/u/223691277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusions"><b>not very active rn</b></a><br><sub>&#64;yusions</sub></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>585</b></td>
 <td align="right">1</td>
 <td><sub>・・・・・ hi im ley / cinna / holli</sub></td>
 </tr>

@@ -234,8 +234,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
-<td align="right"><b>1,752</b></td>
-<td align="right">144</td>
+<td align="right"><b>1,773</b></td>
+<td align="right">146</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/kelindar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelindar/column"><b>kelindar/column</b></a><br><sub>High-performance, columnar, in-memory store with bitmap indexing in Go</sub></td>
 <td align="right"><b>1,515</b></td>
-<td align="right">69</td>
+<td align="right">71</td>
 <td>Go</td>
 </tr>
 <tr>

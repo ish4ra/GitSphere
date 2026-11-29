@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 26 Nov 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **13** | 26 Nov 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -105,6 +105,13 @@
 <td align="right">84</td>
 <td>Ruby</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/awesome-khmer-language"><b>seanghay/awesome-khmer-language</b></a><br><sub>A large collection of Khmer language resources. Khmer is a language used by Cambodia.</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">44</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,8 +120,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 218 stars; 12 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 210 stars; 13 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

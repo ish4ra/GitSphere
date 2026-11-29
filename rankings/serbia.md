@@ -115,22 +115,22 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/nemanjarogic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nemanjarogic/DesignPatternsLibrary"><b>nemanjarogic/DesignPatternsLibrary</b></a><br><sub>A comprehensive design patterns library implemented in C#, which covers various design patterns from the most commonly…</sub></td>
-<td align="right"><b>2,142</b></td>
-<td align="right">220</td>
+<td align="right"><b>2,141</b></td>
+<td align="right">219</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-ui"><b>kristijanhusak/vim-dadbod-ui</b></a><br><sub>Simple UI for https://github.com/tpope/vim-dadbod</sub></td>
-<td align="right"><b>2,062</b></td>
+<td align="right"><b>2,060</b></td>
 <td align="right">139</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nklmilojevic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nklmilojevic/sofka"><b>nklmilojevic/sofka</b></a><br><sub>A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.</sub></td>
-<td align="right"><b>1,915</b></td>
-<td align="right">87</td>
+<td align="right"><b>1,930</b></td>
+<td align="right">86</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -151,13 +151,13 @@
 <td align="right">19</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox-contrib"><b>morhetz/gruvbox-contrib</b></a><br><sub>Ports of the gruvbox colorscheme</sub></td>
 <td align="right"><b>1,779</b></td>
-<td align="right">349</td>
+<td align="right">348</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/beeep"><b>gen2brain/beeep</b></a><br><sub>Go cross-platform library for sending desktop notifications, alerts and beeps</sub></td>
-<td align="right"><b>1,777</b></td>
+<td align="right"><b>1,778</b></td>
 <td align="right">104</td>
 <td>Go</td>
 </tr>
@@ -171,14 +171,14 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/proxifyre"><b>wiresock/proxifyre</b></a><br><sub>ProxiFyre: A Windows SOCKS5 proxifier leveraging NDISAPI to transparently route TCP and UDP traffic on a per-app basis.</sub></td>
-<td align="right"><b>1,680</b></td>
-<td align="right">134</td>
+<td align="right"><b>1,686</b></td>
+<td align="right">133</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/nnx0r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nnx0r/vidage"><b>nnx0r/vidage</b></a><br><sub>Your solution to full-screen background video &amp; image combined.</sub></td>
-<td align="right"><b>1,568</b></td>
+<td align="right"><b>1,567</b></td>
 <td align="right">70</td>
 <td>JavaScript</td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/vydd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vydd/sketch"><b>vydd/sketch</b></a><br><sub>A Common Lisp framework for the creation of electronic art, visual design, game prototyping, game making, computer grap…</sub></td>
-<td align="right"><b>1,505</b></td>
+<td align="right"><b>1,503</b></td>
 <td align="right">67</td>
 <td>Common Lisp</td>
 </tr>

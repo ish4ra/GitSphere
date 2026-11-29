@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **87** | 26 Nov 2026 | <a href="../data/KZ.json">JSON</a> |
+| 🟡 Provisional | **94** | 26 Nov 2026 | <a href="../data/KZ.json">JSON</a> |
 
 </div>
 
@@ -94,30 +94,30 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/HmnDev-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HmnDev-Tech/shevery"><b>HmnDev-Tech/shevery</b></a><br><sub>Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.</sub></td>
-<td align="right"><b>1,781</b></td>
-<td align="right">59</td>
+<td align="right"><b>1,794</b></td>
+<td align="right">60</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/kefir500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kefir500/apk-editor-studio"><b>kefir500/apk-editor-studio</b></a><br><sub>Powerful yet easy to use APK editor for PC and Mac.</sub></td>
-<td align="right"><b>1,707</b></td>
-<td align="right">206</td>
+<td align="right"><b>1,711</b></td>
+<td align="right">207</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/app"><b>raindropio/app</b></a><br><sub>Source code of web app and browser extensions</sub></td>
-<td align="right"><b>1,634</b></td>
-<td align="right">174</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/bivlked.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bivlked/amneziawg-installer"><b>bivlked/amneziawg-installer</b></a><br><sub>Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that bloc…</sub></td>
+<td align="right"><b>1,638</b></td>
+<td align="right">123</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/bivlked.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bivlked/amneziawg-installer"><b>bivlked/amneziawg-installer</b></a><br><sub>Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that bloc…</sub></td>
-<td align="right"><b>1,625</b></td>
-<td align="right">123</td>
-<td>Shell</td>
+<td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/app"><b>raindropio/app</b></a><br><sub>Source code of web app and browser extensions</sub></td>
+<td align="right"><b>1,636</b></td>
+<td align="right">175</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -630,6 +630,55 @@
 <td align="right">33</td>
 <td>Vue</td>
 </tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/git-cheat"><b>0xAX/git-cheat</b></a><br><sub>git cheat sheets in your command line</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">36</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/olzhas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olzhas/rrt_toolbox"><b>olzhas/rrt&#95;toolbox</b></a><br><sub>RRT, RRT&#42;, RRT&#42;FN algorithms for MATLAB</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">50</td>
+<td>MATLAB</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/termi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/termi/es6-transpiler"><b>termi/es6-transpiler</b></a><br><sub>Tomorrow&#39;s JavaScript syntax today</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">14</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/ZhymabekRoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhymabekRoman/Exagear-For-Termux"><b>ZhymabekRoman/Exagear-For-Termux</b></a><br><sub>Non official modified version of Exagear for Termux and proot based environemnts - Anlinux, AndroNix, UserLand and etc.…</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">17</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/rodion-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodion-m/awesome_ai_for_programmers"><b>rodion-m/awesome&#95;ai&#95;for&#95;programmers</b></a> <sub>archived</sub><br><sub>Сборник AI-инструментов, кейсов и всяких других полезностей для программистов</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">21</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/disintar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintar/toncli"><b>disintar/toncli</b></a><br><sub>TON Command Line Interface - easy smart contract manipulation</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">45</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/unstppbl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unstppbl/gowap"><b>unstppbl/gowap</b></a><br><sub>Wappalyzer implementation in Go</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">43</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -638,8 +687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 220 stars; 87 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 204 stars; 94 attributed candidates are tracked.
+- 97 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

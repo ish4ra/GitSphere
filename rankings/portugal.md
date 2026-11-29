@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/force-graph"><b>vasturiano/force-graph</b></a><br><sub>Force-directed graph rendered on HTML5 canvas</sub></td>
-<td align="right"><b>2,174</b></td>
+<td align="right"><b>2,176</b></td>
 <td align="right">286</td>
 <td>JavaScript</td>
 </tr>
@@ -416,36 +416,36 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
-<td align="right"><b>2,057</b></td>
-<td align="right">366</td>
+<td align="right"><b>2,068</b></td>
+<td align="right">369</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/abo-abo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abo-abo/avy"><b>abo-abo/avy</b></a><br><sub>Jump to things in Emacs tree-style</sub></td>
-<td align="right"><b>1,970</b></td>
+<td align="right"><b>1,971</b></td>
 <td align="right">119</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/r00t-3xp10it.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r00t-3xp10it/venom"><b>r00t-3xp10it/venom</b></a><br><sub>venom - C2 shellcode generator/compiler/handler</sub></td>
-<td align="right"><b>1,968</b></td>
+<td align="right"><b>1,967</b></td>
 <td align="right">598</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/abo-abo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abo-abo/hydra"><b>abo-abo/hydra</b></a><br><sub>make Emacs bindings that stick around</sub></td>
-<td align="right"><b>1,950</b></td>
-<td align="right">114</td>
+<td align="right"><b>1,951</b></td>
+<td align="right">115</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/INESCTEC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/INESCTEC/yake"><b>INESCTEC/yake</b></a><br><sub>Single-document unsupervised keyword extraction</sub></td>
 <td align="right"><b>1,895</b></td>
-<td align="right">246</td>
+<td align="right">247</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -465,42 +465,42 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/gdbinit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdbinit/Gdbinit"><b>gdbinit/Gdbinit</b></a><br><sub>Gdbinit for OS X, iOS and others - x86, x86&#95;64 and ARM</sub></td>
-<td align="right"><b>1,804</b></td>
+<td align="right"><b>1,806</b></td>
 <td align="right">460</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/RainEffect"><b>codrops/RainEffect</b></a><br><sub>Some experimental rain and water drop effects in different scenarios using WebGL, by Lucas Bebber.</sub></td>
-<td align="right"><b>1,795</b></td>
-<td align="right">300</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/rochacbruno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rochacbruno/python-week-2022"><b>rochacbruno/python-week-2022</b></a><br><sub>Template Para a Python Week 2002 - 25 a 29 de Abril na LINUXTips</sub></td>
-<td align="right"><b>1,788</b></td>
-<td align="right">1,107</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/rafaelvcaetano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelvcaetano/melonDS-android"><b>rafaelvcaetano/melonDS-android</b></a><br><sub>Android port of melonDS</sub></td>
-<td align="right"><b>1,778</b></td>
-<td align="right">191</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><img src="https://github.com/almeidapaulopt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almeidapaulopt/tsdproxy"><b>almeidapaulopt/tsdproxy</b></a><br><sub>Automatic Tailscale reverse proxy for Docker containers. Zero sidecars. Label-based config. Automatic HTTPS.</sub></td>
-<td align="right"><b>1,760</b></td>
+<td align="right"><b>1,800</b></td>
 <td align="right">87</td>
 <td>Go</td>
 </tr>
 <tr>
+<td align="right">66</td>
+<td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/RainEffect"><b>codrops/RainEffect</b></a><br><sub>Some experimental rain and water drop effects in different scenarios using WebGL, by Lucas Bebber.</sub></td>
+<td align="right"><b>1,797</b></td>
+<td align="right">300</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/rochacbruno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rochacbruno/python-week-2022"><b>rochacbruno/python-week-2022</b></a><br><sub>Template Para a Python Week 2002 - 25 a 29 de Abril na LINUXTips</sub></td>
+<td align="right"><b>1,787</b></td>
+<td align="right">1,107</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/rafaelvcaetano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelvcaetano/melonDS-android"><b>rafaelvcaetano/melonDS-android</b></a><br><sub>Android port of melonDS</sub></td>
+<td align="right"><b>1,781</b></td>
+<td align="right">195</td>
+<td>Kotlin</td>
+</tr>
+<tr>
 <td align="right">69</td>
 <td><img src="https://github.com/feremabraz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feremabraz/bloomberg-terminal"><b>feremabraz/bloomberg-terminal</b></a><br><sub>Bloomberg-like terminal with AI. It uses Redis with AlphaVantage data and local simulations to avoid hitting the API to…</sub></td>
-<td align="right"><b>1,738</b></td>
+<td align="right"><b>1,740</b></td>
 <td align="right">294</td>
 <td>TypeScript</td>
 </tr>
@@ -528,7 +528,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/BMSVieira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BMSVieira/moovie.js"><b>BMSVieira/moovie.js</b></a><br><sub>Movie focused HTML5 Player</sub></td>
-<td align="right"><b>1,698</b></td>
+<td align="right"><b>1,697</b></td>
 <td align="right">135</td>
 <td>JavaScript</td>
 </tr>
@@ -542,14 +542,14 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/sn4k3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sn4k3/NetSonar"><b>sn4k3/NetSonar</b></a><br><sub>Network pings and other utilities</sub></td>
-<td align="right"><b>1,669</b></td>
+<td align="right"><b>1,668</b></td>
 <td align="right">160</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/sn4k3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sn4k3/UVtools"><b>sn4k3/UVtools</b></a><br><sub>MSLA/DLP, file analysis, calibration, repair, conversion and manipulation</sub></td>
-<td align="right"><b>1,659</b></td>
+<td align="right"><b>1,661</b></td>
 <td align="right">147</td>
 <td>C#</td>
 </tr>
@@ -563,23 +563,23 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/HoverEffectIdeas"><b>codrops/HoverEffectIdeas</b></a><br><sub>Some inspiration and modern ideas for subtle hover effects.</sub></td>
-<td align="right"><b>1,644</b></td>
+<td align="right"><b>1,645</b></td>
 <td align="right">304</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/Sharkord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sharkord/sharkord"><b>Sharkord/sharkord</b></a><br><sub>Lightweight, self-hosted, open-source chat server with voice, video, text, and screen sharing. Built for small groups w…</sub></td>
+<td align="right"><b>1,604</b></td>
+<td align="right">161</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/kanytu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kanytu/android-parallax-recyclerview"><b>kanytu/android-parallax-recyclerview</b></a><br><sub>An adapter which could be used to achieve a parallax effect on RecyclerView.</sub></td>
 <td align="right"><b>1,603</b></td>
 <td align="right">277</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/Sharkord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sharkord/sharkord"><b>Sharkord/sharkord</b></a><br><sub>Lightweight, self-hosted, open-source chat server with voice, video, text, and screen sharing. Built for small groups w…</sub></td>
-<td align="right"><b>1,598</b></td>
-<td align="right">162</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -605,7 +605,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/anfreire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anfreire/updateMe-Mobile"><b>anfreire/updateMe-Mobile</b></a> <sub>archived</sub></td>
-<td align="right"><b>1,549</b></td>
+<td align="right"><b>1,548</b></td>
 <td align="right">71</td>
 <td>TypeScript</td>
 </tr>
@@ -646,17 +646,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/pires.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pires/kubernetes-elasticsearch-cluster"><b>pires/kubernetes-elasticsearch-cluster</b></a> <sub>archived</sub><br><sub>Elasticsearch cluster on top of Kubernetes made easy.</sub></td>
-<td align="right"><b>1,504</b></td>
-<td align="right">662</td>
-<td>—</td>
+<td><img src="https://github.com/dvgodoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvgodoy/PyTorchStepByStep"><b>dvgodoy/PyTorchStepByStep</b></a><br><sub>Official repository of my book: &quot;Deep Learning with PyTorch Step-by-Step: A Beginner&#39;s Guide&quot;</sub></td>
+<td align="right"><b>1,505</b></td>
+<td align="right">521</td>
+<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/dvgodoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvgodoy/PyTorchStepByStep"><b>dvgodoy/PyTorchStepByStep</b></a><br><sub>Official repository of my book: &quot;Deep Learning with PyTorch Step-by-Step: A Beginner&#39;s Guide&quot;</sub></td>
+<td><img src="https://github.com/pires.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pires/kubernetes-elasticsearch-cluster"><b>pires/kubernetes-elasticsearch-cluster</b></a> <sub>archived</sub><br><sub>Elasticsearch cluster on top of Kubernetes made easy.</sub></td>
 <td align="right"><b>1,504</b></td>
-<td align="right">521</td>
-<td>Jupyter Notebook</td>
+<td align="right">661</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>

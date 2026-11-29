@@ -86,17 +86,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsphpndr"><b>Joseph Pinder</b></a><br><sub>&#64;jsphpndr</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">8</td>
+<td><sub>Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/Johndiddles"><img src="https://avatars.githubusercontent.com/u/48492384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johndiddles"><b>Johndiddles</b></a><br><sub>&#64;Johndiddles</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">128</td>
 <td><sub>Nassau, Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsphpndr"><b>Joseph Pinder</b></a><br><sub>&#64;jsphpndr</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">8</td>
-<td><sub>Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -2865,7 +2865,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 405 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 4 of 61 in round 1.
+- **Location discovery:** term 7 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

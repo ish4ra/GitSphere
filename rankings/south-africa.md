@@ -115,29 +115,29 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/heartrate"><b>alexmojaki/heartrate</b></a><br><sub>Simple real time visualisation of the execution of a Python program.</sub></td>
-<td align="right"><b>1,841</b></td>
+<td align="right"><b>1,842</b></td>
 <td align="right">122</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/birdseye"><b>alexmojaki/birdseye</b></a><br><sub>Graphical Python debugger which lets you easily view the values of all evaluated expressions</sub></td>
-<td align="right"><b>1,773</b></td>
+<td align="right"><b>1,774</b></td>
 <td align="right">79</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/rossmacarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rossmacarthur/sheldon"><b>rossmacarthur/sheldon</b></a><br><sub>:bowtie: Fast, configurable, shell plugin manager</sub></td>
-<td align="right"><b>1,605</b></td>
+<td align="right"><b>1,606</b></td>
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/futurecoder"><b>alexmojaki/futurecoder</b></a><br><sub>100% free and interactive Python course for beginners</sub></td>
-<td align="right"><b>1,559</b></td>
-<td align="right">190</td>
+<td align="right"><b>1,562</b></td>
+<td align="right">191</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/MWR-CyberSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MWR-CyberSec/PXEThief"><b>MWR-CyberSec/PXEThief</b></a><br><sub>PXEThief is a set of tooling that can extract passwords from the Operating System Deployment functionality in Microsoft…</sub></td>
 <td align="right"><b>439</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td>Python</td>
 </tr>
 <tr>

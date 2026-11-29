@@ -115,8 +115,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/GaboInsane6489"><img src="https://avatars.githubusercontent.com/u/218426526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaboInsane6489"><b>Gabriel González</b></a><br><sub>&#64;GaboInsane6489</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">28</td>
+<td align="right"><b>201</b></td>
+<td align="right">29</td>
 <td><sub>Venezuela, Distrito Capital</sub></td>
 </tr>
 <tr>
@@ -135,17 +135,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Astharmin"><img src="https://avatars.githubusercontent.com/u/114181941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Astharmin"><b>Aaron Barcenas</b></a><br><sub>&#64;Astharmin</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">25</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/gutoccs"><img src="https://avatars.githubusercontent.com/u/1091742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gutoccs"><b>Gustavo Escobar Cobos</b></a><br><sub>&#64;gutoccs</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">7</td>
 <td><sub>Caracas, Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/Astharmin"><img src="https://avatars.githubusercontent.com/u/114181941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Astharmin"><b>Aaron Barcenas</b></a><br><sub>&#64;Astharmin</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">25</td>
+<td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>

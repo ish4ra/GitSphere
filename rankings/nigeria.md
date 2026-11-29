@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 26 Nov 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟡 Provisional | **89** | 26 Nov 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/classroomio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/classroomio/classroomio"><b>classroomio/classroomio</b></a><br><sub>ClassroomIO is an Intelligent Customer Training Platform that helps SaaS companies use education to grow their business.</sub></td>
-<td align="right"><b>1,750</b></td>
+<td align="right"><b>1,751</b></td>
 <td align="right">414</td>
 <td>TypeScript</td>
 </tr>
@@ -114,17 +114,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/avnac"><b>xt42io/avnac</b></a><br><sub>Free browser-based design software.</sub></td>
-<td align="right"><b>1,600</b></td>
-<td align="right">201</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/JayWebtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JayWebtech/autoshorts"><b>JayWebtech/autoshorts</b></a><br><sub>AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impact, verti…</sub></td>
+<td align="right"><b>1,603</b></td>
+<td align="right">285</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/JayWebtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JayWebtech/autoshorts"><b>JayWebtech/autoshorts</b></a><br><sub>AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impact, verti…</sub></td>
-<td align="right"><b>1,598</b></td>
-<td align="right">286</td>
-<td>Rust</td>
+<td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/avnac"><b>xt42io/avnac</b></a><br><sub>Free browser-based design software.</sub></td>
+<td align="right"><b>1,602</b></td>
+<td align="right">200</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -623,6 +623,27 @@
 <td align="right">319</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/db-thing"><b>xt42io/db-thing</b></a></td>
+<td align="right"><b>211</b></td>
+<td align="right">11</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/caddy-git"><b>abiosoft/caddy-git</b></a><br><sub>git middleware for Caddy</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">42</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/stephenjude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenjude/filament-blog"><b>stephenjude/filament-blog</b></a><br><sub>A faceless blog content manager with configurable richtext and markdown support for filament admin panel</sub></td>
+<td align="right"><b>206</b></td>
+<td align="right">44</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -631,8 +652,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 218 stars; 86 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 206 stars; 89 attributed candidates are tracked.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

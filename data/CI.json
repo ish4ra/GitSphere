@@ -5,13 +5,14 @@
 "country": {"code":"CI","name":"Côte d'Ivoire","slug":"cote-d-ivoire"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":485,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":86,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":216,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOLQyRcg","name":"kali-ios","nameWithOwner":"finlandhl/kali-ios","url":"https://github.com/finlandhl/kali-ios","description":"Kali-ios brings the power and versatility of Kali Linux right at your fingertips. It allows users to access Kali in text mode through a terminal emulator from…","stars":486,"forks":86,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2024-02-11T04:52:27Z","pushedAt":"2024-07-03T23:19:39Z","archived":false,"owner":{"login":"finlandhl","name":"Finland L.","type":"User","url":"https://github.com/finlandhl","location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-11-29"},
-  {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk2NTY4MzY1NQ==","name":"medium-textview","nameWithOwner":"angebagui/medium-textview","url":"https://github.com/angebagui/medium-textview","description":"Medium android application displays content with text, image, video etc in post detail. It can be a pain to do it with content came from CMS. So i decided to d…","stars":485,"forks":61,"primaryLanguage":"Java","license":null,"createdAt":"2016-08-14T19:50:35Z","pushedAt":"2016-10-06T15:30:03Z","archived":false,"owner":{"login":"angebagui","name":"Ange Bagui","type":"User","url":"https://github.com/angebagui","location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-11-29"}
+  {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk2NTY4MzY1NQ==","name":"medium-textview","nameWithOwner":"angebagui/medium-textview","url":"https://github.com/angebagui/medium-textview","description":"Medium android application displays content with text, image, video etc in post detail. It can be a pain to do it with content came from CMS. So i decided to d…","stars":485,"forks":61,"primaryLanguage":"Java","license":null,"createdAt":"2016-08-14T19:50:35Z","pushedAt":"2016-10-06T15:30:03Z","archived":false,"owner":{"login":"angebagui","name":"Ange Bagui","type":"User","url":"https://github.com/angebagui","location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-11-29"},
+  {"rank":3,"id":"R_kgDOG95sSw","name":"tonscan","nameWithOwner":"catchain/tonscan","url":"https://github.com/catchain/tonscan","description":"The Open Network explorer","stars":216,"forks":69,"primaryLanguage":"Vue","license":{"spdxId":"NOASSERTION"},"createdAt":"2022-03-08T15:09:12Z","pushedAt":"2026-10-10T23:19:39Z","archived":false,"owner":{"login":"catchain","name":"CAT","type":"Organization","url":"https://github.com/catchain","location":"Côte d'Ivoire","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "ff39f3649e224ce7",
-"updatedAt": "2026-11-29T01:56:31.100Z",
+"contentHash": "102537f04725bfb1",
+"updatedAt": "2026-11-29T10:59:55.695Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-11-29T01:56:31.100Z"
+"generatedAt": "2026-11-29T10:59:55.695Z"
 }

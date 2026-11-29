@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **408** | 22 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
+| 🟡 Provisional | **408** | 23 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
 
 </div>
 

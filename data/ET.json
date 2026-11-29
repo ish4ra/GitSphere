@@ -5,7 +5,7 @@
 "country": {"code":"ET","name":"Ethiopia","slug":"ethiopia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":242,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":114,"candidates":18,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":142,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":242,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":18,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":142,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMIFhhg","name":"sql-studio","nameWithOwner":"frectonz/sql-studio","url":"https://github.com/frectonz/sql-studio","description":"SQL Database Explorer [SQLite, libSQL, PostgreSQL, MySQL/MariaDB, ClickHouse, DuckDB, Microsoft SQL Server]","stars":3701,"forks":132,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2024-06-11T18:32:36Z","pushedAt":"2026-11-14T09:25:37Z","archived":false,"owner":{"login":"frectonz","name":"Fraol Lemecha","type":"User","url":"https://github.com/frectonz","location":"Ethiopia, Addis Abeba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNzk0ODc0ODg=","name":"Flutter-Story-App-UI","nameWithOwner":"devefy/Flutter-Story-App-UI","url":"https://github.com/devefy/Flutter-Story-App-UI","description":null,"stars":953,"forks":319,"primaryLanguage":"Dart","license":null,"createdAt":"2019-04-04T11:51:19Z","pushedAt":"2020-10-01T16:13:33Z","archived":false,"owner":{"login":"devefy","name":"Abdulkerim Hamid","type":"User","url":"https://github.com/devefy","location":"Ethiopia, Adama","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-27"},
@@ -26,8 +26,8 @@
   {"rank":17,"id":"MDEwOlJlcG9zaXRvcnkxNzA5NzM2NzY=","name":"Flutter-Streaming-Service-App-UI","nameWithOwner":"devefy/Flutter-Streaming-Service-App-UI","url":"https://github.com/devefy/Flutter-Streaming-Service-App-UI","description":null,"stars":242,"forks":96,"primaryLanguage":"Dart","license":null,"createdAt":"2019-02-16T07:03:40Z","pushedAt":"2019-02-27T18:31:43Z","archived":false,"owner":{"login":"devefy","name":"Abdulkerim Hamid","type":"User","url":"https://github.com/devefy","location":"Ethiopia, Adama","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-28"},
   {"rank":18,"id":"R_kgDOK-KD-Q","name":"android_key_logger","nameWithOwner":"37214728aaa/android_key_logger","url":"https://github.com/37214728aaa/android_key_logger","description":null,"stars":242,"forks":24,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2023-12-27T12:35:31Z","pushedAt":"2023-12-27T12:53:37Z","archived":false,"owner":{"login":"37214728aaa","name":null,"type":"User","url":"https://github.com/37214728aaa","location":"DIDU","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "5df456cc65daa9f8",
-"updatedAt": "2026-11-29T01:56:31.100Z",
+"contentHash": "1d3a68b7e5379e0c",
+"updatedAt": "2026-11-29T10:59:55.695Z",
 "verifiedOn": "2026-11-26",
-"generatedAt": "2026-11-29T01:56:31.100Z"
+"generatedAt": "2026-11-29T10:59:55.695Z"
 }

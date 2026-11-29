@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/olcrtc"><b>openlibrecommunity/olcrtc</b></a> <sub>archived</sub><br><sub>using meet services to access web</sub></td>
-<td align="right"><b>2,012</b></td>
-<td align="right">183</td>
+<td align="right"><b>2,010</b></td>
+<td align="right">182</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Login-Page-UI"><b>afgprogrammer/Flutter-Login-Page-UI</b></a><br><sub>Flutter Beautiful Login Page design and Animation - day 12</sub></td>
 <td align="right"><b>444</b></td>
-<td align="right">248</td>
+<td align="right">247</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -177,7 +177,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 232 stars; 21 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

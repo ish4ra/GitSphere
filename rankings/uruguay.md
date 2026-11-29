@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **67** | 26 Nov 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟡 Provisional | **70** | 26 Nov 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -59,15 +59,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/itaybre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itaybre/CameraController"><b>itaybre/CameraController</b></a><br><sub>📷 Control USB Cameras from an app</sub></td>
-<td align="right"><b>1,770</b></td>
+<td align="right"><b>1,771</b></td>
 <td align="right">104</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yossdotpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yossdotpro/removerized"><b>yossdotpro/removerized</b></a><br><sub>AI Image Toolkit that runs fully in your browser — free, private, and offline-first.</sub></td>
-<td align="right"><b>1,634</b></td>
-<td align="right">164</td>
+<td align="right"><b>1,635</b></td>
+<td align="right">163</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/vite_ruby"><b>ElMassimo/vite&#95;ruby</b></a><br><sub>⚡️ Vite.js in Ruby, bringing joy to your JavaScript experience</sub></td>
-<td align="right"><b>1,591</b></td>
+<td align="right"><b>1,592</b></td>
 <td align="right">152</td>
 <td>Ruby</td>
 </tr>
@@ -490,6 +490,27 @@
 <td align="right">98</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/juanpex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanpex/django-model-report"><b>juanpex/django-model-report</b></a><br><sub>django reports integrated with highcharts</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">129</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/radical-dreamers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radical-dreamers/animated-vue"><b>radical-dreamers/animated-vue</b></a><br><sub>A plugin to use animate.css animations as Vue2 transitions</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">19</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/ppazos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppazos/cabolabs-ehrserver"><b>ppazos/cabolabs-ehrserver</b></a><br><sub>Open platform to manage and share standardized clinical data, designed by &#64;ppazos at CaboLabs Health Informatics.</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">113</td>
+<td>Groovy</td>
+</tr>
 </tbody>
 </table>
 
@@ -498,8 +519,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 218 stars; 67 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 207 stars; 70 attributed candidates are tracked.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

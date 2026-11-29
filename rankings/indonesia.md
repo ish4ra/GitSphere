@@ -234,22 +234,22 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/antigravity-skills"><b>rmyndharis/antigravity-skills</b></a><br><sub>A curated collection of Agent Skills for Google Antigravity</sub></td>
-<td align="right"><b>2,102</b></td>
-<td align="right">304</td>
+<td align="right"><b>2,140</b></td>
+<td align="right">305</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mgilangjanuar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgilangjanuar/teledrive"><b>mgilangjanuar/teledrive</b></a> <sub>archived</sub><br><sub>The Google Drive/OneDrive/etc alternative using Telegram API</sub></td>
-<td align="right"><b>2,036</b></td>
+<td align="right"><b>2,034</b></td>
 <td align="right">898</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Ranginang67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ranginang67/DarkFly-Tool"><b>Ranginang67/DarkFly-Tool</b></a><br><sub>DarkFly tool V.4.0</sub></td>
-<td align="right"><b>2,013</b></td>
-<td align="right">412</td>
+<td align="right"><b>2,019</b></td>
+<td align="right">413</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -262,8 +262,8 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/hilmanski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilmanski/freeStuffDev"><b>hilmanski/freeStuffDev</b></a><br><sub>Complete list of free stuff for developer</sub></td>
-<td align="right"><b>1,979</b></td>
-<td align="right">1,327</td>
+<td align="right"><b>1,981</b></td>
+<td align="right">1,339</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -297,28 +297,28 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Linaqruf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Linaqruf/kohya-trainer"><b>Linaqruf/kohya-trainer</b></a><br><sub>Train LoRAs on Google Colab in one click: Illustrious/NoobAI, Anima and MOSS-Image, over kohya-ss/sd-scripts.</sub></td>
-<td align="right"><b>1,905</b></td>
+<td align="right"><b>1,904</b></td>
 <td align="right">329</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/kevinhermawan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevinhermawan/Ollamac"><b>kevinhermawan/Ollamac</b></a><br><sub>Mac app for Ollama</sub></td>
-<td align="right"><b>1,904</b></td>
+<td align="right"><b>1,903</b></td>
 <td align="right">99</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
-<td align="right"><b>1,892</b></td>
-<td align="right">194</td>
+<td align="right"><b>1,900</b></td>
+<td align="right">197</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/gloeyisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gloeyisk/universal-gms-doze"><b>gloeyisk/universal-gms-doze</b></a><br><sub>Patches Google Play services app and certain processes/services to be able to use battery optimization</sub></td>
-<td align="right"><b>1,887</b></td>
+<td align="right"><b>1,888</b></td>
 <td align="right">43</td>
 <td>Shell</td>
 </tr>
@@ -346,14 +346,14 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/KiKaraage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KiKaraage/ArcWTF"><b>KiKaraage/ArcWTF</b></a><br><sub>A userChrome.css theme to bring Arc Browser look on Windows to Firefox. Work with Windows, Linux and macOS ✨</sub></td>
-<td align="right"><b>1,714</b></td>
+<td align="right"><b>1,716</b></td>
 <td align="right">26</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/sumodirjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sumodirjo/engineering-blogs"><b>sumodirjo/engineering-blogs</b></a><br><sub>A curated list of engineering blogs of startup and enterprise companies</sub></td>
-<td align="right"><b>1,677</b></td>
+<td align="right"><b>1,676</b></td>
 <td align="right">240</td>
 <td>—</td>
 </tr>
@@ -373,17 +373,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/crlfuzz"><b>dwisiswant0/crlfuzz</b></a><br><sub>A fast tool to scan CRLF vulnerability written in Go</sub></td>
-<td align="right"><b>1,577</b></td>
-<td align="right">146</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><img src="https://github.com/zidansec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zidansec/CloudPeler"><b>zidansec/CloudPeler</b></a> <sub>archived</sub><br><sub>CrimeFlare is a useful tool for bypassing websites protected by CloudFlare WAF, with this tool you can easily see the r…</sub></td>
 <td align="right"><b>1,576</b></td>
 <td align="right">192</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/crlfuzz"><b>dwisiswant0/crlfuzz</b></a><br><sub>A fast tool to scan CRLF vulnerability written in Go</sub></td>
+<td align="right"><b>1,576</b></td>
+<td align="right">146</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -395,14 +395,14 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/stegripe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stegripe/rawon"><b>stegripe/rawon</b></a><br><sub>A simple powerful Discord music (multi-)bot built to fulfill your production desires. Easy to use, with no coding requi…</sub></td>
-<td align="right"><b>1,533</b></td>
+<td align="right"><b>1,532</b></td>
 <td align="right">1,622</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/fians.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fians/marka"><b>fians/marka</b></a><br><sub>Beautiful transformable icons built for the web.</sub></td>
-<td align="right"><b>1,508</b></td>
+<td align="right"><b>1,509</b></td>
 <td align="right">81</td>
 <td>CSS</td>
 </tr>

@@ -317,51 +317,51 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/hfzizz"><img src="https://avatars.githubusercontent.com/u/110881644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfzizz"><b>Hafiz Izzuddin</b></a><br><sub>&#64;hfzizz</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">10</td>
+<td><sub>Brunei</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/Aswana"><img src="https://avatars.githubusercontent.com/u/3693313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aswana"><b>Aswana</b></a><br><sub>&#64;Aswana</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">7</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/kennylaikimlung"><img src="https://avatars.githubusercontent.com/u/74347687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennylaikimlung"><b>Kenny Lai</b></a><br><sub>&#64;kennylaikimlung</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/alijanah"><img src="https://avatars.githubusercontent.com/u/106218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alijanah"><b>Ali Janah Abdullah</b></a><br><sub>&#64;alijanah</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Faiz-Rahim"><img src="https://avatars.githubusercontent.com/u/163799543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faiz-Rahim"><b>Faiz</b></a><br><sub>&#64;Faiz-Rahim</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/MuizzKasim"><img src="https://avatars.githubusercontent.com/u/125282326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuizzKasim"><b>Muizz Kasim</b></a><br><sub>&#64;MuizzKasim</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">15</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/nhvayiris"><img src="https://avatars.githubusercontent.com/u/16811332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nhvayiris"><b>nhvayiris</b></a><br><sub>&#64;nhvayiris</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">12</td>
-<td><sub>Brunei</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/hfzizz"><img src="https://avatars.githubusercontent.com/u/110881644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfzizz"><b>Hafiz Izzuddin</b></a><br><sub>&#64;hfzizz</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">10</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
@@ -2417,7 +2417,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 341 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 5 of 47 in round 1.
+- **Location discovery:** term 8 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

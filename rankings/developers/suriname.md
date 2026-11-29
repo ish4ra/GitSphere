@@ -233,51 +233,51 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshKarta"><b>Josh K</b></a><br><sub>&#64;JoshKarta</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">17</td>
-<td><sub>Paramaribo, Suriname</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/stefblokdijk"><img src="https://avatars.githubusercontent.com/u/15145744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefblokdijk"><b>Stef Blokdijk</b></a><br><sub>&#64;stefblokdijk</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">10</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Karijoleksono-Hanif"><img src="https://avatars.githubusercontent.com/u/84481365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karijoleksono-Hanif"><b>Hanif Karijoleksono</b></a><br><sub>&#64;Karijoleksono-Hanif</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/flackokj"><img src="https://avatars.githubusercontent.com/u/44498872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flackokj"><b>Kenson Latchmansing</b></a><br><sub>&#64;flackokj</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/bitspleasetechnologies"><img src="https://avatars.githubusercontent.com/u/75862308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bitspleasetechnologies"><b>Bits Please Technologies</b></a><br><sub>&#64;bitspleasetechnologies</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/rlagadeau"><img src="https://avatars.githubusercontent.com/u/47479567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rlagadeau"><b>Rosano Lagadeau</b></a><br><sub>&#64;rlagadeau</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/devbravo"><img src="https://avatars.githubusercontent.com/u/57640751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devbravo"><b>Diego Sabajo</b></a><br><sub>&#64;devbravo</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">40</td>
+<td><sub>Paramaribo, Suriname</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshKarta"><b>Josh K</b></a><br><sub>&#64;JoshKarta</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">17</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>

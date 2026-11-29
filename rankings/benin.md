@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterFoodybite"><b>JideGuru/FlutterFoodybite</b></a><br><sub>Flutter representation of a Restaurant app UI.</sub></td>
-<td align="right"><b>1,717</b></td>
-<td align="right">477</td>
+<td align="right"><b>1,716</b></td>
+<td align="right">476</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/brexis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brexis/qml-bootstrap"><b>brexis/qml-bootstrap</b></a><br><sub>Sweet Qml components inspired from Ionic framework style for mobile and desktop Qt/Qml projects</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">107</td>
 <td>QML</td>
 </tr>

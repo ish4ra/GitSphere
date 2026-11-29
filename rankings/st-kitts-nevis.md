@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cake_wallet"><b>cake-tech/cake&#95;wallet</b></a><br><sub>The open source repository for Cake Wallet, a noncustodial multi-currency wallet, and Monero.com, a noncustodial Monero…</sub></td>
-<td align="right"><b>2,038</b></td>
+<td align="right"><b>2,042</b></td>
 <td align="right">417</td>
 <td>Dart</td>
 </tr>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/subtensor"><b>RaoFoundation/subtensor</b></a><br><sub>Bittensor</sub></td>
-<td align="right"><b>408</b></td>
-<td align="right">360</td>
+<td align="right"><b>410</b></td>
+<td align="right">361</td>
 <td>Rust</td>
 </tr>
 </tbody>
@@ -57,7 +57,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 408 stars; 4 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 410 stars; 4 attributed candidates are tracked.
 - 42 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -5,12 +5,12 @@
 "country": {"code":"GS","name":"South Georgia & South Sandwich Islands","slug":"south-georgia-south-sandwich-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":634,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":7,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":634,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":6,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":22,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNTQwMzg5NjY=","name":"autossh","nameWithOwner":"Autossh/autossh","url":"https://github.com/Autossh/autossh","description":"This is an unofficial image,If you are the owner, you can apply for ownership.","stars":634,"forks":46,"primaryLanguage":"C","license":null,"createdAt":"2021-04-02T14:13:00Z","pushedAt":"2024-07-20T14:21:49Z","archived":false,"owner":{"login":"Autossh","name":"Autossh","type":"Organization","url":"https://github.com/Autossh","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "e9b5527d0776c698",
-"updatedAt": "2026-11-28T12:22:54.128Z",
+"contentHash": "cd04634547767eba",
+"updatedAt": "2026-11-29T10:59:55.695Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-28T12:22:54.128Z"
+"generatedAt": "2026-11-29T10:59:55.695Z"
 }

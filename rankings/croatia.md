@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/uber"><b>adrianhajdin/uber</b></a><br><sub>Build a full-stack Uber Clone Application with Expo’s latest features and lightning-fast edge-ready Postgres database i…</sub></td>
-<td align="right"><b>2,212</b></td>
+<td align="right"><b>2,218</b></td>
 <td align="right">758</td>
 <td>TypeScript</td>
 </tr>
@@ -199,28 +199,28 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_professional_portfolio"><b>adrianhajdin/project&#95;professional&#95;portfolio</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real…</sub></td>
-<td align="right"><b>2,088</b></td>
+<td align="right"><b>2,087</b></td>
 <td align="right">496</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_travel_advisor"><b>adrianhajdin/project&#95;travel&#95;advisor</b></a><br><sub>Tutorial created in collaboration with Enyel Sequeira, taught by JavaScript Mastery.</sub></td>
-<td align="right"><b>2,079</b></td>
+<td align="right"><b>2,080</b></td>
 <td align="right">453</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/eez-open.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eez-open/studio"><b>eez-open/studio</b></a><br><sub>Cross-platform low-code GUI and automation</sub></td>
-<td align="right"><b>1,889</b></td>
+<td align="right"><b>1,891</b></td>
 <td align="right">267</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/brainwave"><b>adrianhajdin/brainwave</b></a><br><sub>Learn to create modern websites with sleek parallax effects and bento box layouts. This course covers everything from s…</sub></td>
-<td align="right"><b>1,886</b></td>
+<td align="right"><b>1,888</b></td>
 <td align="right">558</td>
 <td>JavaScript</td>
 </tr>
@@ -234,14 +234,14 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_next13_car_showcase"><b>adrianhajdin/project&#95;next13&#95;car&#95;showcase</b></a><br><sub>Build and Deploy a Modern Next.js 13 Application &#124; React, Next JS 13, TypeScript, Tailwind CSS</sub></td>
-<td align="right"><b>1,876</b></td>
+<td align="right"><b>1,875</b></td>
 <td align="right">385</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/react-movies"><b>adrianhajdin/react-movies</b></a><br><sub>Dive straight into React—from basic JSX to advanced hooks—and build a real, modern app in this hands-on crash course!</sub></td>
-<td align="right"><b>1,845</b></td>
+<td align="right"><b>1,844</b></td>
 <td align="right">176</td>
 <td>JavaScript</td>
 </tr>
@@ -255,14 +255,14 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/kost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kost/dvcs-ripper"><b>kost/dvcs-ripper</b></a><br><sub>Rip web accessible (distributed) version control systems: SVN/GIT/HG...</sub></td>
-<td align="right"><b>1,789</b></td>
+<td align="right"><b>1,788</b></td>
 <td align="right">313</td>
 <td>Perl</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_shareme_social_media"><b>adrianhajdin/project&#95;shareme&#95;social&#95;media</b></a><br><sub>Image Sharing Social Media App</sub></td>
-<td align="right"><b>1,727</b></td>
+<td align="right"><b>1,726</b></td>
 <td align="right">427</td>
 <td>JavaScript</td>
 </tr>
@@ -270,48 +270,48 @@
 <td align="right">36</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/iphone"><b>adrianhajdin/iphone</b></a><br><sub>Recreate the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects. From custom animations to…</sub></td>
 <td align="right"><b>1,662</b></td>
-<td align="right">315</td>
+<td align="right">314</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/PentestPad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PentestPad/subzy"><b>PentestPad/subzy</b></a><br><sub>Subdomain takeover vulnerability checker</sub></td>
-<td align="right"><b>1,616</b></td>
+<td align="right"><b>1,617</b></td>
 <td align="right">205</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/threads"><b>adrianhajdin/threads</b></a><br><sub>Develop Threads, Next.js 13 app that skyrocketed to 100 million sign-ups in less than 5 days, and dethroned giants like…</sub></td>
-<td align="right"><b>1,600</b></td>
+<td align="right"><b>1,599</b></td>
 <td align="right">288</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/hudikhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hudikhq/hoodik"><b>hudikhq/hoodik</b></a><br><sub>Self hosted, easy to install end to end encrypted storage drive</sub></td>
-<td align="right"><b>1,565</b></td>
+<td align="right"><b>1,566</b></td>
 <td align="right">76</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_react_native_jobs"><b>adrianhajdin/project&#95;react&#95;native&#95;jobs</b></a></td>
-<td align="right"><b>1,562</b></td>
+<td align="right"><b>1,560</b></td>
 <td align="right">367</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_medical_pager_chat"><b>adrianhajdin/project&#95;medical&#95;pager&#95;chat</b></a><br><sub>Medical Pager Chat App powered by GetStream</sub></td>
-<td align="right"><b>1,509</b></td>
+<td align="right"><b>1,508</b></td>
 <td align="right">463</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/tomislav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomislav/osx-terminal.app-colors-solarized"><b>tomislav/osx-terminal.app-colors-solarized</b></a><br><sub>Solarized color theme for OS X 10.7+ Terminal.app</sub></td>
-<td align="right"><b>1,500</b></td>
+<td align="right"><b>1,501</b></td>
 <td align="right">270</td>
 <td>—</td>
 </tr>

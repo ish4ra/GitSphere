@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 26 Nov 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **14** | 27 Nov 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp"><b>FouadRaheb/Watusi-for-WhatsApp</b></a><br><sub>Your all-in-one tweak for WhatsApp Messenger!</sub></td>
-<td align="right"><b>2,027</b></td>
+<td align="right"><b>2,031</b></td>
 <td align="right">189</td>
 <td>—</td>
 </tr>
@@ -105,6 +105,20 @@
 <td align="right">43</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/krm35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krm35/dofus-multi"><b>krm35/dofus-multi</b></a><br><sub>Jouer en multi sur les serveurs mono avec le no-anim, bot hdv, bot fm, chasses légendaires</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">15</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/MohammadFneish7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohammadFneish7/Keras_LSTM_Diagram"><b>MohammadFneish7/Keras&#95;LSTM&#95;Diagram</b></a><br><sub>Understanding Keras Recurrent Nets&#39; structure and data flow (mainly LSTM) in a single diagram.</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">33</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,8 +127,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 234 stars; 12 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 208 stars; 14 attributed candidates are tracked.
+- 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

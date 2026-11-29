@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **412** | 22 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
+| 🟡 Provisional | **412** | 23 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/biagiola"><img src="https://avatars.githubusercontent.com/u/41311088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biagiola"><b>David Biagiola</b></a><br><sub>&#64;biagiola</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>581</b></td>
 <td align="right">103</td>
 <td><sub>Asunción</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lexzer42"><img src="https://avatars.githubusercontent.com/u/134535937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lexzer42"><b>Oscar Rojas</b></a><br><sub>&#64;lexzer42</sub></td>
-<td align="right"><b>564</b></td>
+<td align="right"><b>568</b></td>
 <td align="right">42</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathiasgrimm"><b>Mathias Grimm</b></a><br><sub>&#64;mathiasgrimm</sub></td>
 <td align="right"><b>89</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
@@ -338,17 +338,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/dschulz"><img src="https://avatars.githubusercontent.com/u/36960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dschulz"><b>Diego Schulz</b></a><br><sub>&#64;dschulz</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">50</td>
-<td><sub>Hohenau, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/mbaez"><img src="https://avatars.githubusercontent.com/u/642307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbaez"><b>Maximiliano Báez González</b></a><br><sub>&#64;mbaez</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">44</td>
 <td><sub>Asunción, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/dschulz"><img src="https://avatars.githubusercontent.com/u/36960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dschulz"><b>Diego Schulz</b></a><br><sub>&#64;dschulz</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">50</td>
+<td><sub>Hohenau, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

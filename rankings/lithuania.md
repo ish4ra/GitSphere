@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mkobuolys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkobuolys/flutter-design-patterns"><b>mkobuolys/flutter-design-patterns</b></a><br><sub>Flutter Design Patterns application</sub></td>
-<td align="right"><b>1,842</b></td>
+<td align="right"><b>1,841</b></td>
 <td align="right">368</td>
 <td>Dart</td>
 </tr>
@@ -115,21 +115,21 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/nosurf"><b>justinas/nosurf</b></a><br><sub>CSRF protection middleware for Go.</sub></td>
-<td align="right"><b>1,757</b></td>
+<td align="right"><b>1,759</b></td>
 <td align="right">132</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/rkkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rkkr/simple-keyboard"><b>rkkr/simple-keyboard</b></a></td>
-<td align="right"><b>1,616</b></td>
-<td align="right">362</td>
+<td align="right"><b>1,621</b></td>
+<td align="right">366</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/piratuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piratuks/invoice-builder"><b>piratuks/invoice-builder</b></a><br><sub>Invoice and quotation builder desktop app with PDF export, designed for small businesses and freelancers. Create, manag…</sub></td>
-<td align="right"><b>1,597</b></td>
+<td align="right"><b>1,602</b></td>
 <td align="right">250</td>
 <td>TypeScript</td>
 </tr>
@@ -443,17 +443,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/erkexzcx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkexzcx/stoppropaganda"><b>erkexzcx/stoppropaganda</b></a> <sub>archived</sub><br><sub>A special DOS application to stop pro-Russian aggression websites. Support Ukraine!</sub></td>
+<td><img src="https://github.com/nicegram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicegram/Nicegram-Android"><b>nicegram/Nicegram-Android</b></a><br><sub>Nicegram for Android — an independent Telegram client with Nicegram-specific integrations.</sub></td>
 <td align="right"><b>441</b></td>
-<td align="right">64</td>
-<td>Go</td>
+<td align="right">96</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/nicegram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicegram/Nicegram-Android"><b>nicegram/Nicegram-Android</b></a><br><sub>Nicegram for Android — an independent Telegram client with Nicegram-specific integrations.</sub></td>
+<td><img src="https://github.com/erkexzcx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkexzcx/stoppropaganda"><b>erkexzcx/stoppropaganda</b></a> <sub>archived</sub><br><sub>A special DOS application to stop pro-Russian aggression websites. Support Ukraine!</sub></td>
 <td align="right"><b>440</b></td>
-<td align="right">96</td>
-<td>Java</td>
+<td align="right">64</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 287 stars; 126 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 287 stars; 134 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

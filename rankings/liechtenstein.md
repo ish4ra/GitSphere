@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 26 Nov 2026 | <a href="../data/LI.json">JSON</a> |
+| 🟡 Provisional | **10** | 26 Nov 2026 | <a href="../data/LI.json">JSON</a> |
 
 </div>
 
@@ -77,6 +77,20 @@
 <td align="right">23</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/elixir-node"><b>aeternity/elixir-node</b></a><br><sub>Elixir full node implementation of the aeternity specification</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">37</td>
+<td>Elixir</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/protocol"><b>aeternity/protocol</b></a><br><sub>Specification of the æternity blockchain protocol</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">73</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -85,8 +99,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 221 stars; 8 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 211 stars; 10 attributed candidates are tracked.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

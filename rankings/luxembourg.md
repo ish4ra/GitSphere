@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **75** | 26 Nov 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟡 Provisional | **84** | 26 Nov 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/fmind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fmind/cookiecutter-mlops-package"><b>fmind/cookiecutter-mlops-package</b></a><br><sub>Start building and deploying Python packages and Docker images for MLOps tasks.</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>444</b></td>
 <td align="right">56</td>
 <td>Python</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/SvenGDK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvenGDK/PS-Multi-Tools"><b>SvenGDK/PS-Multi-Tools</b></a><br><sub>Backup manager with utilities for PS1, PS2, PSX (DVR), PS3, PS4, PS5, PSP &amp; PS Vita, containing downloads for homebrew,…</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">30</td>
 <td>C#</td>
 </tr>
@@ -546,6 +546,69 @@
 <td align="right">51</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/space_robotics_bench"><b>AndrejOrsula/space&#95;robotics&#95;bench</b></a><br><sub>Robot Learning Beyond Earth</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">31</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/SvenGDK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvenGDK/XboxMediaUSB"><b>SvenGDK/XboxMediaUSB</b></a> <sub>archived</sub><br><sub>Creates a new drive for Xbox consoles or adds missing permissions.</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">21</td>
+<td>Visual Basic .NET</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/practical-aspects-of-stylegan2-training"><b>l4rz/practical-aspects-of-stylegan2-training</b></a><br><sub>I have trained StyleGAN2 from scratch with a dataset of female portraits at 1024px resolution.</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/BESSER-PEARL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BESSER-PEARL/BESSER"><b>BESSER-PEARL/BESSER</b></a><br><sub>Reliable agentic development combining low-code and AI. Built with Python. Create your UML models or describe your app.…</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">46</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/ticruz38.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ticruz38/svelte-sheets"><b>ticruz38/svelte-sheets</b></a><br><sub>Blazing fast excel sheets in the browser, hugely inspired by JExcel, built with Svelte and XLSX.</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">16</td>
+<td>Svelte</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/onchain-id.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onchain-id/solidity"><b>onchain-id/solidity</b></a><br><sub>Smart Contracts for secure Blockchain Identities, implementation of the ERC734 and ERC735 proposal standards.</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">68</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/globchastyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globchastyy/SwiftUIImageEffects"><b>globchastyy/SwiftUIImageEffects</b></a><br><sub>Swift port of Apple UIImage+UIImageEffecs category.</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">39</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/dtonhofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dtonhofer/prolog_notes"><b>dtonhofer/prolog&#95;notes</b></a><br><sub>Some notes taken while working on Prolog</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">26</td>
+<td>Prolog</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/mchekin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mchekin/rpg"><b>mchekin/rpg</b></a><br><sub>Online Role Playing Game (based on Laravel)</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">51</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -554,8 +617,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 222 stars; 75 attributed candidates are tracked.
-- 73 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 208 stars; 84 attributed candidates are tracked.
+- 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

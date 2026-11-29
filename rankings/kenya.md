@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **83** | 26 Nov 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟡 Provisional | **90** | 26 Nov 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Njengah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njengah/claude-code-cheat-sheet"><b>Njengah/claude-code-cheat-sheet</b></a><br><sub>Ultimate collection of Claude Code tips, tricks, hacks, and workflows that you can use to master Claude Code in minutes</sub></td>
-<td align="right"><b>2,004</b></td>
+<td align="right"><b>2,001</b></td>
 <td align="right">279</td>
 <td>—</td>
 </tr>
@@ -73,13 +73,13 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/franceking1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franceking1/Flash-Md-V3"><b>franceking1/Flash-Md-V3</b></a><br><sub>Feel Free To Use FLASH-MD, Remember To STAR🌟 The Repo before Forking</sub></td>
-<td align="right"><b>1,787</b></td>
-<td align="right">6,402</td>
+<td align="right"><b>1,788</b></td>
+<td align="right">6,405</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/Benexl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benexl/yt-x"><b>Benexl/yt-x</b></a><br><sub>Posix script to browse youtube plus other yt-dlp supported sites from your terminal (fzf) or app launcher (rofi) with o…</sub></td>
+<td><img src="https://github.com/Benexl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benexl/yt-x"><b>Benexl/yt-x</b></a> <sub>archived</sub><br><sub>Posix script to browse youtube plus other yt-dlp supported sites from your terminal (fzf) or app launcher (rofi) with o…</sub></td>
 <td align="right"><b>1,695</b></td>
 <td align="right">82</td>
 <td>Shell</td>
@@ -227,14 +227,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SilvaTechB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SilvaTechB/silva-md-bot"><b>SilvaTechB/silva-md-bot</b></a><br><sub>Silva MD Bot is a smart tool that enhances your WhatsApp experience by automating interactions and offering useful feat…</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">1,920</td>
+<td align="right"><b>424</b></td>
+<td align="right">1,919</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/pluspeople.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pluspeople/pesaPi"><b>pluspeople/pesaPi</b></a><br><sub>PesaPI is an API for mobile money systems across Africa. Using PesaPI you can save considerable time and effort when in…</sub></td>
-<td align="right"><b>419</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">241</td>
 <td>PHP</td>
 </tr>
@@ -602,6 +602,55 @@
 <td align="right">68</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/Rogendo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rogendo/Mental-health-Chatbot"><b>Rogendo/Mental-health-Chatbot</b></a><br><sub>This is a MULTILINGUAL bot designed to provide emotional support and assistance to individuals struggling with mental h…</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">93</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/jumaallan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jumaallan/android-mpesa-api"><b>jumaallan/android-mpesa-api</b></a> <sub>archived</sub><br><sub>Android MPESA SDK Library to provide smooth MPESA Experience in Android - Dubbed Daraja</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">191</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/iamckn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamckn/backdoors"><b>iamckn/backdoors</b></a><br><sub>Simple linux backdoors and hiding techniques</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">64</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/danvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danvick/flutter_boilerplate"><b>danvick/flutter&#95;boilerplate</b></a><br><sub>My starter template for Flutter Android and iOS apps.</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">42</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/sammymwangangi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sammymwangangi/TALL-Dashboard"><b>sammymwangangi/TALL-Dashboard</b></a><br><sub>Tailwind CSS + AlpineJS + Laravel + Livewire dashboard (WIP)</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">30</td>
+<td>Blade</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/alanorth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alanorth/hugo-theme-bootstrap4-blog"><b>alanorth/hugo-theme-bootstrap4-blog</b></a><br><sub>A blogging-centric Bootstrap v4 theme for the Hugo static site generator.</sub></td>
+<td align="right"><b>206</b></td>
+<td align="right">124</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/kelvinndmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelvinndmo/ke-accountability"><b>kelvinndmo/ke-accountability</b></a><br><sub>Public tallying system, by developers for the people</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">57</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -610,8 +659,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 218 stars; 83 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 204 stars; 90 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

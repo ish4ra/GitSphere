@@ -1908,7 +1908,7 @@
 <td align="right">270</td>
 <td><a href="https://github.com/Uldy-USDBOT"><img src="https://avatars.githubusercontent.com/u/273348295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uldy-USDBOT"><b>ULDY</b></a><br><sub>&#64;Uldy-USDBOT</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">47</td>
+<td align="right">51</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>

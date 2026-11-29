@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 26 Nov 2026 | <a href="../data/BM.json">JSON</a> |
+| 🟡 Provisional | **10** | 27 Nov 2026 | <a href="../data/BM.json">JSON</a> |
 
 </div>
 
@@ -46,13 +46,13 @@
 <td align="right">4</td>
 <td><img src="https://github.com/404name.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/404name/winter"><b>404name/winter</b></a><br><sub>C语言 课程设计+大作业+小程序集，纯字符画逻辑实现【笔记本电脑，哔哩哔哩移动端，超级玛丽，QQ，绝地求生等】让C语言课设不仅仅局限于图书馆管理系统！配套视频演示，代码均通过自己思考无任何参考实现，规范性只能说是相当于我大一的标准，欢迎分…</sub></td>
 <td align="right"><b>447</b></td>
-<td align="right">123</td>
+<td align="right">122</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1"><b>DesktopECHO/Pi-Hole-for-WSL1</b></a><br><sub>Ad-blocking DNS server for Windows • Unbound pre-configured • Deploy in minutes • Does not require hypervisor or docker</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>443</b></td>
 <td align="right">64</td>
 <td>Batchfile</td>
 </tr>
@@ -84,6 +84,13 @@
 <td align="right">23</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/kWSL"><b>DesktopECHO/kWSL</b></a><br><sub>KDE Neon 6.0 installer for WSL1 or WSL2.</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">50</td>
+<td>Batchfile</td>
+</tr>
 </tbody>
 </table>
 
@@ -92,9 +99,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 239 stars; 9 attributed candidates are tracked.
-- 119 multi-repository owners are queued for expansion.
-- **Location discovery:** term 6 of 21 in round 1.
+- **Cutoff:** the last listed repository has 207 stars; 10 attributed candidates are tracked.
+- 117 multi-repository owners are queued for expansion.
+- **Location discovery:** term 9 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

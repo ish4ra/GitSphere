@@ -977,7 +977,7 @@
 <td align="right">137</td>
 <td><a href="https://github.com/kaikaisd"><img src="https://avatars.githubusercontent.com/u/16899686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaikaisd"><b>Dannis Cheang</b></a><br><sub>&#64;kaikaisd</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>

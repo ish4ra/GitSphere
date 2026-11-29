@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **52** | 26 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟡 Provisional | **57** | 26 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/react-pro-sidebar"><b>azouaoui-med/react-pro-sidebar</b></a><br><sub>React Pro Sidebar provides a set of components for creating high level and customizable side navigation</sub></td>
-<td align="right"><b>1,791</b></td>
+<td align="right"><b>1,790</b></td>
 <td align="right">398</td>
 <td>TypeScript</td>
 </tr>
@@ -199,30 +199,30 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/sales-outreach-automation-langgraph"><b>kaymen99/sales-outreach-automation-langgraph</b></a><br><sub>Automate lead research, qualification, and outreach with AI agents and Langgraph, creating personalized messaging and c…</sub></td>
-<td align="right"><b>417</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">96</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/yuroyami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuroyami/syncplay-mobile"><b>yuroyami/syncplay-mobile</b></a><br><sub>📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android and iOS. Watch stuff in sync with your friends.…</sub></td>
+<td align="right"><b>410</b></td>
+<td align="right">21</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/ipenywis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ipenywis/react-nestjs-full-web-app"><b>ipenywis/react-nestjs-full-web-app</b></a><br><sub>Full React with Nestjs/Nodejs Web Application deployed on Hostinger with docker and docker-compose</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">210</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/SubEnum"><b>bing0o/SubEnum</b></a><br><sub>bash script for Subdomain Enumeration</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">75</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/yuroyami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuroyami/syncplay-mobile"><b>yuroyami/syncplay-mobile</b></a><br><sub>📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android and iOS. Watch stuff in sync with your friends.…</sub></td>
-<td align="right"><b>408</b></td>
-<td align="right">20</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -385,6 +385,41 @@
 <td align="right">31</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/GeekAbdelouahed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeekAbdelouahed/flutter-reaction-button"><b>GeekAbdelouahed/flutter-reaction-button</b></a><br><sub>Flutter Reaction Button is a customizable Flutter package that allows you to easily create interactive buttons with rea…</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">82</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/ibilux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibilux/MobyDroid"><b>ibilux/MobyDroid</b></a><br><sub>Android Device Manager with a Graphic User Interface (GUI) – Manage Android on Linux, Windows and MacOS.</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">19</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/angular-pro-sidebar"><b>azouaoui-med/angular-pro-sidebar</b></a><br><sub>Responsive sidebar template with dropdown menu built with angular 7 and bootstrap 4</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">128</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/CVE-2024-23897"><b>h4x0r-dz/CVE-2024-23897</b></a><br><sub>CVE-2024-23897</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">35</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/RCE-Exploit-in-BIG-IP"><b>h4x0r-dz/RCE-Exploit-in-BIG-IP</b></a></td>
+<td align="right"><b>205</b></td>
+<td align="right">69</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -393,8 +428,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 219 stars; 52 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 205 stars; 57 attributed candidates are tracked.
+- 97 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

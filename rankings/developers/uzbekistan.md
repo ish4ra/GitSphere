@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Rakhimjon"><img src="https://avatars.githubusercontent.com/u/22024327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rakhimjon"><b>Rakhim Abdullayev</b></a><br><sub>&#64;Rakhimjon</sub></td>
-<td align="right"><b>502</b></td>
-<td align="right">285</td>
+<td align="right"><b>499</b></td>
+<td align="right">286</td>
 <td><sub>Tashkent</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/codeby-umar"><img src="https://avatars.githubusercontent.com/u/175531987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeby-umar"><b>Muhammad Umar</b></a><br><sub>&#64;codeby-umar</sub></td>
-<td align="right"><b>475</b></td>
+<td align="right"><b>479</b></td>
 <td align="right">27</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/ShoiraTa"><img src="https://avatars.githubusercontent.com/u/77038610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShoiraTa"><b>Shoira</b></a><br><sub>&#64;ShoiraTa</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>276</b></td>
 <td align="right">67</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
@@ -800,24 +800,24 @@
 </tr>
 <tr>
 <td align="right">112</td>
+<td><a href="https://github.com/arsLan4k1390"><img src="https://avatars.githubusercontent.com/u/65973611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsLan4k1390"><b>Arslan Khadjibudinov</b></a><br><sub>&#64;arsLan4k1390</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">10</td>
+<td><sub>Samarkand, Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">113</td>
 <td><a href="https://github.com/Botir"><img src="https://avatars.githubusercontent.com/u/4236508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Botir"><b>Botir</b></a><br><sub>&#64;Botir</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">9</td>
 <td><sub>Uzbekistan Tashkent</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/raheemadamboev"><img src="https://avatars.githubusercontent.com/u/67774375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raheemadamboev"><b>Raheem</b></a><br><sub>&#64;raheemadamboev</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">296</td>
 <td><sub>Tashkent</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/arsLan4k1390"><img src="https://avatars.githubusercontent.com/u/65973611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsLan4k1390"><b>Arslan Khadjibudinov</b></a><br><sub>&#64;arsLan4k1390</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">10</td>
-<td><sub>Samarkand, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">115</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/RU.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/RU.json">JSON</a> |
 
 </div>
 
@@ -486,7 +486,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/dreddsa5dies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreddsa5dies/goHackTools"><b>dreddsa5dies/goHackTools</b></a><br><sub>Hacker tools on Go (Golang)</sub></td>
-<td align="right"><b>2,191</b></td>
+<td align="right"><b>2,192</b></td>
 <td align="right">373</td>
 <td>Go</td>
 </tr>
@@ -507,37 +507,37 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/red-prig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/red-prig/fpPS4"><b>red-prig/fpPS4</b></a><br><sub>PS4 compatibility layer (emulator) on Free Pascal</sub></td>
-<td align="right"><b>2,128</b></td>
-<td align="right">152</td>
+<td align="right"><b>2,124</b></td>
+<td align="right">151</td>
 <td>Pascal</td>
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/shivaya-dav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shivaya-dav/DogeRat"><b>shivaya-dav/DogeRat</b></a><br><sub>A multifunctional Telegram based Android RAT without port forwarding.</sub></td>
+<td align="right"><b>2,118</b></td>
+<td align="right">1,735</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/milabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milabs/awesome-linux-rootkits"><b>milabs/awesome-linux-rootkits</b></a><br><sub>awesome-linux-rootkits</sub></td>
 <td align="right"><b>2,118</b></td>
 <td align="right">264</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/shivaya-dav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shivaya-dav/DogeRat"><b>shivaya-dav/DogeRat</b></a><br><sub>A multifunctional Telegram based Android RAT without port forwarding.</sub></td>
-<td align="right"><b>2,113</b></td>
-<td align="right">1,735</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">73</td>
-<td><img src="https://github.com/VladislavEremeev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VladislavEremeev/QA_bible"><b>VladislavEremeev/QA&#95;bible</b></a><br><sub>“Библия QA” - это обновляемая база знаний объемом 560+ страниц</sub></td>
-<td align="right"><b>2,109</b></td>
-<td align="right">722</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><img src="https://github.com/KEV0143.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KEV0143/Telegram-MedicalBot"><b>KEV0143/Telegram-MedicalBot</b></a><br><sub>Система поддержки пользователей в Telegram: обработка пользовательских вопросов через тикет-систему и генерация ответов…</sub></td>
 <td align="right"><b>2,109</b></td>
 <td align="right">0</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/VladislavEremeev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VladislavEremeev/QA_bible"><b>VladislavEremeev/QA&#95;bible</b></a><br><sub>“Библия QA” - это обновляемая база знаний объемом 560+ страниц</sub></td>
+<td align="right"><b>2,108</b></td>
+<td align="right">723</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/pConst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pConst/basic_verilog"><b>pConst/basic&#95;verilog</b></a><br><sub>Must-have verilog systemverilog modules</sub></td>
-<td align="right"><b>2,035</b></td>
+<td align="right"><b>2,036</b></td>
 <td align="right">423</td>
 <td>Verilog</td>
 </tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/unlight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unlight/tailwind-components"><b>unlight/tailwind-components</b></a><br><sub>Collection of components found on the internet</sub></td>
-<td align="right"><b>2,018</b></td>
+<td align="right"><b>2,019</b></td>
 <td align="right">231</td>
 <td>TypeScript</td>
 </tr>
@@ -598,29 +598,29 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/rekryt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rekryt/iplist"><b>rekryt/iplist</b></a><br><sub>IP Address Collection and Management Service with multiple output formats: mikrotik, json, text, ipset, nfset, clashx,…</sub></td>
-<td align="right"><b>1,949</b></td>
+<td align="right"><b>1,956</b></td>
 <td align="right">60</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/m4dEngi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m4dEngi/RemotePlayWhatever"><b>m4dEngi/RemotePlayWhatever</b></a><br><sub>Tiny application that lets you force remote play together any game you have in your steam library including non-steam o…</sub></td>
+<td align="right"><b>1,944</b></td>
+<td align="right">70</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/RD17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RD17/ambar"><b>RD17/ambar</b></a> <sub>archived</sub><br><sub>:mag: Ambar: Document Search Engine</sub></td>
 <td align="right"><b>1,943</b></td>
 <td align="right">362</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/m4dEngi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m4dEngi/RemotePlayWhatever"><b>m4dEngi/RemotePlayWhatever</b></a><br><sub>Tiny application that lets you force remote play together any game you have in your steam library including non-steam o…</sub></td>
-<td align="right"><b>1,942</b></td>
-<td align="right">69</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">86</td>
 <td><img src="https://github.com/massivemadness.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massivemadness/Squircle-CE"><b>massivemadness/Squircle-CE</b></a><br><sub>👨💻 Squircle CE is a fast and free multi-language code editor for Android</sub></td>
-<td align="right"><b>1,910</b></td>
-<td align="right">173</td>
+<td align="right"><b>1,913</b></td>
+<td align="right">172</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -661,23 +661,23 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/shuchkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shuchkin/simplexlsx"><b>shuchkin/simplexlsx</b></a><br><sub>Parse and retrieve data from Excel XLSx files</sub></td>
-<td align="right"><b>1,830</b></td>
+<td align="right"><b>1,831</b></td>
 <td align="right">482</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/OBenner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OBenner/data-engineering-interview-questions"><b>OBenner/data-engineering-interview-questions</b></a><br><sub>More than 2000+ Data engineer interview questions.</sub></td>
+<td align="right"><b>1,830</b></td>
+<td align="right">583</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/HoShiMin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HoShiMin/Kernel-Bridge"><b>HoShiMin/Kernel-Bridge</b></a><br><sub>Windows kernel hacking framework, driver template, hypervisor and API written on C++</sub></td>
 <td align="right"><b>1,826</b></td>
 <td align="right">399</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/OBenner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OBenner/data-engineering-interview-questions"><b>OBenner/data-engineering-interview-questions</b></a><br><sub>More than 2000+ Data engineer interview questions.</sub></td>
-<td align="right"><b>1,824</b></td>
-<td align="right">582</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -688,22 +688,22 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/mishamyrt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishamyrt/Lilex"><b>mishamyrt/Lilex</b></a><br><sub>🤘Open source programming font</sub></td>
+<td align="right"><b>1,819</b></td>
+<td align="right">26</td>
+<td>Astro</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/strongself.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/strongself/Generamba"><b>strongself/Generamba</b></a><br><sub>This codegenerator is too brilliant to be real!</sub></td>
 <td align="right"><b>1,805</b></td>
 <td align="right">176</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/mishamyrt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishamyrt/Lilex"><b>mishamyrt/Lilex</b></a><br><sub>🤘Open source programming font</sub></td>
-<td align="right"><b>1,805</b></td>
-<td align="right">26</td>
-<td>Astro</td>
-</tr>
-<tr>
 <td align="right">98</td>
 <td><img src="https://github.com/vm03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vm03/payload_dumper"><b>vm03/payload&#95;dumper</b></a><br><sub>Android OTA payload dumper</sub></td>
-<td align="right"><b>1,801</b></td>
+<td align="right"><b>1,803</b></td>
 <td align="right">323</td>
 <td>Python</td>
 </tr>
@@ -711,13 +711,13 @@
 <td align="right">99</td>
 <td><img src="https://github.com/disintegration.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintegration/gift"><b>disintegration/gift</b></a><br><sub>Go Image Filtering Toolkit</sub></td>
 <td align="right"><b>1,798</b></td>
-<td align="right">125</td>
+<td align="right">126</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/yandexdataschool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandexdataschool/Practical_DL"><b>yandexdataschool/Practical&#95;DL</b></a><br><sub>DL course co-developed by YSDA, HSE and Skoltech</sub></td>
-<td align="right"><b>1,791</b></td>
+<td align="right"><b>1,792</b></td>
 <td align="right">658</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,791 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,792 stars; 150 attributed candidates are tracked.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

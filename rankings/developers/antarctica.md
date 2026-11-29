@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">136</td>
+<td align="right">137</td>
 <td><sub>🇦🇶</sub></td>
 </tr>
 <tr>
@@ -366,16 +366,16 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/Sup2point0"><img src="https://avatars.githubusercontent.com/u/102817779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a><br><sub>&#64;Sup2point0</sub></td>
+<td><a href="https://github.com/echo108471"><img src="https://avatars.githubusercontent.com/u/66149270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/echo108471"><b>Eugene Cho</b></a><br><sub>&#64;echo108471</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">48</td>
+<td align="right">16</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/echo108471"><img src="https://avatars.githubusercontent.com/u/66149270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/echo108471"><b>Eugene Cho</b></a><br><sub>&#64;echo108471</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/Sup2point0"><img src="https://avatars.githubusercontent.com/u/102817779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a><br><sub>&#64;Sup2point0</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">48</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

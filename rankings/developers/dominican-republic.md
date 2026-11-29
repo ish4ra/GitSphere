@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 23 Nov 2026 | <a href="../../data/developers/DO.json">JSON</a> |
+| 🟡 Provisional | **410** | 24 Nov 2026 | <a href="../../data/developers/DO.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/LeomarisReyes"><img src="https://avatars.githubusercontent.com/u/35940594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeomarisReyes"><b>Leomaris Reyes</b></a><br><sub>&#64;LeomarisReyes</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">75</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>

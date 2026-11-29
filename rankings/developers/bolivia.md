@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ospfranco"><b>Oscar Franco</b></a><br><sub>&#64;ospfranco</sub></td>
 <td align="right"><b>581</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/Mats2208"><img src="https://avatars.githubusercontent.com/u/197782816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mats2208"><b>Mateo Andres Soto Gareca</b></a><br><sub>&#64;Mats2208</sub></td>
-<td align="right"><b>17</b></td>
+<td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
 </tr>

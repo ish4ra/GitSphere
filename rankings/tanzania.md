@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 26 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **25** | 26 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/utron"><b>gernest/utron</b></a> <sub>archived</sub><br><sub>A lightweight MVC framework for Go(Golang)</sub></td>
-<td align="right"><b>2,210</b></td>
+<td align="right"><b>2,209</b></td>
 <td align="right">145</td>
 <td>Go</td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/worldview"><b>nasa-gibs/worldview</b></a><br><sub>Interactive interface for browsing global, full-resolution satellite imagery</sub></td>
-<td align="right"><b>1,977</b></td>
+<td align="right"><b>1,978</b></td>
 <td align="right">360</td>
 <td>JavaScript</td>
 </tr>
@@ -175,6 +175,27 @@
 <td align="right">39</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/gibs-web-examples"><b>nasa-gibs/gibs-web-examples</b></a><br><sub>Examples of using GIBS with various web mapping libraries</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">74</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/hero"><b>gernest/hero</b></a> <sub>archived</sub><br><sub>&#91;NO LONGER MAINTAINED} oauth 2 server implementation in Go</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">11</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/onearth"><b>nasa-gibs/onearth</b></a><br><sub>High-performance web services for tiled raster imagery and vector tiles</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">53</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -183,8 +204,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 220 stars; 22 attributed candidates are tracked.
-- 114 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 209 stars; 25 attributed candidates are tracked.
+- 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
