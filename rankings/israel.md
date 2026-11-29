@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/IL.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/IL.json">JSON</a> |
 
 </div>
 
@@ -682,8 +682,8 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/ealush.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ealush/emoji-picker-react"><b>ealush/emoji-picker-react</b></a><br><sub>The most popular emoji picker for React — plug and play out of the box, or bring your own style system (Tailwind, shadc…</sub></td>
-<td align="right"><b>1,477</b></td>
-<td align="right">212</td>
+<td align="right"><b>1,478</b></td>
+<td align="right">214</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -696,8 +696,8 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
-<td align="right"><b>1,460</b></td>
-<td align="right">234</td>
+<td align="right"><b>1,467</b></td>
+<td align="right">235</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -709,17 +709,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/creotip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creotip/vue-particles"><b>creotip/vue-particles</b></a><br><sub>Vue.js component for particles backgrounds ✨</sub></td>
+<td align="right"><b>1,432</b></td>
+<td align="right">189</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/donno2048.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donno2048/snake"><b>donno2048/snake</b></a><br><sub>A 54 bytes snake game in x86 assembly</sub></td>
 <td align="right"><b>1,432</b></td>
 <td align="right">45</td>
 <td>Assembly</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/creotip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creotip/vue-particles"><b>creotip/vue-particles</b></a><br><sub>Vue.js component for particles backgrounds ✨</sub></td>
-<td align="right"><b>1,431</b></td>
-<td align="right">189</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,431 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,432 stars; 150 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

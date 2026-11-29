@@ -709,51 +709,51 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/wilwad"><img src="https://avatars.githubusercontent.com/u/685767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilwad"><b>William Sengdara</b></a><br><sub>&#64;wilwad</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">32</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/xdcron"><img src="https://avatars.githubusercontent.com/u/132770466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xdcron"><b>Caleb</b></a><br><sub>&#64;xdcron</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">30</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">100</td>
 <td><a href="https://github.com/rvs1257"><img src="https://avatars.githubusercontent.com/u/5717200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rvs1257"><b>Rudi Steinbach</b></a><br><sub>&#64;rvs1257</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">16</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">101</td>
 <td><a href="https://github.com/muna-kaurimuje"><img src="https://avatars.githubusercontent.com/u/55699339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muna-kaurimuje"><b>Vemuna Kaurimuje</b></a><br><sub>&#64;muna-kaurimuje</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">9</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">102</td>
 <td><a href="https://github.com/DukeKempel"><img src="https://avatars.githubusercontent.com/u/14172094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DukeKempel"><b>DukeKempel</b></a><br><sub>&#64;DukeKempel</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">103</td>
 <td><a href="https://github.com/Patritious"><img src="https://avatars.githubusercontent.com/u/131716775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patritious"><b>Patrick Absai</b></a><br><sub>&#64;Patritious</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">104</td>
 <td><a href="https://github.com/freeman-ipumbu"><img src="https://avatars.githubusercontent.com/u/314159354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freeman-ipumbu"><b>Freeman Ipumbu</b></a><br><sub>&#64;freeman-ipumbu</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">40</td>
+<td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">105</td>
+<td><a href="https://github.com/wilwad"><img src="https://avatars.githubusercontent.com/u/685767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilwad"><b>William Sengdara</b></a><br><sub>&#64;wilwad</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">32</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>

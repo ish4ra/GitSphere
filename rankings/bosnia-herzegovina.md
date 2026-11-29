@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **46** | 26 Nov 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **48** | 27 Nov 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/berbicanes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berbicanes/apiark"><b>berbicanes/apiark</b></a><br><sub>Privacy-first API platform built with Tauri v2. No login, no cloud, ~60 MB RAM. A lightweight Postman alternative.</sub></td>
-<td align="right"><b>1,305</b></td>
+<td align="right"><b>1,304</b></td>
 <td align="right">84</td>
 <td>TypeScript</td>
 </tr>
@@ -343,6 +343,20 @@
 <td align="right">37</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/ribice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ribice/goch"><b>ribice/goch</b></a><br><sub>Self hosted live chat server written in Go</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">31</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/xiprox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiprox/MarkView"><b>xiprox/MarkView</b></a><br><sub>An android custom view that displays a circle with a colored arc given a mark</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">27</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -351,7 +365,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 204 stars; 46 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 198 stars; 48 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

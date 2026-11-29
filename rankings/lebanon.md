@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 27 Nov 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **15** | 27 Nov 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -119,6 +119,13 @@
 <td align="right">33</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/munchy-bytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munchy-bytes/FreeDevCertifications"><b>munchy-bytes/FreeDevCertifications</b></a><br><sub>A list of professional certifications provided at no cost.</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">14</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 208 stars; 14 attributed candidates are tracked.
-- 115 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 198 stars; 15 attributed candidates are tracked.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

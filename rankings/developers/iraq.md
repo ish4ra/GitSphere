@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/tatsumoto-ren"><img src="https://avatars.githubusercontent.com/u/69171671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatsumoto-ren"><b>Ren Tatsumoto</b></a><br><sub>&#64;tatsumoto-ren</sub></td>
-<td align="right"><b>766</b></td>
+<td align="right"><b>765</b></td>
 <td align="right">13</td>
 <td><sub>Baghdad</sub></td>
 </tr>
@@ -94,14 +94,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/codenashwan"><img src="https://avatars.githubusercontent.com/u/35005761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codenashwan"><b>Nashwan Abdullah</b></a><br><sub>&#64;codenashwan</sub></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>507</b></td>
 <td align="right">13</td>
 <td><sub>Iraq/Sulaymaniyah</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/yousifnimah"><img src="https://avatars.githubusercontent.com/u/16071412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousifnimah"><b>Yousif N. Abbas</b></a><br><sub>&#64;yousifnimah</sub></td>
-<td align="right"><b>460</b></td>
+<td align="right"><b>461</b></td>
 <td align="right">29</td>
 <td><sub>Iraq</sub></td>
 </tr>

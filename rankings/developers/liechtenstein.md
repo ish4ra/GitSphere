@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/msanft"><img src="https://avatars.githubusercontent.com/u/58110325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msanft"><b>Moritz Sanft</b></a><br><sub>&#64;msanft</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">69</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/michi-dev"><img src="https://avatars.githubusercontent.com/u/60227869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michi-dev"><b>Michael Schädler</b></a><br><sub>&#64;michi-dev</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
@@ -478,17 +478,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/melvin-v-w"><img src="https://avatars.githubusercontent.com/u/8599198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melvin-v-w"><b>Melvin Weninger</b></a><br><sub>&#64;melvin-v-w</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">9</td>
-<td><sub>Liechtenstein</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/Fabiom06"><img src="https://avatars.githubusercontent.com/u/96116983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fabiom06"><b>Fabio Matt</b></a><br><sub>&#64;Fabiom06</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Vaduz, Liechtenstein</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/melvin-v-w"><img src="https://avatars.githubusercontent.com/u/8599198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melvin-v-w"><b>Melvin Weninger</b></a><br><sub>&#64;melvin-v-w</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">8</td>
+<td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>

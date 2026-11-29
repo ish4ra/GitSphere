@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 26 Nov 2026 | <a href="../data/GG.json">JSON</a> |
+| 🟡 Provisional | **5** | 28 Nov 2026 | <a href="../data/GG.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/tris203.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tris203/precognition.nvim"><b>tris203/precognition.nvim</b></a><br><sub>💭👀precognition.nvim - Precognition uses virtual text and gutter signs to show available motions.</sub></td>
-<td align="right"><b>1,388</b></td>
+<td align="right"><b>1,389</b></td>
 <td align="right">17</td>
 <td>Lua</td>
 </tr>
@@ -65,8 +65,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 212 stars; 5 attributed candidates are tracked.
-- 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 8 of 24 in round 1.
+- 83 multi-repository owners are queued for expansion.
+- **Location discovery:** term 11 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

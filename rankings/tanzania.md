@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 26 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **26** | 27 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/alright"><b>Kalebu/alright</b></a><br><sub>Python wrapper for WhatsApp web-based on selenium</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>393</b></td>
 <td align="right">117</td>
 <td>Python</td>
 </tr>
@@ -196,6 +196,13 @@
 <td align="right">53</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/shamiraty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shamiraty/Streamlit-Dashboard-Descriptive-Analytics-with-MYSQL"><b>shamiraty/Streamlit-Dashboard-Descriptive-Analytics-with-MYSQL</b></a><br><sub>Streamlit Dashboard Descriptive Analytics with MYSQL</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">123</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,8 +211,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 209 stars; 25 attributed candidates are tracked.
-- 113 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 202 stars; 26 attributed candidates are tracked.
+- 110 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

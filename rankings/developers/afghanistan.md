@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/SanaTameem"><img src="https://avatars.githubusercontent.com/u/71990110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanaTameem"><b>Sana Tameem</b></a><br><sub>&#64;SanaTameem</sub></td>
-<td align="right"><b>432</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">58</td>
 <td><sub>Kabul-Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UstadYasin"><b>Muhammad Yasin Jamal</b></a><br><sub>&#64;UstadYasin</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">18</td>
 <td><sub>Kabul</sub></td>
 </tr>
@@ -233,31 +233,31 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/MOwaisAzizi"><img src="https://avatars.githubusercontent.com/u/153943409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MOwaisAzizi"><b>Mohammad Owais Azizi</b></a><br><sub>&#64;MOwaisAzizi</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">9</td>
-<td><sub>Herat, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/ShafiqSadat"><img src="https://avatars.githubusercontent.com/u/22668836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShafiqSadat"><b>Shafiq Sadat</b></a><br><sub>&#64;ShafiqSadat</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">123</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/ahmadjoya"><img src="https://avatars.githubusercontent.com/u/35627961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadjoya"><b>Ahmad Joya</b></a><br><sub>&#64;ahmadjoya</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">21</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/danishyarkhwork"><img src="https://avatars.githubusercontent.com/u/131935615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danishyarkhwork"><b>Khalid Danishyar</b></a><br><sub>&#64;danishyarkhwork</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">34</td>
 <td><sub>Kabul, Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/MOwaisAzizi"><img src="https://avatars.githubusercontent.com/u/153943409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MOwaisAzizi"><b>Mohammad Owais Azizi</b></a><br><sub>&#64;MOwaisAzizi</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">9</td>
+<td><sub>Herat, Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>

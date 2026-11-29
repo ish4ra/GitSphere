@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 26 Nov 2026 | <a href="../data/GI.json">JSON</a> |
+| 🟡 Provisional | **11** | 27 Nov 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/TokenMarketNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenMarketNet/smart-contracts"><b>TokenMarketNet/smart-contracts</b></a><br><sub>Ethereum smart contracts for security and utility tokens</sub></td>
-<td align="right"><b>1,320</b></td>
+<td align="right"><b>1,319</b></td>
 <td align="right">555</td>
 <td>Python</td>
 </tr>
@@ -91,6 +91,13 @@
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/pm-contracts"><b>gnosis/pm-contracts</b></a><br><sub>Collection of smart contracts for the Gnosis prediction market platform.</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">64</td>
+<td>Solidity</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,9 +106,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 211 stars; 10 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 193 stars; 11 attributed candidates are tracked.
 - 120 multi-repository owners are queued for expansion.
-- **Location discovery:** term 6 of 14 in round 1.
+- **Location discovery:** term 9 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

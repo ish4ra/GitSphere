@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 22 Nov 2026 | <a href="../../data/contributors/CF.json">JSON</a> |
+| 🟡 Provisional | **13** | 23 Nov 2026 | <a href="../../data/contributors/CF.json">JSON</a> |
 
 </div>
 
@@ -122,6 +122,24 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/Elsoldat"><img src="https://avatars.githubusercontent.com/u/276307872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elsoldat"><b>NERY CHANEL</b></a><br><sub>&#64;Elsoldat · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/nguerekamba"><img src="https://avatars.githubusercontent.com/u/130383475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nguerekamba"><b>NGUEREKAMBA Berenger Pestige</b></a><br><sub>&#64;nguerekamba · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -129,7 +147,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 29 of 33 discovered developers (4 awaiting measurement).
+- **Measured:** 33 of 33 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 12 of 59 in round 1.

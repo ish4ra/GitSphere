@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **57** | 26 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟡 Provisional | **61** | 27 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/abdallahmehiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahmehiz/mpvKt"><b>abdallahmehiz/mpvKt</b></a><br><sub>A media player for android, based on mpv-android and built with Jetpack Compose.</sub></td>
-<td align="right"><b>1,325</b></td>
+<td align="right"><b>1,327</b></td>
 <td align="right">92</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/Leaked-Credentials"><b>h4x0r-dz/Leaked-Credentials</b></a><br><sub>how to look for Leaked Credentials !</sub></td>
-<td align="right"><b>1,173</b></td>
+<td align="right"><b>1,172</b></td>
 <td align="right">153</td>
 <td>—</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/edaywalid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edaywalid/undo"><b>edaywalid/undo</b></a><br><sub>Undo what the last shell command did to the filesystem</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">14</td>
 <td>Go</td>
 </tr>
@@ -420,6 +420,34 @@
 <td align="right">69</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/yaqiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaqiin/boycott"><b>yaqiin/boycott</b></a><br><sub>A Web platform that promote ethical consumerism by providing alternatives to non-ethical products.</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">47</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/svoboda18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svoboda18/magiskboot"><b>svoboda18/magiskboot</b></a><br><sub>(dirty) MagiskBoot - Boot Image Modification Tool (Windows)</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">37</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/bash_scripting"><b>bing0o/bash&#95;scripting</b></a><br><sub>bash scripting thing!</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">65</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/Python-Scripts"><b>bing0o/Python-Scripts</b></a><br><sub>Collection of Python Scripts</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">73</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -428,8 +456,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 205 stars; 57 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 192 stars; 61 attributed candidates are tracked.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

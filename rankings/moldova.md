@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 26 Nov 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **40** | 27 Nov 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sighook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sighook/pixload"><b>sighook/pixload</b></a><br><sub>Image Payload Creating/Injecting tools</sub></td>
-<td align="right"><b>1,305</b></td>
-<td align="right">253</td>
+<td align="right"><b>1,306</b></td>
+<td align="right">252</td>
 <td>Perl</td>
 </tr>
 <tr>
@@ -294,6 +294,13 @@
 <td align="right">8</td>
 <td>Swift</td>
 </tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/coltorapps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coltorapps/builder"><b>coltorapps/builder</b></a><br><sub>React Form Builder. Headless, full-stack, typesafe, multi-platform, framework agnostic, zero dependencies, unopinionate…</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">12</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -302,8 +309,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 209 stars; 39 attributed candidates are tracked.
-- 71 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 198 stars; 40 attributed candidates are tracked.
+- 65 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

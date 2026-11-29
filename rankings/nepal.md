@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **75** | 26 Nov 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟡 Provisional | **78** | 27 Nov 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -81,13 +81,13 @@
 <td align="right">9</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/onthespot"><b>casualsnek/onthespot</b></a><br><sub>qt based music downloader written in python</sub></td>
 <td align="right"><b>1,248</b></td>
-<td align="right">216</td>
+<td align="right">215</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bishwaghimire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bishwaghimire/ai-learning-roadmaps"><b>bishwaghimire/ai-learning-roadmaps</b></a><br><sub>A complete, structured hub for learning Artificial Intelligence — covering AI, Machine Learning, Deep Learning, and Dat…</sub></td>
-<td align="right"><b>1,206</b></td>
+<td align="right"><b>1,214</b></td>
 <td align="right">138</td>
 <td>—</td>
 </tr>
@@ -262,8 +262,8 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AbhishekBarali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbhishekBarali/SpeakoFlow"><b>AbhishekBarali/SpeakoFlow</b></a><br><sub>Free, open-source offline voice dictation for Windows, macOS, and Linux. A Wispr Flow alternative with an AI assistant…</sub></td>
-<td align="right"><b>408</b></td>
-<td align="right">46</td>
+<td align="right"><b>410</b></td>
+<td align="right">47</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -546,6 +546,27 @@
 <td align="right">33</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/GaneshKhadka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GaneshKhadka/Employee-management-system-in-laravel"><b>GaneshKhadka/Employee-management-system-in-laravel</b></a><br><sub>Employee management system.This is a project based on laravel framework.You can fork it and can download or clone it.</sub></td>
+<td align="right"><b>200</b></td>
+<td align="right">93</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/chamanbravo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chamanbravo/upstat"><b>chamanbravo/upstat</b></a><br><sub>🟢 a simple open-source, self-hosted status monitoring tool</sub></td>
+<td align="right"><b>200</b></td>
+<td align="right">22</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/smaranchand.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smaranchand/bucky"><b>smaranchand/bucky</b></a><br><sub>Bucky (An automatic S3 bucket discovery tool)</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">28</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -554,8 +575,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 204 stars; 75 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 195 stars; 78 attributed candidates are tracked.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 22 Nov 2026 | <a href="../../data/developers/AO.json">JSON</a> |
+| 🟡 Provisional | **402** | 23 Nov 2026 | <a href="../../data/developers/AO.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/JoseCage"><img src="https://avatars.githubusercontent.com/u/4200487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseCage"><b>José Cage</b></a><br><sub>&#64;JoseCage</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">40</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -373,24 +373,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/manrenas"><img src="https://avatars.githubusercontent.com/u/205161418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manrenas"><b>Renato Rocha</b></a><br><sub>&#64;manrenas</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">5</td>
+<td><sub>Angola</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/camposBanvo"><img src="https://avatars.githubusercontent.com/u/146448669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/camposBanvo"><b>Campos Gonçalves Banvo</b></a><br><sub>&#64;camposBanvo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/fernando-engenheiro"><img src="https://avatars.githubusercontent.com/u/165406766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernando-engenheiro"><b>fernando-engenheiro</b></a><br><sub>&#64;fernando-engenheiro</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Luanda, Angola</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/manrenas"><img src="https://avatars.githubusercontent.com/u/205161418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manrenas"><b>Renato Rocha</b></a><br><sub>&#64;manrenas</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Angola</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/AR.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/AR.json">JSON</a> |
 
 </div>
 
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/marcosnils.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosnils/bin"><b>marcosnils/bin</b></a><br><sub>Effortless binary manager</sub></td>
-<td align="right"><b>1,323</b></td>
+<td align="right"><b>1,322</b></td>
 <td align="right">78</td>
 <td>Go</td>
 </tr>
@@ -339,15 +339,15 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/valpackett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valpackett/awesome-gtk"><b>valpackett/awesome-gtk</b></a><br><sub>List of awesome GTK (3/4) applications</sub></td>
-<td align="right"><b>1,279</b></td>
+<td align="right"><b>1,278</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/CharlesWiltgen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CharlesWiltgen/Axiom"><b>CharlesWiltgen/Axiom</b></a><br><sub>Battle-tested Claude Code skills for modern xOS (iOS, iPadOS, watchOS, tvOS) development</sub></td>
-<td align="right"><b>1,270</b></td>
-<td align="right">90</td>
+<td align="right"><b>1,276</b></td>
+<td align="right">89</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/codedgar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedgar/Puppertino"><b>codedgar/Puppertino</b></a><br><sub>A CSS framework based on Human Guidelines from apple</sub></td>
-<td align="right"><b>1,220</b></td>
+<td align="right"><b>1,221</b></td>
 <td align="right">49</td>
 <td>MDX</td>
 </tr>

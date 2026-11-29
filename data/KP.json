@@ -5,7 +5,7 @@
 "country": {"code":"KP","name":"North Korea","slug":"north-korea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":223,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":132,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":3,"terms":130,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":223,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":130,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":3,"terms":130,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOJSHucg","name":"awesome-open-gpt","nameWithOwner":"EwingYangs/awesome-open-gpt","url":"https://github.com/EwingYangs/awesome-open-gpt","description":"Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥","stars":6077,"forks":543,"primaryLanguage":"Python","license":null,"createdAt":"2023-04-03T13:05:07Z","pushedAt":"2025-05-16T10:55:24Z","archived":false,"owner":{"login":"EwingYangs","name":"Ewing","type":"User","url":"https://github.com/EwingYangs","location":"Guang Dong","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-28"},
   {"rank":2,"id":"R_kgDOMq2RnQ","name":"go-emby2openlist","nameWithOwner":"AmbitiousJun/go-emby2openlist","url":"https://github.com/AmbitiousJun/go-emby2openlist","description":"Go 语言编写的 Emby + OpenList (Alist) 网盘直链反向代理服务，深度适配阿里云盘转码播放，支持 OpenList 本地目录树生成，配置简单，DockerCompose 一键部署","stars":673,"forks":71,"primaryLanguage":"Go","license":{"spdxId":"GPL-3.0"},"createdAt":"2024-08-31T08:15:43Z","pushedAt":"2026-09-29T12:30:49Z","archived":false,"owner":{"login":"AmbitiousJun","name":"小陈","type":"User","url":"https://github.com/AmbitiousJun","location":"Guang Dong","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-28"},
@@ -17,8 +17,8 @@
   {"rank":8,"id":"MDEwOlJlcG9zaXRvcnkzNjc4MTEwNTY=","name":"Wristkey","nameWithOwner":"0x4f53/Wristkey","url":"https://github.com/0x4f53/Wristkey","description":"A free and open-source 2FA app for smartwatches.","stars":225,"forks":21,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2021-05-16T07:19:37Z","pushedAt":"2026-10-25T08:30:58Z","archived":false,"owner":{"login":"0x4f53","name":"Owais Shaikh","type":"User","url":"https://github.com/0x4f53","location":"🇰🇵 Pyongyang, North Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-29"},
   {"rank":9,"id":"R_kgDOK-Gnaw","name":"Blind-Motion-Deblurring-Survey","nameWithOwner":"VisionVerse/Blind-Motion-Deblurring-Survey","url":"https://github.com/VisionVerse/Blind-Motion-Deblurring-Survey","description":"Deep learning in motion deblurring: current status, benchmarks and future prospects[J], The Visual Computer, 2024.","stars":223,"forks":4,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2023-12-27T09:23:02Z","pushedAt":"2025-08-11T07:53:46Z","archived":false,"owner":{"login":"VisionVerse","name":"Vision Verse","type":"User","url":"https://github.com/VisionVerse","location":"North Korea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "f0e9377b51e5d21b",
-"updatedAt": "2026-11-29T10:59:55.695Z",
+"contentHash": "854698fb8ea7957f",
+"updatedAt": "2026-11-29T19:53:42.747Z",
 "verifiedOn": "2026-11-27",
-"generatedAt": "2026-11-29T10:59:55.695Z"
+"generatedAt": "2026-11-29T19:53:42.747Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 26 Nov 2026 | <a href="../data/IS.json">JSON</a> |
+| 🟡 Provisional | **99** | 27 Nov 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
 
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/gunnartorfis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gunnartorfis/sonner-native-toasts"><b>gunnartorfis/sonner-native-toasts</b></a><br><sub>An opinionated toast component for React Native. A port of &#64;emilkowalski&#39;s sonner.</sub></td>
-<td align="right"><b>1,369</b></td>
+<td align="right"><b>1,370</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
 </tr>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/driftingly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driftingly/rector-laravel"><b>driftingly/rector-laravel</b></a><br><sub>Rector upgrades rules for Laravel</sub></td>
 <td align="right"><b>1,301</b></td>
-<td align="right">123</td>
+<td align="right">124</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/jeremybarbet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeremybarbet/react-native-portalize"><b>jeremybarbet/react-native-portalize</b></a><br><sub>The simplest way to render anything on top of the rest.</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
@@ -672,6 +672,48 @@
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/ingig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ingig/code-narrator"><b>ingig/code-narrator</b></a><br><sub>Self documenting tool using OpenAI API. It also can document your project</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">28</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/backend-next"><b>penguin-statistics/backend-next</b></a><br><sub>The refactored Penguin Statistics v3 Backend. Built with Go, fiber, bun and go.uber.org/fx. Uses NATS as MQ and Redis a…</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">20</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/linenoise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linenoise/asemica"><b>linenoise/asemica</b></a><br><sub>An asemic Markov-chained cipher</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">16</td>
+<td>Perl</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/SHsuperCM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHsuperCM/CITResewn"><b>SHsuperCM/CITResewn</b></a> <sub>archived</sub><br><sub>Fabric implementation of mcpatcher&#39;s cit</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">142</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/flother.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flother/spreet"><b>flother/spreet</b></a><br><sub>Create a spritesheet from a set of SVG images</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">13</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/hjalti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hjalti/mossum"><b>hjalti/mossum</b></a><br><sub>Moss summarizer</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">26</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -680,8 +722,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 207 stars; 93 attributed candidates are tracked.
-- 43 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 194 stars; 99 attributed candidates are tracked.
+- 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

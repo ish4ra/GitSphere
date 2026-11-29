@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">40</td>
 <td><sub>Ulaanbaatar</sub></td>
 </tr>
@@ -121,17 +121,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/Zorig"><img src="https://avatars.githubusercontent.com/u/1277672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zorig"><b>Zorig</b></a><br><sub>&#64;Zorig</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">29</td>
+<td><sub>Ulaanbaatar, Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/je3f0o"><img src="https://avatars.githubusercontent.com/u/1854769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/je3f0o"><b>Батхишиг</b></a><br><sub>&#64;je3f0o</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">67</td>
 <td><sub>Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/Zorig"><img src="https://avatars.githubusercontent.com/u/1277672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zorig"><b>Zorig</b></a><br><sub>&#64;Zorig</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">29</td>
-<td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -310,24 +310,24 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/dokind"><img src="https://avatars.githubusercontent.com/u/60846467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dokind"><b>dokind</b></a><br><sub>&#64;dokind</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">30</td>
+<td><sub>Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/ulziibox"><img src="https://avatars.githubusercontent.com/u/37016940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulziibox"><b>Bat-Ulzii Batbayar</b></a><br><sub>&#64;ulziibox</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">20</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Anu-Ujin"><img src="https://avatars.githubusercontent.com/u/23444147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anu-Ujin"><b>Anu-Ujin Bat-Ulzii</b></a><br><sub>&#64;Anu-Ujin</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">15</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/dokind"><img src="https://avatars.githubusercontent.com/u/60846467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dokind"><b>dokind</b></a><br><sub>&#64;dokind</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">29</td>
-<td><sub>Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -541,16 +541,16 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/Batbileg247"><img src="https://avatars.githubusercontent.com/u/242314794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Batbileg247"><b>Batbileg</b></a><br><sub>&#64;Batbileg247</sub></td>
+<td><a href="https://github.com/theod0154"><img src="https://avatars.githubusercontent.com/u/211312010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theod0154"><b>theod</b></a><br><sub>&#64;theod0154</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">27</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/theod0154"><img src="https://avatars.githubusercontent.com/u/211312010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theod0154"><b>theod</b></a><br><sub>&#64;theod0154</sub></td>
+<td><a href="https://github.com/Batbileg247"><img src="https://avatars.githubusercontent.com/u/242314794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Batbileg247"><b>Batbileg</b></a><br><sub>&#64;Batbileg247</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>

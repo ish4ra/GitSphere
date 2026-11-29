@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/TH.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/TH.json">JSON</a> |
 
 </div>
 
@@ -283,8 +283,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Ttanasart-pt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ttanasart-pt/Pixel-Composer"><b>Ttanasart-pt/Pixel-Composer</b></a><br><sub>Node base VFX editor for pixel art.</sub></td>
-<td align="right"><b>1,457</b></td>
-<td align="right">97</td>
+<td align="right"><b>1,463</b></td>
+<td align="right">99</td>
 <td>Game Maker Language</td>
 </tr>
 <tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/thClaws.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thClaws/thClaws"><b>thClaws/thClaws</b></a><br><sub>Open-source AI agent harness in native Rust — GUI, CLI, headless, and webapp from one binary. Multi-provider, MCP, skil…</sub></td>
-<td align="right"><b>1,269</b></td>
+<td align="right"><b>1,271</b></td>
 <td align="right">190</td>
 <td>Rust</td>
 </tr>

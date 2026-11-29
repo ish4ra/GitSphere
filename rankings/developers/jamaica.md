@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntfargo"><img src="https://avatars.githubusercontent.com/u/32229490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntfargo"><b>Nathan Fargo</b></a><br><sub>&#64;ntfargo</sub></td>
-<td align="right"><b>451</b></td>
+<td align="right"><b>454</b></td>
 <td align="right">9</td>
 <td><sub>Silent Hill</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/profConradi"><img src="https://avatars.githubusercontent.com/u/17752153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profConradi"><b>Simone Conradi</b></a><br><sub>&#64;profConradi</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">21</td>
 <td><sub>Alps</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/erskingardner"><img src="https://avatars.githubusercontent.com/u/202880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erskingardner"><b>JeffG</b></a><br><sub>&#64;erskingardner</sub></td>
 <td align="right"><b>291</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>The alps</sub></td>
 </tr>
 <tr>
@@ -583,37 +583,37 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/crypto-cmd"><img src="https://avatars.githubusercontent.com/u/54287503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crypto-cmd"><b>Orville Daley</b></a><br><sub>&#64;crypto-cmd</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">54</td>
-<td><sub>Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/paulrsmithjnr"><img src="https://avatars.githubusercontent.com/u/55596699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulrsmithjnr"><b>Paul Smith</b></a><br><sub>&#64;paulrsmithjnr</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">36</td>
 <td><sub>St. Thomas, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/cajaun"><img src="https://avatars.githubusercontent.com/u/79994727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cajaun"><b>cajaun</b></a><br><sub>&#64;cajaun</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">17</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/adastra-react"><img src="https://avatars.githubusercontent.com/u/70965512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adastra-react"><b>Suneil England</b></a><br><sub>&#64;adastra-react</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">54</td>
 <td><sub>Montego Bay, Jamaica</sub></td>
 </tr>
 <tr>
+<td align="right">84</td>
+<td><a href="https://github.com/crypto-cmd"><img src="https://avatars.githubusercontent.com/u/54287503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crypto-cmd"><b>Orville Daley</b></a><br><sub>&#64;crypto-cmd</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">54</td>
+<td><sub>Jamaica</sub></td>
+</tr>
+<tr>
 <td align="right">85</td>
 <td><a href="https://github.com/Dadadon"><img src="https://avatars.githubusercontent.com/u/30298520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dadadon"><b>Davian Beroni</b></a><br><sub>&#64;Dadadon</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>

@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/henrypp"><img src="https://avatars.githubusercontent.com/u/3902025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrypp"><b>henrypp</b></a><br><sub>&#64;henrypp</sub></td>
-<td align="right"><b>1,977</b></td>
+<td align="right"><b>1,979</b></td>
 <td align="right">19</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
@@ -115,14 +115,14 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/D-Mass-RR"><img src="https://avatars.githubusercontent.com/u/75733398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D-Mass-RR"><b>Alan Mit</b></a><br><sub>&#64;D-Mass-RR</sub></td>
-<td align="right"><b>429</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">14</td>
 <td><sub>Astana, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ykmnkmi"><img src="https://avatars.githubusercontent.com/u/53435297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykmnkmi"><b>Olzhas Suleimen</b></a><br><sub>&#64;ykmnkmi</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">96</td>
 <td><sub>Kazakhstan, Almaty</sub></td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/SapphoSys"><img src="https://avatars.githubusercontent.com/u/22654782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SapphoSys"><b>Chloe</b></a><br><sub>&#64;SapphoSys</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">21</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/azamxvit"><img src="https://avatars.githubusercontent.com/u/172853600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamxvit"><b>Azamat</b></a><br><sub>&#64;azamxvit</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>365</b></td>
 <td align="right">49</td>
 <td><sub>Kazakhstan, Atyrau</sub></td>
 </tr>

@@ -5,10 +5,10 @@
 "country": {"code":"GN","name":"Guinea","slug":"guinea"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":133,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":76,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":133,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":2,"terms":76,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "83b5b82378c57837",
-"updatedAt": "2026-11-29T10:59:55.695Z",
+"contentHash": "a33d0c9b8d6f70e9",
+"updatedAt": "2026-11-29T19:53:42.747Z",
 "verifiedOn": null,
-"generatedAt": "2026-11-29T10:59:55.695Z"
+"generatedAt": "2026-11-29T19:53:42.747Z"
 }

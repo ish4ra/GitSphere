@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **54** | 26 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **59** | 27 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/MarlinDocumentation"><b>MarlinFirmware/MarlinDocumentation</b></a><br><sub>Marlin Firmware Documentation Project</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>406</b></td>
 <td align="right">872</td>
 <td>JavaScript</td>
 </tr>
@@ -399,6 +399,41 @@
 <td align="right">12</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/cosmic"><b>ublue-os/cosmic</b></a> <sub>archived</sub><br><sub>A Fedora Atomic based OSTree Image with the COSMIC desktop environment. Thanks to Drakulix for initial image.</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">18</td>
+<td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/cryptostorm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptostorm/cryptostorm_client_configuration_files"><b>cryptostorm/cryptostorm&#95;client&#95;configuration&#95;files</b></a><br><sub>cryptostorm client configs</sub></td>
+<td align="right"><b>200</b></td>
+<td align="right">55</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/BlueMystical.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlueMystical/Dark-Mode-Forms"><b>BlueMystical/Dark-Mode-Forms</b></a><br><sub>Apply Dark Mode to all Controls in a Form &#91;WinForms&#93;</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">28</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/stdstring.h"><b>r-lyeh/stdstring.h</b></a> <sub>archived</sub><br><sub>C string utils library (STB style, header-only).</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">16</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/backbone-hq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/backbone-hq/minibone"><b>backbone-hq/minibone</b></a><br><sub>🔐 Singleplayer end-to-end encryption library for the web</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -407,7 +442,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 204 stars; 54 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 195 stars; 59 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -660,38 +660,38 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/TestingWithEdd"><img src="https://avatars.githubusercontent.com/u/174048667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TestingWithEdd"><b>TestingWithEdd</b></a><br><sub>&#64;TestingWithEdd</sub></td>
+<td><a href="https://github.com/MelkerValve"><img src="https://avatars.githubusercontent.com/u/324000143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelkerValve"><b>Edsel</b></a><br><sub>&#64;MelkerValve</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Åland</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/TestingWithEdd"><img src="https://avatars.githubusercontent.com/u/174048667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TestingWithEdd"><b>TestingWithEdd</b></a><br><sub>&#64;TestingWithEdd</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Åland</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/websnabb"><img src="https://avatars.githubusercontent.com/u/176704161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/websnabb"><b>WebSnabb by Herman</b></a><br><sub>&#64;websnabb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Åland Islands</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/arvinkhanian"><img src="https://avatars.githubusercontent.com/u/89183273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arvinkhanian"><b>Arvin Khanian</b></a><br><sub>&#64;arvinkhanian</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Mariehamn, Åland Islands</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/LittleJewishGirlprocess"><img src="https://avatars.githubusercontent.com/u/154700779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LittleJewishGirlprocess"><b>LittleJewishGirlprocess</b></a><br><sub>&#64;LittleJewishGirlprocess</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Åland Islands</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/MelkerValve"><img src="https://avatars.githubusercontent.com/u/324000143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelkerValve"><b>Edsel</b></a><br><sub>&#64;MelkerValve</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Åland</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -723,45 +723,45 @@
 </tr>
 <tr>
 <td align="right">101</td>
+<td><a href="https://github.com/flundberg81"><img src="https://avatars.githubusercontent.com/u/33448061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flundberg81"><b>Fredrik Lundberg</b></a><br><sub>&#64;flundberg81</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Åland</sub></td>
+</tr>
+<tr>
+<td align="right">102</td>
 <td><a href="https://github.com/Perham-Student"><img src="https://avatars.githubusercontent.com/u/133686954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Perham-Student"><b>Perham</b></a><br><sub>&#64;Perham-Student</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mariehamn</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/silvervinge"><img src="https://avatars.githubusercontent.com/u/132579598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvervinge"><b>Petra Olausson</b></a><br><sub>&#64;silvervinge</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mariehamn, Åland</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/TheKannabisKannibal"><img src="https://avatars.githubusercontent.com/u/318005507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheKannabisKannibal"><b>ra pun</b></a><br><sub>&#64;TheKannabisKannibal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Åland</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/CiceronData"><img src="https://avatars.githubusercontent.com/u/250131599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CiceronData"><b>Ciceron Data AB</b></a><br><sub>&#64;CiceronData</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Åland</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/cmray"><img src="https://avatars.githubusercontent.com/u/24323708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmray"><b>Chris Ray</b></a><br><sub>&#64;cmray</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Åland Islands</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/flundberg81"><img src="https://avatars.githubusercontent.com/u/33448061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flundberg81"><b>Fredrik Lundberg</b></a><br><sub>&#64;flundberg81</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Åland</sub></td>
 </tr>
 <tr>
 <td align="right">107</td>

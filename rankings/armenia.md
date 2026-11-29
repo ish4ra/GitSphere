@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/AM.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/m0n0x41d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m0n0x41d/haft"><b>m0n0x41d/haft</b></a><br><sub>Engineering decisions engine that know when they&#39;re stale. Frame, compare, decide — with evidence decay and parity enfo…</sub></td>
-<td align="right"><b>1,402</b></td>
+<td align="right"><b>1,401</b></td>
 <td align="right">103</td>
 <td>Go</td>
 </tr>
@@ -144,13 +144,13 @@
 <td align="right">18</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/UCall"><b>unum-cloud/UCall</b></a><br><sub>Low-latency client-server engine built around Noise, io&#95;uring &amp; SIMD, with synchronous handlers, server-side batching,…</sub></td>
 <td align="right"><b>1,337</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/material-chip-view"><b>robertlevonyan/material-chip-view</b></a> <sub>archived</sub><br><sub>Material Chip view. Can be used as tags for categories, contacts or creating text clouds</sub></td>
-<td align="right"><b>1,331</b></td>
+<td align="right"><b>1,330</b></td>
 <td align="right">144</td>
 <td>Kotlin</td>
 </tr>
@@ -443,16 +443,16 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/Kaaveh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaaveh/ComposeNews"><b>Kaaveh/ComposeNews</b></a><br><sub>A playground about best practices, using updated libraries and solutions in the Android world!</sub></td>
+<td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/camerax-demo"><b>robertlevonyan/camerax-demo</b></a><br><sub>A sample camera app with CameraX API from Android Jetpack</sub></td>
 <td align="right"><b>378</b></td>
-<td align="right">62</td>
+<td align="right">97</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/camerax-demo"><b>robertlevonyan/camerax-demo</b></a><br><sub>A sample camera app with CameraX API from Android Jetpack</sub></td>
-<td align="right"><b>377</b></td>
-<td align="right">97</td>
+<td><img src="https://github.com/Kaaveh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaaveh/ComposeNews"><b>Kaaveh/ComposeNews</b></a><br><sub>A playground about best practices, using updated libraries and solutions in the Android world!</sub></td>
+<td align="right"><b>378</b></td>
+<td align="right">62</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 234 stars; 112 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 234 stars; 117 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

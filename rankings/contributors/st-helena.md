@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 22 Nov 2026 | <a href="../../data/contributors/SH.json">JSON</a> |
+| 🟡 Provisional | **11** | 24 Nov 2026 | <a href="../../data/contributors/SH.json">JSON</a> |
 
 </div>
 
@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Gabegi"><img src="https://avatars.githubusercontent.com/u/57596641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gabegi"><b>Downloading</b></a><br><sub>&#64;Gabegi · 27 followers</sub></td>
-<td align="right"><b>780</b></td>
-<td align="right">768</td>
+<td align="right"><b>747</b></td>
+<td align="right">736</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 26 Nov 2026 | <a href="../data/KN.json">JSON</a> |
+| 🟡 Provisional | **4** | 29 Nov 2026 | <a href="../data/KN.json">JSON</a> |
 
 </div>
 
@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/bittensor"><b>RaoFoundation/bittensor</b></a> <sub>archived</sub><br><sub>Internet-scale Neural Networks</sub></td>
-<td align="right"><b>1,466</b></td>
-<td align="right">469</td>
+<td align="right"><b>1,465</b></td>
+<td align="right">468</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/bench-scripts"><b>haydenjames/bench-scripts</b></a><br><sub>A compilation of Linux server benchmarking scripts.</sub></td>
-<td align="right"><b>1,194</b></td>
-<td align="right">169</td>
+<td align="right"><b>1,193</b></td>
+<td align="right">167</td>
 <td>—</td>
 </tr>
 <tr>

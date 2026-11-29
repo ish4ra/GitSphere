@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>22 Nov 2025</b> to <b>22 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Nov 2025</b> to <b>29 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,7 +26,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/angelasmilford"><img src="https://avatars.githubusercontent.com/u/145840618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelasmilford"><b>Angela S. Milford</b></a><br><sub>&#64;angelasmilford · 0 followers</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">338</td>
 <td align="right">8</td>
 <td align="right">0</td>

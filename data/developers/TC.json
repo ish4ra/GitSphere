@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":34,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":29,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjQ3MDQxNw==","login":"doobeh","name":"Anthony Plunkett","url":"https://github.com/doobeh","avatarUrl":"https://avatars.githubusercontent.com/u/470417?s=80&v=4","followers":38,"publicRepos":57,"location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
+  {"rank":1,"id":"MDQ6VXNlcjQ3MDQxNw==","login":"doobeh","name":"Anthony Plunkett","url":"https://github.com/doobeh","avatarUrl":"https://avatars.githubusercontent.com/u/470417?s=80&v=4","followers":39,"publicRepos":57,"location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"MDQ6VXNlcjMyNTAxNDY0","login":"Tasheka","name":"Tasheka Hamilton","url":"https://github.com/Tasheka","avatarUrl":"https://avatars.githubusercontent.com/u/32501464?s=80&v=4","followers":15,"publicRepos":41,"location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
   {"rank":3,"id":"U_kgDOBgVdoQ","login":"haktanpolatt","name":"haktan","url":"https://github.com/haktanpolatt","avatarUrl":"https://avatars.githubusercontent.com/u/101014945?s=80&v=4","followers":10,"publicRepos":6,"location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-25"},
   {"rank":4,"id":"U_kgDOCUQvMQ","login":"ga5t","name":"Robert Cox","url":"https://github.com/ga5t","avatarUrl":"https://avatars.githubusercontent.com/u/155463473?s=80&v=4","followers":4,"publicRepos":15,"location":"New Miguelfort, Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
@@ -42,8 +42,8 @@
   {"rank":33,"id":"U_kgDOEignJA","login":"villatropidero-rental","name":"villatropidero","url":"https://github.com/villatropidero-rental","avatarUrl":"https://avatars.githubusercontent.com/u/304621348?s=80&v=4","followers":0,"publicRepos":0,"location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-28"},
   {"rank":34,"id":"MDQ6VXNlcjE4NzIyMjMw","login":"visittci","name":"Visit Turks and Caicos Islands","url":"https://github.com/visittci","avatarUrl":"https://avatars.githubusercontent.com/u/18722230?s=80&v=4","followers":0,"publicRepos":0,"location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "6f65525a49cee9ea",
-"updatedAt": "2026-11-29T01:56:31.100Z",
+"contentHash": "21440a2d31a3a217",
+"updatedAt": "2026-11-29T19:53:42.747Z",
 "verifiedOn": "2026-11-24",
-"generatedAt": "2026-11-29T01:56:31.100Z"
+"generatedAt": "2026-11-29T19:53:42.747Z"
 }

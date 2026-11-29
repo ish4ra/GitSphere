@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/CO.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/CO.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-unity"><b>proyecto26/awesome-unity</b></a><br><sub>A curated list of awesome Unity games! 🎮</sub></td>
-<td align="right"><b>1,468</b></td>
+<td align="right"><b>1,466</b></td>
 <td align="right">128</td>
 <td>—</td>
 </tr>
@@ -438,7 +438,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/CafeFPS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CafeFPS/r5_flowstate"><b>CafeFPS/r5&#95;flowstate</b></a><br><sub>Flowstate scripts. Bugs fixes, new features and more content. (REPOSITORY DEPRECATED)</sub></td>
 <td align="right"><b>399</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td>Squirrel</td>
 </tr>
 <tr>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/Alorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alorse/pinescript-strategies"><b>Alorse/pinescript-strategies</b></a><br><sub>A collection of custom Pinescript files for TradingView. Includes indicators, multi-alert scripts, and over 50 custom t…</sub></td>
-<td align="right"><b>374</b></td>
-<td align="right">104</td>
+<td align="right"><b>375</b></td>
+<td align="right">105</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 283 stars; 138 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 283 stars; 148 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

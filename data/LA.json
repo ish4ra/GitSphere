@@ -5,12 +5,12 @@
 "country": {"code":"LA","name":"Laos","slug":"laos"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1467,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":137,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":3,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1467,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":135,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":3,"terms":112,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMzcyODA4MDE=","name":"opensoldat","nameWithOwner":"opensoldat/opensoldat","url":"https://github.com/opensoldat/opensoldat","description":"OpenSoldat is a unique 2D (side-view) multiplayer action game","stars":1467,"forks":99,"primaryLanguage":"Pascal","license":{"spdxId":"MIT"},"createdAt":"2018-06-13T23:04:38Z","pushedAt":"2026-10-18T14:53:58Z","archived":false,"owner":{"login":"opensoldat","name":"opensoldat","type":"Organization","url":"https://github.com/opensoldat","location":"ctf_Laos","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-26"}
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMzcyODA4MDE=","name":"opensoldat","nameWithOwner":"opensoldat/opensoldat","url":"https://github.com/opensoldat/opensoldat","description":"OpenSoldat is a unique 2D (side-view) multiplayer action game","stars":1467,"forks":99,"primaryLanguage":"Pascal","license":{"spdxId":"MIT"},"createdAt":"2018-06-13T23:04:38Z","pushedAt":"2026-10-18T14:53:58Z","archived":false,"owner":{"login":"opensoldat","name":"opensoldat","type":"Organization","url":"https://github.com/opensoldat","location":"ctf_Laos","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "350e772ea4b6b7a1",
-"updatedAt": "2026-11-28T12:22:54.128Z",
-"verifiedOn": "2026-11-26",
-"generatedAt": "2026-11-28T12:22:54.128Z"
+"contentHash": "135717b5bfa8a53a",
+"updatedAt": "2026-11-29T19:53:42.747Z",
+"verifiedOn": "2026-11-29",
+"generatedAt": "2026-11-29T19:53:42.747Z"
 }

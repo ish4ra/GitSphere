@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jesar-enl"><img src="https://avatars.githubusercontent.com/u/85540701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesar-enl"><b>Jesse Kyambadde</b></a><br><sub>&#64;jesar-enl</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">96</td>
 <td><sub>Uganda</sub></td>
 </tr>
@@ -170,16 +170,16 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/kallyas"><img src="https://avatars.githubusercontent.com/u/60466044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kallyas"><b>Iden</b></a><br><sub>&#64;kallyas</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">219</td>
+<td><a href="https://github.com/FahimWeblogicAndCyberTechnologies"><img src="https://avatars.githubusercontent.com/u/89752022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FahimWeblogicAndCyberTechnologies"><b>FRANKLIN</b></a><br><sub>&#64;FahimWeblogicAndCyberTechnologies</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">64</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/FahimWeblogicAndCyberTechnologies"><img src="https://avatars.githubusercontent.com/u/89752022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FahimWeblogicAndCyberTechnologies"><b>FRANKLIN</b></a><br><sub>&#64;FahimWeblogicAndCyberTechnologies</sub></td>
+<td><a href="https://github.com/kallyas"><img src="https://avatars.githubusercontent.com/u/60466044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kallyas"><b>Iden</b></a><br><sub>&#64;kallyas</sub></td>
 <td align="right"><b>186</b></td>
-<td align="right">64</td>
+<td align="right">219</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
@@ -255,8 +255,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/wkambale"><img src="https://avatars.githubusercontent.com/u/43061081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wkambale"><b>Wesley Kambale</b></a><br><sub>&#64;wkambale</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">58</td>
+<td align="right"><b>149</b></td>
+<td align="right">57</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>

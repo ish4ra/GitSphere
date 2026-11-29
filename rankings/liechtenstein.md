@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 26 Nov 2026 | <a href="../data/LI.json">JSON</a> |
+| 🟡 Provisional | **10** | 27 Nov 2026 | <a href="../data/LI.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/msanft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msanft/CVE-2025-55182"><b>msanft/CVE-2025-55182</b></a><br><sub>Explanation and full RCE PoC for CVE-2025-55182</sub></td>
-<td align="right"><b>1,436</b></td>
+<td align="right"><b>1,437</b></td>
 <td align="right">198</td>
 <td>Python</td>
 </tr>
@@ -100,7 +100,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 211 stars; 10 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

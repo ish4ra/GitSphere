@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **353** | 22 Nov 2026 | <a href="../../data/developers/SZ.json">JSON</a> |
+| 🟡 Provisional | **353** | 24 Nov 2026 | <a href="../../data/developers/SZ.json">JSON</a> |
 
 </div>
 
@@ -1010,24 +1010,24 @@
 </tr>
 <tr>
 <td align="right">142</td>
-<td><a href="https://github.com/Maduna2000"><img src="https://avatars.githubusercontent.com/u/189276419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maduna2000"><b>Maduna Siyabonga Siphesihle</b></a><br><sub>&#64;Maduna2000</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">13</td>
-<td><sub>eswatini , manzini</sub></td>
-</tr>
-<tr>
-<td align="right">143</td>
 <td><a href="https://github.com/Lunga22"><img src="https://avatars.githubusercontent.com/u/123343114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lunga22"><b>Lunga Simelane</b></a><br><sub>&#64;Lunga22</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Mbabane, Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">144</td>
+<td align="right">143</td>
 <td><a href="https://github.com/lwandilendzingane2598-art"><img src="https://avatars.githubusercontent.com/u/324941062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lwandilendzingane2598-art"><b>Ndzingane Lwandile</b></a><br><sub>&#64;lwandilendzingane2598-art</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Checkers, Mbabane, Eswatini</sub></td>
+</tr>
+<tr>
+<td align="right">144</td>
+<td><a href="https://github.com/Maduna2000"><img src="https://avatars.githubusercontent.com/u/189276419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maduna2000"><b>Maduna Siyabonga Siphesihle</b></a><br><sub>&#64;Maduna2000</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">12</td>
+<td><sub>eswatini , manzini</sub></td>
 </tr>
 <tr>
 <td align="right">145</td>

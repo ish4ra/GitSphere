@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 26 Nov 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **40** | 27 Nov 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">88</td>
+<td align="right"><b>417</b></td>
+<td align="right">89</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/waynebonc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public"><b>waynebonc/iDeviceLogAnalyzer-public</b></a><br><sub>A quick and easy panic log extraction and analysis tool for iDevices.</sub></td>
-<td align="right"><b>396</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">110</td>
 <td>—</td>
 </tr>
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/nevillegrech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevillegrech/gigahorse-toolchain"><b>nevillegrech/gigahorse-toolchain</b></a><br><sub>A binary lifter and analysis framework for Ethereum smart contracts</sub></td>
 <td align="right"><b>394</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -273,6 +273,34 @@
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/zammitjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zammitjames/JZStackedView"><b>zammitjames/JZStackedView</b></a><br><sub>3D Stacked View control for iOS</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">26</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/48Club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/48Club/bsc-snapshots"><b>48Club/bsc-snapshots</b></a><br><sub>bsc daily snapshot</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">23</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/JuxhinDB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuxhinDB/OOB-Server"><b>JuxhinDB/OOB-Server</b></a><br><sub>A Bind9 server for pentesters to use for Out-of-Band vulnerabilities</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">73</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/IncredibleWeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IncredibleWeb/pwa-tutorial"><b>IncredibleWeb/pwa-tutorial</b></a><br><sub>A demo application that serves as a tutorial for Progressive Web Applications</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">92</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -281,8 +309,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 211 stars; 36 attributed candidates are tracked.
-- 64 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 195 stars; 40 attributed candidates are tracked.
+- 57 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

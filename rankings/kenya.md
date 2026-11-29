@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **90** | 26 Nov 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟡 Provisional | **100** | 27 Nov 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/alvin-tosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvin-tosh/Malware-Exhibit"><b>alvin-tosh/Malware-Exhibit</b></a><br><sub>🚀🚀 This is a 🎇🔥 REAL WORLD🔥 🎇 Malware Collection I have Compiled &amp; analysed by researchers🔥 to understand more a…</sub></td>
-<td align="right"><b>1,203</b></td>
+<td align="right"><b>1,204</b></td>
 <td align="right">197</td>
 <td>Assembly</td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/design-sparx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/design-sparx/mantine-analytics-dashboard"><b>design-sparx/mantine-analytics-dashboard</b></a><br><sub>A free, open source, Next 16, React 18 admin dashboard template created using Mantine 8</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">83</td>
 <td>TypeScript</td>
 </tr>
@@ -651,6 +651,76 @@
 <td align="right">57</td>
 <td>CSS</td>
 </tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/Raccoon254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raccoon254/Aviator-Automated-Betika-Bot"><b>Raccoon254/Aviator-Automated-Betika-Bot</b></a><br><sub>Automated Aviator Betting Bot for Betika, Spribe &amp; Other Aviator-style sites &#124; Node.js + Puppeteer &#124; Smart bankroll &amp; M…</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">165</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/akabiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akabiru/faker-bot"><b>akabiru/faker-bot</b></a> <sub>archived</sub><br><sub>A tool to make it easier to pick the right Faker methods to generate the fake data you need. 🔍</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">18</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/safaricom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/safaricom/mpesa-php-sdk"><b>safaricom/mpesa-php-sdk</b></a><br><sub>A PHP sdk for the new Mpesa RESTful APIs</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">236</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/Willy-Kimura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Willy-Kimura/SharpClipboard"><b>Willy-Kimura/SharpClipboard</b></a><br><sub>A library for anonymously monitoring clipboard entries.</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">35</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/awesome-django-performance"><b>st3v3nmw/awesome-django-performance</b></a> <sub>archived</sub><br><sub>A curated list of libraries, tools, blog articles, and books to help profile and optimize your Django project</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">10</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/OpenInstitute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenInstitute/OpenDuka"><b>OpenInstitute/OpenDuka</b></a><br><sub>Open Duka is a project designed by the Open Institute that will provide a freely accessible database of information on…</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">41</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/react-movies-app"><b>JohnMwendwa/react-movies-app</b></a><br><sub>download HD movies for free without ads</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">35</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/age-calculator"><b>JohnMwendwa/age-calculator</b></a><br><sub>This is an age calculator app that calculates your age in years, months and days from your birth date</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/Beltahmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beltahmd/beltah-md"><b>Beltahmd/beltah-md</b></a><br><sub>𝗕𝗘𝗟𝗧𝗔𝗛 𝗠𝗗 is a multi device WhatsApp bot created by the Beltah Tech Team to bring a joyful moment on your Whats…</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">389</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/jkuatdsc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkuatdsc/form-builder"><b>jkuatdsc/form-builder</b></a><br><sub>A jetpack compose form builder implementation.</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">15</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -659,7 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 204 stars; 90 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 192 stars; 101 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

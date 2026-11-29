@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/EG.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/EG.json">JSON</a> |
 
 </div>
 
@@ -263,7 +263,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/torchsparse"><b>mit-han-lab/torchsparse</b></a><br><sub>&#91;MICRO&#39;23, MLSys&#39;22&#93; TorchSparse: Efficient Training and Inference Framework for Sparse Convolution on GPUs.</sub></td>
 <td align="right"><b>1,476</b></td>
-<td align="right">192</td>
+<td align="right">191</td>
 <td>Cuda</td>
 </tr>
 <tr>
@@ -283,14 +283,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/moazbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moazbuilds/claudeclaw"><b>moazbuilds/claudeclaw</b></a><br><sub>A lightweight, open-source OpenClaw version built into your Claude Code.</sub></td>
-<td align="right"><b>1,333</b></td>
+<td align="right"><b>1,335</b></td>
 <td align="right">239</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/guard-skills"><b>amElnagdy/guard-skills</b></a><br><sub>Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs</sub></td>
-<td align="right"><b>1,323</b></td>
+<td align="right"><b>1,325</b></td>
 <td align="right">140</td>
 <td>—</td>
 </tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/tinyml"><b>mit-han-lab/tinyml</b></a></td>
-<td align="right"><b>1,236</b></td>
+<td align="right"><b>1,238</b></td>
 <td align="right">170</td>
 <td>Python</td>
 </tr>

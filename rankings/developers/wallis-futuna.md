@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/strategos-nzr"><img src="https://avatars.githubusercontent.com/u/106568776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strategos-nzr"><b>Nick</b></a><br><sub>&#64;strategos-nzr</sub></td>
-<td align="right"><b>3</b></td>
+<td align="right"><b>5</b></td>
 <td align="right">13</td>
 <td><sub>Wallis and Futuna</sub></td>
 </tr>

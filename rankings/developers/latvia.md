@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **436** | 22 Nov 2026 | <a href="../../data/developers/LV.json">JSON</a> |
+| 🟡 Provisional | **436** | 23 Nov 2026 | <a href="../../data/developers/LV.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sunny250984"><img src="https://avatars.githubusercontent.com/u/113693244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunny250984"><b>Sunny</b></a><br><sub>&#64;sunny250984</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>323</b></td>
 <td align="right">30</td>
 <td><sub>Latvia</sub></td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/arturssmirnovs"><img src="https://avatars.githubusercontent.com/u/7140344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturssmirnovs"><b>Arturs Smirnovs</b></a><br><sub>&#64;arturssmirnovs</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">25</td>
 <td><sub>Latvia</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 26 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **37** | 27 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -52,15 +52,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/pohuy"><b>smixs/pohuy</b></a><br><sub>Режим идиоматического русского мата для AI-агентов. Короче, душевнее, эффективнее. 18+</sub></td>
-<td align="right"><b>1,482</b></td>
+<td align="right"><b>1,483</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_VNCCS_Utils"><b>AHEKOT/ComfyUI&#95;VNCCS&#95;Utils</b></a><br><sub>A collection of utility nodes from the VNCCS project that are useful not only for the project&#39;s primary goals but also…</sub></td>
-<td align="right"><b>1,240</b></td>
-<td align="right">90</td>
+<td align="right"><b>1,243</b></td>
+<td align="right">92</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/romankh3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romankh3/image-comparison"><b>romankh3/image-comparison</b></a><br><sub>Published on Maven Central Java Library that compares 2 images with the same sizes and shows the differences visually b…</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">120</td>
 <td>Java</td>
 </tr>
@@ -273,6 +273,13 @@
 <td align="right">27</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">71</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -281,8 +288,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 213 stars; 36 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 192 stars; 37 attributed candidates are tracked.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **63** | 26 Nov 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **69** | 27 Nov 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -462,6 +462,48 @@
 <td align="right">163</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/antongulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antongulin/opencode-skill-creator"><b>antongulin/opencode-skill-creator</b></a><br><sub>Create, test, and optimize OpenCode skills. Supports OpenCode V2 and V1 ≥ 1.18.29. Adapted from Anthropic&#39;s skill-creat…</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">24</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/allejo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allejo/jekyll-anchor-headings"><b>allejo/jekyll-anchor-headings</b></a><br><sub>A GitHub Pages compatible way of adding anchors to your headings without a plug-in or JavaScript :octocat:</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">30</td>
+<td>Liquid</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/jmwilson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmwilson/oshw-active-probe"><b>jmwilson/oshw-active-probe</b></a><br><sub>2GHz single-ended active probe design</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">62</td>
+<td>Assembly</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/honghaoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/honghaoz/Dynamic-Collection-View-Cell-With-Auto-Layout-Demo"><b>honghaoz/Dynamic-Collection-View-Cell-With-Auto-Layout-Demo</b></a> <sub>archived</sub><br><sub>Collection View on iOS with auto layout in UICollectionViewCell to create cells with dynamic heights</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">33</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/kapoorlakshya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kapoorlakshya/screen-recorder"><b>kapoorlakshya/screen-recorder</b></a><br><sub>A Ruby gem to video record and take screenshots of your desktop or specific application window. Works on Windows, Linux…</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">16</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/lunchy-go"><b>sosedoff/lunchy-go</b></a><br><sub>OSX Launch Manager</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">11</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -470,8 +512,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 209 stars; 63 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 193 stars; 69 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

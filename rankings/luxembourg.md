@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **84** | 26 Nov 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟡 Provisional | **86** | 27 Nov 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/fmind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fmind/mlops-python-package"><b>fmind/mlops-python-package</b></a><br><sub>Production-shaped MLOps Python package and reference implementation of the MLOps Coding Course: MLflow, scikit-learn, P…</sub></td>
-<td align="right"><b>1,421</b></td>
+<td align="right"><b>1,422</b></td>
 <td align="right">200</td>
 <td>Python</td>
 </tr>
@@ -94,21 +94,21 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/0xrawsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrawsec/whids"><b>0xrawsec/whids</b></a><br><sub>Open Source EDR for Windows</sub></td>
-<td align="right"><b>1,323</b></td>
+<td align="right"><b>1,324</b></td>
 <td align="right">154</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/gluetun-wiki"><b>qdm12/gluetun-wiki</b></a><br><sub>Home to the Markdown Wiki page for Gluetun</sub></td>
-<td align="right"><b>1,206</b></td>
+<td align="right"><b>1,207</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/koosoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koosoli/ESPHomeDesigner"><b>koosoli/ESPHomeDesigner</b></a><br><sub>A visual drag-and-drop editor for ESPHome displays (E-Ink, OLED, LCD, Touch), running as a Home Assistant integration o…</sub></td>
-<td align="right"><b>1,163</b></td>
+<td align="right"><b>1,166</b></td>
 <td align="right">84</td>
 <td>JavaScript</td>
 </tr>
@@ -263,7 +263,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/onizet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onizet/html2openxml"><b>onizet/html2openxml</b></a><br><sub>Generate professional OpenXML Word documents from HTML while reusing existing styles, numbering definitions, and corpor…</sub></td>
 <td align="right"><b>397</b></td>
-<td align="right">130</td>
+<td align="right">131</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -609,6 +609,20 @@
 <td align="right">51</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/MathisHammel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MathisHammel/CroixPharmacie"><b>MathisHammel/CroixPharmacie</b></a><br><sub>Build apps and run Doom on a pharmacy cross!</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">17</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/building-a-poor-mans-supercomputer"><b>l4rz/building-a-poor-mans-supercomputer</b></a><br><sub>I&#39;ve built a 4x V100 box for less than $5,500.</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">19</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -617,8 +631,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 208 stars; 84 attributed candidates are tracked.
-- 67 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 194 stars; 86 attributed candidates are tracked.
+- 58 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

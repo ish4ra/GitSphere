@@ -18,28 +18,28 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Nov 2025</b> to <b>29 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
+<td><a href="https://github.com/debruijn"><img src="https://avatars.githubusercontent.com/u/10863988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debruijn"><b>Bert de Bruijn</b></a><br><sub>&#64;debruijn · 6 followers</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">185</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">2</td>
 <td><a href="https://github.com/UncleJ4ck"><img src="https://avatars.githubusercontent.com/u/52085661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UncleJ4ck"><b>Sc4r3Cr0w</b></a><br><sub>&#64;UncleJ4ck · 152 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">62</td>
 <td align="right">110</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">2</td>
-<td><a href="https://github.com/debruijn"><img src="https://avatars.githubusercontent.com/u/10863988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debruijn"><b>Bert de Bruijn</b></a><br><sub>&#64;debruijn · 6 followers</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">174</td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">3</td>

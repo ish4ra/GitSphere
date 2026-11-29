@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/RO.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/RO.json">JSON</a> |
 
 </div>
 
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/pytest-benchmark"><b>ionelmc/pytest-benchmark</b></a><br><sub>pytest fixture for benchmarking code</sub></td>
-<td align="right"><b>1,461</b></td>
+<td align="right"><b>1,460</b></td>
 <td align="right">141</td>
 <td>Python</td>
 </tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/Bloggify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bloggify/github-calendar"><b>Bloggify/github-calendar</b></a><br><sub>:bar&#95;chart: Embed your GitHub calendar everywhere.</sub></td>
-<td align="right"><b>1,311</b></td>
+<td align="right"><b>1,312</b></td>
 <td align="right">215</td>
 <td>JavaScript</td>
 </tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/culori"><b>danburzo/culori</b></a><br><sub>A comprehensive color library for JavaScript.</sub></td>
-<td align="right"><b>1,259</b></td>
+<td align="right"><b>1,260</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/AndyTheFactory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyTheFactory/newspaper4k"><b>AndyTheFactory/newspaper4k</b></a><br><sub>📰 Newspaper4k a fork of the beloved Newspaper3k. Extraction of articles, titles, and metadata from news websites.</sub></td>
 <td align="right"><b>1,171</b></td>
-<td align="right">123</td>
+<td align="right">124</td>
 <td>Python</td>
 </tr>
 <tr>

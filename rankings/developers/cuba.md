@@ -746,7 +746,7 @@
 <td align="right">104</td>
 <td><a href="https://github.com/A4GOD-AMHG"><img src="https://avatars.githubusercontent.com/u/96553784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A4GOD-AMHG"><b>Alexis Manuel Hurtado García</b></a><br><sub>&#64;A4GOD-AMHG</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>

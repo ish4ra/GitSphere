@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/BD.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/BD.json">JSON</a> |
 
 </div>
 
@@ -220,15 +220,15 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/diptomondal007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diptomondal007/GoLangBooks"><b>diptomondal007/GoLangBooks</b></a><br><sub>A Curated Collection of Go Programming Books</sub></td>
-<td align="right"><b>1,469</b></td>
+<td align="right"><b>1,470</b></td>
 <td align="right">54</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/rng70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rng70/TryHackMe-Roadmap"><b>rng70/TryHackMe-Roadmap</b></a><br><sub>a list of 350+ Free TryHackMe rooms to start learning cybersecurity with THM</sub></td>
-<td align="right"><b>1,442</b></td>
-<td align="right">547</td>
+<td align="right"><b>1,445</b></td>
+<td align="right">548</td>
 <td>—</td>
 </tr>
 <tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/nasirkhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasirkhan/laravel-starter"><b>nasirkhan/laravel-starter</b></a><br><sub>A CMS like modular starter application project built with Laravel 13.x. and Livewire</sub></td>
-<td align="right"><b>1,399</b></td>
+<td align="right"><b>1,400</b></td>
 <td align="right">462</td>
 <td>PHP</td>
 </tr>
@@ -297,15 +297,15 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/hugo-themes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo-themes/toha"><b>hugo-themes/toha</b></a><br><sub>A Hugo theme for personal portfolio</sub></td>
-<td align="right"><b>1,251</b></td>
-<td align="right">717</td>
+<td align="right"><b>1,250</b></td>
+<td align="right">718</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/modded-ubuntu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modded-ubuntu/modded-ubuntu"><b>modded-ubuntu/modded-ubuntu</b></a><br><sub>Run Ubuntu GUI on your termux with much features.</sub></td>
-<td align="right"><b>1,247</b></td>
-<td align="right">174</td>
+<td align="right"><b>1,249</b></td>
+<td align="right">175</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/hrshadhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrshadhin/school-management-system"><b>hrshadhin/school-management-system</b></a><br><sub>Another School Management System</sub></td>
 <td align="right"><b>1,158</b></td>
-<td align="right">996</td>
+<td align="right">998</td>
 <td>Blade</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/HR.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/HR.json">JSON</a> |
 
 </div>
 
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/nike_landing_page"><b>adrianhajdin/nike&#95;landing&#95;page</b></a><br><sub>Dive into the world of Tailwind CSS, build a Nike website, and join top-tier organizations like OpenAI, Shopify, and NA…</sub></td>
-<td align="right"><b>1,489</b></td>
+<td align="right"><b>1,488</b></td>
 <td align="right">390</td>
 <td>JavaScript</td>
 </tr>
@@ -338,16 +338,16 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_youtube_clone"><b>adrianhajdin/project&#95;youtube&#95;clone</b></a><br><sub>Build and Deploy a Modern YouTube Clone Application in React JS with Material UI 5</sub></td>
+<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_modern_ui_ux_restaurant"><b>adrianhajdin/project&#95;modern&#95;ui&#95;ux&#95;restaurant</b></a><br><sub>This is a code repository for the corresponding video tutorial. In this video, we&#39;re going to build a Modern UI/UX Rest…</sub></td>
 <td align="right"><b>1,465</b></td>
-<td align="right">1,659</td>
+<td align="right">366</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_modern_ui_ux_restaurant"><b>adrianhajdin/project&#95;modern&#95;ui&#95;ux&#95;restaurant</b></a><br><sub>This is a code repository for the corresponding video tutorial. In this video, we&#39;re going to build a Modern UI/UX Rest…</sub></td>
-<td align="right"><b>1,465</b></td>
-<td align="right">366</td>
+<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_youtube_clone"><b>adrianhajdin/project&#95;youtube&#95;clone</b></a><br><sub>Build and Deploy a Modern YouTube Clone Application in React JS with Material UI 5</sub></td>
+<td align="right"><b>1,464</b></td>
+<td align="right">1,659</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/ecommerce"><b>adrianhajdin/ecommerce</b></a><br><sub>Learn how to build an incredible e-commerce webshop with an admin dashboard and CMS using Next 14, Stripe, TypeScript,…</sub></td>
 <td align="right"><b>1,444</b></td>
-<td align="right">483</td>
+<td align="right">484</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -388,8 +388,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_openai_codex"><b>adrianhajdin/project&#95;openai&#95;codex</b></a><br><sub>Build and Deploy Your Own ChatGPT AI Application That Will Help You Code</sub></td>
-<td align="right"><b>1,416</b></td>
-<td align="right">720</td>
+<td align="right"><b>1,415</b></td>
+<td align="right">719</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -401,16 +401,16 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_cryptoverse"><b>adrianhajdin/project&#95;cryptoverse</b></a><br><sub>Cryptocurrency App powered by RapidAPI</sub></td>
-<td align="right"><b>1,360</b></td>
-<td align="right">414</td>
+<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/3D_portfolio"><b>adrianhajdin/3D&#95;portfolio</b></a><br><sub>Let&#39;s build a cool 3D website together! You&#39;ll learn how to make a portfolio with fun interactive parts, like a floatin…</sub></td>
+<td align="right"><b>1,361</b></td>
+<td align="right">313</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/3D_portfolio"><b>adrianhajdin/3D&#95;portfolio</b></a><br><sub>Let&#39;s build a cool 3D website together! You&#39;ll learn how to make a portfolio with fun interactive parts, like a floatin…</sub></td>
+<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_cryptoverse"><b>adrianhajdin/project&#95;cryptoverse</b></a><br><sub>Cryptocurrency App powered by RapidAPI</sub></td>
 <td align="right"><b>1,360</b></td>
-<td align="right">313</td>
+<td align="right">414</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ihabunek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihabunek/toot"><b>ihabunek/toot</b></a><br><sub>toot - Mastodon CLI &amp; TUI</sub></td>
-<td align="right"><b>1,331</b></td>
+<td align="right"><b>1,330</b></td>
 <td align="right">126</td>
 <td>Python</td>
 </tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/jurkovic-nikola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jurkovic-nikola/OpenLinkHub"><b>jurkovic-nikola/OpenLinkHub</b></a><br><sub>Open source interface for iCUE LINK Hub and other Corsair AIOs, Hubs for Linux. Manage RGB lighting, fan speeds, system…</sub></td>
-<td align="right"><b>1,280</b></td>
+<td align="right"><b>1,282</b></td>
 <td align="right">135</td>
 <td>Go</td>
 </tr>

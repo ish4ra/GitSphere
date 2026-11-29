@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 23 Nov 2026 | <a href="../../data/developers/MG.json">JSON</a> |
+| 🟡 Provisional | **405** | 24 Nov 2026 | <a href="../../data/developers/MG.json">JSON</a> |
 
 </div>
 
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatixntsoa"><b>Hatix Ntsoa</b></a><br><sub>&#64;hatixntsoa</sub></td>
-<td align="right"><b>387</b></td>
-<td align="right">74</td>
+<td align="right"><b>391</b></td>
+<td align="right">75</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
@@ -198,16 +198,16 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/FunnyVazoniaina"><img src="https://avatars.githubusercontent.com/u/144912456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FunnyVazoniaina"><b>Funny VAZONIAINA</b></a><br><sub>&#64;FunnyVazoniaina</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">41</td>
+<td><a href="https://github.com/Tombosoa"><img src="https://avatars.githubusercontent.com/u/127602403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tombosoa"><b>Nantenaina Ramanatombosoa</b></a><br><sub>&#64;Tombosoa</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">69</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Tombosoa"><img src="https://avatars.githubusercontent.com/u/127602403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tombosoa"><b>Nantenaina Ramanatombosoa</b></a><br><sub>&#64;Tombosoa</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">69</td>
+<td><a href="https://github.com/FunnyVazoniaina"><img src="https://avatars.githubusercontent.com/u/144912456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FunnyVazoniaina"><b>Funny VAZONIAINA</b></a><br><sub>&#64;FunnyVazoniaina</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">41</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>

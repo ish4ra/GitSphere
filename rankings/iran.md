@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/IR.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/IR.json">JSON</a> |
 
 </div>
 
@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/v2ray-worker"><b>vfarid/v2ray-worker</b></a><br><sub>Total solution for V2Ray over Cloudflare&#39;s worker</sub></td>
-<td align="right"><b>1,422</b></td>
-<td align="right">2,210</td>
+<td align="right"><b>1,423</b></td>
+<td align="right">2,207</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -101,21 +101,21 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ghost1372.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghost1372/HandyControls"><b>ghost1372/HandyControls</b></a><br><sub>Contains some simple and commonly used WPF controls based on HandyControl</sub></td>
-<td align="right"><b>1,318</b></td>
+<td align="right"><b>1,317</b></td>
 <td align="right">112</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/barnamenevisi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnamenevisi/free-resources"><b>barnamenevisi/free-resources</b></a><br><sub>آرشیو منابع رایگان آموزش برنامه نویسی به زبان فارسی ( هر کسی باید بتونه برنامه نویسی رو یاد بگیره، مهم نیست پول داره یا…</sub></td>
-<td align="right"><b>1,300</b></td>
+<td align="right"><b>1,302</b></td>
 <td align="right">116</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/f4rih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f4rih/websploit"><b>f4rih/websploit</b></a><br><sub>Websploit is a high level MITM framework</sub></td>
-<td align="right"><b>1,258</b></td>
+<td align="right"><b>1,259</b></td>
 <td align="right">296</td>
 <td>Python</td>
 </tr>
@@ -129,15 +129,15 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/HirbodBehnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller"><b>HirbodBehnam/MTProtoProxyInstaller</b></a><br><sub>One-click script to install MTProto Proxy server on CentOS, Ubuntu and Debian</sub></td>
-<td align="right"><b>1,214</b></td>
+<td align="right"><b>1,216</b></td>
 <td align="right">222</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/FDX100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FDX100/Auto_Tor_IP_changer"><b>FDX100/Auto&#95;Tor&#95;IP&#95;changer</b></a><br><sub>change your Ip address automatically This tool based on tor project</sub></td>
-<td align="right"><b>1,183</b></td>
-<td align="right">307</td>
+<td align="right"><b>1,182</b></td>
+<td align="right">308</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/TheGreatAzizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheGreatAzizi/AzuDL-GC2GD"><b>TheGreatAzizi/AzuDL-GC2GD</b></a><br><sub>A powerful Google Colab downloader that saves torrents, YouTube videos, playlists, audio, and direct links straight to…</sub></td>
 <td align="right"><b>408</b></td>
-<td align="right">109</td>
+<td align="right">108</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -625,17 +625,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/ALIILAPRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALIILAPRO/v2rayNG-Config"><b>ALIILAPRO/v2rayNG-Config</b></a><br><sub>Get new and fast config for bypassing net.</sub></td>
-<td align="right"><b>377</b></td>
-<td align="right">53</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><img src="https://github.com/mehrabmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mehrabmp/kara-shop"><b>mehrabmp/kara-shop</b></a> <sub>archived</sub><br><sub>KARA - Ecommerce built with T3 Stack : NextJS, TypeScript, tRPC, Prisma, NextAuth and styled with Tailwind CSS</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/ALIILAPRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALIILAPRO/v2rayNG-Config"><b>ALIILAPRO/v2rayNG-Config</b></a><br><sub>Get new and fast config for bypassing net.</sub></td>
+<td align="right"><b>376</b></td>
+<td align="right">53</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -646,17 +646,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/ParsaKSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParsaKSH/spoof-tunnel"><b>ParsaKSH/spoof-tunnel</b></a><br><sub>client-server tunnel with IP-Spoofing</sub></td>
-<td align="right"><b>372</b></td>
-<td align="right">115</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/PdfReport.Core"><b>VahidN/PdfReport.Core</b></a><br><sub>PdfReport.Core is a code first reporting engine, which is built on top of the iTextSharp.LGPLv2.Core and EPPlus.Core li…</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">84</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/ParsaKSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParsaKSH/spoof-tunnel"><b>ParsaKSH/spoof-tunnel</b></a><br><sub>client-server tunnel with IP-Spoofing</sub></td>
+<td align="right"><b>371</b></td>
+<td align="right">114</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">92</td>

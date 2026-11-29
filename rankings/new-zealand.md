@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/NZ.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/NZ.json">JSON</a> |
 
 </div>
 
@@ -564,7 +564,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/denandz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denandz/sourcemapper"><b>denandz/sourcemapper</b></a><br><sub>Extract JavaScript source trees from Sourcemap files</sub></td>
 <td align="right"><b>1,475</b></td>
-<td align="right">145</td>
+<td align="right">146</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -584,8 +584,8 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/scottmckendry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scottmckendry/cyberdream.nvim"><b>scottmckendry/cyberdream.nvim</b></a><br><sub>🤖💤 High-contrast, Futuristic &amp; Vibrant Neovim Colorscheme</sub></td>
-<td align="right"><b>1,433</b></td>
-<td align="right">62</td>
+<td align="right"><b>1,435</b></td>
+<td align="right">61</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/jonnnnyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonnnnyw/php-phantomjs"><b>jonnnnyw/php-phantomjs</b></a> <sub>archived</sub><br><sub>Execute PhantomJS commands through PHP</sub></td>
 <td align="right"><b>1,423</b></td>
-<td align="right">419</td>
+<td align="right">418</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -641,7 +641,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/martynsmith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martynsmith/node-irc"><b>martynsmith/node-irc</b></a><br><sub>NodeJS IRC client library</sub></td>
 <td align="right"><b>1,319</b></td>
-<td align="right">416</td>
+<td align="right">417</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -655,7 +655,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/hadynz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadynz/obsidian-kindle-plugin"><b>hadynz/obsidian-kindle-plugin</b></a><br><sub>Sync your Kindle notes and highlights directly into your Obsidian vault</sub></td>
 <td align="right"><b>1,303</b></td>
-<td align="right">100</td>
+<td align="right">101</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -676,20 +676,20 @@
 <td align="right">94</td>
 <td><img src="https://github.com/sl1pm4t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sl1pm4t/k2tf"><b>sl1pm4t/k2tf</b></a><br><sub>Kubernetes YAML to Terraform HCL converter</sub></td>
 <td align="right"><b>1,231</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/aizhimou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aizhimou/pigeon-pod"><b>aizhimou/pigeon-pod</b></a><br><sub>Listen to YouTube &amp; Bilibili. Anywhere.</sub></td>
-<td align="right"><b>1,216</b></td>
+<td align="right"><b>1,217</b></td>
 <td align="right">106</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/yo-WASSUP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yo-WASSUP/Good-Badminton"><b>yo-WASSUP/Good-Badminton</b></a><br><sub>🏸 AI Badminton Hawk-Eye System</sub></td>
-<td align="right"><b>1,194</b></td>
+<td align="right"><b>1,201</b></td>
 <td align="right">310</td>
 <td>Python</td>
 </tr>

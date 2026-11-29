@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maiz27"><b>Maged Faiz</b></a><br><sub>&#64;Maiz27</sub></td>
-<td align="right"><b>439</b></td>
+<td align="right"><b>435</b></td>
 <td align="right">9</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/chaqchase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chaqchase/lla"><b>chaqchase/lla</b></a><br><sub>blazing fast &#96;ls&#96; replacement with superpowers</sub></td>
-<td align="right"><b>1,235</b></td>
+<td align="right"><b>1,236</b></td>
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/authx"><b>yezz123/authx</b></a><br><sub>Ready-to-use and customizable Authentications and Oauth2 management for FastAPI ✨</sub></td>
 <td align="right"><b>1,202</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 216 stars; 109 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 216 stars; 117 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

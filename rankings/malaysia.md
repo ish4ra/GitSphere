@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/MY.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/MY.json">JSON</a> |
 
 </div>
 
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/lamarios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lamarios/clipious"><b>lamarios/clipious</b></a> <sub>archived</sub><br><sub>Invidious client for android</sub></td>
-<td align="right"><b>1,258</b></td>
+<td align="right"><b>1,259</b></td>
 <td align="right">60</td>
 <td>Dart</td>
 </tr>
@@ -164,21 +164,21 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/RamadhanAmizudin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RamadhanAmizudin/malware"><b>RamadhanAmizudin/malware</b></a><br><sub>Malware Samples. Uploaded to GitHub for those want to analyse the code. Code mostly from: http://www.malwaretech.com</sub></td>
-<td align="right"><b>1,205</b></td>
+<td align="right"><b>1,206</b></td>
 <td align="right">776</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Zeyad-Azima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zeyad-Azima/Offensive-Resources"><b>Zeyad-Azima/Offensive-Resources</b></a><br><sub>A Huge Learning Resources with Labs For Offensive Security Players</sub></td>
-<td align="right"><b>1,185</b></td>
+<td align="right"><b>1,188</b></td>
 <td align="right">248</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene-TV"><b>MoonTechLab/Selene-TV</b></a><br><sub>以 MoonTV v100 版本 / Helios 为后端的 Android TV 客户端，针对遥控器设备优化</sub></td>
-<td align="right"><b>1,168</b></td>
+<td align="right"><b>1,176</b></td>
 <td align="right">158</td>
 <td>—</td>
 </tr>
@@ -514,7 +514,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/tingyik90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tingyik90/snackprogressbar"><b>tingyik90/snackprogressbar</b></a><br><sub>Enhanced Snackbar with ProgressBar for Android.</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">34</td>
 <td>Kotlin</td>
 </tr>
@@ -528,8 +528,8 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/Kiyoraka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kiyoraka/Project-AI-MemoryCore"><b>Kiyoraka/Project-AI-MemoryCore</b></a></td>
-<td align="right"><b>384</b></td>
-<td align="right">119</td>
+<td align="right"><b>386</b></td>
+<td align="right">118</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 273 stars; 142 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 273 stars; 149 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

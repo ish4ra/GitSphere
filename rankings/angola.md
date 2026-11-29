@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 26 Nov 2026 | <a href="../data/AO.json">JSON</a> |
+| 🟡 Provisional | **7** | 28 Nov 2026 | <a href="../data/AO.json">JSON</a> |
 
 </div>
 
@@ -63,6 +63,13 @@
 <td align="right">74</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/gdgluanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdgluanda/rapidinho"><b>gdgluanda/rapidinho</b></a><br><sub>Unofficial delivery app for Rapidinho made with Flutter</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">76</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -71,8 +78,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 233 stars; 6 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 198 stars; 7 attributed candidates are tracked.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

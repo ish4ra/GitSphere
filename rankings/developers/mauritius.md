@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **403** | 22 Nov 2026 | <a href="../../data/developers/MU.json">JSON</a> |
+| 🟡 Provisional | **403** | 24 Nov 2026 | <a href="../../data/developers/MU.json">JSON</a> |
 
 </div>
 
@@ -226,16 +226,16 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/0x15F9"><img src="https://avatars.githubusercontent.com/u/17203172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x15F9"><b>Goomany M. Isfaaq</b></a><br><sub>&#64;0x15F9</sub></td>
+<td><a href="https://github.com/fz3hra"><img src="https://avatars.githubusercontent.com/u/74302462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fz3hra"><b>Umme Faatimah-Iz-Zaahra Mujore</b></a><br><sub>&#64;fz3hra</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">112</td>
+<td align="right">77</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/fz3hra"><img src="https://avatars.githubusercontent.com/u/74302462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fz3hra"><b>Umme Faatimah-Iz-Zaahra Mujore</b></a><br><sub>&#64;fz3hra</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">77</td>
+<td><a href="https://github.com/0x15F9"><img src="https://avatars.githubusercontent.com/u/17203172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x15F9"><b>Goomany M. Isfaaq</b></a><br><sub>&#64;0x15F9</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">112</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -408,30 +408,30 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/codarrenvelvindron"><img src="https://avatars.githubusercontent.com/u/4686416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codarrenvelvindron"><b>Codarren Velvindron</b></a><br><sub>&#64;codarrenvelvindron</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">53</td>
+<td><sub>Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/vandriodd"><img src="https://avatars.githubusercontent.com/u/110431271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vandriodd"><b>Luz Saavedra</b></a><br><sub>&#64;vandriodd</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">52</td>
 <td><sub>Port Louis, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/512banque"><img src="https://avatars.githubusercontent.com/u/3962578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/512banque"><b>Kevin Richard</b></a><br><sub>&#64;512banque</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">29</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/wakhay"><img src="https://avatars.githubusercontent.com/u/207004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wakhay"><b>Khayrattee Wasseem</b></a><br><sub>&#64;wakhay</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">13</td>
-<td><sub>Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/codarrenvelvindron"><img src="https://avatars.githubusercontent.com/u/4686416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codarrenvelvindron"><b>Codarren Velvindron</b></a><br><sub>&#64;codarrenvelvindron</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">53</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>

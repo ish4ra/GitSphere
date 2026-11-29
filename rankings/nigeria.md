@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **89** | 26 Nov 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟡 Provisional | **93** | 27 Nov 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/damms005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damms005/devdb-vscode"><b>damms005/devdb-vscode</b></a><br><sub>A zero-config VS Code database extension with affordances to aid development and debugging.</sub></td>
-<td align="right"><b>1,462</b></td>
+<td align="right"><b>1,463</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
 </tr>
@@ -157,8 +157,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/goodnesskay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goodnesskay/Laravel-Open-Source-Projects"><b>goodnesskay/Laravel-Open-Source-Projects</b></a><br><sub>A Web Artisan list of categorized OPEN SOURCE PROJECTS built with Laravel PHP Framework.</sub></td>
-<td align="right"><b>1,172</b></td>
-<td align="right">377</td>
+<td align="right"><b>1,173</b></td>
+<td align="right">376</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/adigunsherif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adigunsherif/Django-School-Management-System"><b>adigunsherif/Django-School-Management-System</b></a><br><sub>School Management System based on Django framework.</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">215</td>
 <td>JavaScript</td>
 </tr>
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/flexcomng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flexcomng/erpnext_quick_install"><b>flexcomng/erpnext&#95;quick&#95;install</b></a><br><sub>Unattended install script for ERPNext Versions, 13 to 16</sub></td>
 <td align="right"><b>383</b></td>
-<td align="right">244</td>
+<td align="right">243</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -644,6 +644,34 @@
 <td align="right">44</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/domains-lookup"><b>xt42io/domains-lookup</b></a></td>
+<td align="right"><b>201</b></td>
+<td align="right">34</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/AlienUI-Org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlienUI-Org/AlienUI"><b>AlienUI-Org/AlienUI</b></a><br><sub>A lightweight open-source UI component library that provides free Nativewind UI components for react native mobile apps.</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">6</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/GoodyOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoodyOG/Iceraven-OLED"><b>GoodyOG/Iceraven-OLED</b></a><br><sub>CI script that builds patched apks of Iceraven browser to have OLED dark mode support.</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">15</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">4</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -652,7 +680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 206 stars; 89 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 193 stars; 93 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **70** | 26 Nov 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟡 Provisional | **72** | 27 Nov 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/leviarista.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leviarista/github-profile-header-generator"><b>leviarista/github-profile-header-generator</b></a><br><sub>A header image generator for your Github profile Readme</sub></td>
-<td align="right"><b>1,371</b></td>
+<td align="right"><b>1,374</b></td>
 <td align="right">96</td>
 <td>JavaScript</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/WhatsOSINT"><b>HackUnderway/WhatsOSINT</b></a><br><sub>View data of a WhatsApp number, including its status, photo, etc. 🕵🏽♂️</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">77</td>
 <td>Python</td>
 </tr>
@@ -511,6 +511,20 @@
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-auth-oauth2"><b>sergiodxa/remix-auth-oauth2</b></a><br><sub>A OAuth2Strategy for Remix Auth</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">63</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/romellfudi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romellfudi/VoIpUSSD"><b>romellfudi/VoIpUSSD</b></a><br><sub>:octocat: 📞 IMEI (USSD) Library in Android Devices by &#64;romellfudi</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">115</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -519,8 +533,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 204 stars; 70 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 196 stars; 72 attributed candidates are tracked.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

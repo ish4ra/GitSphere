@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 26 Nov 2026 | <a href="../data/MK.json">JSON</a> |
+| 🟡 Provisional | **18** | 27 Nov 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
 
@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/ZoranPandovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranPandovski/awesome-testing-tools"><b>ZoranPandovski/awesome-testing-tools</b></a><br><sub>A curated collection of the best software testing tools for QA, automation, accessibility, performance, API, security,…</sub></td>
 <td align="right"><b>387</b></td>
-<td align="right">224</td>
+<td align="right">229</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -140,6 +140,13 @@
 <td align="right">27</td>
 <td>OCaml</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/fikisipi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fikisipi/elkai"><b>fikisipi/elkai</b></a><br><sub>elkai is a Python library for approx. solving travelling salesman problems (TSP) based on LKH 3</sub></td>
+<td align="right"><b>200</b></td>
+<td align="right">22</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +155,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 215 stars; 17 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 200 stars; 18 attributed candidates are tracked.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

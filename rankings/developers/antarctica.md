@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **397** | 22 Nov 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
+| 🟡 Provisional | **397** | 23 Nov 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/crse"><img src="https://avatars.githubusercontent.com/u/8639337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crse"><b>crse</b></a><br><sub>&#64;crse</sub></td>
-<td align="right"><b>91</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">44</td>
 <td><sub>Antarctica</sub></td>
 </tr>

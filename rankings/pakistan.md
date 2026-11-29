@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/PK.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/PK.json">JSON</a> |
 
 </div>
 
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/Fractal-PrivacyPolicy"><b>byted-technologies/Fractal-PrivacyPolicy</b></a></td>
-<td align="right"><b>1,427</b></td>
+<td align="right"><b>1,425</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/fractalgithubreadme"><b>byted-technologies/fractalgithubreadme</b></a></td>
-<td align="right"><b>1,402</b></td>
+<td align="right"><b>1,400</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
@@ -451,8 +451,8 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/ossamamehmood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ossamamehmood/Hacktoberfest"><b>ossamamehmood/Hacktoberfest</b></a><br><sub>Hacktoberfest OPEN FIRST Pull Request 🎉</sub></td>
-<td align="right"><b>1,341</b></td>
-<td align="right">4,947</td>
+<td align="right"><b>1,342</b></td>
+<td align="right">4,946</td>
 <td>—</td>
 </tr>
 <tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/realrashid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realrashid/sweet-alert"><b>realrashid/sweet-alert</b></a><br><sub>A BEAUTIFUL, RESPONSIVE, CUSTOMIZABLE, ACCESSIBLE (WAI-ARIA) REPLACEMENT FOR JAVASCRIPT&#39;S POPUP BOXES FOR LARAVEL</sub></td>
-<td align="right"><b>1,157</b></td>
+<td align="right"><b>1,156</b></td>
 <td align="right">166</td>
 <td>PHP</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 23 Nov 2026 | <a href="../../data/developers/YE.json">JSON</a> |
+| 🟡 Provisional | **401** | 24 Nov 2026 | <a href="../../data/developers/YE.json">JSON</a> |
 
 </div>
 
@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/AhmadHRai"><img src="https://avatars.githubusercontent.com/u/72130324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadHRai"><b>Ahmad Alrai</b></a><br><sub>&#64;AhmadHRai</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">35</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/omaralalwi"><img src="https://avatars.githubusercontent.com/u/25439498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omaralalwi"><b>Omar Alalwi</b></a><br><sub>&#64;omaralalwi</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>388</b></td>
 <td align="right">37</td>
 <td><sub>sana&#39;a Yemen</sub></td>
 </tr>
@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/radwanalmsora"><img src="https://avatars.githubusercontent.com/u/42099449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radwanalmsora"><b>Radwan Al-Maswari - Software Developer</b></a><br><sub>&#64;radwanalmsora</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">42</td>
+<td align="right">47</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>

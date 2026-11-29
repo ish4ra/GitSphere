@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/LK.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/LK.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Sandakan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sandakan/Nora"><b>Sandakan/Nora</b></a><br><sub>An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar.</sub></td>
-<td align="right"><b>1,267</b></td>
+<td align="right"><b>1,266</b></td>
 <td align="right">62</td>
 <td>TypeScript</td>
 </tr>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/VehanRajintha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module"><b>VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module</b></a><br><sub>This is a Magisk module and from this you can get Unlimited Google Cloud Storage to backup Photos and Videos on your de…</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">20</td>
 <td>—</td>
 </tr>
@@ -431,7 +431,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/darkalphaxteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkalphaxteam/CYBER-X-WHATSAPP-BOT"><b>darkalphaxteam/CYBER-X-WHATSAPP-BOT</b></a><br><sub>A 3ʳᵈ Party user bot for WhatsApp. Developed by &#64;darkalphaxteam</sub></td>
 <td align="right"><b>385</b></td>
-<td align="right">2,504</td>
+<td align="right">2,503</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -451,14 +451,14 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/PehanIn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PehanIn/ISO-27001-2022-Toolkit"><b>PehanIn/ISO-27001-2022-Toolkit</b></a><br><sub>This repository provides an ISO 27001:2022 Toolkit, including templates, checklists, and policies to help organizations…</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">159</td>
+<td align="right"><b>376</b></td>
+<td align="right">160</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/davehowson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davehowson/chat-app"><b>davehowson/chat-app</b></a><br><sub>MERN Stack Based Chat Application</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">118</td>
 <td>JavaScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 219 stars; 106 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 219 stars; 110 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

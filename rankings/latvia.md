@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/LV.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/LV.json">JSON</a> |
 
 </div>
 
@@ -157,21 +157,21 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/email-templates"><b>ColorlibHQ/email-templates</b></a><br><sub>Free HTML email templates for Mailchimp and other emails services</sub></td>
-<td align="right"><b>1,252</b></td>
+<td align="right"><b>1,251</b></td>
 <td align="right">2,681</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/PKRoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PKRoma/ProcessHacker"><b>PKRoma/ProcessHacker</b></a><br><sub>A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware—mirror…</sub></td>
-<td align="right"><b>1,218</b></td>
+<td align="right"><b>1,220</b></td>
 <td align="right">201</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/CVE-2021-4034"><b>arthepsy/CVE-2021-4034</b></a><br><sub>PoC for PwnKit: Local Privilege Escalation Vulnerability in polkit’s pkexec (CVE-2021-4034)</sub></td>
-<td align="right"><b>1,175</b></td>
+<td align="right"><b>1,177</b></td>
 <td align="right">314</td>
 <td>C</td>
 </tr>
@@ -458,8 +458,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/web-apps"><b>ONLYOFFICE/web-apps</b></a><br><sub>The frontend for ONLYOFFICE Document Server which builds the program interface</sub></td>
-<td align="right"><b>387</b></td>
-<td align="right">437</td>
+<td align="right"><b>388</b></td>
+<td align="right">438</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 254 stars; 118 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 254 stars; 121 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

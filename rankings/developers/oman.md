@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 23 Nov 2026 | <a href="../../data/developers/OM.json">JSON</a> |
+| 🟡 Provisional | **400** | 24 Nov 2026 | <a href="../../data/developers/OM.json">JSON</a> |
 
 </div>
 
@@ -38,15 +38,15 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pylover"><b>Vahid</b></a><br><sub>&#64;pylover</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">207</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prp-e"><b>Muhammadreza Haghiri</b></a><br><sub>&#64;prp-e</sub></td>
-<td align="right"><b>393</b></td>
-<td align="right">319</td>
+<td align="right"><b>399</b></td>
+<td align="right">324</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/anamendocoder"><img src="https://avatars.githubusercontent.com/u/321398923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamendocoder"><b>Ahmed AlSalman</b></a><br><sub>&#64;anamendocoder</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">30</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>

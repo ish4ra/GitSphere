@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ivoinestrachan"><img src="https://avatars.githubusercontent.com/u/70272280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivoinestrachan"><b>Ivoine Strachan</b></a><br><sub>&#64;ivoinestrachan</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">125</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Azure2020"><img src="https://avatars.githubusercontent.com/u/42578308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azure2020"><b>Azure2020</b></a><br><sub>&#64;Azure2020</sub></td>
-<td align="right"><b>21</b></td>
+<td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td><sub>Bahamas</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/yemix"><img src="https://avatars.githubusercontent.com/u/37916923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yemix"><b>yemix</b></a><br><sub>&#64;yemix</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <td align="right">37</td>
 <td><a href="https://github.com/Azuregold22"><img src="https://avatars.githubusercontent.com/u/99828951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azuregold22"><b>Christopher Oliver</b></a><br><sub>&#64;Azuregold22</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
@@ -303,73 +303,73 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/TerryJG"><img src="https://avatars.githubusercontent.com/u/149449194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TerryJG"><b>Terrance</b></a><br><sub>&#64;TerryJG</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">5</td>
-<td><sub>Nassau, Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/Ragdeap"><img src="https://avatars.githubusercontent.com/u/65538839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ragdeap"><b>Alex Drask Ivanov</b></a><br><sub>&#64;Ragdeap</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/ryanandersen"><img src="https://avatars.githubusercontent.com/u/2391455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanandersen"><b>Peter Andersen</b></a><br><sub>&#64;ryanandersen</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td><sub>Lucaya, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/deepmindstech"><img src="https://avatars.githubusercontent.com/u/35752804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deepmindstech"><b>Deep Minds</b></a><br><sub>&#64;deepmindstech</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/dorson755"><img src="https://avatars.githubusercontent.com/u/68614535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorson755"><b>Dorson Williams</b></a><br><sub>&#64;dorson755</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">74</td>
 <td><sub>Nassau Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/ejay010"><img src="https://avatars.githubusercontent.com/u/6069216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ejay010"><b>Eulond Kelly III</b></a><br><sub>&#64;ejay010</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">29</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Reheight"><img src="https://avatars.githubusercontent.com/u/49356068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reheight"><b>Reheight</b></a><br><sub>&#64;Reheight</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">24</td>
 <td><sub>Hopefully somewhere in the Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/zotz"><img src="https://avatars.githubusercontent.com/u/614926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zotz"><b>drew Roberts</b></a><br><sub>&#64;zotz</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/TheOneAndOnlyHolyBreadKing"><img src="https://avatars.githubusercontent.com/u/128667552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheOneAndOnlyHolyBreadKing"><b>S.Bullard</b></a><br><sub>&#64;TheOneAndOnlyHolyBreadKing</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/mefederer"><img src="https://avatars.githubusercontent.com/u/95209810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mefederer"><b>Melissa Federer</b></a><br><sub>&#64;mefederer</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td><sub>Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/TerryJG"><img src="https://avatars.githubusercontent.com/u/149449194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TerryJG"><b>Terrance</b></a><br><sub>&#64;TerryJG</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">3</td>
+<td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -436,84 +436,84 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/justnardo"><img src="https://avatars.githubusercontent.com/u/32949367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justnardo"><b>Just&#95;Nardo</b></a><br><sub>&#64;justnardo</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td><sub>Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/Rh0d0dendr0n"><img src="https://avatars.githubusercontent.com/u/90791117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rh0d0dendr0n"><b>Lucky Luke</b></a><br><sub>&#64;Rh0d0dendr0n</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/po8coin"><img src="https://avatars.githubusercontent.com/u/37667828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/po8coin"><b>PO8</b></a><br><sub>&#64;po8coin</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/emmanuelal242"><img src="https://avatars.githubusercontent.com/u/177258871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuelal242"><b>Emmanuel Alcime</b></a><br><sub>&#64;emmanuelal242</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td><sub>Nassau, The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/amcollie"><img src="https://avatars.githubusercontent.com/u/1966219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amcollie"><b>Alexandros Collie</b></a><br><sub>&#64;amcollie</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">102</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Niikii-J"><img src="https://avatars.githubusercontent.com/u/63566497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Niikii-J"><b>Nikita Johnson</b></a><br><sub>&#64;Niikii-J</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">89</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Hydrodone"><img src="https://avatars.githubusercontent.com/u/127539027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hydrodone"><b>Julia Kim</b></a><br><sub>&#64;Hydrodone</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">28</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Jace-Mc"><img src="https://avatars.githubusercontent.com/u/178604878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jace-Mc"><b>Jacon11</b></a><br><sub>&#64;Jace-Mc</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">15</td>
 <td><sub>New Providence, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/BahamaGames"><img src="https://avatars.githubusercontent.com/u/68302439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BahamaGames"><b>Ricardo Joshua Carey</b></a><br><sub>&#64;BahamaGames</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">14</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/anthonyjrg"><img src="https://avatars.githubusercontent.com/u/17634582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonyjrg"><b>Tony Gibson</b></a><br><sub>&#64;anthonyjrg</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">12</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><a href="https://github.com/itzzzryze"><img src="https://avatars.githubusercontent.com/u/74117745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzzzryze"><b>Itzzz&#95;ryze</b></a><br><sub>&#64;itzzzryze</sub></td>
+<td align="right">69</td>
+<td><a href="https://github.com/itzzzryze"><img src="https://avatars.githubusercontent.com/u/74117745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzzzryze"><b>samsam</b></a><br><sub>&#64;itzzzryze</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>cat island</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/CooperSandra"><img src="https://avatars.githubusercontent.com/u/58150721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CooperSandra"><b>Sandra</b></a><br><sub>&#64;CooperSandra</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">6</td>
+<td><sub>Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/justnardo"><img src="https://avatars.githubusercontent.com/u/32949367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justnardo"><b>Just&#95;Nardo</b></a><br><sub>&#64;justnardo</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td><sub>Bahamas</sub></td>

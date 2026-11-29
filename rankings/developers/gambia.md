@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **422** | 22 Nov 2026 | <a href="../../data/developers/GM.json">JSON</a> |
+| 🟡 Provisional | **422** | 23 Nov 2026 | <a href="../../data/developers/GM.json">JSON</a> |
 
 </div>
 
@@ -382,7 +382,7 @@
 <td align="right">52</td>
 <td><a href="https://github.com/sansa"><img src="https://avatars.githubusercontent.com/u/1250114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sansa"><b>Joofy JOOF</b></a><br><sub>&#64;sansa</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">20</td>
+<td align="right">23</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
@@ -1409,66 +1409,66 @@
 </tr>
 <tr>
 <td align="right">199</td>
+<td><a href="https://github.com/alas2026"><img src="https://avatars.githubusercontent.com/u/211020726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alas2026"><b>Alagie Bah</b></a><br><sub>&#64;alas2026</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">8</td>
+<td><sub>Brufut</sub></td>
+</tr>
+<tr>
+<td align="right">200</td>
 <td><a href="https://github.com/Bjayteh"><img src="https://avatars.githubusercontent.com/u/24341372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bjayteh"><b>Bjayteh</b></a><br><sub>&#64;Bjayteh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">201</td>
 <td><a href="https://github.com/Dijadiju"><img src="https://avatars.githubusercontent.com/u/128645171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dijadiju"><b>Kaddijatou Jallow</b></a><br><sub>&#64;Dijadiju</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Busumbala, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">202</td>
 <td><a href="https://github.com/gomindz"><img src="https://avatars.githubusercontent.com/u/70084201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gomindz"><b>Gomindz Inc</b></a><br><sub>&#64;gomindz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>13 Kairaba Avenue, Kanifing Municipality, The G…</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><a href="https://github.com/ibrahimceesay"><img src="https://avatars.githubusercontent.com/u/141939959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimceesay"><b>Ibrahim Ceesay</b></a><br><sub>&#64;ibrahimceesay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">204</td>
 <td><a href="https://github.com/JeremiahAkigbogun"><img src="https://avatars.githubusercontent.com/u/61966753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeremiahAkigbogun"><b>JeremiahAkigbogun</b></a><br><sub>&#64;JeremiahAkigbogun</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">205</td>
 <td><a href="https://github.com/kTron-beep"><img src="https://avatars.githubusercontent.com/u/244265345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kTron-beep"><b>Abubacarr Keita</b></a><br><sub>&#64;kTron-beep</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">206</td>
 <td><a href="https://github.com/Nyangalo"><img src="https://avatars.githubusercontent.com/u/74734378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nyangalo"><b>Mamud Nyang</b></a><br><sub>&#64;Nyangalo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">207</td>
 <td><a href="https://github.com/aikumapayi24"><img src="https://avatars.githubusercontent.com/u/76227260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aikumapayi24"><b>Abdul Muizz</b></a><br><sub>&#64;aikumapayi24</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Banjul</sub></td>
-</tr>
-<tr>
-<td align="right">207</td>
-<td><a href="https://github.com/alas2026"><img src="https://avatars.githubusercontent.com/u/211020726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alas2026"><b>Alagie Bah</b></a><br><sub>&#64;alas2026</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Brufut</sub></td>
 </tr>
 <tr>
 <td align="right">208</td>
@@ -2984,7 +2984,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 422 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 4 of 108 in round 1.
+- **Location discovery:** term 7 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

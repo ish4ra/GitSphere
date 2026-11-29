@@ -5,12 +5,13 @@
 "country": {"code":"GY","name":"Guyana","slug":"guyana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":225,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":136,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":198,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":135,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOTWAucg","name":"ChillPill-Shell","nameWithOwner":"LUCKYS1NGHH/ChillPill-Shell","url":"https://github.com/LUCKYS1NGHH/ChillPill-Shell","description":"A Lightweight and feature-rich dynamic pill bar made for No Dedicated GPU machines for Hyprland","stars":225,"forks":23,"primaryLanguage":"QML","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-07-12T09:30:15Z","pushedAt":"2026-11-28T11:12:35Z","archived":false,"owner":{"login":"LUCKYS1NGHH","name":"LUCKY","type":"User","url":"https://github.com/LUCKYS1NGHH","location":"kiTTY","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-29"}
+  {"rank":1,"id":"R_kgDOTWAucg","name":"ChillPill-Shell","nameWithOwner":"LUCKYS1NGHH/ChillPill-Shell","url":"https://github.com/LUCKYS1NGHH/ChillPill-Shell","description":"A Lightweight and feature-rich dynamic pill bar made for No Dedicated GPU machines for Hyprland","stars":225,"forks":23,"primaryLanguage":"QML","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-07-12T09:30:15Z","pushedAt":"2026-11-28T11:12:35Z","archived":false,"owner":{"login":"LUCKYS1NGHH","name":"LUCKY","type":"User","url":"https://github.com/LUCKYS1NGHH","location":"kiTTY","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-29"},
+  {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNjk2MjgyOA==","name":"Kademlia","nameWithOwner":"JoshuaKissoon/Kademlia","url":"https://github.com/JoshuaKissoon/Kademlia","description":"A Java implementation of Kademlia Routing Protocol and DHT","stars":198,"forks":71,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2014-02-18T20:35:43Z","pushedAt":"2018-12-13T15:50:52Z","archived":false,"owner":{"login":"JoshuaKissoon","name":"Joshua Kissoon","type":"User","url":"https://github.com/JoshuaKissoon","location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "5584eb3d419994e9",
-"updatedAt": "2026-11-29T01:56:31.100Z",
+"contentHash": "790fcad36f11f6d0",
+"updatedAt": "2026-11-29T19:53:42.747Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-11-29T01:56:31.100Z"
+"generatedAt": "2026-11-29T19:53:42.747Z"
 }

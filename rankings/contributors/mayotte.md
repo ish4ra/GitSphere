@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 23 Nov 2026 | <a href="../../data/contributors/YT.json">JSON</a> |
+| 🟡 Provisional | **17** | 23 Nov 2026 | <a href="../../data/contributors/YT.json">JSON</a> |
 
 </div>
 
@@ -151,6 +151,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/w6srgsssbs-ai"><img src="https://avatars.githubusercontent.com/u/251293476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w6srgsssbs-ai"><b>ALTER6</b></a><br><sub>&#64;w6srgsssbs-ai · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/ssrb"><img src="https://avatars.githubusercontent.com/u/1386579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssrb"><b>Sebastian</b></a><br><sub>&#64;ssrb · 17 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -159,7 +168,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/ardani37"><img src="https://avatars.githubusercontent.com/u/23410563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ardani37"><b>ardani37</b></a><br><sub>&#64;ardani37 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -174,7 +183,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 50 of 64 discovered developers (14 awaiting measurement).
+- **Measured:** 56 of 64 discovered developers (8 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 8 of 56 in round 1.

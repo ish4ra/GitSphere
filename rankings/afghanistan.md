@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 26 Nov 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **22** | 27 Nov 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -168,6 +168,13 @@
 <td align="right">74</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Facebook-Redesign"><b>afgprogrammer/Flutter-Facebook-Redesign</b></a><br><sub>Flutter Facebook Redesign Application Design and Animation - day 19</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">54</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,7 +183,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 232 stars; 21 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 196 stars; 22 attributed candidates are tracked.
 - 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

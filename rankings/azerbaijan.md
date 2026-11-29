@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 26 Nov 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **20** | 27 Nov 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/ScrewFast"><b>mearashadowfax/ScrewFast</b></a><br><sub>Open-source Astro website template with sleek, customizable TailwindCSS components</sub></td>
-<td align="right"><b>1,445</b></td>
-<td align="right">392</td>
+<td align="right"><b>1,447</b></td>
+<td align="right">393</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/azerioid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azerioid/azerioid-stack-manager"><b>azerioid/azerioid-stack-manager</b></a></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
@@ -140,6 +140,27 @@
 <td align="right">8</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack"><b>Kenan2000/CDDA-Structured-Kenan-Modpack</b></a><br><sub>Kenan&#39;s personal modpack for Cataclysm - Dark Days Ahead</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">65</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/EminYahyayev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EminYahyayev/udacity-popular-movies"><b>EminYahyayev/udacity-popular-movies</b></a><br><sub>Android developer nanodegree, Projects 1 &amp; 2: Popular Movies app</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">111</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/Otopack-Mods-Updates"><b>Kenan2000/Otopack-Mods-Updates</b></a><br><sub>The Otopack soundpack for Cataclysm - Dark Days Ahead that i will try to maintain from now on and make some new small u…</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">39</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +169,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 256 stars; 17 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 196 stars; 20 attributed candidates are tracked.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

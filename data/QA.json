@@ -5,7 +5,7 @@
 "country": {"code":"QA","name":"Qatar","slug":"qatar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":210,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":86,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":43,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":210,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":43,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDONNMPsA","name":"ShadowDumper","nameWithOwner":"Offensive-Panda/ShadowDumper","url":"https://github.com/Offensive-Panda/ShadowDumper","description":"Shadow Dumper is a powerful tool used to dump LSASS memory, often needed in penetration testing and red teaming. It uses multiple advanced techniques to dump m…","stars":593,"forks":90,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2024-11-10T15:26:28Z","pushedAt":"2025-05-22T10:20:38Z","archived":false,"owner":{"login":"Offensive-Panda","name":"Usman Sikander","type":"User","url":"https://github.com/Offensive-Panda","location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
   {"rank":2,"id":"R_kgDOMmACRQ","name":"ProcessInjectionTechniques","nameWithOwner":"Offensive-Panda/ProcessInjectionTechniques","url":"https://github.com/Offensive-Panda/ProcessInjectionTechniques","description":"This comprehensive process injection series is crafted for cybersecurity enthusiasts, researchers, and professionals who aim to stay at the forefront of the fi…","stars":477,"forks":85,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2024-08-20T17:24:23Z","pushedAt":"2026-06-10T19:56:25Z","archived":false,"owner":{"login":"Offensive-Panda","name":"Usman Sikander","type":"User","url":"https://github.com/Offensive-Panda","location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
@@ -19,8 +19,8 @@
   {"rank":10,"id":"R_kgDONByFIg","name":"LsassReflectDumping","nameWithOwner":"Offensive-Panda/LsassReflectDumping","url":"https://github.com/Offensive-Panda/LsassReflectDumping","description":"This tool leverages the Process Forking technique using the RtlCreateProcessReflection API to clone the lsass.exe process. Once the clone is created, it utiliz…","stars":220,"forks":27,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2024-10-17T14:57:30Z","pushedAt":"2024-10-19T08:16:13Z","archived":false,"owner":{"login":"Offensive-Panda","name":"Usman Sikander","type":"User","url":"https://github.com/Offensive-Panda","location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
   {"rank":11,"id":"R_kgDOGdFUJQ","name":"Jetpack-Android-Starter","nameWithOwner":"atick-faisal/Jetpack-Android-Starter","url":"https://github.com/atick-faisal/Jetpack-Android-Starter","description":"Starter code for Android Kotlin Project with Jetpack Compose 🚀","stars":210,"forks":43,"primaryLanguage":"Kotlin","license":{"spdxId":"Apache-2.0"},"createdAt":"2021-11-29T18:10:46Z","pushedAt":"2026-11-29T05:30:37Z","archived":false,"owner":{"login":"atick-faisal","name":"Atick Faisal","type":"User","url":"https://github.com/atick-faisal","location":"Doha, Qatar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "0bea8870da3a56f2",
-"updatedAt": "2026-11-29T10:59:55.695Z",
+"contentHash": "b141ee2d63511ca0",
+"updatedAt": "2026-11-29T19:53:42.747Z",
 "verifiedOn": "2026-11-27",
-"generatedAt": "2026-11-29T10:59:55.695Z"
+"generatedAt": "2026-11-29T19:53:42.747Z"
 }

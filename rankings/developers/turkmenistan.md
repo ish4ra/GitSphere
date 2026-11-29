@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kemalstudio"><b>Kemal Atayev</b></a><br><sub>&#64;Kemalstudio</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">27</td>
 <td><sub>Turkmenistan / Ashgabat</sub></td>
 </tr>
@@ -555,31 +555,31 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/Nephys222"><img src="https://avatars.githubusercontent.com/u/59939839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nephys222"><b>Nephys</b></a><br><sub>&#64;Nephys222</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">27</td>
+<td><sub>Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/nazarovberdi"><img src="https://avatars.githubusercontent.com/u/87562105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazarovberdi"><b>Berdimyrat</b></a><br><sub>&#64;nazarovberdi</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">26</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/arsgozel"><img src="https://avatars.githubusercontent.com/u/116666726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsgozel"><b>Gözel</b></a><br><sub>&#64;arsgozel</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">13</td>
 <td><sub>Ashgabat/Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/serdar-webdev"><img src="https://avatars.githubusercontent.com/u/115923465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serdar-webdev"><b>Gurbanmyradow Serdar</b></a><br><sub>&#64;serdar-webdev</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">7</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/Nephys222"><img src="https://avatars.githubusercontent.com/u/59939839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nephys222"><b>Nephys</b></a><br><sub>&#64;Nephys222</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">27</td>
-<td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

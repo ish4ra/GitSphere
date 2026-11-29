@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 26 Nov 2026 | <a href="../data/NI.json">JSON</a> |
+| 🟡 Provisional | **5** | 28 Nov 2026 | <a href="../data/NI.json">JSON</a> |
 
 </div>
 
@@ -49,6 +49,13 @@
 <td align="right">152</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/bicepjai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bicepjai/Deep-Survey-Text-Classification"><b>bicepjai/Deep-Survey-Text-Classification</b></a><br><sub>The project surveys 16+ Natural Language Processing (NLP) research papers that propose novel Deep Neural Network Models…</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">58</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -57,8 +64,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 227 stars; 4 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 192 stars; 5 attributed candidates are tracked.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

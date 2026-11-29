@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 26 Nov 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **15** | 27 Nov 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -32,14 +32,14 @@
 <td align="right">2</td>
 <td><img src="https://github.com/Blair2004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blair2004/NexoPOS"><b>Blair2004/NexoPOS</b></a><br><sub>Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, repor…</sub></td>
 <td align="right"><b>1,311</b></td>
-<td align="right">588</td>
+<td align="right">586</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/tcgdex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcgdex/cards-database"><b>tcgdex/cards-database</b></a><br><sub>Pokémon Trading Card Game Card (TCG) Database for the TCGdex API. ⭐ Leave a star if the project interest you !</sub></td>
-<td align="right"><b>1,213</b></td>
-<td align="right">252</td>
+<td align="right"><b>1,215</b></td>
+<td align="right">251</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Hubertformin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hubertformin/electron-pos-printer"><b>Hubertformin/electron-pos-printer</b></a><br><sub>Electron-pos-printer is a plugin that works to ease paper formatting and printing to thermal printers. it currently sup…</sub></td>
-<td align="right"><b>403</b></td>
+<td align="right"><b>404</b></td>
 <td align="right">118</td>
 <td>TypeScript</td>
 </tr>
@@ -135,7 +135,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 230 stars; 15 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

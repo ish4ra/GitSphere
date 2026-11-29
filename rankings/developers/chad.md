@@ -135,59 +135,59 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Wusa01"><img src="https://avatars.githubusercontent.com/u/252774550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wusa01"><b>MAHAMAT HAMID</b></a><br><sub>&#64;Wusa01</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">18</td>
-<td><sub>Tchad</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/sulzokeboulin"><img src="https://avatars.githubusercontent.com/u/10877798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sulzokeboulin"><b>Norma Brown</b></a><br><sub>&#64;sulzokeboulin</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">15</td>
 <td><sub>West Joshuaburgh, Chad</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Floppinqq"><img src="https://avatars.githubusercontent.com/u/76592418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Floppinqq"><b>Floppinqq</b></a><br><sub>&#64;Floppinqq</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td><sub>chad</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Jens7388"><img src="https://avatars.githubusercontent.com/u/59821392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jens7388"><b>Jens</b></a><br><sub>&#64;Jens7388</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">85</td>
 <td><sub>Chad</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Sanusihassan"><img src="https://avatars.githubusercontent.com/u/60857931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanusihassan"><b>Sanusi Hassan</b></a><br><sub>&#64;Sanusihassan</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">76</td>
 <td><sub>Chad</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/math323n"><img src="https://avatars.githubusercontent.com/u/59821311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/math323n"><b>Troll Hacker</b></a><br><sub>&#64;math323n</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">46</td>
 <td><sub>Chad</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/cherifissa"><img src="https://avatars.githubusercontent.com/u/86322317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cherifissa"><b>Mahamt cherif issa</b></a><br><sub>&#64;cherifissa</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">40</td>
 <td><sub>TCHAD</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/doudouabdoulaye"><img src="https://avatars.githubusercontent.com/u/207456339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doudouabdoulaye"><b>Fariss Doudou Abdoulaye Mahamat</b></a><br><sub>&#64;doudouabdoulaye</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">30</td>
 <td><sub>Tchad, Moundou</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/Wusa01"><img src="https://avatars.githubusercontent.com/u/252774550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wusa01"><b>MAHAMAT HAMID</b></a><br><sub>&#64;Wusa01</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">18</td>
+<td><sub>Tchad</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>

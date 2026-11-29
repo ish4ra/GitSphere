@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/HU.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/HU.json">JSON</a> |
 
 </div>
 
@@ -269,49 +269,49 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/szenergy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szenergy/awesome-lidar"><b>szenergy/awesome-lidar</b></a><br><sub>😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud…</sub></td>
-<td align="right"><b>1,376</b></td>
-<td align="right">139</td>
+<td align="right"><b>1,378</b></td>
+<td align="right">142</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/Zhuinden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zhuinden/simple-stack"><b>Zhuinden/simple-stack</b></a><br><sub>&#91;ACTIVE&#93; Simple Stack, a backstack library / navigation framework for simpler navigation and state management (for frag…</sub></td>
-<td align="right"><b>1,375</b></td>
+<td align="right"><b>1,374</b></td>
 <td align="right">76</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/csutorasa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csutorasa/XOutput"><b>csutorasa/XOutput</b></a> <sub>archived</sub><br><sub>DirectInput to XInput wrapper</sub></td>
-<td align="right"><b>1,345</b></td>
-<td align="right">117</td>
+<td align="right"><b>1,346</b></td>
+<td align="right">118</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NagyD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NagyD/SDLPoP"><b>NagyD/SDLPoP</b></a><br><sub>An open-source port of Prince of Persia, based on the disassembly of the DOS version.</sub></td>
-<td align="right"><b>1,322</b></td>
+<td align="right"><b>1,324</b></td>
 <td align="right">183</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Zhuinden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zhuinden/guide-to-kotlin"><b>Zhuinden/guide-to-kotlin</b></a><br><sub>&#91;GUIDE&#93; This tutorial assumes all you know is Java, but you want to learn Kotlin.</sub></td>
-<td align="right"><b>1,321</b></td>
+<td align="right"><b>1,320</b></td>
 <td align="right">96</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/milgra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milgra/macmediakeyforwarder"><b>milgra/macmediakeyforwarder</b></a><br><sub>Media Key Forwarder for iTunes and Spotify</sub></td>
-<td align="right"><b>1,283</b></td>
+<td align="right"><b>1,284</b></td>
 <td align="right">108</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/gimlet-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gimlet-io/capacitor"><b>gimlet-io/capacitor</b></a><br><sub>A general purpose UI for FluxCD.</sub></td>
-<td align="right"><b>1,202</b></td>
+<td align="right"><b>1,203</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>

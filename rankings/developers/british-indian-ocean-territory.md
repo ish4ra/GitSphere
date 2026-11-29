@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/LixvYang"><img src="https://avatars.githubusercontent.com/u/66065674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LixvYang"><b>Larson</b></a><br><sub>&#64;LixvYang</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">214</td>
 <td><sub>British Indian Ocean Territory</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/txdywy"><img src="https://avatars.githubusercontent.com/u/913931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/txdywy"><b>Ron Fitchburg</b></a><br><sub>&#64;txdywy</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">450</td>
+<td align="right">452</td>
 <td><sub>British Indian Ocean Territory</sub></td>
 </tr>
 <tr>

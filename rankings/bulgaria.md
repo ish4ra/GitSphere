@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/BG.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/BG.json">JSON</a> |
 
 </div>
 
@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/kirilkirkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirilkirkov/Ecommerce-CodeIgniter-Bootstrap"><b>kirilkirkov/Ecommerce-CodeIgniter-Bootstrap</b></a><br><sub>Responsive, Multi-Vendor, MultiLanguage Online Store Platform (shopping cart solution)</sub></td>
 <td align="right"><b>1,437</b></td>
-<td align="right">973</td>
+<td align="right">972</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -347,13 +347,13 @@
 <td align="right">47</td>
 <td><img src="https://github.com/dnaeon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dnaeon/go-vcr"><b>dnaeon/go-vcr</b></a><br><sub>Record and replay your HTTP interactions for fast, deterministic and accurate tests</sub></td>
 <td align="right"><b>1,400</b></td>
-<td align="right">86</td>
+<td align="right">87</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mariostoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariostoev/finviz"><b>mariostoev/finviz</b></a><br><sub>Unofficial API for finviz.com</sub></td>
-<td align="right"><b>1,374</b></td>
+<td align="right"><b>1,375</b></td>
 <td align="right">301</td>
 <td>Python</td>
 </tr>
@@ -381,15 +381,15 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/metacraft-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metacraft-labs/codetracer"><b>metacraft-labs/codetracer</b></a><br><sub>CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.</sub></td>
-<td align="right"><b>1,309</b></td>
+<td align="right"><b>1,310</b></td>
 <td align="right">27</td>
 <td>Nim</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/kiwitcms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiwitcms/kiwitcms"><b>kiwitcms/kiwitcms</b></a><br><sub>open source test management system with over 2 million downloads!</sub></td>
-<td align="right"><b>1,305</b></td>
-<td align="right">381</td>
+<td align="right"><b>1,304</b></td>
+<td align="right">382</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -424,13 +424,13 @@
 <td align="right">58</td>
 <td><img src="https://github.com/ivan-vasilev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivan-vasilev/neuralnetworks"><b>ivan-vasilev/neuralnetworks</b></a><br><sub>java deep learning algorithms and deep neural networks with gpu acceleration</sub></td>
 <td align="right"><b>1,235</b></td>
-<td align="right">344</td>
+<td align="right">343</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/101-linux-commands"><b>bobbyiliev/101-linux-commands</b></a><br><sub>101 Linux commands Open-source eBook and CLI tool</sub></td>
-<td align="right"><b>1,211</b></td>
+<td align="right"><b>1,215</b></td>
 <td align="right">152</td>
 <td>HTML</td>
 </tr>

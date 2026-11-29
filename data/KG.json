@@ -5,7 +5,7 @@
 "country": {"code":"KG","name":"Kyrgyzstan","slug":"kyrgyzstan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":207,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":89,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":207,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":89,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDcwMzA2NTk=","name":"PhotonCamera","nameWithOwner":"eszdman/PhotonCamera","url":"https://github.com/eszdman/PhotonCamera","description":"Android Camera that uses Enhanced image processing","stars":1128,"forks":110,"primaryLanguage":"Java","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-09-07T22:03:02Z","pushedAt":"2026-11-23T21:18:22Z","archived":false,"owner":{"login":"eszdman","name":null,"type":"User","url":"https://github.com/eszdman","location":"Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-27"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNjA2OTkyMA==","name":"vim-javacomplete2","nameWithOwner":"artur-shaik/vim-javacomplete2","url":"https://github.com/artur-shaik/vim-javacomplete2","description":"DEPRECATED in favor of jc.nvim","stars":962,"forks":79,"primaryLanguage":"Vim Script","license":{"spdxId":"Vim"},"createdAt":"2015-05-22T11:57:45Z","pushedAt":"2023-04-25T11:09:16Z","archived":false,"owner":{"login":"artur-shaik","name":"Artur Shaik","type":"User","url":"https://github.com/artur-shaik","location":"Bishkek, KG","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-11-27"},
@@ -18,8 +18,8 @@
   {"rank":9,"id":"MDEwOlJlcG9zaXRvcnkxMDgwMTgxMA==","name":"django-tz-detect","nameWithOwner":"bashu/django-tz-detect","url":"https://github.com/bashu/django-tz-detect","description":"🌍 Easy timezone detection for Django","stars":217,"forks":42,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2013-06-19T17:48:49Z","pushedAt":"2026-11-27T11:23:26Z","archived":false,"owner":{"login":"bashu","name":"Basil Sh.","type":"User","url":"https://github.com/bashu","location":"Bishkek, Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-29"},
   {"rank":10,"id":"MDEwOlJlcG9zaXRvcnkxMDgyOTU=","name":"django-secretballot","nameWithOwner":"bashu/django-secretballot","url":"https://github.com/bashu/django-secretballot","description":"🗳 Django voting application that allows semi-anonymous voting","stars":207,"forks":65,"primaryLanguage":"Python","license":{"spdxId":"BSD-2-Clause"},"createdAt":"2009-01-15T21:03:12Z","pushedAt":"2026-11-28T06:01:12Z","archived":false,"owner":{"login":"bashu","name":"Basil Sh.","type":"User","url":"https://github.com/bashu","location":"Bishkek, Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "91365d1b2256f21a",
-"updatedAt": "2026-11-29T10:59:55.695Z",
+"contentHash": "6e2b1f04685013b1",
+"updatedAt": "2026-11-29T19:53:42.747Z",
 "verifiedOn": "2026-11-27",
-"generatedAt": "2026-11-29T10:59:55.695Z"
+"generatedAt": "2026-11-29T19:53:42.747Z"
 }

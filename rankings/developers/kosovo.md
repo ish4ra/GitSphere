@@ -331,31 +331,31 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/gashiartim"><img src="https://avatars.githubusercontent.com/u/73635267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gashiartim"><b>Artim</b></a><br><sub>&#64;gashiartim</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">27</td>
-<td><sub>Kosovo, Prishtina</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/gjon-h"><img src="https://avatars.githubusercontent.com/u/62395120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gjon-h"><b>Gjon Hajdari</b></a><br><sub>&#64;gjon-h</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">19</td>
 <td><sub>Prishtinë, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/partini"><img src="https://avatars.githubusercontent.com/u/7932995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/partini"><b>Partin Imeri</b></a><br><sub>&#64;partini</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">12</td>
 <td><sub>Prishtine, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Korabi-dev"><img src="https://avatars.githubusercontent.com/u/69105206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Korabi-dev"><b>Korab Arifi</b></a><br><sub>&#64;Korabi-dev</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td><sub>Gjilan, Kosovo.</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/gashiartim"><img src="https://avatars.githubusercontent.com/u/73635267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gashiartim"><b>Artim</b></a><br><sub>&#64;gashiartim</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">27</td>
+<td><sub>Kosovo, Prishtina</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>

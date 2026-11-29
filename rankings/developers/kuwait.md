@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/abdallahelsokary"><img src="https://avatars.githubusercontent.com/u/14831376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahelsokary"><b>Abdallah Elsokary</b></a><br><sub>&#64;abdallahelsokary</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">9</td>
 <td><sub>kuwait</sub></td>
 </tr>
@@ -739,7 +739,7 @@
 <td align="right">103</td>
 <td><a href="https://github.com/alsheha88"><img src="https://avatars.githubusercontent.com/u/141620639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alsheha88"><b>Abdulaziz Alsheehah</b></a><br><sub>&#64;alsheha88</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **70** | 26 Nov 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟡 Provisional | **77** | 27 Nov 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/simonsanchezart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonsanchezart/textract"><b>simonsanchezart/textract</b></a><br><sub>An application to extract textures from photos.</sub></td>
-<td align="right"><b>403</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
@@ -511,6 +511,55 @@
 <td align="right">113</td>
 <td>Groovy</td>
 </tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/mrsarm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrsarm/mongotail"><b>mrsarm/mongotail</b></a><br><sub>Command line tool to log all MongoDB queries in a &quot;tail&quot;able way</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">18</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/DiegoCaraballo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiegoCaraballo/Email-extractor"><b>DiegoCaraballo/Email-extractor</b></a><br><sub>The main functionality is to extract all the emails from one or several URLs - La funcionalidad principal es extraer to…</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">74</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/deep-forest"><b>leopiney/deep-forest</b></a><br><sub>An on going implementation of the gcForest algorithm</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">53</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/missingus3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/missingus3r/friday-showcase"><b>missingus3r/friday-showcase</b></a><br><sub>Friday — A 24/7 AI Assistant Built Entirely on Claude Code. A Tiny Moon Labs product (tinymoonlabs.com).</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">24</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/react-bootstrap-icons"><b>ismamz/react-bootstrap-icons</b></a><br><sub>React component for Bootstrap Icons</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">21</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-isdbt"><b>git-artes/gr-isdbt</b></a><br><sub>DTV ISDB-T in GNURadio</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">44</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/matiaszanolli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiaszanolli/sega-vr-disasm"><b>matiaszanolli/sega-vr-disasm</b></a><br><sub>Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress)</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">11</td>
+<td>Assembly</td>
+</tr>
 </tbody>
 </table>
 
@@ -519,8 +568,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 207 stars; 70 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 192 stars; 77 attributed candidates are tracked.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

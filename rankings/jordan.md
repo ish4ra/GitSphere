@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 26 Nov 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **31** | 27 Nov 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/yazanbaker94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazanbaker94/AntiGravity-AutoAccept"><b>yazanbaker94/AntiGravity-AutoAccept</b></a><br><sub>AntiGravity AutoAccept that actually works and safe</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
@@ -203,6 +203,41 @@
 <td align="right">119</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/AppIndex"><b>NSAntoine/AppIndex</b></a><br><sub>Analyze &amp; Backup applications on your device</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">21</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/eLearning.WebAPI"><b>tjoudeh/eLearning.WebAPI</b></a><br><sub>Tutorial for building eLearning Management RESTFul Service using ASP.Net Web API</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">181</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/WebApiHMACAuthentication"><b>tjoudeh/WebApiHMACAuthentication</b></a><br><sub>Project shows how to implement HMAC Authentication is ASP.NET Web API 2</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">108</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/m-adawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-adawi/swarm-cd"><b>m-adawi/swarm-cd</b></a><br><sub>SwarmCD: Declarative GitOps and Continuous Deployment tool for Docker Swarm.</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">26</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/Ahmadalsofi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmadalsofi/SOPullUpView"><b>Ahmadalsofi/SOPullUpView</b></a><br><sub>SOPullUpView library for iOS, with pull up gesture 📱🖐️↕️</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">18</td>
+<td>Swift</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,7 +246,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 212 stars; 26 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 195 stars; 31 attributed candidates are tracked.
 - 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

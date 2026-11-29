@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Andreia797"><img src="https://avatars.githubusercontent.com/u/112090817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andreia797"><b>Andreia Semedo</b></a><br><sub>&#64;Andreia797</sub></td>
-<td align="right"><b>449</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">53</td>
 <td><sub>Cape Verde</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Jorgegabrielsantos"><img src="https://avatars.githubusercontent.com/u/214547348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jorgegabrielsantos"><b>Jorge Gabriel</b></a><br><sub>&#64;Jorgegabrielsantos</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">56</td>
 <td><sub>Cape Verde,Praia</sub></td>
 </tr>
@@ -457,38 +457,38 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/Rafael2883Sousa"><img src="https://avatars.githubusercontent.com/u/128843458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafael2883Sousa"><b>Rafael Souza</b></a><br><sub>&#64;Rafael2883Sousa</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">23</td>
+<td><sub>Mindelo, São Vicente/Cape Verde</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/rcostadev"><img src="https://avatars.githubusercontent.com/u/61021602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcostadev"><b>Ricardo Costa</b></a><br><sub>&#64;rcostadev</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">17</td>
 <td><sub>Cabo verde</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Elvix10"><img src="https://avatars.githubusercontent.com/u/62935403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elvix10"><b>Elvix10</b></a><br><sub>&#64;Elvix10</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">14</td>
 <td><sub>cape verde, praia</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Yasuhiii"><img src="https://avatars.githubusercontent.com/u/188174603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yasuhiii"><b>Eric Costa</b></a><br><sub>&#64;Yasuhiii</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
 <td><sub>Mindelo, Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Coyas"><img src="https://avatars.githubusercontent.com/u/8118827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coyas"><b>Ailton Duarte</b></a><br><sub>&#64;Coyas</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">63</td>
 <td><sub>Praia, Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/Rafael2883Sousa"><img src="https://avatars.githubusercontent.com/u/128843458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafael2883Sousa"><b>Rafael Souza</b></a><br><sub>&#64;Rafael2883Sousa</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">23</td>
-<td><sub>Mindelo, São Vicente/Cape Verde</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -3054,7 +3054,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 432 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 5 of 120 in round 1.
+- **Location discovery:** term 8 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

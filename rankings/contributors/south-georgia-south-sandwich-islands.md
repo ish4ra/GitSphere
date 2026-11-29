@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 23 Nov 2026 | <a href="../../data/contributors/GS.json">JSON</a> |
+| 🟡 Provisional | **3** | 23 Nov 2026 | <a href="../../data/contributors/GS.json">JSON</a> |
 
 </div>
 
@@ -25,12 +25,30 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/Voblit"><img src="https://avatars.githubusercontent.com/u/246580686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Voblit"><b>Voblit</b></a><br><sub>&#64;Voblit · 7 followers</sub></td>
+<td><a href="https://github.com/Voblit"><img src="https://avatars.githubusercontent.com/u/246580686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Voblit"><b>Voblit</b></a><br><sub>&#64;Voblit · 8 followers</sub></td>
 <td align="right"><b>568</b></td>
 <td align="right">533</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">7</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td><a href="https://github.com/jms200"><img src="https://avatars.githubusercontent.com/u/15162227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jms200"><b>Jonathan Stanley</b></a><br><sub>&#64;jms200 · 0 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">53</td>
+<td align="right">19</td>
+<td align="right">3</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td><a href="https://github.com/yuptune"><img src="https://avatars.githubusercontent.com/u/106561594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuptune"><b>yuptune</b></a><br><sub>&#64;yuptune · 8 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">18</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 </tbody>
 </table>
@@ -39,10 +57,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 4 of 4 discovered developers (0 awaiting measurement).
+- **Measured:** 10 of 14 discovered developers (4 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 9 of 22 in round 1.
+- **Location discovery:** term 12 of 22 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

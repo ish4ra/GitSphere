@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **94** | 26 Nov 2026 | <a href="../data/KZ.json">JSON</a> |
+| 🟡 Provisional | **97** | 27 Nov 2026 | <a href="../data/KZ.json">JSON</a> |
 
 </div>
 
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/uWidgets"><b>creewick/uWidgets</b></a><br><sub>Standalone .NET application with a variety of customizable widgets</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">33</td>
 <td>C#</td>
 </tr>
@@ -389,13 +389,13 @@
 <td align="right">53</td>
 <td><img src="https://github.com/ViaAnthroposBenevolentia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViaAnthroposBenevolentia/gemini-2-live-api-demo"><b>ViaAnthroposBenevolentia/gemini-2-live-api-demo</b></a><br><sub>Vanilla JS web interface for Gemini 2.0 flash-exp Multimodal API with text, audio, camera, screen inputs and audio resp…</sub></td>
 <td align="right"><b>389</b></td>
-<td align="right">159</td>
+<td align="right">158</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-widgets"><b>icerockdev/moko-widgets</b></a> <sub>archived</sub><br><sub>Multiplatform UI DSL with screen management in common code for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">31</td>
 <td>Kotlin</td>
 </tr>
@@ -679,6 +679,27 @@
 <td align="right">43</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/franzose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franzose/symfony-ddd-wishlist"><b>franzose/symfony-ddd-wishlist</b></a><br><sub>Wishlist, a sample application on Symfony 3 and Vue.js built with DDD in mind</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">13</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/SwiftUI-by-Examples"><b>artemnovichkov/SwiftUI-by-Examples</b></a><br><sub>Examples of new SwiftUI framework</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">16</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/aidarnouman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aidarnouman/awesome-made-in-kz"><b>aidarnouman/awesome-made-in-kz</b></a><br><sub>🇰🇿 😎 Awesome open source projects made in Kazakhstan</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">12</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -687,8 +708,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 204 stars; 94 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 194 stars; 97 attributed candidates are tracked.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -143,14 +143,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/bryllim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryllim/workout-guide"><b>bryllim/workout-guide</b></a><br><sub>302 open exercise illustrations and a framework-neutral npm package by Bryl Lim</sub></td>
-<td align="right"><b>1,452</b></td>
+<td align="right"><b>1,454</b></td>
 <td align="right">203</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/mugnavo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mugnavo/cove"><b>mugnavo/cove</b></a><br><sub>The Cove Stack: 🏝️ minimal TanStack Start template with Vite+, Better Auth, Drizzle ORM, shadcn/ui</sub></td>
-<td align="right"><b>1,407</b></td>
+<td align="right"><b>1,408</b></td>
 <td align="right">89</td>
 <td>TypeScript</td>
 </tr>
@@ -165,20 +165,20 @@
 <td align="right">21</td>
 <td><img src="https://github.com/nextacular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextacular/nextacular"><b>nextacular/nextacular</b></a><br><sub>An open-source starter kit that will help you build full-stack multi-tenant SaaS platforms efficiently and help you foc…</sub></td>
 <td align="right"><b>1,397</b></td>
-<td align="right">242</td>
+<td align="right">243</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/jgudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgudo/ecommerce-react"><b>jgudo/ecommerce-react</b></a><br><sub>eCommerce web application using React, Redux, Redux-Saga, Firebase and SASS.</sub></td>
 <td align="right"><b>1,343</b></td>
-<td align="right">712</td>
+<td align="right">713</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/kleo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kleo/evilportals"><b>kleo/evilportals</b></a><br><sub>A collection of captive portals for phishing using a WiFi Pineapple</sub></td>
-<td align="right"><b>1,305</b></td>
+<td align="right"><b>1,307</b></td>
 <td align="right">220</td>
 <td>CSS</td>
 </tr>
@@ -192,15 +192,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/roatienza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roatienza/Deep-Learning-Experiments"><b>roatienza/Deep-Learning-Experiments</b></a><br><sub>Videos, notes and experiments to understand deep learning</sub></td>
-<td align="right"><b>1,208</b></td>
-<td align="right">765</td>
+<td align="right"><b>1,209</b></td>
+<td align="right">764</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Lameguy64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lameguy64/PSn00bSDK"><b>Lameguy64/PSn00bSDK</b></a><br><sub>The most powerful open source SDK for the PS1 (as far as open source PS1 SDKs go). Not recommended for beginner use.</sub></td>
-<td align="right"><b>1,153</b></td>
-<td align="right">85</td>
+<td align="right"><b>1,157</b></td>
+<td align="right">86</td>
 <td>C</td>
 </tr>
 <tr>
@@ -611,17 +611,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/AeolusUX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AeolusUX/R36S-DTB"><b>AeolusUX/R36S-DTB</b></a><br><sub>RetroBox Console / Game Station / Game Console R33S/R35S/R36S/PowKiddy RGB20S with Functional Function (FN) Button</sub></td>
+<td align="right"><b>405</b></td>
+<td align="right">85</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/AlizerUncaged.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlizerUncaged/desktop-waifu"><b>AlizerUncaged/desktop-waifu</b></a><br><sub>Desktop Waifu!</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">57</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/AeolusUX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AeolusUX/R36S-DTB"><b>AeolusUX/R36S-DTB</b></a><br><sub>RetroBox Console / Game Station / Game Console R33S/R35S/R36S/PowKiddy RGB20S with Functional Function (FN) Button</sub></td>
-<td align="right"><b>404</b></td>
-<td align="right">84</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">87</td>

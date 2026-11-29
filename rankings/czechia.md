@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/CZ.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/CZ.json">JSON</a> |
 
 </div>
 
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/igorkulman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igorkulman/iOSLocalizationEditor"><b>igorkulman/iOSLocalizationEditor</b></a><br><sub>Simple macOS editor app to help you manage iOS and macOS app localizations by allowing you to edit all the translations…</sub></td>
-<td align="right"><b>1,482</b></td>
+<td align="right"><b>1,481</b></td>
 <td align="right">120</td>
 <td>Swift</td>
 </tr>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/honzaap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/honzaap/Systemizer"><b>honzaap/Systemizer</b></a><br><sub>A system design tool that allows you to simulate data flow of distributed systems.</sub></td>
-<td align="right"><b>1,471</b></td>
+<td align="right"><b>1,470</b></td>
 <td align="right">93</td>
 <td>TypeScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,471 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,470 stars; 150 attributed candidates are tracked.
 - 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

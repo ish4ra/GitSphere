@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **94** | 26 Nov 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟡 Provisional | **100** | 27 Nov 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/python273.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python273/vk_api"><b>python273/vk&#95;api</b></a><br><sub>Модуль для создания скриптов для ВКонтакте &#124; vk.com API wrapper</sub></td>
-<td align="right"><b>1,365</b></td>
+<td align="right"><b>1,366</b></td>
 <td align="right">317</td>
 <td>Python</td>
 </tr>
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/bumbeishvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bumbeishvili/org-chart"><b>bumbeishvili/org-chart</b></a><br><sub>Highly customizable org chart. Integrations available for Angular, React, Vue</sub></td>
 <td align="right"><b>1,225</b></td>
-<td align="right">383</td>
+<td align="right">385</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/pozitronik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pozitronik/CloudMailRu"><b>pozitronik/CloudMailRu</b></a><br><sub>Total Commander plugin for cloud.mail.ru service</sub></td>
-<td align="right"><b>393</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">53</td>
 <td>Pascal</td>
 </tr>
@@ -679,6 +679,48 @@
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/laravel11-react-spa"><b>thecodeholic/laravel11-react-spa</b></a><br><sub>Laravel 11 + React SPA with Inertia for managing projects and Tasks.</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">90</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/GraphQLinq"><b>Giorgi/GraphQLinq</b></a> <sub>archived</sub><br><sub>LINQ to GraphQL - Strongly typed GraphQL queries with LINQ query syntax. No more magic strings and runtime errors.</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">20</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/n7olkachev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n7olkachev/db-ui"><b>n7olkachev/db-ui</b></a><br><sub>simple database management UI</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/lobibox"><b>thecodeholic/lobibox</b></a><br><sub>Responsive jQuery notification plugin</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">88</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/express-react-redux-starter"><b>DimiMikadze/express-react-redux-starter</b></a> <sub>archived</sub><br><sub>Starter for Express, React, Redux, SCSS applications</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">37</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/yii2-ecommerce-website"><b>thecodeholic/yii2-ecommerce-website</b></a><br><sub>E-commerce website with admin panel build on Yii2 framework</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">54</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -687,9 +729,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 205 stars; 94 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 192 stars; 100 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
-- **Location discovery:** term 9 of 167 in round 1.
+- **Location discovery:** term 12 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

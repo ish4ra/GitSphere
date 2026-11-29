@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **40** | 26 Nov 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **42** | 27 Nov 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/gruvbox-wallpapers"><b>AngelJumbo/gruvbox-wallpapers</b></a><br><sub>Gruvbox theme Wallpapers</sub></td>
-<td align="right"><b>1,288</b></td>
+<td align="right"><b>1,287</b></td>
 <td align="right">133</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/vargasjona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vargasjona/fastapi-alembic-sqlmodel-async"><b>vargasjona/fastapi-alembic-sqlmodel-async</b></a><br><sub>This is a project template which uses FastAPI, Pydantic 2.0, Alembic and async SQLModel as ORM. It shows a complete asy…</sub></td>
-<td align="right"><b>1,266</b></td>
+<td align="right"><b>1,265</b></td>
 <td align="right">170</td>
 <td>Python</td>
 </tr>
@@ -301,6 +301,20 @@
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SysO-Termux"><b>Darkmux/SysO-Termux</b></a><br><sub>System Operating Termux</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">20</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/RGJorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RGJorge/ContainerFlow"><b>RGJorge/ContainerFlow</b></a><br><sub>Real-time Docker architecture visualizer with monitoring, alerts and best-practice recommendations</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -309,8 +323,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 204 stars; 40 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 194 stars; 42 attributed candidates are tracked.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/invis-knight"><img src="https://avatars.githubusercontent.com/u/215544184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invis-knight"><b>satoru ! (─ ‿ ─)</b></a><br><sub>&#64;invis-knight</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>424</b></td>
 <td align="right">0</td>
 <td><sub>一緒 . often at mcyt hill or w/ friends</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/the-divine-feminine"><img src="https://avatars.githubusercontent.com/u/190650565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-divine-feminine"><b>saiko</b></a><br><sub>&#64;the-divine-feminine</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">2</td>
 <td><sub>docks ⠀⠀ down spawn ⠀⠀w/ friends</sub></td>
 </tr>

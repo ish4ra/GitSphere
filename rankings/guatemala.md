@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 26 Nov 2026 | <a href="../data/GT.json">JSON</a> |
+| 🟡 Provisional | **18** | 27 Nov 2026 | <a href="../data/GT.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/docky"><b>josejuanqm/docky</b></a><br><sub>Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quiet…</sub></td>
-<td align="right"><b>1,439</b></td>
-<td align="right">86</td>
+<td align="right"><b>1,443</b></td>
+<td align="right">87</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -133,6 +133,20 @@
 <td align="right">23</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/wuelnerdotexe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuelnerdotexe/vim-astro"><b>wuelnerdotexe/vim-astro</b></a><br><sub>Astro language (.astro files) indentation and syntax support in Vim or Neovim. 🚀🧑🚀✨</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">3</td>
+<td>Vim Script</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/0xdres.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xdres/astro-devosfera"><b>0xdres/astro-devosfera</b></a><br><sub>Astro v7 theme built on AstroPaper. global search, image galleries with lightbox, custom typography, cursor glow effect…</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">34</td>
+<td>Astro</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,8 +155,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 261 stars; 16 attributed candidates are tracked.
-- 116 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 193 stars; 18 attributed candidates are tracked.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

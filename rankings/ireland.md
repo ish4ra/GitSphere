@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/IE.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/IE.json">JSON</a> |
 
 </div>
 
@@ -654,8 +654,8 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/fandreuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fandreuz/TUI-ConsoleLauncher"><b>fandreuz/TUI-ConsoleLauncher</b></a><br><sub>Linux CLI Launcher for Android</sub></td>
-<td align="right"><b>1,438</b></td>
-<td align="right">326</td>
+<td align="right"><b>1,440</b></td>
+<td align="right">327</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -668,8 +668,8 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/WeebLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeebLabs/DSPi"><b>WeebLabs/DSPi</b></a><br><sub>A fully featured audio DSP firmware for the Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Official Discord: https://d…</sub></td>
-<td align="right"><b>1,429</b></td>
-<td align="right">103</td>
+<td align="right"><b>1,430</b></td>
+<td align="right">106</td>
 <td>C</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/SK.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/SK.json">JSON</a> |
 
 </div>
 
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/acoustid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acoustid/chromaprint"><b>acoustid/chromaprint</b></a><br><sub>C library for generating audio fingerprints used by AcoustID</sub></td>
-<td align="right"><b>1,433</b></td>
+<td align="right"><b>1,435</b></td>
 <td align="right">180</td>
 <td>C++</td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mauron85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauron85/react-native-background-geolocation"><b>mauron85/react-native-background-geolocation</b></a><br><sub>Background and foreground geolocation plugin for React Native. Tracks user when app is running in background.</sub></td>
-<td align="right"><b>1,352</b></td>
+<td align="right"><b>1,351</b></td>
 <td align="right">556</td>
 <td>Java</td>
 </tr>
@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/test-reporter"><b>dorny/test-reporter</b></a><br><sub>Displays test results from popular testing frameworks directly in GitHub</sub></td>
 <td align="right"><b>1,187</b></td>
-<td align="right">318</td>
+<td align="right">317</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -612,7 +612,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/MatusKysel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatusKysel/EMVemulator"><b>MatusKysel/EMVemulator</b></a><br><sub>This Android app collects Mag-Stripe data and CVC3 codes from PayPass cards and emulates that information.</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">103</td>
 <td>Java</td>
 </tr>
@@ -626,7 +626,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">58</td>
 <td>Rust</td>
 </tr>
@@ -661,7 +661,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Flashlight"><b>SimpleMobileTools/Simple-Flashlight</b></a><br><sub>A simple modern flashlight with SOS, stroboscope &amp; bright display, has no ads.</sub></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">177</td>
 <td>Kotlin</td>
 </tr>

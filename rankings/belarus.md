@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 26 Nov 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟡 Provisional | **74** | 27 Nov 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/androidbroadcast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/androidbroadcast/ViewBindingPropertyDelegate"><b>androidbroadcast/ViewBindingPropertyDelegate</b></a><br><sub>Make work with Android View Binding simpler</sub></td>
-<td align="right"><b>1,465</b></td>
+<td align="right"><b>1,463</b></td>
 <td align="right">98</td>
 <td>Kotlin</td>
 </tr>
@@ -297,15 +297,15 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/Python-100-days"><b>BEPb/Python-100-days</b></a><br><sub>Изучи питон / python за 100 дней</sub></td>
-<td align="right"><b>388</b></td>
-<td align="right">60</td>
+<td align="right"><b>391</b></td>
+<td align="right">61</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyBox"><b>boykopovar/AnyBox</b></a> <sub>archived</sub><br><sub>Compatibility layer for Xbox Series apps on Windows</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">16</td>
+<td align="right"><b>374</b></td>
+<td align="right">17</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -504,6 +504,41 @@
 <td align="right">56</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/svishnevsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svishnevsky/PDFtoPrinter"><b>svishnevsky/PDFtoPrinter</b></a><br><sub>.Net Wrapper over PDFtoPrinter util allows to print PDF files.</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">43</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/gojuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gojuno/swarmer"><b>gojuno/swarmer</b></a> <sub>archived</sub><br><sub>Reactive tool to create and start multiple Android Emulators in parallel.</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">17</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/Cooler2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cooler2/ApusGameEngine"><b>Cooler2/ApusGameEngine</b></a><br><sub>An open source Delphi/Pascal game engine</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">33</td>
+<td>Pascal</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/cyberspace-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberspace-dev/cyberspace-sdk"><b>cyberspace-dev/cyberspace-sdk</b></a><br><sub>Cyberspace.dev - Online Competition For Coders.</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">9</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/EldarMuradau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EldarMuradau/EraEngine"><b>EldarMuradau/EraEngine</b></a><br><sub>Open source C++ 3D game engine</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">17</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -512,8 +547,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 205 stars; 69 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 197 stars; 74 attributed candidates are tracked.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

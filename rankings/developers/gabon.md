@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/bibangjoseph"><img src="https://avatars.githubusercontent.com/u/20001804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibangjoseph"><b>Joseph Donovan BIBANG BEFENE</b></a><br><sub>&#64;bibangjoseph</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">22</td>
 <td><sub>Libreville / Gabon</sub></td>
 </tr>
@@ -268,38 +268,38 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/laurelYama"><img src="https://avatars.githubusercontent.com/u/161228377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurelYama"><b>Laurel YAMA</b></a><br><sub>&#64;laurelYama</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">21</td>
-<td><sub>Libreville Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/JoanMbela"><img src="https://avatars.githubusercontent.com/u/70402573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoanMbela"><b>JoanMbela</b></a><br><sub>&#64;JoanMbela</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/yannickaboh"><img src="https://avatars.githubusercontent.com/u/23084185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yannickaboh"><b>Yannick ABOH</b></a><br><sub>&#64;yannickaboh</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glennNTM"><b>Glenn Ntoutoume</b></a><br><sub>&#64;glennNTM</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">32</td>
 <td><sub>Libreville - Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Coulon-H"><img src="https://avatars.githubusercontent.com/u/66695585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coulon-H"><b>ThyHost</b></a><br><sub>&#64;Coulon-H</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">25</td>
 <td><sub>Libreville, Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/laurelYama"><img src="https://avatars.githubusercontent.com/u/161228377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurelYama"><b>Laurel YAMA</b></a><br><sub>&#64;laurelYama</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">21</td>
+<td><sub>Libreville Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -2550,7 +2550,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 360 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 5 of 45 in round 1.
+- **Location discovery:** term 8 of 45 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

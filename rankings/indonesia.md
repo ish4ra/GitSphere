@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/ID.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/ID.json">JSON</a> |
 
 </div>
 
@@ -430,8 +430,8 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ifindev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ifindev/fullstack-next-cloudflare"><b>ifindev/fullstack-next-cloudflare</b></a><br><sub>🚀 Full-stack Next.js 15 + Cloudflare Workers template with D1 database, R2 storage, Better Auth, and Server Actions. P…</sub></td>
-<td align="right"><b>1,424</b></td>
-<td align="right">230</td>
+<td align="right"><b>1,427</b></td>
+<td align="right">229</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -444,14 +444,14 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/danpros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danpros/htmly"><b>danpros/htmly</b></a><br><sub>Simple and fast databaseless PHP blogging platform, and Flat-File CMS</sub></td>
-<td align="right"><b>1,369</b></td>
-<td align="right">307</td>
+<td align="right"><b>1,368</b></td>
+<td align="right">306</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/cahyadsn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cahyadsn/wilayah"><b>cahyadsn/wilayah</b></a><br><sub>Kode dan Data Wilayah Administrasi &amp; Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025 dengan PHP+MySQL+AJa…</sub></td>
-<td align="right"><b>1,350</b></td>
+<td align="right"><b>1,352</b></td>
 <td align="right">433</td>
 <td>SQL</td>
 </tr>
@@ -465,14 +465,14 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/mathdroid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathdroid/covid-19-api"><b>mathdroid/covid-19-api</b></a><br><sub>COVID-19 global data (from JHU CSSE for now) as-a-service</sub></td>
-<td align="right"><b>1,348</b></td>
+<td align="right"><b>1,347</b></td>
 <td align="right">273</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/pwnesia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwnesia/ssb"><b>pwnesia/ssb</b></a><br><sub>Secure Shell Bruteforcer — A faster &amp; simpler way to bruteforce SSH server</sub></td>
-<td align="right"><b>1,342</b></td>
+<td align="right"><b>1,343</b></td>
 <td align="right">103</td>
 <td>Shell</td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/aishalih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aishalih/sfwin"><b>aishalih/sfwin</b></a><br><sub>SFWin — San Francisco Fonts for Windows 10 and non-Apple Platform.</sub></td>
-<td align="right"><b>1,280</b></td>
+<td align="right"><b>1,281</b></td>
 <td align="right">296</td>
 <td>—</td>
 </tr>
@@ -513,29 +513,29 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/gigahidjrikaaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gigahidjrikaaa/Engineering-Books"><b>gigahidjrikaaa/Engineering-Books</b></a><br><sub>Softcopy of Engineering Books. If you want a book{s} to be taken down, please contact me.</sub></td>
+<td align="right"><b>1,266</b></td>
+<td align="right">316</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/davidhsianturi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidhsianturi/laravel-compass"><b>davidhsianturi/laravel-compass</b></a><br><sub>A REST client inside your Laravel app</sub></td>
 <td align="right"><b>1,264</b></td>
 <td align="right">108</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/gigahidjrikaaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gigahidjrikaaa/Engineering-Books"><b>gigahidjrikaaa/Engineering-Books</b></a><br><sub>Softcopy of Engineering Books. If you want a book{s} to be taken down, please contact me.</sub></td>
-<td align="right"><b>1,260</b></td>
-<td align="right">315</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">73</td>
 <td><img src="https://github.com/warifp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warifp/FacebookToolkit"><b>warifp/FacebookToolkit</b></a><br><sub>a tool to get Facebook data, and some Facebook bots, and extra tools found on Facebook Toolkit ++.</sub></td>
 <td align="right"><b>1,259</b></td>
-<td align="right">348</td>
+<td align="right">347</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/uasoft-indonesia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uasoft-indonesia/badaso"><b>uasoft-indonesia/badaso</b></a><br><sub>Laravel Vue headless CMS / admin panel / dashboard / builder / API CRUD generator, anything !</sub></td>
-<td align="right"><b>1,255</b></td>
+<td align="right"><b>1,254</b></td>
 <td align="right">226</td>
 <td>PHP</td>
 </tr>
@@ -543,7 +543,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/breakdowns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breakdowns/slam-mirrorbot"><b>breakdowns/slam-mirrorbot</b></a> <sub>archived</sub><br><sub>Aria/qBittorrent Telegram Mirror/Leech Bot.</sub></td>
 <td align="right"><b>1,252</b></td>
-<td align="right">4,125</td>
+<td align="right">4,124</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -556,21 +556,21 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/OpenSID.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSID/OpenSID"><b>OpenSID/OpenSID</b></a><br><sub>Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas pedu…</sub></td>
-<td align="right"><b>1,239</b></td>
-<td align="right">1,198</td>
+<td align="right"><b>1,240</b></td>
+<td align="right">1,197</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/ardha27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardha27/AI-Song-Cover-RVC"><b>ardha27/AI-Song-Cover-RVC</b></a><br><sub>All-in-one RVC song cover toolkit for Google Colab: pull audio from YouTube, separate vocals, train a model, and run in…</sub></td>
-<td align="right"><b>1,238</b></td>
-<td align="right">162</td>
+<td align="right"><b>1,240</b></td>
+<td align="right">163</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/wustho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wustho/epy"><b>wustho/epy</b></a><br><sub>CLI Ebook (epub2, epub3, fb2, mobi) Reader</sub></td>
-<td align="right"><b>1,233</b></td>
+<td align="right"><b>1,234</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>

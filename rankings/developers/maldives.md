@@ -599,7 +599,7 @@
 <td align="right">83</td>
 <td><a href="https://github.com/menixator"><img src="https://avatars.githubusercontent.com/u/3684951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/menixator"><b>miljau</b></a><br><sub>&#64;menixator</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -1073,17 +1073,17 @@
 </tr>
 <tr>
 <td align="right">151</td>
+<td><a href="https://github.com/yaantow"><img src="https://avatars.githubusercontent.com/u/19937602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaantow"><b>Abdulla yamin</b></a><br><sub>&#64;yaantow</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">43</td>
+<td><sub>Male, Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">152</td>
 <td><a href="https://github.com/travis154"><img src="https://avatars.githubusercontent.com/u/2305815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/travis154"><b>travis154</b></a><br><sub>&#64;travis154</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">42</td>
 <td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">152</td>
-<td><a href="https://github.com/yaantow"><img src="https://avatars.githubusercontent.com/u/19937602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaantow"><b>Abdulla yamin</b></a><br><sub>&#64;yaantow</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">41</td>
-<td><sub>Male, Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">153</td>

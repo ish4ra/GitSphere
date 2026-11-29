@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **71** | 26 Nov 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟡 Provisional | **78** | 27 Nov 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -518,6 +518,55 @@
 <td align="right">34</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/Moorad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moorad/youtube-video-downloader"><b>Moorad/youtube-video-downloader</b></a></td>
+<td align="right"><b>201</b></td>
+<td align="right">135</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/Barakat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Barakat/CVE-2019-16098"><b>Barakat/CVE-2019-16098</b></a> <sub>archived</sub><br><sub>Local privilege escalation PoC exploit for CVE-2019-16098</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">58</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/sajjadjaved01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sajjadjaved01/iptv"><b>sajjadjaved01/iptv</b></a><br><sub>Android project for live streaming IPTV</sub></td>
+<td align="right"><b>200</b></td>
+<td align="right">90</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/mohamedsabil83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedsabil83/filament-forms-tinyeditor"><b>mohamedsabil83/filament-forms-tinyeditor</b></a> <sub>archived</sub><br><sub>A TinyMce Editor component for filament</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">50</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/yazeed44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazeed44/social-media-detector-api"><b>yazeed44/social-media-detector-api</b></a><br><sub>This api would allow you to check if a phone number has a certain social media app</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">32</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/mahmoudrabie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahmoudrabie/agentic-ai"><b>mahmoudrabie/agentic-ai</b></a><br><sub>Agentic AI research papers, benchmarks, frameworks, and tools curated across 24 domains.</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">7</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/Hawzen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hawzen/I-found-a-seashell-in-the-middle-of-the-desert"><b>Hawzen/I-found-a-seashell-in-the-middle-of-the-desert</b></a></td>
+<td align="right"><b>192</b></td>
+<td align="right">1</td>
+<td>Jupyter Notebook</td>
+</tr>
 </tbody>
 </table>
 
@@ -526,7 +575,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 206 stars; 71 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 192 stars; 78 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

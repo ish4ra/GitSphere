@@ -18,16 +18,16 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>22 Nov 2025</b> to <b>22 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Nov 2025</b> to <b>29 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/LixvYang"><img src="https://avatars.githubusercontent.com/u/66065674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LixvYang"><b>Larson</b></a><br><sub>&#64;LixvYang · 93 followers</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">272</td>
+<td><a href="https://github.com/LixvYang"><img src="https://avatars.githubusercontent.com/u/66065674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LixvYang"><b>Larson</b></a><br><sub>&#64;LixvYang · 91 followers</sub></td>
+<td align="right"><b>361</b></td>
+<td align="right">284</td>
 <td align="right">28</td>
 <td align="right">0</td>
 <td align="right">9</td>

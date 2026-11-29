@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **55** | 26 Nov 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **57** | 27 Nov 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/TFAGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TFAGaming/DiscordJS-V14-Bot-Template"><b>TFAGaming/DiscordJS-V14-Bot-Template</b></a> <sub>archived</sub><br><sub>A Discord bot with commands, components and events handler based on the latest discord.js v14 and fully written in Java…</sub></td>
 <td align="right"><b>407</b></td>
-<td align="right">202</td>
+<td align="right">201</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/kiraaziz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiraaziz/Neoflow"><b>kiraaziz/Neoflow</b></a><br><sub>Neoflow is an open-source whiteboard application designed for seamless collaboration and creativity. It combines simpli…</sub></td>
-<td align="right"><b>383</b></td>
+<td align="right"><b>384</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
@@ -406,6 +406,20 @@
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/InstaPoster"><b>Ademking/InstaPoster</b></a><br><sub>🖼 Instagram Auto-Posting BOT - Post Automatically to instagram</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">74</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/code_timeline_preview"><b>X-SLAYER/code&#95;timeline&#95;preview</b></a><br><sub>Code Visualizer: Transforming Code into Engaging Visual Timelines</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">20</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -414,8 +428,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 205 stars; 55 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 193 stars; 57 attributed candidates are tracked.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

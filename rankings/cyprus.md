@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/CY.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/CY.json">JSON</a> |
 
 </div>
 
@@ -157,14 +157,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardSDNSFilter"><b>AdguardTeam/AdGuardSDNSFilter</b></a><br><sub>AdGuard DNS filter</sub></td>
-<td align="right"><b>1,441</b></td>
+<td align="right"><b>1,442</b></td>
 <td align="right">196</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardExtra"><b>AdguardTeam/AdGuardExtra</b></a><br><sub>AdGuard Extra is designed to solve complicated cases when regular ad blocking rules aren&#39;t enough.</sub></td>
-<td align="right"><b>1,400</b></td>
+<td align="right"><b>1,403</b></td>
 <td align="right">35</td>
 <td>—</td>
 </tr>
@@ -178,14 +178,14 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/polterguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polterguy/magic"><b>polterguy/magic</b></a><br><sub>Instant SECURE Full Stack Apps and AI Agents</sub></td>
-<td align="right"><b>1,254</b></td>
-<td align="right">181</td>
+<td align="right"><b>1,255</b></td>
+<td align="right">182</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardMiniForMac"><b>AdguardTeam/AdGuardMiniForMac</b></a><br><sub>AdGuard Mini for macOS</sub></td>
-<td align="right"><b>1,194</b></td>
+<td align="right"><b>1,195</b></td>
 <td align="right">83</td>
 <td>Swift</td>
 </tr>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/sergejey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergejey/majordomo"><b>sergejey/majordomo</b></a><br><sub>Home automation platform</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">155</td>
 <td>PHP</td>
 </tr>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/kyvg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyvg/vue3-notification"><b>kyvg/vue3-notification</b></a><br><sub>Vue 3 notification library 💬</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">74</td>
 <td>TypeScript</td>
 </tr>
@@ -585,27 +585,27 @@
 <td align="right">81</td>
 <td><img src="https://github.com/jk1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jk1/Gradle-License-Report"><b>jk1/Gradle-License-Report</b></a><br><sub>A plugin for generating reports about the licenses of third party software using Gradle</sub></td>
 <td align="right"><b>383</b></td>
-<td align="right">109</td>
+<td align="right">110</td>
 <td>Groovy</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/Johnsheng1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johnsheng1/cf-ai-TGbot"><b>Johnsheng1/cf-ai-TGbot</b></a><br><sub>CF-ai-TGbot is a customizable Telegram bot powered by Node.js, integrating Cloudflare AI Gateway for smart, context-awa…</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/Xiaohan-Chen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xiaohan-Chen/transfer-learning-fault-diagnosis-pytorch"><b>Xiaohan-Chen/transfer-learning-fault-diagnosis-pytorch</b></a><br><sub>A transfer learning fault diagnosis repository covering popular algorithms</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>375</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/aporetic"><b>protesilaos/aporetic</b></a><br><sub>Aporetic fonts are a custom build of Iosevka with different style and metrics than the default. This is the successor t…</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>374</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>

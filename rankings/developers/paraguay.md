@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **412** | 23 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
+| 🟡 Provisional | **412** | 24 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
 
 </div>
 
@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/blaszorrilla"><img src="https://avatars.githubusercontent.com/u/37028794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaszorrilla"><b>Blas Zorrilla</b></a><br><sub>&#64;blaszorrilla</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">26</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/melizeche"><img src="https://avatars.githubusercontent.com/u/484773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melizeche"><b>Marcelo Elizeche Landó</b></a><br><sub>&#64;melizeche</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">63</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -387,17 +387,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/davidruizdiaz"><img src="https://avatars.githubusercontent.com/u/6656831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidruizdiaz"><b>David Ruiz Diaz</b></a><br><sub>&#64;davidruizdiaz</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">45</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/vanecanhete"><img src="https://avatars.githubusercontent.com/u/740239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanecanhete"><b>Vanessa Cañete</b></a><br><sub>&#64;vanecanhete</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">10</td>
 <td><sub>Asunción-Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/davidruizdiaz"><img src="https://avatars.githubusercontent.com/u/6656831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidruizdiaz"><b>David Ruiz Diaz</b></a><br><sub>&#64;davidruizdiaz</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">45</td>
-<td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

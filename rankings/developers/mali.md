@@ -100,17 +100,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/kdiawara96"><img src="https://avatars.githubusercontent.com/u/101529749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdiawara96"><b>Karim Diawara</b></a><br><sub>&#64;kdiawara96</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">33</td>
+<td><sub>JX4X+QX9, Bamako</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/Abdoulayadiallo"><img src="https://avatars.githubusercontent.com/u/107038471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoulayadiallo"><b>Abdoulaye Diallo</b></a><br><sub>&#64;Abdoulayadiallo</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">31</td>
 <td><sub>BAMAKO</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/kdiawara96"><img src="https://avatars.githubusercontent.com/u/101529749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdiawara96"><b>Karim Diawara</b></a><br><sub>&#64;kdiawara96</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">33</td>
-<td><sub>JX4X+QX9, Bamako</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>

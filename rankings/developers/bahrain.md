@@ -977,7 +977,7 @@
 <td align="right">137</td>
 <td><a href="https://github.com/markandeyuluenjam"><img src="https://avatars.githubusercontent.com/u/47073426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markandeyuluenjam"><b>Mark</b></a><br><sub>&#64;markandeyuluenjam</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>

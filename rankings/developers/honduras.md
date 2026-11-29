@@ -191,24 +191,24 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/ab22"><img src="https://avatars.githubusercontent.com/u/1020597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab22"><b>Abelardo Mendoza</b></a><br><sub>&#64;ab22</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">37</td>
-<td><sub>Puerto Cortés, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajomuch92"><b>Aarón J. Montes</b></a><br><sub>&#64;ajomuch92</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">157</td>
 <td><sub>Comayagua, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/ricardochl"><img src="https://avatars.githubusercontent.com/u/35105981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricardochl"><b>Ricardo Chavarria</b></a><br><sub>&#64;ricardochl</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">53</td>
 <td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/ab22"><img src="https://avatars.githubusercontent.com/u/1020597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab22"><b>Abelardo Mendoza</b></a><br><sub>&#64;ab22</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">37</td>
+<td><sub>Puerto Cortés, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

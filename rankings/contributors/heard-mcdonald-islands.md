@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 22 Nov 2026 | <a href="../../data/contributors/HM.json">JSON</a> |
+| 🟡 Provisional | **7** | 23 Nov 2026 | <a href="../../data/contributors/HM.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/CoderRoyale"><img src="https://avatars.githubusercontent.com/u/109058089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoderRoyale"><b>Bernard Chang</b></a><br><sub>&#64;CoderRoyale · 2 followers</sub></td>
+<td><a href="https://github.com/CoderRoyale"><img src="https://avatars.githubusercontent.com/u/109058089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoderRoyale"><b>Bernard Chang</b></a><br><sub>&#64;CoderRoyale · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

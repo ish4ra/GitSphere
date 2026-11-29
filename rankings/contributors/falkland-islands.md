@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 22 Nov 2026 | <a href="../../data/contributors/FK.json">JSON</a> |
+| 🟡 Provisional | **4** | 23 Nov 2026 | <a href="../../data/contributors/FK.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>22 Nov 2025</b> to <b>22 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>29 Nov 2025</b> to <b>29 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,11 +26,11 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/trrt54999"><img src="https://avatars.githubusercontent.com/u/144596981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trrt54999"><b>trrt54999</b></a><br><sub>&#64;trrt54999 · 7 followers</sub></td>
-<td align="right"><b>456</b></td>
-<td align="right">353</td>
-<td align="right">61</td>
+<td align="right"><b>345</b></td>
+<td align="right">269</td>
+<td align="right">37</td>
 <td align="right">0</td>
-<td align="right">33</td>
+<td align="right">30</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -69,7 +69,7 @@
 - **Measured:** 18 of 18 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 9 of 20 in round 1.
+- **Location discovery:** term 12 of 20 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

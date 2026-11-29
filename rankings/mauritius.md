@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 26 Nov 2026 | <a href="../data/MU.json">JSON</a> |
+| 🟡 Provisional | **17** | 27 Nov 2026 | <a href="../data/MU.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/rahul-thakoor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahul-thakoor/balena-rpiplay"><b>rahul-thakoor/balena-rpiplay</b></a><br><sub>Turn a Raspberry Pi into an Airplay server using RPiPlay to enable screen mirroring on tvs, monitors and projectors.</sub></td>
-<td align="right"><b>1,426</b></td>
+<td align="right"><b>1,425</b></td>
 <td align="right">53</td>
 <td>Shell</td>
 </tr>
@@ -133,6 +133,13 @@
 <td align="right">43</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Linux-Privilege-Escalation-MindMap"><b>thatstraw/Linux-Privilege-Escalation-MindMap</b></a><br><sub>OSCP Privilege Escalation MindMap/Guide</sub></td>
+<td align="right"><b>200</b></td>
+<td align="right">41</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,8 +148,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 215 stars; 16 attributed candidates are tracked.
-- 39 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 200 stars; 17 attributed candidates are tracked.
+- 29 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/Ideora2026"><img src="https://avatars.githubusercontent.com/u/21557155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ideora2026"><b>Ideora</b></a><br><sub>&#64;Ideora2026</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">194</td>
+<td align="right">196</td>
 <td><sub>Anguilla</sub></td>
 </tr>
 <tr>

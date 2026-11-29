@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 26 Nov 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **20** | 27 Nov 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -154,6 +154,13 @@
 <td align="right">35</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/roboticswithjulia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roboticswithjulia/ros2_rust_workshop"><b>roboticswithjulia/ros2&#95;rust&#95;workshop</b></a><br><sub>Workshop to learn how to develop ROS2 applications using the Rust language</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">15</td>
+<td>Dockerfile</td>
+</tr>
 </tbody>
 </table>
 
@@ -162,8 +169,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 235 stars; 19 attributed candidates are tracked.
-- 73 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 193 stars; 20 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 6 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

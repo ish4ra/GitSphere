@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/RS.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/RS.json">JSON</a> |
 
 </div>
 
@@ -220,21 +220,21 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,324</b></td>
-<td align="right">205</td>
+<td align="right"><b>1,325</b></td>
+<td align="right">207</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/AlexeyBelezeko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexeyBelezeko/TBIconTransitionKit"><b>AlexeyBelezeko/TBIconTransitionKit</b></a><br><sub>TBIconTransitionKit is an easy to use icon transition kit that allows to smoothly change from one shape to another.</sub></td>
-<td align="right"><b>1,233</b></td>
+<td align="right"><b>1,232</b></td>
 <td align="right">146</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/cam2ip"><b>gen2brain/cam2ip</b></a><br><sub>Turn any webcam into an IP camera</sub></td>
-<td align="right"><b>1,181</b></td>
+<td align="right"><b>1,182</b></td>
 <td align="right">120</td>
 <td>Go</td>
 </tr>

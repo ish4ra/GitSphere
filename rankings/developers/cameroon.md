@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><img src="https://avatars.githubusercontent.com/u/180976800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><b>&#64;Nkwenti &#64;Severian</b></a><br><sub>&#64;Nkwenti-Severian-Ndongtsop</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">63</td>
 <td><sub>Cameroon, Bangangte</sub></td>
 </tr>
@@ -1199,17 +1199,17 @@
 </tr>
 <tr>
 <td align="right">169</td>
+<td><a href="https://github.com/Blesskimbi"><img src="https://avatars.githubusercontent.com/u/170794110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blesskimbi"><b>Blesskimbi</b></a><br><sub>&#64;Blesskimbi</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">50</td>
+<td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">170</td>
 <td><a href="https://github.com/BryZeNtZa"><img src="https://avatars.githubusercontent.com/u/5372900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BryZeNtZa"><b>BryZe NtZa</b></a><br><sub>&#64;BryZeNtZa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">50</td>
 <td><sub>Cameroon, Yaounde</sub></td>
-</tr>
-<tr>
-<td align="right">170</td>
-<td><a href="https://github.com/Blesskimbi"><img src="https://avatars.githubusercontent.com/u/170794110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blesskimbi"><b>Blesskimbi</b></a><br><sub>&#64;Blesskimbi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">49</td>
-<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">171</td>

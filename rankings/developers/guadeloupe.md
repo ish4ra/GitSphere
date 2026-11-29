@@ -723,49 +723,49 @@
 </tr>
 <tr>
 <td align="right">101</td>
+<td><a href="https://github.com/sio971"><img src="https://avatars.githubusercontent.com/u/11093547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sio971"><b>sio971</b></a><br><sub>&#64;sio971</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">10</td>
+<td><sub>Guadeloupe</sub></td>
+</tr>
+<tr>
+<td align="right">102</td>
 <td><a href="https://github.com/djgxp"><img src="https://avatars.githubusercontent.com/u/15523229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djgxp"><b>djgxp</b></a><br><sub>&#64;djgxp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/MrSKONK"><img src="https://avatars.githubusercontent.com/u/188411028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrSKONK"><b>Nathan CHAMPAGNE</b></a><br><sub>&#64;MrSKONK</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/nicolas-vedrine"><img src="https://avatars.githubusercontent.com/u/42347239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolas-vedrine"><b>Nicolas VEDRINE</b></a><br><sub>&#64;nicolas-vedrine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/noraa-code"><img src="https://avatars.githubusercontent.com/u/102373345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noraa-code"><b>Claudia AARON</b></a><br><sub>&#64;noraa-code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/AmaelN"><img src="https://avatars.githubusercontent.com/u/17026849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmaelN"><b>Ama</b></a><br><sub>&#64;AmaelN</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
-<td><a href="https://github.com/jeremyvidocin"><img src="https://avatars.githubusercontent.com/u/169466034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremyvidocin"><b>Jérémy Vidocin</b></a><br><sub>&#64;jeremyvidocin</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Guadeloupe</sub></td>
-</tr>
-<tr>
 <td align="right">107</td>
-<td><a href="https://github.com/sio971"><img src="https://avatars.githubusercontent.com/u/11093547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sio971"><b>sio971</b></a><br><sub>&#64;sio971</sub></td>
+<td><a href="https://github.com/jeremyvidocin"><img src="https://avatars.githubusercontent.com/u/169466034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremyvidocin"><b>Jérémy Vidocin</b></a><br><sub>&#64;jeremyvidocin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Guadeloupe</sub></td>
@@ -1899,7 +1899,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 267 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 5 of 25 in round 1.
+- **Location discovery:** term 8 of 25 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
