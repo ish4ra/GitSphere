@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 25 Nov 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **20** | 26 Nov 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -147,6 +147,20 @@
 <td align="right">72</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/vladignatyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladignatyev/crx-extractor"><b>vladignatyev/crx-extractor</b></a><br><sub>CRX Extractor downloads and extracts Chrome Extensions and its source code</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">52</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/M1ck0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1ck0/adskipper-extension"><b>M1ck0/adskipper-extension</b></a><br><sub>Ad Skipper is a browser extension designed to enhance your browsing experience on web by automatically skipping ads and…</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">10</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,8 +169,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 269 stars; 18 attributed candidates are tracked.
-- 27 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 226 stars; 20 attributed candidates are tracked.
+- 12 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

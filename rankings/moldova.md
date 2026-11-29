@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 25 Nov 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **37** | 26 Nov 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -39,14 +39,14 @@
 <td align="right">3</td>
 <td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/msgpack"><b>vmihailenco/msgpack</b></a><br><sub>msgpack.org&#91;Go&#93; MessagePack encoding for Golang</sub></td>
 <td align="right"><b>2,675</b></td>
-<td align="right">268</td>
+<td align="right">267</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Rudolf-Barbu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rudolf-Barbu/Ward"><b>Rudolf-Barbu/Ward</b></a><br><sub>Server dashboard that enables you to monitor and track the status of your server.</sub></td>
-<td align="right"><b>2,313</b></td>
-<td align="right">219</td>
+<td align="right"><b>2,312</b></td>
+<td align="right">218</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -259,6 +259,27 @@
 <td align="right">94</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/vladimarius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimarius/imapy"><b>vladimarius/imapy</b></a><br><sub>Imapy: Imap for Humans</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">22</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/bruh"><b>face-hh/bruh</b></a><br><sub>An unconventional Image Format, that stores pixel data as plain-text hexadecimal values with &quot;.bruh&quot; extension.</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">36</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/dimmg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimmg/flusk"><b>dimmg/flusk</b></a><br><sub>Boilerplate API on how to structure big Flask applications (includes SQLAlchemy, Docker, nginx)</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">24</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -267,8 +288,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 237 stars; 34 attributed candidates are tracked.
-- 84 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 221 stars; 37 attributed candidates are tracked.
+- 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

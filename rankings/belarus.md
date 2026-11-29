@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **61** | 25 Nov 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟡 Provisional | **65** | 26 Nov 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -52,8 +52,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/BEPb"><b>BEPb/BEPb</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>3,251</b></td>
-<td align="right">931</td>
+<td align="right"><b>3,255</b></td>
+<td align="right">930</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/source-engine"><b>nillerusr/source-engine</b></a><br><sub>Modified source engine (2017) developed by valve and leaked in 2020. Not for commercial purporses</sub></td>
-<td align="right"><b>2,336</b></td>
-<td align="right">450</td>
+<td align="right"><b>2,340</b></td>
+<td align="right">453</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/ermig1979.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermig1979/Simd"><b>ermig1979/Simd</b></a><br><sub>C++ image processing and machine learning library with using of SIMD: SSE, AVX, AVX-512, AMX for x86/x64, NEON, SVE for…</sub></td>
-<td align="right"><b>2,277</b></td>
+<td align="right"><b>2,279</b></td>
 <td align="right">457</td>
 <td>C++</td>
 </tr>
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/staniel359.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staniel359/muffon"><b>staniel359/muffon</b></a><br><sub>Advanced multi-source music streaming + discovery client for desktop. Free, clean, no login, no ads.</sub></td>
 <td align="right"><b>2,275</b></td>
-<td align="right">88</td>
+<td align="right">87</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -448,6 +448,34 @@
 <td align="right">26</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/Derfirm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Derfirm/pornhub-api"><b>Derfirm/pornhub-api</b></a><br><sub>pornhub Unofficial api</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">38</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/basiliscos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/basiliscos/syncspirit"><b>basiliscos/syncspirit</b></a><br><sub>continuous file synchronization program (BEP protocol implementation)</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">12</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/nezaboodka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nezaboodka/nevod"><b>nezaboodka/nevod</b></a><br><sub>Nevod is a language and technology for pattern-based text search.</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">5</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/Sinomor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sinomor/delta-shell"><b>Sinomor/delta-shell</b></a><br><sub>A shell for for niri and hyprland</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">20</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -456,8 +484,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 234 stars; 61 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 218 stars; 65 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

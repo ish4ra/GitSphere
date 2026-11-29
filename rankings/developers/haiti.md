@@ -142,16 +142,16 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/djtrueway"><img src="https://avatars.githubusercontent.com/u/33996384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djtrueway"><b>peterson saint-aime</b></a><br><sub>&#64;djtrueway</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">45</td>
+<td><a href="https://github.com/bogosla"><img src="https://avatars.githubusercontent.com/u/61813748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bogosla"><b>James Destiné</b></a><br><sub>&#64;bogosla</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">60</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/bogosla"><img src="https://avatars.githubusercontent.com/u/61813748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bogosla"><b>James Destiné</b></a><br><sub>&#64;bogosla</sub></td>
+<td><a href="https://github.com/djtrueway"><img src="https://avatars.githubusercontent.com/u/33996384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djtrueway"><b>peterson saint-aime</b></a><br><sub>&#64;djtrueway</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">60</td>
+<td align="right">45</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>

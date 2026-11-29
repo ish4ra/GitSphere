@@ -276,8 +276,8 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/juhaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juhaku/utoipa"><b>juhaku/utoipa</b></a><br><sub>Simple, Fast, Code first and Compile time generated OpenAPI documentation for Rust</sub></td>
-<td align="right"><b>4,160</b></td>
-<td align="right">416</td>
+<td align="right"><b>4,164</b></td>
+<td align="right">414</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -297,43 +297,43 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/nordicgiant2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nordicgiant2/awesome-landing-page"><b>nordicgiant2/awesome-landing-page</b></a><br><sub>A series of beautiful and practical landing page templates</sub></td>
-<td align="right"><b>3,827</b></td>
+<td align="right"><b>3,828</b></td>
 <td align="right">334</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/WithSecureOpenSource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WithSecureOpenSource/chainsaw"><b>WithSecureOpenSource/chainsaw</b></a><br><sub>Rapidly Search and Hunt through Windows Forensic Artefacts</sub></td>
-<td align="right"><b>3,738</b></td>
-<td align="right">313</td>
+<td align="right"><b>3,741</b></td>
+<td align="right">315</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/vitobotta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitobotta/hetzner-k3s"><b>vitobotta/hetzner-k3s</b></a><br><sub>The easiest and fastest way to create production-ready Kubernetes clusters on Hetzner Cloud</sub></td>
-<td align="right"><b>3,734</b></td>
+<td align="right"><b>3,735</b></td>
 <td align="right">232</td>
 <td>Crystal</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/pixelsign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pixelsign/html5-device-mockups"><b>pixelsign/html5-device-mockups</b></a><br><sub>HTML5 mockups of popular devices, to showcase your portfolio and spice up your website.</sub></td>
-<td align="right"><b>3,674</b></td>
+<td align="right"><b>3,676</b></td>
 <td align="right">392</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/TalalAlrawajfeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TalalAlrawajfeh/mathematics-roadmap"><b>TalalAlrawajfeh/mathematics-roadmap</b></a><br><sub>A Comprehensive Roadmap to Mathematics</sub></td>
-<td align="right"><b>3,634</b></td>
+<td align="right"><b>3,637</b></td>
 <td align="right">291</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/scop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scop/bash-completion"><b>scop/bash-completion</b></a><br><sub>Programmable completion functions for bash</sub></td>
-<td align="right"><b>3,550</b></td>
-<td align="right">429</td>
+<td align="right"><b>3,551</b></td>
+<td align="right">430</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -346,21 +346,21 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-KJNodes"><b>kijai/ComfyUI-KJNodes</b></a><br><sub>Various custom nodes for ComfyUI</sub></td>
-<td align="right"><b>3,494</b></td>
-<td align="right">375</td>
+<td align="right"><b>3,506</b></td>
+<td align="right">378</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/arielsalminen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arielsalminen/ResponsiveSlides.js"><b>arielsalminen/ResponsiveSlides.js</b></a><br><sub>Simple &amp; lightweight responsive slider plugin (in 1kb)</sub></td>
-<td align="right"><b>3,432</b></td>
+<td align="right"><b>3,431</b></td>
 <td align="right">1,465</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/akheron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akheron/jansson"><b>akheron/jansson</b></a><br><sub>C library for encoding, decoding and manipulating JSON data</sub></td>
-<td align="right"><b>3,380</b></td>
+<td align="right"><b>3,381</b></td>
 <td align="right">866</td>
 <td>C</td>
 </tr>
@@ -374,35 +374,35 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Miksus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Miksus/rocketry"><b>Miksus/rocketry</b></a><br><sub>Modern scheduling library for Python</sub></td>
-<td align="right"><b>3,350</b></td>
+<td align="right"><b>3,349</b></td>
 <td align="right">113</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/osdnk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osdnk/react-native-reanimated-bottom-sheet"><b>osdnk/react-native-reanimated-bottom-sheet</b></a><br><sub>Highly configurable bottom sheet component made with react-native-reanimated and react-native-gesture-handler</sub></td>
-<td align="right"><b>3,331</b></td>
+<td align="right"><b>3,330</b></td>
 <td align="right">326</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/jehna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jehna/humanify"><b>jehna/humanify</b></a><br><sub>Deobfuscate Javascript code using ChatGPT</sub></td>
-<td align="right"><b>3,314</b></td>
-<td align="right">212</td>
+<td align="right"><b>3,316</b></td>
+<td align="right">213</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Figma-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Figma-Linux/figma-linux"><b>Figma-Linux/figma-linux</b></a><br><sub>Figma is the first interface design tool based in the browser, making it easier for teams to create software. Join us i…</sub></td>
-<td align="right"><b>3,308</b></td>
+<td align="right"><b>3,309</b></td>
 <td align="right">213</td>
 <td>Svelte</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/lindelof.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lindelof/awesome-web-effect"><b>lindelof/awesome-web-effect</b></a><br><sub>A series of exquisite and compact web page cool effects</sub></td>
-<td align="right"><b>3,169</b></td>
+<td align="right"><b>3,170</b></td>
 <td align="right">200</td>
 <td>—</td>
 </tr>
@@ -423,35 +423,35 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/raine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raine/workmux"><b>raine/workmux</b></a><br><sub>git worktrees + tmux windows for zero-friction parallel dev</sub></td>
-<td align="right"><b>3,090</b></td>
-<td align="right">351</td>
+<td align="right"><b>3,098</b></td>
+<td align="right">348</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/dalathegreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalathegreat/Battery-Emulator"><b>dalathegreat/Battery-Emulator</b></a><br><sub>This revolutionary software enables EV battery packs to be easily reused for stationary storage in combination with sol…</sub></td>
-<td align="right"><b>3,051</b></td>
-<td align="right">435</td>
+<td align="right"><b>3,057</b></td>
+<td align="right">437</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/mstorsjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mstorsjo/llvm-mingw"><b>mstorsjo/llvm-mingw</b></a><br><sub>An LLVM/Clang/LLD based mingw-w64 toolchain</sub></td>
-<td align="right"><b>3,049</b></td>
+<td align="right"><b>3,056</b></td>
 <td align="right">278</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/Metabolix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Metabolix/HackBGRT"><b>Metabolix/HackBGRT</b></a><br><sub>Windows boot logo changer for UEFI systems</sub></td>
-<td align="right"><b>2,989</b></td>
+<td align="right"><b>2,992</b></td>
 <td align="right">292</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/pyllyukko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pyllyukko/user.js"><b>pyllyukko/user.js</b></a><br><sub>user.js -- Firefox configuration hardening</sub></td>
-<td align="right"><b>2,897</b></td>
+<td align="right"><b>2,900</b></td>
 <td align="right">229</td>
 <td>JavaScript</td>
 </tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/henki-robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henki-robotics/robotics_essentials_ros2"><b>henki-robotics/robotics&#95;essentials&#95;ros2</b></a><br><sub>Learn the basics of robotics through hands-on experience using ROS 2 and Gazebo simulation.</sub></td>
-<td align="right"><b>2,727</b></td>
+<td align="right"><b>2,729</b></td>
 <td align="right">306</td>
 <td>C++</td>
 </tr>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/anyio"><b>agronholm/anyio</b></a><br><sub>High level asynchronous concurrency and networking framework that works on top of either Trio or asyncio</sub></td>
-<td align="right"><b>2,575</b></td>
-<td align="right">366</td>
+<td align="right"><b>2,577</b></td>
+<td align="right">373</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -500,15 +500,15 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Nelarius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nelarius/imnodes"><b>Nelarius/imnodes</b></a><br><sub>A small, dependency-free node editor for dear imgui</sub></td>
-<td align="right"><b>2,505</b></td>
+<td align="right"><b>2,506</b></td>
 <td align="right">314</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/tphakala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tphakala/birdnet-go"><b>tphakala/birdnet-go</b></a><br><sub>Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7…</sub></td>
-<td align="right"><b>2,479</b></td>
-<td align="right">211</td>
+<td align="right"><b>2,486</b></td>
+<td align="right">212</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/sqlacodegen"><b>agronholm/sqlacodegen</b></a><br><sub>Automatic model code generator for SQLAlchemy</sub></td>
 <td align="right"><b>2,374</b></td>
-<td align="right">285</td>
+<td align="right">286</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -542,29 +542,29 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/aleksilassila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleksilassila/reiverr"><b>aleksilassila/reiverr</b></a><br><sub>Selfhosted Netflix</sub></td>
-<td align="right"><b>2,356</b></td>
+<td align="right"><b>2,357</b></td>
 <td align="right">71</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/Matoking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matoking/protontricks"><b>Matoking/protontricks</b></a><br><sub>A wrapper that does winetricks things for Proton enabled games, requires Winetricks.</sub></td>
-<td align="right"><b>2,342</b></td>
+<td align="right"><b>2,344</b></td>
 <td align="right">54</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-SUPIR"><b>kijai/ComfyUI-SUPIR</b></a><br><sub>SUPIR upscaling wrapper for ComfyUI</sub></td>
-<td align="right"><b>2,314</b></td>
+<td align="right"><b>2,313</b></td>
 <td align="right">126</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/FakeFishGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FakeFishGames/Barotrauma"><b>FakeFishGames/Barotrauma</b></a><br><sub>A 2D online multiplayer game taking place in a submarine travelling through the icy depths of Jupiter&#39;s moon Europa.</sub></td>
-<td align="right"><b>2,302</b></td>
-<td align="right">482</td>
+<td align="right"><b>2,305</b></td>
+<td align="right">483</td>
 <td>C#</td>
 </tr>
 <tr>

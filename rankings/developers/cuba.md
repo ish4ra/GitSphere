@@ -403,7 +403,7 @@
 <td align="right">55</td>
 <td><a href="https://github.com/cccaballero"><img src="https://avatars.githubusercontent.com/u/3727802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cccaballero"><b>Carlos Cesar Caballero Díaz</b></a><br><sub>&#64;cccaballero</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">57</td>
+<td align="right">60</td>
 <td><sub>Cienfuegos, Cuba</sub></td>
 </tr>
 <tr>

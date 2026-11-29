@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 26 Nov 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟡 Provisional | **70** | 26 Nov 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -31,22 +31,22 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/waydroid_script"><b>casualsnek/waydroid&#95;script</b></a><br><sub>Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !</sub></td>
-<td align="right"><b>3,909</b></td>
-<td align="right">287</td>
+<td align="right"><b>3,915</b></td>
+<td align="right">288</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/cassowary"><b>casualsnek/cassowary</b></a><br><sub>Run Windows Applications on Linux as if they are native, Use linux applications to launch files files located in window…</sub></td>
-<td align="right"><b>3,591</b></td>
+<td align="right"><b>3,590</b></td>
 <td align="right">104</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/codse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codse/animata"><b>codse/animata</b></a><br><sub>Bring your site to life with easy to use animation &amp; interaction code. Copy. Paste. Animate.</sub></td>
-<td align="right"><b>3,023</b></td>
-<td align="right">246</td>
+<td align="right"><b>3,028</b></td>
+<td align="right">247</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -59,15 +59,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/xandemon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xandemon/developer-icons"><b>xandemon/developer-icons</b></a><br><sub>A collection of well-optimized SVG tech logos for developers and designers—customizable, scalable, and free.</sub></td>
-<td align="right"><b>2,689</b></td>
-<td align="right">215</td>
+<td align="right"><b>2,693</b></td>
+<td align="right">214</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/prajwalch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prajwalch/TorrentSearch"><b>prajwalch/TorrentSearch</b></a><br><sub>An Android app for searching torrents across multiple providers with fast search speed, detailed results, and packed wi…</sub></td>
-<td align="right"><b>2,261</b></td>
-<td align="right">78</td>
+<td align="right"><b>2,266</b></td>
+<td align="right">80</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -476,6 +476,41 @@
 <td align="right">19</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/susonthapa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/susonthapa/curved-bottom-navigation"><b>susonthapa/curved-bottom-navigation</b></a><br><sub>A simple bottom navigation with animating cut out</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">49</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/iamtekson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamtekson/Leaflet-from-basic-to-advance"><b>iamtekson/Leaflet-from-basic-to-advance</b></a><br><sub>This contains basic codes on leaflet programming. It includes important plugins of leaflet &amp; some other different techn…</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">180</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/neplextech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplextech/vectorizer"><b>neplextech/vectorizer</b></a><br><sub>Fast JavaScript library to convert and optimize raster images to svg using vtracer</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">13</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/milanaryal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanaryal/web-development-resources"><b>milanaryal/web-development-resources</b></a><br><sub>A list of open source front-end tools and resources for web designers and developers.</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">66</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/roopaish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roopaish/CSS-RoadMap"><b>roopaish/CSS-RoadMap</b></a><br><sub>Covering all the CSS aspects through the RoadMap. Buttons, Hover Effects, Animations, Emoji, Tooltips, Landing Page, Yo…</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">36</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -484,8 +519,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 237 stars; 65 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 218 stars; 70 attributed candidates are tracked.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

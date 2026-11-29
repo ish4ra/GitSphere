@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 26 Nov 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **20** | 26 Nov 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp"><b>NYAN-x-CAT/AsyncRAT-C-Sharp</b></a><br><sub>Open-Source Remote Administration Tool For Windows C# (RAT)</sub></td>
-<td align="right"><b>3,093</b></td>
-<td align="right">864</td>
+<td align="right"><b>3,096</b></td>
+<td align="right">863</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -147,6 +147,20 @@
 <td align="right">25</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Disable-Windows-Defender"><b>NYAN-x-CAT/Disable-Windows-Defender</b></a><br><sub>Changing values to bypass windows defender C#</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">92</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/telly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telly/groundy"><b>telly/groundy</b></a><br><sub>&#91;Deprecated&#93; Sexy way to execute async/background tasks on Android</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">50</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,8 +169,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 233 stars; 18 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 223 stars; 20 attributed candidates are tracked.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

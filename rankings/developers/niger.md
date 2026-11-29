@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/sunnyforge"><img src="https://avatars.githubusercontent.com/u/34314456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunnyforge"><b>Dillon Witcher</b></a><br><sub>&#64;sunnyforge</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">30</td>
 <td><sub>Unite State</sub></td>
 </tr>
@@ -345,31 +345,31 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/Kounou25"><img src="https://avatars.githubusercontent.com/u/126075768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kounou25"><b>Kounou Gilbert</b></a><br><sub>&#64;Kounou25</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">37</td>
+<td><sub>Niamey,Niger</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/barayaa"><img src="https://avatars.githubusercontent.com/u/57943808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barayaa"><b>barayaa</b></a><br><sub>&#64;barayaa</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">66</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Yacine-ai-tech"><img src="https://avatars.githubusercontent.com/u/146183381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yacine-ai-tech"><b>Seybou Siddo Yacine</b></a><br><sub>&#64;Yacine-ai-tech</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">61</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/debugAyo"><img src="https://avatars.githubusercontent.com/u/209979037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debugAyo"><b>Ayomide Olajide</b></a><br><sub>&#64;debugAyo</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">47</td>
 <td><sub>Niger</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/Kounou25"><img src="https://avatars.githubusercontent.com/u/126075768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kounou25"><b>Kounou Gilbert</b></a><br><sub>&#64;Kounou25</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">37</td>
-<td><sub>Niamey,Niger</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>

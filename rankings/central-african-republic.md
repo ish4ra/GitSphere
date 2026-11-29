@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 25 Nov 2026 | <a href="../data/CF.json">JSON</a> |
+| 🟡 Provisional | **2** | 29 Nov 2026 | <a href="../data/CF.json">JSON</a> |
 
 </div>
 
@@ -24,9 +24,16 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/vue-element-ui-admin"><b>xusenlin/vue-element-ui-admin</b></a><br><sub>:maple&#95;leaf: 一个基于Vue 3(ScriptSetup) + TS + Vite + ElementPlus + Pinia + VueRouter + Axios的后台模板，做了目录结构的整理和常用方法的封装，开箱即用 :)</sub></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>476</b></td>
 <td align="right">114</td>
 <td>Vue</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/marewood"><b>xusenlin/marewood</b></a><br><sub>🌻marewood is an open source automatic packaging deployment tool for front-end</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">31</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -36,8 +43,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 477 stars; 1 attributed candidates are tracked.
-- 25 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 228 stars; 2 attributed candidates are tracked.
+- 24 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

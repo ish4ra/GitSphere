@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **97** | 25 Nov 2026 | <a href="../data/LK.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/LK.json">JSON</a> |
 
 </div>
 
@@ -45,43 +45,43 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/essentials"><b>sameerasw/essentials</b></a><br><sub>Essential tools and mods for Android nerds</sub></td>
-<td align="right"><b>4,009</b></td>
-<td align="right">113</td>
+<td align="right"><b>4,054</b></td>
+<td align="right">115</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/chanakaudaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chanakaudaya/solution-architecture-patterns"><b>chanakaudaya/solution-architecture-patterns</b></a><br><sub>Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise</sub></td>
-<td align="right"><b>3,480</b></td>
+<td align="right"><b>3,481</b></td>
 <td align="right">673</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Worklenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Worklenz/worklenz"><b>Worklenz/worklenz</b></a><br><sub>All in one project management tool for efficient teams</sub></td>
-<td align="right"><b>3,315</b></td>
-<td align="right">401</td>
+<td align="right"><b>3,318</b></td>
+<td align="right">402</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
-<td align="right"><b>2,616</b></td>
-<td align="right">266</td>
+<td align="right"><b>2,645</b></td>
+<td align="right">270</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/xCuri0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xCuri0/ReBarUEFI"><b>xCuri0/ReBarUEFI</b></a><br><sub>Resizable BAR for (almost) any UEFI system</sub></td>
-<td align="right"><b>2,600</b></td>
+<td align="right"><b>2,603</b></td>
 <td align="right">128</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/CutWire-Studios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CutWire-Studios/Drift"><b>CutWire-Studios/Drift</b></a><br><sub>Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.</sub></td>
-<td align="right"><b>2,506</b></td>
-<td align="right">224</td>
+<td align="right"><b>2,528</b></td>
+<td align="right">225</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/menukaonline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/menukaonline/goindex-extended"><b>menukaonline/goindex-extended</b></a><br><sub>A Google Drive Index, which has a lot of extra features, running on Cloudflare Workers.</sub></td>
 <td align="right"><b>496</b></td>
-<td align="right">256</td>
+<td align="right">257</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/Suvink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suvink/cut-it-out"><b>Suvink/cut-it-out</b></a><br><sub>A browser based background removal tool for images.</sub></td>
-<td align="right"><b>486</b></td>
+<td align="right"><b>487</b></td>
 <td align="right">63</td>
 <td>TypeScript</td>
 </tr>
@@ -346,7 +346,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/s1n7ax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s1n7ax/nvim-window-picker"><b>s1n7ax/nvim-window-picker</b></a><br><sub>This plugins prompts the user to pick a window and returns the window id of the picked window</sub></td>
-<td align="right"><b>460</b></td>
+<td align="right"><b>461</b></td>
 <td align="right">38</td>
 <td>Lua</td>
 </tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Optane002.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Optane002/ZPhisher"><b>Optane002/ZPhisher</b></a><br><sub>Automated Phishing Tool.🐱💻🧷</sub></td>
-<td align="right"><b>453</b></td>
+<td align="right"><b>454</b></td>
 <td align="right">112</td>
 <td>HTML</td>
 </tr>
@@ -700,15 +700,36 @@
 <td align="right">161</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/G3root.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/G3root/nextjs-dapp-starter-ts"><b>G3root/nextjs-dapp-starter-ts</b></a><br><sub>A fullstack monorepo template to develop ethereum dapps</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">34</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/dasundev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dasundev/livewire-dropzone"><b>dasundev/livewire-dropzone</b></a><br><sub>A Livewire Dropzone component for simple drag-and-drop file uploads.</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">22</td>
+<td>Blade</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/gayanvirajith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gayanvirajith/harmony"><b>gayanvirajith/harmony</b></a><br><sub>A responsive Jekyll theme.</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">191</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 236 stars; 97 attributed candidates are tracked.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 219 stars; 100 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

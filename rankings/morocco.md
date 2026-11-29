@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 25 Nov 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟡 Provisional | **99** | 26 Nov 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template"><b>wassim249/fastapi-langgraph-agent-production-ready-template</b></a><br><sub>A production-ready FastAPI template for building AI agent applications with LangGraph integration. This template provid…</sub></td>
-<td align="right"><b>2,752</b></td>
+<td align="right"><b>2,755</b></td>
 <td align="right">649</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/yassinebenaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinebenaid/bunster"><b>yassinebenaid/bunster</b></a><br><sub>Compile shell scripts to static binaries.</sub></td>
-<td align="right"><b>2,676</b></td>
+<td align="right"><b>2,678</b></td>
 <td align="right">71</td>
 <td>Go</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/AmineSoukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmineSoukara/amazon-music"><b>AmineSoukara/amazon-music</b></a><br><sub>Amazon Music API, offering metadata, playback, search, and lookups for tracks, albums, artists, playlists, and podcasts…</sub></td>
-<td align="right"><b>493</b></td>
+<td align="right"><b>497</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
@@ -268,17 +268,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/ayoub0x1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoub0x1/C-Piscine-exam"><b>ayoub0x1/C-Piscine-exam</b></a><br><sub>Get ready for your 1337/42 exams</sub></td>
-<td align="right"><b>467</b></td>
-<td align="right">47</td>
-<td>C</td>
+<td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/SoIG"><b>yezz123/SoIG</b></a><br><sub>OSINT Tool gets a range of information from an Instagram account 🛠</sub></td>
+<td align="right"><b>465</b></td>
+<td align="right">44</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/SoIG"><b>yezz123/SoIG</b></a><br><sub>OSINT Tool gets a range of information from an Instagram account 🛠</sub></td>
-<td align="right"><b>463</b></td>
-<td align="right">44</td>
-<td>Python</td>
+<td><img src="https://github.com/ayoub0x1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoub0x1/C-Piscine-exam"><b>ayoub0x1/C-Piscine-exam</b></a><br><sub>Get ready for your 1337/42 exams</sub></td>
+<td align="right"><b>464</b></td>
+<td align="right">47</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -672,6 +672,48 @@
 <td align="right">122</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/Bahlaouane-Hamza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bahlaouane-Hamza/I-Miss-You"><b>Bahlaouane-Hamza/I-Miss-You</b></a><br><sub>jQuery plugin to change the title &amp; favicon of the page when the user is not viewing your website</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">33</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/gdg-tangier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdg-tangier/vue-firestore"><b>gdg-tangier/vue-firestore</b></a><br><sub>:cloud: Cloud Firestore binding in realtime with Vuejs</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">27</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/anyantudre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anyantudre/florence-2-cookbook"><b>anyantudre/florence-2-cookbook</b></a><br><sub>Unofficial notebooks and resources for Microsoft&#39;s Florence-2 vision-language model: inference, auto-labelling and fine…</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">21</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/ael-bekk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ael-bekk/Cub3d-Advanced-Raycasting"><b>ael-bekk/Cub3d-Advanced-Raycasting</b></a><br><sub>#Cub3D: This project is a 3D game created from scratch written in C using an old graphic library mini-libx, presented w…</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">11</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/yassinebenaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinebenaid/godump"><b>yassinebenaid/godump</b></a><br><sub>Dump any GO variable with ease</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">4</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/elghazal-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elghazal-a/autowire"><b>elghazal-a/autowire</b></a><br><sub>Automatically configure Wireguard interfaces in distributed system. It supports Consul as backend.</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">20</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -680,8 +722,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 234 stars; 93 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 217 stars; 99 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

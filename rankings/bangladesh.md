@@ -66,57 +66,57 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/arikchakma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikchakma/maily.to"><b>arikchakma/maily.to</b></a><br><sub>Craft beautiful emails effortlessly with Maily, the powerful email editor that ensures impeccable communication across…</sub></td>
-<td align="right"><b>4,012</b></td>
+<td align="right"><b>4,014</b></td>
 <td align="right">251</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/nexphisher"><b>htr-tech/nexphisher</b></a> <sub>archived</sub><br><sub>Advanced Phishing tool</sub></td>
-<td align="right"><b>3,973</b></td>
+<td align="right"><b>3,978</b></td>
 <td align="right">652</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/Iconify"><b>Mahmud0808/Iconify</b></a><br><sub>Iconify lets you customize your Android 12+ device easily. Change icons, colors, shapes, and even the notification pane…</sub></td>
-<td align="right"><b>3,275</b></td>
-<td align="right">155</td>
+<td align="right"><b>3,286</b></td>
+<td align="right">156</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/darkprinx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkprinx/break-the-ice-with-python"><b>darkprinx/break-the-ice-with-python</b></a><br><sub>100+ Python exercises for beginners in 24 days, with hints and solutions explained in different ways</sub></td>
-<td align="right"><b>3,162</b></td>
+<td align="right"><b>3,163</b></td>
 <td align="right">1,499</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/palahsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palahsu/DDoS-Ripper"><b>palahsu/DDoS-Ripper</b></a><br><sub>DDos Ripper a Distributable Denied-of-Service (DDOS) attack server that cuts off targets or surrounding infrastructure…</sub></td>
-<td align="right"><b>3,040</b></td>
-<td align="right">699</td>
+<td align="right"><b>3,044</b></td>
+<td align="right">700</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/changeweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/changeweb/Unifiedtransform"><b>changeweb/Unifiedtransform</b></a><br><sub>A school management Software</sub></td>
-<td align="right"><b>3,007</b></td>
+<td align="right"><b>3,006</b></td>
 <td align="right">1,289</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/robi56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robi56/Deep-Learning-for-Recommendation-Systems"><b>robi56/Deep-Learning-for-Recommendation-Systems</b></a><br><sub>This repository contains Deep Learning based articles , paper and repositories for Recommender Systems</sub></td>
-<td align="right"><b>2,893</b></td>
+<td align="right"><b>2,892</b></td>
 <td align="right">691</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/ColorBlendr"><b>Mahmud0808/ColorBlendr</b></a><br><sub>An Android app for customizing Material You colors on devices with Android 12+. It lets you tweak accent colors, backgr…</sub></td>
-<td align="right"><b>2,651</b></td>
-<td align="right">67</td>
+<td align="right"><b>2,658</b></td>
+<td align="right">66</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Hasnayeen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hasnayeen/invobook"><b>Hasnayeen/invobook</b></a><br><sub>Self-hosted app for Time Tracking, Invoice Generation, Project &amp; Client Management, built with Laravel &amp; Filament.</sub></td>
-<td align="right"><b>2,235</b></td>
+<td align="right"><b>2,233</b></td>
 <td align="right">606</td>
 <td>Blade</td>
 </tr>

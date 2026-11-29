@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 25 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **51** | 26 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -59,15 +59,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a><br><sub>Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponso…</sub></td>
-<td align="right"><b>3,907</b></td>
-<td align="right">4,006</td>
+<td align="right"><b>3,927</b></td>
+<td align="right">4,029</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a><br><sub>One Hub All LLMs For You &#124; 为个人打造的 LLM API 聚合网关</sub></td>
-<td align="right"><b>2,755</b></td>
-<td align="right">449</td>
+<td align="right"><b>2,763</b></td>
+<td align="right">447</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Configurations"><b>MarlinFirmware/Configurations</b></a><br><sub>Configurations for Marlin Firmware</sub></td>
-<td align="right"><b>2,288</b></td>
-<td align="right">3,439</td>
+<td align="right"><b>2,287</b></td>
+<td align="right">3,438</td>
 <td>C</td>
 </tr>
 <tr>
@@ -364,6 +364,20 @@
 <td align="right">455</td>
 <td>Solidity</td>
 </tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/mesqme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesqme/infinite-terrain"><b>mesqme/infinite-terrain</b></a><br><sub>Infinite golf field</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">45</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/stddoc.c"><b>r-lyeh/stddoc.c</b></a><br><sub>Tiny documentation generator for 60 programming languages. Using Markdeep.</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">10</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -372,7 +386,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 240 stars; 49 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 217 stars; 51 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

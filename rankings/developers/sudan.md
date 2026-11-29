@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/wadgamaraldeen"><img src="https://avatars.githubusercontent.com/u/71082772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wadgamaraldeen"><b>Mustafa Adam Gamaraldin Abdalla</b></a><br><sub>&#64;wadgamaraldeen</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">25</td>
 <td><sub>Sudan</sub></td>
 </tr>
@@ -1964,7 +1964,7 @@
 <td align="right">278</td>
 <td><a href="https://github.com/hossamSharif"><img src="https://avatars.githubusercontent.com/u/59067177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hossamSharif"><b>Husameldin Hassan</b></a><br><sub>&#64;hossamSharif</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><sub>Khartoum , Sudan</sub></td>
 </tr>
 <tr>

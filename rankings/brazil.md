@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/BR.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/BR.json">JSON</a> |
 
 </div>
 
@@ -591,14 +591,14 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/PerformanC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PerformanC/ReZygisk"><b>PerformanC/ReZygisk</b></a><br><sub>Transparent implementation of Zygisk.</sub></td>
-<td align="right"><b>4,181</b></td>
-<td align="right">397</td>
+<td align="right"><b>4,185</b></td>
+<td align="right">399</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/gustavoguanabara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara/javascript"><b>gustavoguanabara/javascript</b></a><br><sub>Curso de JavaScript</sub></td>
-<td align="right"><b>4,178</b></td>
+<td align="right"><b>4,179</b></td>
 <td align="right">581</td>
 <td>HTML</td>
 </tr>
@@ -612,112 +612,112 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/DamascenoRafael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DamascenoRafael/reminders-menubar"><b>DamascenoRafael/reminders-menubar</b></a><br><sub>Simple macOS menu bar application to view and interact with reminders. Developed with SwiftUI and using Apple Reminders…</sub></td>
-<td align="right"><b>4,024</b></td>
-<td align="right">179</td>
+<td align="right"><b>4,027</b></td>
+<td align="right">180</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/JoasASantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoasASantos/OSCE3-Complete-Guide"><b>JoasASantos/OSCE3-Complete-Guide</b></a><br><sub>OSWE, OSEP, OSED, OSEE</sub></td>
-<td align="right"><b>3,999</b></td>
-<td align="right">799</td>
+<td align="right"><b>4,002</b></td>
+<td align="right">800</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ran-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ran-j/PS2Recomp"><b>ran-j/PS2Recomp</b></a><br><sub>Playstation 2 Static Recompiler &amp; Runtime Tool to make native PC ports</sub></td>
-<td align="right"><b>3,910</b></td>
-<td align="right">264</td>
+<td align="right"><b>3,918</b></td>
+<td align="right">265</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/daltonmenezes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daltonmenezes/aura-theme"><b>daltonmenezes/aura-theme</b></a><br><sub>✨ A beautiful dark theme for your favorite apps.</sub></td>
-<td align="right"><b>3,833</b></td>
+<td align="right"><b>3,834</b></td>
 <td align="right">183</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/strelov1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/strelov1/freehire"><b>strelov1/freehire</b></a><br><sub>freehire — the open-source search engine for job seekers</sub></td>
-<td align="right"><b>3,727</b></td>
-<td align="right">404</td>
+<td align="right"><b>3,789</b></td>
+<td align="right">409</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/leandromoreira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leandromoreira/cdn-up-and-running"><b>leandromoreira/cdn-up-and-running</b></a><br><sub>CDN Up and Running - Building a CDN from Scratch to Learn about CDN, Nginx, Lua, Prometheus, Grafana, Load balancing, a…</sub></td>
-<td align="right"><b>3,718</b></td>
-<td align="right">240</td>
+<td align="right"><b>3,719</b></td>
+<td align="right">239</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/nullptrlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nullptrlabs/pgmodeler"><b>nullptrlabs/pgmodeler</b></a><br><sub>Open-source data modeling tool designed for PostgreSQL. No more typing DDL commands. Let pgModeler do the work for you!</sub></td>
 <td align="right"><b>3,665</b></td>
-<td align="right">435</td>
+<td align="right">434</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/filipecalegario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipecalegario/awesome-generative-ai"><b>filipecalegario/awesome-generative-ai</b></a><br><sub>A curated list of Generative AI tools, works, models, and references</sub></td>
 <td align="right"><b>3,580</b></td>
-<td align="right">998</td>
+<td align="right">1,004</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/wppconnect-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wppconnect-team/wppconnect"><b>wppconnect-team/wppconnect</b></a><br><sub>WhatsApp Web automation library for Node.js and TypeScript. Manage sessions, send and receive messages, handle media an…</sub></td>
-<td align="right"><b>3,549</b></td>
-<td align="right">594</td>
+<td align="right"><b>3,551</b></td>
+<td align="right">596</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/dogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dogo/SCLAlertView"><b>dogo/SCLAlertView</b></a><br><sub>Beautiful animated Alert View. Written in Objective-C</sub></td>
-<td align="right"><b>3,485</b></td>
+<td align="right"><b>3,483</b></td>
 <td align="right">517</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/bdlukaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bdlukaa/fluent_ui"><b>bdlukaa/fluent&#95;ui</b></a><br><sub>Microsoft&#39;s WinUI3 in Flutter.</sub></td>
-<td align="right"><b>3,475</b></td>
-<td align="right">515</td>
+<td align="right"><b>3,478</b></td>
+<td align="right">512</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/dirtycow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dirtycow/dirtycow.github.io"><b>dirtycow/dirtycow.github.io</b></a><br><sub>Dirty COW</sub></td>
-<td align="right"><b>3,473</b></td>
+<td align="right"><b>3,474</b></td>
 <td align="right">909</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/michelpereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelpereira/awesome-open-source-games"><b>michelpereira/awesome-open-source-games</b></a><br><sub>Collection of Games that have the source code available on GitHub</sub></td>
-<td align="right"><b>3,446</b></td>
-<td align="right">321</td>
+<td align="right"><b>3,456</b></td>
+<td align="right">328</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/nidorx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nidorx/matcaps"><b>nidorx/matcaps</b></a><br><sub>Huge library of matcap PNG textures organized by color</sub></td>
-<td align="right"><b>3,409</b></td>
+<td align="right"><b>3,410</b></td>
 <td align="right">288</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/talyssonoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talyssonoc/node-api-boilerplate"><b>talyssonoc/node-api-boilerplate</b></a><br><sub>DDD/Clean Architecture inspired boilerplate for Node web APIs</sub></td>
-<td align="right"><b>3,359</b></td>
+<td align="right"><b>3,358</b></td>
 <td align="right">524</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/gdcmarinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdcmarinho/awesome-project"><b>gdcmarinho/awesome-project</b></a> <sub>archived</sub><br><sub>A curated list of awesome project development links</sub></td>
-<td align="right"><b>3,324</b></td>
+<td align="right"><b>3,326</b></td>
 <td align="right">394</td>
 <td>—</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,324 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,326 stars; 150 attributed candidates are tracked.
 - 137 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 156 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

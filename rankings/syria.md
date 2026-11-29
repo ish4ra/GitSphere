@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 26 Nov 2026 | <a href="../data/SY.json">JSON</a> |
+| 🟡 Provisional | **5** | 27 Nov 2026 | <a href="../data/SY.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/evoiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evoiz/Agentic-Design-Patterns"><b>evoiz/Agentic-Design-Patterns</b></a></td>
-<td align="right"><b>4,188</b></td>
-<td align="right">642</td>
+<td align="right"><b>4,198</b></td>
+<td align="right">646</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

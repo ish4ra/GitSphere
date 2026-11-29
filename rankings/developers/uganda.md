@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **420** | 22 Nov 2026 | <a href="../../data/developers/UG.json">JSON</a> |
+| 🟡 Provisional | **420** | 23 Nov 2026 | <a href="../../data/developers/UG.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Arison99"><img src="https://avatars.githubusercontent.com/u/154712868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arison99"><b>Byonanebye Arison</b></a><br><sub>&#64;Arison99</sub></td>
-<td align="right"><b>1,770</b></td>
+<td align="right"><b>1,760</b></td>
 <td align="right">72</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/uthumany"><img src="https://avatars.githubusercontent.com/u/129793568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uthumany"><b>Uthuman Moody</b></a><br><sub>&#64;uthumany</sub></td>
-<td align="right"><b>1,058</b></td>
-<td align="right">132</td>
+<td align="right"><b>1,055</b></td>
+<td align="right">139</td>
 <td><sub>uthuman 7H6P+H8, Kampala</sub></td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/kidde60"><img src="https://avatars.githubusercontent.com/u/95461386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidde60"><b>GEORGE WILLIAM KIDDE</b></a><br><sub>&#64;kidde60</sub></td>
-<td align="right"><b>317</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">74</td>
 <td><sub>KAMPALA, UGANDA</sub></td>
 </tr>
@@ -289,24 +289,24 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/SekibaalaMark"><img src="https://avatars.githubusercontent.com/u/183920047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SekibaalaMark"><b>Sekibaala Mark</b></a><br><sub>&#64;SekibaalaMark</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">74</td>
-<td><sub>Kampala</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/1GORDON"><img src="https://avatars.githubusercontent.com/u/63917725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1GORDON"><b>Gordon Tinyefuza</b></a><br><sub>&#64;1GORDON</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">75</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/whiz25"><img src="https://avatars.githubusercontent.com/u/19773024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whiz25"><b>Afani Martin</b></a><br><sub>&#64;whiz25</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">30</td>
 <td><sub>Kampala, Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/SekibaalaMark"><img src="https://avatars.githubusercontent.com/u/183920047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SekibaalaMark"><b>Sekibaala Mark</b></a><br><sub>&#64;SekibaalaMark</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">74</td>
+<td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>

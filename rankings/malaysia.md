@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/MY.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/MY.json">JSON</a> |
 
 </div>
 
@@ -52,22 +52,22 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/subbarayudu-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subbarayudu-j/TheAlgorithms-Python"><b>subbarayudu-j/TheAlgorithms-Python</b></a><br><sub>TheAlgorithms/Python</sub></td>
-<td align="right"><b>3,617</b></td>
-<td align="right">655</td>
+<td align="right"><b>3,618</b></td>
+<td align="right">653</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pluk-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pluk-inc/markdown-preview"><b>pluk-inc/markdown-preview</b></a><br><sub>A simple Markdown viewer for reading .md files</sub></td>
-<td align="right"><b>2,913</b></td>
-<td align="right">151</td>
+<td align="right"><b>2,954</b></td>
+<td align="right">153</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/laravel-migrations-generator"><b>kitloong/laravel-migrations-generator</b></a><br><sub>Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.</sub></td>
 <td align="right"><b>2,869</b></td>
-<td align="right">289</td>
+<td align="right">288</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -80,21 +80,21 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene"><b>MoonTechLab/Selene</b></a><br><sub>一个以 MoonTV v100 版本 / Helios 为后端的客户端，支持 iOS、Android、MacOS 和 Windows，并针对各端体验优化</sub></td>
-<td align="right"><b>2,658</b></td>
-<td align="right">426</td>
+<td align="right"><b>2,661</b></td>
+<td align="right">427</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-App"><b>EXALAB/AnLinux-App</b></a><br><sub>AnLinux allow you to run Linux on Android without root access.</sub></td>
 <td align="right"><b>2,373</b></td>
-<td align="right">352</td>
+<td align="right">353</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/testbench"><b>orchestral/testbench</b></a><br><sub>Laravel Testing Helper for Packages Development</sub></td>
-<td align="right"><b>2,239</b></td>
+<td align="right"><b>2,240</b></td>
 <td align="right">140</td>
 <td>PHP</td>
 </tr>
@@ -408,10 +408,10 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/faizwashere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faizwashere/ScanDot"><b>faizwashere/ScanDot</b></a><br><sub>Experimental Android 3D scanning and point-cloud viewer</sub></td>
-<td align="right"><b>504</b></td>
-<td align="right">5</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
+<td align="right"><b>508</b></td>
+<td align="right">56</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -429,17 +429,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/paulschwarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulschwarz/spring-dotenv"><b>paulschwarz/spring-dotenv</b></a><br><sub>Provides a Dotenv property source for Spring and Spring Boot</sub></td>
-<td align="right"><b>494</b></td>
-<td align="right">27</td>
-<td>Java</td>
+<td><img src="https://github.com/faizwashere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faizwashere/ScanDot"><b>faizwashere/ScanDot</b></a><br><sub>Experimental Android 3D scanning and point-cloud viewer</sub></td>
+<td align="right"><b>495</b></td>
+<td align="right">5</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
-<td align="right"><b>492</b></td>
-<td align="right">55</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/paulschwarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulschwarz/spring-dotenv"><b>paulschwarz/spring-dotenv</b></a><br><sub>Provides a Dotenv property source for Spring and Spring Boot</sub></td>
+<td align="right"><b>494</b></td>
+<td align="right">26</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/zulfajuniadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zulfajuniadi/unity-ecs-navmesh"><b>zulfajuniadi/unity-ecs-navmesh</b></a><br><sub>A demo implementation of Unity Entity Component System with NavMesh</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">79</td>
 <td>C#</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 273 stars; 125 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 273 stars; 130 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

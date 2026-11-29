@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/diegomura"><img src="https://avatars.githubusercontent.com/u/5600341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegomura"><b>Diego Muracciole</b></a><br><sub>&#64;diegomura</sub></td>
-<td align="right"><b>1,779</b></td>
+<td align="right"><b>1,778</b></td>
 <td align="right">33</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/davidmonterocrespo24"><img src="https://avatars.githubusercontent.com/u/47928504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmonterocrespo24"><b>David Montero Crespo</b></a><br><sub>&#64;davidmonterocrespo24</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">240</td>
 <td><sub>Uruguay</sub></td>
 </tr>

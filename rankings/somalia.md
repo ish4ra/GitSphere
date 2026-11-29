@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 28 Nov 2026 | <a href="../data/SO.json">JSON</a> |
+| 🟡 Provisional | **5** | 28 Nov 2026 | <a href="../data/SO.json">JSON</a> |
 
 </div>
 
@@ -35,6 +35,27 @@
 <td align="right">68</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">3</td>
+<td><img src="https://github.com/soplang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soplang/soplang"><b>soplang/soplang</b></a><br><sub>The Somali Programming Language.</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">62</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026"><b>somastllc/Jun-ds-ml-bootcamp-2026</b></a><br><sub>Data Science and Machine Learning Bootcamp. (Jun - 2026)</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">125</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/Abdinajibahmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link"><b>Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link</b></a><br><sub>What is MadCam? MadCam is an image grabber tool that will allow you to capture images from the victim&#39;s phone and save…</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">19</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -43,8 +64,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 249 stars; 2 attributed candidates are tracked.
-- 118 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 222 stars; 5 attributed candidates are tracked.
+- 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 99 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

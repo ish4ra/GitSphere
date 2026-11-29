@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 26 Nov 2026 | <a href="../data/NA.json">JSON</a> |
+| 🟡 Provisional | **2** | 26 Nov 2026 | <a href="../data/NA.json">JSON</a> |
 
 </div>
 
@@ -28,6 +28,13 @@
 <td align="right">743</td>
 <td>Vim Script</td>
 </tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/longsizhuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search"><b>longsizhuo/BossZhiPin&#95;Job&#95;Search</b></a><br><sub>BOSS直聘自动打招呼工具——自动过滤非相关岗位</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">29</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -36,8 +43,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2,096 stars; 1 attributed candidates are tracked.
-- 126 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 223 stars; 2 attributed candidates are tracked.
+- 123 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 91 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

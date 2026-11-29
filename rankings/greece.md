@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/malihu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malihu/malihu-custom-scrollbar-plugin"><b>malihu/malihu-custom-scrollbar-plugin</b></a><br><sub>Highly customizable custom scrollbar jQuery plugin, featuring vertical/horizontal scrollbars, scrolling momentum, mouse…</sub></td>
 <td align="right"><b>4,067</b></td>
-<td align="right">1,435</td>
+<td align="right">1,434</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -157,21 +157,21 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/catt"><b>skorokithakis/catt</b></a><br><sub>Cast All The Things allows you to send videos from many, many online sources to your Chromecast.</sub></td>
-<td align="right"><b>3,725</b></td>
+<td align="right"><b>3,726</b></td>
 <td align="right">176</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chrisvel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisvel/tududi"><b>chrisvel/tududi</b></a><br><sub>A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or h…</sub></td>
-<td align="right"><b>3,583</b></td>
-<td align="right">302</td>
+<td align="right"><b>3,585</b></td>
+<td align="right">304</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/trickster0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trickster0/OffensiveRust"><b>trickster0/OffensiveRust</b></a><br><sub>Rust Weaponization for Red Team Engagements.</sub></td>
-<td align="right"><b>3,040</b></td>
+<td align="right"><b>3,039</b></td>
 <td align="right">340</td>
 <td>Rust</td>
 </tr>
@@ -186,55 +186,55 @@
 <td align="right">24</td>
 <td><img src="https://github.com/lipis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lipis/bootstrap-social"><b>lipis/bootstrap-social</b></a><br><sub>:couple: Social Sign-In Buttons for Bootstrap</sub></td>
 <td align="right"><b>2,881</b></td>
-<td align="right">787</td>
+<td align="right">785</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/smartHomeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smartHomeHub/SmartIR"><b>smartHomeHub/SmartIR</b></a><br><sub>Home Assistant integration to manage climate systems, TVs, fans and lights using IR/RF controllers. Compatible with Bro…</sub></td>
-<td align="right"><b>2,872</b></td>
-<td align="right">1,252</td>
+<td align="right"><b>2,873</b></td>
+<td align="right">1,251</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Cranot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cranot/claude-code-guide"><b>Cranot/claude-code-guide</b></a><br><sub>The Complete Claude Code CLI Guide - Live &amp; Auto-Updated Every 2 Days</sub></td>
-<td align="right"><b>2,864</b></td>
-<td align="right">312</td>
+<td align="right"><b>2,863</b></td>
+<td align="right">313</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/vorillaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vorillaz/devicons"><b>vorillaz/devicons</b></a><br><sub>devicons - Crisp and clear logos &amp; icons for developers.</sub></td>
-<td align="right"><b>2,797</b></td>
+<td align="right"><b>2,798</b></td>
 <td align="right">209</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/kickthemout"><b>k4m4/kickthemout</b></a><br><sub>💤 Kick devices off your network by performing an ARP Spoof attack.</sub></td>
-<td align="right"><b>2,688</b></td>
+<td align="right"><b>2,690</b></td>
 <td align="right">444</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/chrisk44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisk44/Hijacker"><b>chrisk44/Hijacker</b></a> <sub>archived</sub><br><sub>Aircrack, Airodump, Aireplay, MDK3 and Reaver GUI Application for Android</sub></td>
-<td align="right"><b>2,599</b></td>
+<td align="right"><b>2,600</b></td>
 <td align="right">463</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/sfikas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sfikas/medical-imaging-datasets"><b>sfikas/medical-imaging-datasets</b></a><br><sub>A list of Medical imaging datasets.</sub></td>
-<td align="right"><b>2,579</b></td>
-<td align="right">444</td>
+<td align="right"><b>2,580</b></td>
+<td align="right">445</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/gakonst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gakonst/ethers-rs"><b>gakonst/ethers-rs</b></a> <sub>archived</sub><br><sub>Complete Ethereum &amp; Celo library and wallet implementation in Rust. https://docs.rs/ethers</sub></td>
-<td align="right"><b>2,510</b></td>
+<td align="right"><b>2,509</b></td>
 <td align="right">770</td>
 <td>Rust</td>
 </tr>
@@ -248,28 +248,28 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ggozad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggozad/oterm"><b>ggozad/oterm</b></a><br><sub>the terminal client for LLMs</sub></td>
-<td align="right"><b>2,451</b></td>
+<td align="right"><b>2,452</b></td>
 <td align="right">142</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Achno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Achno/gowall"><b>Achno/gowall</b></a><br><sub>A tool to convert a Wallpaper&#39;s color scheme / palette, OCR with VLM&#39;s Traditional &amp; Hybrid, Image Compression ,color p…</sub></td>
-<td align="right"><b>2,335</b></td>
+<td align="right"><b>2,334</b></td>
 <td align="right">38</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AAndyProgram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AAndyProgram/SCrawler"><b>AAndyProgram/SCrawler</b></a><br><sub>🏳️🌈 Media downloader from any sites, including Twitter, Reddit, Instagram, BlueSky, TikTok, Threads, Facebook, OnlyFa…</sub></td>
-<td align="right"><b>2,268</b></td>
+<td align="right"><b>2,272</b></td>
 <td align="right">158</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/jiawanlong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiawanlong/Cesium-Examples"><b>jiawanlong/Cesium-Examples</b></a><br><sub>CesiumJS2026年最新Examples，200多个原生示例：自定义纹理、地形开挖、可视域分析、洪水淹没、缓冲分析、日照分析、方量分析、通透分析、剖面、单体化、视频融合、视频投射、雨雪雾、天空盒、场景出图、体积云、闪电、视锥体、雷达…</sub></td>
-<td align="right"><b>2,234</b></td>
+<td align="right"><b>2,235</b></td>
 <td align="right">497</td>
 <td>JavaScript</td>
 </tr>

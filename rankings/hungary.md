@@ -73,29 +73,29 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/Online3DViewer"><b>kovacsv/Online3DViewer</b></a><br><sub>A solution to visualize and explore 3D models in your browser.</sub></td>
-<td align="right"><b>3,776</b></td>
+<td align="right"><b>3,779</b></td>
 <td align="right">790</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/garmin-grafana"><b>arpanghosh8453/garmin-grafana</b></a><br><sub>A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long…</sub></td>
-<td align="right"><b>3,565</b></td>
-<td align="right">242</td>
+<td align="right"><b>3,568</b></td>
+<td align="right">243</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/guildxyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guildxyz/guild.xyz"><b>guildxyz/guild.xyz</b></a><br><sub>Guild.xyz interface (earlier version). Token-gate Discord and Telegram, run points and quests, and manage a community f…</sub></td>
-<td align="right"><b>3,482</b></td>
+<td align="right"><b>3,480</b></td>
 <td align="right">481</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nxrighthere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nxrighthere/UnrealCLR"><b>nxrighthere/UnrealCLR</b></a><br><sub>Unreal Engine .NET 6 integration</sub></td>
-<td align="right"><b>3,305</b></td>
-<td align="right">251</td>
+<td align="right"><b>3,303</b></td>
+<td align="right">250</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -108,21 +108,21 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/ags"><b>Aylur/ags</b></a><br><sub>Scaffolding CLI for Astal+Gnim</sub></td>
-<td align="right"><b>3,119</b></td>
+<td align="right"><b>3,118</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/dotfiles"><b>Aylur/dotfiles</b></a><br><sub>My personal config files</sub></td>
-<td align="right"><b>3,100</b></td>
+<td align="right"><b>3,099</b></td>
 <td align="right">137</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/relatedcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/relatedcode/ProgressHUD"><b>relatedcode/ProgressHUD</b></a><br><sub>ProgressHUD is a lightweight and easy-to-use HUD for iOS. Over 5000+ animations.</sub></td>
-<td align="right"><b>2,965</b></td>
+<td align="right"><b>2,966</b></td>
 <td align="right">506</td>
 <td>Swift</td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/team-supercharge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/team-supercharge/ShimmerLayout"><b>team-supercharge/ShimmerLayout</b></a><br><sub>DEPRECATED - Memory efficient shimmering effect for Android applications by Supercharge.</sub></td>
-<td align="right"><b>2,506</b></td>
+<td align="right"><b>2,505</b></td>
 <td align="right">279</td>
 <td>Java</td>
 </tr>

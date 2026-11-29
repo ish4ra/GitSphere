@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/JideGuru"><img src="https://avatars.githubusercontent.com/u/24323581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JideGuru"><b>Festus Olusegun</b></a><br><sub>&#64;JideGuru</sub></td>
-<td align="right"><b>2,197</b></td>
+<td align="right"><b>2,196</b></td>
 <td align="right">105</td>
 <td><sub>Cotonou, Benin.</sub></td>
 </tr>

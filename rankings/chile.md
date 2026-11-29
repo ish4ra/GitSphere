@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
-<td align="right"><b>2,830</b></td>
-<td align="right">195</td>
+<td align="right"><b>2,838</b></td>
+<td align="right">194</td>
 <td>—</td>
 </tr>
 <tr>
@@ -360,8 +360,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/DashAISoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashAISoftware/dashAI"><b>DashAISoftware/dashAI</b></a><br><sub>dashAI: an interactive platform for training, evaluating and deploying AI models</sub></td>
-<td align="right"><b>490</b></td>
-<td align="right">63</td>
+<td align="right"><b>495</b></td>
+<td align="right">65</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 259 stars; 112 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 259 stars; 124 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

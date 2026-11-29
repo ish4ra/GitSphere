@@ -45,42 +45,42 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/www-root"><img src="https://avatars.githubusercontent.com/u/47294326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/www-root"><b>⚞ Asyrm ⚟</b></a><br><sub>&#64;www-root</sub></td>
-<td align="right"><b>1,765</b></td>
+<td align="right"><b>1,763</b></td>
 <td align="right">2</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ahmnouira"><img src="https://avatars.githubusercontent.com/u/31603793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmnouira"><b>Ahmed Nouira</b></a><br><sub>&#64;ahmnouira</sub></td>
-<td align="right"><b>1,255</b></td>
-<td align="right">116</td>
+<td align="right"><b>1,253</b></td>
+<td align="right">118</td>
 <td><sub>Monastir, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/nizar787"><img src="https://avatars.githubusercontent.com/u/94905403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nizar787"><b>Nizar Harb</b></a><br><sub>&#64;nizar787</sub></td>
-<td align="right"><b>1,218</b></td>
+<td align="right"><b>1,220</b></td>
 <td align="right">77</td>
 <td><sub>Tunis,Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/jawherr"><img src="https://avatars.githubusercontent.com/u/26824092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jawherr"><b>Jawher</b></a><br><sub>&#64;jawherr</sub></td>
-<td align="right"><b>1,206</b></td>
-<td align="right">83</td>
+<td align="right"><b>1,216</b></td>
+<td align="right">85</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Nour-yahyaoui"><img src="https://avatars.githubusercontent.com/u/177131499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nour-yahyaoui"><b>Nour-Yahyaoui</b></a><br><sub>&#64;Nour-yahyaoui</sub></td>
-<td align="right"><b>1,123</b></td>
-<td align="right">43</td>
+<td align="right"><b>1,128</b></td>
+<td align="right">44</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Oussama1403"><img src="https://avatars.githubusercontent.com/u/64992449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oussama1403"><b>Oussama Ben Sassi</b></a><br><sub>&#64;Oussama1403</sub></td>
-<td align="right"><b>1,000</b></td>
+<td align="right"><b>991</b></td>
 <td align="right">36</td>
 <td><sub>Gafsa-Tunisia</sub></td>
 </tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/eminemahjoub"><img src="https://avatars.githubusercontent.com/u/31483078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eminemahjoub"><b>Amine Mahjoub</b></a><br><sub>&#64;eminemahjoub</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">88</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/azizamari"><img src="https://avatars.githubusercontent.com/u/64031583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizamari"><b>Aziz Amari</b></a><br><sub>&#64;azizamari</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">85</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -926,17 +926,17 @@
 </tr>
 <tr>
 <td align="right">130</td>
+<td><a href="https://github.com/miled"><img src="https://avatars.githubusercontent.com/u/380139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miled"><b>Miled</b></a><br><sub>&#64;miled</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">9</td>
+<td><sub>Tunisia, Tunis.</sub></td>
+</tr>
+<tr>
+<td align="right">131</td>
 <td><a href="https://github.com/ALABSTM"><img src="https://avatars.githubusercontent.com/u/46019491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALABSTM"><b>Ali LABBENE</b></a><br><sub>&#64;ALABSTM</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">16</td>
 <td><sub>Tunis</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/miled"><img src="https://avatars.githubusercontent.com/u/380139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miled"><b>Miled</b></a><br><sub>&#64;miled</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">9</td>
-<td><sub>Tunisia, Tunis.</sub></td>
 </tr>
 <tr>
 <td align="right">132</td>

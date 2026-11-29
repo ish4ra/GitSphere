@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/RS.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/RS.json">JSON</a> |
 
 </div>
 
@@ -52,43 +52,43 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/oblac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oblac/jodd"><b>oblac/jodd</b></a><br><sub>Jodd! Lightweight. Java. Zero dependencies. Use what you like.</sub></td>
-<td align="right"><b>4,037</b></td>
-<td align="right">712</td>
+<td align="right"><b>4,036</b></td>
+<td align="right">711</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DotNet-Developer-Roadmap"><b>milanm/DotNet-Developer-Roadmap</b></a><br><sub>The comprehensive .NET Developer Roadmap for 2026 by seniority level.</sub></td>
-<td align="right"><b>3,771</b></td>
-<td align="right">441</td>
+<td align="right"><b>3,772</b></td>
+<td align="right">439</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/pamburus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamburus/hl"><b>pamburus/hl</b></a><br><sub>A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format.</sub></td>
 <td align="right"><b>3,342</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/slevithan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevithan/xregexp"><b>slevithan/xregexp</b></a><br><sub>Extended JavaScript regular expressions</sub></td>
-<td align="right"><b>3,324</b></td>
-<td align="right">274</td>
+<td align="right"><b>3,325</b></td>
+<td align="right">275</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/hakchi2"><b>ClusterM/hakchi2</b></a> <sub>archived</sub><br><sub>Tool that allows you to add more games to your NES/SNES Classic Mini. WARNING: hakchi2 is no longer supported. Please u…</sub></td>
 <td align="right"><b>2,925</b></td>
-<td align="right">482</td>
+<td align="right">481</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/orangehill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangehill/iseed"><b>orangehill/iseed</b></a><br><sub>Laravel Inverse Seed Generator</sub></td>
 <td align="right"><b>2,894</b></td>
-<td align="right">386</td>
+<td align="right">385</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/raylib-go"><b>gen2brain/raylib-go</b></a><br><sub>Go bindings for raylib, a simple and easy-to-use library to enjoy videogames programming.</sub></td>
-<td align="right"><b>2,579</b></td>
+<td align="right"><b>2,580</b></td>
 <td align="right">211</td>
 <td>C</td>
 </tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/dreikanter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreikanter/ruby-bookmarks"><b>dreikanter/ruby-bookmarks</b></a><br><sub>Ruby and Ruby on Rails bookmarks collection</sub></td>
 <td align="right"><b>2,306</b></td>
-<td align="right">341</td>
+<td align="right">340</td>
 <td>—</td>
 </tr>
 <tr>

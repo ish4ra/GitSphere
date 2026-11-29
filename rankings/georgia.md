@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **84** | 25 Nov 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟡 Provisional | **88** | 26 Nov 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -52,8 +52,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/samgozman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samgozman/YoptaScript"><b>samgozman/YoptaScript</b></a><br><sub>Joke programming language for &#39;gopniks&#39; in Russia. Back from 2016!</sub></td>
-<td align="right"><b>2,259</b></td>
-<td align="right">105</td>
+<td align="right"><b>2,258</b></td>
+<td align="right">104</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -609,6 +609,34 @@
 <td align="right">224</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. Devil Music: a full player for the YouTube Music catalog and your own files, with…</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">18</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/gleero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gleero/grunt-favicons"><b>gleero/grunt-favicons</b></a><br><sub>Generate favicon.ico and icons for iOS, Android and WP8</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">46</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/evansvl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evansvl/vless-shopbot"><b>evansvl/vless-shopbot</b></a><br><sub>Telegram бот для автоматической продажи VLESS VPN из панели 3x-ui</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">49</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/Max-Starling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Max-Starling/Notes"><b>Max-Starling/Notes</b></a><br><sub>My notes about programming and everything related</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">49</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -617,7 +645,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 234 stars; 84 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 222 stars; 88 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

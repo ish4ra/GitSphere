@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/shanalikhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanalikhan/code-settings-sync"><b>shanalikhan/code-settings-sync</b></a><br><sub>🌴💪 Synchronize your Visual Studio Code Settings Across Multiple Machines using GitHub GIST 💪🌴</sub></td>
-<td align="right"><b>4,097</b></td>
-<td align="right">433</td>
+<td align="right"><b>4,096</b></td>
+<td align="right">432</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nakov/Practical-Cryptography-for-Developers-Book"><b>nakov/Practical-Cryptography-for-Developers-Book</b></a><br><sub>Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key…</sub></td>
-<td align="right"><b>3,847</b></td>
+<td align="right"><b>3,846</b></td>
 <td align="right">472</td>
 <td>CSS</td>
 </tr>
@@ -185,15 +185,15 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/presmihaylov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presmihaylov/booknotes"><b>presmihaylov/booknotes</b></a><br><sub>A collection of my book notes on various subjects, mainly computer science</sub></td>
-<td align="right"><b>3,101</b></td>
-<td align="right">819</td>
+<td align="right"><b>3,102</b></td>
+<td align="right">818</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/tonytomov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonytomov/jqGrid"><b>tonytomov/jqGrid</b></a><br><sub>jQuery grid plugin</sub></td>
-<td align="right"><b>2,834</b></td>
-<td align="right">1,178</td>
+<td align="right"><b>2,833</b></td>
+<td align="right">1,177</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/Getting-Things-Done-with-Pytorch"><b>curiousily/Getting-Things-Done-with-Pytorch</b></a><br><sub>Jupyter Notebook tutorials on solving real-world problems with Machine Learning &amp; Deep Learning using PyTorch. Topics:…</sub></td>
-<td align="right"><b>2,516</b></td>
+<td align="right"><b>2,515</b></td>
 <td align="right">638</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -227,14 +227,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/wave-share"><b>ggerganov/wave-share</b></a><br><sub>Serverless, peer-to-peer, local file sharing through sound</sub></td>
-<td align="right"><b>2,313</b></td>
+<td align="right"><b>2,314</b></td>
 <td align="right">147</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/robbdimitrov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robbdimitrov/RDVTabBarController"><b>robbdimitrov/RDVTabBarController</b></a><br><sub>Deeply customizable, drop-in replacement for UITabBarController, engineered to deliver bespoke navigation in iOS apps.</sub></td>
-<td align="right"><b>2,290</b></td>
+<td align="right"><b>2,289</b></td>
 <td align="right">486</td>
 <td>Objective-C</td>
 </tr>
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/radi-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radi-cho/awesome-gpt4"><b>radi-cho/awesome-gpt4</b></a><br><sub>A curated list of prompts, tools, and resources regarding the GPT-4 language model.</sub></td>
 <td align="right"><b>2,233</b></td>
-<td align="right">137</td>
+<td align="right">138</td>
 <td>—</td>
 </tr>
 <tr>

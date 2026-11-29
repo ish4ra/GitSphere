@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 25 Nov 2026 | <a href="../data/RE.json">JSON</a> |
+| 🟡 Provisional | **2** | 29 Nov 2026 | <a href="../data/RE.json">JSON</a> |
 
 </div>
 
@@ -24,9 +24,16 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/snip"><b>edouard-claude/snip</b></a><br><sub>CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rt…</sub></td>
-<td align="right"><b>485</b></td>
-<td align="right">50</td>
+<td align="right"><b>487</b></td>
+<td align="right">51</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/PhilDL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilDL/react-router-gospel-stack"><b>PhilDL/react-router-gospel-stack</b></a><br><sub>React Router (7) monorepo template with pnpm, TypeScript and Turborepo. The react-router app deploys to fly.io or build…</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -36,8 +43,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 485 stars; 1 attributed candidates are tracked.
-- 124 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 226 stars; 2 attributed candidates are tracked.
+- 121 multi-repository owners are queued for expansion.
 - **Location discovery:** term 4 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

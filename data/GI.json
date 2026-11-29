@@ -5,7 +5,7 @@
 "country": {"code":"GI","name":"Gibraltar","slug":"gibraltar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":268,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":126,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":14,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":268,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":121,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":14,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4NTYzNDE0NA==","name":"smart-contracts","nameWithOwner":"TokenMarketNet/smart-contracts","url":"https://github.com/TokenMarketNet/smart-contracts","description":"Ethereum smart contracts for security and utility tokens","stars":1320,"forks":555,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-03-20T22:36:58Z","pushedAt":"2022-12-08T00:41:24Z","archived":false,"owner":{"login":"TokenMarketNet","name":"TokenMarket","type":"Organization","url":"https://github.com/TokenMarketNet","location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDA2MDkxMDM=","name":"MultiSigWallet","nameWithOwner":"gnosis/MultiSigWallet","url":"https://github.com/gnosis/MultiSigWallet","description":"Allows multiple parties to agree on transactions before execution.","stars":1098,"forks":752,"primaryLanguage":"JavaScript","license":{"spdxId":"LGPL-3.0"},"createdAt":"2017-08-17T13:56:11Z","pushedAt":"2021-08-24T15:56:50Z","archived":true,"owner":{"login":"gnosis","name":"Gnosis","type":"Organization","url":"https://github.com/gnosis","location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-27"},
@@ -17,8 +17,8 @@
   {"rank":8,"id":"MDEwOlJlcG9zaXRvcnkxNTg2MDAyMDI=","name":"conditional-tokens-contracts","nameWithOwner":"gnosis/conditional-tokens-contracts","url":"https://github.com/gnosis/conditional-tokens-contracts","description":"Smart contracts for conditional tokens.","stars":308,"forks":122,"primaryLanguage":"Solidity","license":{"spdxId":"LGPL-3.0"},"createdAt":"2018-11-21T20:04:08Z","pushedAt":"2023-01-24T03:47:20Z","archived":false,"owner":{"login":"gnosis","name":"Gnosis","type":"Organization","url":"https://github.com/gnosis","location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-27"},
   {"rank":9,"id":"MDEwOlJlcG9zaXRvcnk0MjQ4NDU0","name":"ztanesh","nameWithOwner":"miohtama/ztanesh","url":"https://github.com/miohtama/ztanesh","description":"Improve your UNIX command line experience and productivity with ztanesh project: the tools will make your shell more powerful and easier to use.","stars":268,"forks":54,"primaryLanguage":"Shell","license":null,"createdAt":"2012-05-07T10:27:19Z","pushedAt":"2024-09-04T09:27:32Z","archived":false,"owner":{"login":"miohtama","name":"Mikko Ohtamaa","type":"User","url":"https://github.com/miohtama","location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "434d4b7b11aa0631",
-"updatedAt": "2026-11-28T20:39:58.171Z",
+"contentHash": "f86c600fdf8db31f",
+"updatedAt": "2026-11-29T01:56:31.100Z",
 "verifiedOn": "2026-11-26",
-"generatedAt": "2026-11-28T20:39:58.171Z"
+"generatedAt": "2026-11-29T01:56:31.100Z"
 }

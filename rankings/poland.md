@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/PL.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/PL.json">JSON</a> |
 
 </div>
 
@@ -570,8 +570,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/owu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owu/wsl-dashboard"><b>owu/wsl-dashboard</b></a><br><sub>A GUI manager for WSL featuring a modern UI — a lightweight, low‑memory, high‑performance dashboard to manage WSL insta…</sub></td>
-<td align="right"><b>4,156</b></td>
-<td align="right">193</td>
+<td align="right"><b>4,171</b></td>
+<td align="right">195</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-sieve"><b>hasherezade/pe-sieve</b></a><br><sub>Scans a given process. Recognizes and dumps a variety of potentially malicious implants (replaced/injected PEs, shellco…</sub></td>
-<td align="right"><b>3,959</b></td>
+<td align="right"><b>3,961</b></td>
 <td align="right">494</td>
 <td>C++</td>
 </tr>
@@ -605,57 +605,57 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-bear"><b>hasherezade/pe-bear</b></a><br><sub>Portable Executable reversing tool with a friendly GUI</sub></td>
-<td align="right"><b>3,900</b></td>
+<td align="right"><b>3,904</b></td>
 <td align="right">251</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/the-moonwitch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-moonwitch/Cozette"><b>the-moonwitch/Cozette</b></a><br><sub>A bitmap programming font optimized for coziness 💜</sub></td>
-<td align="right"><b>3,888</b></td>
+<td align="right"><b>3,892</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/notscuffed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notscuffed/repkg"><b>notscuffed/repkg</b></a><br><sub>Wallpaper engine PKG extractor/TEX to image converter</sub></td>
-<td align="right"><b>3,875</b></td>
-<td align="right">301</td>
+<td align="right"><b>3,877</b></td>
+<td align="right">302</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/fcambus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcambus/nginx-resources"><b>fcambus/nginx-resources</b></a><br><sub>A collection of resources covering Nginx, Nginx + Lua, OpenResty and Tengine</sub></td>
-<td align="right"><b>3,869</b></td>
+<td align="right"><b>3,872</b></td>
 <td align="right">330</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/htrace.sh"><b>trimstray/htrace.sh</b></a><br><sub>My simple Swiss Army knife for http/https troubleshooting and profiling.</sub></td>
-<td align="right"><b>3,865</b></td>
+<td align="right"><b>3,864</b></td>
 <td align="right">246</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/wojtekmaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wojtekmaj/react-calendar"><b>wojtekmaj/react-calendar</b></a><br><sub>Ultimate calendar for your React app.</sub></td>
-<td align="right"><b>3,789</b></td>
+<td align="right"><b>3,788</b></td>
 <td align="right">528</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/kirillzyusko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirillzyusko/react-native-keyboard-controller"><b>kirillzyusko/react-native-keyboard-controller</b></a><br><sub>⌨️ Keyboard manager which works in identical way on both iOS and Android</sub></td>
-<td align="right"><b>3,764</b></td>
-<td align="right">231</td>
+<td align="right"><b>3,766</b></td>
+<td align="right">230</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/software-mansion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/software-mansion/react-native-screens"><b>software-mansion/react-native-screens</b></a><br><sub>Native navigation primitives for your React Native app.</sub></td>
-<td align="right"><b>3,756</b></td>
-<td align="right">801</td>
+<td align="right"><b>3,758</b></td>
+<td align="right">806</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -675,8 +675,8 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/krzjoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krzjoa/awesome-python-data-science"><b>krzjoa/awesome-python-data-science</b></a><br><sub>Probably the best curated list of data science software in Python.</sub></td>
-<td align="right"><b>3,659</b></td>
-<td align="right">465</td>
+<td align="right"><b>3,663</b></td>
+<td align="right">467</td>
 <td>—</td>
 </tr>
 <tr>
@@ -710,14 +710,14 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/wojciech-kulik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wojciech-kulik/FlashSpace"><b>wojciech-kulik/FlashSpace</b></a><br><sub>FlashSpace is a blazingly fast virtual workspace manager for macOS ⚡</sub></td>
-<td align="right"><b>3,565</b></td>
-<td align="right">68</td>
+<td align="right"><b>3,567</b></td>
+<td align="right">67</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Legcord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Legcord/Legcord"><b>Legcord/Legcord</b></a><br><sub>Legcord is a custom client designed to enhance your Discord experience while keeping everything lightweight.</sub></td>
-<td align="right"><b>3,525</b></td>
+<td align="right"><b>3,526</b></td>
 <td align="right">160</td>
 <td>TypeScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,525 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,526 stars; 150 attributed candidates are tracked.
 - 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

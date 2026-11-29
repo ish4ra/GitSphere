@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/MX.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/MX.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/BoxFactura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BoxFactura/pulltorefresh.js"><b>BoxFactura/pulltorefresh.js</b></a><br><sub>A quick and powerful plugin for your pull-to-refresh needs in your webapp.</sub></td>
-<td align="right"><b>3,998</b></td>
+<td align="right"><b>3,997</b></td>
 <td align="right">273</td>
 <td>JavaScript</td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Nordic"><b>EliverLara/Nordic</b></a><br><sub>:snowflake: Dark Gtk3.20+ theme created using the awesome Nord color pallete.</sub></td>
-<td align="right"><b>2,747</b></td>
+<td align="right"><b>2,750</b></td>
 <td align="right">132</td>
 <td>CSS</td>
 </tr>
@@ -605,7 +605,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/dgox16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgox16/oldworld.nvim"><b>dgox16/oldworld.nvim</b></a><br><sub>Dark theme with relaxing and no-saturated colors</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">31</td>
 <td>Lua</td>
 </tr>
@@ -633,7 +633,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/termux-packages"><b>ivam3/termux-packages</b></a><br><sub>Set of open source tools adapted to the Android OS packaged in a .deb extension for exclusive use in Termux.</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>471</b></td>
 <td align="right">75</td>
 <td>—</td>
 </tr>

@@ -5,12 +5,12 @@
 "country": {"code":"MC","name":"Monaco","slug":"monaco"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":272,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":123,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":23,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":272,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":121,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":23,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKyifRQ","name":"fk-desktop","nameWithOwner":"flowkeeper-org/fk-desktop","url":"https://github.com/flowkeeper-org/fk-desktop","description":"Flowkeeper desktop application","stars":272,"forks":19,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2023-11-27T11:09:51Z","pushedAt":"2026-10-07T10:34:48Z","archived":false,"owner":{"login":"flowkeeper-org","name":"Flowkeeper","type":"Organization","url":"https://github.com/flowkeeper-org","location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "bbf781641284855f",
-"updatedAt": "2026-11-28T20:39:58.171Z",
+"contentHash": "bbcaac3ff9895052",
+"updatedAt": "2026-11-29T01:56:31.100Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-28T20:39:58.171Z"
+"generatedAt": "2026-11-29T01:56:31.100Z"
 }

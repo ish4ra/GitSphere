@@ -248,35 +248,35 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/gijsroge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gijsroge/tilt.js"><b>gijsroge/tilt.js</b></a><br><sub>A tiny 60+fps parallax tilt hover effect for jQuery.</sub></td>
-<td align="right"><b>3,852</b></td>
+<td align="right"><b>3,851</b></td>
 <td align="right">835</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/FLIF-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FLIF-hub/FLIF"><b>FLIF-hub/FLIF</b></a><br><sub>Free Lossless Image Format</sub></td>
-<td align="right"><b>3,752</b></td>
-<td align="right">232</td>
+<td align="right"><b>3,751</b></td>
+<td align="right">231</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/Martichou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Martichou/rquickshare"><b>Martichou/rquickshare</b></a><br><sub>Rust implementation of NearbyShare/QuickShare from Android for Linux and macOS.</sub></td>
-<td align="right"><b>3,675</b></td>
+<td align="right"><b>3,676</b></td>
 <td align="right">155</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/Athou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Athou/commafeed"><b>Athou/commafeed</b></a><br><sub>Google Reader inspired self-hosted personal RSS reader.</sub></td>
-<td align="right"><b>3,654</b></td>
+<td align="right"><b>3,655</b></td>
 <td align="right">417</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/davideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davideas/FlexibleAdapter"><b>davideas/FlexibleAdapter</b></a><br><sub>Fast and versatile Adapter for RecyclerView which regroups several features into one library to considerably improve th…</sub></td>
-<td align="right"><b>3,573</b></td>
+<td align="right"><b>3,572</b></td>
 <td align="right">545</td>
 <td>Java</td>
 </tr>
@@ -298,7 +298,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/probberechts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/probberechts/hexo-theme-cactus"><b>probberechts/hexo-theme-cactus</b></a><br><sub>:cactus: A responsive, clean and simple theme for Hexo.</sub></td>
 <td align="right"><b>3,512</b></td>
-<td align="right">803</td>
+<td align="right">802</td>
 <td>Stylus</td>
 </tr>
 <tr>
@@ -312,13 +312,13 @@
 <td align="right">42</td>
 <td><img src="https://github.com/aapatre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aapatre/Automatic-Udemy-Course-Enroller-GET-PAID-UDEMY-COURSES-for-FREE"><b>aapatre/Automatic-Udemy-Course-Enroller-GET-PAID-UDEMY-COURSES-for-FREE</b></a><br><sub>Do you want to LEARN NEW STUFF for FREE? Don&#39;t worry, with the power of web-scraping and automation, this script will f…</sub></td>
 <td align="right"><b>3,288</b></td>
-<td align="right">554</td>
+<td align="right">553</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-analytics"><b>spatie/laravel-analytics</b></a><br><sub>A Laravel package to retrieve pageviews and other data from Google Analytics</sub></td>
-<td align="right"><b>3,247</b></td>
+<td align="right"><b>3,249</b></td>
 <td align="right">472</td>
 <td>PHP</td>
 </tr>
@@ -339,15 +339,15 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/automagica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/automagica/automagica"><b>automagica/automagica</b></a><br><sub>AI-powered Smart Robotic Process Automation 🤖</sub></td>
-<td align="right"><b>3,098</b></td>
+<td align="right"><b>3,101</b></td>
 <td align="right">483</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/ColinDuquesnoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColinDuquesnoy/QDarkStyleSheet"><b>ColinDuquesnoy/QDarkStyleSheet</b></a><br><sub>A dark style sheet for QtWidgets application</sub></td>
-<td align="right"><b>3,089</b></td>
-<td align="right">741</td>
+<td align="right"><b>3,090</b></td>
+<td align="right">740</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -368,22 +368,22 @@
 <td align="right">50</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/image-optimizer"><b>spatie/image-optimizer</b></a><br><sub>Easily optimize images using PHP</sub></td>
 <td align="right"><b>2,882</b></td>
-<td align="right">224</td>
+<td align="right">223</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-responsecache"><b>spatie/laravel-responsecache</b></a><br><sub>Speed up a Laravel app by caching the entire response</sub></td>
-<td align="right"><b>2,827</b></td>
-<td align="right">249</td>
-<td>PHP</td>
+<td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/sidekick.nvim"><b>folke/sidekick.nvim</b></a><br><sub>Your Neovim AI sidekick</sub></td>
+<td align="right"><b>2,830</b></td>
+<td align="right">178</td>
+<td>Lua</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/sidekick.nvim"><b>folke/sidekick.nvim</b></a><br><sub>Your Neovim AI sidekick</sub></td>
+<td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-responsecache"><b>spatie/laravel-responsecache</b></a><br><sub>Speed up a Laravel app by caching the entire response</sub></td>
 <td align="right"><b>2,827</b></td>
-<td align="right">178</td>
-<td>Lua</td>
+<td align="right">250</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -409,15 +409,15 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/kikipoulet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kikipoulet/SukiUI"><b>kikipoulet/SukiUI</b></a><br><sub>UI Theme for AvaloniaUI</sub></td>
-<td align="right"><b>2,720</b></td>
+<td align="right"><b>2,722</b></td>
 <td align="right">285</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-sitemap"><b>spatie/laravel-sitemap</b></a><br><sub>Create and generate sitemaps with ease</sub></td>
-<td align="right"><b>2,617</b></td>
-<td align="right">293</td>
+<td align="right"><b>2,619</b></td>
+<td align="right">292</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/sodadata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sodadata/soda-core"><b>sodadata/soda-core</b></a><br><sub>Data Contracts engine for the modern data stack. https://www.soda.io</sub></td>
-<td align="right"><b>2,463</b></td>
+<td align="right"><b>2,466</b></td>
 <td align="right">306</td>
 <td>Python</td>
 </tr>
@@ -459,13 +459,13 @@
 <td align="right">63</td>
 <td><img src="https://github.com/getmeli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/getmeli/meli"><b>getmeli/meli</b></a><br><sub>Platform for deploying static sites and frontend applications easily. Automatic SSL, deploy previews, reverse proxy, an…</sub></td>
 <td align="right"><b>2,420</b></td>
-<td align="right">96</td>
+<td align="right">95</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/anthdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthdm/hollywood"><b>anthdm/hollywood</b></a><br><sub>Blazingly fast and light-weight Actor engine written in Golang</sub></td>
-<td align="right"><b>2,347</b></td>
+<td align="right"><b>2,350</b></td>
 <td align="right">182</td>
 <td>Go</td>
 </tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/itext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itext/itext-java"><b>itext/itext-java</b></a><br><sub>iText for Java represents the next level of SDKs for developers that want to take advantage of the benefits PDF can bri…</sub></td>
-<td align="right"><b>2,259</b></td>
+<td align="right"><b>2,258</b></td>
 <td align="right">477</td>
 <td>Java</td>
 </tr>

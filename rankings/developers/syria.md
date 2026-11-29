@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makihataima-Ken"><b>Ahmad Soud</b></a><br><sub>&#64;Makihataima-Ken</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">37</td>
 <td><sub>Damascus</sub></td>
 </tr>

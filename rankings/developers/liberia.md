@@ -219,17 +219,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Lamber22"><img src="https://avatars.githubusercontent.com/u/117817222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamber22"><b>Lamber Joe Kpukuyou</b></a><br><sub>&#64;Lamber22</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">30</td>
-<td><sub>Monrovia, Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/Sayon-okai"><img src="https://avatars.githubusercontent.com/u/90055925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sayon-okai"><b>Sayon T. Okai</b></a><br><sub>&#64;Sayon-okai</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">29</td>
 <td><sub>Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/Lamber22"><img src="https://avatars.githubusercontent.com/u/117817222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamber22"><b>Lamber Joe Kpukuyou</b></a><br><sub>&#64;Lamber22</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">30</td>
+<td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -494,7 +494,7 @@
 <td align="right">68</td>
 <td><a href="https://github.com/JohannFonseca"><img src="https://avatars.githubusercontent.com/u/152025025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohannFonseca"><b>Johann Curry</b></a><br><sub>&#64;JohannFonseca</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>

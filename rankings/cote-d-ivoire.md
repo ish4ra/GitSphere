@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 25 Nov 2026 | <a href="../data/CI.json">JSON</a> |
+| 🟡 Provisional | **2** | 29 Nov 2026 | <a href="../data/CI.json">JSON</a> |
 
 </div>
 
@@ -23,17 +23,17 @@
 <tbody>
 <tr>
 <td align="right">1</td>
+<td><img src="https://github.com/finlandhl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finlandhl/kali-ios"><b>finlandhl/kali-ios</b></a><br><sub>Kali-ios brings the power and versatility of Kali Linux right at your fingertips. It allows users to access Kali in tex…</sub></td>
+<td align="right"><b>486</b></td>
+<td align="right">86</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">2</td>
 <td><img src="https://github.com/angebagui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angebagui/medium-textview"><b>angebagui/medium-textview</b></a><br><sub>Medium android application displays content with text, image, video etc in post detail. It can be a pain to do it with…</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">61</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">2</td>
-<td><img src="https://github.com/finlandhl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finlandhl/kali-ios"><b>finlandhl/kali-ios</b></a><br><sub>Kali-ios brings the power and versatility of Kali Linux right at your fingertips. It allows users to access Kali in tex…</sub></td>
-<td align="right"><b>483</b></td>
-<td align="right">86</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -43,8 +43,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 483 stars; 2 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 485 stars; 2 attributed candidates are tracked.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

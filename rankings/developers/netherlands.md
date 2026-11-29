@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/can1357"><img src="https://avatars.githubusercontent.com/u/11807264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/can1357"><b>Can Bölük</b></a><br><sub>&#64;can1357</sub></td>
-<td align="right"><b>3,939</b></td>
+<td align="right"><b>3,942</b></td>
 <td align="right">73</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/hollance"><img src="https://avatars.githubusercontent.com/u/346853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hollance"><b>Matthijs Hollemans</b></a><br><sub>&#64;hollance</sub></td>
-<td align="right"><b>3,056</b></td>
+<td align="right"><b>3,057</b></td>
 <td align="right">82</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/lauragift21"><img src="https://avatars.githubusercontent.com/u/17781315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauragift21"><b>Gift Egwuenu</b></a><br><sub>&#64;lauragift21</sub></td>
-<td align="right"><b>1,995</b></td>
+<td align="right"><b>1,996</b></td>
 <td align="right">321</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -339,14 +339,14 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/ritchie46"><img src="https://avatars.githubusercontent.com/u/3023000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchie46"><b>Ritchie Vink</b></a><br><sub>&#64;ritchie46</sub></td>
-<td align="right"><b>1,754</b></td>
-<td align="right">105</td>
+<td align="right"><b>1,762</b></td>
+<td align="right">106</td>
 <td><sub>Utrecht</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/edolstra"><img src="https://avatars.githubusercontent.com/u/1148549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edolstra"><b>Eelco Dolstra</b></a><br><sub>&#64;edolstra</sub></td>
-<td align="right"><b>1,739</b></td>
+<td align="right"><b>1,740</b></td>
 <td align="right">44</td>
 <td><sub>Utrecht, Netherlands</sub></td>
 </tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/djc"><img src="https://avatars.githubusercontent.com/u/158471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djc"><b>Dirkjan Ochtman</b></a><br><sub>&#64;djc</sub></td>
-<td align="right"><b>1,624</b></td>
+<td align="right"><b>1,625</b></td>
 <td align="right">252</td>
 <td><sub>Bilthoven</sub></td>
 </tr>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/pajlada"><img src="https://avatars.githubusercontent.com/u/962989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pajlada"><b>pajlada</b></a><br><sub>&#64;pajlada</sub></td>
-<td align="right"><b>1,540</b></td>
+<td align="right"><b>1,541</b></td>
 <td align="right">184</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -408,38 +408,38 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/urish"><img src="https://avatars.githubusercontent.com/u/892318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urish"><b>Uri Shaked</b></a><br><sub>&#64;urish</sub></td>
-<td align="right"><b>1,477</b></td>
-<td align="right">594</td>
-<td><sub>Netherlands</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/bagusprts"><img src="https://avatars.githubusercontent.com/u/103829605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bagusprts"><b>Jeroen</b></a><br><sub>&#64;bagusprts</sub></td>
-<td align="right"><b>1,471</b></td>
+<td align="right"><b>1,478</b></td>
 <td align="right">68</td>
 <td><sub>Utrecht, Netherlands</sub></td>
 </tr>
 <tr>
+<td align="right">57</td>
+<td><a href="https://github.com/urish"><img src="https://avatars.githubusercontent.com/u/892318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urish"><b>Uri Shaked</b></a><br><sub>&#64;urish</sub></td>
+<td align="right"><b>1,477</b></td>
+<td align="right">595</td>
+<td><sub>Netherlands</sub></td>
+</tr>
+<tr>
 <td align="right">58</td>
 <td><a href="https://github.com/shawnwildermuth"><img src="https://avatars.githubusercontent.com/u/568272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawnwildermuth"><b>Shawn Wildermuth</b></a><br><sub>&#64;shawnwildermuth</sub></td>
-<td align="right"><b>1,440</b></td>
+<td align="right"><b>1,441</b></td>
 <td align="right">147</td>
 <td><sub>Den Haag, NL</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/Mytherin"><img src="https://avatars.githubusercontent.com/u/3978469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mytherin"><b>Mark</b></a><br><sub>&#64;Mytherin</sub></td>
+<td align="right"><b>1,409</b></td>
+<td align="right">87</td>
+<td><sub>Amsterdam, Netherlands</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/eliasnogueira"><img src="https://avatars.githubusercontent.com/u/284888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliasnogueira"><b>Elias Nogueira</b></a><br><sub>&#64;eliasnogueira</sub></td>
 <td align="right"><b>1,408</b></td>
 <td align="right">96</td>
 <td><sub>Amsterdam, the Netherlands</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/Mytherin"><img src="https://avatars.githubusercontent.com/u/3978469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mytherin"><b>Mark</b></a><br><sub>&#64;Mytherin</sub></td>
-<td align="right"><b>1,405</b></td>
-<td align="right">86</td>
-<td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -451,21 +451,21 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/Unizuka22"><img src="https://avatars.githubusercontent.com/u/49878295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unizuka22"><b>Unizuka</b></a><br><sub>&#64;Unizuka22</sub></td>
-<td align="right"><b>1,386</b></td>
+<td align="right"><b>1,387</b></td>
 <td align="right">2</td>
 <td><sub>Amsterdam,Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/nicolo-ribaudo"><img src="https://avatars.githubusercontent.com/u/7000710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolo-ribaudo"><b>Nicolò Ribaudo</b></a><br><sub>&#64;nicolo-ribaudo</sub></td>
-<td align="right"><b>1,381</b></td>
-<td align="right">275</td>
+<td align="right"><b>1,382</b></td>
+<td align="right">276</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/jrfnl"><img src="https://avatars.githubusercontent.com/u/663378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrfnl"><b>Juliette</b></a><br><sub>&#64;jrfnl</sub></td>
-<td align="right"><b>1,370</b></td>
+<td align="right"><b>1,371</b></td>
 <td align="right">233</td>
 <td><sub>Amsterdam, The Netherlands</sub></td>
 </tr>
@@ -479,21 +479,21 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/pfuhrmann"><img src="https://avatars.githubusercontent.com/u/1627445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pfuhrmann"><b>Patrik Fuhrmann</b></a><br><sub>&#64;pfuhrmann</sub></td>
-<td align="right"><b>1,353</b></td>
+<td align="right"><b>1,354</b></td>
 <td align="right">22</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/Chamepp"><img src="https://avatars.githubusercontent.com/u/56440241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chamepp"><b>Ashkan Ebtekari</b></a><br><sub>&#64;Chamepp</sub></td>
-<td align="right"><b>1,341</b></td>
+<td align="right"><b>1,340</b></td>
 <td align="right">15</td>
 <td><sub>Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/jrouwe"><img src="https://avatars.githubusercontent.com/u/1621693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrouwe"><b>Jorrit Rouwe</b></a><br><sub>&#64;jrouwe</sub></td>
-<td align="right"><b>1,290</b></td>
+<td align="right"><b>1,289</b></td>
 <td align="right">16</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -522,14 +522,14 @@
 <td align="right">72</td>
 <td><a href="https://github.com/olafhartong"><img src="https://avatars.githubusercontent.com/u/8149899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olafhartong"><b>Olaf Hartong</b></a><br><sub>&#64;olafhartong</sub></td>
 <td align="right"><b>1,260</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/SumonMSelim"><img src="https://avatars.githubusercontent.com/u/1529567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SumonMSelim"><b>Muhammad Sumon Molla Selim</b></a><br><sub>&#64;SumonMSelim</sub></td>
 <td align="right"><b>1,257</b></td>
-<td align="right">36</td>
+<td align="right">38</td>
 <td><sub>Purmerend, Netherlands</sub></td>
 </tr>
 <tr>
@@ -541,22 +541,22 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/Jelleas"><img src="https://avatars.githubusercontent.com/u/1257775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jelleas"><b>Jelle van Assema</b></a><br><sub>&#64;Jelleas</sub></td>
-<td align="right"><b>1,218</b></td>
-<td align="right">99</td>
-<td><sub>Amsterdam, the Netherlands</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/Rob--W"><img src="https://avatars.githubusercontent.com/u/1365071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rob--W"><b>Rob Wu</b></a><br><sub>&#64;Rob--W</sub></td>
 <td align="right"><b>1,217</b></td>
 <td align="right">123</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
 <tr>
+<td align="right">76</td>
+<td><a href="https://github.com/Jelleas"><img src="https://avatars.githubusercontent.com/u/1257775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jelleas"><b>Jelle van Assema</b></a><br><sub>&#64;Jelleas</sub></td>
+<td align="right"><b>1,217</b></td>
+<td align="right">99</td>
+<td><sub>Amsterdam, the Netherlands</sub></td>
+</tr>
+<tr>
 <td align="right">77</td>
 <td><a href="https://github.com/MichMich"><img src="https://avatars.githubusercontent.com/u/210954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichMich"><b>Michael Teeuw</b></a><br><sub>&#64;MichMich</sub></td>
-<td align="right"><b>1,202</b></td>
+<td align="right"><b>1,201</b></td>
 <td align="right">113</td>
 <td><sub>Baarn ~ The Netherlands</sub></td>
 </tr>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/lucasbento"><img src="https://avatars.githubusercontent.com/u/6207220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucasbento"><b>Lucas Bento</b></a><br><sub>&#64;lucasbento</sub></td>
-<td align="right"><b>1,152</b></td>
+<td align="right"><b>1,153</b></td>
 <td align="right">148</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -592,7 +592,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/frankdejonge"><img src="https://avatars.githubusercontent.com/u/534693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankdejonge"><b>Frank de Jonge</b></a><br><sub>&#64;frankdejonge</sub></td>
 <td align="right"><b>1,150</b></td>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
 <tr>
@@ -619,7 +619,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/folksdev"><img src="https://avatars.githubusercontent.com/u/73724185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/folksdev"><b>folksdev</b></a><br><sub>&#64;folksdev</sub></td>
-<td align="right"><b>1,125</b></td>
+<td align="right"><b>1,124</b></td>
 <td align="right">43</td>
 <td><sub>Amsterdan</sub></td>
 </tr>
@@ -654,7 +654,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/Sjors"><img src="https://avatars.githubusercontent.com/u/10217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sjors"><b>Sjors Provoost</b></a><br><sub>&#64;Sjors</sub></td>
-<td align="right"><b>1,070</b></td>
+<td align="right"><b>1,071</b></td>
 <td align="right">136</td>
 <td><sub>Utrecht, The Netherlands</sub></td>
 </tr>
@@ -668,7 +668,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/Mattiwatti"><img src="https://avatars.githubusercontent.com/u/3313892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mattiwatti"><b>Matthijs Lavrijsen</b></a><br><sub>&#64;Mattiwatti</sub></td>
-<td align="right"><b>1,033</b></td>
+<td align="right"><b>1,034</b></td>
 <td align="right">40</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -689,7 +689,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/NoahDrucker"><img src="https://avatars.githubusercontent.com/u/45659684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoahDrucker"><b>Noah</b></a><br><sub>&#64;NoahDrucker</sub></td>
-<td align="right"><b>1,022</b></td>
+<td align="right"><b>1,023</b></td>
 <td align="right">0</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/jeroenjanssens"><img src="https://avatars.githubusercontent.com/u/1368256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeroenjanssens"><b>Jeroen Janssens</b></a><br><sub>&#64;jeroenjanssens</sub></td>
 <td align="right"><b>1,017</b></td>
-<td align="right">288</td>
+<td align="right">289</td>
 <td><sub>Rotterdam, the Netherlands</sub></td>
 </tr>
 <tr>
@@ -710,7 +710,7 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/Mahmoudz"><img src="https://avatars.githubusercontent.com/u/1983984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahmoudz"><b>Mahmoud Zalt</b></a><br><sub>&#64;Mahmoudz</sub></td>
-<td align="right"><b>1,003</b></td>
+<td align="right"><b>1,001</b></td>
 <td align="right">62</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
@@ -725,20 +725,20 @@
 <td align="right">101</td>
 <td><a href="https://github.com/k06a"><img src="https://avatars.githubusercontent.com/u/702124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k06a"><b>Anton Bukov</b></a><br><sub>&#64;k06a</sub></td>
 <td align="right"><b>987</b></td>
-<td align="right">234</td>
+<td align="right">235</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">102</td>
 <td><a href="https://github.com/orlp"><img src="https://avatars.githubusercontent.com/u/202547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orlp"><b>Orson Peters</b></a><br><sub>&#64;orlp</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>952</b></td>
 <td align="right">121</td>
 <td><sub>Leiden, Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">103</td>
 <td><a href="https://github.com/Overv"><img src="https://avatars.githubusercontent.com/u/285063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Overv"><b>Alexander Overvoorde</b></a><br><sub>&#64;Overv</sub></td>
-<td align="right"><b>949</b></td>
+<td align="right"><b>948</b></td>
 <td align="right">38</td>
 <td><sub>Delft, The Netherlands</sub></td>
 </tr>
@@ -753,7 +753,7 @@
 <td align="right">105</td>
 <td><a href="https://github.com/acekyd"><img src="https://avatars.githubusercontent.com/u/4003538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acekyd"><b>Adewale Abati</b></a><br><sub>&#64;acekyd</sub></td>
 <td align="right"><b>933</b></td>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
 <tr>
@@ -787,29 +787,29 @@
 <tr>
 <td align="right">110</td>
 <td><a href="https://github.com/FooBarWidget"><img src="https://avatars.githubusercontent.com/u/819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FooBarWidget"><b>Hongli Lai</b></a><br><sub>&#64;FooBarWidget</sub></td>
-<td align="right"><b>911</b></td>
-<td align="right">90</td>
+<td align="right"><b>910</b></td>
+<td align="right">51</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">111</td>
-<td><a href="https://github.com/Nigel-Moes"><img src="https://avatars.githubusercontent.com/u/68500902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nigel-Moes"><b>Nigel Moes</b></a><br><sub>&#64;Nigel-Moes</sub></td>
-<td align="right"><b>895</b></td>
-<td align="right">6</td>
-<td><sub>Ouderkerk aan de Amstel</sub></td>
+<td><a href="https://github.com/jyn514"><img src="https://avatars.githubusercontent.com/u/23638587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyn514"><b>jyn</b></a><br><sub>&#64;jyn514</sub></td>
+<td align="right"><b>889</b></td>
+<td align="right">265</td>
+<td><sub>Delft, NL</sub></td>
 </tr>
 <tr>
 <td align="right">112</td>
-<td><a href="https://github.com/jyn514"><img src="https://avatars.githubusercontent.com/u/23638587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyn514"><b>jyn</b></a><br><sub>&#64;jyn514</sub></td>
+<td><a href="https://github.com/Nigel-Moes"><img src="https://avatars.githubusercontent.com/u/68500902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nigel-Moes"><b>Nigel Moes</b></a><br><sub>&#64;Nigel-Moes</sub></td>
 <td align="right"><b>889</b></td>
-<td align="right">263</td>
-<td><sub>Delft, NL</sub></td>
+<td align="right">6</td>
+<td><sub>Ouderkerk aan de Amstel</sub></td>
 </tr>
 <tr>
 <td align="right">113</td>
 <td><a href="https://github.com/muratcorlu"><img src="https://avatars.githubusercontent.com/u/127687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratcorlu"><b>Murat Çorlu</b></a><br><sub>&#64;muratcorlu</sub></td>
 <td align="right"><b>888</b></td>
-<td align="right">168</td>
+<td align="right">169</td>
 <td><sub>Waalre, Netherlands</sub></td>
 </tr>
 <tr>
@@ -836,7 +836,7 @@
 <tr>
 <td align="right">117</td>
 <td><a href="https://github.com/jogendra"><img src="https://avatars.githubusercontent.com/u/20956124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jogendra"><b>Jogendra</b></a><br><sub>&#64;jogendra</sub></td>
-<td align="right"><b>877</b></td>
+<td align="right"><b>876</b></td>
 <td align="right">167</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
@@ -871,7 +871,7 @@
 <tr>
 <td align="right">122</td>
 <td><a href="https://github.com/gergelyorosz"><img src="https://avatars.githubusercontent.com/u/1094502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gergelyorosz"><b>Gergely Orosz</b></a><br><sub>&#64;gergelyorosz</sub></td>
-<td align="right"><b>854</b></td>
+<td align="right"><b>853</b></td>
 <td align="right">27</td>
 <td><sub>Amsterdam, NL</sub></td>
 </tr>
@@ -885,23 +885,23 @@
 <tr>
 <td align="right">124</td>
 <td><a href="https://github.com/dlemstra"><img src="https://avatars.githubusercontent.com/u/10426229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlemstra"><b>Dirk Lemstra</b></a><br><sub>&#64;dlemstra</sub></td>
-<td align="right"><b>828</b></td>
+<td align="right"><b>829</b></td>
 <td align="right">148</td>
 <td><sub>Leeuwarden, The Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">125</td>
-<td><a href="https://github.com/tzolov"><img src="https://avatars.githubusercontent.com/u/1351573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tzolov"><b>Christian Tzolov</b></a><br><sub>&#64;tzolov</sub></td>
-<td align="right"><b>823</b></td>
-<td align="right">259</td>
-<td><sub>Amsterdam, Netherlands</sub></td>
-</tr>
-<tr>
-<td align="right">126</td>
 <td><a href="https://github.com/amirzaidi"><img src="https://avatars.githubusercontent.com/u/2102185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirzaidi"><b>Amir Zaidi</b></a><br><sub>&#64;amirzaidi</sub></td>
 <td align="right"><b>823</b></td>
 <td align="right">73</td>
 <td><sub>&#39;s-Gravendeel - The Netherlands</sub></td>
+</tr>
+<tr>
+<td align="right">126</td>
+<td><a href="https://github.com/tzolov"><img src="https://avatars.githubusercontent.com/u/1351573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tzolov"><b>Christian Tzolov</b></a><br><sub>&#64;tzolov</sub></td>
+<td align="right"><b>822</b></td>
+<td align="right">260</td>
+<td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">127</td>
@@ -956,34 +956,34 @@
 <td align="right">134</td>
 <td><a href="https://github.com/kvz"><img src="https://avatars.githubusercontent.com/u/26752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kvz"><b>Kevin van Zonneveld</b></a><br><sub>&#64;kvz</sub></td>
 <td align="right"><b>781</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><sub>Amsterdam, The Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">135</td>
 <td><a href="https://github.com/bouk"><img src="https://avatars.githubusercontent.com/u/97820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bouk"><b>Bouke van der Bijl</b></a><br><sub>&#64;bouk</sub></td>
-<td align="right"><b>778</b></td>
+<td align="right"><b>779</b></td>
 <td align="right">330</td>
 <td><sub>Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">136</td>
+<td><a href="https://github.com/exeldro"><img src="https://avatars.githubusercontent.com/u/5457024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exeldro"><b>Exeldro</b></a><br><sub>&#64;exeldro</sub></td>
+<td align="right"><b>775</b></td>
+<td align="right">59</td>
+<td><sub>Netherlands</sub></td>
+</tr>
+<tr>
+<td align="right">137</td>
 <td><a href="https://github.com/joepie91"><img src="https://avatars.githubusercontent.com/u/1663259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joepie91"><b>Sven Slootweg</b></a><br><sub>&#64;joepie91</sub></td>
 <td align="right"><b>773</b></td>
 <td align="right">229</td>
 <td><sub>Netherlands</sub></td>
 </tr>
 <tr>
-<td align="right">137</td>
-<td><a href="https://github.com/exeldro"><img src="https://avatars.githubusercontent.com/u/5457024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exeldro"><b>Exeldro</b></a><br><sub>&#64;exeldro</sub></td>
-<td align="right"><b>772</b></td>
-<td align="right">59</td>
-<td><sub>Netherlands</sub></td>
-</tr>
-<tr>
 <td align="right">138</td>
 <td><a href="https://github.com/deepu105"><img src="https://avatars.githubusercontent.com/u/1107223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deepu105"><b>Deepu K Sasidharan</b></a><br><sub>&#64;deepu105</sub></td>
-<td align="right"><b>756</b></td>
+<td align="right"><b>757</b></td>
 <td align="right">180</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -1003,16 +1003,16 @@
 </tr>
 <tr>
 <td align="right">141</td>
-<td><a href="https://github.com/josdirksen"><img src="https://avatars.githubusercontent.com/u/1381917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josdirksen"><b>Jos Dirksen</b></a><br><sub>&#64;josdirksen</sub></td>
-<td align="right"><b>739</b></td>
-<td align="right">34</td>
+<td><a href="https://github.com/ManuCastrillonM"><img src="https://avatars.githubusercontent.com/u/10585946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManuCastrillonM"><b>Manu Castrillon</b></a><br><sub>&#64;ManuCastrillonM</sub></td>
+<td align="right"><b>740</b></td>
+<td align="right">12</td>
 <td><sub>Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">142</td>
-<td><a href="https://github.com/ManuCastrillonM"><img src="https://avatars.githubusercontent.com/u/10585946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManuCastrillonM"><b>Manu Castrillon</b></a><br><sub>&#64;ManuCastrillonM</sub></td>
-<td align="right"><b>739</b></td>
-<td align="right">12</td>
+<td><a href="https://github.com/josdirksen"><img src="https://avatars.githubusercontent.com/u/1381917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josdirksen"><b>Jos Dirksen</b></a><br><sub>&#64;josdirksen</sub></td>
+<td align="right"><b>738</b></td>
+<td align="right">34</td>
 <td><sub>Netherlands</sub></td>
 </tr>
 <tr>
@@ -1578,7 +1578,7 @@
 <tr>
 <td align="right">223</td>
 <td><a href="https://github.com/tonyg"><img src="https://avatars.githubusercontent.com/u/17710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonyg"><b>Tony Garnock-Jones</b></a><br><sub>&#64;tonyg</sub></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>477</b></td>
 <td align="right">101</td>
 <td><sub>Maastricht, Netherlands</sub></td>
 </tr>
@@ -2676,17 +2676,17 @@
 </tr>
 <tr>
 <td align="right">380</td>
+<td><a href="https://github.com/robertoostenveld"><img src="https://avatars.githubusercontent.com/u/899043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertoostenveld"><b>Robert Oostenveld</b></a><br><sub>&#64;robertoostenveld</sub></td>
+<td align="right"><b>313</b></td>
+<td align="right">148</td>
+<td><sub>Nijmegen, The Netherlands</sub></td>
+</tr>
+<tr>
+<td align="right">381</td>
 <td><a href="https://github.com/TomGrobbe"><img src="https://avatars.githubusercontent.com/u/31419184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomGrobbe"><b>Tom</b></a><br><sub>&#64;TomGrobbe</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">22</td>
 <td><sub>Netherlands</sub></td>
-</tr>
-<tr>
-<td align="right">381</td>
-<td><a href="https://github.com/robertoostenveld"><img src="https://avatars.githubusercontent.com/u/899043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertoostenveld"><b>Robert Oostenveld</b></a><br><sub>&#64;robertoostenveld</sub></td>
-<td align="right"><b>312</b></td>
-<td align="right">148</td>
-<td><sub>Nijmegen, The Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">382</td>
@@ -3110,17 +3110,17 @@
 </tr>
 <tr>
 <td align="right">442</td>
+<td><a href="https://github.com/cyberjunky"><img src="https://avatars.githubusercontent.com/u/5447161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberjunky"><b>Ron</b></a><br><sub>&#64;cyberjunky</sub></td>
+<td align="right"><b>279</b></td>
+<td align="right">279</td>
+<td><sub>The Netherlands</sub></td>
+</tr>
+<tr>
+<td align="right">443</td>
 <td><a href="https://github.com/softwaretestingmasterclass"><img src="https://avatars.githubusercontent.com/u/48221086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softwaretestingmasterclass"><b>Ozan Ilhan</b></a><br><sub>&#64;softwaretestingmasterclass</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">10</td>
 <td><sub>Netherlands</sub></td>
-</tr>
-<tr>
-<td align="right">443</td>
-<td><a href="https://github.com/cyberjunky"><img src="https://avatars.githubusercontent.com/u/5447161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberjunky"><b>Ron</b></a><br><sub>&#64;cyberjunky</sub></td>
-<td align="right"><b>278</b></td>
-<td align="right">279</td>
-<td><sub>The Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">444</td>

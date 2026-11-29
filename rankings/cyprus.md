@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/CY.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/CY.json">JSON</a> |
 
 </div>
 
@@ -94,15 +94,15 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TrustTunnel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TrustTunnel/TrustTunnel"><b>TrustTunnel/TrustTunnel</b></a><br><sub>Modern, fast and obfuscated VPN protocol</sub></td>
-<td align="right"><b>3,612</b></td>
+<td align="right"><b>3,636</b></td>
 <td align="right">256</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/dnsproxy"><b>AdguardTeam/dnsproxy</b></a><br><sub>Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support</sub></td>
-<td align="right"><b>3,414</b></td>
-<td align="right">352</td>
+<td align="right"><b>3,420</b></td>
+<td align="right">351</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/vladimir-kotikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimir-kotikov/clink-completions"><b>vladimir-kotikov/clink-completions</b></a><br><sub>Completion files to clink util</sub></td>
-<td align="right"><b>470</b></td>
+<td align="right"><b>472</b></td>
 <td align="right">95</td>
 <td>Lua</td>
 </tr>
@@ -452,7 +452,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/alexanderskulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts"><b>alexanderskulikov/discrete-math-python-scripts</b></a><br><sub>Python code snippets from Discrete Mathematics for Computer Science specialization at Coursera</sub></td>
 <td align="right"><b>463</b></td>
-<td align="right">174</td>
+<td align="right">175</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Xiaohan-Chen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xiaohan-Chen/bear_fault_diagnosis"><b>Xiaohan-Chen/bear&#95;fault&#95;diagnosis</b></a><br><sub>Bearing fault diagnosis model based on MCNN-LSTM</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">53</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 327 stars; 134 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 327 stars; 145 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

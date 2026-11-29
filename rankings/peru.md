@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **61** | 25 Nov 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟡 Provisional | **66** | 26 Nov 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -45,22 +45,22 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/firefox-gnome-theme"><b>rafaelmardojai/firefox-gnome-theme</b></a><br><sub>A GNOME👣 theme for Firefox🔥</sub></td>
-<td align="right"><b>3,929</b></td>
-<td align="right">175</td>
+<td align="right"><b>3,930</b></td>
+<td align="right">176</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Ender3V2S1"><b>mriscoc/Ender3V2S1</b></a><br><sub>This is optimized firmware for Ender3 V2/S1 3D printers.</sub></td>
-<td align="right"><b>3,206</b></td>
+<td align="right"><b>3,205</b></td>
 <td align="right">444</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openvid"><b>CristianOlivera1/openvid</b></a><br><sub>Create professional demos and 3D mockups in seconds, directly in your browser</sub></td>
-<td align="right"><b>3,041</b></td>
-<td align="right">433</td>
+<td align="right"><b>3,043</b></td>
+<td align="right">434</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/blanket"><b>rafaelmardojai/blanket</b></a><br><sub>Listen to different sounds</sub></td>
-<td align="right"><b>2,249</b></td>
-<td align="right">137</td>
+<td align="right"><b>2,254</b></td>
+<td align="right">136</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -448,6 +448,41 @@
 <td align="right">47</td>
 <td>RAML</td>
 </tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/next-ga"><b>sergiodxa/next-ga</b></a> <sub>archived</sub><br><sub>Next.js HOC to integrate Google Analytics on every page change</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">25</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/bryanjhv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryanjhv/slim-session"><b>bryanjhv/slim-session</b></a><br><sub>A very simple session middleware for Slim Framework 2/3/4.</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">34</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/bregydoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bregydoc/pigment"><b>bregydoc/pigment</b></a><br><sub>A simple but useful package to play with colors in flutter</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">4</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/dropzone-ui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dropzone-ui/dropzone-ui-react"><b>dropzone-ui/dropzone-ui-react</b></a><br><sub>The most complete React Library Component for drag’n’drop files. Image and video previews. File validation. Multilangua…</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">24</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/matiskay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiskay/html-similarity"><b>matiskay/html-similarity</b></a><br><sub>Compare html similarity using structural and style metrics</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">23</td>
+<td>Jupyter Notebook</td>
+</tr>
 </tbody>
 </table>
 
@@ -456,8 +491,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 233 stars; 61 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 217 stars; 66 attributed candidates are tracked.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

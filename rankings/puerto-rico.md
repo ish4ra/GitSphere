@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 25 Nov 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **35** | 26 Nov 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/josean-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josean-dev/dev-environment-files"><b>josean-dev/dev-environment-files</b></a></td>
 <td align="right"><b>4,142</b></td>
-<td align="right">887</td>
+<td align="right">886</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/WalterInSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WalterInSH/risk-management-note"><b>WalterInSH/risk-management-note</b></a><br><sub>🧯风险控制笔记，适用于互联网企业</sub></td>
-<td align="right"><b>2,389</b></td>
-<td align="right">666</td>
+<td align="right"><b>2,391</b></td>
+<td align="right">668</td>
 <td>—</td>
 </tr>
 <tr>
@@ -252,6 +252,20 @@
 <td align="right">111</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/clawdbrunner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clawdbrunner/captcha-solver"><b>clawdbrunner/captcha-solver</b></a><br><sub>CAPTCHA solver: CloakBrowser prevention + 2Captcha/CapSolver fallback. 30+ types supported.</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">19</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-superspineboy"><b>EsotericSoftware/spine-superspineboy</b></a><br><sub>Example platformer game for spine-libgdx.</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">82</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,8 +274,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 237 stars; 33 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 230 stars; 35 attributed candidates are tracked.
+- 97 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

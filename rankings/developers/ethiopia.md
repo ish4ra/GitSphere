@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/game-ale"><img src="https://avatars.githubusercontent.com/u/186712687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/game-ale"><b>Gemechu Alemu Bedasa</b></a><br><sub>&#64;game-ale</sub></td>
-<td align="right"><b>1,619</b></td>
+<td align="right"><b>1,617</b></td>
 <td align="right">54</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
@@ -73,43 +73,43 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Yonatankinfe"><img src="https://avatars.githubusercontent.com/u/158090444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yonatankinfe"><b>Yonatan Kinfe</b></a><br><sub>&#64;Yonatankinfe</sub></td>
-<td align="right"><b>1,171</b></td>
+<td align="right"><b>1,164</b></td>
 <td align="right">70</td>
 <td><sub>Ethiopia/Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/bayisagit"><img src="https://avatars.githubusercontent.com/u/162313260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayisagit"><b>Bayisa Daba</b></a><br><sub>&#64;bayisagit</sub></td>
-<td align="right"><b>1,132</b></td>
-<td align="right">48</td>
+<td align="right"><b>1,122</b></td>
+<td align="right">49</td>
 <td><sub>Addis Ababa Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jossym17"><img src="https://avatars.githubusercontent.com/u/161704496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jossym17"><b>Yosef Mulugeta</b></a><br><sub>&#64;jossym17</sub></td>
-<td align="right"><b>1,108</b></td>
+<td align="right"><b>1,106</b></td>
 <td align="right">19</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Nathanage3"><img src="https://avatars.githubusercontent.com/u/118963179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathanage3"><b>Nathan Hailu</b></a><br><sub>&#64;Nathanage3</sub></td>
-<td align="right"><b>1,089</b></td>
+<td align="right"><b>1,088</b></td>
 <td align="right">43</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/codingWithElias"><img src="https://avatars.githubusercontent.com/u/53183015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codingWithElias"><b>Elias Yasin</b></a><br><sub>&#64;codingWithElias</sub></td>
-<td align="right"><b>801</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">74</td>
 <td><sub>Alem Gena, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/dagmawibabi"><img src="https://avatars.githubusercontent.com/u/44819176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagmawibabi"><b>Dagmawi Babi</b></a><br><sub>&#64;dagmawibabi</sub></td>
-<td align="right"><b>794</b></td>
-<td align="right">149</td>
+<td align="right"><b>795</b></td>
+<td align="right">151</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/frectonz"><img src="https://avatars.githubusercontent.com/u/53809656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frectonz"><b>Fraol Lemecha</b></a><br><sub>&#64;frectonz</sub></td>
-<td align="right"><b>680</b></td>
+<td align="right"><b>681</b></td>
 <td align="right">207</td>
 <td><sub>Ethiopia, Addis Abeba</sub></td>
 </tr>
@@ -143,15 +143,15 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/lealemb"><img src="https://avatars.githubusercontent.com/u/101050207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lealemb"><b>Lealem Birhanu</b></a><br><sub>&#64;lealemb</sub></td>
-<td align="right"><b>587</b></td>
+<td align="right"><b>585</b></td>
 <td align="right">57</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/yared2124"><img src="https://avatars.githubusercontent.com/u/219840869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yared2124"><b>yared aregayehu</b></a><br><sub>&#64;yared2124</sub></td>
-<td align="right"><b>564</b></td>
-<td align="right">61</td>
+<td align="right"><b>563</b></td>
+<td align="right">63</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
@@ -422,24 +422,24 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/BinaDev29"><img src="https://avatars.githubusercontent.com/u/201996932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BinaDev29"><b>꧁༒☬ᶜᴿᴬᶻᵞkíllє®™r☬༒꧂</b></a><br><sub>&#64;BinaDev29</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">61</td>
-<td><sub>Debre Berhan University (DBU) : Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/abduadem"><img src="https://avatars.githubusercontent.com/u/117734414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abduadem"><b>C U D A</b></a><br><sub>&#64;abduadem</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">15</td>
 <td><sub>ETHIOPIA</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/hgusweldeyowhanes"><img src="https://avatars.githubusercontent.com/u/158445585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hgusweldeyowhanes"><b>Hgus W.Wellu</b></a><br><sub>&#64;hgusweldeyowhanes</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">27</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/BinaDev29"><img src="https://avatars.githubusercontent.com/u/201996932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BinaDev29"><b>꧁༒☬ᶜᴿᴬᶻᵞkíllє®™r☬༒꧂</b></a><br><sub>&#64;BinaDev29</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">61</td>
+<td><sub>Debre Berhan University (DBU) : Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -667,30 +667,30 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/mikilezen"><img src="https://avatars.githubusercontent.com/u/87323234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikilezen"><b>Mikiyas Zenebe</b></a><br><sub>&#64;mikilezen</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">58</td>
-<td><sub>Addis Ababa</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/baydisng13"><img src="https://avatars.githubusercontent.com/u/44190023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baydisng13"><b>Theodore Negusu</b></a><br><sub>&#64;baydisng13</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">62</td>
 <td><sub>Ethiopia, A.A</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/abuti"><img src="https://avatars.githubusercontent.com/u/10364012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuti"><b>Besufekad Negussie Gebregziabher</b></a><br><sub>&#64;abuti</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">23</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Abel5173"><img src="https://avatars.githubusercontent.com/u/86670708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abel5173"><b>Abel</b></a><br><sub>&#64;Abel5173</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">91</td>
+<td><sub>Addis Ababa</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/mikilezen"><img src="https://avatars.githubusercontent.com/u/87323234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikilezen"><b>Mikiyas Zenebe</b></a><br><sub>&#64;mikilezen</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">59</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>

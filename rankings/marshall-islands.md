@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 25 Nov 2026 | <a href="../data/MH.json">JSON</a> |
+| 🟡 Provisional | **8** | 26 Nov 2026 | <a href="../data/MH.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/registry-broker-skills"><b>hashgraph-online/registry-broker-skills</b></a><br><sub>AI agent skills for the Universal Registry - search, chat, and register 72,000+ agents across 14+ protocols. Works with…</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>

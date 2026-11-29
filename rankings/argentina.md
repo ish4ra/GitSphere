@@ -130,21 +130,21 @@
 <td align="right">16</td>
 <td><img src="https://github.com/flesler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flesler/jquery.scrollTo"><b>flesler/jquery.scrollTo</b></a><br><sub>Lightweight, cross-browser and highly customizable animated scrolling with jQuery</sub></td>
 <td align="right"><b>3,646</b></td>
-<td align="right">991</td>
+<td align="right">990</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/pazguille.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pazguille/offline-first"><b>pazguille/offline-first</b></a><br><sub>:electric&#95;plug: Everything you need to know to create offline-first web apps.</sub></td>
-<td align="right"><b>3,328</b></td>
-<td align="right">196</td>
+<td align="right"><b>3,329</b></td>
+<td align="right">197</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/google-play-scraper"><b>facundoolano/google-play-scraper</b></a><br><sub>Node.js scraper to get data from Google Play</sub></td>
-<td align="right"><b>3,009</b></td>
-<td align="right">724</td>
+<td align="right"><b>3,012</b></td>
+<td align="right">725</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/gmoral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmoral/Books"><b>gmoral/Books</b></a></td>
-<td align="right"><b>2,227</b></td>
-<td align="right">626</td>
+<td align="right"><b>2,232</b></td>
+<td align="right">630</td>
 <td>—</td>
 </tr>
 <tr>

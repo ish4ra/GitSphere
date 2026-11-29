@@ -198,44 +198,44 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/ChayMartis"><img src="https://avatars.githubusercontent.com/u/11291564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChayMartis"><b>Chay</b></a><br><sub>&#64;ChayMartis</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td><sub>Curaçao</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/Marjez94"><img src="https://avatars.githubusercontent.com/u/156266841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marjez94"><b>Mov01159.Avi</b></a><br><sub>&#64;Marjez94</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td><sub>Curaçao</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/Riick97"><img src="https://avatars.githubusercontent.com/u/59068379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riick97"><b>Ulric Ricardo</b></a><br><sub>&#64;Riick97</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">29</td>
 <td><a href="https://github.com/AngoTheB"><img src="https://avatars.githubusercontent.com/u/66525629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngoTheB"><b>Angelo Bartholomeus</b></a><br><sub>&#64;AngoTheB</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Willemstad, Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><a href="https://github.com/brickglobal"><img src="https://avatars.githubusercontent.com/u/55535186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brickglobal"><b>Brick Global</b></a><br><sub>&#64;brickglobal</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><a href="https://github.com/MaicaLoui"><img src="https://avatars.githubusercontent.com/u/90541475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaicaLoui"><b>Maica Loui</b></a><br><sub>&#64;MaicaLoui</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
-<td><sub>Curaçao</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/ChayMartis"><img src="https://avatars.githubusercontent.com/u/11291564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChayMartis"><b>Chay</b></a><br><sub>&#64;ChayMartis</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Curaçao</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/Marjez94"><img src="https://avatars.githubusercontent.com/u/156266841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marjez94"><b>Mov01159.Avi</b></a><br><sub>&#64;Marjez94</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>

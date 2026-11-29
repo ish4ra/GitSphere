@@ -339,8 +339,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/sehmaschine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sehmaschine/django-grappelli"><b>sehmaschine/django-grappelli</b></a><br><sub>A jazzy skin for the Django Admin-Interface (official repository).</sub></td>
-<td align="right"><b>3,948</b></td>
-<td align="right">648</td>
+<td align="right"><b>3,949</b></td>
+<td align="right">649</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -354,34 +354,34 @@
 <td align="right">48</td>
 <td><img src="https://github.com/pimcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pimcore/pimcore"><b>pimcore/pimcore</b></a><br><sub>Core Framework for the Open Core Data &amp; Experience Management Platform (PIM, MDM, CDP, DAM, DXP/CMS &amp; Digital Commerce)</sub></td>
 <td align="right"><b>3,891</b></td>
-<td align="right">1,512</td>
+<td align="right">1,511</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/FastAdapter"><b>mikepenz/FastAdapter</b></a><br><sub>The bullet proof, fast and easy to use adapter library, which minimizes developing time to a fraction...</sub></td>
-<td align="right"><b>3,876</b></td>
+<td align="right"><b>3,875</b></td>
 <td align="right">491</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/DavidXanatos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidXanatos/TaskExplorer"><b>DavidXanatos/TaskExplorer</b></a><br><sub>Power full Task Manager for Windows and Linux</sub></td>
-<td align="right"><b>3,861</b></td>
+<td align="right"><b>3,862</b></td>
 <td align="right">305</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/01mf02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01mf02/jaq"><b>01mf02/jaq</b></a><br><sub>A jq clone focussed on correctness, speed, and simplicity</sub></td>
-<td align="right"><b>3,853</b></td>
+<td align="right"><b>3,855</b></td>
 <td align="right">130</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/MauriceNino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MauriceNino/dashdot"><b>MauriceNino/dashdot</b></a><br><sub>A simple, modern server dashboard, primarily used by smaller private servers</sub></td>
-<td align="right"><b>3,760</b></td>
+<td align="right"><b>3,758</b></td>
 <td align="right">151</td>
 <td>TypeScript</td>
 </tr>
@@ -396,41 +396,41 @@
 <td align="right">54</td>
 <td><img src="https://github.com/tpoechtrager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tpoechtrager/osxcross"><b>tpoechtrager/osxcross</b></a><br><sub>MacOS Cross-Toolchain for Linux and &#42;BSD</sub></td>
 <td align="right"><b>3,429</b></td>
-<td align="right">370</td>
+<td align="right">371</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/pwmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwmt/zathura"><b>pwmt/zathura</b></a><br><sub>Document viewer</sub></td>
-<td align="right"><b>3,414</b></td>
-<td align="right">243</td>
+<td align="right"><b>3,417</b></td>
+<td align="right">244</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/zigzap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zigzap/zap"><b>zigzap/zap</b></a> <sub>archived</sub><br><sub>blazingly fast backends in zig</sub></td>
-<td align="right"><b>3,400</b></td>
+<td align="right"><b>3,399</b></td>
 <td align="right">109</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/nomacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nomacs/nomacs"><b>nomacs/nomacs</b></a><br><sub>nomacs is a free image viewer for windows, linux, and mac systems.</sub></td>
-<td align="right"><b>3,352</b></td>
+<td align="right"><b>3,364</b></td>
 <td align="right">215</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/kleiton0x00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kleiton0x00/Advanced-SQL-Injection-Cheatsheet"><b>kleiton0x00/Advanced-SQL-Injection-Cheatsheet</b></a><br><sub>A cheat sheet that contains advanced queries for SQL Injection of all types.</sub></td>
-<td align="right"><b>3,264</b></td>
+<td align="right"><b>3,263</b></td>
 <td align="right">701</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/agent-stuff"><b>mitsuhiko/agent-stuff</b></a><br><sub>These are commands I use with agents, mostly Claude</sub></td>
-<td align="right"><b>3,227</b></td>
+<td align="right"><b>3,233</b></td>
 <td align="right">237</td>
 <td>TypeScript</td>
 </tr>
@@ -450,30 +450,30 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/thp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thp/urlwatch"><b>thp/urlwatch</b></a><br><sub>Watch (parts of) webpages and get notified when something changes via e-mail, on your phone or via other means. Highly…</sub></td>
-<td align="right"><b>3,146</b></td>
-<td align="right">356</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><img src="https://github.com/sebhildebrandt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebhildebrandt/systeminformation"><b>sebhildebrandt/systeminformation</b></a><br><sub>System Information Library for Node.JS</sub></td>
-<td align="right"><b>3,145</b></td>
+<td align="right"><b>3,147</b></td>
 <td align="right">350</td>
 <td>JavaScript</td>
 </tr>
 <tr>
+<td align="right">63</td>
+<td><img src="https://github.com/thp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thp/urlwatch"><b>thp/urlwatch</b></a><br><sub>Watch (parts of) webpages and get notified when something changes via e-mail, on your phone or via other means. Highly…</sub></td>
+<td align="right"><b>3,145</b></td>
+<td align="right">355</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">64</td>
 <td><img src="https://github.com/Gamua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gamua/Starling-Framework"><b>Gamua/Starling-Framework</b></a><br><sub>The Cross Platform Game Engine</sub></td>
-<td align="right"><b>3,129</b></td>
-<td align="right">812</td>
+<td align="right"><b>3,130</b></td>
+<td align="right">813</td>
 <td>ActionScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/bitfireAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitfireAT/davx5-ose"><b>bitfireAT/davx5-ose</b></a><br><sub>DAVx⁵ is an open-source CalDAV/CardDAV suite and sync app for Android. You can also access your online files (WebDAV) w…</sub></td>
-<td align="right"><b>3,059</b></td>
-<td align="right">151</td>
+<td align="right"><b>3,066</b></td>
+<td align="right">152</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -486,14 +486,14 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/insta"><b>mitsuhiko/insta</b></a><br><sub>A snapshot testing library for rust</sub></td>
-<td align="right"><b>2,990</b></td>
+<td align="right"><b>2,992</b></td>
 <td align="right">175</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/bbernhard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbernhard/signal-cli-rest-api"><b>bbernhard/signal-cli-rest-api</b></a><br><sub>Dockerized Signal Messenger REST API</sub></td>
-<td align="right"><b>2,936</b></td>
+<td align="right"><b>2,939</b></td>
 <td align="right">319</td>
 <td>Go</td>
 </tr>
@@ -520,23 +520,23 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/minijinja"><b>mitsuhiko/minijinja</b></a><br><sub>MiniJinja is a powerful but minimal dependency template engine for Rust compatible with Jinja/Jinja2</sub></td>
+<td align="right"><b>2,836</b></td>
+<td align="right">200</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/bezhanSalleh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bezhanSalleh/filament-shield"><b>bezhanSalleh/filament-shield</b></a><br><sub>The easiest and most intuitive way to add access management to your Filament Panel; Resources, Pages &amp; Widgets through…</sub></td>
-<td align="right"><b>2,835</b></td>
+<td align="right"><b>2,834</b></td>
 <td align="right">301</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">73</td>
-<td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/minijinja"><b>mitsuhiko/minijinja</b></a><br><sub>MiniJinja is a powerful but minimal dependency template engine for Rust compatible with Jinja/Jinja2</sub></td>
-<td align="right"><b>2,835</b></td>
-<td align="right">196</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">74</td>
 <td><img src="https://github.com/patrickfav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrickfav/uber-apk-signer"><b>patrickfav/uber-apk-signer</b></a><br><sub>A cli tool that helps signing and zip aligning single or multiple Android application packages (APKs) with either debug…</sub></td>
-<td align="right"><b>2,819</b></td>
-<td align="right">266</td>
+<td align="right"><b>2,818</b></td>
+<td align="right">267</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/tkem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkem/cachetools"><b>tkem/cachetools</b></a><br><sub>Extensible memoizing collections and decorators</sub></td>
 <td align="right"><b>2,797</b></td>
-<td align="right">248</td>
+<td align="right">249</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -563,49 +563,49 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/weichsel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weichsel/ZIPFoundation"><b>weichsel/ZIPFoundation</b></a><br><sub>Effortless ZIP Handling in Swift</sub></td>
-<td align="right"><b>2,762</b></td>
+<td align="right"><b>2,765</b></td>
 <td align="right">421</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/altmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/altmann/FluentResults"><b>altmann/FluentResults</b></a><br><sub>A generalised Result object implementation for .NET/C#</sub></td>
-<td align="right"><b>2,652</b></td>
+<td align="right"><b>2,651</b></td>
 <td align="right">134</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/alexedwards.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexedwards/scs"><b>alexedwards/scs</b></a><br><sub>HTTP Session Management for Go</sub></td>
-<td align="right"><b>2,642</b></td>
+<td align="right"><b>2,645</b></td>
 <td align="right">210</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/Syslifters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Syslifters/sysreptor"><b>Syslifters/sysreptor</b></a><br><sub>A customizable and powerful penetration testing reporting platform for offensive security professionals. Simplify, cust…</sub></td>
-<td align="right"><b>2,627</b></td>
-<td align="right">302</td>
+<td align="right"><b>2,630</b></td>
+<td align="right">301</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/atong01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atong01/conditional-flow-matching"><b>atong01/conditional-flow-matching</b></a><br><sub>TorchCFM: a Conditional Flow Matching library</sub></td>
-<td align="right"><b>2,617</b></td>
+<td align="right"><b>2,618</b></td>
 <td align="right">229</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/earendil-works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earendil-works/absurd"><b>earendil-works/absurd</b></a><br><sub>An experiment in durability</sub></td>
-<td align="right"><b>2,576</b></td>
-<td align="right">122</td>
+<td align="right"><b>2,578</b></td>
+<td align="right">123</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/cksystemsteaching.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cksystemsteaching/selfie"><b>cksystemsteaching/selfie</b></a><br><sub>An educational software system of a tiny self-compiling C compiler, a tiny self-executing RISC-V emulator, and a tiny s…</sub></td>
-<td align="right"><b>2,535</b></td>
+<td align="right"><b>2,537</b></td>
 <td align="right">358</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -618,30 +618,30 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/earendil-works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earendil-works/gondolin"><b>earendil-works/gondolin</b></a><br><sub>Experimental Linux microvm setup with a TypeScript Control Plane as Agent Sandbox</sub></td>
+<td align="right"><b>2,482</b></td>
+<td align="right">166</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/nikgraf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nikgraf/belle"><b>nikgraf/belle</b></a> <sub>archived</sub><br><sub>Configurable React Components with great UX</sub></td>
 <td align="right"><b>2,478</b></td>
 <td align="right">102</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/earendil-works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earendil-works/gondolin"><b>earendil-works/gondolin</b></a><br><sub>Experimental Linux microvm setup with a TypeScript Control Plane as Agent Sandbox</sub></td>
-<td align="right"><b>2,477</b></td>
-<td align="right">165</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">88</td>
 <td><img src="https://github.com/codingcommons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingcommons/typesafe-i18n"><b>codingcommons/typesafe-i18n</b></a><br><sub>A fully type-safe and lightweight internationalization library for all your TypeScript and JavaScript projects.</sub></td>
-<td align="right"><b>2,476</b></td>
+<td align="right"><b>2,477</b></td>
 <td align="right">91</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/kkrypt0nn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kkrypt0nn/wordlists"><b>kkrypt0nn/wordlists</b></a><br><sub>📜 Yet another collection of wordlists</sub></td>
-<td align="right"><b>2,433</b></td>
-<td align="right">401</td>
+<td align="right"><b>2,436</b></td>
+<td align="right">403</td>
 <td>—</td>
 </tr>
 <tr>
@@ -654,14 +654,14 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/apilayer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apilayer/restcountries"><b>apilayer/restcountries</b></a> <sub>archived</sub><br><sub>Get information about countries via a RESTful API</sub></td>
-<td align="right"><b>2,269</b></td>
+<td align="right"><b>2,267</b></td>
 <td align="right">354</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/skalesapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skalesapp/skales"><b>skalesapp/skales</b></a><br><sub>Personal AI agent harness for macOS, Windows, Linux, Android &amp; iOS. New: Skales Scout, lasting AI agents that keep work…</sub></td>
-<td align="right"><b>2,239</b></td>
+<td align="right"><b>2,243</b></td>
 <td align="right">302</td>
 <td>—</td>
 </tr>

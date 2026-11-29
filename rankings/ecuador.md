@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 26 Nov 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **35** | 26 Nov 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite"><b>jxlarrea/kiosk-satellite</b></a><br><sub>Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the gro…</sub></td>
-<td align="right"><b>2,978</b></td>
+<td align="right"><b>3,088</b></td>
 <td align="right">104</td>
 <td>Dart</td>
 </tr>
@@ -238,6 +238,34 @@
 <td align="right">17</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-resource-time-grid"><b>asantibanez/livewire-resource-time-grid</b></a><br><sub>Laravel Livewire component to show Events by time and resource in a good looking grid</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">46</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/CondorCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CondorCoders/github-readme-profile"><b>CondorCoders/github-readme-profile</b></a></td>
+<td align="right"><b>231</b></td>
+<td align="right">19</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/DarkSMS"><b>Darkmux/DarkSMS</b></a><br><sub>DarkSMS es un script que utiliza la API del sitio web (https://textbelt.com) para enviar un mensaje de texto personaliz…</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">15</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/pedropalau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedropalau/react-bnb-gallery"><b>pedropalau/react-bnb-gallery</b></a><br><sub>Accessible React lightbox and photo gallery component inspired by Airbnb’s image gallery.</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">84</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,7 +274,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 235 stars; 31 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 218 stars; 35 attributed candidates are tracked.
 - 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

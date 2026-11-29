@@ -212,17 +212,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/zgudino"><img src="https://avatars.githubusercontent.com/u/14242895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zgudino"><b>Zahir Gudiño</b></a><br><sub>&#64;zgudino</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">46</td>
+<td><sub>Panama City, Panama</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/ludcila"><img src="https://avatars.githubusercontent.com/u/361675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ludcila"><b>Lucía Cheung</b></a><br><sub>&#64;ludcila</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">25</td>
 <td><sub>Panama</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/zgudino"><img src="https://avatars.githubusercontent.com/u/14242895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zgudino"><b>Zahir Gudiño</b></a><br><sub>&#64;zgudino</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">46</td>
-<td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>

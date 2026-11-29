@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **421** | 22 Nov 2026 | <a href="../../data/developers/BA.json">JSON</a> |
+| 🟡 Provisional | **421** | 23 Nov 2026 | <a href="../../data/developers/BA.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/marjanovicbrane"><img src="https://avatars.githubusercontent.com/u/61464267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marjanovicbrane"><b>Brane Marjanovic</b></a><br><sub>&#64;marjanovicbrane</sub></td>
-<td align="right"><b>975</b></td>
+<td align="right"><b>972</b></td>
 <td align="right">17</td>
 <td><sub>Banja Luka, Serb Republic</sub></td>
 </tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/enisdenjo"><img src="https://avatars.githubusercontent.com/u/11807600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enisdenjo"><b>Denis Badurina</b></a><br><sub>&#64;enisdenjo</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">66</td>
 <td><sub>Sarajevo</sub></td>
 </tr>

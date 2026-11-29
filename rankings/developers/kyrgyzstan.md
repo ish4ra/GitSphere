@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/spacegangster"><img src="https://avatars.githubusercontent.com/u/745164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spacegangster"><b>Ivan Fedorov</b></a><br><sub>&#64;spacegangster</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">48</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/chyngyz"><img src="https://avatars.githubusercontent.com/u/1857026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chyngyz"><b>Chyngyz Arystan</b></a><br><sub>&#64;chyngyz</sub></td>
-<td align="right"><b>56</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">48</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
@@ -1740,7 +1740,7 @@
 <td align="right">246</td>
 <td><a href="https://github.com/rinatwebric"><img src="https://avatars.githubusercontent.com/u/258747231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinatwebric"><b>Rinat</b></a><br><sub>&#64;rinatwebric</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><sub>Kyrgyzstan &#124; Bishkek</sub></td>
 </tr>
 <tr>

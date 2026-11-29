@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 26 Nov 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **15** | 26 Nov 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/Relapse-Exploit"><b>ntfargo/Relapse-Exploit</b></a> <sub>archived</sub><br><sub>Exploit chain for PS5 7.00 - 13.60</sub></td>
-<td align="right"><b>2,753</b></td>
-<td align="right">646</td>
+<td align="right"><b>2,758</b></td>
+<td align="right">650</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -119,6 +119,13 @@
 <td align="right">27</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/Gr1mmie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gr1mmie/autoenum"><b>Gr1mmie/autoenum</b></a><br><sub>Automatic Service Enumeration Script</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">42</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 250 stars; 14 attributed candidates are tracked.
-- 78 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 232 stars; 15 attributed candidates are tracked.
+- 73 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

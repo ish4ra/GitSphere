@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/mwmiller"><img src="https://avatars.githubusercontent.com/u/6280000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwmiller"><b>Matt Miller</b></a><br><sub>&#64;mwmiller</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">47</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>

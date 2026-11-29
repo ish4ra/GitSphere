@@ -205,80 +205,80 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/AnT1nG1982"><img src="https://avatars.githubusercontent.com/u/132237748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnT1nG1982"><b>Rey Ban</b></a><br><sub>&#64;AnT1nG1982</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
-<td><sub>Guam, United, States</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/autumnfr0st671"><img src="https://avatars.githubusercontent.com/u/10173865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/autumnfr0st671"><b>MIchael T. Santos</b></a><br><sub>&#64;autumnfr0st671</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/samfromguam"><img src="https://avatars.githubusercontent.com/u/43845678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samfromguam"><b>samfromguam</b></a><br><sub>&#64;samfromguam</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/dananreginald"><img src="https://avatars.githubusercontent.com/u/179677647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dananreginald"><b>Reginald Jasper Danan</b></a><br><sub>&#64;dananreginald</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Mangilao, Guam</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/StoneyTi"><img src="https://avatars.githubusercontent.com/u/233216091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StoneyTi"><b>Tim</b></a><br><sub>&#64;StoneyTi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/dagogue671"><img src="https://avatars.githubusercontent.com/u/2181022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagogue671"><b>David Gogue</b></a><br><sub>&#64;dagogue671</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">28</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/jlongus"><img src="https://avatars.githubusercontent.com/u/183804594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlongus"><b>josiah</b></a><br><sub>&#64;jlongus</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">15</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Ray2407"><img src="https://avatars.githubusercontent.com/u/176625588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ray2407"><b>Clifford Ray Hackett</b></a><br><sub>&#64;Ray2407</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>guam</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/alliahdavid"><img src="https://avatars.githubusercontent.com/u/233296123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alliahdavid"><b>Alliah Czarielle</b></a><br><sub>&#64;alliahdavid</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/jes00001"><img src="https://avatars.githubusercontent.com/u/55214312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jes00001"><b>Jim Smith</b></a><br><sub>&#64;jes00001</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/rangellu"><img src="https://avatars.githubusercontent.com/u/257935271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rangellu"><b>Rangel Eauri Lu</b></a><br><sub>&#64;rangellu</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Dededo, Guam</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/AnT1nG1982"><img src="https://avatars.githubusercontent.com/u/132237748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnT1nG1982"><b>Rey Ban</b></a><br><sub>&#64;AnT1nG1982</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">3</td>
+<td><sub>Guam, United, States</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **506** | 22 Nov 2026 | <a href="../../data/developers/SA.json">JSON</a> |
+| 🟡 Provisional | **507** | 22 Nov 2026 | <a href="../../data/developers/SA.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Elbagoury"><img src="https://avatars.githubusercontent.com/u/9639673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elbagoury"><b>Elbagoury</b></a><br><sub>&#64;Elbagoury</sub></td>
-<td align="right"><b>1,525</b></td>
+<td align="right"><b>1,518</b></td>
 <td align="right">23</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju</sub></td>
-<td align="right"><b>1,389</b></td>
+<td align="right"><b>1,388</b></td>
 <td align="right">77</td>
 <td><sub>Buraydah, Kingdom of Saudi Arabia (KSA)</sub></td>
 </tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Mlook70"><img src="https://avatars.githubusercontent.com/u/90227793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mlook70"><b>Abdulmalek.Akel &#124; MlookScript</b></a><br><sub>&#64;Mlook70</sub></td>
-<td align="right"><b>1,247</b></td>
+<td align="right"><b>1,245</b></td>
 <td align="right">35</td>
 <td><sub>Saudi / Jeddah</sub></td>
 </tr>
@@ -73,14 +73,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/drmakerr"><img src="https://avatars.githubusercontent.com/u/233486384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drmakerr"><b>Dr. Maker</b></a><br><sub>&#64;drmakerr</sub></td>
-<td align="right"><b>957</b></td>
+<td align="right"><b>960</b></td>
 <td align="right">6</td>
 <td><sub>Jeddah, Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/amoola1992"><img src="https://avatars.githubusercontent.com/u/16816527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoola1992"><b>Amal Mansour</b></a><br><sub>&#64;amoola1992</sub></td>
-<td align="right"><b>772</b></td>
+<td align="right"><b>773</b></td>
 <td align="right">19</td>
 <td><sub>Mecca, Saudi Arabia</sub></td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/minafarideleia"><img src="https://avatars.githubusercontent.com/u/57396105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minafarideleia"><b>minafarideleia</b></a><br><sub>&#64;minafarideleia</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">6</td>
 <td><sub>Riyadh, KSA</sub></td>
 </tr>
@@ -3563,6 +3563,13 @@
 <td align="right">0</td>
 <td><sub>Riyadh</sub></td>
 </tr>
+<tr>
+<td align="right">507</td>
+<td><a href="https://github.com/zefr0x"><img src="https://avatars.githubusercontent.com/u/65136727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zefr0x"><b>zefr0x</b></a><br><sub>&#64;zefr0x</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Saudi Arabia</sub></td>
+</tr>
 </tbody>
 </table>
 
@@ -3571,7 +3578,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 506 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 507 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

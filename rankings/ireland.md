@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/XlsxWriter"><b>jmcnamara/XlsxWriter</b></a><br><sub>A Python module for creating Excel XLSX files.</sub></td>
-<td align="right"><b>3,998</b></td>
-<td align="right">688</td>
+<td align="right"><b>3,999</b></td>
+<td align="right">689</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/rcarriga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcarriga/nvim-notify"><b>rcarriga/nvim-notify</b></a><br><sub>A fancy, configurable, notification manager for NeoVim</sub></td>
-<td align="right"><b>3,571</b></td>
+<td align="right"><b>3,570</b></td>
 <td align="right">105</td>
 <td>Lua</td>
 </tr>
@@ -214,41 +214,41 @@
 <td align="right">28</td>
 <td><img src="https://github.com/vitaly-t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitaly-t/pg-promise"><b>vitaly-t/pg-promise</b></a><br><sub>PostgreSQL interface for Node.js</sub></td>
 <td align="right"><b>3,548</b></td>
-<td align="right">219</td>
+<td align="right">220</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/EntySec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EntySec/Ghost"><b>EntySec/Ghost</b></a><br><sub>Ghost Framework is an Android post-exploitation framework that exploits the Android Debug Bridge to remotely access an…</sub></td>
-<td align="right"><b>3,443</b></td>
+<td align="right"><b>3,446</b></td>
 <td align="right">1,054</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/joreilly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joreilly/PeopleInSpace"><b>joreilly/PeopleInSpace</b></a><br><sub>Kotlin Multiplatform sample with SwiftUI, Jetpack Compose, Compose for Wear, Compose for Desktop, and Compose for Web c…</sub></td>
-<td align="right"><b>3,442</b></td>
+<td align="right"><b>3,444</b></td>
 <td align="right">316</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/stephenfewer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenfewer/ReflectiveDLLInjection"><b>stephenfewer/ReflectiveDLLInjection</b></a><br><sub>Reflective DLL injection is a library injection technique in which the concept of reflective programming is employed to…</sub></td>
-<td align="right"><b>3,398</b></td>
+<td align="right"><b>3,399</b></td>
 <td align="right">812</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/rcarriga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcarriga/nvim-dap-ui"><b>rcarriga/nvim-dap-ui</b></a><br><sub>A UI for nvim-dap</sub></td>
-<td align="right"><b>3,394</b></td>
+<td align="right"><b>3,395</b></td>
 <td align="right">130</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/boramalper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boramalper/magnetico"><b>boramalper/magnetico</b></a> <sub>archived</sub><br><sub>Autonomous (self-hosted) BitTorrent DHT search engine suite.</sub></td>
-<td align="right"><b>3,127</b></td>
+<td align="right"><b>3,126</b></td>
 <td align="right">362</td>
 <td>Go</td>
 </tr>
@@ -262,35 +262,35 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/supercorp-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/supercorp-ai/supergateway"><b>supercorp-ai/supergateway</b></a><br><sub>Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway.</sub></td>
-<td align="right"><b>2,983</b></td>
+<td align="right"><b>2,990</b></td>
 <td align="right">271</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/Fido"><b>pbatard/Fido</b></a><br><sub>A PowerShell script to download Windows or UEFI Shell ISOs</sub></td>
-<td align="right"><b>2,936</b></td>
-<td align="right">255</td>
+<td align="right"><b>2,939</b></td>
+<td align="right">254</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/diegocard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegocard/awesome-html5"><b>diegocard/awesome-html5</b></a><br><sub>:memo: A curated list of awesome HTML5 resources</sub></td>
-<td align="right"><b>2,829</b></td>
+<td align="right"><b>2,832</b></td>
 <td align="right">260</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/vechain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vechain/grant-program"><b>vechain/grant-program</b></a> <sub>archived</sub><br><sub>VeChain Foundation General Grant Program</sub></td>
-<td align="right"><b>2,788</b></td>
+<td align="right"><b>2,787</b></td>
 <td align="right">188</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/gcacace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcacace/android-signaturepad"><b>gcacace/android-signaturepad</b></a><br><sub>A custom Android View for drawing smooth signatures</sub></td>
-<td align="right"><b>2,783</b></td>
+<td align="right"><b>2,782</b></td>
 <td align="right">644</td>
 <td>Java</td>
 </tr>
@@ -311,21 +311,21 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mongoose-os"><b>cesanta/mongoose-os</b></a><br><sub>Mongoose OS - an IoT Firmware Development Framework. Supported microcontrollers: ESP32, ESP8266, CC3220, CC3200, STM32F…</sub></td>
-<td align="right"><b>2,670</b></td>
+<td align="right"><b>2,671</b></td>
 <td align="right">435</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/gonic"><b>sentriz/gonic</b></a><br><sub>music streaming server / free-software subsonic server API implementation</sub></td>
-<td align="right"><b>2,669</b></td>
-<td align="right">174</td>
+<td align="right"><b>2,670</b></td>
+<td align="right">175</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/markdregan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markdregan/Bayesian-Modelling-in-Python"><b>markdregan/Bayesian-Modelling-in-Python</b></a><br><sub>A python tutorial on bayesian modeling techniques (PyMC3)</sub></td>
-<td align="right"><b>2,499</b></td>
+<td align="right"><b>2,500</b></td>
 <td align="right">402</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -333,20 +333,20 @@
 <td align="right">45</td>
 <td><img src="https://github.com/mrdavidlaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrdavidlaing/javascript-koans"><b>mrdavidlaing/javascript-koans</b></a><br><sub>Koans to learn Javascript</sub></td>
 <td align="right"><b>2,412</b></td>
-<td align="right">3,462</td>
+<td align="right">3,460</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-Migrate"><b>miguelgrinberg/Flask-Migrate</b></a><br><sub>SQLAlchemy database migrations for Flask applications using Alembic</sub></td>
-<td align="right"><b>2,401</b></td>
+<td align="right"><b>2,402</b></td>
 <td align="right">234</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/libwdi"><b>pbatard/libwdi</b></a><br><sub>Windows Driver Installer library for USB devices</sub></td>
-<td align="right"><b>2,385</b></td>
+<td align="right"><b>2,389</b></td>
 <td align="right">529</td>
 <td>C</td>
 </tr>
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/DamnWidget.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DamnWidget/anaconda"><b>DamnWidget/anaconda</b></a><br><sub>Anaconda turns your Sublime Text 3 in a full featured Python development IDE including autocompletion, code linting, ID…</sub></td>
-<td align="right"><b>2,243</b></td>
+<td align="right"><b>2,242</b></td>
 <td align="right">261</td>
 <td>Python</td>
 </tr>

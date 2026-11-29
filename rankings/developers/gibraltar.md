@@ -508,7 +508,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/mortyflex"><img src="https://avatars.githubusercontent.com/u/30834015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortyflex"><b>Mohamed A</b></a><br><sub>&#64;mortyflex</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>

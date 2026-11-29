@@ -5,17 +5,14 @@
 "cycle": 1,
 "cycleStartedAt": "2026-11-22T10:32:48.200Z",
 "queue": [
-  {"metric":[233,233],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":6,"retrieved":500,"attempts":0},
-  {"metric":[231,232],"created":null,"cursor":null,"page":1},
-  {"metric":[228,230],"created":null,"cursor":null,"page":1},
-  {"metric":[216,227],"created":null,"cursor":null,"page":1},
+  {"metric":[216,216],"created":null,"cursor":null,"page":1},
   {"metric":[124,215],"created":null,"cursor":null,"page":1},
   {"metric":[50,123],"created":null,"cursor":null,"page":1}
 ],
 "unresolved": [],
-"stats": {"pages":2646,"splits":362,"leaves":357,"nodes":246455,"cyclePages":3008,"cycleNodes":246455},
+"stats": {"pages":2809,"splits":377,"leaves":375,"nodes":261794,"cyclePages":3186,"cycleNodes":261794},
 "completedCycles": [],
 "createdAt": "2026-11-22T10:32:48.200Z",
-"updatedAt": "2026-11-28T20:10:59.948Z",
+"updatedAt": "2026-11-29T01:28:15.631Z",
 "nextFloor": 50
 }

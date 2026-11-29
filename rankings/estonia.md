@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/EE.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/EE.json">JSON</a> |
 
 </div>
 
@@ -94,14 +94,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/2ndalpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2ndalpha/gasmask"><b>2ndalpha/gasmask</b></a><br><sub>Hosts file manager for macOS</sub></td>
-<td align="right"><b>3,868</b></td>
+<td align="right"><b>3,870</b></td>
 <td align="right">261</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/egonelbre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egonelbre/gophers"><b>egonelbre/gophers</b></a><br><sub>Free gophers</sub></td>
-<td align="right"><b>3,851</b></td>
+<td align="right"><b>3,852</b></td>
 <td align="right">182</td>
 <td>Go</td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/aerokube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aerokube/selenoid"><b>aerokube/selenoid</b></a> <sub>archived</sub><br><sub>Selenium Hub successor running browsers within containers. Scalable, immutable, self hosted Selenium-Grid on any platfo…</sub></td>
-<td align="right"><b>2,652</b></td>
+<td align="right"><b>2,650</b></td>
 <td align="right">365</td>
 <td>Go</td>
 </tr>
@@ -136,22 +136,22 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Wirasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wirasm/prp"><b>Wirasm/prp</b></a><br><sub>Prompts, workflows and more for agentic engineering</sub></td>
-<td align="right"><b>2,266</b></td>
-<td align="right">597</td>
+<td align="right"><b>2,267</b></td>
+<td align="right">593</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/emailengine"><b>postalsys/emailengine</b></a><br><sub>Headless email client</sub></td>
-<td align="right"><b>2,257</b></td>
+<td align="right"><b>2,258</b></td>
 <td align="right">229</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/rebing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebing/graphql-laravel"><b>rebing/graphql-laravel</b></a><br><sub>Laravel wrapper for Facebook&#39;s GraphQL</sub></td>
-<td align="right"><b>2,224</b></td>
-<td align="right">271</td>
+<td align="right"><b>2,223</b></td>
+<td align="right">270</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -711,7 +711,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/aleksandr-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleksandr-m/gitflow-maven-plugin"><b>aleksandr-m/gitflow-maven-plugin</b></a><br><sub>The Git-Flow Maven Plugin supports various Git workflows, including GitFlow and GitHub Flow. This plugin runs Git and M…</sub></td>
 <td align="right"><b>506</b></td>
-<td align="right">185</td>
+<td align="right">184</td>
 <td>Java</td>
 </tr>
 <tr>

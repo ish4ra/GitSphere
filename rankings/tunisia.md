@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **50** | 25 Nov 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **51** | 26 Nov 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Adembc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adembc/lazyssh"><b>Adembc/lazyssh</b></a><br><sub>A terminal-based SSH manager inspired by lazydocker and k9s - Written in go</sub></td>
-<td align="right"><b>4,021</b></td>
+<td align="right"><b>4,028</b></td>
 <td align="right">160</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/carthage-software.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carthage-software/mago"><b>carthage-software/mago</b></a><br><sub>Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.</sub></td>
-<td align="right"><b>3,584</b></td>
-<td align="right">224</td>
+<td align="right"><b>3,590</b></td>
+<td align="right">226</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/salvia-kit"><b>salvia-kit/salvia-kit</b></a><br><sub>Provides 10 Free Beautiful dashboard templates built with Tailwind CSS for React, Next.js, Svelte, Solid, Angular, Vue…</sub></td>
-<td align="right"><b>476</b></td>
+<td align="right"><b>474</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
 </tr>
@@ -371,6 +371,13 @@
 <td align="right">20</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/Flutter-Tiktok-UI-API-Clone"><b>X-SLAYER/Flutter-Tiktok-UI-API-Clone</b></a><br><sub>Flutter Tiktok Ui clone with TikTok private API to fetch videos</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">68</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -379,8 +386,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 235 stars; 50 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 229 stars; 51 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

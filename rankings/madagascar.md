@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 26 Nov 2026 | <a href="../data/MG.json">JSON</a> |
+| 🟡 Provisional | **5** | 28 Nov 2026 | <a href="../data/MG.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/RivoLink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RivoLink/leaf"><b>RivoLink/leaf</b></a><br><sub>Terminal Markdown previewer — GUI-like experience.</sub></td>
-<td align="right"><b>2,491</b></td>
-<td align="right">127</td>
+<td align="right"><b>2,501</b></td>
+<td align="right">128</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -65,7 +65,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 253 stars; 5 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **47** | 25 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟡 Provisional | **52** | 26 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -31,22 +31,22 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/x4nth055.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x4nth055/pythoncode-tutorials"><b>x4nth055/pythoncode-tutorials</b></a><br><sub>The Python Code Tutorials</sub></td>
-<td align="right"><b>3,003</b></td>
+<td align="right"><b>3,001</b></td>
 <td align="right">1,971</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Younesfdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younesfdj/gitfut"><b>Younesfdj/gitfut</b></a><br><sub>Your GitHub stats, turned into a World-Cup-style player card</sub></td>
-<td align="right"><b>2,689</b></td>
+<td align="right"><b>2,696</b></td>
 <td align="right">143</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sabri-zaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabri-zaki/EasY_HaCk"><b>sabri-zaki/EasY&#95;HaCk</b></a><br><sub>Hack the World using Termux</sub></td>
-<td align="right"><b>2,539</b></td>
-<td align="right">261</td>
+<td align="right"><b>2,542</b></td>
+<td align="right">262</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/linuxscout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxscout/pyarabic"><b>linuxscout/pyarabic</b></a><br><sub>pyarabic</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>495</b></td>
 <td align="right">93</td>
 <td>Python</td>
 </tr>
@@ -350,6 +350,41 @@
 <td align="right">14</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/ipenywis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ipenywis/nestjs-solid"><b>ipenywis/nestjs-solid</b></a><br><sub>Nest.js &amp; Typescript SOLID Principles for writing clean-code</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">106</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/kossa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kossa/laradminator"><b>kossa/laradminator</b></a><br><sub>Integration of Adminator into Laravel 6.x/7.x/8.x with RTL support</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">71</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/yasserbdj96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yasserbdj96/hiphp"><b>yasserbdj96/hiphp</b></a><br><sub>The BackDoor of HIPHP gives you the power to control websites based on PHP using HTTP/HTTPS protocol. By sending files,…</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">33</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/CharafeddineMechalikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CharafeddineMechalikh/PureEdgeSim"><b>CharafeddineMechalikh/PureEdgeSim</b></a><br><sub>PureEdgeSim: A simulation framework for performance evaluation of cloud, fog, and pure edge computing environments.</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">88</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/Saboo24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saboo24/Portfolio1"><b>Saboo24/Portfolio1</b></a><br><sub>This is a fully responsive personal portfolio website showcasing my projects, services, and contact information. Built…</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">31</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -358,8 +393,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 237 stars; 47 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 219 stars; 52 attributed candidates are tracked.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

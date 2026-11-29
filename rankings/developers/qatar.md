@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/vahid-nejad"><img src="https://avatars.githubusercontent.com/u/7630781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vahid-nejad"><b>Vahid Nejad</b></a><br><sub>&#64;vahid-nejad</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">82</td>
 <td><sub>Qatar</sub></td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/yhunlu"><img src="https://avatars.githubusercontent.com/u/22700324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yhunlu"><b>YAHYA UNLU</b></a><br><sub>&#64;yhunlu</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">41</td>
 <td><sub>Qatar, Doha</sub></td>
 </tr>
@@ -1796,7 +1796,7 @@
 <td align="right">254</td>
 <td><a href="https://github.com/hamid-tlailia"><img src="https://avatars.githubusercontent.com/u/85803081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamid-tlailia"><b>Hamid Tlailia</b></a><br><sub>&#64;hamid-tlailia</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><sub>Doha - Qatar</sub></td>
 </tr>
 <tr>

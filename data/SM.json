@@ -5,10 +5,10 @@
 "country": {"code":"SM","name":"San Marino","slug":"san-marino"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "ced65e99106adbb8",
-"updatedAt": "2026-11-28T20:39:58.171Z",
+"contentHash": "f96961acd6a96000",
+"updatedAt": "2026-11-29T01:56:31.100Z",
 "verifiedOn": null,
-"generatedAt": "2026-11-28T20:39:58.171Z"
+"generatedAt": "2026-11-29T01:56:31.100Z"
 }

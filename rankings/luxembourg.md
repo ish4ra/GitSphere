@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 25 Nov 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟡 Provisional | **75** | 26 Nov 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/CIRCL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CIRCL/Circlean"><b>CIRCL/Circlean</b></a><br><sub>USB key cleaner</sub></td>
-<td align="right"><b>486</b></td>
+<td align="right"><b>487</b></td>
 <td align="right">72</td>
 <td>Python</td>
 </tr>
@@ -504,6 +504,48 @@
 <td align="right">99</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/ffraenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ffraenz/private-composer-installer"><b>ffraenz/private-composer-installer</b></a><br><sub>Composer install helper outsourcing sensitive keys from the package URL into environment variables</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">17</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/kmkz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmkz/Exploits"><b>kmkz/Exploits</b></a><br><sub>Exploits and advisories</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">69</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/latexdevcontainer"><b>qdm12/latexdevcontainer</b></a><br><sub>LaTeX development container for Visual Studio Code Remote Containers Development</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">45</td>
+<td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/umitkaanusta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umitkaanusta/reddit-detective"><b>umitkaanusta/reddit-detective</b></a><br><sub>Play detective on Reddit: Discover political disinformation campaigns, secret influencers and more (Reddit API changed…</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">14</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/zhiqiangzhongddu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiqiangzhongddu/Data-Science-Interview-Questions-and-Answers-General-"><b>zhiqiangzhongddu/Data-Science-Interview-Questions-and-Answers-General-</b></a><br><sub>Data Science Questions and Answers (General) for beginner</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">92</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/Deadlyelder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deadlyelder/Tools-for-Cryptanalysis"><b>Deadlyelder/Tools-for-Cryptanalysis</b></a><br><sub>A repository that aims to provide tools for cryptography and cryptanalysis</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">51</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -512,8 +554,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 240 stars; 69 attributed candidates are tracked.
-- 79 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 222 stars; 75 attributed candidates are tracked.
+- 73 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

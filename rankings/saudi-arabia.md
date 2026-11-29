@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **62** | 25 Nov 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟡 Provisional | **68** | 26 Nov 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/orangci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangci/walls-catppuccin-mocha"><b>orangci/walls-catppuccin-mocha</b></a><br><sub>orangc&#39;s catppuccin wallpaper repository.</sub></td>
-<td align="right"><b>2,982</b></td>
-<td align="right">122</td>
+<td align="right"><b>2,991</b></td>
+<td align="right">121</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTwitter"><b>BandarHL/BHTwitter</b></a><br><sub>Awesome tweak for Twitter</sub></td>
-<td align="right"><b>2,604</b></td>
-<td align="right">847</td>
+<td align="right"><b>2,606</b></td>
+<td align="right">850</td>
 <td>C</td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/KAUST-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KAUST-Academy/Artificial-Intelligence-Courses"><b>KAUST-Academy/Artificial-Intelligence-Courses</b></a></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>491</b></td>
 <td align="right">88</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -186,28 +186,28 @@
 <td align="right">24</td>
 <td><img src="https://github.com/orangci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangci/walls"><b>orangci/walls</b></a><br><sub>orangc&#39;s wallpaper repository.</sub></td>
 <td align="right"><b>465</b></td>
-<td align="right">30</td>
+<td align="right">29</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/az7rb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/az7rb/crt.sh"><b>az7rb/crt.sh</b></a><br><sub>A fast, parallel subdomain enumeration tool that queries 4 Certificate Transparency log sources simultaneously.</sub></td>
+<td align="right"><b>459</b></td>
+<td align="right">53</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/battack"><b>BotolMehedi/battack</b></a><br><sub>©SMS BOMBING &amp; CALL BOMBING TOOL FOR TERMUX</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/M4DM0e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M4DM0e/DirDar"><b>M4DM0e/DirDar</b></a><br><sub>DirDar is a tool that searches for (403-Forbidden) directories to break it and get dir listing on it</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">90</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/az7rb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/az7rb/crt.sh"><b>az7rb/crt.sh</b></a><br><sub>A fast, parallel subdomain enumeration tool that queries 4 Certificate Transparency log sources simultaneously.</sub></td>
-<td align="right"><b>453</b></td>
-<td align="right">53</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -455,6 +455,48 @@
 <td align="right">32</td>
 <td>Jupyter Notebook</td>
 </tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/xsoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsoh/moment-hijri"><b>xsoh/moment-hijri</b></a><br><sub>A Hijri calendar (Based on Umm al-Qura calculations) plugin for moment.js</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">88</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/Dream1Works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Dream1Works/Re-TeleVIP</b></a><br><sub>Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/davidrpugh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidrpugh/pyeconomics"><b>davidrpugh/pyeconomics</b></a><br><sub>Computational economics in Python</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">82</td>
+<td>Fortran</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/AbdulRhmanAlfaifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdulRhmanAlfaifi/Fennec"><b>AbdulRhmanAlfaifi/Fennec</b></a><br><sub>Artifact collection tool for &#42;nix systems</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">20</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/zefr0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zefr0x/ianny"><b>zefr0x/ianny</b></a><br><sub>Desktop utility that helps preventing repetitive strain injuries by keeping track of usage patterns and periodically in…</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">7</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/minafarideleia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minafarideleia/complete_advanced_flutter"><b>minafarideleia/complete&#95;advanced&#95;flutter</b></a></td>
+<td align="right"><b>220</b></td>
+<td align="right">124</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -463,8 +505,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 234 stars; 62 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 220 stars; 68 attributed candidates are tracked.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 25 Nov 2026 | <a href="../data/MU.json">JSON</a> |
+| 🟡 Provisional | **15** | 26 Nov 2026 | <a href="../data/MU.json">JSON</a> |
 
 </div>
 
@@ -112,6 +112,20 @@
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab"><b>yuvraj108c/4k-video-upscaler-colab</b></a><br><sub>Upscale your videos up to 4k on free google colab using Real-ESRGAN</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">28</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/PwnLnX"><b>thatstraw/PwnLnX</b></a><br><sub>An advanced multi-threaded, multi-client python reverse shell for hacking linux systems. There&#39;s still more work to do…</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">49</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 246 stars; 13 attributed candidates are tracked.
-- 57 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 226 stars; 15 attributed candidates are tracked.
+- 43 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

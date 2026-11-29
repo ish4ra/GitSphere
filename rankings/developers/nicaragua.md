@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Aleejandro26"><img src="https://avatars.githubusercontent.com/u/108318535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aleejandro26"><b>Aleejandro Lagu.</b></a><br><sub>&#64;Aleejandro26</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">50</td>
 <td><sub>&#91;Rivas, Nicaragua&#93;</sub></td>
 </tr>

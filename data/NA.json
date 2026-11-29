@@ -5,12 +5,13 @@
 "country": {"code":"NA","name":"Namibia","slug":"namibia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2096,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":126,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":91,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":223,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":123,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":91,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1NTczMzgyNg==","name":"ebook","nameWithOwner":"dolotech/ebook","url":"https://github.com/dolotech/ebook","description":"学习资料","stars":2096,"forks":743,"primaryLanguage":"Vim Script","license":null,"createdAt":"2016-04-07T23:03:04Z","pushedAt":"2021-12-02T03:11:16Z","archived":false,"owner":{"login":"dolotech","name":"photo","type":"User","url":"https://github.com/dolotech","location":"photo","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-26"}
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1NTczMzgyNg==","name":"ebook","nameWithOwner":"dolotech/ebook","url":"https://github.com/dolotech/ebook","description":"学习资料","stars":2096,"forks":743,"primaryLanguage":"Vim Script","license":null,"createdAt":"2016-04-07T23:03:04Z","pushedAt":"2021-12-02T03:11:16Z","archived":false,"owner":{"login":"dolotech","name":"photo","type":"User","url":"https://github.com/dolotech","location":"photo","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-26"},
+  {"rank":2,"id":"R_kgDOL-7ZRg","name":"BossZhiPin_Job_Search","nameWithOwner":"longsizhuo/BossZhiPin_Job_Search","url":"https://github.com/longsizhuo/BossZhiPin_Job_Search","description":"BOSS直聘自动打招呼工具——自动过滤非相关岗位","stars":223,"forks":29,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-05-22T05:39:22Z","pushedAt":"2026-10-31T08:44:02Z","archived":false,"owner":{"login":"longsizhuo","name":"Siz Long","type":"User","url":"https://github.com/longsizhuo","location":"Aus","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "fe8c0a9ae23e058a",
-"updatedAt": "2026-11-28T20:39:58.171Z",
+"contentHash": "e290b925347b0776",
+"updatedAt": "2026-11-29T01:56:31.100Z",
 "verifiedOn": "2026-11-26",
-"generatedAt": "2026-11-28T20:39:58.171Z"
+"generatedAt": "2026-11-29T01:56:31.100Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 25 Nov 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟡 Provisional | **67** | 26 Nov 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/davidmonterocrespo24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidmonterocrespo24/velxio"><b>davidmonterocrespo24/velxio</b></a><br><sub>Emulate Arduino, ESP32 &amp; Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards — Arduino Uno, E…</sub></td>
-<td align="right"><b>3,881</b></td>
-<td align="right">434</td>
+<td align="right"><b>4,013</b></td>
+<td align="right">444</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/omab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omab/python-social-auth"><b>omab/python-social-auth</b></a><br><sub>Social auth made simple</sub></td>
 <td align="right"><b>2,799</b></td>
-<td align="right">1,058</td>
+<td align="right">1,057</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/SideBarEnhancements"><b>titoBouzout/SideBarEnhancements</b></a><br><sub>Side Bar Tools and Enhancements for Sublime Text. Files and folders.</sub></td>
-<td align="right"><b>2,225</b></td>
+<td align="right"><b>2,226</b></td>
 <td align="right">378</td>
 <td>Python</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/URUWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/URUWorks/TeroSubtitler"><b>URUWorks/TeroSubtitler</b></a><br><sub>Tero Subtitler is an open source, cross-platform, and free subtitle editing software.</sub></td>
-<td align="right"><b>473</b></td>
+<td align="right"><b>474</b></td>
 <td align="right">36</td>
 <td>Pascal</td>
 </tr>
@@ -469,6 +469,27 @@
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/neuralnoise"><b>leopiney/neuralnoise</b></a><br><sub>The AI Podcast Studio: generate podcasts scripts and their audio version with a team of AI workers in a Podcast Studio…</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">26</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/carlosplanchon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlosplanchon/spidercreator"><b>carlosplanchon/spidercreator</b></a><br><sub>Automated web scraping spider generation using Browser Use and LLMs. Streamline the creation of Playwright-based spider…</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">23</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/ionicthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionicthemes/build-a-complete-mobile-app-with-ionic-framework"><b>ionicthemes/build-a-complete-mobile-app-with-ionic-framework</b></a><br><sub>Getting Started with Ionic Framework - Let&#39;s build a real App together! Learn the core concepts of Ionic while building…</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">98</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -477,8 +498,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 235 stars; 64 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 218 stars; 67 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

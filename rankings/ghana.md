@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 25 Nov 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **15** | 26 Nov 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/story_view"><b>blackmann/story&#95;view</b></a><br><sub>Story view for apps with stories.</sub></td>
 <td align="right"><b>471</b></td>
-<td align="right">395</td>
+<td align="right">394</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -112,6 +112,20 @@
 <td align="right">39</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/donjajo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donjajo/php-jsondb"><b>donjajo/php-jsondb</b></a><br><sub>A PHP Class that reads JSON file as a database. Use for sample DBs</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">52</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/mcofie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcofie/Tik-Tok-App-Clone-Flutter"><b>mcofie/Tik-Tok-App-Clone-Flutter</b></a><br><sub>A clone of the TikTok App using Flutter.</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">103</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 248 stars; 13 attributed candidates are tracked.
-- 116 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 220 stars; 15 attributed candidates are tracked.
+- 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

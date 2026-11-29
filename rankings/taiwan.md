@@ -297,35 +297,35 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Nanako0129.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nanako0129/sepia"><b>Nanako0129/sepia</b></a><br><sub>De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code…</sub></td>
-<td align="right"><b>3,957</b></td>
+<td align="right"><b>3,978</b></td>
 <td align="right">246</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/gyoridavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gyoridavid/ai_agents_az"><b>gyoridavid/ai&#95;agents&#95;az</b></a></td>
-<td align="right"><b>3,953</b></td>
+<td align="right"><b>3,955</b></td>
 <td align="right">942</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/kkdai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kkdai/youtube"><b>kkdai/youtube</b></a><br><sub>Download Youtube Video in Golang</sub></td>
-<td align="right"><b>3,949</b></td>
+<td align="right"><b>3,951</b></td>
 <td align="right">498</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Minidoracat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minidoracat/mcp-feedback-enhanced"><b>Minidoracat/mcp-feedback-enhanced</b></a><br><sub>Enhanced MCP server for interactive user feedback and command execution in AI-assisted development, featuring dual inte…</sub></td>
-<td align="right"><b>3,749</b></td>
-<td align="right">352</td>
+<td align="right"><b>3,746</b></td>
+<td align="right">351</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/vn7n24fzkq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><b>vn7n24fzkq/github-profile-summary-cards</b></a><br><sub>A tool to generate your GitHub summary card for profile README</sub></td>
-<td align="right"><b>3,706</b></td>
+<td align="right"><b>3,705</b></td>
 <td align="right">521</td>
 <td>TypeScript</td>
 </tr>
@@ -339,14 +339,14 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/qazbnm456.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qazbnm456/awesome-cve-poc"><b>qazbnm456/awesome-cve-poc</b></a><br><sub>✍️ A curated list of CVE PoCs.</sub></td>
-<td align="right"><b>3,549</b></td>
+<td align="right"><b>3,550</b></td>
 <td align="right">716</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/goby-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goby-lang/goby"><b>goby-lang/goby</b></a> <sub>archived</sub><br><sub>Goby - Yet another programming language written in Go</sub></td>
-<td align="right"><b>3,503</b></td>
+<td align="right"><b>3,502</b></td>
 <td align="right">175</td>
 <td>Go</td>
 </tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/guillaumechereau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillaumechereau/goxel"><b>guillaumechereau/goxel</b></a><br><sub>Goxel: Free and Open Source 3D Voxel Editor</sub></td>
-<td align="right"><b>3,244</b></td>
+<td align="right"><b>3,246</b></td>
 <td align="right">284</td>
 <td>C++</td>
 </tr>
@@ -373,51 +373,51 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/kane50613.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kane50613/takumi"><b>kane50613/takumi</b></a><br><sub>One layout engine for JSX, HTML, and CSS. Render images, SVG, PDFs, or a paint tree. No headless browser.</sub></td>
-<td align="right"><b>3,225</b></td>
+<td><img src="https://github.com/kane50613.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kane50613/takumi"><b>kane50613/takumi</b></a><br><sub>Render JSX, HTML, and CSS to images, SVG, PDFs, or a paint tree without a headless browser.</sub></td>
+<td align="right"><b>3,229</b></td>
 <td align="right">94</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/allenk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allenk/GeminiWatermarkTool"><b>allenk/GeminiWatermarkTool</b></a><br><sub>Offline Gemini image watermark restoration with reverse alpha blending. Native C++ GUI/CLI, batch processing, and optio…</sub></td>
-<td align="right"><b>3,136</b></td>
+<td align="right"><b>3,135</b></td>
 <td align="right">274</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/LittleSurvival.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LittleSurvival/copymanga-copy20"><b>LittleSurvival/copymanga-copy20</b></a><br><sub>Mihon/Tachiyomi系列 拷貝漫畫等中文資源的書源 相關社群見readme</sub></td>
-<td align="right"><b>3,096</b></td>
-<td align="right">20</td>
+<td align="right"><b>3,105</b></td>
+<td align="right">21</td>
 <td>Smali</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/audreyt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyt/ethercalc"><b>audreyt/ethercalc</b></a><br><sub>Web spreadsheet — no sign-up, no install.</sub></td>
-<td align="right"><b>3,068</b></td>
+<td align="right"><b>3,067</b></td>
 <td align="right">555</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/w181496.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w181496/Web-CTF-Cheatsheet"><b>w181496/Web-CTF-Cheatsheet</b></a><br><sub>Web CTF CheatSheet 🐈</sub></td>
-<td align="right"><b>3,006</b></td>
-<td align="right">572</td>
+<td align="right"><b>3,005</b></td>
+<td align="right">571</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/appleboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appleboy/gin-jwt"><b>appleboy/gin-jwt</b></a><br><sub>JWT Middleware for Gin framework</sub></td>
 <td align="right"><b>2,967</b></td>
-<td align="right">388</td>
+<td align="right">387</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/pionxzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pionxzh/chatgpt-exporter"><b>pionxzh/chatgpt-exporter</b></a><br><sub>Export and Share your ChatGPT conversation history</sub></td>
-<td align="right"><b>2,903</b></td>
-<td align="right">283</td>
+<td align="right"><b>2,912</b></td>
+<td align="right">282</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -438,20 +438,20 @@
 <td align="right">60</td>
 <td><img src="https://github.com/hothero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hothero/awesome-rails-gem"><b>hothero/awesome-rails-gem</b></a><br><sub>A collection of awesome Ruby Gems for Rails development.</sub></td>
 <td align="right"><b>2,805</b></td>
-<td align="right">282</td>
+<td align="right">280</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/kwea123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kwea123/nerf_pl"><b>kwea123/nerf&#95;pl</b></a><br><sub>NeRF (Neural Radiance Fields) and NeRF in the Wild using pytorch-lightning</sub></td>
-<td align="right"><b>2,799</b></td>
-<td align="right">457</td>
+<td align="right"><b>2,798</b></td>
+<td align="right">456</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Zero6992.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zero6992/chatGPT-discord-bot"><b>Zero6992/chatGPT-discord-bot</b></a><br><sub>Integrate ChatGPT into your own discord bot</sub></td>
-<td align="right"><b>2,732</b></td>
+<td align="right"><b>2,731</b></td>
 <td align="right">690</td>
 <td>Python</td>
 </tr>
@@ -472,29 +472,29 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/Free-NTFS-for-Mac"><b>hoochanlon/Free-NTFS-for-Mac</b></a><br><sub>Nigate: An open-source NTFS utility for Mac. It supports Apple Silicon Macs, providing full read-write access, mounting…</sub></td>
-<td align="right"><b>2,532</b></td>
+<td align="right"><b>2,537</b></td>
 <td align="right">176</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/free5gc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/free5gc/free5gc"><b>free5gc/free5gc</b></a><br><sub>Open source 5G core network based on 3GPP R17</sub></td>
-<td align="right"><b>2,381</b></td>
+<td align="right"><b>2,383</b></td>
 <td align="right">768</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/david942j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david942j/one_gadget"><b>david942j/one&#95;gadget</b></a><br><sub>The best tool for finding one gadget RCE in libc.so.6</sub></td>
-<td align="right"><b>2,368</b></td>
+<td align="right"><b>2,370</b></td>
 <td align="right">151</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/smallcorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smallcorgi/Faster-RCNN_TF"><b>smallcorgi/Faster-RCNN&#95;TF</b></a><br><sub>Faster-RCNN in Tensorflow</sub></td>
-<td align="right"><b>2,342</b></td>
-<td align="right">1,087</td>
+<td align="right"><b>2,341</b></td>
+<td align="right">1,085</td>
 <td>Python</td>
 </tr>
 <tr>

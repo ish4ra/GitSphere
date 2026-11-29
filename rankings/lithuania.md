@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/LT.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/LT.json">JSON</a> |
 
 </div>
 
@@ -45,15 +45,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-ui"><b>epicmaxco/vuestic-ui</b></a><br><sub>Vuestic UI is an open-source Vue 3 component library designed for rapid development, easy maintenance, and high accessi…</sub></td>
-<td align="right"><b>3,747</b></td>
+<td align="right"><b>3,746</b></td>
 <td align="right">352</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/viliusle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viliusle/miniPaint"><b>viliusle/miniPaint</b></a><br><sub>online image editor</sub></td>
-<td align="right"><b>3,505</b></td>
-<td align="right">819</td>
+<td align="right"><b>3,507</b></td>
+<td align="right">820</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ArnasDon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArnasDon/wacrm"><b>ArnasDon/wacrm</b></a><br><sub>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations.…</sub></td>
-<td align="right"><b>2,784</b></td>
-<td align="right">7,025</td>
+<td align="right"><b>2,849</b></td>
+<td align="right">7,089</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -409,8 +409,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/p12tic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/p12tic/cppreference-doc"><b>p12tic/cppreference-doc</b></a><br><sub>C++ standard library reference</sub></td>
-<td align="right"><b>478</b></td>
-<td align="right">129</td>
+<td align="right"><b>479</b></td>
+<td align="right">128</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 287 stars; 119 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 287 stars; 126 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

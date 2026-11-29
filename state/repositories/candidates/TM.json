@@ -1,8 +1,9 @@
 {
 "schemaVersion": 3,
 "country": {"code":"TM","name":"Turkmenistan","slug":"turkmenistan"},
-"count": 1,
+"count": 2,
 "repositories": [
-  {"id":"MDEwOlJlcG9zaXRvcnk3NjQ1NTQ2Mw==","name":"vbauerster/mpb","stars":2512,"forks":132,"language":"Go","license":"Unlicense","description":"multi progress bar for Go cli applications","archived":false,"createdAt":"2016-12-14T11:56:29Z","pushedAt":"2026-10-21T00:26:56Z","owner":{"id":"MDQ6VXNlcjIyMDY1MzM=","login":"vbauerster","type":"User","name":"Vladimir Bauer","location":"Turkmenistan"},"attribution":{"code":"TM","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-11-26T00:08:34.499Z","verifiedAt":"2026-11-26T00:08:34.499Z","cycle":1,"revalidatedAt":"2026-11-26T00:08:34.499Z"}
+  {"id":"MDEwOlJlcG9zaXRvcnk3NjQ1NTQ2Mw==","name":"vbauerster/mpb","stars":2512,"forks":132,"language":"Go","license":"Unlicense","description":"multi progress bar for Go cli applications","archived":false,"createdAt":"2016-12-14T11:56:29Z","pushedAt":"2026-11-28T23:46:11Z","owner":{"id":"MDQ6VXNlcjIyMDY1MzM=","login":"vbauerster","type":"User","name":"Vladimir Bauer","location":"Turkmenistan"},"attribution":{"code":"TM","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-11-29T01:44:28.592Z","verifiedAt":"2026-11-29T01:44:28.592Z","cycle":1,"revalidatedAt":"2026-11-29T01:44:28.592Z"},
+  {"id":"R_kgDOPPtthA","name":"Shatlyk1011/my-best-resources","stars":226,"forks":37,"description":"A curated set of design resources, component libraries, stock images, and tools to simplify workflows for frontend developers and designers.","archived":false,"createdAt":"2025-07-20T14:49:23Z","pushedAt":"2026-11-03T04:30:27Z","owner":{"id":"MDQ6VXNlcjkwNjg1ODU5","login":"Shatlyk1011","type":"User","name":"Shatlyk","location":"Turkmenabat"},"attribution":{"code":"TM","confidence":"medium","evidence":"recognized-place"},"seenAt":"2026-11-29T01:20:46.102Z","verifiedAt":"2026-11-29T01:20:46.102Z","cycle":1}
 ]
 }

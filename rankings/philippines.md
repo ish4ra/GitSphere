@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Kooha"><b>SeaDve/Kooha</b></a><br><sub>Elegantly record your screen</sub></td>
-<td align="right"><b>3,567</b></td>
-<td align="right">106</td>
+<td align="right"><b>3,570</b></td>
+<td align="right">108</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/jamesflorentino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamesflorentino/nanoScrollerJS"><b>jamesflorentino/nanoScrollerJS</b></a><br><sub>A jQuery plugin that offers a simplistic way of implementing Lion OS scrollbars.</sub></td>
 <td align="right"><b>2,673</b></td>
-<td align="right">489</td>
+<td align="right">488</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -535,8 +535,8 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/rustaccato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustaccato/road-to-being-master-rustacean"><b>rustaccato/road-to-being-master-rustacean</b></a></td>
-<td align="right"><b>488</b></td>
-<td align="right">123</td>
+<td align="right"><b>490</b></td>
+<td align="right">125</td>
 <td>—</td>
 </tr>
 <tr>

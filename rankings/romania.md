@@ -164,8 +164,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/awesome-design-skills"><b>bergside/awesome-design-skills</b></a><br><sub>List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex…</sub></td>
-<td align="right"><b>3,799</b></td>
-<td align="right">346</td>
+<td align="right"><b>3,829</b></td>
+<td align="right">352</td>
 <td>—</td>
 </tr>
 <tr>
@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/cristianbote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristianbote/goober"><b>cristianbote/goober</b></a><br><sub>🥜 goober, a less than 1KB 🎉 css-in-js alternative with a familiar API</sub></td>
-<td align="right"><b>3,276</b></td>
-<td align="right">127</td>
+<td align="right"><b>3,275</b></td>
+<td align="right">128</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -199,21 +199,21 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/design-md-chrome"><b>bergside/design-md-chrome</b></a><br><sub>Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on Type…</sub></td>
-<td align="right"><b>3,217</b></td>
-<td align="right">349</td>
+<td align="right"><b>3,228</b></td>
+<td align="right">348</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/cretueusebiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cretueusebiu/laravel-vue-spa"><b>cretueusebiu/laravel-vue-spa</b></a><br><sub>A Laravel-Vue SPA starter kit.</sub></td>
 <td align="right"><b>3,014</b></td>
-<td align="right">927</td>
+<td align="right">926</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/iRaul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iRaul/creative-portfolios"><b>iRaul/creative-portfolios</b></a><br><sub>🌀 A curated list of Creative Portfolios</sub></td>
-<td align="right"><b>2,884</b></td>
+<td align="right"><b>2,883</b></td>
 <td align="right">309</td>
 <td>JavaScript</td>
 </tr>
@@ -234,15 +234,15 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/vladmihalcea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladmihalcea/hypersistence-utils"><b>vladmihalcea/hypersistence-utils</b></a><br><sub>The Hypersistence Utils library (previously known as Hibernate Types) gives you Spring and Hibernate utilities that can…</sub></td>
-<td align="right"><b>2,671</b></td>
+<td align="right"><b>2,672</b></td>
 <td align="right">397</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/presslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presslabs/gitfs"><b>presslabs/gitfs</b></a><br><sub>Version controlled file system</sub></td>
-<td align="right"><b>2,608</b></td>
-<td align="right">163</td>
+<td align="right"><b>2,610</b></td>
+<td align="right">162</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/typeui"><b>bergside/typeui</b></a><br><sub>Build better UI with AI</sub></td>
-<td align="right"><b>2,276</b></td>
+<td align="right"><b>2,285</b></td>
 <td align="right">156</td>
 <td>TypeScript</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 25 Nov 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **10** | 27 Nov 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/ProcessInjectionTechniques"><b>Offensive-Panda/ProcessInjectionTechniques</b></a><br><sub>This comprehensive process injection series is crafted for cybersecurity enthusiasts, researchers, and professionals wh…</sub></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>477</b></td>
 <td align="right">85</td>
 <td>C++</td>
 </tr>
@@ -77,6 +77,20 @@
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/next-auth-fullstack"><b>vahid-nejad/next-auth-fullstack</b></a></td>
+<td align="right"><b>221</b></td>
+<td align="right">25</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/LsassReflectDumping"><b>Offensive-Panda/LsassReflectDumping</b></a><br><sub>This tool leverages the Process Forking technique using the RtlCreateProcessReflection API to clone the lsass.exe proce…</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">27</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -85,8 +99,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 234 stars; 8 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 220 stars; 10 attributed candidates are tracked.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 25 Nov 2026 | <a href="../data/BO.json">JSON</a> |
+| 🟡 Provisional | **11** | 26 Nov 2026 | <a href="../data/BO.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ospfranco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ospfranco/sol"><b>ospfranco/sol</b></a><br><sub>MacOS launcher &amp; command palette</sub></td>
-<td align="right"><b>3,226</b></td>
+<td align="right"><b>3,232</b></td>
 <td align="right">199</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/vitiko98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitiko98/qobuz-dl"><b>vitiko98/qobuz-dl</b></a><br><sub>A complete Lossless and Hi-Res music downloader for Qobuz</sub></td>
-<td align="right"><b>2,422</b></td>
-<td align="right">319</td>
+<td align="right"><b>2,429</b></td>
+<td align="right">320</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -91,6 +91,13 @@
 <td align="right">25</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/blazzbyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazzbyte/OpenInterpreterUI"><b>blazzbyte/OpenInterpreterUI</b></a><br><sub>Simplify code execution with Open Interpreter UI Project with Streamlit. A user-friendly GUI for Python, JavaScript, an…</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">76</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +106,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 242 stars; 10 attributed candidates are tracked.
-- 116 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 227 stars; 11 attributed candidates are tracked.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

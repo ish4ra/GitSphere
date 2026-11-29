@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/mr-emreerturk"><img src="https://avatars.githubusercontent.com/u/89454174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mr-emreerturk"><b>Emre Ertürk</b></a><br><sub>&#64;mr-emreerturk</sub></td>
-<td align="right"><b>16</b></td>
+<td align="right"><b>17</b></td>
 <td align="right">12</td>
 <td><sub>Bridgetown, Barbados</sub></td>
 </tr>
@@ -716,14 +716,14 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/dg-griff"><img src="https://avatars.githubusercontent.com/u/47269689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dg-griff"><b>dgi.boss</b></a><br><sub>&#64;dg-griff</sub></td>
+<td><a href="https://github.com/Sarjeant"><img src="https://avatars.githubusercontent.com/u/12519722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sarjeant"><b>Judith Sarjeant</b></a><br><sub>&#64;Sarjeant</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
 <td align="right">101</td>
-<td><a href="https://github.com/Sarjeant"><img src="https://avatars.githubusercontent.com/u/12519722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sarjeant"><b>Judith Sarjeant</b></a><br><sub>&#64;Sarjeant</sub></td>
+<td><a href="https://github.com/dg-griff"><img src="https://avatars.githubusercontent.com/u/47269689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dg-griff"><b>dgi.boss</b></a><br><sub>&#64;dg-griff</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">13</td>
 <td><sub>Barbados</sub></td>
@@ -1024,23 +1024,23 @@
 </tr>
 <tr>
 <td align="right">144</td>
-<td><a href="https://github.com/dreameromari"><img src="https://avatars.githubusercontent.com/u/57040250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreameromari"><b>Damar</b></a><br><sub>&#64;dreameromari</sub></td>
+<td><a href="https://github.com/amelia188"><img src="https://avatars.githubusercontent.com/u/36157150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amelia188"><b>Amelia</b></a><br><sub>&#64;amelia188</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
 <td align="right">145</td>
-<td><a href="https://github.com/Ogdirdy"><img src="https://avatars.githubusercontent.com/u/105475768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ogdirdy"><b>Deron Barker</b></a><br><sub>&#64;Ogdirdy</sub></td>
+<td><a href="https://github.com/dreameromari"><img src="https://avatars.githubusercontent.com/u/57040250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreameromari"><b>Damar</b></a><br><sub>&#64;dreameromari</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
 <td align="right">146</td>
-<td><a href="https://github.com/amelia188"><img src="https://avatars.githubusercontent.com/u/36157150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amelia188"><b>Amelia</b></a><br><sub>&#64;amelia188</sub></td>
+<td><a href="https://github.com/Ogdirdy"><img src="https://avatars.githubusercontent.com/u/105475768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ogdirdy"><b>Deron Barker</b></a><br><sub>&#64;Ogdirdy</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 25 Nov 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **34** | 26 Nov 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -238,6 +238,27 @@
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/jonathan-vella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathan-vella/apex"><b>jonathan-vella/apex</b></a><br><sub>APEX turns Azure platform engineering requirements into verified, deploy-ready IaC — powered by GitHub Copilot agents,…</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">77</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/jeremyscalpello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeremyscalpello/node-2fa"><b>jeremyscalpello/node-2fa</b></a><br><sub>Easy 2-Factor Integration For Node.JS</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">28</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/ethernity-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ethernity-cloud/pox-smart-contract"><b>ethernity-cloud/pox-smart-contract</b></a><br><sub>Ethernity Cloud MVP SC</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">3</td>
+<td>Solidity</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,8 +267,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 235 stars; 31 attributed candidates are tracked.
-- 69 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 217 stars; 34 attributed candidates are tracked.
+- 65 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

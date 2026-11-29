@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/crynobone"><img src="https://avatars.githubusercontent.com/u/172966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crynobone"><b>Mior Muhammad Zaki</b></a><br><sub>&#64;crynobone</sub></td>
-<td align="right"><b>1,791</b></td>
+<td align="right"><b>1,790</b></td>
 <td align="right">182</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc-chuah"><b>RC Chuah</b></a><br><sub>&#64;rc-chuah</sub></td>
-<td align="right"><b>1,782</b></td>
+<td align="right"><b>1,779</b></td>
 <td align="right">742</td>
 <td><sub>Shah Alam, Selangor, Malaysia</sub></td>
 </tr>
@@ -51,17 +51,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Shamim-Al-Mamun"><img src="https://avatars.githubusercontent.com/u/86506636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shamim-Al-Mamun"><b>Mamun</b></a><br><sub>&#64;Shamim-Al-Mamun</sub></td>
-<td align="right"><b>1,570</b></td>
-<td align="right">48</td>
-<td><sub>Kuala Lumpur, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/katiehuangx"><img src="https://avatars.githubusercontent.com/u/81607668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katiehuangx"><b>Katie Huang</b></a><br><sub>&#64;katiehuangx</sub></td>
 <td align="right"><b>1,568</b></td>
 <td align="right">29</td>
 <td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/Shamim-Al-Mamun"><img src="https://avatars.githubusercontent.com/u/86506636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shamim-Al-Mamun"><b>Mamun</b></a><br><sub>&#64;Shamim-Al-Mamun</sub></td>
+<td align="right"><b>1,563</b></td>
+<td align="right">48</td>
+<td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -87,14 +87,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/sanikkenway"><img src="https://avatars.githubusercontent.com/u/5909692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanikkenway"><b>Nik Saiful Anuar</b></a><br><sub>&#64;sanikkenway</sub></td>
-<td align="right"><b>850</b></td>
+<td align="right"><b>843</b></td>
 <td align="right">19</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/limxuan"><img src="https://avatars.githubusercontent.com/u/66986299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limxuan"><b>Lim Xuan</b></a><br><sub>&#64;limxuan</sub></td>
-<td align="right"><b>745</b></td>
+<td align="right"><b>744</b></td>
 <td align="right">56</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/afrieirham"><img src="https://avatars.githubusercontent.com/u/32460534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afrieirham"><b>Afrie Irham</b></a><br><sub>&#64;afrieirham</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">107</td>
 <td><sub>Kuala Lumpur</sub></td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/Padman83"><img src="https://avatars.githubusercontent.com/u/45048950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Padman83"><b>Padman Selvamanickam</b></a><br><sub>&#64;Padman83</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">110</td>
 <td><sub>Malaysia.</sub></td>
 </tr>
@@ -1073,24 +1073,24 @@
 </tr>
 <tr>
 <td align="right">151</td>
+<td><a href="https://github.com/fathulfahmy"><img src="https://avatars.githubusercontent.com/u/100550389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fathulfahmy"><b>Fathul Fahmy</b></a><br><sub>&#64;fathulfahmy</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">30</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">152</td>
 <td><a href="https://github.com/josepcurto"><img src="https://avatars.githubusercontent.com/u/7433343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josepcurto"><b>Josep Curto</b></a><br><sub>&#64;josepcurto</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">16</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/nrmnqdds"><img src="https://avatars.githubusercontent.com/u/65181897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nrmnqdds"><b>Nuriman Quddus</b></a><br><sub>&#64;nrmnqdds</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">88</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">153</td>
-<td><a href="https://github.com/fathulfahmy"><img src="https://avatars.githubusercontent.com/u/100550389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fathulfahmy"><b>Fathul Fahmy</b></a><br><sub>&#64;fathulfahmy</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">30</td>
-<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">154</td>
@@ -1690,7 +1690,7 @@
 <tr>
 <td align="right">239</td>
 <td><a href="https://github.com/faizwashere"><img src="https://avatars.githubusercontent.com/u/16235007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faizwashere"><b>Paeh</b></a><br><sub>&#64;faizwashere</sub></td>
-<td align="right"><b>6</b></td>
+<td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td><sub>Shah Alam, Selangor, Malaysia</sub></td>
 </tr>

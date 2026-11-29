@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 25 Nov 2026 | <a href="../data/IS.json">JSON</a> |
+| 🟡 Provisional | **87** | 26 Nov 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/EhViewer-NekoInverter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EhViewer-NekoInverter/EhViewer"><b>EhViewer-NekoInverter/EhViewer</b></a><br><sub>🥥 A fork of EhViewer, feature requests are not accepted. Forked from https://gitlab.com/NekoInverter/EhViewer</sub></td>
-<td align="right"><b>3,834</b></td>
+<td align="right"><b>3,843</b></td>
 <td align="right">175</td>
 <td>Kotlin</td>
 </tr>
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/AlphaGPT"><b>imbue-bit/AlphaGPT</b></a><br><sub>基于深度强化学习的开源自动因子工厂。</sub></td>
-<td align="right"><b>3,288</b></td>
-<td align="right">3,216</td>
+<td align="right"><b>3,294</b></td>
+<td align="right">3,218</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -87,15 +87,15 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/technomancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technomancy/emacs-starter-kit"><b>technomancy/emacs-starter-kit</b></a> <sub>archived</sub><br><sub>&#91;ARCHIVED&#93; this is ancient history</sub></td>
-<td align="right"><b>2,844</b></td>
-<td align="right">860</td>
+<td align="right"><b>2,843</b></td>
+<td align="right">859</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/HermannBjorgvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HermannBjorgvin/Clawdmeter"><b>HermannBjorgvin/Clawdmeter</b></a><br><sub>ESP32 display that shows you your Claude Code usage</sub></td>
-<td align="right"><b>2,369</b></td>
-<td align="right">423</td>
+<td align="right"><b>2,380</b></td>
+<td align="right">424</td>
 <td>C</td>
 </tr>
 <tr>
@@ -283,14 +283,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/carbonengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carbonengine/trinity"><b>carbonengine/trinity</b></a><br><sub>Rendering engine for the Carbon Game Engine</sub></td>
-<td align="right"><b>485</b></td>
-<td align="right">84</td>
+<td align="right"><b>488</b></td>
+<td align="right">86</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AShujiao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AShujiao/vscode-background-cover"><b>AShujiao/vscode-background-cover</b></a><br><sub>vscode扩展，添加一张你喜欢的图片铺满整个vscode ..</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">45</td>
 <td>HTML</td>
 </tr>
@@ -581,6 +581,55 @@
 <td align="right">35</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/backend"><b>penguin-statistics/backend</b></a> <sub>archived</sub><br><sub>Penguin Statistics backend.</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">51</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/carbonengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carbonengine/destiny"><b>carbonengine/destiny</b></a><br><sub>Core game world simulation engine for MMOs whose titles start with Eve.</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">57</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/ArkPlanner"><b>penguin-statistics/ArkPlanner</b></a><br><sub>Farming Strategy Planner for Arknights 明日方舟最优刷图策略规划</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">30</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/DahnJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahnJ/H3-Pandas"><b>DahnJ/H3-Pandas</b></a><br><sub>Integration of H3 with GeoPandas and Pandas</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">20</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/domitry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domitry/nyaplot"><b>domitry/nyaplot</b></a><br><sub>interactive plots generator for Ruby</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">27</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/meanderer"><b>jh3y/meanderer</b></a><br><sub>A JavaScript micro-library for responsive CSS motion paths! :sparkles:</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/Durtur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Durtur/Dungeoneer"><b>Durtur/Dungeoneer</b></a><br><sub>A virtual tabletop designed for 5e D&amp;D, includes a map tool with dynamic lighting, initiative tracker, combat tracker a…</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">20</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -589,8 +638,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 235 stars; 80 attributed candidates are tracked.
-- 55 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 220 stars; 87 attributed candidates are tracked.
+- 49 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

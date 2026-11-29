@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 22 Nov 2026 | <a href="../../data/contributors/DM.json">JSON</a> |
+| 🟡 Provisional | **28** | 22 Nov 2026 | <a href="../../data/contributors/DM.json">JSON</a> |
 
 </div>
 
@@ -223,6 +223,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/EERR26"><img src="https://avatars.githubusercontent.com/u/295259088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EERR26"><b>Erick Rodríguez</b></a><br><sub>&#64;EERR26 · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/jaimonorle"><img src="https://avatars.githubusercontent.com/u/209879806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaimonorle"><b>Jaimon Orlé</b></a><br><sub>&#64;jaimonorle · 6 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -231,7 +240,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/jaheemprevost"><img src="https://avatars.githubusercontent.com/u/90372798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaheemprevost"><b>Jaheem Prevost</b></a><br><sub>&#64;jaheemprevost · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -240,7 +249,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/BGBladimir"><img src="https://avatars.githubusercontent.com/u/31937490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BGBladimir"><b>Bladimir García Rosario</b></a><br><sub>&#64;BGBladimir · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -249,7 +258,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/josuejs23"><img src="https://avatars.githubusercontent.com/u/86853211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuejs23"><b>josuejs23</b></a><br><sub>&#64;josuejs23 · 20 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -258,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Axolotl-bit"><img src="https://avatars.githubusercontent.com/u/67212142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Axolotl-bit"><b>Axolotl&#95;</b></a><br><sub>&#64;Axolotl-bit · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -273,7 +282,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 49 of 91 discovered developers (42 awaiting measurement).
+- **Measured:** 54 of 91 discovered developers (37 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 8 of 18 in round 1.

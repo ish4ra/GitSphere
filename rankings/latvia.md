@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/LV.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/LV.json">JSON</a> |
 
 </div>
 
@@ -80,22 +80,22 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ChiliLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChiliLabs/CHIPageControl"><b>ChiliLabs/CHIPageControl</b></a><br><sub>A set of cool animated page controls written in Swift to replace boring UIPageControl. Mady by &#64;ChiliLabs - https://chi…</sub></td>
-<td align="right"><b>3,470</b></td>
+<td align="right"><b>3,469</b></td>
 <td align="right">262</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/CommunityServer"><b>ONLYOFFICE/CommunityServer</b></a><br><sub>Free open source office suite with business productivity tools: document and project management, CRM, mail aggregator.</sub></td>
-<td align="right"><b>3,186</b></td>
+<td align="right"><b>3,184</b></td>
 <td align="right">672</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/ssh-audit"><b>arthepsy/ssh-audit</b></a><br><sub>SSH server auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc)</sub></td>
-<td align="right"><b>2,991</b></td>
-<td align="right">261</td>
+<td align="right"><b>2,989</b></td>
+<td align="right">260</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -108,22 +108,22 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/Bootstrap-Admin-Template"><b>puikinsh/Bootstrap-Admin-Template</b></a><br><sub>Metis - Free Bootstrap 5 Admin Dashboard Template</sub></td>
-<td align="right"><b>2,856</b></td>
+<td align="right"><b>2,857</b></td>
 <td align="right">1,318</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/plugin-update-checker"><b>YahnisElsts/plugin-update-checker</b></a><br><sub>A custom update checker for WordPress plugins. Useful if you don&#39;t want to host your project in the official WP reposit…</sub></td>
-<td align="right"><b>2,583</b></td>
-<td align="right">436</td>
+<td align="right"><b>2,584</b></td>
+<td align="right">435</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/Docker-DocumentServer"><b>ONLYOFFICE/Docker-DocumentServer</b></a><br><sub>ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and present…</sub></td>
-<td align="right"><b>2,546</b></td>
-<td align="right">713</td>
+<td align="right"><b>2,549</b></td>
+<td align="right">714</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 254 stars; 107 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 254 stars; 115 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

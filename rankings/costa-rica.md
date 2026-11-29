@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 25 Nov 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **29** | 26 Nov 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/2048"><b>tito/2048</b></a> <sub>archived</sub><br><sub>2048 Game with Kivy</sub></td>
 <td align="right"><b>473</b></td>
-<td align="right">198</td>
+<td align="right">199</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -196,6 +196,34 @@
 <td align="right">147</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/vugar005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vugar005/youtube-webapp-turborepo"><b>vugar005/youtube-webapp-turborepo</b></a> <sub>archived</sub><br><sub>Angular Youtube clone with Module Federation. Turborepo edition.</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">44</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/glittercowboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glittercowboy/plugin-freedom-system"><b>glittercowboy/plugin-freedom-system</b></a><br><sub>AI-assisted JUCE plugin development system for MacOS by TÂCHES</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">73</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/tigera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tigera/operator"><b>tigera/operator</b></a><br><sub>Kubernetes operator for installing Calico and Calico Enterprise</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">160</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/ctreminiom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctreminiom/go-atlassian"><b>ctreminiom/go-atlassian</b></a><br><sub>✨ Golang Client Library for Atlassian Cloud.</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">46</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,8 +232,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 243 stars; 25 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 217 stars; 29 attributed candidates are tracked.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

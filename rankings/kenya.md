@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **76** | 25 Nov 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟡 Provisional | **83** | 26 Nov 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX"><b>Dark-Xploit/CypherX</b></a><br><sub>𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔.</sub></td>
-<td align="right"><b>2,978</b></td>
-<td align="right">7,838</td>
+<td align="right"><b>2,979</b></td>
+<td align="right">7,840</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition"><b>st3v3nmw/obsidian-spaced-repetition</b></a><br><sub>Fight the forgetting curve by reviewing flashcards &amp; entire notes on Obsidian</sub></td>
-<td align="right"><b>2,626</b></td>
+<td align="right"><b>2,629</b></td>
 <td align="right">323</td>
 <td>TypeScript</td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/akurgat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akurgat/automating-technical-analysis"><b>akurgat/automating-technical-analysis</b></a><br><sub>Using data analytics alongside popular trading strategies and indicators, to identify best trading actions based solely…</sub></td>
-<td align="right"><b>462</b></td>
+<td align="right"><b>463</b></td>
 <td align="right">95</td>
 <td>Python</td>
 </tr>
@@ -553,6 +553,55 @@
 <td align="right">42</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/mattgathu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattgathu/duma"><b>mattgathu/duma</b></a><br><sub>Simple file downloader written in Rust</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">28</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/jama5262.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jama5262/CarouselView"><b>jama5262/CarouselView</b></a> <sub>archived</sub><br><sub>An android carousel library for RecyclerView</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">49</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/s4ntrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4ntrx/Cybersecurity-Threats-Guide"><b>s4ntrx/Cybersecurity-Threats-Guide</b></a><br><sub>Cybersecurity Threats &amp; Vulnerabilities Guide is a comprehensive educational resource that provides detailed documentat…</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/jkmaina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkmaina/LangGraphProjects"><b>jkmaina/LangGraphProjects</b></a><br><sub>This is the official companion repository for the book The Complete LangGraph Blueprint: Build 50+ AI Agents for Busine…</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">88</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/officialpkdriller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/officialpkdriller/PK-XMD"><b>officialpkdriller/PK-XMD</b></a><br><sub>𝙋𝙆-𝙓𝙈𝘿 𝘽𝙊𝙏 ♻️🫶 𝙔𝙊𝙐𝙍 𝙊𝙉𝙀 𝙎𝙏𝙊𝙋 𝙎𝙊𝙇𝙐𝙏𝙄𝙊𝙉 𝙁𝙊𝙍 𝙁𝙐𝙉, 𝙐𝙏𝙄𝙇𝙄𝙏𝙔,𝘼𝙉𝘿 𝙈𝙊𝙍𝙀 𝙄𝙉 𝙒…</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">510</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/muigukenneth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muigukenneth/ElegantDialog"><b>muigukenneth/ElegantDialog</b></a><br><sub>A beautiful, customizable and interactive dialog for Android written in Kotlin/Java 😍</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">19</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/LTS-tech-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LTS-tech-community/data-science-resources"><b>LTS-tech-community/data-science-resources</b></a><br><sub>Data science, machine learning books and resources</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">68</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -561,7 +610,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 233 stars; 76 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 218 stars; 83 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

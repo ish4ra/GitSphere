@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/SK.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/SK.json">JSON</a> |
 
 </div>
 
@@ -59,15 +59,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Gallery"><b>SimpleMobileTools/Simple-Gallery</b></a><br><sub>A premium app for managing and editing your photos, videos, GIFs without ads</sub></td>
-<td align="right"><b>4,032</b></td>
-<td align="right">806</td>
+<td align="right"><b>4,033</b></td>
+<td align="right">807</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nem0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nem0/LumixEngine"><b>nem0/LumixEngine</b></a><br><sub>3D C++ Game Engine - yet another open source game engine</sub></td>
-<td align="right"><b>3,915</b></td>
-<td align="right">447</td>
+<td align="right"><b>3,916</b></td>
+<td align="right">448</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/tomasklaen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasklaen/uosc"><b>tomasklaen/uosc</b></a><br><sub>Feature-rich minimalist proximity-based UI for MPV player.</sub></td>
-<td align="right"><b>3,532</b></td>
+<td align="right"><b>3,537</b></td>
 <td align="right">121</td>
 <td>Lua</td>
 </tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/paths-filter"><b>dorny/paths-filter</b></a><br><sub>Conditionally run actions based on files modified by PR, feature branch or pushed commits</sub></td>
 <td align="right"><b>3,410</b></td>
-<td align="right">395</td>
+<td align="right">394</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -457,17 +457,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
+<td align="right"><b>499</b></td>
+<td align="right">106</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/skiselkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skiselkov/BetterPushbackC"><b>skiselkov/BetterPushbackC</b></a> <sub>archived</sub><br><sub>This is the BetterPushback plugin for X-Plane 11 and X-Plane 12</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">142</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
-<td align="right"><b>497</b></td>
-<td align="right">106</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">44</td>
 <td>Rust</td>
 </tr>
@@ -536,7 +536,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-App-Launcher"><b>SimpleMobileTools/Simple-App-Launcher</b></a><br><sub>A simple holder for favourite apps for quick &amp; easy app launcher icon management</sub></td>
 <td align="right"><b>456</b></td>
-<td align="right">163</td>
+<td align="right">162</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 348 stars; 135 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 348 stars; 144 attributed candidates are tracked.
 - 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

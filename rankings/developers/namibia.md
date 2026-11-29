@@ -753,7 +753,7 @@
 <td align="right">105</td>
 <td><a href="https://github.com/freeman-ipumbu"><img src="https://avatars.githubusercontent.com/u/314159354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freeman-ipumbu"><b>Freeman Ipumbu</b></a><br><sub>&#64;freeman-ipumbu</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/CO.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/CO.json">JSON</a> |
 
 </div>
 
@@ -31,28 +31,28 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/tomasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasr/molokai"><b>tomasr/molokai</b></a><br><sub>Molokai color scheme for Vim</sub></td>
-<td align="right"><b>3,619</b></td>
-<td align="right">1,630</td>
+<td align="right"><b>3,618</b></td>
+<td align="right">1,629</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold"><b>aqlaboratory/openfold</b></a><br><sub>Trainable, memory-efficient, and GPU-friendly PyTorch reproduction of AlphaFold 2</sub></td>
 <td align="right"><b>3,461</b></td>
-<td align="right">704</td>
+<td align="right">703</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/UN-GCPDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UN-GCPDS/qt-material"><b>UN-GCPDS/qt-material</b></a><br><sub>Material inspired stylesheet for PySide2, PySide6, PyQt5 and PyQt6</sub></td>
-<td align="right"><b>2,857</b></td>
+<td align="right"><b>2,858</b></td>
 <td align="right">286</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/santigarcor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santigarcor/laratrust"><b>santigarcor/laratrust</b></a><br><sub>Handle roles and permissions in your Laravel application</sub></td>
-<td align="right"><b>2,273</b></td>
+<td align="right"><b>2,274</b></td>
 <td align="right">380</td>
 <td>PHP</td>
 </tr>
@@ -303,37 +303,37 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>Una nueva vida para la pantalla Android de tu vehículo</sub></td>
+<td align="right"><b>525</b></td>
+<td align="right">80</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/judero01col.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judero01col/GMap.NET"><b>judero01col/GMap.NET</b></a><br><sub>GMap.NET Windows Forms &amp; Presentation is an excellent open source, powerful, free and cross-platform .NET control. Allo…</sub></td>
 <td align="right"><b>517</b></td>
 <td align="right">220</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/botero-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botero-dev/bl_datasmith"><b>botero-dev/bl&#95;datasmith</b></a><br><sub>UE Datasmith importer/exporter for Blender</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/suarezjulian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suarezjulian/WizardPager"><b>suarezjulian/WizardPager</b></a><br><sub>Wizard Pager is a library that provides an example implementation of a Wizard UI on Android, it&#39;s based of Roman Nurik&#39;…</sub></td>
 <td align="right"><b>508</b></td>
 <td align="right">147</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>Una nueva vida para la pantalla Android de tu vehículo</sub></td>
-<td align="right"><b>494</b></td>
-<td align="right">72</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">45</td>
 <td><img src="https://github.com/DeveloperMDCM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeveloperMDCM/Youtube-tools-extension"><b>DeveloperMDCM/Youtube-tools-extension</b></a><br><sub>add extra options to youtube page / añade opciones extras a la pagina de youtube</sub></td>
 <td align="right"><b>488</b></td>
-<td align="right">67</td>
+<td align="right">68</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -346,8 +346,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/asanchezyali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asanchezyali/talking-avatar-with-ai"><b>asanchezyali/talking-avatar-with-ai</b></a><br><sub>This project is a digital human that can talk and listen to you. It uses OpenAI&#39;s GPT to generate responses, OpenAI&#39;s W…</sub></td>
-<td align="right"><b>476</b></td>
-<td align="right">113</td>
+<td align="right"><b>477</b></td>
+<td align="right">112</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/adrianengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianengine/jquery-spectragram"><b>adrianengine/jquery-spectragram</b></a> <sub>archived</sub><br><sub>A jQuery plugin using the Instagram Basic Display API to fetch and display user photo feeds inside a list or any contai…</sub></td>
 <td align="right"><b>452</b></td>
-<td align="right">136</td>
+<td align="right">135</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 283 stars; 122 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 283 stars; 129 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

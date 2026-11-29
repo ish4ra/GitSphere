@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 25 Nov 2026 | <a href="../data/IR.json">JSON</a> |
+| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/IR.json">JSON</a> |
 
 </div>
 
@@ -52,8 +52,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/NovaWorker"><b>IRNova/NovaWorker</b></a><br><sub>Nova — A self-hosted Cloudflare Worker proxy with a web panel, subscription management, and Telegram bot integration.</sub></td>
-<td align="right"><b>3,459</b></td>
-<td align="right">837</td>
+<td align="right"><b>3,460</b></td>
+<td align="right">838</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -422,17 +422,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/Incognito-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Incognito-Coder/tx-ui"><b>Incognito-Coder/tx-ui</b></a><br><sub>Advanced Xray Panel Support Multi Protocols</sub></td>
+<td align="right"><b>498</b></td>
+<td align="right">91</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/warpkey"><b>ircfspace/warpkey</b></a> <sub>archived</sub><br><sub>WARP+ Keys Collector</sub></td>
 <td align="right"><b>494</b></td>
 <td align="right">123</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/Incognito-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Incognito-Coder/tx-ui"><b>Incognito-Coder/tx-ui</b></a><br><sub>Advanced Xray Panel Support Multi Protocols</sub></td>
-<td align="right"><b>492</b></td>
-<td align="right">91</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -459,12 +459,12 @@
 <td align="right">63</td>
 <td><img src="https://github.com/mnwato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnwato/tradingview-scraper"><b>mnwato/tradingview-scraper</b></a><br><sub>This is a tool to scrape everything on https://tradingview.com &lt;Thank to contributers&gt;</sub></td>
 <td align="right"><b>457</b></td>
-<td align="right">106</td>
+<td align="right">105</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/TeleKiller"><b>ultrasecurity/TeleKiller</b></a><br><sub>A Tools Session Hijacking And Stealer Local Passcode Telegram Windows</sub></td>
+<td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/TeleKiller"><b>ultrasecurity/TeleKiller</b></a> <sub>archived</sub><br><sub>A Tools Session Hijacking And Stealer Local Passcode Telegram Windows</sub></td>
 <td align="right"><b>456</b></td>
 <td align="right">103</td>
 <td>Python</td>
@@ -479,21 +479,21 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/macan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macan-dev/EasySNI"><b>macan-dev/EasySNI</b></a><br><sub>Bypass censorships using Go Lang</sub></td>
-<td align="right"><b>453</b></td>
-<td align="right">84</td>
+<td align="right"><b>454</b></td>
+<td align="right">83</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/a-shygun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-shygun/Terrascope"><b>a-shygun/Terrascope</b></a><br><sub>Braille-rendered terminal world map with live weather, aircraft, earthquakes, and day/night layers.</sub></td>
 <td align="right"><b>453</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/HirbodBehnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HirbodBehnam/Shadowsocks-Cloak-Installer"><b>HirbodBehnam/Shadowsocks-Cloak-Installer</b></a><br><sub>A one-key script to setup Cloak plugin with Shadowsocks on your server</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">96</td>
 <td>Shell</td>
 </tr>

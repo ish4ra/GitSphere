@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 26 Nov 2026 | <a href="../data/IM.json">JSON</a> |
+| 🟡 Provisional | **6** | 26 Nov 2026 | <a href="../data/IM.json">JSON</a> |
 
 </div>
 
@@ -56,6 +56,13 @@
 <td align="right">93</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/lproven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lproven/usb-dos"><b>lproven/usb-dos</b></a><br><sub>Usable DOS-based live USB media</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">3</td>
+<td>Batchfile</td>
+</tr>
 </tbody>
 </table>
 
@@ -64,8 +71,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 343 stars; 5 attributed candidates are tracked.
-- 120 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 220 stars; 6 attributed candidates are tracked.
+- 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 4 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

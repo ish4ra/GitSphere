@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/Doe-P"><img src="https://avatars.githubusercontent.com/u/86103003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doe-P"><b>Doe</b></a><br><sub>&#64;Doe-P</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>

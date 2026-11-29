@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 26 Nov 2026 | <a href="../data/ES.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/ES.json">JSON</a> |
 
 </div>
 
@@ -514,29 +514,29 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/IAHispano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IAHispano/Applio"><b>IAHispano/Applio</b></a><br><sub>A simple, high-quality voice conversion tool focused on ease of use and performance.</sub></td>
-<td align="right"><b>4,079</b></td>
-<td align="right">639</td>
+<td align="right"><b>4,094</b></td>
+<td align="right">642</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/mcuadros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcuadros/ofelia"><b>mcuadros/ofelia</b></a><br><sub>A docker job scheduler (aka. crontab for docker)</sub></td>
-<td align="right"><b>4,038</b></td>
-<td align="right">211</td>
-<td>Go</td>
+<td><img src="https://github.com/rebelytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebelytics/one-skill-to-rule-them-all"><b>rebelytics/one-skill-to-rule-them-all</b></a><br><sub>The meta-skill that improves your skills, including itself. Turns the corrections, judgement calls and repeated workflo…</sub></td>
+<td align="right"><b>4,058</b></td>
+<td align="right">405</td>
+<td>Markdown</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/rebelytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebelytics/one-skill-to-rule-them-all"><b>rebelytics/one-skill-to-rule-them-all</b></a><br><sub>The meta-skill that improves your skills, including itself. Turns the corrections, judgement calls and repeated workflo…</sub></td>
-<td align="right"><b>4,028</b></td>
-<td align="right">399</td>
-<td>Markdown</td>
+<td><img src="https://github.com/mcuadros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcuadros/ofelia"><b>mcuadros/ofelia</b></a><br><sub>A docker job scheduler (aka. crontab for docker)</sub></td>
+<td align="right"><b>4,037</b></td>
+<td align="right">211</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/mysticaltech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mysticaltech/terraform-hcloud-kube-hetzner"><b>mysticaltech/terraform-hcloud-kube-hetzner</b></a><br><sub>Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command!</sub></td>
 <td align="right"><b>3,949</b></td>
-<td align="right">556</td>
+<td align="right">555</td>
 <td>HCL</td>
 </tr>
 <tr>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/gonzalezreal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gonzalezreal/swift-markdown-ui"><b>gonzalezreal/swift-markdown-ui</b></a><br><sub>Maintenance mode — new development in Textual: https://github.com/gonzalezreal/textual</sub></td>
-<td align="right"><b>3,937</b></td>
+<td align="right"><b>3,939</b></td>
 <td align="right">559</td>
 <td>Swift</td>
 </tr>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/pwntester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwntester/ysoserial.net"><b>pwntester/ysoserial.net</b></a><br><sub>Deserialization payload generator for a variety of .NET formatters</sub></td>
-<td align="right"><b>3,812</b></td>
+<td align="right"><b>3,814</b></td>
 <td align="right">527</td>
 <td>C#</td>
 </tr>
@@ -576,50 +576,50 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/Ereza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ereza/CustomActivityOnCrash"><b>Ereza/CustomActivityOnCrash</b></a><br><sub>Android library that allows launching a custom activity when your app crashes, instead of showing the hated &quot;Unfortunat…</sub></td>
-<td align="right"><b>3,750</b></td>
-<td align="right">539</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><img src="https://github.com/AtalayaLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtalayaLabs/OxiCloud"><b>AtalayaLabs/OxiCloud</b></a><br><sub>☁️ Ultra-fast, secure &amp; lightweight self-hosted cloud storage — your files, photos, calendars &amp; contacts, all in one pl…</sub></td>
-<td align="right"><b>3,750</b></td>
+<td align="right"><b>3,755</b></td>
 <td align="right">200</td>
 <td>Rust</td>
 </tr>
 <tr>
+<td align="right">81</td>
+<td><img src="https://github.com/Ereza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ereza/CustomActivityOnCrash"><b>Ereza/CustomActivityOnCrash</b></a><br><sub>Android library that allows launching a custom activity when your app crashes, instead of showing the hated &quot;Unfortunat…</sub></td>
+<td align="right"><b>3,748</b></td>
+<td align="right">539</td>
+<td>Java</td>
+</tr>
+<tr>
 <td align="right">82</td>
+<td><img src="https://github.com/wesammustafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wesammustafa/Claude-Code-Quest"><b>wesammustafa/Claude-Code-Quest</b></a><br><sub>Claude Code guide in three levels, Beginner to Advanced: hands-on lessons with checked exercises, every volatile fact c…</sub></td>
+<td align="right"><b>3,737</b></td>
+<td align="right">418</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/ctubio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctubio/Krypto-trading-bot"><b>ctubio/Krypto-trading-bot</b></a><br><sub>Self-hosted crypto trading bot (automated high frequency market making) written in C++</sub></td>
 <td align="right"><b>3,736</b></td>
 <td align="right">827</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">83</td>
-<td><img src="https://github.com/wesammustafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wesammustafa/Claude-Code-Quest"><b>wesammustafa/Claude-Code-Quest</b></a><br><sub>Claude Code guide in three levels, Beginner to Advanced: hands-on lessons with checked exercises, every volatile fact c…</sub></td>
-<td align="right"><b>3,729</b></td>
-<td align="right">419</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">84</td>
 <td><img src="https://github.com/dreamingechoes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreamingechoes/awesome-mental-health"><b>dreamingechoes/awesome-mental-health</b></a><br><sub>A curated list of awesome articles, websites and resources about mental health in the software industry.</sub></td>
-<td align="right"><b>3,698</b></td>
+<td align="right"><b>3,699</b></td>
 <td align="right">222</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/D3Ext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D3Ext/aesthetic-wallpapers"><b>D3Ext/aesthetic-wallpapers</b></a><br><sub>An awesome collection of aesthetic wallpapers</sub></td>
-<td align="right"><b>3,695</b></td>
+<td align="right"><b>3,699</b></td>
 <td align="right">177</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/httptoolkit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/httptoolkit/httptoolkit"><b>httptoolkit/httptoolkit</b></a><br><sub>HTTP Toolkit is a beautiful &amp; open-source tool for debugging, testing and building with HTTP(S) on Windows, Linux &amp; Mac…</sub></td>
-<td align="right"><b>3,678</b></td>
+<td align="right"><b>3,677</b></td>
 <td align="right">124</td>
 <td>—</td>
 </tr>
@@ -640,7 +640,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/mrcodedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrcodedev/frontend-developer-resources"><b>mrcodedev/frontend-developer-resources</b></a><br><sub>Recursos gratuitos para empezar a ser un Frontend Developer o ampliar conocimientos</sub></td>
-<td align="right"><b>3,528</b></td>
+<td align="right"><b>3,527</b></td>
 <td align="right">466</td>
 <td>—</td>
 </tr>
@@ -648,34 +648,34 @@
 <td align="right">90</td>
 <td><img src="https://github.com/krakjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krakjoe/pthreads"><b>krakjoe/pthreads</b></a> <sub>archived</sub><br><sub>Threading for PHP - Share Nothing, Do Everything :)</sub></td>
 <td align="right"><b>3,440</b></td>
-<td align="right">493</td>
+<td align="right">492</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/axel-download-accelerator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axel-download-accelerator/axel"><b>axel-download-accelerator/axel</b></a><br><sub>Lightweight CLI download accelerator</sub></td>
-<td align="right"><b>3,431</b></td>
-<td align="right">311</td>
+<td align="right"><b>3,433</b></td>
+<td align="right">312</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/pwntester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwntester/octo.nvim"><b>pwntester/octo.nvim</b></a><br><sub>Edit and review GitHub issues and pull requests from the comfort of your favorite editor</sub></td>
-<td align="right"><b>3,411</b></td>
-<td align="right">255</td>
+<td align="right"><b>3,414</b></td>
+<td align="right">254</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/deivid-rodriguez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deivid-rodriguez/byebug"><b>deivid-rodriguez/byebug</b></a><br><sub>Debugging in Ruby</sub></td>
 <td align="right"><b>3,354</b></td>
-<td align="right">329</td>
+<td align="right">328</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/aleixrodriala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleixrodriala/wa-tunnel"><b>aleixrodriala/wa-tunnel</b></a><br><sub>Tunneling Internet traffic over Whatsapp</sub></td>
-<td align="right"><b>3,347</b></td>
+<td align="right"><b>3,346</b></td>
 <td align="right">165</td>
 <td>JavaScript</td>
 </tr>
@@ -696,28 +696,28 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/guillermolg00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillermolg00/morphicons"><b>guillermolg00/morphicons</b></a><br><sub>Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 K…</sub></td>
-<td align="right"><b>3,249</b></td>
-<td align="right">101</td>
+<td align="right"><b>3,255</b></td>
+<td align="right">102</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/D3Ext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D3Ext/WEF"><b>D3Ext/WEF</b></a><br><sub>Wi-Fi Exploitation Framework</sub></td>
-<td align="right"><b>3,245</b></td>
+<td align="right"><b>3,246</b></td>
 <td align="right">319</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/TheCruZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCruZ/kdmapper"><b>TheCruZ/kdmapper</b></a><br><sub>KDMapper is a simple tool that exploits iqvw64e.sys Intel driver to manually map non-signed drivers in memory</sub></td>
-<td align="right"><b>3,224</b></td>
-<td align="right">685</td>
+<td align="right"><b>3,239</b></td>
+<td align="right">688</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/pedroCabrera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedroCabrera/PyFlow"><b>pedroCabrera/PyFlow</b></a><br><sub>Visual scripting framework for python</sub></td>
-<td align="right"><b>3,206</b></td>
+<td align="right"><b>3,205</b></td>
 <td align="right">387</td>
 <td>Python</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,206 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,205 stars; 150 attributed candidates are tracked.
 - 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

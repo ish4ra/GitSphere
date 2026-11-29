@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 26 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **22** | 26 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS"><b>NASA-AMMOS/3DTilesRendererJS</b></a><br><sub>Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f</sub></td>
-<td align="right"><b>2,547</b></td>
-<td align="right">436</td>
+<td align="right"><b>2,549</b></td>
+<td align="right">437</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -168,6 +168,13 @@
 <td align="right">47</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/NuruProgramming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NuruProgramming/Nuru"><b>NuruProgramming/Nuru</b></a><br><sub>A Swahili Programming Language built from the ground up</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">39</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,7 +183,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 240 stars; 21 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 220 stars; 22 attributed candidates are tracked.
 - 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -130,20 +130,20 @@
 <td align="right">16</td>
 <td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/dnmp"><b>garylab/dnmp</b></a><br><sub>Docker LNMP (Nginx, PHP7/PHP5, MySQL, Redis)</sub></td>
 <td align="right"><b>4,080</b></td>
-<td align="right">1,400</td>
+<td align="right">1,399</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/TarrySingh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials"><b>TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials</b></a><br><sub>Synapsa Commons: free, hands-on AI courses that run anywhere (Colab, Kaggle, Binder, Codespaces, Jupyter). EU AI Act co…</sub></td>
-<td align="right"><b>4,027</b></td>
-<td align="right">1,617</td>
+<td align="right"><b>4,030</b></td>
+<td align="right">1,616</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/anmol098.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anmol098/waka-readme-stats"><b>anmol098/waka-readme-stats</b></a><br><sub>This GitHub action helps to add cool dev metrics to your github profile Readme</sub></td>
-<td align="right"><b>4,011</b></td>
+<td align="right"><b>4,010</b></td>
 <td align="right">654</td>
 <td>Python</td>
 </tr>
@@ -164,29 +164,29 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/morethanwords.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morethanwords/tweb"><b>morethanwords/tweb</b></a><br><sub>Telegram Web K, GPL v3</sub></td>
-<td align="right"><b>2,742</b></td>
-<td align="right">1,045</td>
+<td align="right"><b>2,745</b></td>
+<td align="right">1,049</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/arasatasaygin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arasatasaygin/openlogos"><b>arasatasaygin/openlogos</b></a><br><sub>Free logos for open source projects</sub></td>
 <td align="right"><b>2,590</b></td>
-<td align="right">65</td>
+<td align="right">64</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/saleem-hadad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saleem-hadad/larecipe"><b>saleem-hadad/larecipe</b></a><br><sub>✏️ LaRecipe lives inside your Laravel app. Your coding agents write the docs and update them with every change. People…</sub></td>
-<td align="right"><b>2,530</b></td>
+<td align="right"><b>2,529</b></td>
 <td align="right">268</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Dive-into-Claude-Code"><b>VILA-Lab/Dive-into-Claude-Code</b></a><br><sub>A Systematic Analysis and Discussion of Claude Code for Designing Today&#39;s and Future AI Agent Systems</sub></td>
-<td align="right"><b>2,258</b></td>
-<td align="right">337</td>
+<td align="right"><b>2,263</b></td>
+<td align="right">335</td>
 <td>—</td>
 </tr>
 <tr>

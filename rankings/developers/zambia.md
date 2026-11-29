@@ -254,17 +254,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/sjtgs"><img src="https://avatars.githubusercontent.com/u/7236041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjtgs"><b>Joshua Chipile</b></a><br><sub>&#64;sjtgs</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">69</td>
-<td><sub>ZAMBIA</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/engineervix"><img src="https://avatars.githubusercontent.com/u/7713776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engineervix"><b>Victor Miti</b></a><br><sub>&#64;engineervix</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">127</td>
 <td><sub>Lusaka, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/sjtgs"><img src="https://avatars.githubusercontent.com/u/7236041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjtgs"><b>Joshua Chipile</b></a><br><sub>&#64;sjtgs</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">69</td>
+<td><sub>ZAMBIA</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>

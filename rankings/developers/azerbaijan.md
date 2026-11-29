@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/eldarlrd"><img src="https://avatars.githubusercontent.com/u/95304986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eldarlrd"><b>Eldar Paşazadə</b></a><br><sub>&#64;eldarlrd</sub></td>
-<td align="right"><b>1,154</b></td>
+<td align="right"><b>1,158</b></td>
 <td align="right">25</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/gojayevmurad"><img src="https://avatars.githubusercontent.com/u/113782677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gojayevmurad"><b>Murad Gojayev</b></a><br><sub>&#64;gojayevmurad</sub></td>
-<td align="right"><b>933</b></td>
-<td align="right">3</td>
+<td align="right"><b>932</b></td>
+<td align="right">4</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
@@ -289,24 +289,24 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/capwan"><img src="https://avatars.githubusercontent.com/u/56510976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/capwan"><b>Rahman Samadzada</b></a><br><sub>&#64;capwan</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">36</td>
-<td><sub>Baku,Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/nadjafov05"><img src="https://avatars.githubusercontent.com/u/67289560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadjafov05"><b>Parviz Najafov</b></a><br><sub>&#64;nadjafov05</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">9</td>
 <td><sub>Baku,Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/rvsul"><img src="https://avatars.githubusercontent.com/u/79022070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rvsul"><b>Rasul Agasiyev</b></a><br><sub>&#64;rvsul</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">36</td>
 <td><sub>Baku, Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/capwan"><img src="https://avatars.githubusercontent.com/u/56510976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/capwan"><b>Rahman Samadzada</b></a><br><sub>&#64;capwan</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">36</td>
+<td><sub>Baku,Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>

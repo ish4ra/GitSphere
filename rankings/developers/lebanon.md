@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 22 Nov 2026 | <a href="../../data/developers/LB.json">JSON</a> |
+| 🟡 Provisional | **402** | 23 Nov 2026 | <a href="../../data/developers/LB.json">JSON</a> |
 
 </div>
 
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/mohamedsoufan"><img src="https://avatars.githubusercontent.com/u/12057532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedsoufan"><b>Mohamed Soufan</b></a><br><sub>&#64;mohamedsoufan</sub></td>
-<td align="right"><b>113</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">8</td>
 <td><sub>Beirut</sub></td>
 </tr>
@@ -340,7 +340,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/Jpzero21"><img src="https://avatars.githubusercontent.com/u/44164731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jpzero21"><b>Jean Paul Khawam</b></a><br><sub>&#64;Jpzero21</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>

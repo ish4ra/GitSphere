@@ -151,14 +151,14 @@
 <td align="right">19</td>
 <td><img src="https://github.com/ketoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ketoo/NoahGameFrame"><b>ketoo/NoahGameFrame</b></a><br><sub>A fast, scalable, distributed game server engine/framework for C++, include the actor library, network library, can be…</sub></td>
 <td align="right"><b>4,172</b></td>
-<td align="right">1,110</td>
+<td align="right">1,109</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/nrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nrc/r4cppp"><b>nrc/r4cppp</b></a><br><sub>Rust for C++ programmers</sub></td>
 <td align="right"><b>3,897</b></td>
-<td align="right">300</td>
+<td align="right">299</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -185,22 +185,22 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/benhoyt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benhoyt/inih"><b>benhoyt/inih</b></a><br><sub>Simple .INI file parser in C, good for embedded systems</sub></td>
-<td align="right"><b>3,070</b></td>
+<td align="right"><b>3,072</b></td>
 <td align="right">584</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/kyrolabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyrolabs/awesome-agents"><b>kyrolabs/awesome-agents</b></a><br><sub>🤖 Awesome list of AI Agents</sub></td>
-<td align="right"><b>3,015</b></td>
-<td align="right">1,024</td>
+<td align="right"><b>3,021</b></td>
+<td align="right">1,035</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Taiko2k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taiko2k/Tauon"><b>Taiko2k/Tauon</b></a><br><sub>Music player from another galaxy :milky&#95;way:</sub></td>
-<td align="right"><b>2,996</b></td>
-<td align="right">171</td>
+<td align="right"><b>3,002</b></td>
+<td align="right">172</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -227,8 +227,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/rusq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rusq/slackdump"><b>rusq/slackdump</b></a><br><sub>Save or export your private and public Slack messages, threads, files, and users locally without admin privileges.</sub></td>
-<td align="right"><b>2,883</b></td>
-<td align="right">179</td>
+<td align="right"><b>2,885</b></td>
+<td align="right">178</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mikespook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikespook/Learning-Go-zh-cn"><b>mikespook/Learning-Go-zh-cn</b></a><br><sub>一本学习 Go 语言的免费电子书。</sub></td>
-<td align="right"><b>2,638</b></td>
+<td align="right"><b>2,639</b></td>
 <td align="right">530</td>
 <td>Go</td>
 </tr>
@@ -255,22 +255,22 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ahwootech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahwootech/BRUTAL"><b>ahwootech/BRUTAL</b></a><br><sub>A free, open source C# framework for making games, or your own game engine. Direct access to native APIs and Vulkan, wi…</sub></td>
-<td align="right"><b>2,557</b></td>
+<td align="right"><b>2,572</b></td>
 <td align="right">175</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/alangrainger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alangrainger/immich-public-proxy"><b>alangrainger/immich-public-proxy</b></a><br><sub>Share your Immich photos and albums in a safe way without exposing your Immich instance to the public.</sub></td>
-<td align="right"><b>2,462</b></td>
+<td align="right"><b>2,467</b></td>
 <td align="right">98</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/elalish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elalish/manifold"><b>elalish/manifold</b></a><br><sub>Geometry library for topological robustness</sub></td>
-<td align="right"><b>2,441</b></td>
-<td align="right">293</td>
+<td align="right"><b>2,451</b></td>
+<td align="right">295</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -290,21 +290,21 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-mlp"><b>ageron/handson-mlp</b></a><br><sub>A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python us…</sub></td>
-<td align="right"><b>2,278</b></td>
-<td align="right">710</td>
+<td align="right"><b>2,284</b></td>
+<td align="right">712</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/paulkinzett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulkinzett/toolbar"><b>paulkinzett/toolbar</b></a><br><sub>A tooltip style toolbar jQuery plugin</sub></td>
-<td align="right"><b>2,266</b></td>
+<td align="right"><b>2,265</b></td>
 <td align="right">311</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/meganz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meganz/MEGAcmd"><b>meganz/MEGAcmd</b></a><br><sub>Command Line Interactive and Scriptable Application to access MEGA</sub></td>
-<td align="right"><b>2,235</b></td>
+<td align="right"><b>2,236</b></td>
 <td align="right">430</td>
 <td>C++</td>
 </tr>

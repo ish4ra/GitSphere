@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 25 Nov 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **23** | 26 Nov 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling"><b>FullAgent/fulling</b></a><br><sub>Fulling is an AI-powered Full-stack Engineer Agent. Built with Next.js, Claude, shadcn/ui, and PostgreSQL. Use kubernet…</sub></td>
-<td align="right"><b>2,447</b></td>
+<td align="right"><b>2,445</b></td>
 <td align="right">234</td>
 <td>TypeScript</td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-tabnine"><b>neoclide/coc-tabnine</b></a> <sub>archived</sub><br><sub>Tabnine integration of coc.nvim</sub></td>
-<td align="right"><b>456</b></td>
+<td align="right"><b>455</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
@@ -168,6 +168,20 @@
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/VPay"><b>Vpay-Collection/VPay</b></a><br><sub>个人第四方收款方案</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">73</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-highlight"><b>neoclide/coc-highlight</b></a><br><sub>Document highlight and document colors LSP support for coc.nvim</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">11</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,9 +190,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 240 stars; 21 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 226 stars; 23 attributed candidates are tracked.
 - 44 multi-repository owners are queued for expansion.
-- **Location discovery:** term 7 of 34 in round 1.
+- **Location discovery:** term 10 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

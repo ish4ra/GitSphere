@@ -1670,7 +1670,7 @@
 <td align="right">236</td>
 <td><a href="https://github.com/turuuzbi"><img src="https://avatars.githubusercontent.com/u/141988827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turuuzbi"><b>tuuk</b></a><br><sub>&#64;turuuzbi</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Mongolia, Ulaanbaatar</sub></td>
 </tr>
 <tr>

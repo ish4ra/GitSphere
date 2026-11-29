@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 26 Nov 2026 | <a href="../data/HN.json">JSON</a> |
+| 🟡 Provisional | **4** | 26 Nov 2026 | <a href="../data/HN.json">JSON</a> |
 
 </div>
 
@@ -42,6 +42,13 @@
 <td align="right">99</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/Mobile.BuildTools"><b>dansiegel/Mobile.BuildTools</b></a><br><sub>The Mobile.BuildTools makes it easier to develop code bases in a clean, consistent, secure, and configurable way. Deter…</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">28</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -50,8 +57,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 397 stars; 3 attributed candidates are tracked.
-- 114 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 224 stars; 4 attributed candidates are tracked.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

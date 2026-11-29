@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **57** | 25 Nov 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **60** | 26 Nov 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mars/create-react-app-buildpack"><b>mars/create-react-app-buildpack</b></a> <sub>archived</sub><br><sub>⚛️ Heroku Buildpack for create-react-app: static hosting for React.js web apps</sub></td>
-<td align="right"><b>3,232</b></td>
+<td align="right"><b>3,231</b></td>
 <td align="right">626</td>
 <td>Shell</td>
 </tr>
@@ -73,15 +73,15 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvp/uhubctl"><b>mvp/uhubctl</b></a><br><sub>uhubctl - USB hub per-port power control</sub></td>
-<td align="right"><b>2,869</b></td>
-<td align="right">263</td>
+<td align="right"><b>2,879</b></td>
+<td align="right">265</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/MotionPlanning"><b>zhm-real/MotionPlanning</b></a><br><sub>Motion planning algorithms commonly used on autonomous vehicles. (path planning + path tracking)</sub></td>
 <td align="right"><b>2,766</b></td>
-<td align="right">640</td>
+<td align="right">639</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-backup"><b>Androz2091/discord-backup</b></a><br><sub>📦 Complete framework to facilitate server backup using discord.js v13</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">86</td>
 <td>TypeScript</td>
 </tr>
@@ -420,6 +420,27 @@
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-music-bot"><b>Androz2091/discord-music-bot</b></a><br><sub>The perfect music bot for your Discord server! 🤘</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">120</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/anthonyshort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthonyshort/idiomatic-sass"><b>anthonyshort/idiomatic-sass</b></a><br><sub>Principles for writing consistent, clean, friendly Sass</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">13</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/thealeksandr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thealeksandr/PFLockScreen-Android"><b>thealeksandr/PFLockScreen-Android</b></a></td>
+<td align="right"><b>217</b></td>
+<td align="right">78</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -428,8 +449,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 238 stars; 57 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 217 stars; 60 attributed candidates are tracked.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

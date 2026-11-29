@@ -5,7 +5,7 @@
 "country": {"code":"VC","name":"St. Vincent & Grenadines","slug":"st-vincent-grenadines"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":42,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":42,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":34,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQyODM4OTM=","login":"karimcambridge","name":"Karim Cambridge","url":"https://github.com/karimcambridge","avatarUrl":"https://avatars.githubusercontent.com/u/4283893?s=80&v=4","followers":147,"publicRepos":45,"location":"Saint Vincent & the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-26"},
   {"rank":2,"id":"U_kgDOBxFB7w","login":"lihadaway","name":"Leslie","url":"https://github.com/lihadaway","avatarUrl":"https://avatars.githubusercontent.com/u/118571503?s=80&v=4","followers":15,"publicRepos":2,"location":"Saint Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27"},
@@ -44,14 +44,14 @@
   {"rank":35,"id":"U_kgDOEyt8bg","login":"m5os1owemt2e","name":"Eric Lopez","url":"https://github.com/m5os1owemt2e","avatarUrl":"https://avatars.githubusercontent.com/u/321617006?s=80&v=4","followers":0,"publicRepos":0,"location":"Boydburgh, Saint Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-28"},
   {"rank":36,"id":"U_kgDOB1MmXg","login":"meniads-dev","name":"Meniads Dev Team","url":"https://github.com/meniads-dev","avatarUrl":"https://avatars.githubusercontent.com/u/122889822?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-28"},
   {"rank":37,"id":"U_kgDODOa37g","login":"Natalya-15","name":"Natalya Nanton","url":"https://github.com/Natalya-15","avatarUrl":"https://avatars.githubusercontent.com/u/216446958?s=80&v=4","followers":0,"publicRepos":0,"location":"St. Vincent & Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-28"},
-  {"rank":38,"id":"U_kgDOCzDnXQ","login":"nichecrafts","name":"nichecrafts studio","url":"https://github.com/nichecrafts","avatarUrl":"https://avatars.githubusercontent.com/u/187754333?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
-  {"rank":39,"id":"MDQ6VXNlcjczODQwNzAy","login":"ShemarJohn","name":"Shemar John","url":"https://github.com/ShemarJohn","avatarUrl":"https://avatars.githubusercontent.com/u/73840702?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
-  {"rank":40,"id":"U_kgDOBqkLdQ","login":"sonaev","name":"Maddy","url":"https://github.com/sonaev","avatarUrl":"https://avatars.githubusercontent.com/u/111741813?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Vincent And The Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
-  {"rank":41,"id":"U_kgDOEVLtwg","login":"StealthEX-crypto","name":"StealthEX","url":"https://github.com/StealthEX-crypto","avatarUrl":"https://avatars.githubusercontent.com/u/290647490?s=80&v=4","followers":0,"publicRepos":0,"location":"Kingstown, St. Vincent & Grenadines","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-24"},
-  {"rank":42,"id":"U_kgDOEXVhqQ","login":"vintra-dev","name":"Vintra Development","url":"https://github.com/vintra-dev","avatarUrl":"https://avatars.githubusercontent.com/u/292905385?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"}
+  {"rank":38,"id":"U_kgDOCzDnXQ","login":"nichecrafts","name":"nichecrafts studio","url":"https://github.com/nichecrafts","avatarUrl":"https://avatars.githubusercontent.com/u/187754333?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"},
+  {"rank":39,"id":"MDQ6VXNlcjczODQwNzAy","login":"ShemarJohn","name":"Shemar John","url":"https://github.com/ShemarJohn","avatarUrl":"https://avatars.githubusercontent.com/u/73840702?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"},
+  {"rank":40,"id":"U_kgDOBqkLdQ","login":"sonaev","name":"Maddy","url":"https://github.com/sonaev","avatarUrl":"https://avatars.githubusercontent.com/u/111741813?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Vincent And The Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"},
+  {"rank":41,"id":"U_kgDOEVLtwg","login":"StealthEX-crypto","name":"StealthEX","url":"https://github.com/StealthEX-crypto","avatarUrl":"https://avatars.githubusercontent.com/u/290647490?s=80&v=4","followers":0,"publicRepos":0,"location":"Kingstown, St. Vincent & Grenadines","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-29"},
+  {"rank":42,"id":"U_kgDOEXVhqQ","login":"vintra-dev","name":"Vintra Development","url":"https://github.com/vintra-dev","avatarUrl":"https://avatars.githubusercontent.com/u/292905385?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "d77accc9ab337676",
-"updatedAt": "2026-11-28T20:39:58.171Z",
+"contentHash": "4fa8e067ff9569d9",
+"updatedAt": "2026-11-29T01:56:31.100Z",
 "verifiedOn": "2026-11-24",
-"generatedAt": "2026-11-28T20:39:58.171Z"
+"generatedAt": "2026-11-29T01:56:31.100Z"
 }

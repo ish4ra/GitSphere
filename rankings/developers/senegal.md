@@ -535,7 +535,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/abdoufermat5"><img src="https://avatars.githubusercontent.com/u/46114803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoufermat5"><b>Abdou</b></a><br><sub>&#64;abdoufermat5</sub></td>
-<td align="right"><b>44</b></td>
+<td align="right"><b>43</b></td>
 <td align="right">22</td>
 <td><sub>Senegal</sub></td>
 </tr>
@@ -835,45 +835,45 @@
 </tr>
 <tr>
 <td align="right">117</td>
-<td><a href="https://github.com/utachicodes"><img src="https://avatars.githubusercontent.com/u/147827751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utachicodes"><b>Abdoullah Ndao</b></a><br><sub>&#64;utachicodes</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">94</td>
-<td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
 <td><a href="https://github.com/saloum45"><img src="https://avatars.githubusercontent.com/u/64892800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saloum45"><b>Salem DEV</b></a><br><sub>&#64;saloum45</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">89</td>
 <td><sub>SENEGAL/DAKAR</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">118</td>
 <td><a href="https://github.com/id-dev3"><img src="https://avatars.githubusercontent.com/u/86023332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/id-dev3"><b>Idrissa Diallo</b></a><br><sub>&#64;id-dev3</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">41</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">119</td>
 <td><a href="https://github.com/dabrahim"><img src="https://avatars.githubusercontent.com/u/21107734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dabrahim"><b>Ibrahima NDIAYE</b></a><br><sub>&#64;dabrahim</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">11</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">120</td>
 <td><a href="https://github.com/papesaliouka"><img src="https://avatars.githubusercontent.com/u/77701432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papesaliouka"><b>Pape Saliou Ka</b></a><br><sub>&#64;papesaliouka</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">107</td>
 <td><sub>senegal</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">121</td>
 <td><a href="https://github.com/lionnelpat"><img src="https://avatars.githubusercontent.com/u/20041588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lionnelpat"><b>Lionnel Patrick</b></a><br><sub>&#64;lionnelpat</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">97</td>
 <td><sub>Dakar - Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">122</td>
+<td><a href="https://github.com/utachicodes"><img src="https://avatars.githubusercontent.com/u/147827751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utachicodes"><b>Abdoullah Ndao</b></a><br><sub>&#64;utachicodes</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">95</td>
+<td><sub>Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">123</td>

@@ -5,7 +5,7 @@
 "country": {"code":"FR","name":"France","slug":"france"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":7222,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":40,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":7222,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":40,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQ_KVhA","name":"rtk","nameWithOwner":"rtk-ai/rtk","url":"https://github.com/rtk-ai/rtk","description":"CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies","stars":88103,"forks":5666,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-01-22T16:54:16Z","pushedAt":"2026-11-28T19:56:23Z","archived":false,"owner":{"login":"rtk-ai","name":"rtk-ai","type":"Organization","url":"https://github.com/rtk-ai","location":"France","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMjA2NzUyMQ==","name":"imgui","nameWithOwner":"ocornut/imgui","url":"https://github.com/ocornut/imgui","description":"Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies","stars":77278,"forks":12115,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2014-07-21T14:29:47Z","pushedAt":"2026-11-27T13:18:01Z","archived":false,"owner":{"login":"ocornut","name":"omar","type":"User","url":"https://github.com/ocornut","location":"Paris, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-28"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJ-L2Nw","name":"immich-go","nameWithOwner":"simulot/immich-go","url":"https://github.com/simulot/immich-go","description":"An alternative to the immich-CLI command that doesn't depend on nodejs installation. It tries its best for importing google photos takeout archives.","stars":7243,"forks":286,"primaryLanguage":"Go","license":{"spdxId":"AGPL-3.0"},"createdAt":"2023-07-21T14:52:04Z","pushedAt":"2026-11-14T18:25:12Z","archived":false,"owner":{"login":"simulot","name":"Jean François CASSAN","type":"User","url":"https://github.com/simulot","location":"Paris area, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-28"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk1ODgzNTcwMw==","name":"wstunnel","nameWithOwner":"erebe/wstunnel","url":"https://github.com/erebe/wstunnel","description":"Tunnel all your traffic over Websocket or HTTP2 - Bypass firewalls/DPI - Static binary available","stars":7222,"forks":590,"primaryLanguage":"Rust","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2016-05-14T23:58:43Z","pushedAt":"2026-11-24T13:06:12Z","archived":false,"owner":{"login":"erebe","name":"Erèbe - Romain Gerard","type":"User","url":"https://github.com/erebe","location":"Paris","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "b115ea759fec0524",
-"updatedAt": "2026-11-28T20:39:58.171Z",
+"contentHash": "7c484beb28b9217d",
+"updatedAt": "2026-11-29T01:56:31.100Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-28T20:39:58.171Z"
+"generatedAt": "2026-11-29T01:56:31.100Z"
 }

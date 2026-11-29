@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Ahmadfils"><img src="https://avatars.githubusercontent.com/u/106875358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadfils"><b>Ahmadfils</b></a><br><sub>&#64;Ahmadfils</sub></td>
-<td align="right"><b>70</b></td>
+<td align="right"><b>71</b></td>
 <td align="right">37</td>
 <td><sub>Bujumbura-Burundi</sub></td>
 </tr>
@@ -758,24 +758,24 @@
 </tr>
 <tr>
 <td align="right">106</td>
+<td><a href="https://github.com/Evran0"><img src="https://avatars.githubusercontent.com/u/129213161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Evran0"><b>Eddy Poli</b></a><br><sub>&#64;Evran0</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">64</td>
+<td><sub>Bujumbura, Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">107</td>
 <td><a href="https://github.com/clevercreativeofficial"><img src="https://avatars.githubusercontent.com/u/107514372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clevercreativeofficial"><b>Clever Creative</b></a><br><sub>&#64;clevercreativeofficial</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">54</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/urbain32"><img src="https://avatars.githubusercontent.com/u/92609670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urbain32"><b>Urbain</b></a><br><sub>&#64;urbain32</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">48</td>
 <td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/Evran0"><img src="https://avatars.githubusercontent.com/u/129213161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Evran0"><b>Eddy Poli</b></a><br><sub>&#64;Evran0</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">37</td>
-<td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">109</td>
@@ -970,7 +970,7 @@
 <td align="right">136</td>
 <td><a href="https://github.com/DANY-DURAND"><img src="https://avatars.githubusercontent.com/u/63962014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DANY-DURAND"><b>Dany-Duran NZIGAMASABO</b></a><br><sub>&#64;DANY-DURAND</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>

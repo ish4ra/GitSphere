@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **83** | 25 Nov 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟡 Provisional | **86** | 26 Nov 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/AIEraDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AIEraDev/Clypra"><b>AIEraDev/Clypra</b></a><br><sub>A hardware-accelerated video editor built on Rust, Tauri v2, and React 19. Sub-10ms frame decoding, GPU-native renderin…</sub></td>
-<td align="right"><b>3,378</b></td>
-<td align="right">347</td>
+<td align="right"><b>3,389</b></td>
+<td align="right">346</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/BolajiAyodeji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BolajiAyodeji/awesome-technical-writing"><b>BolajiAyodeji/awesome-technical-writing</b></a><br><sub>:books: A curated list of awesome resources: articles, books, videos, tools, podcasts about technical writing.</sub></td>
 <td align="right"><b>2,335</b></td>
-<td align="right">405</td>
+<td align="right">406</td>
 <td>—</td>
 </tr>
 <tr>
@@ -602,6 +602,27 @@
 <td align="right">36</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/Seunope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Seunope/aloc-endpoints"><b>Seunope/aloc-endpoints</b></a><br><sub>⚡ Evolved into ALOC Station (v1): Verified WAEC, JAMB (up to 2026), NECO &amp; Post-UTME API, L2 Curriculum Metadata, L3 AI…</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">74</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/adeolaadeoti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adeolaadeoti/adeolaadeoti-v2"><b>adeolaadeoti/adeolaadeoti-v2</b></a><br><sub>The second iteration of my portfolio</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">42</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/BrightDaniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrightDaniel/alx-low_level_programming"><b>BrightDaniel/alx-low&#95;level&#95;programming</b></a></td>
+<td align="right"><b>218</b></td>
+<td align="right">319</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -610,8 +631,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 236 stars; 83 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 218 stars; 86 attributed candidates are tracked.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

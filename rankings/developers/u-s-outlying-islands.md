@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 22 Nov 2026 | <a href="../../data/developers/UM.json">JSON</a> |
+| 🟡 Provisional | **12** | 22 Nov 2026 | <a href="../../data/developers/UM.json">JSON</a> |
 
 </div>
 
@@ -65,13 +65,41 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/bambinanessa"><img src="https://avatars.githubusercontent.com/u/181566842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bambinanessa"><b>bambinanessa</b></a><br><sub>&#64;bambinanessa</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Kleine afgelegen eilanden van de Verenigde Stat…</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/bafympozitivik"><img src="https://avatars.githubusercontent.com/u/181547604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bafympozitivik"><b>bafympozitivik</b></a><br><sub>&#64;bafympozitivik</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Kleine afgelegen eilanden van de Verenigde Stat…</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/irantomhotelkin"><img src="https://avatars.githubusercontent.com/u/183348423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irantomhotelkin"><b>irantomhotelkin</b></a><br><sub>&#64;irantomhotelkin</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Kleine afgelegen eilanden van de Verenigde Stat…</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/sliperrealistics"><img src="https://avatars.githubusercontent.com/u/182406918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sliperrealistics"><b>sliperrealistics</b></a><br><sub>&#64;sliperrealistics</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Kleine afgelegen eilanden van de Verenigde Stat…</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/RanchoSM"><img src="https://avatars.githubusercontent.com/u/165817987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RanchoSM"><b>Frederic Avila</b></a><br><sub>&#64;RanchoSM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>U.S. Outlying Islands</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">12</td>
 <td><a href="https://github.com/session96706"><img src="https://avatars.githubusercontent.com/u/98303433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/session96706"><b>Jordan S.</b></a><br><sub>&#64;session96706</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -85,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 8 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 6 of 29 in round 1.
+- Organizations are excluded. 12 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 9 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -394,17 +394,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/lysdesharon"><img src="https://avatars.githubusercontent.com/u/160033879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lysdesharon"><b>lys de sharon MEURIC DE NDOSSA</b></a><br><sub>&#64;lysdesharon</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">26</td>
+<td><sub>Brazzaville, République du congo</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/petenet001"><img src="https://avatars.githubusercontent.com/u/17224068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petenet001"><b>Pierre MFOUNDOU</b></a><br><sub>&#64;petenet001</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">26</td>
 <td><sub>Brazzaville, Republic of the Congo</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/lysdesharon"><img src="https://avatars.githubusercontent.com/u/160033879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lysdesharon"><b>lys de sharon MEURIC DE NDOSSA</b></a><br><sub>&#64;lysdesharon</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">25</td>
-<td><sub>Brazzaville, République du congo</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>

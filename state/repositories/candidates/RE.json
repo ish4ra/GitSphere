@@ -1,8 +1,9 @@
 {
 "schemaVersion": 3,
 "country": {"code":"RE","name":"Réunion","slug":"reunion"},
-"count": 1,
+"count": 2,
 "repositories": [
-  {"id":"R_kgDORUbedw","name":"edouard-claude/snip","stars":485,"forks":50,"language":"Go","license":"MIT","description":"CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.","archived":false,"createdAt":"2026-02-20T04:01:26Z","pushedAt":"2026-11-05T14:15:31Z","owner":{"id":"MDQ6VXNlcjE0ODAwMzU=","login":"edouard-claude","type":"User","name":"Edouard CLAUDE","location":"La Réunion"},"attribution":{"code":"RE","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-11-25T23:41:53.889Z","verifiedAt":"2026-11-25T23:41:53.889Z","cycle":1}
+  {"id":"R_kgDORUbedw","name":"edouard-claude/snip","stars":487,"forks":51,"language":"Go","license":"MIT","description":"CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.","archived":false,"createdAt":"2026-02-20T04:01:26Z","pushedAt":"2026-11-05T14:15:31Z","owner":{"id":"MDQ6VXNlcjE0ODAwMzU=","login":"edouard-claude","type":"User","name":"Edouard CLAUDE","location":"La Réunion"},"attribution":{"code":"RE","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-11-29T01:43:42.889Z","verifiedAt":"2026-11-29T01:43:42.889Z","cycle":1,"revalidatedAt":"2026-11-29T01:43:42.889Z"},
+  {"id":"R_kgDOH8tynw","name":"PhilDL/react-router-gospel-stack","stars":226,"forks":17,"language":"TypeScript","license":"MIT","description":"React Router (7) monorepo template with pnpm, TypeScript and Turborepo. The react-router app deploys to fly.io or build to Docker image. Example packages for D…","archived":false,"createdAt":"2022-09-06T17:12:42Z","pushedAt":"2026-11-28T08:40:50Z","owner":{"id":"MDQ6VXNlcjQ5NDEyMDU=","login":"PhilDL","type":"User","name":"Philippe L'ATTENTION","location":"Réunion"},"attribution":{"code":"RE","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-11-29T01:21:06.855Z","verifiedAt":"2026-11-29T01:21:06.855Z","cycle":1}
 ]
 }

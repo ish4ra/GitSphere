@@ -5,7 +5,7 @@
 "country": {"code":"RW","name":"Rwanda","slug":"rwanda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":241,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":114,"candidates":12,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":241,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":113,"candidates":12,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOTnF3FQ","name":"quickinbox","nameWithOwner":"DivinPrince/quickinbox","url":"https://github.com/DivinPrince/quickinbox","description":"Quickinbox — self-hosted web mail client on Cloudflare Workers.","stars":434,"forks":73,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-07-29T11:36:14Z","pushedAt":"2026-11-26T07:55:44Z","archived":false,"owner":{"login":"DivinPrince","name":"Divin Prince","type":"User","url":"https://github.com/DivinPrince","location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMjgwODAyNzI=","name":"foodybite","nameWithOwner":"david-legend/foodybite","url":"https://github.com/david-legend/foodybite","description":"A beautiful restaurant app with great and exquisite UI for foodies.","stars":324,"forks":87,"primaryLanguage":"Dart","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2019-12-14T19:53:03Z","pushedAt":"2022-08-05T16:05:58Z","archived":false,"owner":{"login":"david-legend","name":"David-Legend","type":"User","url":"https://github.com/david-legend","location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-27"},
@@ -20,8 +20,8 @@
   {"rank":11,"id":"MDEwOlJlcG9zaXRvcnkzODg3ODM0MjI=","name":"david-legend.github.io","nameWithOwner":"david-legend/david-legend.github.io","url":"https://github.com/david-legend/david-legend.github.io","description":"I present to you the version 2 of my portfolio website https://davidcobbina.com . The design is elegant, simple minimal and beautiful. It was crafted with love…","stars":262,"forks":68,"primaryLanguage":"Dart","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2021-07-23T11:46:42Z","pushedAt":"2024-02-24T16:01:19Z","archived":false,"owner":{"login":"david-legend","name":"David-Legend","type":"User","url":"https://github.com/david-legend","location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
   {"rank":12,"id":"R_kgDOKSq00Q","name":"kin","nameWithOwner":"kin-lang/kin","url":"https://github.com/kin-lang/kin","description":"The Kin Programming Language ( Write computer programs in Kinyarwanda - native language for Rwandans )","stars":241,"forks":17,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-09-12T16:15:51Z","pushedAt":"2026-11-27T16:46:35Z","archived":false,"owner":{"login":"kin-lang","name":"Kin Programming Language","type":"Organization","url":"https://github.com/kin-lang","location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "f82dac405288feca",
-"updatedAt": "2026-11-28T20:39:58.171Z",
+"contentHash": "0fd024086b407a53",
+"updatedAt": "2026-11-29T01:56:31.100Z",
 "verifiedOn": "2026-11-26",
-"generatedAt": "2026-11-28T20:39:58.171Z"
+"generatedAt": "2026-11-29T01:56:31.100Z"
 }

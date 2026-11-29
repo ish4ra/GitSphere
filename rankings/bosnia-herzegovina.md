@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 25 Nov 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **45** | 26 Nov 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-c"><b>inputsh/awesome-c</b></a> <sub>archived</sub><br><sub>Continuing the development of awesome-c list on GitHub</sub></td>
-<td align="right"><b>3,865</b></td>
+<td align="right"><b>3,864</b></td>
 <td align="right">365</td>
 <td>—</td>
 </tr>
@@ -199,14 +199,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Toni-d-e-v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toni-d-e-v/Aurora-Icloud-bypass"><b>Toni-d-e-v/Aurora-Icloud-bypass</b></a><br><sub>Free set of tools and scripts for unlocking older IOS devices using checkra1n and python</sub></td>
-<td align="right"><b>479</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">141</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/enisdenjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enisdenjo/graphql-sse"><b>enisdenjo/graphql-sse</b></a><br><sub>Zero-dependency, HTTP/1 safe, simple, GraphQL over Server-Sent Events Protocol server and client.</sub></td>
-<td align="right"><b>461</b></td>
+<td align="right"><b>462</b></td>
 <td align="right">32</td>
 <td>TypeScript</td>
 </tr>
@@ -329,6 +329,13 @@
 <td align="right">83</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/beganovich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beganovich/snappdf"><b>beganovich/snappdf</b></a><br><sub>Convert webpages or HTML into the PDF file using Chromium-powered browsers.</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">18</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -337,8 +344,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 239 stars; 44 attributed candidates are tracked.
-- 8 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 222 stars; 45 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

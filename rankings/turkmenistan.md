@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 26 Nov 2026 | <a href="../data/TM.json">JSON</a> |
+| 🟡 Provisional | **2** | 29 Nov 2026 | <a href="../data/TM.json">JSON</a> |
 
 </div>
 
@@ -28,6 +28,13 @@
 <td align="right">132</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/Shatlyk1011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shatlyk1011/my-best-resources"><b>Shatlyk1011/my-best-resources</b></a><br><sub>A curated set of design resources, component libraries, stock images, and tools to simplify workflows for frontend deve…</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">37</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -36,9 +43,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2,512 stars; 1 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
-- **Location discovery:** term 0 of 131 in round 1.
+- **Cutoff:** the last listed repository has 226 stars; 2 attributed candidates are tracked.
+- 107 multi-repository owners are queued for expansion.
+- **Location discovery:** term 2 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

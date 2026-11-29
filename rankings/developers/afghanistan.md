@@ -121,24 +121,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/starkbaknet"><img src="https://avatars.githubusercontent.com/u/183338040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starkbaknet"><b>StarkBak</b></a><br><sub>&#64;starkbaknet</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">24</td>
-<td><sub>Kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/ab-noori"><img src="https://avatars.githubusercontent.com/u/111179533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab-noori"><b>Abdulali Noori</b></a><br><sub>&#64;ab-noori</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">70</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/MashalSarwari"><img src="https://avatars.githubusercontent.com/u/132499040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MashalSarwari"><b>Mohammad Mashal Sarwari</b></a><br><sub>&#64;MashalSarwari</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">1</td>
 <td><sub>Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/starkbaknet"><img src="https://avatars.githubusercontent.com/u/183338040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starkbaknet"><b>StarkBak</b></a><br><sub>&#64;starkbaknet</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">24</td>
+<td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

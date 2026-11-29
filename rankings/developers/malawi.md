@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **408** | 22 Nov 2026 | <a href="../../data/developers/MW.json">JSON</a> |
+| 🟡 Provisional | **408** | 23 Nov 2026 | <a href="../../data/developers/MW.json">JSON</a> |
 
 </div>
 
@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/StevenKamwaza"><img src="https://avatars.githubusercontent.com/u/48084787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenKamwaza"><b>Steven Kamwaza</b></a><br><sub>&#64;StevenKamwaza</sub></td>
-<td align="right"><b>1,434</b></td>
+<td align="right"><b>1,427</b></td>
 <td align="right">50</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACT91"><b>Stanley Gersom</b></a><br><sub>&#64;ACT91</sub></td>
-<td align="right"><b>764</b></td>
+<td align="right"><b>762</b></td>
 <td align="right">21</td>
 <td><sub>Blantyre , Malawi</sub></td>
 </tr>
@@ -912,72 +912,72 @@
 </tr>
 <tr>
 <td align="right">128</td>
+<td><a href="https://github.com/Levisonmsachi"><img src="https://avatars.githubusercontent.com/u/129958236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Levisonmsachi"><b>Levison Msachi</b></a><br><sub>&#64;Levisonmsachi</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">42</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">129</td>
 <td><a href="https://github.com/BlessingsMinga"><img src="https://avatars.githubusercontent.com/u/113256890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlessingsMinga"><b>Blessings Minga</b></a><br><sub>&#64;BlessingsMinga</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">36</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/Princethawani"><img src="https://avatars.githubusercontent.com/u/72067496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Princethawani"><b>Prince Thawani</b></a><br><sub>&#64;Princethawani</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">23</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/EvanceSamson"><img src="https://avatars.githubusercontent.com/u/190370772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvanceSamson"><b>Evance samson</b></a><br><sub>&#64;EvanceSamson</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">19</td>
 <td><sub>Dowa, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/innochombo"><img src="https://avatars.githubusercontent.com/u/65438518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innochombo"><b>innocent chombo</b></a><br><sub>&#64;innochombo</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">19</td>
 <td><sub>Malawi, Lilongwe</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><a href="https://github.com/PhillipMtalika"><img src="https://avatars.githubusercontent.com/u/188510132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhillipMtalika"><b>Phillip Mtalika</b></a><br><sub>&#64;PhillipMtalika</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">15</td>
 <td><sub>Malawi , Lilongwe</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">134</td>
 <td><a href="https://github.com/yamikani56"><img src="https://avatars.githubusercontent.com/u/46908324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yamikani56"><b>yamikani john mnenula</b></a><br><sub>&#64;yamikani56</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">15</td>
 <td><sub>malawi</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">135</td>
 <td><a href="https://github.com/ngomile"><img src="https://avatars.githubusercontent.com/u/39145128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngomile"><b>Noel Gomile</b></a><br><sub>&#64;ngomile</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">13</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">136</td>
 <td><a href="https://github.com/prow57"><img src="https://avatars.githubusercontent.com/u/95228455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prow57"><b>Immanuel Bester</b></a><br><sub>&#64;prow57</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">137</td>
 <td><a href="https://github.com/jkumwenda"><img src="https://avatars.githubusercontent.com/u/812125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkumwenda"><b>jkumwenda</b></a><br><sub>&#64;jkumwenda</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">46</td>
-<td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/Levisonmsachi"><img src="https://avatars.githubusercontent.com/u/129958236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Levisonmsachi"><b>Levison Msachi</b></a><br><sub>&#64;Levisonmsachi</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">42</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>

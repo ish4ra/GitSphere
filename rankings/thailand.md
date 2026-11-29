@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/claraverse-space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/claraverse-space/ClaraVerse"><b>claraverse-space/ClaraVerse</b></a><br><sub>Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm,…</sub></td>
 <td align="right"><b>3,897</b></td>
-<td align="right">438</td>
+<td align="right">437</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -87,22 +87,22 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/waf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waf/CSharpRepl"><b>waf/CSharpRepl</b></a><br><sub>A command line C# REPL with syntax highlighting – explore the language, libraries and nuget packages interactively.</sub></td>
-<td align="right"><b>3,366</b></td>
+<td align="right"><b>3,368</b></td>
 <td align="right">124</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/plugin87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plugin87/ux-ui-agent-skills"><b>plugin87/ux-ui-agent-skills</b></a><br><sub>Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 des…</sub></td>
-<td align="right"><b>3,236</b></td>
-<td align="right">312</td>
+<td align="right"><b>3,247</b></td>
+<td align="right">316</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/signintech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/signintech/gopdf"><b>signintech/gopdf</b></a><br><sub>A simple library for generating PDF written in Go lang</sub></td>
 <td align="right"><b>2,944</b></td>
-<td align="right">310</td>
+<td align="right">311</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -115,15 +115,15 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/blutter"><b>worawit/blutter</b></a><br><sub>Flutter Mobile Application Reverse Engineering Tool</sub></td>
-<td align="right"><b>2,840</b></td>
-<td align="right">404</td>
+<td align="right"><b>2,846</b></td>
+<td align="right">406</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unity3d"><b>insthync/awesome-unity3d</b></a><br><sub>A categorized collection of awesome opensource unity3d repos</sub></td>
 <td align="right"><b>2,755</b></td>
-<td align="right">290</td>
+<td align="right">292</td>
 <td>—</td>
 </tr>
 <tr>
@@ -136,21 +136,21 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/IlyaRice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IlyaRice/RAG-Challenge-2"><b>IlyaRice/RAG-Challenge-2</b></a><br><sub>Implementation of my RAG system that won all categories in Enterprise RAG Challenge 2</sub></td>
-<td align="right"><b>2,472</b></td>
-<td align="right">496</td>
+<td align="right"><b>2,473</b></td>
+<td align="right">497</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/siriwatknp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siriwatknp/mui-treasury"><b>siriwatknp/mui-treasury</b></a><br><sub>A collection of ready-to-use components based on Material-UI</sub></td>
-<td align="right"><b>2,443</b></td>
+<td align="right"><b>2,442</b></td>
 <td align="right">149</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/zoonooz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zoonooz/ZFDragableModalTransition"><b>zoonooz/ZFDragableModalTransition</b></a><br><sub>Custom animation transition for present modal view controller</sub></td>
-<td align="right"><b>2,438</b></td>
+<td align="right"><b>2,437</b></td>
 <td align="right">299</td>
 <td>Objective-C</td>
 </tr>
@@ -164,15 +164,15 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/kittinan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kittinan/spotify-github-profile"><b>kittinan/spotify-github-profile</b></a><br><sub>Show your Spotify playing on your Github profile</sub></td>
-<td align="right"><b>2,287</b></td>
-<td align="right">892</td>
+<td align="right"><b>2,291</b></td>
+<td align="right">893</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/MS17-010"><b>worawit/MS17-010</b></a><br><sub>MS17-010</sub></td>
 <td align="right"><b>2,262</b></td>
-<td align="right">1,071</td>
+<td align="right">1,070</td>
 <td>Python</td>
 </tr>
 <tr>
