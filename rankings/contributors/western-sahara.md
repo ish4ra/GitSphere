@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 22 Nov 2026 | <a href="../../data/contributors/EH.json">JSON</a> |
+| 🟡 Provisional | **3** | 24 Nov 2026 | <a href="../../data/contributors/EH.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/suzuya1331"><img src="https://avatars.githubusercontent.com/u/60817875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suzuya1331"><b>Hassan mansour</b></a><br><sub>&#64;suzuya1331 · 30 followers</sub></td>
+<td><a href="https://github.com/suzuya1331"><img src="https://avatars.githubusercontent.com/u/60817875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suzuya1331"><b>Hassan mansour</b></a><br><sub>&#64;suzuya1331 · 29 followers</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">149</td>
 <td align="right">11</td>

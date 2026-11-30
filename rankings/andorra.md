@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 27 Nov 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **21** | 27 Nov 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -161,6 +161,13 @@
 <td align="right">15</td>
 <td>Dockerfile</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/capstone.js"><b>AlexAltea/capstone.js</b></a><br><sub>Capstone disassembler framework for JavaScript</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">29</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,8 +176,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 193 stars; 20 attributed candidates are tracked.
-- 69 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 191 stars; 21 attributed candidates are tracked.
+- 68 multi-repository owners are queued for expansion.
 - **Location discovery:** term 6 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

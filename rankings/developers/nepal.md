@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **562** | 23 Nov 2026 | <a href="../../data/developers/NP.json">JSON</a> |
+| 🟡 Provisional | **562** | 24 Nov 2026 | <a href="../../data/developers/NP.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/vijaythapa333"><img src="https://avatars.githubusercontent.com/u/14212907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vijaythapa333"><b>Vijay Thapa</b></a><br><sub>&#64;vijaythapa333</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>952</b></td>
 <td align="right">35</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/SajanGhimire1"><img src="https://avatars.githubusercontent.com/u/122589374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SajanGhimire1"><b>Sajan Ghimire</b></a><br><sub>&#64;SajanGhimire1</sub></td>
-<td align="right"><b>746</b></td>
+<td align="right"><b>747</b></td>
 <td align="right">85</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -255,14 +255,14 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/SuprimOjha"><img src="https://avatars.githubusercontent.com/u/219619277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuprimOjha"><b>Suprim Ojha</b></a><br><sub>&#64;SuprimOjha</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">18</td>
+<td align="right"><b>344</b></td>
+<td align="right">19</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/kcey-swikriti"><img src="https://avatars.githubusercontent.com/u/58209841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kcey-swikriti"><b>Swikriti K.C.</b></a><br><sub>&#64;kcey-swikriti</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">9</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -276,30 +276,30 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/springmusk026"><img src="https://avatars.githubusercontent.com/u/85071855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/springmusk026"><b>Basanta</b></a><br><sub>&#64;springmusk026</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">72</td>
+<td align="right"><b>335</b></td>
+<td align="right">74</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/abinash019"><img src="https://avatars.githubusercontent.com/u/158123130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abinash019"><b>abinash019</b></a><br><sub>&#64;abinash019</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>323</b></td>
 <td align="right">27</td>
 <td><sub>Kathmandhu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/l3lackcurtains"><img src="https://avatars.githubusercontent.com/u/9688803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3lackcurtains"><b>Madhav Poudel</b></a><br><sub>&#64;l3lackcurtains</sub></td>
-<td align="right"><b>304</b></td>
-<td align="right">112</td>
-<td><sub>🇳🇵 Altitude with attitude</sub></td>
+<td><a href="https://github.com/bimsina"><img src="https://avatars.githubusercontent.com/u/29589003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bimsina"><b>Bibek Timsina</b></a><br><sub>&#64;bimsina</sub></td>
+<td align="right"><b>306</b></td>
+<td align="right">59</td>
+<td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/bimsina"><img src="https://avatars.githubusercontent.com/u/29589003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bimsina"><b>Bibek Timsina</b></a><br><sub>&#64;bimsina</sub></td>
+<td><a href="https://github.com/l3lackcurtains"><img src="https://avatars.githubusercontent.com/u/9688803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3lackcurtains"><b>Madhav Poudel</b></a><br><sub>&#64;l3lackcurtains</sub></td>
 <td align="right"><b>304</b></td>
-<td align="right">59</td>
-<td><sub>Kathmandu, Nepal</sub></td>
+<td align="right">115</td>
+<td><sub>🇳🇵 Altitude with attitude</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -632,24 +632,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/dipeshdulal"><img src="https://avatars.githubusercontent.com/u/8201857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dipeshdulal"><b>Dipesh Dulal</b></a><br><sub>&#64;dipeshdulal</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">83</td>
-<td><sub>Budhanilkantha, Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/NepMods"><img src="https://avatars.githubusercontent.com/u/88999135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NepMods"><b>NepMods</b></a><br><sub>&#64;NepMods</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">79</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/MrJukeman"><img src="https://avatars.githubusercontent.com/u/52706390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrJukeman"><b>Raju Choudhary</b></a><br><sub>&#64;MrJukeman</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">1</td>
 <td><sub>Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/dipeshdulal"><img src="https://avatars.githubusercontent.com/u/8201857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dipeshdulal"><b>Dipesh Dulal</b></a><br><sub>&#64;dipeshdulal</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">83</td>
+<td><sub>Budhanilkantha, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -976,7 +976,7 @@
 <tr>
 <td align="right">137</td>
 <td><a href="https://github.com/ernilambar"><img src="https://avatars.githubusercontent.com/u/2098823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernilambar"><b>Nilambar Sharma</b></a><br><sub>&#64;ernilambar</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">83</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -1053,7 +1053,7 @@
 <tr>
 <td align="right">148</td>
 <td><a href="https://github.com/pradipbhatt"><img src="https://avatars.githubusercontent.com/u/84025490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pradipbhatt"><b>pradeeeeep&lt;3</b></a><br><sub>&#64;pradipbhatt</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">83</td>
 <td><sub>Mahendranagr,Nepal</sub></td>
 </tr>
@@ -1101,199 +1101,199 @@
 </tr>
 <tr>
 <td align="right">155</td>
+<td><a href="https://github.com/SantoshKurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SantoshKurmi"><b>Santosh kurmi</b></a><br><sub>&#64;SantoshKurmi</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">74</td>
+<td><sub>Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">156</td>
 <td><a href="https://github.com/QaidVoid"><img src="https://avatars.githubusercontent.com/u/12017109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QaidVoid"><b>Rabindra Dhakal</b></a><br><sub>&#64;QaidVoid</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">71</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">157</td>
 <td><a href="https://github.com/cdrrazan"><img src="https://avatars.githubusercontent.com/u/12929901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdrrazan"><b>Rajan Bhattarai</b></a><br><sub>&#64;cdrrazan</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">43</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">158</td>
 <td><a href="https://github.com/remotemerge"><img src="https://avatars.githubusercontent.com/u/4655731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/remotemerge"><b>Madan Sapkota</b></a><br><sub>&#64;remotemerge</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">8</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">159</td>
 <td><a href="https://github.com/Saran-pariyar"><img src="https://avatars.githubusercontent.com/u/86418083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saran-pariyar"><b>Saran Pariyar</b></a><br><sub>&#64;Saran-pariyar</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">61</td>
 <td><sub>Ilam,Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">160</td>
 <td><a href="https://github.com/yaman1337"><img src="https://avatars.githubusercontent.com/u/63846784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaman1337"><b>yaman</b></a><br><sub>&#64;yaman1337</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">66</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">161</td>
 <td><a href="https://github.com/hari"><img src="https://avatars.githubusercontent.com/u/17984567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hari"><b>Hari Lamichhane</b></a><br><sub>&#64;hari</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">23</td>
 <td><sub>Pokhara</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><a href="https://github.com/M13chand"><img src="https://avatars.githubusercontent.com/u/96478898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M13chand"><b>Manoj Chand Thaquree</b></a><br><sub>&#64;M13chand</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">15</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><a href="https://github.com/individual-it"><img src="https://avatars.githubusercontent.com/u/2425577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/individual-it"><b>Artur Neumann</b></a><br><sub>&#64;individual-it</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">52</td>
 <td><sub>Nepal / Pokhara</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">164</td>
 <td><a href="https://github.com/sandipbgt"><img src="https://avatars.githubusercontent.com/u/10345253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandipbgt"><b>Sandip Bhagat</b></a><br><sub>&#64;sandipbgt</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">37</td>
 <td><sub>Biratnagar, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><a href="https://github.com/santabasnet"><img src="https://avatars.githubusercontent.com/u/44765620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santabasnet"><b>Santa Basnet</b></a><br><sub>&#64;santabasnet</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">36</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><a href="https://github.com/Sls0n"><img src="https://avatars.githubusercontent.com/u/102340248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sls0n"><b>Silson Sapkota</b></a><br><sub>&#64;Sls0n</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">26</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
+<td align="right">167</td>
 <td><a href="https://github.com/Darshan808"><img src="https://avatars.githubusercontent.com/u/127468609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darshan808"><b>Darshan Paudyal</b></a><br><sub>&#64;Darshan808</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">86</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">167</td>
+<td align="right">168</td>
 <td><a href="https://github.com/Siddhant128-bit"><img src="https://avatars.githubusercontent.com/u/80937266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siddhant128-bit"><b>Siddhant128-bit</b></a><br><sub>&#64;Siddhant128-bit</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">64</td>
 <td><sub>Bhaktapur, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">168</td>
+<td align="right">169</td>
 <td><a href="https://github.com/SatyaRajAwasth1"><img src="https://avatars.githubusercontent.com/u/77236280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SatyaRajAwasth1"><b>Satya Raj Awasthi</b></a><br><sub>&#64;SatyaRajAwasth1</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">50</td>
 <td><sub>Kathmandu Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><a href="https://github.com/diwash007"><img src="https://avatars.githubusercontent.com/u/39879720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diwash007"><b>Diwash Dahal</b></a><br><sub>&#64;diwash007</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">47</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">170</td>
+<td align="right">171</td>
 <td><a href="https://github.com/broisnees"><img src="https://avatars.githubusercontent.com/u/98168009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broisnees"><b>Nischal Dahal</b></a><br><sub>&#64;broisnees</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">240</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">171</td>
+<td align="right">172</td>
 <td><a href="https://github.com/bjungbogati"><img src="https://avatars.githubusercontent.com/u/8600091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjungbogati"><b>Binod Jung Bogati</b></a><br><sub>&#64;bjungbogati</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">90</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">172</td>
+<td align="right">173</td>
 <td><a href="https://github.com/thegauravgiri"><img src="https://avatars.githubusercontent.com/u/64427471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thegauravgiri"><b>Gaurav Giri</b></a><br><sub>&#64;thegauravgiri</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">78</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">173</td>
+<td align="right">174</td>
 <td><a href="https://github.com/JuJu2181"><img src="https://avatars.githubusercontent.com/u/43902648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuJu2181"><b>Anish Shilpakar</b></a><br><sub>&#64;JuJu2181</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">276</td>
 <td><sub>Bhaktapur,Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">174</td>
+<td align="right">175</td>
 <td><a href="https://github.com/kripaz777"><img src="https://avatars.githubusercontent.com/u/25741018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kripaz777"><b>Aayush Adhikari</b></a><br><sub>&#64;kripaz777</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">244</td>
 <td><sub>Bijulibazar,Kathmandu,Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">175</td>
+<td align="right">176</td>
 <td><a href="https://github.com/jdulal"><img src="https://avatars.githubusercontent.com/u/39839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdulal"><b>Jagadishwor Dulal</b></a><br><sub>&#64;jdulal</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">98</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">176</td>
+<td align="right">177</td>
 <td><a href="https://github.com/AashishDhakal"><img src="https://avatars.githubusercontent.com/u/33517131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AashishDhakal"><b>Aashish Dhakal</b></a><br><sub>&#64;AashishDhakal</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">55</td>
 <td><sub>Gorkha,Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">177</td>
+<td align="right">178</td>
 <td><a href="https://github.com/samarajyastha"><img src="https://avatars.githubusercontent.com/u/29505124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samarajyastha"><b>Samarajya Shrestha</b></a><br><sub>&#64;samarajyastha</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">26</td>
 <td><sub>Itahari, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">178</td>
+<td align="right">179</td>
 <td><a href="https://github.com/beesou777"><img src="https://avatars.githubusercontent.com/u/103716649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beesou777"><b>Bishwa Jung Shah</b></a><br><sub>&#64;beesou777</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">77</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">179</td>
+<td align="right">180</td>
 <td><a href="https://github.com/brgnepal"><img src="https://avatars.githubusercontent.com/u/1132451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brgnepal"><b>Budh Ram Gurung (BRG)</b></a><br><sub>&#64;brgnepal</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">64</td>
 <td><sub>Gorkha, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">180</td>
+<td align="right">181</td>
 <td><a href="https://github.com/Laratipsofficial"><img src="https://avatars.githubusercontent.com/u/72372072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Laratipsofficial"><b>Laratips</b></a><br><sub>&#64;Laratipsofficial</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">16</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">181</td>
+<td align="right">182</td>
 <td><a href="https://github.com/nix1947"><img src="https://avatars.githubusercontent.com/u/15655524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nix1947"><b>Manoj Gautam</b></a><br><sub>&#64;nix1947</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">198</td>
 <td><sub>Kathmandu</sub></td>
-</tr>
-<tr>
-<td align="right">182</td>
-<td><a href="https://github.com/SantoshKurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SantoshKurmi"><b>Santosh kurmi</b></a><br><sub>&#64;SantoshKurmi</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">74</td>
-<td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">183</td>

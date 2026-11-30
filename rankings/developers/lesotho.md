@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/ocaes"><img src="https://avatars.githubusercontent.com/u/55317022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ocaes"><b>Tsitso Mafantiri</b></a><br><sub>&#64;ocaes</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">23</td>
 <td><sub>Lesotho</sub></td>
 </tr>
@@ -1353,17 +1353,17 @@
 </tr>
 <tr>
 <td align="right">191</td>
+<td><a href="https://github.com/Itumphoso"><img src="https://avatars.githubusercontent.com/u/12187451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Itumphoso"><b>Itumeleng Mphoso</b></a><br><sub>&#64;Itumphoso</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">25</td>
+<td><sub>Maresu Lesotho</sub></td>
+</tr>
+<tr>
+<td align="right">192</td>
 <td><a href="https://github.com/platinumkat213"><img src="https://avatars.githubusercontent.com/u/133065903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/platinumkat213"><b>Kat&#95;LS</b></a><br><sub>&#64;platinumkat213</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">25</td>
 <td><sub>Lesotho</sub></td>
-</tr>
-<tr>
-<td align="right">192</td>
-<td><a href="https://github.com/Itumphoso"><img src="https://avatars.githubusercontent.com/u/12187451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Itumphoso"><b>Itumeleng Mphoso</b></a><br><sub>&#64;Itumphoso</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">24</td>
-<td><sub>Maresu Lesotho</sub></td>
 </tr>
 <tr>
 <td align="right">193</td>

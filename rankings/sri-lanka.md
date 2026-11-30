@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralino.js"><b>neutralinojs/neutralino.js</b></a><br><sub>JavaScript API for Neutralinojs</sub></td>
 <td align="right"><b>355</b></td>
-<td align="right">132</td>
+<td align="right">133</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/manulthanura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manulthanura/Positivus"><b>manulthanura/Positivus</b></a><br><sub>A stunning and versatile Astro theme designed for digital marketing agencies.</sub></td>
 <td align="right"><b>344</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 219 stars; 110 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 219 stars; 113 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

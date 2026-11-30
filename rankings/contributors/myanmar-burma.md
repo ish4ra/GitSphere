@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 22 Nov 2026 | <a href="../../data/contributors/MM.json">JSON</a> |
+| 🟡 Provisional | **49** | 22 Nov 2026 | <a href="../../data/contributors/MM.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkarmin-gg"><b>Arkar Min</b></a><br><sub>&#64;arkarmin-gg · 302 followers</sub></td>
+<td><a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkarmin-gg"><b>Arkar Min</b></a><br><sub>&#64;arkarmin-gg · 300 followers</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">256</td>
 <td align="right">20</td>
@@ -232,7 +232,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/sanlinhtik3"><img src="https://avatars.githubusercontent.com/u/73860592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanlinhtik3"><b>San Lin Htike</b></a><br><sub>&#64;sanlinhtik3 · 299 followers</sub></td>
+<td><a href="https://github.com/sanlinhtik3"><img src="https://avatars.githubusercontent.com/u/73860592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanlinhtik3"><b>San Lin Htike</b></a><br><sub>&#64;sanlinhtik3 · 300 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">41</td>
 <td align="right">5</td>
@@ -421,8 +421,44 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/heinzawaung-hack"><img src="https://avatars.githubusercontent.com/u/55083887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinzawaung-hack"><b>Hein Zaw Aung</b></a><br><sub>&#64;heinzawaung-hack · 7 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/thenayjourney"><img src="https://avatars.githubusercontent.com/u/45455924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thenayjourney"><b>Nay Yaung Lin Lakk</b></a><br><sub>&#64;thenayjourney · 198 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/Dr-404"><img src="https://avatars.githubusercontent.com/u/71588308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dr-404"><b>Dr.404</b></a><br><sub>&#64;Dr-404 · 114 followers</sub></td>
 <td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/ShoonLeiNaing"><img src="https://avatars.githubusercontent.com/u/63739542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShoonLeiNaing"><b>Shoon</b></a><br><sub>&#64;ShoonLeiNaing · 151 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/aungmyintlwin"><img src="https://avatars.githubusercontent.com/u/49530368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aungmyintlwin"><b>Aung Myint Lwin</b></a><br><sub>&#64;aungmyintlwin · 3 followers</sub></td>
+<td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -435,7 +471,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 56 of 286 discovered developers (230 awaiting measurement).
+- **Measured:** 61 of 286 discovered developers (225 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 5 of 161 in round 1.

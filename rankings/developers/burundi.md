@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **589** | 22 Nov 2026 | <a href="../../data/developers/BI.json">JSON</a> |
+| 🟡 Provisional | **589** | 23 Nov 2026 | <a href="../../data/developers/BI.json">JSON</a> |
 
 </div>
 
@@ -466,7 +466,7 @@
 <td align="right">64</td>
 <td><a href="https://github.com/Ambaza-Marcelo"><img src="https://avatars.githubusercontent.com/u/84043779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ambaza-Marcelo"><b>Ambaza Marcellin</b></a><br><sub>&#64;Ambaza-Marcelo</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">28</td>
+<td align="right">24</td>
 <td><sub>bujumbura</sub></td>
 </tr>
 <tr>

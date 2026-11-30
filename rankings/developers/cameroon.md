@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **414** | 23 Nov 2026 | <a href="../../data/developers/CM.json">JSON</a> |
+| 🟡 Provisional | **414** | 24 Nov 2026 | <a href="../../data/developers/CM.json">JSON</a> |
 
 </div>
 
@@ -72,37 +72,37 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">75</td>
-<td><sub>Yaoundé, CM</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><img src="https://avatars.githubusercontent.com/u/180976800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><b>&#64;Nkwenti &#64;Severian</b></a><br><sub>&#64;Nkwenti-Severian-Ndongtsop</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">63</td>
 <td><sub>Cameroon, Bangangte</sub></td>
 </tr>
 <tr>
+<td align="right">9</td>
+<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice</sub></td>
+<td align="right"><b>348</b></td>
+<td align="right">77</td>
+<td><sub>Yaoundé, CM</sub></td>
+</tr>
+<tr>
 <td align="right">10</td>
 <td><a href="https://github.com/NgamiBaruch"><img src="https://avatars.githubusercontent.com/u/150728460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NgamiBaruch"><b>NgamiBaruch</b></a><br><sub>&#64;NgamiBaruch</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>345</b></td>
 <td align="right">24</td>
 <td><sub>Douala Cameroun</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/donaldte"><img src="https://avatars.githubusercontent.com/u/81464575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donaldte"><b>donald programmeur</b></a><br><sub>&#64;donaldte</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">190</td>
+<td align="right"><b>329</b></td>
+<td align="right">193</td>
 <td><sub>Bamenda/Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">107</td>
+<td align="right"><b>286</b></td>
+<td align="right">105</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
@@ -261,22 +261,22 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Gilt457"><img src="https://avatars.githubusercontent.com/u/140069948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gilt457"><b>Borel Lepatio</b></a><br><sub>&#64;Gilt457</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">39</td>
-<td><sub>Baffoussam West Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/BorisGautier"><img src="https://avatars.githubusercontent.com/u/26621264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BorisGautier"><b>Boris Gautier</b></a><br><sub>&#64;BorisGautier</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">63</td>
 <td><sub>Douala,Cameroun</sub></td>
 </tr>
 <tr>
+<td align="right">36</td>
+<td><a href="https://github.com/Gilt457"><img src="https://avatars.githubusercontent.com/u/140069948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gilt457"><b>Borel Lepatio</b></a><br><sub>&#64;Gilt457</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">39</td>
+<td><sub>Baffoussam West Cameroon</sub></td>
+</tr>
+<tr>
 <td align="right">37</td>
 <td><a href="https://github.com/king-martinien"><img src="https://avatars.githubusercontent.com/u/78806042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/king-martinien"><b>FOKOUE NKALLA MARTINIEN</b></a><br><sub>&#64;king-martinien</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">41</td>
 <td><sub>Cameroon</sub></td>
 </tr>

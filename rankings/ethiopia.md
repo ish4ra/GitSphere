@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 27 Nov 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **21** | 27 Nov 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -161,6 +161,13 @@
 <td align="right">110</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/nabilhassen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nabilhassen/laravel-usage-limiter"><b>nabilhassen/laravel-usage-limiter</b></a><br><sub>A Laravel package to track, limit, &amp; restrict usages of users, accounts, or any other model.</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">12</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,7 +176,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 193 stars; 20 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 187 stars; 21 attributed candidates are tracked.
 - 110 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 22 Nov 2026 | <a href="../../data/contributors/BQ.json">JSON</a> |
+| 🟡 Provisional | **11** | 24 Nov 2026 | <a href="../../data/contributors/BQ.json">JSON</a> |
 
 </div>
 
@@ -53,9 +53,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sandervdwnl"><img src="https://avatars.githubusercontent.com/u/59202048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandervdwnl"><b>Sander van der Windt</b></a><br><sub>&#64;sandervdwnl · 0 followers</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">53</td>
-<td align="right">8</td>
+<td align="right">7</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>

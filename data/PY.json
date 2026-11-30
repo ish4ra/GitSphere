@@ -5,7 +5,7 @@
 "country": {"code":"PY","name":"Paraguay","slug":"paraguay"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":258,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":13,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":113,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":258,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":13,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":113,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMDExMDkxMzc=","name":"WebGL-Fluid-Simulation","nameWithOwner":"PavelDoGreat/WebGL-Fluid-Simulation","url":"https://github.com/PavelDoGreat/WebGL-Fluid-Simulation","description":"Play with fluids in your browser (works even on mobile)","stars":16956,"forks":1935,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-08-22T21:30:33Z","pushedAt":"2024-11-12T13:29:23Z","archived":false,"owner":{"login":"PavelDoGreat","name":"Pavel Dobryakov","type":"User","url":"https://github.com/PavelDoGreat","location":"Cosmos","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-28"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMzY0NjU1NDI=","name":"Flatseal","nameWithOwner":"tchx84/Flatseal","url":"https://github.com/tchx84/Flatseal","description":"Manage Flatpak permissions","stars":1827,"forks":117,"primaryLanguage":"JavaScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-01-27T10:25:24Z","pushedAt":"2026-11-22T15:59:02Z","archived":false,"owner":{"login":"tchx84","name":"Martin Abente Lahaye","type":"User","url":"https://github.com/tchx84","location":"Paraguay","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
@@ -21,8 +21,8 @@
   {"rank":12,"id":"R_kgDOLTvRPA","name":"mywords","nameWithOwner":"vito-go/mywords","url":"https://github.com/vito-go/mywords","description":"通过在线浏览或手动输入网址，自动提取网页中的单词及其上下文。软件会对单词进行去重、统计，并筛选出陌生的单词。作为一款开源字典工具，它将成为您英语学习的得力助手。","stars":282,"forks":34,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2024-02-17T11:52:42Z","pushedAt":"2026-11-17T05:59:10Z","archived":false,"owner":{"login":"vito-go","name":"Vito","type":"User","url":"https://github.com/vito-go","location":"Cosmos","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-28"},
   {"rank":13,"id":"MDEwOlJlcG9zaXRvcnkxODI0MTM0Mzg=","name":"Unity-Android-Live-Wallpaper","nameWithOwner":"PavelDoGreat/Unity-Android-Live-Wallpaper","url":"https://github.com/PavelDoGreat/Unity-Android-Live-Wallpaper","description":"Run your Unity game as live wallpaper on Android","stars":258,"forks":64,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2019-04-20T14:06:33Z","pushedAt":"2020-09-30T19:07:47Z","archived":false,"owner":{"login":"PavelDoGreat","name":"Pavel Dobryakov","type":"User","url":"https://github.com/PavelDoGreat","location":"Cosmos","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "e911fd7d08315a5d",
-"updatedAt": "2026-11-29T19:53:42.747Z",
+"contentHash": "6ce33cbabec3606c",
+"updatedAt": "2026-11-30T02:35:32.408Z",
 "verifiedOn": "2026-11-27",
-"generatedAt": "2026-11-29T19:53:42.747Z"
+"generatedAt": "2026-11-30T02:35:32.408Z"
 }

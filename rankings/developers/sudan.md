@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **483** | 22 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
+| 🟡 Provisional | **483** | 23 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Sapsfi"><img src="https://avatars.githubusercontent.com/u/159664792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sapsfi"><b>Sapsfi</b></a><br><sub>&#64;Sapsfi</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">3</td>
 <td><sub>Spanish + Eng ノ mcyt/ DW / jjk /roblox ⠀ ⠀⠀⠀ ⠀⠀…</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/phr3nzy"><img src="https://avatars.githubusercontent.com/u/16164793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phr3nzy"><b>Osama Adil</b></a><br><sub>&#64;phr3nzy</sub></td>
 <td align="right"><b>88</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
@@ -2669,7 +2669,7 @@
 </tr>
 <tr>
 <td align="right">379</td>
-<td><a href="https://github.com/0xlong-sd"><img src="https://avatars.githubusercontent.com/u/193998182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xlong-sd"><b>Yassin.sd</b></a><br><sub>&#64;0xlong-sd</sub></td>
+<td><a href="https://github.com/0xlong-sd"><img src="https://avatars.githubusercontent.com/u/193998182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xlong-sd"><b>7assin0x1</b></a><br><sub>&#64;0xlong-sd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>sudan</sub></td>

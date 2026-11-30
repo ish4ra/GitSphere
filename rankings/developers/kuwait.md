@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 22 Nov 2026 | <a href="../../data/developers/KW.json">JSON</a> |
+| 🟡 Provisional | **399** | 23 Nov 2026 | <a href="../../data/developers/KW.json">JSON</a> |
 
 </div>
 
@@ -1647,16 +1647,16 @@
 </tr>
 <tr>
 <td align="right">233</td>
-<td><a href="https://github.com/HashemSrojy"><img src="https://avatars.githubusercontent.com/u/46449980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HashemSrojy"><b>Hashem Srojy</b></a><br><sub>&#64;HashemSrojy</sub></td>
+<td><a href="https://github.com/AAbdelqodous"><img src="https://avatars.githubusercontent.com/u/146747104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AAbdelqodous"><b>Ahmed M. Abdelqodous</b></a><br><sub>&#64;AAbdelqodous</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">33</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
 <td align="right">234</td>
-<td><a href="https://github.com/AAbdelqodous"><img src="https://avatars.githubusercontent.com/u/146747104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AAbdelqodous"><b>Ahmed M. Abdelqodous</b></a><br><sub>&#64;AAbdelqodous</sub></td>
+<td><a href="https://github.com/HashemSrojy"><img src="https://avatars.githubusercontent.com/u/46449980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HashemSrojy"><b>Hashem Srojy</b></a><br><sub>&#64;HashemSrojy</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>

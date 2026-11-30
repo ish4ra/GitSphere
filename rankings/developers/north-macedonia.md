@@ -59,14 +59,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/xStephx"><img src="https://avatars.githubusercontent.com/u/87824157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xStephx"><b>Stefan Bojkovski</b></a><br><sub>&#64;xStephx</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">51</td>
 <td><sub>Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/callibra"><img src="https://avatars.githubusercontent.com/u/16694600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/callibra"><b>Ivan Gjorcev</b></a><br><sub>&#64;callibra</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">7</td>
 <td><sub>Sveti Nikole, Macedonia 🌎 🗺️</sub></td>
 </tr>

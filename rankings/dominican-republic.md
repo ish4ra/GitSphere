@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 27 Nov 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **28** | 27 Nov 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -203,6 +203,20 @@
 <td align="right">105</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/lab-cosmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab-cosmo/chemiscope"><b>lab-cosmo/chemiscope</b></a><br><sub>An interactive structure/property explorer for materials and molecules</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">44</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/juliourena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juliourena/plaintext"><b>juliourena/plaintext</b></a></td>
+<td align="right"><b>183</b></td>
+<td align="right">39</td>
+<td>PowerShell</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,8 +225,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 209 stars; 26 attributed candidates are tracked.
-- 74 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 183 stars; 28 attributed candidates are tracked.
+- 70 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

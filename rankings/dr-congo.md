@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 28 Nov 2026 | <a href="../data/CD.json">JSON</a> |
+| 🟡 Provisional | **3** | 28 Nov 2026 | <a href="../data/CD.json">JSON</a> |
 
 </div>
 
@@ -35,6 +35,13 @@
 <td align="right">33</td>
 <td>Vue</td>
 </tr>
+<tr>
+<td align="right">3</td>
+<td><img src="https://github.com/JonathanMonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonathanMonga/flutter_gradients"><b>JonathanMonga/flutter&#95;gradients</b></a><br><sub>A curated collection of awesome gradients made in Dart for Flutter</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">29</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -43,8 +50,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 264 stars; 2 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 184 stars; 3 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 2 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

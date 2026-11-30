@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/engripaye"><img src="https://avatars.githubusercontent.com/u/155247530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engripaye"><b>Engr. Ipaye Babatunde</b></a><br><sub>&#64;engripaye</sub></td>
-<td align="right"><b>1,131</b></td>
+<td align="right"><b>1,132</b></td>
 <td align="right">180</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
@@ -578,7 +578,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/Nwokike"><img src="https://avatars.githubusercontent.com/u/194400238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nwokike"><b>Onyeka Nwokike</b></a><br><sub>&#64;Nwokike</sub></td>
 <td align="right"><b>352</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Enugu, Nigeria</sub></td>
 </tr>
 <tr>
@@ -597,24 +597,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/Boluwatife2904"><img src="https://avatars.githubusercontent.com/u/49585353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boluwatife2904"><b>Victor Sanusi</b></a><br><sub>&#64;Boluwatife2904</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">70</td>
-<td><sub>Lagos, Nigeria</sub></td>
+<td><a href="https://github.com/NwabuezeFranklin"><img src="https://avatars.githubusercontent.com/u/99493414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NwabuezeFranklin"><b>Nwabueze Franklin</b></a><br><sub>&#64;NwabuezeFranklin</sub></td>
+<td align="right"><b>348</b></td>
+<td align="right">67</td>
+<td><sub>Lagos Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/Adeyinka-hub"><img src="https://avatars.githubusercontent.com/u/55559465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adeyinka-hub"><b>Adeyinka Michael Sotunde</b></a><br><sub>&#64;Adeyinka-hub</sub></td>
-<td align="right"><b>349</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">371</td>
 <td><sub>LAGOS, NIGERIA.</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/NwabuezeFranklin"><img src="https://avatars.githubusercontent.com/u/99493414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NwabuezeFranklin"><b>Nwabueze Franklin</b></a><br><sub>&#64;NwabuezeFranklin</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">67</td>
-<td><sub>Lagos Nigeria</sub></td>
+<td><a href="https://github.com/Boluwatife2904"><img src="https://avatars.githubusercontent.com/u/49585353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boluwatife2904"><b>Victor Sanusi</b></a><br><sub>&#64;Boluwatife2904</sub></td>
+<td align="right"><b>346</b></td>
+<td align="right">70</td>
+<td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -626,77 +626,77 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/Estate360"><img src="https://avatars.githubusercontent.com/u/64159524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Estate360"><b>Nweke Gospel</b></a><br><sub>&#64;Estate360</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>343</b></td>
 <td align="right">11</td>
 <td><sub>Lagos</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wealthometer"><b>Wealth Hajoh</b></a><br><sub>&#64;Wealthometer</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">617</td>
-<td><sub>Nigeria</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/besthor"><img src="https://avatars.githubusercontent.com/u/111004790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/besthor"><b>Besthor</b></a><br><sub>&#64;besthor</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">67</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
+<td align="right">89</td>
+<td><a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wealthometer"><b>Wealth Hajoh</b></a><br><sub>&#64;Wealthometer</sub></td>
+<td align="right"><b>333</b></td>
+<td align="right">619</td>
+<td><sub>Nigeria</sub></td>
+</tr>
+<tr>
 <td align="right">90</td>
 <td><a href="https://github.com/codehakase"><img src="https://avatars.githubusercontent.com/u/9336187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codehakase"><b>Francis Sunday</b></a><br><sub>&#64;codehakase</sub></td>
 <td align="right"><b>329</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/Aroluyoa"><img src="https://avatars.githubusercontent.com/u/36379067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aroluyoa"><b>Aroluyoa</b></a><br><sub>&#64;Aroluyoa</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">5</td>
 <td><sub>Abuja</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/Suleimankaita"><img src="https://avatars.githubusercontent.com/u/152778430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suleimankaita"><b>Suleimanyusuf</b></a><br><sub>&#64;Suleimankaita</sub></td>
+<td align="right"><b>323</b></td>
+<td align="right">60</td>
+<td><sub>katsina state</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/OnyebekehCode"><img src="https://avatars.githubusercontent.com/u/172449354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OnyebekehCode"><b>Samuel Onyebekeh</b></a><br><sub>&#64;OnyebekehCode</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">12</td>
 <td><sub>Enugu Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><a href="https://github.com/Kanegraffiti"><img src="https://avatars.githubusercontent.com/u/33545211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kanegraffiti"><b>Kelechi A. Nwankwo</b></a><br><sub>&#64;Kanegraffiti</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">8</td>
-<td><sub>Aba, Nigeria</sub></td>
-</tr>
-<tr>
 <td align="right">94</td>
 <td><a href="https://github.com/codemyhobby100"><img src="https://avatars.githubusercontent.com/u/65310505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codemyhobby100"><b>Code My Hobby</b></a><br><sub>&#64;codemyhobby100</sub></td>
-<td align="right"><b>317</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">138</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/Suleimankaita"><img src="https://avatars.githubusercontent.com/u/152778430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suleimankaita"><b>Suleimanyusuf</b></a><br><sub>&#64;Suleimankaita</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">60</td>
-<td><sub>katsina state</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/BarkaBoss"><img src="https://avatars.githubusercontent.com/u/3891898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarkaBoss"><b>Barka Fori</b></a><br><sub>&#64;BarkaBoss</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">71</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
+<td align="right">96</td>
+<td><a href="https://github.com/Kanegraffiti"><img src="https://avatars.githubusercontent.com/u/33545211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kanegraffiti"><b>Kelechi A. Nwankwo</b></a><br><sub>&#64;Kanegraffiti</sub></td>
+<td align="right"><b>312</b></td>
+<td align="right">9</td>
+<td><sub>Aba, Nigeria</sub></td>
+</tr>
+<tr>
 <td align="right">97</td>
 <td><a href="https://github.com/aniebietafia"><img src="https://avatars.githubusercontent.com/u/54312052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniebietafia"><b>Aniebiet Afia</b></a><br><sub>&#64;aniebietafia</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">113</td>
 <td><sub>Nigeria (Open to remote roles)</sub></td>
 </tr>
@@ -709,36 +709,36 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/libracoder"><img src="https://avatars.githubusercontent.com/u/32944039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/libracoder"><b>Precious Okwu</b></a><br><sub>&#64;libracoder</sub></td>
+<td align="right"><b>301</b></td>
+<td align="right">46</td>
+<td><sub>Lagos, Nigeria</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/abbarhissarh"><img src="https://avatars.githubusercontent.com/u/67552744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbarhissarh"><b>SF</b></a><br><sub>&#64;abbarhissarh</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">60</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/amirsanni"><img src="https://avatars.githubusercontent.com/u/6107185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirsanni"><b>Amir</b></a><br><sub>&#64;amirsanni</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">15</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/Mcdavid95"><img src="https://avatars.githubusercontent.com/u/26982204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mcdavid95"><b>Mcdavid Emereuwa</b></a><br><sub>&#64;Mcdavid95</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">77</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
-<td><a href="https://github.com/libracoder"><img src="https://avatars.githubusercontent.com/u/32944039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/libracoder"><b>Precious Okwu</b></a><br><sub>&#64;libracoder</sub></td>
-<td align="right"><b>298</b></td>
-<td align="right">44</td>
-<td><sub>Lagos, Nigeria</sub></td>
-</tr>
-<tr>
 <td align="right">103</td>
 <td><a href="https://github.com/Auwalms"><img src="https://avatars.githubusercontent.com/u/11312931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Auwalms"><b>Auwal MS</b></a><br><sub>&#64;Auwalms</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">79</td>
 <td><sub>Abuja, Nigeria</sub></td>
 </tr>
@@ -759,7 +759,7 @@
 <tr>
 <td align="right">106</td>
 <td><a href="https://github.com/davedav3e"><img src="https://avatars.githubusercontent.com/u/329704707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davedav3e"><b>Dave David</b></a><br><sub>&#64;davedav3e</sub></td>
-<td align="right"><b>290</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">0</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -947,16 +947,16 @@
 </tr>
 <tr>
 <td align="right">133</td>
-<td><a href="https://github.com/Temitayo-spec"><img src="https://avatars.githubusercontent.com/u/68566625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Temitayo-spec"><b>Temmy</b></a><br><sub>&#64;Temitayo-spec</sub></td>
+<td><a href="https://github.com/techbaddey"><img src="https://avatars.githubusercontent.com/u/74302397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techbaddey"><b>Oyinkansola Shoroye</b></a><br><sub>&#64;techbaddey</sub></td>
 <td align="right"><b>250</b></td>
-<td align="right">92</td>
+<td align="right">49</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">134</td>
-<td><a href="https://github.com/techbaddey"><img src="https://avatars.githubusercontent.com/u/74302397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techbaddey"><b>Oyinkansola Shoroye</b></a><br><sub>&#64;techbaddey</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">49</td>
+<td><a href="https://github.com/Temitayo-spec"><img src="https://avatars.githubusercontent.com/u/68566625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Temitayo-spec"><b>Temmy</b></a><br><sub>&#64;Temitayo-spec</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">92</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
@@ -1157,24 +1157,24 @@
 </tr>
 <tr>
 <td align="right">163</td>
-<td><a href="https://github.com/Adedoyin-Emmanuel"><img src="https://avatars.githubusercontent.com/u/88517758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adedoyin-Emmanuel"><b>Adedoyin Emmanuel Adeniyi</b></a><br><sub>&#64;Adedoyin-Emmanuel</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">184</td>
-<td><sub>Lagos state Nigeria</sub></td>
-</tr>
-<tr>
-<td align="right">164</td>
 <td><a href="https://github.com/Princexz"><img src="https://avatars.githubusercontent.com/u/77865154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Princexz"><b>Prince Solomon 💻</b></a><br><sub>&#64;Princexz</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">80</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">164</td>
 <td><a href="https://github.com/Xor-el"><img src="https://avatars.githubusercontent.com/u/12124088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xor-el"><b>Ugochukwu Mmaduekwe</b></a><br><sub>&#64;Xor-el</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">37</td>
 <td><sub>Lagos, Nigeria</sub></td>
+</tr>
+<tr>
+<td align="right">165</td>
+<td><a href="https://github.com/Adedoyin-Emmanuel"><img src="https://avatars.githubusercontent.com/u/88517758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adedoyin-Emmanuel"><b>Adedoyin Emmanuel Adeniyi</b></a><br><sub>&#64;Adedoyin-Emmanuel</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">184</td>
+<td><sub>Lagos state Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">166</td>
@@ -3999,122 +3999,122 @@
 </tr>
 <tr>
 <td align="right">569</td>
+<td><a href="https://github.com/coderonfleek"><img src="https://avatars.githubusercontent.com/u/23564221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderonfleek"><b>Fikayo Adepoju</b></a><br><sub>&#64;coderonfleek</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">186</td>
+<td><sub>Nigeria</sub></td>
+</tr>
+<tr>
+<td align="right">570</td>
 <td><a href="https://github.com/THEozmic"><img src="https://avatars.githubusercontent.com/u/15184445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/THEozmic"><b>Michael Ozoemena</b></a><br><sub>&#64;THEozmic</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">120</td>
 <td><sub>Lagos</sub></td>
 </tr>
 <tr>
-<td align="right">570</td>
+<td align="right">571</td>
 <td><a href="https://github.com/Tomilola-ng"><img src="https://avatars.githubusercontent.com/u/93817917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tomilola-ng"><b>Tomilola Oluwafemi</b></a><br><sub>&#64;Tomilola-ng</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">109</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">571</td>
+<td align="right">572</td>
 <td><a href="https://github.com/odytrice"><img src="https://avatars.githubusercontent.com/u/537022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odytrice"><b>Ody Mbegbu</b></a><br><sub>&#64;odytrice</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">100</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">572</td>
+<td align="right">573</td>
 <td><a href="https://github.com/bolorundurovj"><img src="https://avatars.githubusercontent.com/u/20609046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bolorundurovj"><b>Bolorunduro Valiant-Joshua</b></a><br><sub>&#64;bolorundurovj</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">91</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">573</td>
+<td align="right">574</td>
 <td><a href="https://github.com/kingzamzon"><img src="https://avatars.githubusercontent.com/u/25294975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingzamzon"><b>Samson Adesanoye</b></a><br><sub>&#64;kingzamzon</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">86</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">574</td>
+<td align="right">575</td>
 <td><a href="https://github.com/1FarukDev"><img src="https://avatars.githubusercontent.com/u/101510395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1FarukDev"><b>Ajibade Faruk</b></a><br><sub>&#64;1FarukDev</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">62</td>
 <td><sub>Lagos</sub></td>
 </tr>
 <tr>
-<td align="right">575</td>
+<td align="right">576</td>
 <td><a href="https://github.com/chukwunonsoprosper"><img src="https://avatars.githubusercontent.com/u/114858924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chukwunonsoprosper"><b>Chukwunonso prosper</b></a><br><sub>&#64;chukwunonsoprosper</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">58</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">576</td>
+<td align="right">577</td>
 <td><a href="https://github.com/UbongDavid"><img src="https://avatars.githubusercontent.com/u/101201159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UbongDavid"><b>uddes</b></a><br><sub>&#64;UbongDavid</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">17</td>
 <td><sub>Shelter Afrique, Uyo, Akwa Ibom State</sub></td>
 </tr>
 <tr>
-<td align="right">577</td>
+<td align="right">578</td>
 <td><a href="https://github.com/calscalox"><img src="https://avatars.githubusercontent.com/u/77102892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calscalox"><b>calscalox</b></a><br><sub>&#64;calscalox</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">4</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">578</td>
+<td align="right">579</td>
 <td><a href="https://github.com/KINGASO"><img src="https://avatars.githubusercontent.com/u/36676704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KINGASO"><b>Engr. Samuel Akinmoladun</b></a><br><sub>&#64;KINGASO</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">1</td>
 <td><sub>Lagos. Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">579</td>
+<td align="right">580</td>
 <td><a href="https://github.com/codejunk1e"><img src="https://avatars.githubusercontent.com/u/20438065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codejunk1e"><b>Igboanyika Nnaemeka Robin</b></a><br><sub>&#64;codejunk1e</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">60</td>
 <td><sub>Asaba, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">580</td>
+<td align="right">581</td>
 <td><a href="https://github.com/ooseni"><img src="https://avatars.githubusercontent.com/u/61007256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ooseni"><b>Sakariyau Oseni</b></a><br><sub>&#64;ooseni</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">59</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">581</td>
+<td align="right">582</td>
 <td><a href="https://github.com/Joseph-01"><img src="https://avatars.githubusercontent.com/u/58695986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph-01"><b>Joseph Isibor</b></a><br><sub>&#64;Joseph-01</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">50</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">582</td>
+<td align="right">583</td>
 <td><a href="https://github.com/alli-Codes"><img src="https://avatars.githubusercontent.com/u/89625091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alli-Codes"><b>Evans Allison</b></a><br><sub>&#64;alli-Codes</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">45</td>
 <td><sub>Bonny Island, Rivers State, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">583</td>
+<td align="right">584</td>
 <td><a href="https://github.com/Ochuwa-sophie"><img src="https://avatars.githubusercontent.com/u/25169298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ochuwa-sophie"><b>Sophie Obomighie</b></a><br><sub>&#64;Ochuwa-sophie</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">27</td>
 <td><sub>FCT, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">584</td>
+<td align="right">585</td>
 <td><a href="https://github.com/UmarAuna"><img src="https://avatars.githubusercontent.com/u/10131915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UmarAuna"><b>Umar Saidu Auna</b></a><br><sub>&#64;UmarAuna</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">194</td>
 <td><sub>Minna, Nigeria</sub></td>
-</tr>
-<tr>
-<td align="right">585</td>
-<td><a href="https://github.com/coderonfleek"><img src="https://avatars.githubusercontent.com/u/23564221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderonfleek"><b>Fikayo Adepoju</b></a><br><sub>&#64;coderonfleek</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">185</td>
-<td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">586</td>
@@ -4153,115 +4153,115 @@
 </tr>
 <tr>
 <td align="right">591</td>
-<td><a href="https://github.com/Saber1Y"><img src="https://avatars.githubusercontent.com/u/117592060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saber1Y"><b>Akintobi Ayodeji</b></a><br><sub>&#64;Saber1Y</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">180</td>
-<td><sub>Nigeria</sub></td>
-</tr>
-<tr>
-<td align="right">592</td>
 <td><a href="https://github.com/weezykon"><img src="https://avatars.githubusercontent.com/u/586490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weezykon"><b>Akinlolu Akinbode</b></a><br><sub>&#64;weezykon</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">176</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">593</td>
+<td align="right">592</td>
 <td><a href="https://github.com/dtekluva"><img src="https://avatars.githubusercontent.com/u/31896598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtekluva"><b>Inyang Kpongette</b></a><br><sub>&#64;dtekluva</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">171</td>
 <td><sub>Lagos, Nigeria.</sub></td>
 </tr>
 <tr>
-<td align="right">594</td>
+<td align="right">593</td>
 <td><a href="https://github.com/OgbuEsther"><img src="https://avatars.githubusercontent.com/u/114070834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OgbuEsther"><b>Esther Uzoma Ogbu</b></a><br><sub>&#64;OgbuEsther</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">170</td>
 <td><sub>Lagos.</sub></td>
 </tr>
 <tr>
-<td align="right">595</td>
+<td align="right">594</td>
 <td><a href="https://github.com/bolutife-lawrence"><img src="https://avatars.githubusercontent.com/u/15085695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bolutife-lawrence"><b>Bolutife Lawrence</b></a><br><sub>&#64;bolutife-lawrence</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">81</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">596</td>
+<td align="right">595</td>
 <td><a href="https://github.com/thebigtank"><img src="https://avatars.githubusercontent.com/u/7124495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebigtank"><b>theBigTank</b></a><br><sub>&#64;thebigtank</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">75</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">597</td>
+<td align="right">596</td>
 <td><a href="https://github.com/trillionclues"><img src="https://avatars.githubusercontent.com/u/32638510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trillionclues"><b>Excel</b></a><br><sub>&#64;trillionclues</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">75</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">598</td>
+<td align="right">597</td>
 <td><a href="https://github.com/AbdussamadYisau"><img src="https://avatars.githubusercontent.com/u/45614149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdussamadYisau"><b>Abdussamad Yisau</b></a><br><sub>&#64;AbdussamadYisau</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">69</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">599</td>
+<td align="right">598</td>
 <td><a href="https://github.com/betiniakarandut"><img src="https://avatars.githubusercontent.com/u/99335881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/betiniakarandut"><b>Betini Akarandut</b></a><br><sub>&#64;betiniakarandut</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">63</td>
 <td><sub>Maitama Abuja</sub></td>
 </tr>
 <tr>
-<td align="right">600</td>
+<td align="right">599</td>
 <td><a href="https://github.com/NUCCASJNR"><img src="https://avatars.githubusercontent.com/u/113596908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NUCCASJNR"><b>Al-Areef</b></a><br><sub>&#64;NUCCASJNR</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">61</td>
 <td><sub>Lagos</sub></td>
 </tr>
 <tr>
-<td align="right">601</td>
+<td align="right">600</td>
 <td><a href="https://github.com/Fv-tima"><img src="https://avatars.githubusercontent.com/u/100707292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fv-tima"><b>Fatima Oluwalogbon</b></a><br><sub>&#64;Fv-tima</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">52</td>
 <td><sub>Ilorin, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">602</td>
+<td align="right">601</td>
 <td><a href="https://github.com/elshaddaioheha"><img src="https://avatars.githubusercontent.com/u/105729599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elshaddaioheha"><b>Oheha Ebibi</b></a><br><sub>&#64;elshaddaioheha</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">33</td>
 <td><sub>Lagos</sub></td>
 </tr>
 <tr>
-<td align="right">603</td>
+<td align="right">602</td>
 <td><a href="https://github.com/perriefidelis"><img src="https://avatars.githubusercontent.com/u/30669761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perriefidelis"><b>Peace Ojemeh</b></a><br><sub>&#64;perriefidelis</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">23</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">604</td>
+<td align="right">603</td>
 <td><a href="https://github.com/Emelogu"><img src="https://avatars.githubusercontent.com/u/78867434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emelogu"><b>Alexander Emelogu</b></a><br><sub>&#64;Emelogu</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">12</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">605</td>
+<td align="right">604</td>
 <td><a href="https://github.com/adewumidaniel"><img src="https://avatars.githubusercontent.com/u/111976751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adewumidaniel"><b>Adewunmi Daniel Oduleye</b></a><br><sub>&#64;adewumidaniel</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">10</td>
 <td><sub>Lagos Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">606</td>
+<td align="right">605</td>
 <td><a href="https://github.com/Official0mega"><img src="https://avatars.githubusercontent.com/u/122806822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Official0mega"><b>Prof. James D. T.</b></a><br><sub>&#64;Official0mega</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">273</td>
 <td><sub>Lagos State, Nigeria</sub></td>
+</tr>
+<tr>
+<td align="right">606</td>
+<td><a href="https://github.com/Saber1Y"><img src="https://avatars.githubusercontent.com/u/117592060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saber1Y"><b>Akintobi Ayodeji</b></a><br><sub>&#64;Saber1Y</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">180</td>
+<td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">607</td>
@@ -4531,87 +4531,87 @@
 </tr>
 <tr>
 <td align="right">645</td>
-<td><a href="https://github.com/elcharitas"><img src="https://avatars.githubusercontent.com/u/30146982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elcharitas"><b>Jonathan Irhodia</b></a><br><sub>&#64;elcharitas</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">187</td>
-<td><sub>Abuja, Nigeria</sub></td>
-</tr>
-<tr>
-<td align="right">646</td>
 <td><a href="https://github.com/Abwas"><img src="https://avatars.githubusercontent.com/u/22004299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abwas"><b>Abdulwasiu Alebiosu</b></a><br><sub>&#64;Abwas</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">162</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">647</td>
+<td align="right">646</td>
 <td><a href="https://github.com/isocroft"><img src="https://avatars.githubusercontent.com/u/5495952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isocroft"><b>Ifeora Okechukwu Patrick</b></a><br><sub>&#64;isocroft</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">156</td>
 <td><sub>Abuja, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">648</td>
+<td align="right">647</td>
 <td><a href="https://github.com/mcfriend99"><img src="https://avatars.githubusercontent.com/u/9520048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcfriend99"><b>Ore Richard Muyiwa</b></a><br><sub>&#64;mcfriend99</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">89</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">649</td>
+<td align="right">648</td>
 <td><a href="https://github.com/Pythonian"><img src="https://avatars.githubusercontent.com/u/4396270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pythonian"><b>Seyi Pythonian</b></a><br><sub>&#64;Pythonian</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">89</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">650</td>
+<td align="right">649</td>
 <td><a href="https://github.com/Nancy9ice"><img src="https://avatars.githubusercontent.com/u/103530451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nancy9ice"><b>Nancy Amandi</b></a><br><sub>&#64;Nancy9ice</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">38</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">651</td>
+<td align="right">650</td>
 <td><a href="https://github.com/joshuaah101"><img src="https://avatars.githubusercontent.com/u/35799159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuaah101"><b>Joshua Oluwajare Faloye</b></a><br><sub>&#64;joshuaah101</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">30</td>
 <td><sub>Ogun State, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">652</td>
+<td align="right">651</td>
 <td><a href="https://github.com/tomiwaajayi"><img src="https://avatars.githubusercontent.com/u/16718548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomiwaajayi"><b>Tomiwa Ajayi</b></a><br><sub>&#64;tomiwaajayi</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">13</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">653</td>
+<td align="right">652</td>
 <td><a href="https://github.com/wealthyjhay"><img src="https://avatars.githubusercontent.com/u/58093576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wealthyjhay"><b>wealthyjhay</b></a><br><sub>&#64;wealthyjhay</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">3</td>
 <td><sub>Lagos Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">654</td>
+<td align="right">653</td>
 <td><a href="https://github.com/babanpy"><img src="https://avatars.githubusercontent.com/u/22966747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babanpy"><b>babanpy</b></a><br><sub>&#64;babanpy</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">2</td>
 <td><sub>Lagos,NIGERIA</sub></td>
 </tr>
 <tr>
-<td align="right">655</td>
+<td align="right">654</td>
 <td><a href="https://github.com/eliza36"><img src="https://avatars.githubusercontent.com/u/85482274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliza36"><b>eliza36</b></a><br><sub>&#64;eliza36</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">2</td>
 <td><sub>Abuja Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">656</td>
+<td align="right">655</td>
 <td><a href="https://github.com/Julietogoma7"><img src="https://avatars.githubusercontent.com/u/24212783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Julietogoma7"><b>Oleru Juliet Ogoma</b></a><br><sub>&#64;Julietogoma7</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">0</td>
 <td><sub>Nigeria</sub></td>
+</tr>
+<tr>
+<td align="right">656</td>
+<td><a href="https://github.com/elcharitas"><img src="https://avatars.githubusercontent.com/u/30146982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elcharitas"><b>Jonathan Irhodia</b></a><br><sub>&#64;elcharitas</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">188</td>
+<td><sub>Abuja, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">657</td>

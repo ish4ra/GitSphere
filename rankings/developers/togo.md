@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 22 Nov 2026 | <a href="../../data/developers/TG.json">JSON</a> |
+| 🟡 Provisional | **399** | 24 Nov 2026 | <a href="../../data/developers/TG.json">JSON</a> |
 
 </div>
 
@@ -2256,17 +2256,17 @@
 </tr>
 <tr>
 <td align="right">320</td>
+<td><a href="https://github.com/19r3ka"><img src="https://avatars.githubusercontent.com/u/8618002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/19r3ka"><b>Yem Ahiatsi</b></a><br><sub>&#64;19r3ka</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">16</td>
+<td><sub>Togo</sub></td>
+</tr>
+<tr>
+<td align="right">321</td>
 <td><a href="https://github.com/H-Dela"><img src="https://avatars.githubusercontent.com/u/132359520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/H-Dela"><b>H-Dela</b></a><br><sub>&#64;H-Dela</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">16</td>
 <td><sub>togo</sub></td>
-</tr>
-<tr>
-<td align="right">321</td>
-<td><a href="https://github.com/19r3ka"><img src="https://avatars.githubusercontent.com/u/8618002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/19r3ka"><b>Yem Ahiatsi</b></a><br><sub>&#64;19r3ka</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">15</td>
-<td><sub>Togo</sub></td>
 </tr>
 <tr>
 <td align="right">322</td>

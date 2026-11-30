@@ -8,10 +8,10 @@
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":28,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":34,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjIwNDg4MDc5","login":"afatinong","name":"Afewerki Fkadu","url":"https://github.com/afatinong","avatarUrl":"https://avatars.githubusercontent.com/u/20488079?s=80&v=4","followers":8,"publicRepos":1,"location":"Eritrea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-25"},
-  {"rank":2,"id":"MDQ6VXNlcjM4NzYxMTY4","login":"aigemito","name":"Amanuel Isack Gebreendrias","url":"https://github.com/aigemito","avatarUrl":"https://avatars.githubusercontent.com/u/38761168?s=80&v=4","followers":5,"publicRepos":40,"location":"Asmara,Eritrea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-22"},
+  {"rank":2,"id":"MDQ6VXNlcjM4NzYxMTY4","login":"aigemito","name":"Amanuel Isack Gebreendrias","url":"https://github.com/aigemito","avatarUrl":"https://avatars.githubusercontent.com/u/38761168?s=80&v=4","followers":5,"publicRepos":40,"location":"Asmara,Eritrea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-30"},
   {"rank":3,"id":"MDQ6VXNlcjc5MTQ3Mzc1","login":"EStudioApps","name":null,"url":"https://github.com/EStudioApps","avatarUrl":"https://avatars.githubusercontent.com/u/79147375?s=80&v=4","followers":2,"publicRepos":6,"location":"Asmara, Eritrea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-23"},
   {"rank":4,"id":"MDQ6VXNlcjQxNzMxOTU2","login":"Bereket-Desbele","name":"Bereket Desbele Ghebregiorgis","url":"https://github.com/Bereket-Desbele","avatarUrl":"https://avatars.githubusercontent.com/u/41731956?s=80&v=4","followers":2,"publicRepos":0,"location":"Asmara, Eritrea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-26"},
-  {"rank":5,"id":"MDQ6VXNlcjc1OTk1NjM4","login":"negusebf","name":"Negusse Berhane","url":"https://github.com/negusebf","avatarUrl":"https://avatars.githubusercontent.com/u/75995638?s=80&v=4","followers":1,"publicRepos":8,"location":"Asmara, Eritrea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-22"},
+  {"rank":5,"id":"MDQ6VXNlcjc1OTk1NjM4","login":"negusebf","name":"Negusse Berhane","url":"https://github.com/negusebf","avatarUrl":"https://avatars.githubusercontent.com/u/75995638?s=80&v=4","followers":1,"publicRepos":8,"location":"Asmara, Eritrea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-30"},
   {"rank":6,"id":"MDQ6VXNlcjE3OTA2MjAz","login":"kudustekle","name":"KUDUS TEKLE","url":"https://github.com/kudustekle","avatarUrl":"https://avatars.githubusercontent.com/u/17906203?s=80&v=4","followers":1,"publicRepos":4,"location":"Eritrea,Asmara","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-24"},
   {"rank":7,"id":"MDQ6VXNlcjU4MjA0ODY2","login":"robelzemicheal","name":"robel zemicheal","url":"https://github.com/robelzemicheal","avatarUrl":"https://avatars.githubusercontent.com/u/58204866?s=80&v=4","followers":1,"publicRepos":2,"location":"Eritrea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
   {"rank":8,"id":"MDQ6VXNlcjQzMDE3NjU=","login":"temesghen","name":"temesghen","url":"https://github.com/temesghen","avatarUrl":"https://avatars.githubusercontent.com/u/4301765?s=80&v=4","followers":1,"publicRepos":1,"location":"Asmara, Eritrea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-26"},
@@ -36,8 +36,8 @@
   {"rank":27,"id":"MDQ6VXNlcjcxMzk0NzE3","login":"MAYDIMA","name":null,"url":"https://github.com/MAYDIMA","avatarUrl":"https://avatars.githubusercontent.com/u/71394717?s=80&v=4","followers":0,"publicRepos":0,"location":"ERITREA","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27"},
   {"rank":28,"id":"U_kgDOCTIgdw","login":"Momochallange","name":"Momochallange","url":"https://github.com/Momochallange","avatarUrl":"https://avatars.githubusercontent.com/u/154280055?s=80&v=4","followers":0,"publicRepos":0,"location":"Eritrea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27"}
 ],
-"contentHash": "aed93d23c47cb7ba",
-"updatedAt": "2026-11-29T19:53:42.747Z",
-"verifiedOn": "2026-11-22",
-"generatedAt": "2026-11-29T19:53:42.747Z"
+"contentHash": "ff48cb1d0a906e3e",
+"updatedAt": "2026-11-30T02:35:32.408Z",
+"verifiedOn": "2026-11-23",
+"generatedAt": "2026-11-30T02:35:32.408Z"
 }

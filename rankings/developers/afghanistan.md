@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 22 Nov 2026 | <a href="../../data/developers/AF.json">JSON</a> |
+| 🟡 Provisional | **405** | 23 Nov 2026 | <a href="../../data/developers/AF.json">JSON</a> |
 
 </div>
 
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/YaserZarifi"><img src="https://avatars.githubusercontent.com/u/109222371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaserZarifi"><b>Yaser Zarifi</b></a><br><sub>&#64;YaserZarifi</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">58</td>
+<td align="right"><b>310</b></td>
+<td align="right">61</td>
 <td><sub>Kabul</sub></td>
 </tr>
 <tr>
@@ -163,17 +163,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/yasinnoori"><img src="https://avatars.githubusercontent.com/u/20409577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasinnoori"><b>Mohammad Yasin Noori</b></a><br><sub>&#64;yasinnoori</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">6</td>
-<td><sub>Kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/zainabturkmen"><img src="https://avatars.githubusercontent.com/u/132147692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zainabturkmen"><b>Zainab Turkmen</b></a><br><sub>&#64;zainabturkmen</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">99</td>
 <td><sub>Kabul</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/yasinnoori"><img src="https://avatars.githubusercontent.com/u/20409577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasinnoori"><b>Mohammad Yasin Noori</b></a><br><sub>&#64;yasinnoori</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">6</td>
+<td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>

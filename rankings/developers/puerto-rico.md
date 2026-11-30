@@ -324,23 +324,23 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/Xavier308"><img src="https://avatars.githubusercontent.com/u/43318400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xavier308"><b>Xavier J. Cruz</b></a><br><sub>&#64;Xavier308</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">37</td>
+<td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/emily883"><img src="https://avatars.githubusercontent.com/u/65208944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emily883"><b>toph</b></a><br><sub>&#64;emily883</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">10</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/elving"><img src="https://avatars.githubusercontent.com/u/476733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elving"><b>Elving Rodríguez</b></a><br><sub>&#64;elving</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">0</td>
-<td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/Xavier308"><img src="https://avatars.githubusercontent.com/u/43318400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xavier308"><b>Xavier J. Cruz</b></a><br><sub>&#64;Xavier308</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">37</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

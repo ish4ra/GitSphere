@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 23 Nov 2026 | <a href="../../data/contributors/GU.json">JSON</a> |
+| 🟡 Provisional | **25** | 23 Nov 2026 | <a href="../../data/contributors/GU.json">JSON</a> |
 
 </div>
 
@@ -205,6 +205,15 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/Ej22raptor"><img src="https://avatars.githubusercontent.com/u/19356810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ej22raptor"><b>Edward Delos Santos II</b></a><br><sub>&#64;Ej22raptor · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/nanodavinci"><img src="https://avatars.githubusercontent.com/u/115047648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nanodavinci"><b>leo</b></a><br><sub>&#64;nanodavinci · 6 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -213,7 +222,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/ChairGTables"><img src="https://avatars.githubusercontent.com/u/9557142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChairGTables"><b>Jurichii</b></a><br><sub>&#64;ChairGTables · 5 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -222,7 +231,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/guamencja"><img src="https://avatars.githubusercontent.com/u/56258709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guamencja"><b>guam</b></a><br><sub>&#64;guamencja · 4 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -231,7 +240,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Duplexx52"><img src="https://avatars.githubusercontent.com/u/152381511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Duplexx52"><b>Notfooledbyallyou</b></a><br><sub>&#64;Duplexx52 · 48 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -246,10 +255,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 60 of 179 discovered developers (119 awaiting measurement).
+- **Measured:** 66 of 179 discovered developers (113 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 7 of 34 in round 1.
+- **Location discovery:** term 10 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

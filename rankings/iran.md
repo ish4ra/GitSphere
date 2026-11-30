@@ -668,21 +668,21 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/Mds92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mds92/MD.BootstrapPersianDateTimePicker"><b>Mds92/MD.BootstrapPersianDateTimePicker</b></a><br><sub>Bootstrap Persian/Gregorian Date Time Picker</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">103</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/opiran-club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opiran-club/VPS-Optimizer"><b>opiran-club/VPS-Optimizer</b></a><br><sub>Linux Optimizer One-click bash script , swap maker and bbr tcp congestion control , xanmod kernel and bbrv3</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">95</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Server"><b>IRNova/Nova-Server</b></a><br><sub>Self-hosted, censorship-resistant proxy server with an all-in-one admin panel for Xray-core, sing-box, Hysteria2, and A…</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>362</b></td>
 <td align="right">88</td>
 <td>Shell</td>
 </tr>
@@ -695,30 +695,30 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/kavaan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavaan/awesome-clean-code-projects-across-languages-and-framework"><b>kavaan/awesome-clean-code-projects-across-languages-and-framework</b></a><br><sub>Explore a curated list of awesome clean code projects across various programming languages and frameworks. Perfect for…</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">70</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/cf-ip-scanner-py"><b>vfarid/cf-ip-scanner-py</b></a><br><sub>Cloudflare&#39;s IP Scanner in Python</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">72</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">98</td>
+<td><img src="https://github.com/kavaan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavaan/awesome-clean-code-projects-across-languages-and-framework"><b>kavaan/awesome-clean-code-projects-across-languages-and-framework</b></a><br><sub>Explore a curated list of awesome clean code projects across various programming languages and frameworks. Perfect for…</sub></td>
+<td align="right"><b>356</b></td>
+<td align="right">70</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">99</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/teleMirror"><b>ircfspace/teleMirror</b></a><br><sub>A simple desktop client for viewing Telegram channels, specifically designed for complex filtering environments like Ir…</sub></td>
 <td align="right"><b>355</b></td>
-<td align="right">61</td>
+<td align="right">60</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Hameds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hameds/IranCountryDivisions"><b>Hameds/IranCountryDivisions</b></a><br><sub>کلیه تقسیمات کشوری ایران تا سطح آبادی بر اساس اطلاعات مرکز آمار ایران تا پایان سال ۱۴۰۴</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">22</td>
+<td align="right"><b>350</b></td>
+<td align="right">23</td>
 <td>TSQL</td>
 </tr>
 </tbody>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 348 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 350 stars; 150 attributed candidates are tracked.
 - 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

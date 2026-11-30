@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 27 Nov 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **70** | 27 Nov 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -504,6 +504,13 @@
 <td align="right">11</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/songron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/songron/weblog"><b>songron/weblog</b></a><br><sub>A simple blog system written in Flask.</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">104</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -512,8 +519,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 193 stars; 69 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 184 stars; 70 attributed candidates are tracked.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

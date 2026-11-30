@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 27 Nov 2026 | <a href="../data/MM.json">JSON</a> |
+| 🟡 Provisional | **15** | 27 Nov 2026 | <a href="../data/MM.json">JSON</a> |
 
 </div>
 
@@ -119,6 +119,13 @@
 <td align="right">11</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/xGetter"><b>KhunHtetzNaing/xGetter</b></a> <sub>archived</sub><br><sub>Android library for extract stream/download url from Google Drive,MegaUp,Google Photos,Mp4Upload,Facebook,Mediafire,Ok.…</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">92</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 206 stars; 14 attributed candidates are tracked.
-- 135 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 191 stars; 15 attributed candidates are tracked.
+- 133 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

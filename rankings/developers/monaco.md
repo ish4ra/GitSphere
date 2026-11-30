@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/brighteyekid"><img src="https://avatars.githubusercontent.com/u/183620883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brighteyekid"><b>Must&#95;be&#95;the&#95;Water</b></a><br><sub>&#64;brighteyekid</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">10</td>
+<td align="right"><b>185</b></td>
+<td align="right">11</td>
 <td><sub>Monaco → Chennai, IN</sub></td>
 </tr>
 <tr>

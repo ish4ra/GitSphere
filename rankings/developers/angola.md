@@ -59,14 +59,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/westjoao12"><img src="https://avatars.githubusercontent.com/u/136602112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/westjoao12"><b>West João</b></a><br><sub>&#64;westjoao12</sub></td>
-<td align="right"><b>343</b></td>
+<td align="right"><b>336</b></td>
 <td align="right">41</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Adyllsxn"><img src="https://avatars.githubusercontent.com/u/193728652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adyllsxn"><b>Domingos Nascimento</b></a><br><sub>&#64;Adyllsxn</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">6</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>

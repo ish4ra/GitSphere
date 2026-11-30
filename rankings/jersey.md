@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 27 Nov 2026 | <a href="../data/JE.json">JSON</a> |
+| 🟡 Provisional | **7** | 27 Nov 2026 | <a href="../data/JE.json">JSON</a> |
 
 </div>
 
@@ -63,6 +63,13 @@
 <td align="right">76</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/elhajahmadj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhajahmadj/offline-emergency-library"><b>elhajahmadj/offline-emergency-library</b></a><br><sub>One command downloads a complete offline, no-internet emergency library: local AI (CPU/GPU), document Q&amp;A, full Wikiped…</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">22</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -71,7 +78,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 222 stars; 6 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 185 stars; 7 attributed candidates are tracked.
 - 59 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 17 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

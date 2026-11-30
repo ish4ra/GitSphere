@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 27 Nov 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟡 Provisional | **90** | 27 Nov 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -623,6 +623,34 @@
 <td align="right">19</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/0xastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xastro/fmcw-RADAR"><b>0xastro/fmcw-RADAR</b></a><br><sub>&#91;mmWave based fmcw radar design files&#93; based on AWR1843 chip operating at 76-GHz to 81-GHz.</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">47</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/running-nvidia-sxm-gpus-in-consumer-pcs"><b>l4rz/running-nvidia-sxm-gpus-in-consumer-pcs</b></a><br><sub>Running SXM2/SXM3/SXM4 NVidia data center GPUs in consumer PCs</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">11</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/righettod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/righettod/toolbox-pentest-web"><b>righettod/toolbox-pentest-web</b></a><br><sub>Docker toolbox for pentest of web based application.</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/example-strategies"><b>jesse-ai/example-strategies</b></a><br><sub>Example trading strategies to get you started with Jesse</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">60</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -631,8 +659,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 194 stars; 86 attributed candidates are tracked.
-- 58 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 182 stars; 90 attributed candidates are tracked.
+- 56 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

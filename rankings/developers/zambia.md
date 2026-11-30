@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 22 Nov 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
+| 🟡 Provisional | **402** | 23 Nov 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchiemwewa"><b>Ritchie Mwewa</b></a><br><sub>&#64;ritchiemwewa</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">59</td>
 <td><sub>Zambia</sub></td>
 </tr>
@@ -1437,521 +1437,521 @@
 </tr>
 <tr>
 <td align="right">203</td>
+<td><a href="https://github.com/076024"><img src="https://avatars.githubusercontent.com/u/188593749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/076024"><b>Jackson</b></a><br><sub>&#64;076024</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">10</td>
+<td><sub>Lusaka Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">204</td>
 <td><a href="https://github.com/Lungowe-S"><img src="https://avatars.githubusercontent.com/u/61246569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lungowe-S"><b>Lungowe Simasiku</b></a><br><sub>&#64;Lungowe-S</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">205</td>
 <td><a href="https://github.com/TiwongeThawe"><img src="https://avatars.githubusercontent.com/u/144661585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiwongeThawe"><b>Tiwonge Thawe</b></a><br><sub>&#64;TiwongeThawe</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Ndola, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">206</td>
 <td><a href="https://github.com/tryphonee"><img src="https://avatars.githubusercontent.com/u/206301622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tryphonee"><b>MATELEE</b></a><br><sub>&#64;tryphonee</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Tunduma south zambia</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">207</td>
 <td><a href="https://github.com/Adon-Chilembo"><img src="https://avatars.githubusercontent.com/u/167977979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adon-Chilembo"><b>GIZMO 😊</b></a><br><sub>&#64;Adon-Chilembo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>chingola, zambia</sub></td>
 </tr>
 <tr>
-<td align="right">207</td>
+<td align="right">208</td>
 <td><a href="https://github.com/Clodcodeking"><img src="https://avatars.githubusercontent.com/u/110570886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clodcodeking"><b>Claude</b></a><br><sub>&#64;Clodcodeking</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Zambia, Lusaka</sub></td>
 </tr>
 <tr>
-<td align="right">208</td>
+<td align="right">209</td>
 <td><a href="https://github.com/dalisomwale"><img src="https://avatars.githubusercontent.com/u/144639286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalisomwale"><b>DALISO MWALE</b></a><br><sub>&#64;dalisomwale</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
+<td align="right">210</td>
 <td><a href="https://github.com/HECKSONONLINE"><img src="https://avatars.githubusercontent.com/u/147649363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HECKSONONLINE"><b>Heckson Chamutanga</b></a><br><sub>&#64;HECKSONONLINE</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">210</td>
+<td align="right">211</td>
 <td><a href="https://github.com/kavadream"><img src="https://avatars.githubusercontent.com/u/134246929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kavadream"><b>Kenny🇨🇳 in Zambia🇿🇲</b></a><br><sub>&#64;kavadream</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">212</td>
 <td><a href="https://github.com/manguwe"><img src="https://avatars.githubusercontent.com/u/238731027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manguwe"><b>timtiml</b></a><br><sub>&#64;manguwe</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>lusaka zambia</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">213</td>
 <td><a href="https://github.com/Alinaswe3"><img src="https://avatars.githubusercontent.com/u/85223818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alinaswe3"><b>Alinaswe</b></a><br><sub>&#64;Alinaswe3</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">214</td>
 <td><a href="https://github.com/Kampende75"><img src="https://avatars.githubusercontent.com/u/87914373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kampende75"><b>Isaac Kampende</b></a><br><sub>&#64;Kampende75</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">215</td>
 <td><a href="https://github.com/amakori"><img src="https://avatars.githubusercontent.com/u/46473254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amakori"><b>Amakori</b></a><br><sub>&#64;amakori</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">216</td>
 <td><a href="https://github.com/hichilon"><img src="https://avatars.githubusercontent.com/u/4509989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hichilon"><b>Namukaba Hichilo</b></a><br><sub>&#64;hichilon</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">217</td>
 <td><a href="https://github.com/TKSitedata"><img src="https://avatars.githubusercontent.com/u/220321553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TKSitedata"><b>TK UNIVERSAL INNOVATIONS LIMITED</b></a><br><sub>&#64;TKSitedata</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>LUSAKA, ZAMBIA</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">218</td>
 <td><a href="https://github.com/2005Chibwana"><img src="https://avatars.githubusercontent.com/u/188026571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2005Chibwana"><b>Chiyamiko Chibwana</b></a><br><sub>&#64;2005Chibwana</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">219</td>
 <td><a href="https://github.com/godfreykangwa97"><img src="https://avatars.githubusercontent.com/u/34395120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godfreykangwa97"><b>Godfrey Kangwa</b></a><br><sub>&#64;godfreykangwa97</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Lusaka,Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">219</td>
+<td align="right">220</td>
 <td><a href="https://github.com/Tiko19"><img src="https://avatars.githubusercontent.com/u/44150163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tiko19"><b>Terry Lungu</b></a><br><sub>&#64;Tiko19</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Kitwe, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">220</td>
+<td align="right">221</td>
 <td><a href="https://github.com/121262"><img src="https://avatars.githubusercontent.com/u/105951239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/121262"><b>Charles Chilufya</b></a><br><sub>&#64;121262</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">221</td>
+<td align="right">222</td>
 <td><a href="https://github.com/Munyinda"><img src="https://avatars.githubusercontent.com/u/52700381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Munyinda"><b>Munyinda Mazaka</b></a><br><sub>&#64;Munyinda</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">223</td>
 <td><a href="https://github.com/Pumbwe"><img src="https://avatars.githubusercontent.com/u/158177911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pumbwe"><b>Gideck M Pumbwe</b></a><br><sub>&#64;Pumbwe</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">224</td>
 <td><a href="https://github.com/chikonkaroberto-lab"><img src="https://avatars.githubusercontent.com/u/279550563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chikonkaroberto-lab"><b>F.B.S</b></a><br><sub>&#64;chikonkaroberto-lab</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Lasaka Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">225</td>
 <td><a href="https://github.com/kaumbakahuma"><img src="https://avatars.githubusercontent.com/u/79972054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaumbakahuma"><b>Kaumba Kahuma</b></a><br><sub>&#64;kaumbakahuma</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Mumena street plot no 1597magrade extinstion, s…</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">226</td>
 <td><a href="https://github.com/kimunk28"><img src="https://avatars.githubusercontent.com/u/121680903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimunk28"><b>kimunk</b></a><br><sub>&#64;kimunk28</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>lusaka,zambia</sub></td>
 </tr>
 <tr>
-<td align="right">226</td>
+<td align="right">227</td>
 <td><a href="https://github.com/rodmon"><img src="https://avatars.githubusercontent.com/u/28989992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodmon"><b>Rodgers MOONDE</b></a><br><sub>&#64;rodmon</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">227</td>
+<td align="right">228</td>
 <td><a href="https://github.com/202000415"><img src="https://avatars.githubusercontent.com/u/108869443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/202000415"><b>Patrick M. Phiri</b></a><br><sub>&#64;202000415</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">228</td>
+<td align="right">229</td>
 <td><a href="https://github.com/abmis89"><img src="https://avatars.githubusercontent.com/u/51338124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abmis89"><b>Simba</b></a><br><sub>&#64;abmis89</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">229</td>
+<td align="right">230</td>
 <td><a href="https://github.com/dev-steph"><img src="https://avatars.githubusercontent.com/u/220267402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-steph"><b>dev-steph</b></a><br><sub>&#64;dev-steph</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">230</td>
+<td align="right">231</td>
 <td><a href="https://github.com/IthamarNyangu98"><img src="https://avatars.githubusercontent.com/u/40883799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IthamarNyangu98"><b>Ithamar Nyangu</b></a><br><sub>&#64;IthamarNyangu98</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">231</td>
+<td align="right">232</td>
 <td><a href="https://github.com/o6erto"><img src="https://avatars.githubusercontent.com/u/72488431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/o6erto"><b>Obert</b></a><br><sub>&#64;o6erto</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">232</td>
+<td align="right">233</td>
 <td><a href="https://github.com/202004198"><img src="https://avatars.githubusercontent.com/u/130289096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/202004198"><b>Franklin Mwale</b></a><br><sub>&#64;202004198</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>zambia</sub></td>
 </tr>
 <tr>
-<td align="right">233</td>
+<td align="right">234</td>
 <td><a href="https://github.com/boydmweemba407"><img src="https://avatars.githubusercontent.com/u/193796744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boydmweemba407"><b>Boyd Mweemba</b></a><br><sub>&#64;boydmweemba407</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Lusaka,zambia</sub></td>
 </tr>
 <tr>
-<td align="right">234</td>
+<td align="right">235</td>
 <td><a href="https://github.com/chilupe"><img src="https://avatars.githubusercontent.com/u/69219510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chilupe"><b>Shawn</b></a><br><sub>&#64;chilupe</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">235</td>
+<td align="right">236</td>
 <td><a href="https://github.com/DENNIS-cod"><img src="https://avatars.githubusercontent.com/u/195513652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DENNIS-cod"><b>DENNIS KOMBA</b></a><br><sub>&#64;DENNIS-cod</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Zambia, Copperbelt Kitwe</sub></td>
 </tr>
 <tr>
-<td align="right">236</td>
+<td align="right">237</td>
 <td><a href="https://github.com/J-ux8"><img src="https://avatars.githubusercontent.com/u/178020471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/J-ux8"><b>Jackson Sinyinza</b></a><br><sub>&#64;J-ux8</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">237</td>
+<td align="right">238</td>
 <td><a href="https://github.com/Mubanga673"><img src="https://avatars.githubusercontent.com/u/104037555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubanga673"><b>Mubanga Bowa</b></a><br><sub>&#64;Mubanga673</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">238</td>
+<td align="right">239</td>
 <td><a href="https://github.com/VincentChongo"><img src="https://avatars.githubusercontent.com/u/75556725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentChongo"><b>Vincent Chongo</b></a><br><sub>&#64;VincentChongo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">239</td>
+<td align="right">240</td>
 <td><a href="https://github.com/1uncle-scar"><img src="https://avatars.githubusercontent.com/u/112904358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1uncle-scar"><b>Austine Chiwala Hamaimbo</b></a><br><sub>&#64;1uncle-scar</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>zambia</sub></td>
 </tr>
 <tr>
-<td align="right">240</td>
+<td align="right">241</td>
 <td><a href="https://github.com/AsaWNgunja"><img src="https://avatars.githubusercontent.com/u/325064235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsaWNgunja"><b>Asa W Ngunja</b></a><br><sub>&#64;AsaWNgunja</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Lusaka, Zambia.</sub></td>
 </tr>
 <tr>
-<td align="right">241</td>
+<td align="right">242</td>
 <td><a href="https://github.com/astraphoxx"><img src="https://avatars.githubusercontent.com/u/304522255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astraphoxx"><b>Astra Phox</b></a><br><sub>&#64;astraphoxx</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">242</td>
+<td align="right">243</td>
 <td><a href="https://github.com/Jessie98722"><img src="https://avatars.githubusercontent.com/u/84904686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jessie98722"><b>Jessie Chilufya</b></a><br><sub>&#64;Jessie98722</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">244</td>
 <td><a href="https://github.com/kayzei"><img src="https://avatars.githubusercontent.com/u/25469607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayzei"><b>kayzei</b></a><br><sub>&#64;kayzei</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">39</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">245</td>
 <td><a href="https://github.com/happy-phiri"><img src="https://avatars.githubusercontent.com/u/68534793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/happy-phiri"><b>Happy Phiri</b></a><br><sub>&#64;happy-phiri</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">38</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">246</td>
 <td><a href="https://github.com/Intchilz"><img src="https://avatars.githubusercontent.com/u/113781530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Intchilz"><b>Louis Chilumba</b></a><br><sub>&#64;Intchilz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">35</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">247</td>
 <td><a href="https://github.com/Basezambia"><img src="https://avatars.githubusercontent.com/u/187172505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Basezambia"><b>Base Zambia</b></a><br><sub>&#64;Basezambia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">30</td>
 <td><sub>zambia</sub></td>
 </tr>
 <tr>
-<td align="right">247</td>
+<td align="right">248</td>
 <td><a href="https://github.com/KernelBornie"><img src="https://avatars.githubusercontent.com/u/210830036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KernelBornie"><b>bornface Kangombe</b></a><br><sub>&#64;KernelBornie</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">30</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">248</td>
+<td align="right">249</td>
 <td><a href="https://github.com/maxmusomm"><img src="https://avatars.githubusercontent.com/u/192048284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxmusomm"><b>Malaika Musonda</b></a><br><sub>&#64;maxmusomm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">28</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">249</td>
+<td align="right">250</td>
 <td><a href="https://github.com/Obito324HX"><img src="https://avatars.githubusercontent.com/u/213754325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Obito324HX"><b>Cletus Bwalya</b></a><br><sub>&#64;Obito324HX</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">27</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">251</td>
 <td><a href="https://github.com/Justabrogrammer"><img src="https://avatars.githubusercontent.com/u/130315900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Justabrogrammer"><b>Ngenda Inengu</b></a><br><sub>&#64;Justabrogrammer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">23</td>
 <td><sub>Lusaka,Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">252</td>
 <td><a href="https://github.com/Kayden36"><img src="https://avatars.githubusercontent.com/u/145504153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kayden36"><b>Konrad Malilwe</b></a><br><sub>&#64;Kayden36</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">23</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">253</td>
 <td><a href="https://github.com/felixbrownz907-rgb"><img src="https://avatars.githubusercontent.com/u/226495634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixbrownz907-rgb"><b>Felix Chisenga</b></a><br><sub>&#64;felixbrownz907-rgb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">253</td>
+<td align="right">254</td>
 <td><a href="https://github.com/chate-hub"><img src="https://avatars.githubusercontent.com/u/85109013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chate-hub"><b>Chate Billy Chilima</b></a><br><sub>&#64;chate-hub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">254</td>
+<td align="right">255</td>
 <td><a href="https://github.com/David-zmd"><img src="https://avatars.githubusercontent.com/u/231251445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-zmd"><b>David</b></a><br><sub>&#64;David-zmd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">255</td>
+<td align="right">256</td>
 <td><a href="https://github.com/Kundat"><img src="https://avatars.githubusercontent.com/u/239842205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kundat"><b>Kunda Tembo</b></a><br><sub>&#64;Kundat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Kitwe, Zambia.</sub></td>
 </tr>
 <tr>
-<td align="right">256</td>
+<td align="right">257</td>
 <td><a href="https://github.com/leomabuku"><img src="https://avatars.githubusercontent.com/u/157988151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leomabuku"><b>Leo mabuku</b></a><br><sub>&#64;leomabuku</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Riverside, Kitwe, Copperbelt, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">257</td>
+<td align="right">258</td>
 <td><a href="https://github.com/ACSprog"><img src="https://avatars.githubusercontent.com/u/40888297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACSprog"><b>Amos Chanza Sikazwe</b></a><br><sub>&#64;ACSprog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Kitwe, Zambia.</sub></td>
 </tr>
 <tr>
-<td align="right">258</td>
+<td align="right">259</td>
 <td><a href="https://github.com/bupe1800"><img src="https://avatars.githubusercontent.com/u/81001606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bupe1800"><b>Bupe Kolosa</b></a><br><sub>&#64;bupe1800</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">260</td>
 <td><a href="https://github.com/Dumisani-Zulu"><img src="https://avatars.githubusercontent.com/u/152877221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumisani-Zulu"><b>Dumisani Zulu</b></a><br><sub>&#64;Dumisani-Zulu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">261</td>
 <td><a href="https://github.com/SamuelAmosiana"><img src="https://avatars.githubusercontent.com/u/112726326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamuelAmosiana"><b>AmCodeSmith</b></a><br><sub>&#64;SamuelAmosiana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Lisaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">261</td>
+<td align="right">262</td>
 <td><a href="https://github.com/Unova-CS"><img src="https://avatars.githubusercontent.com/u/74067550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unova-CS"><b>Unova-CS</b></a><br><sub>&#64;Unova-CS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Lusaka, Zambia.</sub></td>
 </tr>
 <tr>
-<td align="right">262</td>
+<td align="right">263</td>
 <td><a href="https://github.com/Abdul-alt-tech"><img src="https://avatars.githubusercontent.com/u/213130827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdul-alt-tech"><b>Abdul Rahman</b></a><br><sub>&#64;Abdul-alt-tech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">263</td>
+<td align="right">264</td>
 <td><a href="https://github.com/Taongajere"><img src="https://avatars.githubusercontent.com/u/96861126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taongajere"><b>Taonga Jere</b></a><br><sub>&#64;Taongajere</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Ndola, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">264</td>
+<td align="right">265</td>
 <td><a href="https://github.com/andmukuni"><img src="https://avatars.githubusercontent.com/u/91688661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andmukuni"><b>Andru-Dev</b></a><br><sub>&#64;andmukuni</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">265</td>
+<td align="right">266</td>
 <td><a href="https://github.com/gika-prog"><img src="https://avatars.githubusercontent.com/u/64536334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gika-prog"><b>kaoma chiwele</b></a><br><sub>&#64;gika-prog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>zambia</sub></td>
 </tr>
 <tr>
-<td align="right">266</td>
+<td align="right">267</td>
 <td><a href="https://github.com/marcosmwaba"><img src="https://avatars.githubusercontent.com/u/125796447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosmwaba"><b>Peter Marcos Mwaba</b></a><br><sub>&#64;marcosmwaba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">267</td>
+<td align="right">268</td>
 <td><a href="https://github.com/B2124587"><img src="https://avatars.githubusercontent.com/u/178971378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B2124587"><b>BEYAR BILONDA</b></a><br><sub>&#64;B2124587</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">268</td>
+<td align="right">269</td>
 <td><a href="https://github.com/jonas-72"><img src="https://avatars.githubusercontent.com/u/88599416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonas-72"><b>jonas k moyo</b></a><br><sub>&#64;jonas-72</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">269</td>
+<td align="right">270</td>
 <td><a href="https://github.com/SaintTheGoatRow"><img src="https://avatars.githubusercontent.com/u/240442602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaintTheGoatRow"><b>Dinda Nkeete</b></a><br><sub>&#64;SaintTheGoatRow</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">271</td>
 <td><a href="https://github.com/Xavier9981"><img src="https://avatars.githubusercontent.com/u/26100514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xavier9981"><b>Xavier K Muneku</b></a><br><sub>&#64;Xavier9981</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Zambia, Lusaka</sub></td>
 </tr>
 <tr>
-<td align="right">271</td>
+<td align="right">272</td>
 <td><a href="https://github.com/AaronZimba"><img src="https://avatars.githubusercontent.com/u/149831391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AaronZimba"><b>Aaron Zimba</b></a><br><sub>&#64;AaronZimba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Zambia, copperbelt</sub></td>
 </tr>
 <tr>
-<td align="right">272</td>
+<td align="right">273</td>
 <td><a href="https://github.com/Abishai-Mumba"><img src="https://avatars.githubusercontent.com/u/68815235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abishai-Mumba"><b>Abishai-Mumba</b></a><br><sub>&#64;Abishai-Mumba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Kitwe, Copperbelt, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">273</td>
+<td align="right">274</td>
 <td><a href="https://github.com/Chelsea1246"><img src="https://avatars.githubusercontent.com/u/219087625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chelsea1246"><b>Chelsea</b></a><br><sub>&#64;Chelsea1246</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">274</td>
+<td align="right">275</td>
 <td><a href="https://github.com/ezrasoft"><img src="https://avatars.githubusercontent.com/u/60026896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezrasoft"><b>Ezra Kwiimba</b></a><br><sub>&#64;ezrasoft</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">275</td>
+<td align="right">276</td>
 <td><a href="https://github.com/global1000"><img src="https://avatars.githubusercontent.com/u/174024403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/global1000"><b>Gideon Nyondo</b></a><br><sub>&#64;global1000</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>chipata overspill lusaka zambia</sub></td>
-</tr>
-<tr>
-<td align="right">276</td>
-<td><a href="https://github.com/076024"><img src="https://avatars.githubusercontent.com/u/188593749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/076024"><b>Jackson</b></a><br><sub>&#64;076024</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">277</td>

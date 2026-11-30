@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 22 Nov 2026 | <a href="../../data/developers/BW.json">JSON</a> |
+| 🟡 Provisional | **399** | 23 Nov 2026 | <a href="../../data/developers/BW.json">JSON</a> |
 
 </div>
 
@@ -100,17 +100,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Hope-Nts"><img src="https://avatars.githubusercontent.com/u/27765869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hope-Nts"><b>Hope Ntshonono</b></a><br><sub>&#64;Hope-Nts</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">32</td>
-<td><sub>Gaborone,Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/mitp0sh"><img src="https://avatars.githubusercontent.com/u/4191758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitp0sh"><b>mitp0sh</b></a><br><sub>&#64;mitp0sh</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">51</td>
 <td><sub>Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/Hope-Nts"><img src="https://avatars.githubusercontent.com/u/27765869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hope-Nts"><b>Hope Ntshonono</b></a><br><sub>&#64;Hope-Nts</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">32</td>
+<td><sub>Gaborone,Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/kcee01"><img src="https://avatars.githubusercontent.com/u/105539368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kcee01"><b>Cliff Keabetswe</b></a><br><sub>&#64;kcee01</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>33</b></td>
 <td align="right">32</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>

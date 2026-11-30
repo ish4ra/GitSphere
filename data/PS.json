@@ -5,7 +5,7 @@
 "country": {"code":"PS","name":"Palestine","slug":"palestine"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":195,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":107,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":195,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTkzMzc0Njg=","name":"responsive-viewer","nameWithOwner":"skmail/responsive-viewer","url":"https://github.com/skmail/responsive-viewer","description":"Responsive Viewer - chrome extension to show multiple screens in one view.","stars":848,"forks":94,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2019-07-28T21:09:40Z","pushedAt":"2025-10-12T08:46:47Z","archived":false,"owner":{"login":"skmail","name":null,"type":"User","url":"https://github.com/skmail","location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-27"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODk1NTYyMjY=","name":"headers-css","nameWithOwner":"shadeed/headers-css","url":"https://github.com/shadeed/headers-css","description":"The blueprint HTML and CSS for 17+ website headers","stars":518,"forks":80,"primaryLanguage":"HTML","license":null,"createdAt":"2020-08-22T19:47:35Z","pushedAt":"2020-11-01T10:01:01Z","archived":false,"owner":{"login":"shadeed","name":"Ahmad Shadeed","type":"User","url":"https://github.com/shadeed","location":"Tulkarm, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-28"},
@@ -17,8 +17,8 @@
   {"rank":8,"id":"R_kgDOMWtr_g","name":"tinygrad-tensor-puzzles","nameWithOwner":"obadakhalili/tinygrad-tensor-puzzles","url":"https://github.com/obadakhalili/tinygrad-tensor-puzzles","description":"Solve puzzles to improve your tinygrad skills!","stars":203,"forks":32,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"MIT"},"createdAt":"2024-07-15T20:06:52Z","pushedAt":"2025-10-14T08:40:19Z","archived":false,"owner":{"login":"obadakhalili","name":"Obada Khalili","type":"User","url":"https://github.com/obadakhalili","location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
   {"rank":9,"id":"MDEwOlJlcG9zaXRvcnkyNzYzNDUxMTk=","name":"SuperLibrary","nameWithOwner":"MrM8BRH/SuperLibrary","url":"https://github.com/MrM8BRH/SuperLibrary","description":"A massive, curated collection of information security books, study guides, cheat sheets, and resources. This library is intended for educational purposes and t…","stars":195,"forks":44,"primaryLanguage":"Python","license":null,"createdAt":"2020-07-01T10:15:42Z","pushedAt":"2026-02-08T05:04:32Z","archived":false,"owner":{"login":"MrM8BRH","name":null,"type":"User","url":"https://github.com/MrM8BRH","location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "cfc0144fffab764f",
-"updatedAt": "2026-11-29T19:53:42.747Z",
+"contentHash": "ae89d9126a5e7753",
+"updatedAt": "2026-11-30T02:35:32.408Z",
 "verifiedOn": "2026-11-27",
-"generatedAt": "2026-11-29T19:53:42.747Z"
+"generatedAt": "2026-11-30T02:35:32.408Z"
 }

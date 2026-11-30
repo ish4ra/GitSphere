@@ -14,22 +14,22 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 22 Nov 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
+| 🟡 Provisional | **18** | 23 Nov 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>22 Nov 2025</b> to <b>22 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>30 Nov 2025</b> to <b>30 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/BiteTheDDDDt"><img src="https://avatars.githubusercontent.com/u/7939630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BiteTheDDDDt"><b>Pxl</b></a><br><sub>&#64;BiteTheDDDDt · 69 followers</sub></td>
-<td align="right"><b>692</b></td>
-<td align="right">283</td>
-<td align="right">188</td>
-<td align="right">210</td>
+<td><a href="https://github.com/BiteTheDDDDt"><img src="https://avatars.githubusercontent.com/u/7939630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BiteTheDDDDt"><b>Pxl</b></a><br><sub>&#64;BiteTheDDDDt · 70 followers</sub></td>
+<td align="right"><b>718</b></td>
+<td align="right">322</td>
+<td align="right">185</td>
+<td align="right">199</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -151,18 +151,18 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/louis1204"><img src="https://avatars.githubusercontent.com/u/1689575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louis1204"><b>louis1204</b></a><br><sub>&#64;louis1204 · 11 followers</sub></td>
+<td><a href="https://github.com/xcycx"><img src="https://avatars.githubusercontent.com/u/332356225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcycx"><b>xCy</b></a><br><sub>&#64;xcycx · 11 followers</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/xcycx"><img src="https://avatars.githubusercontent.com/u/332356225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcycx"><b>xCy</b></a><br><sub>&#64;xcycx · 11 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
+<td><a href="https://github.com/louis1204"><img src="https://avatars.githubusercontent.com/u/1689575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louis1204"><b>louis1204</b></a><br><sub>&#64;louis1204 · 11 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

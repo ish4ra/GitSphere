@@ -522,7 +522,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/kmilo17pet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmilo17pet/QuarkTS"><b>kmilo17pet/QuarkTS</b></a><br><sub>An open-source OS for embedded applications that supports prioritized cooperative scheduling, time control, inter-task…</sub></td>
 <td align="right"><b>357</b></td>
-<td align="right">67</td>
+<td align="right">66</td>
 <td>C</td>
 </tr>
 <tr>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/francot514.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francot514/FreeSims"><b>francot514/FreeSims</b></a><br><sub>Open source engine used for The Sims</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>342</b></td>
 <td align="right">37</td>
 <td>C#</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 283 stars; 148 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 283 stars; 150 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

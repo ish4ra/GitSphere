@@ -3,6 +3,6 @@
 "country": {"code":"TJ","name":"Tajikistan","slug":"tajikistan"},
 "count": 1,
 "repositories": [
-  {"id":"R_kgDOH-IAzQ","name":"shukkkur/VolleyVision","stars":342,"forks":59,"language":"Python","license":"AGPL-3.0","description":"Applying Deep Learning Approaches to Volleyball Data","archived":false,"createdAt":"2022-09-10T05:47:56Z","pushedAt":"2025-06-20T04:17:07Z","owner":{"id":"MDQ6VXNlcjc4MjUwMTgw","login":"shukkkur","type":"User","name":"Shakhansho Shukur Sabzaliev","location":"Khorog, Gorno-Badakhshan"},"attribution":{"code":"TJ","confidence":"high","evidence":"place-with-subdivision"},"seenAt":"2026-11-27T02:22:24.626Z","verifiedAt":"2026-11-27T02:22:24.626Z","cycle":1}
+  {"id":"R_kgDOH-IAzQ","name":"shukkkur/VolleyVision","stars":342,"forks":59,"language":"Python","license":"AGPL-3.0","description":"Applying Deep Learning Approaches to Volleyball Data","archived":false,"createdAt":"2022-09-10T05:47:56Z","pushedAt":"2025-06-20T04:17:07Z","owner":{"id":"MDQ6VXNlcjc4MjUwMTgw","login":"shukkkur","type":"User","name":"Shakhansho Shukur Sabzaliev","location":"Khorog, Gorno-Badakhshan"},"attribution":{"code":"TJ","confidence":"high","evidence":"place-with-subdivision"},"seenAt":"2026-11-30T02:24:40.395Z","verifiedAt":"2026-11-30T02:24:40.395Z","cycle":1,"revalidatedAt":"2026-11-30T02:24:40.395Z"}
 ]
 }

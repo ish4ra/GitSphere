@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 22 Nov 2026 | <a href="../../data/developers/KH.json">JSON</a> |
+| 🟡 Provisional | **407** | 24 Nov 2026 | <a href="../../data/developers/KH.json">JSON</a> |
 
 </div>
 
@@ -317,17 +317,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/longmenyoeung"><img src="https://avatars.githubusercontent.com/u/198239724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longmenyoeung"><b>Long Menyoeung</b></a><br><sub>&#64;longmenyoeung</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">35</td>
+<td><sub>cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/petsereypanha"><img src="https://avatars.githubusercontent.com/u/104156851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petsereypanha"><b>SEREYPANHA</b></a><br><sub>&#64;petsereypanha</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">48</td>
 <td><sub>Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/longmenyoeung"><img src="https://avatars.githubusercontent.com/u/198239724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longmenyoeung"><b>Long Menyoeung</b></a><br><sub>&#64;longmenyoeung</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">35</td>
-<td><sub>cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

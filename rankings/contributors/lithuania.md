@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **50** | 22 Nov 2026 | <a href="../../data/contributors/LT.json">JSON</a> |
+| 🟡 Provisional | **52** | 22 Nov 2026 | <a href="../../data/contributors/LT.json">JSON</a> |
 
 </div>
 
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/TheNeovimmer"><img src="https://avatars.githubusercontent.com/u/163532480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNeovimmer"><b>TheNeovimmer</b></a><br><sub>&#64;TheNeovimmer · 291 followers</sub></td>
+<td><a href="https://github.com/TheNeovimmer"><img src="https://avatars.githubusercontent.com/u/163532480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNeovimmer"><b>TheNeovimmer</b></a><br><sub>&#64;TheNeovimmer · 293 followers</sub></td>
 <td align="right"><b>676</b></td>
 <td align="right">570</td>
 <td align="right">13</td>
@@ -340,6 +340,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/Arnasne"><img src="https://avatars.githubusercontent.com/u/72889626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnasne"><b>Arnas</b></a><br><sub>&#64;Arnasne · 145 followers</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">41</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/Nercury"><img src="https://avatars.githubusercontent.com/u/106180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nercury"><b>Nerijus Arlauskas</b></a><br><sub>&#64;Nercury · 137 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">34</td>
@@ -348,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/l3pp4rd"><img src="https://avatars.githubusercontent.com/u/132389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3pp4rd"><b>Gediminas Morkevicius</b></a><br><sub>&#64;l3pp4rd · 370 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">27</td>
@@ -357,7 +366,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Ghost-Rider-gu"><img src="https://avatars.githubusercontent.com/u/1051058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghost-Rider-gu"><b>Golubnichenko Iurii</b></a><br><sub>&#64;Ghost-Rider-gu · 117 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">19</td>
@@ -366,7 +375,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
+<td><a href="https://github.com/asfer00786"><img src="https://avatars.githubusercontent.com/u/172007937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asfer00786"><b>Night Owl Coder</b></a><br><sub>&#64;asfer00786 · 0 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/justinas"><img src="https://avatars.githubusercontent.com/u/662666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justinas"><b>Justinas Stankevičius</b></a><br><sub>&#64;justinas · 320 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
@@ -375,7 +393,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Miceuz"><img src="https://avatars.githubusercontent.com/u/533263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miceuz"><b>Albertas Mickėnas</b></a><br><sub>&#64;Miceuz · 192 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">11</td>
@@ -384,7 +402,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">43</td>
 <td><a href="https://github.com/stylemistake"><img src="https://avatars.githubusercontent.com/u/1516236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stylemistake"><b>Aleksej Komarov</b></a><br><sub>&#64;stylemistake · 102 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">5</td>
@@ -393,7 +411,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">44</td>
 <td><a href="https://github.com/rendertom"><img src="https://avatars.githubusercontent.com/u/5024248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rendertom"><b>Tomas Šinkūnas</b></a><br><sub>&#64;rendertom · 126 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
@@ -402,7 +420,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><a href="https://github.com/maksim-volkmann"><img src="https://avatars.githubusercontent.com/u/15999593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksim-volkmann"><b>Maksim</b></a><br><sub>&#64;maksim-volkmann · 128 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -411,7 +429,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><a href="https://github.com/mmozuras"><img src="https://avatars.githubusercontent.com/u/54526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmozuras"><b>Mindaugas Mozūras</b></a><br><sub>&#64;mmozuras · 184 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
@@ -420,7 +438,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><a href="https://github.com/ViliusKraujutis"><img src="https://avatars.githubusercontent.com/u/1859636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ViliusKraujutis"><b>Vilius Kraujutis</b></a><br><sub>&#64;ViliusKraujutis · 106 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
@@ -429,7 +447,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><a href="https://github.com/irenemmassy"><img src="https://avatars.githubusercontent.com/u/40125398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irenemmassy"><b>Irene Arvydas Ranonis</b></a><br><sub>&#64;irenemmassy · 677 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -438,7 +456,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><a href="https://github.com/KatsiarynaMizhuryna"><img src="https://avatars.githubusercontent.com/u/117839428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KatsiarynaMizhuryna"><b>KatsiarynaMizhuryna</b></a><br><sub>&#64;KatsiarynaMizhuryna · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -447,7 +465,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Alefas"><img src="https://avatars.githubusercontent.com/u/94064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alefas"><b>Alexander Podkhalyuzin</b></a><br><sub>&#64;Alefas · 127 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -456,7 +474,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><a href="https://github.com/mvarnagiris"><img src="https://avatars.githubusercontent.com/u/1196127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvarnagiris"><b>Mantas Varnagiris</b></a><br><sub>&#64;mvarnagiris · 120 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -465,7 +483,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><a href="https://github.com/cx-lukas-salkauskas-x"><img src="https://avatars.githubusercontent.com/u/524216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cx-lukas-salkauskas-x"><b>Lukas Salkauskas</b></a><br><sub>&#64;cx-lukas-salkauskas-x · 98 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -480,7 +498,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 56 of 473 discovered developers (417 awaiting measurement).
+- **Measured:** 62 of 479 discovered developers (417 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

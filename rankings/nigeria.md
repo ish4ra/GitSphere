@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 27 Nov 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟡 Provisional | **94** | 27 Nov 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V5"><b>DavidCyrilTech/Anita-V5</b></a><br><sub>Powered by David Cyril Tech</sub></td>
 <td align="right"><b>354</b></td>
-<td align="right">1,007</td>
+<td align="right">1,008</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -672,6 +672,13 @@
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/codehakase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codehakase/golang-gin"><b>codehakase/golang-gin</b></a><br><sub>Build a Golang app with the Gin framework, and authenticate with Auth0 + JWT</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">63</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -680,8 +687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 193 stars; 93 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 183 stars; 94 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

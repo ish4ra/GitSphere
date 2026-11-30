@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 28 Nov 2026 | <a href="../data/PA.json">JSON</a> |
+| 🟡 Provisional | **5** | 28 Nov 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
 
@@ -42,6 +42,20 @@
 <td align="right">66</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/QLCodec"><b>Oil3/QLCodec</b></a><br><sub>Quick Look Previewer extension to &#39;quicklook-play&#39; every video and audio formats not natively supported by macOS.</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">2</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/ahmedrangel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedrangel/instagram-media-scraper"><b>ahmedrangel/instagram-media-scraper</b></a><br><sub>A simple Node.js code to get public information and media from every Instagram post or reel URL without API. Working 20…</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">25</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -50,8 +64,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 244 stars; 3 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 187 stars; 5 attributed candidates are tracked.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 27 Nov 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **25** | 27 Nov 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -182,6 +182,20 @@
 <td align="right">96</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/LimeUSB-Csharp"><b>NYAN-x-CAT/LimeUSB-Csharp</b></a><br><sub>Malware USB Spread &#124; Example C#</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">69</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Miner"><b>NYAN-x-CAT/Lime-Miner</b></a> <sub>archived</sub><br><sub>a simple hidden silent XMR miner.</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">83</td>
+<td>Visual Basic</td>
+</tr>
 </tbody>
 </table>
 
@@ -190,8 +204,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 208 stars; 23 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 188 stars; 25 attributed candidates are tracked.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

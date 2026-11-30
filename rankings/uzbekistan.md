@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 27 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **39** | 27 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -143,8 +143,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
-<td align="right"><b>371</b></td>
-<td align="right">39</td>
+<td align="right"><b>379</b></td>
+<td align="right">41</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -280,6 +280,20 @@
 <td align="right">71</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/bendikv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bendikv/simple-range-view"><b>bendikv/simple-range-view</b></a><br><sub>SimpleRangeView is custom view component for Android, that provides for the selection of a range</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">34</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/selectel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selectel/sql-battleships"><b>selectel/sql-battleships</b></a><br><sub>&#91;Community&#93; Play Battleships on PostgreSQL</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">7</td>
+<td>PLpgSQL</td>
+</tr>
 </tbody>
 </table>
 
@@ -288,8 +302,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 192 stars; 37 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 185 stars; 39 attributed candidates are tracked.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

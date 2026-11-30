@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 22 Nov 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
+| 🟡 Provisional | **14** | 23 Nov 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
 
 </div>
 
@@ -44,8 +44,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/JahNorr"><img src="https://avatars.githubusercontent.com/u/11946341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JahNorr"><b>John Orr</b></a><br><sub>&#64;JahNorr · 4 followers</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">101</td>
+<td align="right"><b>101</b></td>
+<td align="right">97</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>

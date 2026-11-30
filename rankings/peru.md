@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **72** | 27 Nov 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟡 Provisional | **80** | 27 Nov 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>356</b></td>
 <td align="right">9</td>
 <td>Lua</td>
 </tr>
@@ -525,6 +525,62 @@
 <td align="right">115</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/jaime-olivares.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaime-olivares/zipstorer"><b>jaime-olivares/zipstorer</b></a><br><sub>A Pure C# Class to Store Files in Zip</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">65</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/bespoken.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bespoken/bst"><b>bespoken/bst</b></a> <sub>archived</sub><br><sub>:wrench: Bespoken Tools - Tools for making voice apps faster and better</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">19</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/enzoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzoftware/hotelyn"><b>enzoftware/hotelyn</b></a><br><sub>Explore a sleek Flutter demo for a hotel booking app 🏩 ❤️ Witness the synergy of code and care, delivering a polished…</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">60</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/grial"><b>sergiodxa/grial</b></a> <sub>archived</sub><br><sub>A Node.js framework for creating GraphQL API servers easily and without a lot of boilerplate.</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/rcaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcaos/TVToday"><b>rcaos/TVToday</b></a><br><sub>iOS TV Shows app with TMDb Api. Async-await, MVVM + Coordinator. Modular Architecture. Swift Package Manager</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">33</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/xavimondev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xavimondev/easyreadme"><b>xavimondev/easyreadme</b></a> <sub>archived</sub><br><sub>Easyreadme helps you simplify README creation and generate visually stunning ones with the help of AI and elegant pre-d…</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">12</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/noriaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noriaku/FirefoxMonolite"><b>noriaku/FirefoxMonolite</b></a><br><sub>Minimal theme &amp; startpage for geek people. Monochromatic &amp; pastel colors. Keyboard centered.</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">9</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800_DHO900"><b>mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800&#95;DHO900</b></a><br><sub>Sparrow Android GUI project for Rigol DHO800 and DHO900 series Oscilloscopes</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">13</td>
+<td>Smali</td>
+</tr>
 </tbody>
 </table>
 
@@ -533,8 +589,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 196 stars; 72 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 182 stars; 80 attributed candidates are tracked.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

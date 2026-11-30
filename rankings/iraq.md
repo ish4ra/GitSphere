@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 27 Nov 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **22** | 27 Nov 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/RaafatTurki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaafatTurki/hex.nvim"><b>RaafatTurki/hex.nvim</b></a><br><sub>hex editing done right</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>368</b></td>
 <td align="right">15</td>
 <td>Lua</td>
 </tr>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/devs-krd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devs-krd/permadelete"><b>devs-krd/permadelete</b></a><br><sub>Permanently shreds files, easily.</sub></td>
 <td align="right"><b>347</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -168,6 +168,13 @@
 <td align="right">19</td>
 <td>Swift</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/devmuaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmuaz/CoreDeck"><b>devmuaz/CoreDeck</b></a><br><sub>Engineered for fast, low-overhead workflows, CoreDeck brings a sleek C++20 desktop interface to official Android SDK to…</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">17</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,8 +183,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 228 stars; 21 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 186 stars; 22 attributed candidates are tracked.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

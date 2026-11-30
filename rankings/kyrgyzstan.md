@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 27 Nov 2026 | <a href="../data/KG.json">JSON</a> |
+| 🟡 Provisional | **13** | 27 Nov 2026 | <a href="../data/KG.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/teimurjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teimurjan/blazediff"><b>teimurjan/blazediff</b></a><br><sub>Blazing-fast image diffing for JS, Rust and Python</sub></td>
-<td align="right"><b>358</b></td>
+<td align="right"><b>360</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
@@ -91,6 +91,27 @@
 <td align="right">65</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-su"><b>bashu/django-su</b></a><br><sub>Login as any user from the Django admin interface, then switch back when done</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">43</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/CyberLight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberLight/caninclude"><b>CyberLight/caninclude</b></a><br><sub>CAN I INCLUDE one TAG to ANOTHER? WHAT IS A QUESTION! Yorik (c) :)</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/alexanderlukanin13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderlukanin13/coolname"><b>alexanderlukanin13/coolname</b></a><br><sub>Random Name and Slug Generator</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +120,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 207 stars; 10 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 187 stars; 13 attributed candidates are tracked.
+- 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

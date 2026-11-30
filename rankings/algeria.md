@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **61** | 27 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟡 Provisional | **63** | 27 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -241,8 +241,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/OBKF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OBKF/Godot-Trail-System"><b>OBKF/Godot-Trail-System</b></a><br><sub>Advanced trail/ribbon plugin for the Godot Engine</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">35</td>
+<td align="right"><b>368</b></td>
+<td align="right">34</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -448,6 +448,20 @@
 <td align="right">73</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/bilalbentoumi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bilalbentoumi/win11-vue"><b>bilalbentoumi/win11-vue</b></a><br><sub>Windows 11 Simulator built with Vue.js, discord: dsc.gg/win11-vue</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">45</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/personal-ai-assistant"><b>kaymen99/personal-ai-assistant</b></a><br><sub>Your personal AI assistant powered by multiple AI agents. Connects to WhatsApp, Slack, or Telegram to manage your email…</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">47</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -456,7 +470,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 192 stars; 61 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 187 stars; 63 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

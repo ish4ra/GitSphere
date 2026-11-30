@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **203** | 22 Nov 2026 | <a href="../../data/developers/DJ.json">JSON</a> |
+| 🟡 Provisional | **203** | 23 Nov 2026 | <a href="../../data/developers/DJ.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Captain-iiro"><img src="https://avatars.githubusercontent.com/u/104092245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captain-iiro"><b>Captain iiro (Abdourahman)</b></a><br><sub>&#64;Captain-iiro</sub></td>
-<td align="right"><b>27</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">92</td>
 <td><sub>Djibouti</sub></td>
 </tr>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">103</td>
-<td><a href="https://github.com/alimahamed7780-ship-it"><img src="https://avatars.githubusercontent.com/u/236272716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alimahamed7780-ship-it"><b>Ali Mahamed omar</b></a><br><sub>&#64;alimahamed7780-ship-it</sub></td>
+<td><a href="https://github.com/alimahamed7780-ship-it"><img src="https://avatars.githubusercontent.com/u/236272716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alimahamed7780-ship-it"><b>Ali Mahamed mo</b></a><br><sub>&#64;alimahamed7780-ship-it</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Djibouti</sub></td>

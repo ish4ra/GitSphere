@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 27 Nov 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **33** | 27 Nov 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/Revxrsal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Revxrsal/Lamp"><b>Revxrsal/Lamp</b></a><br><sub>A modern annotations-driven commands framework for Java and Kotlin</sub></td>
 <td align="right"><b>359</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -238,6 +238,20 @@
 <td align="right">18</td>
 <td>Swift</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/al-swaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al-swaiti/ComfyUI-OllamaGemini"><b>al-swaiti/ComfyUI-OllamaGemini</b></a><br><sub>AI-api text generation</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">29</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/rakanalh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakanalh/scheduler"><b>rakanalh/scheduler</b></a> <sub>archived</sub><br><sub>Task scheduler for Golang</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">49</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,7 +260,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 195 stars; 31 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 182 stars; 33 attributed candidates are tracked.
 - 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

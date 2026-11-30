@@ -205,17 +205,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/koneke55"><img src="https://avatars.githubusercontent.com/u/139575233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koneke55"><b>कोनेके</b></a><br><sub>&#64;koneke55</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">33</td>
+<td><sub>Bamako, Mali</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/BalloIbrahima"><img src="https://avatars.githubusercontent.com/u/57444150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BalloIbrahima"><b>Ballo Ibrahima</b></a><br><sub>&#64;BalloIbrahima</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">57</td>
 <td><sub>Mali, Bamako</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/koneke55"><img src="https://avatars.githubusercontent.com/u/139575233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koneke55"><b>कोनेके</b></a><br><sub>&#64;koneke55</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">33</td>
-<td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 22 Nov 2026 | <a href="../../data/developers/LY.json">JSON</a> |
+| 🟡 Provisional | **399** | 23 Nov 2026 | <a href="../../data/developers/LY.json">JSON</a> |
 
 </div>
 
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Abdullah-Arab"><img src="https://avatars.githubusercontent.com/u/60699364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullah-Arab"><b>Abdullah Arab</b></a><br><sub>&#64;Abdullah-Arab</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">39</td>
 <td><sub>tripoli / libya</sub></td>
 </tr>
@@ -1115,58 +1115,58 @@
 </tr>
 <tr>
 <td align="right">157</td>
+<td><a href="https://github.com/lujaiiin"><img src="https://avatars.githubusercontent.com/u/132622956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lujaiiin"><b>lujaiiin</b></a><br><sub>&#64;lujaiiin</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">40</td>
+<td><sub>Libya</sub></td>
+</tr>
+<tr>
+<td align="right">158</td>
 <td><a href="https://github.com/Omar25Muhammad"><img src="https://avatars.githubusercontent.com/u/25515521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Omar25Muhammad"><b>Omar M. K. Shehada</b></a><br><sub>&#64;Omar25Muhammad</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">33</td>
 <td><sub>Tripoli, Libya</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">159</td>
 <td><a href="https://github.com/AbdulrahmanAbusnena"><img src="https://avatars.githubusercontent.com/u/130256608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulrahmanAbusnena"><b>Abdulrahman Abusnena</b></a><br><sub>&#64;AbdulrahmanAbusnena</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">31</td>
 <td><sub>Tripoli, Libya</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">160</td>
 <td><a href="https://github.com/alaaahmed149"><img src="https://avatars.githubusercontent.com/u/166183385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaaahmed149"><b>Alaa Elaradi</b></a><br><sub>&#64;alaaahmed149</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">23</td>
 <td><sub>Libya, Tripoli</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">161</td>
 <td><a href="https://github.com/mamon-aburawi"><img src="https://avatars.githubusercontent.com/u/61309294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamon-aburawi"><b>Mamon M. Aburawi</b></a><br><sub>&#64;mamon-aburawi</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">21</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><a href="https://github.com/omarjson"><img src="https://avatars.githubusercontent.com/u/37685981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarjson"><b>Omar</b></a><br><sub>&#64;omarjson</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">13</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><a href="https://github.com/MajedAshmela"><img src="https://avatars.githubusercontent.com/u/39376069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MajedAshmela"><b>Majed Ashmela</b></a><br><sub>&#64;MajedAshmela</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">164</td>
 <td><a href="https://github.com/Salim-Alsaeh"><img src="https://avatars.githubusercontent.com/u/33004282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Salim-Alsaeh"><b>Salim Alsaeh</b></a><br><sub>&#64;Salim-Alsaeh</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">41</td>
-<td><sub>Libya</sub></td>
-</tr>
-<tr>
-<td align="right">164</td>
-<td><a href="https://github.com/lujaiiin"><img src="https://avatars.githubusercontent.com/u/132622956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lujaiiin"><b>lujaiiin</b></a><br><sub>&#64;lujaiiin</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">40</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
@@ -2214,38 +2214,38 @@
 </tr>
 <tr>
 <td align="right">314</td>
+<td><a href="https://github.com/0xmahmoudaldali"><img src="https://avatars.githubusercontent.com/u/210597073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xmahmoudaldali"><b>Mahmoud Aldali</b></a><br><sub>&#64;0xmahmoudaldali</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">5</td>
+<td><sub>Tripoli, Libya</sub></td>
+</tr>
+<tr>
+<td align="right">315</td>
 <td><a href="https://github.com/Abdo03Elusta"><img src="https://avatars.githubusercontent.com/u/185562594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdo03Elusta"><b>عبدالرحمان جمعه الاسطي</b></a><br><sub>&#64;Abdo03Elusta</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>tripoli / libya</sub></td>
 </tr>
 <tr>
-<td align="right">315</td>
+<td align="right">316</td>
 <td><a href="https://github.com/abdoalhmali"><img src="https://avatars.githubusercontent.com/u/89363760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoalhmali"><b>abdullahalhmali</b></a><br><sub>&#64;abdoalhmali</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>libya</sub></td>
 </tr>
 <tr>
-<td align="right">316</td>
+<td align="right">317</td>
 <td><a href="https://github.com/alj0ker21"><img src="https://avatars.githubusercontent.com/u/54508500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alj0ker21"><b>Omar Taher</b></a><br><sub>&#64;alj0ker21</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>libya</sub></td>
 </tr>
 <tr>
-<td align="right">317</td>
+<td align="right">318</td>
 <td><a href="https://github.com/MohammedHm404"><img src="https://avatars.githubusercontent.com/u/219141205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedHm404"><b>mohammad&#95;hm</b></a><br><sub>&#64;MohammedHm404</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>libya</sub></td>
-</tr>
-<tr>
-<td align="right">318</td>
-<td><a href="https://github.com/0xmahmoudaldali"><img src="https://avatars.githubusercontent.com/u/210597073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xmahmoudaldali"><b>Mahmoud Aldali</b></a><br><sub>&#64;0xmahmoudaldali</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Tripoli, Libya</sub></td>
 </tr>
 <tr>
 <td align="right">319</td>

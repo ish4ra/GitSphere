@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **99** | 27 Nov 2026 | <a href="../data/IS.json">JSON</a> |
+| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
 
@@ -714,15 +714,22 @@
 <td align="right">26</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/NoOfficeLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoOfficeLabs/how-to-work-remotely"><b>NoOfficeLabs/how-to-work-remotely</b></a><br><sub>A list of companies or job boards advertising Remote Jobs.</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">9</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 194 stars; 99 attributed candidates are tracked.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 192 stars; 105 attributed candidates are tracked.
 - 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

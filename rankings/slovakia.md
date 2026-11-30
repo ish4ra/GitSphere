@@ -681,17 +681,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/sv222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sv222/aws-cloud-architecture-handbook"><b>sv222/aws-cloud-architecture-handbook</b></a><br><sub>Practical AWS cloud architecture handbook for engineers: core services, design patterns, limits, security, cost optimiz…</sub></td>
+<td align="right"><b>358</b></td>
+<td align="right">96</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Keyboard"><b>SimpleMobileTools/Simple-Keyboard</b></a><br><sub>Easy keyboard for inserting all kinds of texts, special characters and numbers.</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">122</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/sv222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sv222/aws-cloud-architecture-handbook"><b>sv222/aws-cloud-architecture-handbook</b></a><br><sub>Practical AWS cloud architecture handbook for engineers: core services, design patterns, limits, security, cost optimiz…</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">96</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>

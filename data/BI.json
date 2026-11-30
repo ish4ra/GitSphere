@@ -5,10 +5,10 @@
 "country": {"code":"BI","name":"Burundi","slug":"burundi"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":33,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "6c6610fdc39d0f71",
-"updatedAt": "2026-11-29T19:53:42.747Z",
+"contentHash": "33ed73794959ab89",
+"updatedAt": "2026-11-30T02:35:32.408Z",
 "verifiedOn": null,
-"generatedAt": "2026-11-29T19:53:42.747Z"
+"generatedAt": "2026-11-30T02:35:32.408Z"
 }

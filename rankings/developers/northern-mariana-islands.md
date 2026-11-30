@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 22 Nov 2026 | <a href="../../data/developers/MP.json">JSON</a> |
+| 🟡 Provisional | **17** | 23 Nov 2026 | <a href="../../data/developers/MP.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/stephenalonzo"><img src="https://avatars.githubusercontent.com/u/63971314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenalonzo"><b>Stephen Alonzo</b></a><br><sub>&#64;stephenalonzo</sub></td>
-<td align="right"><b>14</b></td>
+<td align="right"><b>13</b></td>
 <td align="right">30</td>
 <td><sub>Saipan, MP</sub></td>
 </tr>

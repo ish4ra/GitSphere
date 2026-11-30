@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **74** | 27 Nov 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟡 Provisional | **77** | 27 Nov 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Briclyaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Briclyaz/NLSound"><b>Briclyaz/NLSound</b></a><br><sub>System-level Android audio enhancement module for Magisk, KernelSU &amp; APatch. Removes DSP limiters, unlocks 4Hz sub-bass…</sub></td>
-<td align="right"><b>345</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">10</td>
 <td>Shell</td>
 </tr>
@@ -539,6 +539,27 @@
 <td align="right">17</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/indiesoftby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/indiesoftby/defold-scene3d"><b>indiesoftby/defold-scene3d</b></a><br><sub>Scene3D is a collection of scripts, materials and tools to help you develop 3D games with the Defold game engine.</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">12</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/ableton-patcher"><b>unspok3n/ableton-patcher</b></a><br><sub>Customizable license key patcher &amp; keygen for Ableton Live with an auto installation search</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">22</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitToolkit"><b>Nice3point/RevitToolkit</b></a><br><sub>Toolkit for Revit plugin development</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">30</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -547,8 +568,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 197 stars; 74 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 186 stars; 77 attributed candidates are tracked.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

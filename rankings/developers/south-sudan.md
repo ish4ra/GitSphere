@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/bearded7"><img src="https://avatars.githubusercontent.com/u/43548354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bearded7"><b>XaLabs03</b></a><br><sub>&#64;bearded7</sub></td>
-<td align="right"><b>13</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">11</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>

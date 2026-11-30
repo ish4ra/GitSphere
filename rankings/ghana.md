@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 27 Nov 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **20** | 27 Nov 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 
@@ -140,6 +140,27 @@
 <td align="right">95</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/otatechie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/otatechie/guacpanel-tailwind"><b>otatechie/guacpanel-tailwind</b></a><br><sub>An opinionated Laravel starter kit built with Vue.js, Inertia.js, and Tailwind CSS including authentication, admin dash…</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">6</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/Mupati.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mupati/laravel-video-chat"><b>Mupati/laravel-video-chat</b></a><br><sub>A Collection of Demo Applications with Laravel + WebRTC - &lt;&lt;Just for Learning and Experimentation&gt;&gt;&gt;</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">90</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/mclintprojects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mclintprojects/actioncable-vue"><b>mclintprojects/actioncable-vue</b></a><br><sub>A Vue plugin that makes integrating Rails Action Cable dead-easy.</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">37</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +169,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 194 stars; 17 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 186 stars; 20 attributed candidates are tracked.
+- 110 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

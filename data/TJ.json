@@ -5,12 +5,12 @@
 "country": {"code":"TJ","name":"Tajikistan","slug":"tajikistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":342,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":87,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":97,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":342,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":81,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":97,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOH-IAzQ","name":"VolleyVision","nameWithOwner":"shukkkur/VolleyVision","url":"https://github.com/shukkkur/VolleyVision","description":"Applying Deep Learning Approaches to Volleyball Data","stars":342,"forks":59,"primaryLanguage":"Python","license":{"spdxId":"AGPL-3.0"},"createdAt":"2022-09-10T05:47:56Z","pushedAt":"2025-06-20T04:17:07Z","archived":false,"owner":{"login":"shukkkur","name":"Shakhansho Shukur Sabzaliev","type":"User","url":"https://github.com/shukkkur","location":"Khorog, Gorno-Badakhshan","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-11-27"}
+  {"rank":1,"id":"R_kgDOH-IAzQ","name":"VolleyVision","nameWithOwner":"shukkkur/VolleyVision","url":"https://github.com/shukkkur/VolleyVision","description":"Applying Deep Learning Approaches to Volleyball Data","stars":342,"forks":59,"primaryLanguage":"Python","license":{"spdxId":"AGPL-3.0"},"createdAt":"2022-09-10T05:47:56Z","pushedAt":"2025-06-20T04:17:07Z","archived":false,"owner":{"login":"shukkkur","name":"Shakhansho Shukur Sabzaliev","type":"User","url":"https://github.com/shukkkur","location":"Khorog, Gorno-Badakhshan","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "c39b5cf9a9b17b2a",
-"updatedAt": "2026-11-29T19:53:42.747Z",
-"verifiedOn": "2026-11-27",
-"generatedAt": "2026-11-29T19:53:42.747Z"
+"contentHash": "f6c63b4e85f5e55e",
+"updatedAt": "2026-11-30T02:35:32.408Z",
+"verifiedOn": "2026-11-30",
+"generatedAt": "2026-11-30T02:35:32.408Z"
 }

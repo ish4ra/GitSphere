@@ -31,30 +31,30 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/jamilhelal37"><img src="https://avatars.githubusercontent.com/u/239214190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamilhelal37"><b>Jamil Helal</b></a><br><sub>&#64;jamilhelal37</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">8</td>
 <td><sub>SYRIA - ALEPPO</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/WaelTarabishi"><img src="https://avatars.githubusercontent.com/u/110033974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelTarabishi"><b>Wael Tarabishi</b></a><br><sub>&#64;WaelTarabishi</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>308</b></td>
 <td align="right">61</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedrAlex"><b>Sedra Mhanna</b></a><br><sub>&#64;SedrAlex</sub></td>
-<td align="right"><b>311</b></td>
-<td align="right">49</td>
-<td><sub>Damascus, Syria</sub></td>
+<td><a href="https://github.com/Rakwan007"><img src="https://avatars.githubusercontent.com/u/118732869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rakwan007"><b>Rakwan</b></a><br><sub>&#64;Rakwan007</sub></td>
+<td align="right"><b>307</b></td>
+<td align="right">3</td>
+<td><sub>syria</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Rakwan007"><img src="https://avatars.githubusercontent.com/u/118732869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rakwan007"><b>Rakwan</b></a><br><sub>&#64;Rakwan007</sub></td>
-<td align="right"><b>305</b></td>
-<td align="right">3</td>
-<td><sub>syria</sub></td>
+<td><a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedrAlex"><b>Sedra Mhanna</b></a><br><sub>&#64;SedrAlex</sub></td>
+<td align="right"><b>306</b></td>
+<td align="right">49</td>
+<td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -87,14 +87,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/fahadlilgar"><img src="https://avatars.githubusercontent.com/u/10126571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahadlilgar"><b>fahadlilgar</b></a><br><sub>&#64;fahadlilgar</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">28</td>
 <td><sub>QRT</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/hassansaker"><img src="https://avatars.githubusercontent.com/u/156579985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassansaker"><b>hassansaker</b></a><br><sub>&#64;hassansaker</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">27</td>
 <td><sub>Damascus</sub></td>
 </tr>

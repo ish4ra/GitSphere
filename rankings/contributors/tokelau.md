@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 22 Nov 2026 | <a href="../../data/contributors/TK.json">JSON</a> |
+| 🟡 Provisional | **4** | 24 Nov 2026 | <a href="../../data/contributors/TK.json">JSON</a> |
 
 </div>
 

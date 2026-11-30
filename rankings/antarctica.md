@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **59** | 27 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **63** | 27 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/tuppr"><b>home-operations/tuppr</b></a><br><sub>Kubernetes controller to upgrade Talos and Kubernetes</sub></td>
-<td align="right"><b>359</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">31</td>
 <td>Go</td>
 </tr>
@@ -434,6 +434,34 @@
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/StoreDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StoreDev/StoreLib"><b>StoreDev/StoreLib</b></a> <sub>archived</sub><br><sub>Storelib is a DotNet library that provides APIs to interact with the various Microsoft Store endpoints.</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">63</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/hwe"><b>ublue-os/hwe</b></a> <sub>archived</sub><br><sub>Fedora variants with support for ASUS devices, Nvidia devices, and Surface laptops</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">36</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/kura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kura/vagrant-bash-completion"><b>kura/vagrant-bash-completion</b></a> <sub>archived</sub><br><sub>Add autocomplete for Vagrant to bash completion</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">33</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/toolboxes"><b>ublue-os/toolboxes</b></a><br><sub>Centralized repository of containers designed for Toolbox/Distrobox</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">30</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -442,7 +470,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 195 stars; 59 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 183 stars; 63 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

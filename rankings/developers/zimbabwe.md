@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/michaeldera"><img src="https://avatars.githubusercontent.com/u/12817839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeldera"><b>Michael</b></a><br><sub>&#64;michaeldera</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">35</td>
 <td><sub>Bulawayo, Zimbabwe</sub></td>
 </tr>

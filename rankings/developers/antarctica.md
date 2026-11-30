@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/TheRealKamisama"><img src="https://avatars.githubusercontent.com/u/35005476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheRealKamisama"><b>TheRealKamisama</b></a><br><sub>&#64;TheRealKamisama</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

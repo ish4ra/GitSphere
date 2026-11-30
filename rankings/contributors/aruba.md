@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 22 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
+| 🟡 Provisional | **37** | 22 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
 
 </div>
 
@@ -259,6 +259,15 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/icsaruba"><img src="https://avatars.githubusercontent.com/u/4121922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icsaruba"><b>Samuel Kemp</b></a><br><sub>&#64;icsaruba · 2 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">2</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/Ike-AUA"><img src="https://avatars.githubusercontent.com/u/190985941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ike-AUA"><b>Ike Haakmeester</b></a><br><sub>&#64;Ike-AUA · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -267,7 +276,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
+<td><a href="https://github.com/StephanZaat"><img src="https://avatars.githubusercontent.com/u/15195218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StephanZaat"><b>Stephan Zaat</b></a><br><sub>&#64;StephanZaat · 3 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/gams007"><img src="https://avatars.githubusercontent.com/u/30786135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gams007"><b>Gabriel Arturo Machado Sanchez</b></a><br><sub>&#64;gams007 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -276,7 +294,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><a href="https://github.com/aarends"><img src="https://avatars.githubusercontent.com/u/19356060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aarends"><b>Alan A.</b></a><br><sub>&#64;aarends · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -285,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><a href="https://github.com/piedraplat"><img src="https://avatars.githubusercontent.com/u/45322316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piedraplat"><b>piedraplat</b></a><br><sub>&#64;piedraplat · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -294,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">33</td>
 <td><a href="https://github.com/ITSMKalpa"><img src="https://avatars.githubusercontent.com/u/84850734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ITSMKalpa"><b>BigDH75</b></a><br><sub>&#64;ITSMKalpa · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -303,7 +321,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Ridderstap"><img src="https://avatars.githubusercontent.com/u/32234118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ridderstap"><b>IamEdison87</b></a><br><sub>&#64;Ridderstap · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -312,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">35</td>
 <td><a href="https://github.com/thiel3"><img src="https://avatars.githubusercontent.com/u/57898169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiel3"><b>Edwin Thiel</b></a><br><sub>&#64;thiel3 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -321,7 +339,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
+<td><a href="https://github.com/7World297"><img src="https://avatars.githubusercontent.com/u/118866437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7World297"><b>RYAN KELLY</b></a><br><sub>&#64;7World297 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/erwinras"><img src="https://avatars.githubusercontent.com/u/13416634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erwinras"><b>Erwin Ras</b></a><br><sub>&#64;erwinras · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -336,7 +363,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 70 of 156 discovered developers (86 awaiting measurement).
+- **Measured:** 76 of 156 discovered developers (80 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 10 of 20 in round 1.

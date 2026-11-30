@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **40** | 27 Nov 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **43** | 27 Nov 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -301,6 +301,27 @@
 <td align="right">92</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/CarlBugeja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CarlBugeja/PCB-Motor-v4"><b>CarlBugeja/PCB-Motor-v4</b></a></td>
+<td align="right"><b>189</b></td>
+<td align="right">47</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/mccxiv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mccxiv/tc"><b>mccxiv/tc</b></a> <sub>archived</sub><br><sub>A desktop chat client for Twitch</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">15</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/mattcg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattcg/socks5-https-client"><b>mattcg/socks5-https-client</b></a><br><sub>SOCKS v5 HTTPS client implementation in JavaScript for Node.js.</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">28</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -309,8 +330,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 195 stars; 40 attributed candidates are tracked.
-- 57 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 187 stars; 43 attributed candidates are tracked.
+- 49 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

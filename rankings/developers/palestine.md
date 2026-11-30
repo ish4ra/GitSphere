@@ -114,16 +114,16 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Mohammad-Abohasan"><img src="https://avatars.githubusercontent.com/u/74917940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammad-Abohasan"><b>Mohammad Abohasan</b></a><br><sub>&#64;Mohammad-Abohasan</sub></td>
+<td><a href="https://github.com/Nedal-Esrar"><img src="https://avatars.githubusercontent.com/u/113736086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedal-Esrar"><b>Nedal-Esrar Ahmad</b></a><br><sub>&#64;Nedal-Esrar</sub></td>
 <td align="right"><b>172</b></td>
-<td align="right">30</td>
+<td align="right">23</td>
 <td><sub>Jenin, Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Nedal-Esrar"><img src="https://avatars.githubusercontent.com/u/113736086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedal-Esrar"><b>Nedal-Esrar Ahmad</b></a><br><sub>&#64;Nedal-Esrar</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">23</td>
+<td><a href="https://github.com/Mohammad-Abohasan"><img src="https://avatars.githubusercontent.com/u/74917940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammad-Abohasan"><b>Mohammad Abohasan</b></a><br><sub>&#64;Mohammad-Abohasan</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">30</td>
 <td><sub>Jenin, Palestine</sub></td>
 </tr>
 <tr>

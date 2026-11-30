@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **672** | 22 Nov 2026 | <a href="../../data/developers/HT.json">JSON</a> |
+| 🟡 Provisional | **672** | 23 Nov 2026 | <a href="../../data/developers/HT.json">JSON</a> |
 
 </div>
 
@@ -1166,7 +1166,7 @@
 <td align="right">164</td>
 <td><a href="https://github.com/ninjaroot-509"><img src="https://avatars.githubusercontent.com/u/37494607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ninjaroot-509"><b>Castin Stanley</b></a><br><sub>&#64;ninjaroot-509</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
@@ -4734,7 +4734,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 672 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 1 of 92 in round 1.
+- **Location discovery:** term 4 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

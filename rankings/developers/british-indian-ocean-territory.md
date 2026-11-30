@@ -51,17 +51,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/inaplanet"><img src="https://avatars.githubusercontent.com/u/156702388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inaplanet"><b>Inwell</b></a><br><sub>&#64;inaplanet</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>British Indian Ocean Territory</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/stackermanbaflocer"><img src="https://avatars.githubusercontent.com/u/182388630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stackermanbaflocer"><b>stackermanbaflocer</b></a><br><sub>&#64;stackermanbaflocer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>British Indian Ocean Territory (IO)</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/inaplanet"><img src="https://avatars.githubusercontent.com/u/156702388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inaplanet"><b>Inwell</b></a><br><sub>&#64;inaplanet</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>British Indian Ocean Territory</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -86,7 +86,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 8 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 9 of 21 in round 1.
+- **Location discovery:** term 12 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

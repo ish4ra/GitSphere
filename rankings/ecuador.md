@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 27 Nov 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **44** | 27 Nov 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -315,6 +315,20 @@
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">8</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/enmanuelmag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enmanuelmag/agent-harness-kit"><b>enmanuelmag/agent-harness-kit</b></a><br><sub>A provider-agnostic scaffolding kit for running structured multi-agent workflows in your codebase.</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -323,7 +337,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 194 stars; 42 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 183 stars; 44 attributed candidates are tracked.
 - 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

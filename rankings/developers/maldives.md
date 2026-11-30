@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/Raais"><img src="https://avatars.githubusercontent.com/u/64605172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raais"><b>Raais</b></a><br><sub>&#64;Raais</sub></td>
 <td align="right"><b>27</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Malé, Maldives</sub></td>
 </tr>
 <tr>
@@ -809,7 +809,7 @@
 <td align="right">113</td>
 <td><a href="https://github.com/thaanu"><img src="https://avatars.githubusercontent.com/u/6123245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thaanu"><b>Ahmed Shan</b></a><br><sub>&#64;thaanu</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>

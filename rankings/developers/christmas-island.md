@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 22 Nov 2026 | <a href="../../data/developers/CX.json">JSON</a> |
+| 🟡 Provisional | **65** | 23 Nov 2026 | <a href="../../data/developers/CX.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/BiteTheDDDDt"><img src="https://avatars.githubusercontent.com/u/7939630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BiteTheDDDDt"><b>Pxl</b></a><br><sub>&#64;BiteTheDDDDt</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">46</td>
+<td align="right"><b>70</b></td>
+<td align="right">47</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **77** | 27 Nov 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟡 Provisional | **79** | 27 Nov 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -560,6 +560,20 @@
 <td align="right">11</td>
 <td>Assembly</td>
 </tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/matifandy8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matifandy8/NeoBrutalismCSS"><b>matifandy8/NeoBrutalismCSS</b></a><br><sub>NeoBrutalismCSS - Minimalist CSS Library</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">12</td>
+<td>SCSS</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/jpmonettas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpmonettas/clograms"><b>jpmonettas/clograms</b></a><br><sub>Clojure&#91;Script&#93; source code diagrams</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">8</td>
+<td>Clojure</td>
+</tr>
 </tbody>
 </table>
 
@@ -568,8 +582,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 192 stars; 77 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 187 stars; 79 attributed candidates are tracked.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

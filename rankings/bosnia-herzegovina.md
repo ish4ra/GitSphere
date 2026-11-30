@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **48** | 27 Nov 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **50** | 27 Nov 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -357,6 +357,20 @@
 <td align="right">27</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/AleksaMCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer"><b>AleksaMCode/Preferred-Network-List-Sniffer</b></a><br><sub>A reconnaissance tool for capturing and displaying SSIDs from device&#39;s Preferred Network List.</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">9</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/collapsible_drawer"><b>BenjaminMahmic/collapsible&#95;drawer</b></a><br><sub>Animated collapsible app drawer</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">50</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -365,7 +379,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 198 stars; 48 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 182 stars; 50 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

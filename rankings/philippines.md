@@ -583,108 +583,108 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
+<td align="right"><b>426</b></td>
+<td align="right">69</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/geeofree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geeofree/kalendaryo"><b>geeofree/kalendaryo</b></a><br><sub>An unopinionated React date component :atom&#95;symbol: + :date:fns</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Alexis12119.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexis12119/nvim-config"><b>Alexis12119/nvim-config</b></a><br><sub>Perfect for developers seeking a single, unified environment for web development, backend systems, mobile apps, and com…</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">35</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
 <td align="right"><b>421</b></td>
 <td align="right">218</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/nedpals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nedpals/supabase-go"><b>nedpals/supabase-go</b></a><br><sub>Unofficial Supabase client library for Go.</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">74</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/AeolusUX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AeolusUX/R36S-DTB"><b>AeolusUX/R36S-DTB</b></a><br><sub>RetroBox Console / Game Station / Game Console R33S/R35S/R36S/PowKiddy RGB20S with Functional Function (FN) Button</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">85</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/AlizerUncaged.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlizerUncaged/desktop-waifu"><b>AlizerUncaged/desktop-waifu</b></a><br><sub>Desktop Waifu!</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">57</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Sterling-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sterling-Technologies/eden"><b>Sterling-Technologies/eden</b></a><br><sub>Eden PHP library</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">99</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/kennyfrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kennyfrc/cami.js"><b>kennyfrc/cami.js</b></a><br><sub>Cami.js is a simple yet powerful toolkit for interactive islands in web applications. No build step required.</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/diwata"><b>ivanceras/diwata</b></a> <sub>archived</sub><br><sub>A user-friendly database interface</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">12</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/AnimMouse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnimMouse/ffmpeg-autobuild"><b>AnimMouse/ffmpeg-autobuild</b></a><br><sub>Automated nonfree builds of FFmpeg for Windows using GitHub Actions</sub></td>
 <td align="right"><b>384</b></td>
 <td align="right">27</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/goldcoders-corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldcoders-corp/vuetified"><b>goldcoders-corp/vuetified</b></a><br><sub>Laravel Starter App Using Vue ,Vuetify, and InertiaJS.</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">80</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/warengonzaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warengonzaga/css-text-portrait-builder"><b>warengonzaga/css-text-portrait-builder</b></a><br><sub>A popular pure CSS text portrait builder for your loved ones. 🥰</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">80</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/gambitph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gambitph/Titan-Framework"><b>gambitph/Titan-Framework</b></a><br><sub>The easiest to use WordPress option framework.</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">128</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/mamertofabian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamertofabian/mcp-everything-search"><b>mamertofabian/mcp-everything-search</b></a></td>
 <td align="right"><b>371</b></td>
 <td align="right">41</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>370</b></td>
-<td align="right">62</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -696,15 +696,15 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/dash2dock-lite"><b>icedman/dash2dock-lite</b></a><br><sub>A minimal and animated implementation of dash to dock</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">74</td>
+<td align="right"><b>366</b></td>
+<td align="right">76</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/jayehernandez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jayehernandez/letra-extension"><b>jayehernandez/letra-extension</b></a><br><sub>Passively learn a new language every time you open a new tab</sub></td>
 <td align="right"><b>363</b></td>
-<td align="right">266</td>
+<td align="right">265</td>
 <td>SCSS</td>
 </tr>
 <tr>

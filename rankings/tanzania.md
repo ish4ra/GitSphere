@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 27 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **27** | 27 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -203,6 +203,13 @@
 <td align="right">123</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Python-phonenumber-tracker-App"><b>Kalebu/Python-phonenumber-tracker-App</b></a><br><sub>Tracks location of a phone number with python</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">73</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,8 +218,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 202 stars; 26 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 182 stars; 27 attributed candidates are tracked.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

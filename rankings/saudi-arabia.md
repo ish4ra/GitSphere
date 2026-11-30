@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **78** | 27 Nov 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟡 Provisional | **81** | 27 Nov 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTikTok"><b>BandarHL/BHTikTok</b></a><br><sub>An awesome tweak for TikTok!</sub></td>
-<td align="right"><b>362</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">198</td>
 <td>Objective-C</td>
 </tr>
@@ -290,8 +290,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/FatoomRe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FatoomRe/Tech-Books"><b>FatoomRe/Tech-Books</b></a><br><sub>This Repository will contain an updated list of Tech books across various fields</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">101</td>
+<td align="right"><b>349</b></td>
+<td align="right">103</td>
 <td>—</td>
 </tr>
 <tr>
@@ -567,6 +567,27 @@
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/ChenYuHo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYuHo/handwriting.js"><b>ChenYuHo/handwriting.js</b></a><br><sub>A simple API access to the handwriting recognition service of Google IME</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">43</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/rayed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayed/django_crud"><b>rayed/django&#95;crud</b></a><br><sub>Django CRUD Example Apps</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">121</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/yfukasawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yfukasawa/LongQC"><b>yfukasawa/LongQC</b></a><br><sub>LongQC is a tool for the data quality control of the PacBio and ONT long reads.</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">19</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -575,8 +596,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 192 stars; 78 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 189 stars; 81 attributed candidates are tracked.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **91** | 22 Nov 2026 | <a href="../../data/developers/DM.json">JSON</a> |
+| 🟡 Provisional | **91** | 23 Nov 2026 | <a href="../../data/developers/DM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/josuejs23"><img src="https://avatars.githubusercontent.com/u/86853211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuejs23"><b>josuejs23</b></a><br><sub>&#64;josuejs23</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>19</b></td>
 <td align="right">53</td>
 <td><sub>Dominica Republic</sub></td>
 </tr>
@@ -72,38 +72,38 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/Nexxus-LMT"><img src="https://avatars.githubusercontent.com/u/64750108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexxus-LMT"><b>WaitukuNexx</b></a><br><sub>&#64;Nexxus-LMT</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">209</td>
+<td><sub>Dominica</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/Emmanuel767-byte"><img src="https://avatars.githubusercontent.com/u/67298790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel767-byte"><b>Emmanuel</b></a><br><sub>&#64;Emmanuel767-byte</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">27</td>
 <td><sub>Dominica, The Caribbean</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/jaheemprevost"><img src="https://avatars.githubusercontent.com/u/90372798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaheemprevost"><b>Jaheem Prevost</b></a><br><sub>&#64;jaheemprevost</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">24</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/daedwards767"><img src="https://avatars.githubusercontent.com/u/5210515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daedwards767"><b>Davidson Edwards</b></a><br><sub>&#64;daedwards767</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">12</td>
 <td><sub>Commonwealth of Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/PabloAlmonte"><img src="https://avatars.githubusercontent.com/u/22487000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PabloAlmonte"><b>Pablo Junior Almonte Avila</b></a><br><sub>&#64;PabloAlmonte</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">7</td>
 <td><sub>Republica Dominica, Santo Domingo</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/Nexxus-LMT"><img src="https://avatars.githubusercontent.com/u/64750108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexxus-LMT"><b>WaitukuNexx</b></a><br><sub>&#64;Nexxus-LMT</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">209</td>
-<td><sub>Dominica</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -128,80 +128,80 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Ph03nix-T3ars"><img src="https://avatars.githubusercontent.com/u/229400868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ph03nix-T3ars"><b>Ph03nix-T3ars (Ph03nix-T3ars)</b></a><br><sub>&#64;Ph03nix-T3ars</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">157</td>
-<td><sub>Dominica</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/jozreel"><img src="https://avatars.githubusercontent.com/u/4180860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jozreel"><b>Jozreel Laurent</b></a><br><sub>&#64;jozreel</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">28</td>
 <td><sub>Roseau, Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/BGBladimir"><img src="https://avatars.githubusercontent.com/u/31937490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BGBladimir"><b>Bladimir García Rosario</b></a><br><sub>&#64;BGBladimir</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">20</td>
 <td><sub>Dominica Republic</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/theode"><img src="https://avatars.githubusercontent.com/u/8383819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theode"><b>Derrick Theophille</b></a><br><sub>&#64;theode</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">11</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/EsaiasBurnette"><img src="https://avatars.githubusercontent.com/u/70551435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EsaiasBurnette"><b>Esaias&#95;B</b></a><br><sub>&#64;EsaiasBurnette</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/robinsonassc"><img src="https://avatars.githubusercontent.com/u/653484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robinsonassc"><b>Edmund Robinson</b></a><br><sub>&#64;robinsonassc</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/crwne1"><img src="https://avatars.githubusercontent.com/u/22564239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crwne1"><b>Kieron Clunes</b></a><br><sub>&#64;crwne1</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Roseau, Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/jastinmartinezb"><img src="https://avatars.githubusercontent.com/u/95629216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jastinmartinezb"><b>Jastin Martinez</b></a><br><sub>&#64;jastinmartinezb</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Dominica Republic</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/LycCreg"><img src="https://avatars.githubusercontent.com/u/140971694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LycCreg"><b>Lycelle C Registe</b></a><br><sub>&#64;LycCreg</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/mystikal87"><img src="https://avatars.githubusercontent.com/u/10360151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mystikal87"><b>Shayne Gibbons</b></a><br><sub>&#64;mystikal87</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/rickettspc"><img src="https://avatars.githubusercontent.com/u/10088001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rickettspc"><b>Peter Ricketts</b></a><br><sub>&#64;rickettspc</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Goodwill, Dominica</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/Ph03nix-T3ars"><img src="https://avatars.githubusercontent.com/u/229400868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ph03nix-T3ars"><b>Ph03nix-T3ars (Ph03nix-T3ars)</b></a><br><sub>&#64;Ph03nix-T3ars</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">157</td>
+<td><sub>Dominica</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

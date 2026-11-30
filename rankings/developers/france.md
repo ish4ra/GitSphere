@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **1,000** | 23 Nov 2026 | <a href="../../data/developers/FR.json">JSON</a> |
+| 🟢 Published | **1,000** | 24 Nov 2026 | <a href="../../data/developers/FR.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/elder-plinius"><img src="https://avatars.githubusercontent.com/u/133052465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elder-plinius"><b>pliny</b></a><br><sub>&#64;elder-plinius</sub></td>
-<td align="right"><b>25,156</b></td>
+<td align="right"><b>25,166</b></td>
 <td align="right">49</td>
 <td><sub>France</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/rougier"><img src="https://avatars.githubusercontent.com/u/327203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougier"><b>Nicolas P. Rougier</b></a><br><sub>&#64;rougier</sub></td>
-<td align="right"><b>8,019</b></td>
+<td align="right"><b>8,018</b></td>
 <td align="right">301</td>
 <td><sub>Bordeaux, France</sub></td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ogrisel"><img src="https://avatars.githubusercontent.com/u/89061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ogrisel"><b>Olivier Grisel</b></a><br><sub>&#64;ogrisel</sub></td>
-<td align="right"><b>5,045</b></td>
+<td align="right"><b>5,047</b></td>
 <td align="right">228</td>
 <td><sub>Paris, France</sub></td>
 </tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/slorber"><img src="https://avatars.githubusercontent.com/u/749374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slorber"><b>Sébastien Lorber</b></a><br><sub>&#64;slorber</sub></td>
-<td align="right"><b>2,123</b></td>
+<td align="right"><b>2,124</b></td>
 <td align="right">347</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -514,7 +514,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/enjoy-digital"><img src="https://avatars.githubusercontent.com/u/1450143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enjoy-digital"><b>enjoy-digital</b></a><br><sub>&#64;enjoy-digital</sub></td>
-<td align="right"><b>1,763</b></td>
+<td align="right"><b>1,764</b></td>
 <td align="right">77</td>
 <td><sub>France</sub></td>
 </tr>
@@ -787,7 +787,7 @@
 <tr>
 <td align="right">110</td>
 <td><a href="https://github.com/ngxson"><img src="https://avatars.githubusercontent.com/u/7702203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngxson"><b>Xuan-Son Nguyen</b></a><br><sub>&#64;ngxson</sub></td>
-<td align="right"><b>1,313</b></td>
+<td align="right"><b>1,316</b></td>
 <td align="right">181</td>
 <td><sub>France</sub></td>
 </tr>
@@ -2390,7 +2390,7 @@
 <tr>
 <td align="right">339</td>
 <td><a href="https://github.com/frankie567"><img src="https://avatars.githubusercontent.com/u/1144727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankie567"><b>François Voron</b></a><br><sub>&#64;frankie567</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">85</td>
 <td><sub>Lyon, France</sub></td>
 </tr>
@@ -3901,192 +3901,192 @@
 </tr>
 <tr>
 <td align="right">555</td>
-<td><a href="https://github.com/hamzaahmrg"><img src="https://avatars.githubusercontent.com/u/52574753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamzaahmrg"><b>Maréga</b></a><br><sub>&#64;hamzaahmrg</sub></td>
-<td align="right"><b>359</b></td>
-<td align="right">69</td>
-<td><sub>Paris, France</sub></td>
-</tr>
-<tr>
-<td align="right">556</td>
 <td><a href="https://github.com/s4cha"><img src="https://avatars.githubusercontent.com/u/1812953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s4cha"><b>S4cha</b></a><br><sub>&#64;s4cha</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">45</td>
 <td><sub>Bordeaux, France</sub></td>
 </tr>
 <tr>
-<td align="right">557</td>
+<td align="right">556</td>
 <td><a href="https://github.com/skarnet"><img src="https://avatars.githubusercontent.com/u/11243542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skarnet"><b>Laurent Bercot</b></a><br><sub>&#64;skarnet</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">29</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">558</td>
+<td align="right">557</td>
 <td><a href="https://github.com/mockersf"><img src="https://avatars.githubusercontent.com/u/8672791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mockersf"><b>François Mockers</b></a><br><sub>&#64;mockersf</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">165</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">559</td>
+<td align="right">558</td>
 <td><a href="https://github.com/johnvuko"><img src="https://avatars.githubusercontent.com/u/188946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnvuko"><b>Jonathan Vukovich</b></a><br><sub>&#64;johnvuko</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">71</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">560</td>
+<td align="right">559</td>
 <td><a href="https://github.com/Abonia1"><img src="https://avatars.githubusercontent.com/u/22887323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abonia1"><b>Abonia Sojasingarayar</b></a><br><sub>&#64;Abonia1</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">118</td>
 <td><sub>Paris,France</sub></td>
 </tr>
 <tr>
-<td align="right">561</td>
+<td align="right">560</td>
 <td><a href="https://github.com/Snaipe"><img src="https://avatars.githubusercontent.com/u/977973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snaipe"><b>Snaipe</b></a><br><sub>&#64;Snaipe</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">93</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">562</td>
+<td align="right">561</td>
 <td><a href="https://github.com/RodZill4"><img src="https://avatars.githubusercontent.com/u/6957908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodZill4"><b>Rodz Labs</b></a><br><sub>&#64;RodZill4</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">32</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">563</td>
+<td align="right">562</td>
 <td><a href="https://github.com/winitzki"><img src="https://avatars.githubusercontent.com/u/2163489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winitzki"><b>Sergei Winitzki</b></a><br><sub>&#64;winitzki</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">100</td>
 <td><sub>Neuilly-sur-Seine, France</sub></td>
 </tr>
 <tr>
-<td align="right">564</td>
+<td align="right">563</td>
 <td><a href="https://github.com/MrEliptik"><img src="https://avatars.githubusercontent.com/u/24484962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrEliptik"><b>Victor Meunier (MrEliptik)</b></a><br><sub>&#64;MrEliptik</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">77</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">565</td>
+<td align="right">564</td>
 <td><a href="https://github.com/stilic"><img src="https://avatars.githubusercontent.com/u/63605602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stilic"><b>stilic</b></a><br><sub>&#64;stilic</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">31</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">566</td>
+<td align="right">565</td>
 <td><a href="https://github.com/jorio"><img src="https://avatars.githubusercontent.com/u/837086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorio"><b>Iliyas Jorio</b></a><br><sub>&#64;jorio</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">25</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">567</td>
+<td align="right">566</td>
 <td><a href="https://github.com/DirtyF"><img src="https://avatars.githubusercontent.com/u/103008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DirtyF"><b>Frank Taillandier</b></a><br><sub>&#64;DirtyF</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">106</td>
 <td><sub>Toulouse, France</sub></td>
 </tr>
 <tr>
-<td align="right">568</td>
+<td align="right">567</td>
 <td><a href="https://github.com/MscrmTools"><img src="https://avatars.githubusercontent.com/u/10774317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MscrmTools"><b>MscrmTools</b></a><br><sub>&#64;MscrmTools</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">73</td>
 <td><sub>Nantes, France</sub></td>
 </tr>
 <tr>
-<td align="right">569</td>
+<td align="right">568</td>
 <td><a href="https://github.com/Jguer"><img src="https://avatars.githubusercontent.com/u/8071073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jguer"><b>Jo</b></a><br><sub>&#64;Jguer</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">36</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">570</td>
+<td align="right">569</td>
 <td><a href="https://github.com/fyhertz"><img src="https://avatars.githubusercontent.com/u/2746007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fyhertz"><b>Simon</b></a><br><sub>&#64;fyhertz</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">13</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">571</td>
+<td align="right">570</td>
 <td><a href="https://github.com/dymafr"><img src="https://avatars.githubusercontent.com/u/32801166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dymafr"><b>Dyma</b></a><br><sub>&#64;dymafr</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">795</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">572</td>
+<td align="right">571</td>
 <td><a href="https://github.com/sebastienblanc"><img src="https://avatars.githubusercontent.com/u/335133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastienblanc"><b>Sebastien Blanc</b></a><br><sub>&#64;sebastienblanc</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">414</td>
 <td><sub>Vallauris</sub></td>
 </tr>
 <tr>
-<td align="right">573</td>
+<td align="right">572</td>
 <td><a href="https://github.com/etorreborre"><img src="https://avatars.githubusercontent.com/u/10988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/etorreborre"><b>Eric Torreborre</b></a><br><sub>&#64;etorreborre</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">226</td>
 <td><sub>Alençon, France</sub></td>
 </tr>
 <tr>
-<td align="right">574</td>
+<td align="right">573</td>
 <td><a href="https://github.com/mfuntowicz"><img src="https://avatars.githubusercontent.com/u/2241520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfuntowicz"><b>Funtowicz Morgan</b></a><br><sub>&#64;mfuntowicz</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">41</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">575</td>
+<td align="right">574</td>
 <td><a href="https://github.com/Tichau"><img src="https://avatars.githubusercontent.com/u/3792144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tichau"><b>Adrien Allard</b></a><br><sub>&#64;Tichau</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">16</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">576</td>
-<td><a href="https://github.com/clarus"><img src="https://avatars.githubusercontent.com/u/316665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarus"><b>Guillaume Claret</b></a><br><sub>&#64;clarus</sub></td>
-<td align="right"><b>352</b></td>
-<td align="right">187</td>
-<td><sub>Paris</sub></td>
-</tr>
-<tr>
-<td align="right">577</td>
+<td align="right">575</td>
 <td><a href="https://github.com/randorisec"><img src="https://avatars.githubusercontent.com/u/23558951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/randorisec"><b>RandoriSec</b></a><br><sub>&#64;randorisec</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">16</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">578</td>
+<td align="right">576</td>
+<td><a href="https://github.com/clarus"><img src="https://avatars.githubusercontent.com/u/316665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarus"><b>Guillaume Claret</b></a><br><sub>&#64;clarus</sub></td>
+<td align="right"><b>351</b></td>
+<td align="right">187</td>
+<td><sub>Paris</sub></td>
+</tr>
+<tr>
+<td align="right">577</td>
 <td><a href="https://github.com/rande"><img src="https://avatars.githubusercontent.com/u/14672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rande"><b>Thomas</b></a><br><sub>&#64;rande</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">27</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">579</td>
-<td><a href="https://github.com/itsZORAL1"><img src="https://avatars.githubusercontent.com/u/118297724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsZORAL1"><b>ALOUA Hajar</b></a><br><sub>&#64;itsZORAL1</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">7</td>
-<td><sub>Bagneux , FRANCE</sub></td>
-</tr>
-<tr>
-<td align="right">580</td>
+<td align="right">578</td>
 <td><a href="https://github.com/retkowsky"><img src="https://avatars.githubusercontent.com/u/15341671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/retkowsky"><b>Serge Retkowsky</b></a><br><sub>&#64;retkowsky</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">179</td>
 <td><sub>Paris France</sub></td>
 </tr>
 <tr>
-<td align="right">581</td>
+<td align="right">579</td>
 <td><a href="https://github.com/waxzce"><img src="https://avatars.githubusercontent.com/u/137284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waxzce"><b>Quentin ADAM</b></a><br><sub>&#64;waxzce</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">81</td>
 <td><sub>Nantes, France</sub></td>
+</tr>
+<tr>
+<td align="right">580</td>
+<td><a href="https://github.com/hamzaahmrg"><img src="https://avatars.githubusercontent.com/u/52574753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamzaahmrg"><b>Maréga</b></a><br><sub>&#64;hamzaahmrg</sub></td>
+<td align="right"><b>349</b></td>
+<td align="right">69</td>
+<td><sub>Paris, France</sub></td>
+</tr>
+<tr>
+<td align="right">581</td>
+<td><a href="https://github.com/AdilZouitine"><img src="https://avatars.githubusercontent.com/u/24889239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdilZouitine"><b>Adil Zouitine</b></a><br><sub>&#64;AdilZouitine</sub></td>
+<td align="right"><b>349</b></td>
+<td align="right">40</td>
+<td><sub>Paris, France</sub></td>
 </tr>
 <tr>
 <td align="right">582</td>
@@ -4097,59 +4097,59 @@
 </tr>
 <tr>
 <td align="right">583</td>
+<td><a href="https://github.com/itsZORAL1"><img src="https://avatars.githubusercontent.com/u/118297724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsZORAL1"><b>ALOUA Hajar</b></a><br><sub>&#64;itsZORAL1</sub></td>
+<td align="right"><b>348</b></td>
+<td align="right">7</td>
+<td><sub>Bagneux , FRANCE</sub></td>
+</tr>
+<tr>
+<td align="right">584</td>
+<td><a href="https://github.com/bfontaine"><img src="https://avatars.githubusercontent.com/u/1334295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bfontaine"><b>Baptiste Fontaine</b></a><br><sub>&#64;bfontaine</sub></td>
+<td align="right"><b>347</b></td>
+<td align="right">245</td>
+<td><sub>Paris, France</sub></td>
+</tr>
+<tr>
+<td align="right">585</td>
+<td><a href="https://github.com/Nazky"><img src="https://avatars.githubusercontent.com/u/56560636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nazky"><b>Nazky</b></a><br><sub>&#64;Nazky</sub></td>
+<td align="right"><b>347</b></td>
+<td align="right">58</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">586</td>
 <td><a href="https://github.com/DWS-paris"><img src="https://avatars.githubusercontent.com/u/13414567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DWS-paris"><b>Julien Noyer</b></a><br><sub>&#64;DWS-paris</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">24</td>
 <td><sub>Aix-en-Provence / Paris</sub></td>
 </tr>
 <tr>
-<td align="right">584</td>
-<td><a href="https://github.com/bfontaine"><img src="https://avatars.githubusercontent.com/u/1334295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bfontaine"><b>Baptiste Fontaine</b></a><br><sub>&#64;bfontaine</sub></td>
+<td align="right">587</td>
+<td><a href="https://github.com/rami3l"><img src="https://avatars.githubusercontent.com/u/33851577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rami3l"><b>rami</b></a><br><sub>&#64;rami3l</sub></td>
 <td align="right"><b>346</b></td>
-<td align="right">245</td>
+<td align="right">91</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">585</td>
+<td align="right">588</td>
 <td><a href="https://github.com/Kumar-laxmi"><img src="https://avatars.githubusercontent.com/u/76027425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kumar-laxmi"><b>Laxmikant Kumar</b></a><br><sub>&#64;Kumar-laxmi</sub></td>
 <td align="right"><b>346</b></td>
 <td align="right">55</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">586</td>
-<td><a href="https://github.com/tchiotludo"><img src="https://avatars.githubusercontent.com/u/2064609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchiotludo"><b>Ludovic Dehon</b></a><br><sub>&#64;tchiotludo</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">25</td>
-<td><sub>Lille, France</sub></td>
-</tr>
-<tr>
-<td align="right">587</td>
-<td><a href="https://github.com/rami3l"><img src="https://avatars.githubusercontent.com/u/33851577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rami3l"><b>rami</b></a><br><sub>&#64;rami3l</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">90</td>
-<td><sub>Paris, France</sub></td>
-</tr>
-<tr>
-<td align="right">588</td>
-<td><a href="https://github.com/Nazky"><img src="https://avatars.githubusercontent.com/u/56560636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nazky"><b>Nazky</b></a><br><sub>&#64;Nazky</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">58</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
 <td align="right">589</td>
 <td><a href="https://github.com/Deevad"><img src="https://avatars.githubusercontent.com/u/4021867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deevad"><b>David Revoy</b></a><br><sub>&#64;Deevad</sub></td>
-<td align="right"><b>345</b></td>
+<td align="right"><b>346</b></td>
 <td align="right">47</td>
 <td><sub>South-West of France</sub></td>
 </tr>
 <tr>
 <td align="right">590</td>
-<td><a href="https://github.com/AdilZouitine"><img src="https://avatars.githubusercontent.com/u/24889239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdilZouitine"><b>Adil Zouitine</b></a><br><sub>&#64;AdilZouitine</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">40</td>
-<td><sub>Paris, France</sub></td>
+<td><a href="https://github.com/tchiotludo"><img src="https://avatars.githubusercontent.com/u/2064609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchiotludo"><b>Ludovic Dehon</b></a><br><sub>&#64;tchiotludo</sub></td>
+<td align="right"><b>346</b></td>
+<td align="right">25</td>
+<td><sub>Lille, France</sub></td>
 </tr>
 <tr>
 <td align="right">591</td>
@@ -4167,155 +4167,155 @@
 </tr>
 <tr>
 <td align="right">593</td>
+<td><a href="https://github.com/ManUtopiK"><img src="https://avatars.githubusercontent.com/u/188172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManUtopiK"><b>Emmanuel Salomon</b></a><br><sub>&#64;ManUtopiK</sub></td>
+<td align="right"><b>342</b></td>
+<td align="right">158</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">594</td>
+<td><a href="https://github.com/codeconcept"><img src="https://avatars.githubusercontent.com/u/4283363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeconcept"><b>Code Concept</b></a><br><sub>&#64;codeconcept</sub></td>
+<td align="right"><b>342</b></td>
+<td align="right">149</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">595</td>
 <td><a href="https://github.com/xrsrke"><img src="https://avatars.githubusercontent.com/u/22252984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xrsrke"><b>Phuc Nguyen</b></a><br><sub>&#64;xrsrke</sub></td>
 <td align="right"><b>342</b></td>
 <td align="right">104</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">594</td>
-<td><a href="https://github.com/codeconcept"><img src="https://avatars.githubusercontent.com/u/4283363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeconcept"><b>Code Concept</b></a><br><sub>&#64;codeconcept</sub></td>
-<td align="right"><b>341</b></td>
-<td align="right">149</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
-<td align="right">595</td>
+<td align="right">596</td>
 <td><a href="https://github.com/Phyronnaz"><img src="https://avatars.githubusercontent.com/u/16806877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phyronnaz"><b>Victor Careil</b></a><br><sub>&#64;Phyronnaz</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>342</b></td>
 <td align="right">44</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">596</td>
+<td align="right">597</td>
+<td><a href="https://github.com/jfalcou"><img src="https://avatars.githubusercontent.com/u/285977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfalcou"><b>Joel Falcou</b></a><br><sub>&#64;jfalcou</sub></td>
+<td align="right"><b>342</b></td>
+<td align="right">32</td>
+<td><sub>Orsay, France</sub></td>
+</tr>
+<tr>
+<td align="right">598</td>
+<td><a href="https://github.com/mangui"><img src="https://avatars.githubusercontent.com/u/1798553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mangui"><b>Guillaume du Pontavice</b></a><br><sub>&#64;mangui</sub></td>
+<td align="right"><b>342</b></td>
+<td align="right">10</td>
+<td><sub>Paris, France</sub></td>
+</tr>
+<tr>
+<td align="right">599</td>
+<td><a href="https://github.com/kant2002"><img src="https://avatars.githubusercontent.com/u/4257079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kant2002"><b>Andrii Kurdiumov</b></a><br><sub>&#64;kant2002</sub></td>
+<td align="right"><b>341</b></td>
+<td align="right">768</td>
+<td><sub>Paris, France</sub></td>
+</tr>
+<tr>
+<td align="right">600</td>
 <td><a href="https://github.com/rozierguillaume"><img src="https://avatars.githubusercontent.com/u/22763678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rozierguillaume"><b>Guillaume Rozier</b></a><br><sub>&#64;rozierguillaume</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">26</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">597</td>
-<td><a href="https://github.com/mangui"><img src="https://avatars.githubusercontent.com/u/1798553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mangui"><b>Guillaume du Pontavice</b></a><br><sub>&#64;mangui</sub></td>
-<td align="right"><b>341</b></td>
-<td align="right">9</td>
-<td><sub>Paris, France</sub></td>
-</tr>
-<tr>
-<td align="right">598</td>
-<td><a href="https://github.com/kant2002"><img src="https://avatars.githubusercontent.com/u/4257079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kant2002"><b>Andrii Kurdiumov</b></a><br><sub>&#64;kant2002</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">766</td>
-<td><sub>Paris, France</sub></td>
-</tr>
-<tr>
-<td align="right">599</td>
-<td><a href="https://github.com/ManUtopiK"><img src="https://avatars.githubusercontent.com/u/188172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManUtopiK"><b>Emmanuel Salomon</b></a><br><sub>&#64;ManUtopiK</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">158</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
-<td align="right">600</td>
-<td><a href="https://github.com/jfalcou"><img src="https://avatars.githubusercontent.com/u/285977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfalcou"><b>Joel Falcou</b></a><br><sub>&#64;jfalcou</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">32</td>
-<td><sub>Orsay, France</sub></td>
-</tr>
-<tr>
 <td align="right">601</td>
-<td><a href="https://github.com/SirLynix"><img src="https://avatars.githubusercontent.com/u/3002461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirLynix"><b>Jérôme Leclercq</b></a><br><sub>&#64;SirLynix</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">56</td>
+<td><a href="https://github.com/kevin-mizu"><img src="https://avatars.githubusercontent.com/u/48991194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin-mizu"><b>Mizu</b></a><br><sub>&#64;kevin-mizu</sub></td>
+<td align="right"><b>341</b></td>
+<td align="right">11</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
 <td align="right">602</td>
 <td><a href="https://github.com/llenotre"><img src="https://avatars.githubusercontent.com/u/66486624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llenotre"><b>Luc Lenôtre</b></a><br><sub>&#64;llenotre</sub></td>
-<td align="right"><b>339</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">26</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
 <td align="right">603</td>
-<td><a href="https://github.com/kevin-mizu"><img src="https://avatars.githubusercontent.com/u/48991194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin-mizu"><b>Mizu</b></a><br><sub>&#64;kevin-mizu</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">11</td>
-<td><sub>France</sub></td>
+<td><a href="https://github.com/taylor-arnold"><img src="https://avatars.githubusercontent.com/u/5752184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taylor-arnold"><b>Taylor Arnold</b></a><br><sub>&#64;taylor-arnold</sub></td>
+<td align="right"><b>340</b></td>
+<td align="right">12</td>
+<td><sub>Paris, France</sub></td>
 </tr>
 <tr>
 <td align="right">604</td>
-<td><a href="https://github.com/LostInBrittany"><img src="https://avatars.githubusercontent.com/u/726476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LostInBrittany"><b>Horacio Gonzalez</b></a><br><sub>&#64;LostInBrittany</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">198</td>
-<td><sub>Brest, Brittany, France</sub></td>
+<td><a href="https://github.com/Cpasjuste"><img src="https://avatars.githubusercontent.com/u/51077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cpasjuste"><b>Cpasjuste</b></a><br><sub>&#64;Cpasjuste</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">255</td>
+<td><sub>France</sub></td>
 </tr>
 <tr>
 <td align="right">605</td>
 <td><a href="https://github.com/matbesancon"><img src="https://avatars.githubusercontent.com/u/7623090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matbesancon"><b>Mathieu Besançon</b></a><br><sub>&#64;matbesancon</sub></td>
-<td align="right"><b>338</b></td>
+<td align="right"><b>339</b></td>
 <td align="right">186</td>
 <td><sub>Grenoble, France</sub></td>
 </tr>
 <tr>
 <td align="right">606</td>
 <td><a href="https://github.com/cjbrigato"><img src="https://avatars.githubusercontent.com/u/680049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjbrigato"><b>Colin J. Brigato</b></a><br><sub>&#64;cjbrigato</sub></td>
-<td align="right"><b>338</b></td>
+<td align="right"><b>339</b></td>
 <td align="right">99</td>
 <td><sub>Paris - France</sub></td>
 </tr>
 <tr>
 <td align="right">607</td>
-<td><a href="https://github.com/taylor-arnold"><img src="https://avatars.githubusercontent.com/u/5752184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taylor-arnold"><b>Taylor Arnold</b></a><br><sub>&#64;taylor-arnold</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">12</td>
-<td><sub>Paris, France</sub></td>
+<td><a href="https://github.com/SirLynix"><img src="https://avatars.githubusercontent.com/u/3002461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirLynix"><b>Jérôme Leclercq</b></a><br><sub>&#64;SirLynix</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">56</td>
+<td><sub>France</sub></td>
 </tr>
 <tr>
 <td align="right">608</td>
 <td><a href="https://github.com/zipward"><img src="https://avatars.githubusercontent.com/u/125222685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zipward"><b>zip/lottie</b></a><br><sub>&#64;zipward</sub></td>
-<td align="right"><b>338</b></td>
+<td align="right"><b>339</b></td>
 <td align="right">2</td>
 <td><sub>busy / iwec ; i won’t talk to allat of peopel u…</sub></td>
 </tr>
 <tr>
 <td align="right">609</td>
-<td><a href="https://github.com/Cpasjuste"><img src="https://avatars.githubusercontent.com/u/51077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cpasjuste"><b>Cpasjuste</b></a><br><sub>&#64;Cpasjuste</sub></td>
-<td align="right"><b>337</b></td>
-<td align="right">255</td>
-<td><sub>France</sub></td>
+<td><a href="https://github.com/LostInBrittany"><img src="https://avatars.githubusercontent.com/u/726476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LostInBrittany"><b>Horacio Gonzalez</b></a><br><sub>&#64;LostInBrittany</sub></td>
+<td align="right"><b>338</b></td>
+<td align="right">198</td>
+<td><sub>Brest, Brittany, France</sub></td>
 </tr>
 <tr>
 <td align="right">610</td>
+<td><a href="https://github.com/delba"><img src="https://avatars.githubusercontent.com/u/2891970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delba"><b>Damien</b></a><br><sub>&#64;delba</sub></td>
+<td align="right"><b>337</b></td>
+<td align="right">86</td>
+<td><sub>Paris, France</sub></td>
+</tr>
+<tr>
+<td align="right">611</td>
+<td><a href="https://github.com/olivierhagolle"><img src="https://avatars.githubusercontent.com/u/4905255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olivierhagolle"><b>Olivier Hagolle</b></a><br><sub>&#64;olivierhagolle</sub></td>
+<td align="right"><b>337</b></td>
+<td align="right">14</td>
+<td><sub>Toulouse, France</sub></td>
+</tr>
+<tr>
+<td align="right">612</td>
 <td><a href="https://github.com/EiffL"><img src="https://avatars.githubusercontent.com/u/861591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EiffL"><b>Francois Lanusse</b></a><br><sub>&#64;EiffL</sub></td>
 <td align="right"><b>336</b></td>
 <td align="right">220</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">611</td>
-<td><a href="https://github.com/delba"><img src="https://avatars.githubusercontent.com/u/2891970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delba"><b>Damien</b></a><br><sub>&#64;delba</sub></td>
-<td align="right"><b>336</b></td>
-<td align="right">86</td>
-<td><sub>Paris, France</sub></td>
-</tr>
-<tr>
-<td align="right">612</td>
-<td><a href="https://github.com/olivierhagolle"><img src="https://avatars.githubusercontent.com/u/4905255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olivierhagolle"><b>Olivier Hagolle</b></a><br><sub>&#64;olivierhagolle</sub></td>
-<td align="right"><b>336</b></td>
-<td align="right">14</td>
-<td><sub>Toulouse, France</sub></td>
-</tr>
-<tr>
 <td align="right">613</td>
 <td><a href="https://github.com/MichaelMure"><img src="https://avatars.githubusercontent.com/u/294669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelMure"><b>Michael Muré</b></a><br><sub>&#64;MichaelMure</sub></td>
-<td align="right"><b>335</b></td>
-<td align="right">147</td>
+<td align="right"><b>336</b></td>
+<td align="right">148</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
 <td align="right">614</td>
 <td><a href="https://github.com/ParisNeo"><img src="https://avatars.githubusercontent.com/u/827993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ParisNeo"><b>Saifeddine ALOUI</b></a><br><sub>&#64;ParisNeo</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">240</td>
 <td><sub>France</sub></td>
 </tr>
@@ -4328,51 +4328,51 @@
 </tr>
 <tr>
 <td align="right">616</td>
+<td><a href="https://github.com/SunMarc"><img src="https://avatars.githubusercontent.com/u/57196510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SunMarc"><b>Marc Sun</b></a><br><sub>&#64;SunMarc</sub></td>
+<td align="right"><b>333</b></td>
+<td align="right">43</td>
+<td><sub>Paris</sub></td>
+</tr>
+<tr>
+<td align="right">617</td>
+<td><a href="https://github.com/florian-lefebvre"><img src="https://avatars.githubusercontent.com/u/69633530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florian-lefebvre"><b>Florian Lefebvre</b></a><br><sub>&#64;florian-lefebvre</sub></td>
+<td align="right"><b>332</b></td>
+<td align="right">208</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">618</td>
 <td><a href="https://github.com/apierr"><img src="https://avatars.githubusercontent.com/u/1194257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apierr"><b>Antonio Pierro</b></a><br><sub>&#64;apierr</sub></td>
 <td align="right"><b>332</b></td>
 <td align="right">121</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">617</td>
-<td><a href="https://github.com/florian-lefebvre"><img src="https://avatars.githubusercontent.com/u/69633530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florian-lefebvre"><b>Florian Lefebvre</b></a><br><sub>&#64;florian-lefebvre</sub></td>
-<td align="right"><b>331</b></td>
-<td align="right">208</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
-<td align="right">618</td>
+<td align="right">619</td>
 <td><a href="https://github.com/peeweek"><img src="https://avatars.githubusercontent.com/u/4037271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peeweek"><b>Thomas Iché</b></a><br><sub>&#64;peeweek</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">74</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">619</td>
+<td align="right">620</td>
 <td><a href="https://github.com/PricelessToolkit"><img src="https://avatars.githubusercontent.com/u/81021972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PricelessToolkit"><b>PricelessToolkit</b></a><br><sub>&#64;PricelessToolkit</sub></td>
 <td align="right"><b>330</b></td>
 <td align="right">32</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">620</td>
+<td align="right">621</td>
 <td><a href="https://github.com/Groovounet"><img src="https://avatars.githubusercontent.com/u/367227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Groovounet"><b>Christophe</b></a><br><sub>&#64;Groovounet</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">6</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">621</td>
-<td><a href="https://github.com/paulafredo"><img src="https://avatars.githubusercontent.com/u/155785978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulafredo"><b>Paul Alfredo</b></a><br><sub>&#64;paulafredo</sub></td>
-<td align="right"><b>329</b></td>
-<td align="right">70</td>
-<td><sub>Paris</sub></td>
-</tr>
-<tr>
 <td align="right">622</td>
-<td><a href="https://github.com/SunMarc"><img src="https://avatars.githubusercontent.com/u/57196510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SunMarc"><b>Marc Sun</b></a><br><sub>&#64;SunMarc</sub></td>
+<td><a href="https://github.com/paulafredo"><img src="https://avatars.githubusercontent.com/u/155785978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulafredo"><b>Paul Alfredo</b></a><br><sub>&#64;paulafredo</sub></td>
 <td align="right"><b>328</b></td>
-<td align="right">43</td>
+<td align="right">72</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
@@ -4391,24 +4391,24 @@
 </tr>
 <tr>
 <td align="right">625</td>
+<td><a href="https://github.com/Mizux"><img src="https://avatars.githubusercontent.com/u/4030234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mizux"><b>Mizux Seiha</b></a><br><sub>&#64;Mizux</sub></td>
+<td align="right"><b>327</b></td>
+<td align="right">173</td>
+<td><sub>Tours, France</sub></td>
+</tr>
+<tr>
+<td align="right">626</td>
 <td><a href="https://github.com/arthaud"><img src="https://avatars.githubusercontent.com/u/2151557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthaud"><b>Maxime Arthaud</b></a><br><sub>&#64;arthaud</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">45</td>
 <td><sub>Lyon, France</sub></td>
 </tr>
 <tr>
-<td align="right">626</td>
+<td align="right">627</td>
 <td><a href="https://github.com/nono"><img src="https://avatars.githubusercontent.com/u/2767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nono"><b>Bruno Michel</b></a><br><sub>&#64;nono</sub></td>
 <td align="right"><b>326</b></td>
-<td align="right">242</td>
+<td align="right">243</td>
 <td><sub>Paris, France</sub></td>
-</tr>
-<tr>
-<td align="right">627</td>
-<td><a href="https://github.com/Mizux"><img src="https://avatars.githubusercontent.com/u/4030234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mizux"><b>Mizux Seiha</b></a><br><sub>&#64;Mizux</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">173</td>
-<td><sub>Tours, France</sub></td>
 </tr>
 <tr>
 <td align="right">628</td>
@@ -4419,10 +4419,10 @@
 </tr>
 <tr>
 <td align="right">629</td>
-<td><a href="https://github.com/klevron"><img src="https://avatars.githubusercontent.com/u/4560725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klevron"><b>Kevin LEVRON</b></a><br><sub>&#64;klevron</sub></td>
+<td><a href="https://github.com/MeymounB"><img src="https://avatars.githubusercontent.com/u/77726988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeymounB"><b>Meymoun Boualaoui</b></a><br><sub>&#64;MeymounB</sub></td>
 <td align="right"><b>326</b></td>
-<td align="right">11</td>
-<td><sub>Biarritz, France</sub></td>
+<td align="right">5</td>
+<td><sub>France</sub></td>
 </tr>
 <tr>
 <td align="right">630</td>
@@ -4447,24 +4447,24 @@
 </tr>
 <tr>
 <td align="right">633</td>
-<td><a href="https://github.com/MeymounB"><img src="https://avatars.githubusercontent.com/u/77726988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeymounB"><b>Meymoun Boualaoui</b></a><br><sub>&#64;MeymounB</sub></td>
+<td><a href="https://github.com/martin-olivier"><img src="https://avatars.githubusercontent.com/u/58467105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-olivier"><b>Martin Olivier</b></a><br><sub>&#64;martin-olivier</sub></td>
 <td align="right"><b>325</b></td>
-<td align="right">5</td>
-<td><sub>France</sub></td>
+<td align="right">16</td>
+<td><sub>🇫🇷 Paris</sub></td>
 </tr>
 <tr>
 <td align="right">634</td>
-<td><a href="https://github.com/LINDEX171"><img src="https://avatars.githubusercontent.com/u/129359610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LINDEX171"><b>LINDEX171</b></a><br><sub>&#64;LINDEX171</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">66</td>
-<td><sub>Paris, France</sub></td>
+<td><a href="https://github.com/klevron"><img src="https://avatars.githubusercontent.com/u/4560725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klevron"><b>Kevin LEVRON</b></a><br><sub>&#64;klevron</sub></td>
+<td align="right"><b>325</b></td>
+<td align="right">11</td>
+<td><sub>Biarritz, France</sub></td>
 </tr>
 <tr>
 <td align="right">635</td>
-<td><a href="https://github.com/martin-olivier"><img src="https://avatars.githubusercontent.com/u/58467105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-olivier"><b>Martin Olivier</b></a><br><sub>&#64;martin-olivier</sub></td>
+<td><a href="https://github.com/FelixMalfait"><img src="https://avatars.githubusercontent.com/u/6399865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FelixMalfait"><b>Félix Malfait</b></a><br><sub>&#64;FelixMalfait</sub></td>
 <td align="right"><b>323</b></td>
-<td align="right">16</td>
-<td><sub>🇫🇷 Paris</sub></td>
+<td align="right">23</td>
+<td><sub>Paris / Marseille</sub></td>
 </tr>
 <tr>
 <td align="right">636</td>
@@ -4484,7 +4484,7 @@
 <td align="right">638</td>
 <td><a href="https://github.com/aiekick"><img src="https://avatars.githubusercontent.com/u/1434736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiekick"><b>Aiekick</b></a><br><sub>&#64;aiekick</sub></td>
 <td align="right"><b>321</b></td>
-<td align="right">505</td>
+<td align="right">506</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
@@ -4503,115 +4503,115 @@
 </tr>
 <tr>
 <td align="right">641</td>
-<td><a href="https://github.com/FelixMalfait"><img src="https://avatars.githubusercontent.com/u/6399865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FelixMalfait"><b>Félix Malfait</b></a><br><sub>&#64;FelixMalfait</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">23</td>
-<td><sub>Paris / Marseille</sub></td>
-</tr>
-<tr>
-<td align="right">642</td>
 <td><a href="https://github.com/regisb"><img src="https://avatars.githubusercontent.com/u/44319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regisb"><b>Régis Behmo</b></a><br><sub>&#64;regisb</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">146</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">643</td>
+<td align="right">642</td>
 <td><a href="https://github.com/huang-julien"><img src="https://avatars.githubusercontent.com/u/63512348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huang-julien"><b>Julien Huang</b></a><br><sub>&#64;huang-julien</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">120</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">644</td>
-<td><a href="https://github.com/pthom"><img src="https://avatars.githubusercontent.com/u/7694091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pthom"><b>Pascal Thomet</b></a><br><sub>&#64;pthom</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">167</td>
-<td><sub>Paris</sub></td>
-</tr>
-<tr>
-<td align="right">645</td>
+<td align="right">643</td>
 <td><a href="https://github.com/red0xff"><img src="https://avatars.githubusercontent.com/u/8383836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/red0xff"><b>Niboucha Redouane</b></a><br><sub>&#64;red0xff</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">28</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">646</td>
+<td align="right">644</td>
 <td><a href="https://github.com/HiDeoo"><img src="https://avatars.githubusercontent.com/u/494699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HiDeoo"><b>HiDeoo</b></a><br><sub>&#64;HiDeoo</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">181</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">647</td>
+<td align="right">645</td>
+<td><a href="https://github.com/pthom"><img src="https://avatars.githubusercontent.com/u/7694091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pthom"><b>Pascal Thomet</b></a><br><sub>&#64;pthom</sub></td>
+<td align="right"><b>318</b></td>
+<td align="right">167</td>
+<td><sub>Paris</sub></td>
+</tr>
+<tr>
+<td align="right">646</td>
 <td><a href="https://github.com/cnotin"><img src="https://avatars.githubusercontent.com/u/550823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cnotin"><b>Clément Notin</b></a><br><sub>&#64;cnotin</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">91</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">648</td>
+<td align="right">647</td>
 <td><a href="https://github.com/poolpOrg"><img src="https://avatars.githubusercontent.com/u/895503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poolpOrg"><b>Gilles Chehade</b></a><br><sub>&#64;poolpOrg</sub></td>
 <td align="right"><b>318</b></td>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><sub>Nantes, France</sub></td>
 </tr>
 <tr>
-<td align="right">649</td>
-<td><a href="https://github.com/Julow"><img src="https://avatars.githubusercontent.com/u/2310568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Julow"><b>Jules Aguillon</b></a><br><sub>&#64;Julow</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">199</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
-<td align="right">650</td>
-<td><a href="https://github.com/pvictor"><img src="https://avatars.githubusercontent.com/u/4415580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pvictor"><b>Victor Perrier</b></a><br><sub>&#64;pvictor</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">51</td>
+<td align="right">648</td>
+<td><a href="https://github.com/LINDEX171"><img src="https://avatars.githubusercontent.com/u/129359610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LINDEX171"><b>LINDEX171</b></a><br><sub>&#64;LINDEX171</sub></td>
+<td align="right"><b>318</b></td>
+<td align="right">66</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">651</td>
+<td align="right">649</td>
 <td><a href="https://github.com/tericcabrel"><img src="https://avatars.githubusercontent.com/u/16793854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tericcabrel"><b>Eric Cabrel TIOGO</b></a><br><sub>&#64;tericcabrel</sub></td>
 <td align="right"><b>316</b></td>
 <td align="right">52</td>
 <td><sub>Rennes - France</sub></td>
 </tr>
 <tr>
-<td align="right">652</td>
+<td align="right">650</td>
+<td><a href="https://github.com/pvictor"><img src="https://avatars.githubusercontent.com/u/4415580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pvictor"><b>Victor Perrier</b></a><br><sub>&#64;pvictor</sub></td>
+<td align="right"><b>316</b></td>
+<td align="right">51</td>
+<td><sub>Paris, France</sub></td>
+</tr>
+<tr>
+<td align="right">651</td>
 <td><a href="https://github.com/raphaelgoetter"><img src="https://avatars.githubusercontent.com/u/491029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelgoetter"><b>Raphael</b></a><br><sub>&#64;raphaelgoetter</sub></td>
 <td align="right"><b>316</b></td>
 <td align="right">20</td>
 <td><sub>Strasbourg, France</sub></td>
 </tr>
 <tr>
+<td align="right">652</td>
+<td><a href="https://github.com/Julow"><img src="https://avatars.githubusercontent.com/u/2310568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Julow"><b>Jules Aguillon</b></a><br><sub>&#64;Julow</sub></td>
+<td align="right"><b>315</b></td>
+<td align="right">203</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
 <td align="right">653</td>
+<td><a href="https://github.com/pmdartus"><img src="https://avatars.githubusercontent.com/u/2567083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmdartus"><b>Pierre-Marie Dartus</b></a><br><sub>&#64;pmdartus</sub></td>
+<td align="right"><b>314</b></td>
+<td align="right">125</td>
+<td><sub>Paris, France</sub></td>
+</tr>
+<tr>
+<td align="right">654</td>
 <td><a href="https://github.com/privefl"><img src="https://avatars.githubusercontent.com/u/11161036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/privefl"><b>Florian Privé</b></a><br><sub>&#64;privefl</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">113</td>
 <td><sub>Lyon/Grenoble, France</sub></td>
 </tr>
 <tr>
-<td align="right">654</td>
+<td align="right">655</td>
 <td><a href="https://github.com/garuma"><img src="https://avatars.githubusercontent.com/u/104105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garuma"><b>Jérémie Laval</b></a><br><sub>&#64;garuma</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">91</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">655</td>
+<td align="right">656</td>
 <td><a href="https://github.com/abique"><img src="https://avatars.githubusercontent.com/u/31200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abique"><b>Alexandre Bique</b></a><br><sub>&#64;abique</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">34</td>
 <td><sub>Sisteron, France</sub></td>
-</tr>
-<tr>
-<td align="right">656</td>
-<td><a href="https://github.com/pmdartus"><img src="https://avatars.githubusercontent.com/u/2567083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmdartus"><b>Pierre-Marie Dartus</b></a><br><sub>&#64;pmdartus</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">125</td>
-<td><sub>Paris, France</sub></td>
 </tr>
 <tr>
 <td align="right">657</td>
@@ -4629,24 +4629,24 @@
 </tr>
 <tr>
 <td align="right">659</td>
+<td><a href="https://github.com/aurelleb"><img src="https://avatars.githubusercontent.com/u/72200344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aurelleb"><b>Aurelle</b></a><br><sub>&#64;aurelleb</sub></td>
+<td align="right"><b>312</b></td>
+<td align="right">29</td>
+<td><sub>Paris</sub></td>
+</tr>
+<tr>
+<td align="right">660</td>
 <td><a href="https://github.com/rCarto"><img src="https://avatars.githubusercontent.com/u/3041254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rCarto"><b>Timothée Giraud</b></a><br><sub>&#64;rCarto</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">68</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">660</td>
+<td align="right">661</td>
 <td><a href="https://github.com/jpountz"><img src="https://avatars.githubusercontent.com/u/299848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpountz"><b>Adrien Grand</b></a><br><sub>&#64;jpountz</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">31</td>
 <td><sub>Caen, France</sub></td>
-</tr>
-<tr>
-<td align="right">661</td>
-<td><a href="https://github.com/aurelleb"><img src="https://avatars.githubusercontent.com/u/72200344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aurelleb"><b>Aurelle</b></a><br><sub>&#64;aurelleb</sub></td>
-<td align="right"><b>311</b></td>
-<td align="right">29</td>
-<td><sub>Paris</sub></td>
 </tr>
 <tr>
 <td align="right">662</td>
@@ -4664,17 +4664,17 @@
 </tr>
 <tr>
 <td align="right">664</td>
-<td><a href="https://github.com/kube"><img src="https://avatars.githubusercontent.com/u/2991143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kube"><b>Chris Feijoo</b></a><br><sub>&#64;kube</sub></td>
-<td align="right"><b>309</b></td>
-<td align="right">137</td>
+<td><a href="https://github.com/Abdess"><img src="https://avatars.githubusercontent.com/u/3028866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdess"><b>Abdessamad Derraz</b></a><br><sub>&#64;Abdess</sub></td>
+<td align="right"><b>310</b></td>
+<td align="right">50</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
 <td align="right">665</td>
-<td><a href="https://github.com/raphaelbastide"><img src="https://avatars.githubusercontent.com/u/193122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelbastide"><b>Raphaël Bastide</b></a><br><sub>&#64;raphaelbastide</sub></td>
+<td><a href="https://github.com/kube"><img src="https://avatars.githubusercontent.com/u/2991143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kube"><b>Chris Feijoo</b></a><br><sub>&#64;kube</sub></td>
 <td align="right"><b>309</b></td>
-<td align="right">77</td>
-<td><sub>Paris</sub></td>
+<td align="right">137</td>
+<td><sub>France</sub></td>
 </tr>
 <tr>
 <td align="right">666</td>
@@ -4685,73 +4685,73 @@
 </tr>
 <tr>
 <td align="right">667</td>
-<td><a href="https://github.com/IlyasMoutawwakil"><img src="https://avatars.githubusercontent.com/u/57442720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IlyasMoutawwakil"><b>Ilyas Moutawwakil</b></a><br><sub>&#64;IlyasMoutawwakil</sub></td>
+<td><a href="https://github.com/mishig25"><img src="https://avatars.githubusercontent.com/u/11827707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mishig25"><b>Mishig</b></a><br><sub>&#64;mishig25</sub></td>
 <td align="right"><b>309</b></td>
-<td align="right">41</td>
+<td align="right">60</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
 <td align="right">668</td>
+<td><a href="https://github.com/IlyasMoutawwakil"><img src="https://avatars.githubusercontent.com/u/57442720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IlyasMoutawwakil"><b>Ilyas Moutawwakil</b></a><br><sub>&#64;IlyasMoutawwakil</sub></td>
+<td align="right"><b>309</b></td>
+<td align="right">42</td>
+<td><sub>Paris, France</sub></td>
+</tr>
+<tr>
+<td align="right">669</td>
+<td><a href="https://github.com/Marsup"><img src="https://avatars.githubusercontent.com/u/796194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marsup"><b>Nicolas Morel</b></a><br><sub>&#64;Marsup</sub></td>
+<td align="right"><b>308</b></td>
+<td align="right">118</td>
+<td><sub>Lyon, France</sub></td>
+</tr>
+<tr>
+<td align="right">670</td>
 <td><a href="https://github.com/jcarpent"><img src="https://avatars.githubusercontent.com/u/1567317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcarpent"><b>Justin Carpentier</b></a><br><sub>&#64;jcarpent</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">108</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">669</td>
+<td align="right">671</td>
 <td><a href="https://github.com/ramnes"><img src="https://avatars.githubusercontent.com/u/835072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramnes"><b>Guillaume Gelin</b></a><br><sub>&#64;ramnes</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">97</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">670</td>
+<td align="right">672</td>
 <td><a href="https://github.com/sdpython"><img src="https://avatars.githubusercontent.com/u/4695832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdpython"><b>xavier dupré</b></a><br><sub>&#64;sdpython</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">78</td>
 <td><sub>paris</sub></td>
 </tr>
 <tr>
-<td align="right">671</td>
-<td><a href="https://github.com/mishig25"><img src="https://avatars.githubusercontent.com/u/11827707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mishig25"><b>Mishig</b></a><br><sub>&#64;mishig25</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">60</td>
-<td><sub>Paris, France</sub></td>
-</tr>
-<tr>
-<td align="right">672</td>
-<td><a href="https://github.com/Abdess"><img src="https://avatars.githubusercontent.com/u/3028866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdess"><b>Abdessamad Derraz</b></a><br><sub>&#64;Abdess</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">50</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
 <td align="right">673</td>
+<td><a href="https://github.com/raphaelbastide"><img src="https://avatars.githubusercontent.com/u/193122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelbastide"><b>Raphaël Bastide</b></a><br><sub>&#64;raphaelbastide</sub></td>
+<td align="right"><b>308</b></td>
+<td align="right">77</td>
+<td><sub>Paris</sub></td>
+</tr>
+<tr>
+<td align="right">674</td>
 <td><a href="https://github.com/yogsototh"><img src="https://avatars.githubusercontent.com/u/93899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yogsototh"><b>Yann Esposito</b></a><br><sub>&#64;yogsototh</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">164</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">674</td>
-<td><a href="https://github.com/Marsup"><img src="https://avatars.githubusercontent.com/u/796194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marsup"><b>Nicolas Morel</b></a><br><sub>&#64;Marsup</sub></td>
-<td align="right"><b>307</b></td>
-<td align="right">118</td>
-<td><sub>Lyon, France</sub></td>
-</tr>
-<tr>
 <td align="right">675</td>
-<td><a href="https://github.com/gnodet"><img src="https://avatars.githubusercontent.com/u/84022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnodet"><b>Guillaume Nodet</b></a><br><sub>&#64;gnodet</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">283</td>
-<td><sub>Caen, France</sub></td>
+<td><a href="https://github.com/alcfeoh"><img src="https://avatars.githubusercontent.com/u/4699771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcfeoh"><b>Alain Chautard</b></a><br><sub>&#64;alcfeoh</sub></td>
+<td align="right"><b>307</b></td>
+<td align="right">82</td>
+<td><sub>Lorient, France</sub></td>
 </tr>
 <tr>
 <td align="right">676</td>
-<td><a href="https://github.com/Neamar"><img src="https://avatars.githubusercontent.com/u/536844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Neamar"><b>Matthieu Bacconnier</b></a><br><sub>&#64;Neamar</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">180</td>
-<td><sub>France</sub></td>
+<td><a href="https://github.com/AmelieHeinrich"><img src="https://avatars.githubusercontent.com/u/36990678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmelieHeinrich"><b>Amélie Heinrich</b></a><br><sub>&#64;AmelieHeinrich</sub></td>
+<td align="right"><b>307</b></td>
+<td align="right">36</td>
+<td><sub>Paris, France</sub></td>
 </tr>
 <tr>
 <td align="right">677</td>
@@ -4762,80 +4762,80 @@
 </tr>
 <tr>
 <td align="right">678</td>
-<td><a href="https://github.com/tcoratger"><img src="https://avatars.githubusercontent.com/u/60488569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tcoratger"><b>Thomas Coratger</b></a><br><sub>&#64;tcoratger</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">152</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
-<td align="right">679</td>
 <td><a href="https://github.com/louisabraham"><img src="https://avatars.githubusercontent.com/u/13174805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louisabraham"><b>Louis Abraham</b></a><br><sub>&#64;louisabraham</sub></td>
 <td align="right"><b>306</b></td>
 <td align="right">134</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">680</td>
+<td align="right">679</td>
 <td><a href="https://github.com/SRombauts"><img src="https://avatars.githubusercontent.com/u/868490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SRombauts"><b>Sébastien Rombauts</b></a><br><sub>&#64;SRombauts</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">104</td>
 <td><sub>Paris (France)</sub></td>
 </tr>
 <tr>
-<td align="right">681</td>
-<td><a href="https://github.com/alcfeoh"><img src="https://avatars.githubusercontent.com/u/4699771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcfeoh"><b>Alain Chautard</b></a><br><sub>&#64;alcfeoh</sub></td>
-<td align="right"><b>305</b></td>
-<td align="right">82</td>
-<td><sub>Lorient, France</sub></td>
-</tr>
-<tr>
-<td align="right">682</td>
-<td><a href="https://github.com/aymanfarhat"><img src="https://avatars.githubusercontent.com/u/823713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanfarhat"><b>Ayman Farhat</b></a><br><sub>&#64;aymanfarhat</sub></td>
-<td align="right"><b>305</b></td>
-<td align="right">53</td>
-<td><sub>Paris</sub></td>
-</tr>
-<tr>
-<td align="right">683</td>
-<td><a href="https://github.com/AmelieHeinrich"><img src="https://avatars.githubusercontent.com/u/36990678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmelieHeinrich"><b>Amélie Heinrich</b></a><br><sub>&#64;AmelieHeinrich</sub></td>
-<td align="right"><b>305</b></td>
-<td align="right">36</td>
-<td><sub>Paris, France</sub></td>
-</tr>
-<tr>
-<td align="right">684</td>
+<td align="right">680</td>
 <td><a href="https://github.com/yhenon"><img src="https://avatars.githubusercontent.com/u/9943242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yhenon"><b>Yann Henon</b></a><br><sub>&#64;yhenon</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">12</td>
 <td><sub>Antibes, France</sub></td>
 </tr>
 <tr>
-<td align="right">685</td>
+<td align="right">681</td>
+<td><a href="https://github.com/gnodet"><img src="https://avatars.githubusercontent.com/u/84022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnodet"><b>Guillaume Nodet</b></a><br><sub>&#64;gnodet</sub></td>
+<td align="right"><b>305</b></td>
+<td align="right">283</td>
+<td><sub>Caen, France</sub></td>
+</tr>
+<tr>
+<td align="right">682</td>
+<td><a href="https://github.com/Neamar"><img src="https://avatars.githubusercontent.com/u/536844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Neamar"><b>Matthieu Bacconnier</b></a><br><sub>&#64;Neamar</sub></td>
+<td align="right"><b>305</b></td>
+<td align="right">181</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">683</td>
+<td><a href="https://github.com/tcoratger"><img src="https://avatars.githubusercontent.com/u/60488569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tcoratger"><b>Thomas Coratger</b></a><br><sub>&#64;tcoratger</sub></td>
+<td align="right"><b>305</b></td>
+<td align="right">166</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">684</td>
 <td><a href="https://github.com/tcapelle"><img src="https://avatars.githubusercontent.com/u/18441985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tcapelle"><b>Thomas Capelle</b></a><br><sub>&#64;tcapelle</sub></td>
 <td align="right"><b>304</b></td>
 <td align="right">226</td>
 <td><sub>Chambery, France</sub></td>
 </tr>
 <tr>
-<td align="right">686</td>
-<td><a href="https://github.com/FCHEHIDI"><img src="https://avatars.githubusercontent.com/u/193751724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FCHEHIDI"><b>Fares Chehidi</b></a><br><sub>&#64;FCHEHIDI</sub></td>
-<td align="right"><b>304</b></td>
-<td align="right">107</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
-<td align="right">687</td>
+<td align="right">685</td>
 <td><a href="https://github.com/dotdc"><img src="https://avatars.githubusercontent.com/u/12827900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dotdc"><b>David Calvert</b></a><br><sub>&#64;dotdc</sub></td>
 <td align="right"><b>304</b></td>
 <td align="right">95</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">688</td>
+<td align="right">686</td>
 <td><a href="https://github.com/mickaelandrieu"><img src="https://avatars.githubusercontent.com/u/1247388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mickaelandrieu"><b>Mickaël Andrieu</b></a><br><sub>&#64;mickaelandrieu</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">483</td>
 <td><sub>Bordeaux, France</sub></td>
+</tr>
+<tr>
+<td align="right">687</td>
+<td><a href="https://github.com/FCHEHIDI"><img src="https://avatars.githubusercontent.com/u/193751724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FCHEHIDI"><b>Fares Chehidi</b></a><br><sub>&#64;FCHEHIDI</sub></td>
+<td align="right"><b>303</b></td>
+<td align="right">107</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">688</td>
+<td><a href="https://github.com/aymanfarhat"><img src="https://avatars.githubusercontent.com/u/823713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanfarhat"><b>Ayman Farhat</b></a><br><sub>&#64;aymanfarhat</sub></td>
+<td align="right"><b>303</b></td>
+<td align="right">53</td>
+<td><sub>Paris</sub></td>
 </tr>
 <tr>
 <td align="right">689</td>
@@ -4860,28 +4860,28 @@
 </tr>
 <tr>
 <td align="right">692</td>
+<td><a href="https://github.com/zoriya"><img src="https://avatars.githubusercontent.com/u/32224410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoriya"><b>Zoe Roux</b></a><br><sub>&#64;zoriya</sub></td>
+<td align="right"><b>301</b></td>
+<td align="right">103</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">693</td>
+<td><a href="https://github.com/siandreev"><img src="https://avatars.githubusercontent.com/u/19926323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siandreev"><b>Sergey Andreev</b></a><br><sub>&#64;siandreev</sub></td>
+<td align="right"><b>301</b></td>
+<td align="right">30</td>
+<td><sub>Paris, France</sub></td>
+</tr>
+<tr>
+<td align="right">694</td>
 <td><a href="https://github.com/darold"><img src="https://avatars.githubusercontent.com/u/538862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darold"><b>Gilles Darold</b></a><br><sub>&#64;darold</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">23</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">693</td>
-<td><a href="https://github.com/zoriya"><img src="https://avatars.githubusercontent.com/u/32224410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoriya"><b>Zoe Roux</b></a><br><sub>&#64;zoriya</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">102</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
-<td align="right">694</td>
-<td><a href="https://github.com/thisoverride"><img src="https://avatars.githubusercontent.com/u/67823632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisoverride"><b>&#64;Decorator</b></a><br><sub>&#64;thisoverride</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">25</td>
-<td><sub>Paris</sub></td>
-</tr>
-<tr>
 <td align="right">695</td>
-<td><a href="https://github.com/thisiskeanyvy"><img src="https://avatars.githubusercontent.com/u/48371699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisiskeanyvy"><b>Keany Vy Khun</b></a><br><sub>&#64;thisiskeanyvy</sub></td>
+<td><a href="https://github.com/thisiskeanyvy"><img src="https://avatars.githubusercontent.com/u/48371699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisiskeanyvy"><b>Keany Vy</b></a><br><sub>&#64;thisiskeanyvy</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">24</td>
 <td><sub>Paris, FR</sub></td>
@@ -4895,45 +4895,45 @@
 </tr>
 <tr>
 <td align="right">697</td>
+<td><a href="https://github.com/jeanlaurent"><img src="https://avatars.githubusercontent.com/u/197016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanlaurent"><b>Jean-Laurent de Morlhon</b></a><br><sub>&#64;jeanlaurent</sub></td>
+<td align="right"><b>299</b></td>
+<td align="right">141</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">698</td>
 <td><a href="https://github.com/pirhoo"><img src="https://avatars.githubusercontent.com/u/471176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pirhoo"><b>Pierre Romera Zhang</b></a><br><sub>&#64;pirhoo</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">92</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">698</td>
-<td><a href="https://github.com/pierreguillot"><img src="https://avatars.githubusercontent.com/u/1409918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pierreguillot"><b>Pierre Guillot</b></a><br><sub>&#64;pierreguillot</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">49</td>
-<td><sub>Paris</sub></td>
-</tr>
-<tr>
 <td align="right">699</td>
-<td><a href="https://github.com/siandreev"><img src="https://avatars.githubusercontent.com/u/19926323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siandreev"><b>Sergey Andreev</b></a><br><sub>&#64;siandreev</sub></td>
+<td><a href="https://github.com/LTHCTheMaster"><img src="https://avatars.githubusercontent.com/u/65359406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LTHCTheMaster"><b>CHOSSY Lucas</b></a><br><sub>&#64;LTHCTheMaster</sub></td>
 <td align="right"><b>299</b></td>
-<td align="right">30</td>
-<td><sub>Paris, France</sub></td>
-</tr>
-<tr>
-<td align="right">700</td>
-<td><a href="https://github.com/jeanlaurent"><img src="https://avatars.githubusercontent.com/u/197016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanlaurent"><b>Jean-Laurent de Morlhon</b></a><br><sub>&#64;jeanlaurent</sub></td>
-<td align="right"><b>298</b></td>
-<td align="right">141</td>
+<td align="right">57</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">701</td>
+<td align="right">700</td>
 <td><a href="https://github.com/tbroyer"><img src="https://avatars.githubusercontent.com/u/173813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbroyer"><b>Thomas Broyer</b></a><br><sub>&#64;tbroyer</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">74</td>
 <td><sub>Dijon, France</sub></td>
 </tr>
 <tr>
-<td align="right">702</td>
-<td><a href="https://github.com/LTHCTheMaster"><img src="https://avatars.githubusercontent.com/u/65359406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LTHCTheMaster"><b>CHOSSY Lucas</b></a><br><sub>&#64;LTHCTheMaster</sub></td>
+<td align="right">701</td>
+<td><a href="https://github.com/pierreguillot"><img src="https://avatars.githubusercontent.com/u/1409918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pierreguillot"><b>Pierre Guillot</b></a><br><sub>&#64;pierreguillot</sub></td>
 <td align="right"><b>298</b></td>
-<td align="right">57</td>
-<td><sub>France</sub></td>
+<td align="right">49</td>
+<td><sub>Paris</sub></td>
+</tr>
+<tr>
+<td align="right">702</td>
+<td><a href="https://github.com/thisoverride"><img src="https://avatars.githubusercontent.com/u/67823632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisoverride"><b>&#64;Decorator</b></a><br><sub>&#64;thisoverride</sub></td>
+<td align="right"><b>298</b></td>
+<td align="right">25</td>
+<td><sub>Paris</sub></td>
 </tr>
 <tr>
 <td align="right">703</td>
@@ -4951,255 +4951,255 @@
 </tr>
 <tr>
 <td align="right">705</td>
+<td><a href="https://github.com/laminutedecode"><img src="https://avatars.githubusercontent.com/u/98664319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laminutedecode"><b>La Minute De Code</b></a><br><sub>&#64;laminutedecode</sub></td>
+<td align="right"><b>297</b></td>
+<td align="right">42</td>
+<td><sub>Paris</sub></td>
+</tr>
+<tr>
+<td align="right">706</td>
 <td><a href="https://github.com/noteflakes"><img src="https://avatars.githubusercontent.com/u/291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noteflakes"><b>Sharon Rosner</b></a><br><sub>&#64;noteflakes</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">22</td>
 <td><sub>Bourgogne, France</sub></td>
 </tr>
 <tr>
-<td align="right">706</td>
+<td align="right">707</td>
 <td><a href="https://github.com/OlivierDehaene"><img src="https://avatars.githubusercontent.com/u/23298448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlivierDehaene"><b>OlivierDehaene</b></a><br><sub>&#64;OlivierDehaene</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">20</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">707</td>
+<td align="right">708</td>
+<td><a href="https://github.com/docteurklein"><img src="https://avatars.githubusercontent.com/u/109846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/docteurklein"><b>Florian Klein</b></a><br><sub>&#64;docteurklein</sub></td>
+<td align="right"><b>296</b></td>
+<td align="right">157</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">709</td>
 <td><a href="https://github.com/krokrob"><img src="https://avatars.githubusercontent.com/u/9978111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krokrob"><b>Kevin ROBERT</b></a><br><sub>&#64;krokrob</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">84</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">708</td>
+<td align="right">710</td>
 <td><a href="https://github.com/elbywan"><img src="https://avatars.githubusercontent.com/u/3428394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elbywan"><b>Julien Elbaz</b></a><br><sub>&#64;elbywan</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">53</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">709</td>
-<td><a href="https://github.com/laminutedecode"><img src="https://avatars.githubusercontent.com/u/98664319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laminutedecode"><b>La Minute De Code</b></a><br><sub>&#64;laminutedecode</sub></td>
+<td align="right">711</td>
+<td><a href="https://github.com/clefourrier"><img src="https://avatars.githubusercontent.com/u/22726840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clefourrier"><b>Clémentine Fourrier</b></a><br><sub>&#64;clefourrier</sub></td>
 <td align="right"><b>296</b></td>
-<td align="right">42</td>
-<td><sub>Paris</sub></td>
+<td align="right">44</td>
+<td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">710</td>
+<td align="right">712</td>
 <td><a href="https://github.com/julien-duponchelle"><img src="https://avatars.githubusercontent.com/u/345437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julien-duponchelle"><b>Julien Duponchelle</b></a><br><sub>&#64;julien-duponchelle</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">85</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">711</td>
-<td><a href="https://github.com/clefourrier"><img src="https://avatars.githubusercontent.com/u/22726840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clefourrier"><b>Clémentine Fourrier</b></a><br><sub>&#64;clefourrier</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">44</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
-<td align="right">712</td>
-<td><a href="https://github.com/docteurklein"><img src="https://avatars.githubusercontent.com/u/109846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/docteurklein"><b>Florian Klein</b></a><br><sub>&#64;docteurklein</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">157</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
 <td align="right">713</td>
+<td><a href="https://github.com/TianyiDataScience"><img src="https://avatars.githubusercontent.com/u/119813959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TianyiDataScience"><b>Tianyi</b></a><br><sub>&#64;TianyiDataScience</sub></td>
+<td align="right"><b>294</b></td>
+<td align="right">43</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">714</td>
 <td><a href="https://github.com/avidale"><img src="https://avatars.githubusercontent.com/u/8642136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avidale"><b>David Dale</b></a><br><sub>&#64;avidale</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">87</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">714</td>
+<td align="right">715</td>
 <td><a href="https://github.com/pablo-1610"><img src="https://avatars.githubusercontent.com/u/42814853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablo-1610"><b>Pablo</b></a><br><sub>&#64;pablo-1610</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">64</td>
 <td><sub>Lille, France</sub></td>
 </tr>
 <tr>
-<td align="right">715</td>
+<td align="right">716</td>
 <td><a href="https://github.com/slandelle"><img src="https://avatars.githubusercontent.com/u/849197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slandelle"><b>Stephane Landelle</b></a><br><sub>&#64;slandelle</sub></td>
 <td align="right"><b>293</b></td>
-<td align="right">30</td>
+<td align="right">23</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">716</td>
+<td align="right">717</td>
 <td><a href="https://github.com/olegz"><img src="https://avatars.githubusercontent.com/u/172397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olegz"><b>Oleg Zhurakousky</b></a><br><sub>&#64;olegz</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">88</td>
 <td><sub>Luberon, France</sub></td>
 </tr>
 <tr>
-<td align="right">717</td>
+<td align="right">718</td>
 <td><a href="https://github.com/cyriltovena"><img src="https://avatars.githubusercontent.com/u/1053421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyriltovena"><b>Cyril Tovena</b></a><br><sub>&#64;cyriltovena</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">73</td>
 <td><sub>Avignon, France</sub></td>
 </tr>
 <tr>
-<td align="right">718</td>
+<td align="right">719</td>
 <td><a href="https://github.com/lostanlen"><img src="https://avatars.githubusercontent.com/u/3943142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lostanlen"><b>Vincent Lostanlen</b></a><br><sub>&#64;lostanlen</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">64</td>
 <td><sub>Nantes, France</sub></td>
 </tr>
 <tr>
-<td align="right">719</td>
+<td align="right">720</td>
 <td><a href="https://github.com/Gregwar"><img src="https://avatars.githubusercontent.com/u/367022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gregwar"><b>Grégoire Passault</b></a><br><sub>&#64;Gregwar</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">147</td>
 <td><sub>Bordeaux, France</sub></td>
 </tr>
 <tr>
-<td align="right">720</td>
+<td align="right">721</td>
 <td><a href="https://github.com/alexkirsz"><img src="https://avatars.githubusercontent.com/u/1621758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexkirsz"><b>Alex Kirszenberg</b></a><br><sub>&#64;alexkirsz</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">116</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">721</td>
+<td align="right">722</td>
+<td><a href="https://github.com/CodesOfRa"><img src="https://avatars.githubusercontent.com/u/945186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodesOfRa"><b>Ramona</b></a><br><sub>&#64;CodesOfRa</sub></td>
+<td align="right"><b>290</b></td>
+<td align="right">63</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">723</td>
+<td><a href="https://github.com/gquere"><img src="https://avatars.githubusercontent.com/u/1585000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gquere"><b>Guillaume Quéré</b></a><br><sub>&#64;gquere</sub></td>
+<td align="right"><b>290</b></td>
+<td align="right">40</td>
+<td><sub>Paris</sub></td>
+</tr>
+<tr>
+<td align="right">724</td>
 <td><a href="https://github.com/tomalaforge"><img src="https://avatars.githubusercontent.com/u/30832608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomalaforge"><b>Laforge Thomas</b></a><br><sub>&#64;tomalaforge</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">38</td>
 <td><sub>Grenoble</sub></td>
 </tr>
 <tr>
-<td align="right">722</td>
+<td align="right">725</td>
 <td><a href="https://github.com/DamienCassou"><img src="https://avatars.githubusercontent.com/u/217543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DamienCassou"><b>Damien Cassou</b></a><br><sub>&#64;DamienCassou</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">367</td>
 <td><sub>Brest, France</sub></td>
 </tr>
 <tr>
-<td align="right">723</td>
-<td><a href="https://github.com/noirbizarre"><img src="https://avatars.githubusercontent.com/u/15725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noirbizarre"><b>Axel Haustant</b></a><br><sub>&#64;noirbizarre</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">220</td>
-<td><sub>Paris, France</sub></td>
-</tr>
-<tr>
-<td align="right">724</td>
-<td><a href="https://github.com/CodesOfRa"><img src="https://avatars.githubusercontent.com/u/945186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodesOfRa"><b>Ramona</b></a><br><sub>&#64;CodesOfRa</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">63</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
-<td align="right">725</td>
-<td><a href="https://github.com/TianyiDataScience"><img src="https://avatars.githubusercontent.com/u/119813959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TianyiDataScience"><b>Tianyi</b></a><br><sub>&#64;TianyiDataScience</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">43</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
 <td align="right">726</td>
-<td><a href="https://github.com/gquere"><img src="https://avatars.githubusercontent.com/u/1585000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gquere"><b>Guillaume Quéré</b></a><br><sub>&#64;gquere</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">40</td>
-<td><sub>Paris</sub></td>
-</tr>
-<tr>
-<td align="right">727</td>
-<td><a href="https://github.com/francoischalifour"><img src="https://avatars.githubusercontent.com/u/6137112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francoischalifour"><b>François Chalifour</b></a><br><sub>&#64;francoischalifour</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">60</td>
-<td><sub>France</sub></td>
-</tr>
-<tr>
-<td align="right">728</td>
 <td><a href="https://github.com/juba"><img src="https://avatars.githubusercontent.com/u/245367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juba"><b>Julien Barnier</b></a><br><sub>&#64;juba</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">51</td>
 <td><sub>Villeurbanne, France</sub></td>
 </tr>
 <tr>
-<td align="right">729</td>
+<td align="right">727</td>
 <td><a href="https://github.com/gluon"><img src="https://avatars.githubusercontent.com/u/627386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gluon"><b>Julien Bayle</b></a><br><sub>&#64;gluon</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">25</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">730</td>
+<td align="right">728</td>
+<td><a href="https://github.com/noirbizarre"><img src="https://avatars.githubusercontent.com/u/15725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noirbizarre"><b>Axel Haustant</b></a><br><sub>&#64;noirbizarre</sub></td>
+<td align="right"><b>287</b></td>
+<td align="right">222</td>
+<td><sub>Paris, France</sub></td>
+</tr>
+<tr>
+<td align="right">729</td>
 <td><a href="https://github.com/krichprollsch"><img src="https://avatars.githubusercontent.com/u/562696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krichprollsch"><b>Pierre Tachoire</b></a><br><sub>&#64;krichprollsch</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">128</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">731</td>
+<td align="right">730</td>
 <td><a href="https://github.com/joshed-io"><img src="https://avatars.githubusercontent.com/u/174777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshed-io"><b>Josh Dzielak</b></a><br><sub>&#64;joshed-io</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">73</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">732</td>
+<td align="right">731</td>
 <td><a href="https://github.com/l-lin"><img src="https://avatars.githubusercontent.com/u/5452304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l-lin"><b>Louis Lin</b></a><br><sub>&#64;l-lin</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">73</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">733</td>
-<td><a href="https://github.com/enzocaudron"><img src="https://avatars.githubusercontent.com/u/138821961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enzocaudron"><b>Enzo Caudron</b></a><br><sub>&#64;enzocaudron</sub></td>
+<td align="right">732</td>
+<td><a href="https://github.com/francoischalifour"><img src="https://avatars.githubusercontent.com/u/6137112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francoischalifour"><b>François Chalifour</b></a><br><sub>&#64;francoischalifour</sub></td>
 <td align="right"><b>287</b></td>
-<td align="right">6</td>
+<td align="right">60</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">734</td>
+<td align="right">733</td>
 <td><a href="https://github.com/astefanutti"><img src="https://avatars.githubusercontent.com/u/366207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astefanutti"><b>Antonin Stefanutti</b></a><br><sub>&#64;astefanutti</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">37</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">735</td>
+<td align="right">734</td>
 <td><a href="https://github.com/lucas-chainlabs"><img src="https://avatars.githubusercontent.com/u/14217696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucas-chainlabs"><b>Lucas Pomar</b></a><br><sub>&#64;lucas-chainlabs</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">19</td>
 <td><sub>Paris, France 🇫🇷</sub></td>
 </tr>
 <tr>
+<td align="right">735</td>
+<td><a href="https://github.com/Sehaba95"><img src="https://avatars.githubusercontent.com/u/19336306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sehaba95"><b>Amine Sehaba</b></a><br><sub>&#64;Sehaba95</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">9</td>
+<td><sub>Lyon, France</sub></td>
+</tr>
+<tr>
 <td align="right">736</td>
+<td><a href="https://github.com/enzocaudron"><img src="https://avatars.githubusercontent.com/u/138821961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enzocaudron"><b>Enzo Caudron</b></a><br><sub>&#64;enzocaudron</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">6</td>
+<td><sub>France</sub></td>
+</tr>
+<tr>
+<td align="right">737</td>
 <td><a href="https://github.com/adrienjoly"><img src="https://avatars.githubusercontent.com/u/531781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrienjoly"><b>Adrien Joly</b></a><br><sub>&#64;adrienjoly</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">169</td>
 <td><sub>Montreuil, Paris area, France</sub></td>
 </tr>
 <tr>
-<td align="right">737</td>
+<td align="right">738</td>
 <td><a href="https://github.com/eunjae-lee"><img src="https://avatars.githubusercontent.com/u/499898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eunjae-lee"><b>Eunjae Lee</b></a><br><sub>&#64;eunjae-lee</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">136</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">738</td>
+<td align="right">739</td>
 <td><a href="https://github.com/ysbaddaden"><img src="https://avatars.githubusercontent.com/u/47380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ysbaddaden"><b>Julien Portalier</b></a><br><sub>&#64;ysbaddaden</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">94</td>
 <td><sub>Amiens, France</sub></td>
 </tr>
 <tr>
-<td align="right">739</td>
+<td align="right">740</td>
 <td><a href="https://github.com/glours"><img src="https://avatars.githubusercontent.com/u/705411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glours"><b>Guillaume Lours</b></a><br><sub>&#64;glours</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">89</td>
 <td><sub>France</sub></td>
-</tr>
-<tr>
-<td align="right">740</td>
-<td><a href="https://github.com/Sehaba95"><img src="https://avatars.githubusercontent.com/u/19336306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sehaba95"><b>Amine Sehaba</b></a><br><sub>&#64;Sehaba95</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">9</td>
-<td><sub>Lyon, France</sub></td>
 </tr>
 <tr>
 <td align="right">741</td>
@@ -5231,16 +5231,16 @@
 </tr>
 <tr>
 <td align="right">745</td>
-<td><a href="https://github.com/mfrachet"><img src="https://avatars.githubusercontent.com/u/3874873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfrachet"><b>Marvin Frachet</b></a><br><sub>&#64;mfrachet</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">70</td>
+<td><a href="https://github.com/pascalgrimaud"><img src="https://avatars.githubusercontent.com/u/9156882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pascalgrimaud"><b>Pascal Grimaud</b></a><br><sub>&#64;pascalgrimaud</sub></td>
+<td align="right"><b>283</b></td>
+<td align="right">335</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
 <td align="right">746</td>
-<td><a href="https://github.com/pascalgrimaud"><img src="https://avatars.githubusercontent.com/u/9156882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pascalgrimaud"><b>Pascal Grimaud</b></a><br><sub>&#64;pascalgrimaud</sub></td>
+<td><a href="https://github.com/mfrachet"><img src="https://avatars.githubusercontent.com/u/3874873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfrachet"><b>Marvin Frachet</b></a><br><sub>&#64;mfrachet</sub></td>
 <td align="right"><b>283</b></td>
-<td align="right">335</td>
+<td align="right">70</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
@@ -5273,38 +5273,38 @@
 </tr>
 <tr>
 <td align="right">751</td>
+<td><a href="https://github.com/j0k3r"><img src="https://avatars.githubusercontent.com/u/62333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j0k3r"><b>Jérémy Benoist</b></a><br><sub>&#64;j0k3r</sub></td>
+<td align="right"><b>282</b></td>
+<td align="right">65</td>
+<td><sub>Bordeaux, France</sub></td>
+</tr>
+<tr>
+<td align="right">752</td>
 <td><a href="https://github.com/clemlesne"><img src="https://avatars.githubusercontent.com/u/10001945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clemlesne"><b>Clémence Lesné</b></a><br><sub>&#64;clemlesne</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">61</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">752</td>
+<td align="right">753</td>
 <td><a href="https://github.com/caillonantoine"><img src="https://avatars.githubusercontent.com/u/32771520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caillonantoine"><b>Antoine Caillon</b></a><br><sub>&#64;caillonantoine</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">56</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">753</td>
+<td align="right">754</td>
 <td><a href="https://github.com/avivace"><img src="https://avatars.githubusercontent.com/u/14352721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avivace"><b>Antonio Vivace</b></a><br><sub>&#64;avivace</sub></td>
 <td align="right"><b>281</b></td>
 <td align="right">92</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">754</td>
+<td align="right">755</td>
 <td><a href="https://github.com/Viglino"><img src="https://avatars.githubusercontent.com/u/7868217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Viglino"><b>Jean-Marc Viglino</b></a><br><sub>&#64;Viglino</sub></td>
 <td align="right"><b>281</b></td>
 <td align="right">71</td>
 <td><sub>Saint-Mandé</sub></td>
-</tr>
-<tr>
-<td align="right">755</td>
-<td><a href="https://github.com/j0k3r"><img src="https://avatars.githubusercontent.com/u/62333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j0k3r"><b>Jérémy Benoist</b></a><br><sub>&#64;j0k3r</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">65</td>
-<td><sub>Bordeaux, France</sub></td>
 </tr>
 <tr>
 <td align="right">756</td>
@@ -5854,24 +5854,24 @@
 </tr>
 <tr>
 <td align="right">834</td>
+<td><a href="https://github.com/geowarin"><img src="https://avatars.githubusercontent.com/u/1045636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geowarin"><b>Geoffroy Warin</b></a><br><sub>&#64;geowarin</sub></td>
+<td align="right"><b>255</b></td>
+<td align="right">200</td>
+<td><sub>Paris, France</sub></td>
+</tr>
+<tr>
+<td align="right">835</td>
 <td><a href="https://github.com/Morwenn"><img src="https://avatars.githubusercontent.com/u/1164683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morwenn"><b>Morwenn</b></a><br><sub>&#64;Morwenn</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">29</td>
 <td><sub>Brittany</sub></td>
 </tr>
 <tr>
-<td align="right">835</td>
+<td align="right">836</td>
 <td><a href="https://github.com/Delapouite"><img src="https://avatars.githubusercontent.com/u/39315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Delapouite"><b>Bruno Heridet</b></a><br><sub>&#64;Delapouite</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">268</td>
 <td><sub>Nantes / Lyon - France</sub></td>
-</tr>
-<tr>
-<td align="right">836</td>
-<td><a href="https://github.com/geowarin"><img src="https://avatars.githubusercontent.com/u/1045636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geowarin"><b>Geoffroy Warin</b></a><br><sub>&#64;geowarin</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">200</td>
-<td><sub>Paris, France</sub></td>
 </tr>
 <tr>
 <td align="right">837</td>
@@ -6428,17 +6428,17 @@
 </tr>
 <tr>
 <td align="right">916</td>
+<td><a href="https://github.com/PatrickMassot"><img src="https://avatars.githubusercontent.com/u/14060883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PatrickMassot"><b>Patrick Massot</b></a><br><sub>&#64;PatrickMassot</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">92</td>
+<td><sub>Paris</sub></td>
+</tr>
+<tr>
+<td align="right">917</td>
 <td><a href="https://github.com/p4p1"><img src="https://avatars.githubusercontent.com/u/19672114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p4p1"><b>Leo Smith</b></a><br><sub>&#64;p4p1</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">44</td>
 <td><sub>Cachan</sub></td>
-</tr>
-<tr>
-<td align="right">917</td>
-<td><a href="https://github.com/PatrickMassot"><img src="https://avatars.githubusercontent.com/u/14060883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PatrickMassot"><b>Patrick Massot</b></a><br><sub>&#64;PatrickMassot</sub></td>
-<td align="right"><b>234</b></td>
-<td align="right">92</td>
-<td><sub>Paris</sub></td>
 </tr>
 <tr>
 <td align="right">918</td>
@@ -6953,52 +6953,52 @@
 </tr>
 <tr>
 <td align="right">991</td>
+<td><a href="https://github.com/BeardedBear"><img src="https://avatars.githubusercontent.com/u/7188702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeardedBear"><b>BeardedBear</b></a><br><sub>&#64;BeardedBear</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">14</td>
+<td><sub>Paris</sub></td>
+</tr>
+<tr>
+<td align="right">992</td>
 <td><a href="https://github.com/bugsounet"><img src="https://avatars.githubusercontent.com/u/30669209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugsounet"><b>Bugsounet - Cédric</b></a><br><sub>&#64;bugsounet</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">5</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
-<td align="right">992</td>
+<td align="right">993</td>
 <td><a href="https://github.com/Romakita"><img src="https://avatars.githubusercontent.com/u/1763311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Romakita"><b>Romain Lenzotti</b></a><br><sub>&#64;Romakita</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">195</td>
 <td><sub>Ile-de-france, France</sub></td>
 </tr>
 <tr>
-<td align="right">993</td>
+<td align="right">994</td>
 <td><a href="https://github.com/tdimnet"><img src="https://avatars.githubusercontent.com/u/9935925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tdimnet"><b>Thomas Dimnet</b></a><br><sub>&#64;tdimnet</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">133</td>
 <td><sub>Paris, France</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
+<td align="right">995</td>
 <td><a href="https://github.com/blastrock"><img src="https://avatars.githubusercontent.com/u/1370530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blastrock"><b>Philippe Daouadi</b></a><br><sub>&#64;blastrock</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">68</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
-<td align="right">995</td>
+<td align="right">996</td>
 <td><a href="https://github.com/adriengibrat"><img src="https://avatars.githubusercontent.com/u/62407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriengibrat"><b>Adrien Gibrat</b></a><br><sub>&#64;adriengibrat</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">64</td>
 <td><sub>Toulouse, France</sub></td>
 </tr>
 <tr>
-<td align="right">996</td>
+<td align="right">997</td>
 <td><a href="https://github.com/ooflorent"><img src="https://avatars.githubusercontent.com/u/168498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ooflorent"><b>Florent Cailhol</b></a><br><sub>&#64;ooflorent</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">15</td>
 <td><sub>Toulouse, France</sub></td>
-</tr>
-<tr>
-<td align="right">997</td>
-<td><a href="https://github.com/BeardedBear"><img src="https://avatars.githubusercontent.com/u/7188702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeardedBear"><b>BeardedBear</b></a><br><sub>&#64;BeardedBear</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">14</td>
-<td><sub>Paris</sub></td>
 </tr>
 <tr>
 <td align="right">998</td>
