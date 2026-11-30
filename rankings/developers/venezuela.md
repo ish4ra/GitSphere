@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/joakor89"><img src="https://avatars.githubusercontent.com/u/45221528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakor89"><b>Joaco L.</b></a><br><sub>&#64;joakor89</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">70</td>
 <td><sub>Caracas</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danestves"><b>Daniel Esteves</b></a><br><sub>&#64;danestves</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">63</td>
 <td><sub>Venezuela</sub></td>
 </tr>
@@ -212,24 +212,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/ZITZ-bit"><img src="https://avatars.githubusercontent.com/u/191728792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZITZ-bit"><b>Andrew Carrero</b></a><br><sub>&#64;ZITZ-bit</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">6</td>
+<td><sub>Venezuela / Caracas</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/NitBravoA92"><img src="https://avatars.githubusercontent.com/u/131293775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NitBravoA92"><b>Nitcelis (Carmen) Bravo A.</b></a><br><sub>&#64;NitBravoA92</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">57</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/mvortizr"><img src="https://avatars.githubusercontent.com/u/25888607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvortizr"><b>María V.</b></a><br><sub>&#64;mvortizr</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">47</td>
 <td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/ZITZ-bit"><img src="https://avatars.githubusercontent.com/u/191728792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZITZ-bit"><b>Andrew Carrero</b></a><br><sub>&#64;ZITZ-bit</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">6</td>
-<td><sub>Venezuela / Caracas</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>

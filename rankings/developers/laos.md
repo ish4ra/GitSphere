@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/itstaeyig"><img src="https://avatars.githubusercontent.com/u/176885528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itstaeyig"><b>ㅤㅤㅤㅤㅤ𝖙aey</b></a><br><sub>&#64;itstaeyig</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">1</td>
 <td><sub>viet / eng ꒰ -13 or 25+ dni, thanks . . .ㅤㅤㅤㅤㅤ♡…</sub></td>
 </tr>
@@ -114,17 +114,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/1x000"><img src="https://avatars.githubusercontent.com/u/89715290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1x000"><b>平胖kiki</b></a><br><sub>&#64;1x000</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">26</td>
-<td><sub>Laos</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/bobby-sills"><img src="https://avatars.githubusercontent.com/u/76852105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobby-sills"><b>Bobby Sills</b></a><br><sub>&#64;bobby-sills</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">34</td>
 <td><sub>Vientiane, Laos</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/1x000"><img src="https://avatars.githubusercontent.com/u/89715290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1x000"><b>平胖kiki</b></a><br><sub>&#64;1x000</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">27</td>
+<td><sub>Laos</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

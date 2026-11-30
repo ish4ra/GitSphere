@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/UskoKruM"><img src="https://avatars.githubusercontent.com/u/11650755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UskoKruM"><b>Oscar Alejandro Flavio García Fuentes</b></a><br><sub>&#64;UskoKruM</sub></td>
-<td align="right"><b>633</b></td>
+<td align="right"><b>634</b></td>
 <td align="right">94</td>
 <td><sub>Chiclayo, Perú</sub></td>
 </tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/ivandevp"><img src="https://avatars.githubusercontent.com/u/9284690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivandevp"><b>Ivan Medina</b></a><br><sub>&#64;ivandevp</sub></td>
-<td align="right"><b>268</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">294</td>
 <td><sub>Borned in Lima, Peru</sub></td>
 </tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UltiRequiem"><b>Eliaz Bobadilla</b></a><br><sub>&#64;UltiRequiem</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>265</b></td>
 <td align="right">328</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/edelveart"><img src="https://avatars.githubusercontent.com/u/106992045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edelveart"><b>Edgar Delgado Vega</b></a><br><sub>&#64;edelveart</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">15</td>
 <td><sub>Perú</sub></td>
 </tr>

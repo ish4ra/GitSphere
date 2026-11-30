@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/HR.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/HR.json">JSON</a> |
 
 </div>
 
@@ -486,7 +486,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/award-winning-website"><b>adrianhajdin/award-winning-website</b></a><br><sub>A step-by-step course teaching you how to build an award-winning animated website that became an Awwwards Site Of The M…</sub></td>
-<td align="right"><b>1,147</b></td>
+<td align="right"><b>1,151</b></td>
 <td align="right">331</td>
 <td>JavaScript</td>
 </tr>
@@ -500,22 +500,22 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/judge0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judge0/ide"><b>judge0/ide</b></a><br><sub>✨ Simple, free and open-source online code editor.</sub></td>
-<td align="right"><b>1,128</b></td>
+<td align="right"><b>1,129</b></td>
 <td align="right">410</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/karlomikus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlomikus/bar-assistant"><b>karlomikus/bar-assistant</b></a><br><sub>Bar assistant is a all-in-one solution for managing your home bar</sub></td>
-<td align="right"><b>1,118</b></td>
-<td align="right">59</td>
+<td align="right"><b>1,120</b></td>
+<td align="right">58</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/tkrajina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkrajina/gpxpy"><b>tkrajina/gpxpy</b></a><br><sub>gpx-py is a python GPX parser. GPX (GPS eXchange Format) is an XML based file format for GPS tracks.</sub></td>
 <td align="right"><b>1,107</b></td>
-<td align="right">243</td>
+<td align="right">246</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -529,13 +529,13 @@
 <td align="right">73</td>
 <td><img src="https://github.com/borisbabic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisbabic/browser_cookie3"><b>borisbabic/browser&#95;cookie3</b></a><br><sub>This is a fork of browser&#95;cookie</sub></td>
 <td align="right"><b>1,085</b></td>
-<td align="right">169</td>
+<td align="right">170</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_music_player"><b>adrianhajdin/project&#95;music&#95;player</b></a><br><sub>Master modern web development by building an improved version of Spotify. With a modern homepage, fully-fledged music p…</sub></td>
-<td align="right"><b>1,069</b></td>
+<td align="right"><b>1,070</b></td>
 <td align="right">302</td>
 <td>JavaScript</td>
 </tr>
@@ -543,7 +543,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/bytechefhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytechefhq/bytechef"><b>bytechefhq/bytechef</b></a><br><sub>Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapie…</sub></td>
 <td align="right"><b>1,066</b></td>
-<td align="right">183</td>
+<td align="right">185</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/sasa1977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sasa1977/boundary"><b>sasa1977/boundary</b></a><br><sub>Manage and restrain cross-module dependencies in Elixir projects</sub></td>
-<td align="right"><b>1,003</b></td>
+<td align="right"><b>1,004</b></td>
 <td align="right">35</td>
 <td>Elixir</td>
 </tr>
@@ -591,14 +591,14 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/event_platform"><b>adrianhajdin/event&#95;platform</b></a><br><sub>Build an event organization web app like Eventbrite or Meetup with authentication, event management, search, filtering,…</sub></td>
-<td align="right"><b>960</b></td>
+<td align="right"><b>959</b></td>
 <td align="right">275</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/mariosemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariosemes/PornHub-downloader-python"><b>mariosemes/PornHub-downloader-python</b></a><br><sub>Download stuff from PH the easy way.</sub></td>
-<td align="right"><b>945</b></td>
+<td align="right"><b>946</b></td>
 <td align="right">227</td>
 <td>Python</td>
 </tr>
@@ -606,14 +606,14 @@
 <td align="right">84</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/yc_directory"><b>adrianhajdin/yc&#95;directory</b></a><br><sub>This project showcases the latest features of Next.js 15, including Next.js Form for seamless client-side form submissi…</sub></td>
 <td align="right"><b>936</b></td>
-<td align="right">192</td>
+<td align="right">191</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/Source-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Source-Robotics/Faze4-Robotic-arm"><b>Source-Robotics/Faze4-Robotic-arm</b></a><br><sub>Faze4: open-source 3D-printed 6-axis robot arm with cycloidal gearboxes and the wiring inside the arm, the files to bui…</sub></td>
-<td align="right"><b>928</b></td>
-<td align="right">156</td>
+<td align="right"><b>930</b></td>
+<td align="right">157</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -626,14 +626,14 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/DSVW"><b>stamparm/DSVW</b></a><br><sub>Damn Small Vulnerable Web</sub></td>
-<td align="right"><b>886</b></td>
+<td align="right"><b>887</b></td>
 <td align="right">381</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/DSSS"><b>stamparm/DSSS</b></a><br><sub>Damn Small SQLi Scanner</sub></td>
-<td align="right"><b>883</b></td>
+<td align="right"><b>882</b></td>
 <td align="right">201</td>
 <td>Python</td>
 </tr>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/ivan-sincek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivan-sincek/penetration-testing-cheat-sheet"><b>ivan-sincek/penetration-testing-cheat-sheet</b></a><br><sub>Work in progress...</sub></td>
-<td align="right"><b>853</b></td>
+<td align="right"><b>854</b></td>
 <td align="right">166</td>
 <td>PHP</td>
 </tr>
@@ -697,14 +697,14 @@
 <td align="right">97</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/react-native-movie-app"><b>adrianhajdin/react-native-movie-app</b></a><br><sub>Get hands-on with React Native and Expo in this crash course! Build a mobile movie app from scratch, and learn essentia…</sub></td>
 <td align="right"><b>791</b></td>
-<td align="right">240</td>
+<td align="right">241</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_crowdfunding"><b>adrianhajdin/project&#95;crowdfunding</b></a><br><sub>With a stunning design, connected to the blockchain, metamask pairing, interaction with smart contracts, sending Ethere…</sub></td>
 <td align="right"><b>781</b></td>
-<td align="right">399</td>
+<td align="right">397</td>
 <td>JavaScript</td>
 </tr>
 <tr>

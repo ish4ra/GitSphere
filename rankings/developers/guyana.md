@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/frillette"><img src="https://avatars.githubusercontent.com/u/213782635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frillette"><b>ᶠʳⁱˡˡʸ</b></a><br><sub>&#64;frillette</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">0</td>
 <td><sub>𝘔𝘏𝘈 𝘢𝘳𝘦𝘢, 𝘸/ 𝘧𝘳𝘪𝘦𝘯𝘥𝘴, 𝘢𝘯𝘥, 𝘰…</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/don-sonnellino"><img src="https://avatars.githubusercontent.com/u/214151105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/don-sonnellino"><b>lenna (len)</b></a><br><sub>&#64;don-sonnellino</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">1</td>
 <td><sub>usually with bf , friends , or below bakery !!</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/ridwanazeez"><img src="https://avatars.githubusercontent.com/u/33818404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridwanazeez"><b>Ridwan Azeez</b></a><br><sub>&#64;ridwanazeez</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Georgetown, Guyana</sub></td>
 </tr>
 <tr>
@@ -597,14 +597,14 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/dexterouss"><img src="https://avatars.githubusercontent.com/u/24302663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dexterouss"><b>Michael Forde</b></a><br><sub>&#64;dexterouss</sub></td>
+<td><a href="https://github.com/kristovr"><img src="https://avatars.githubusercontent.com/u/22203216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristovr"><b>Omesh Kristov Ramlagan</b></a><br><sub>&#64;kristovr</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/kristovr"><img src="https://avatars.githubusercontent.com/u/22203216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristovr"><b>Omesh Kristov Ramlagan</b></a><br><sub>&#64;kristovr</sub></td>
+<td><a href="https://github.com/dexterouss"><img src="https://avatars.githubusercontent.com/u/24302663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dexterouss"><b>Michael Forde</b></a><br><sub>&#64;dexterouss</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Guyana</sub></td>

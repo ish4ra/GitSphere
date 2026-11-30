@@ -149,24 +149,24 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusufibin"><b>Youssouf ⚜️</b></a><br><sub>&#64;Yusufibin</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">109</td>
+<td><sub>Gabon, Libreville</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/lmlouis"><img src="https://avatars.githubusercontent.com/u/80777092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmlouis"><b>WORA SOUAMY Louis Martin</b></a><br><sub>&#64;lmlouis</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">25</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Crazynotdev"><img src="https://avatars.githubusercontent.com/u/186198574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crazynotdev"><b>ZynXx</b></a><br><sub>&#64;Crazynotdev</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">147</td>
 <td><sub>Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusufibin"><b>Youssouf ⚜️</b></a><br><sub>&#64;Yusufibin</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">108</td>
-<td><sub>Gabon, Libreville</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jealife"><b>JEaLiFe</b></a><br><sub>&#64;jealife</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>

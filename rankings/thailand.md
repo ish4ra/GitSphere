@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/TH.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/TH.json">JSON</a> |
 
 </div>
 
@@ -366,9 +366,9 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/SubConverter-Extended"><b>Aethersailor/SubConverter-Extended</b></a><br><sub>基于 subconverter 的多客户端订阅转换后端，支持 Mihomo Proxy Provider 和客户端原生远程资源。 / A subconverter-based subscription conversion backend…</sub></td>
-<td align="right"><b>1,099</b></td>
-<td align="right">133</td>
+<td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/SubConverter-Extended"><b>Aethersailor/SubConverter-Extended</b></a><br><sub>A subconverter-based subscription conversion backend for multiple proxy clients, with support for Mihomo Proxy Provider…</sub></td>
+<td align="right"><b>1,103</b></td>
+<td align="right">134</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/moggieuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moggieuk/Happy-Hare"><b>moggieuk/Happy-Hare</b></a><br><sub>MMU software driver for Klipper (ERCF, Tradrack, Box Turtle, Night Owl, QuattroBox, Angry Beaver, 3MS, VVD, KMS, EMU...)</sub></td>
-<td align="right"><b>1,084</b></td>
+<td align="right"><b>1,085</b></td>
 <td align="right">259</td>
 <td>Python</td>
 </tr>
@@ -437,14 +437,14 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/markusmoenig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markusmoenig/Eldiron"><b>markusmoenig/Eldiron</b></a><br><sub>Create cross-platform classic RPGs in 2D and 3D with powerful built-in world editing tools.</sub></td>
-<td align="right"><b>856</b></td>
+<td align="right"><b>857</b></td>
 <td align="right">43</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/Saramagrean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saramagrean/CWCheat-Database-Plus-"><b>Saramagrean/CWCheat-Database-Plus-</b></a><br><sub>Cheat Database for PPSSPP/PSP</sub></td>
-<td align="right"><b>854</b></td>
+<td align="right"><b>856</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/myugan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myugan/awesome-cicd-security"><b>myugan/awesome-cicd-security</b></a><br><sub>:books: A curated list of awesome CI CD security resources</sub></td>
 <td align="right"><b>851</b></td>
-<td align="right">110</td>
+<td align="right">113</td>
 <td>—</td>
 </tr>
 <tr>
@@ -486,7 +486,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/terminal-portfolio"><b>satnaing/terminal-portfolio</b></a><br><sub>Terminal style portfolio website built with React, TypeScript and Styled-Components.</sub></td>
-<td align="right"><b>831</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">163</td>
 <td>TypeScript</td>
 </tr>
@@ -500,15 +500,15 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/CVE-2021-3156"><b>worawit/CVE-2021-3156</b></a><br><sub>Sudo Baron Samedit Exploit</sub></td>
-<td align="right"><b>813</b></td>
+<td align="right"><b>812</b></td>
 <td align="right">174</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/npwitk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npwitk/Macintosh-Skeletal-Filled"><b>npwitk/Macintosh-Skeletal-Filled</b></a><br><sub>helllllllllloooo font! Turns out it&#39;s called Macintosh Skeletal</sub></td>
-<td align="right"><b>794</b></td>
-<td align="right">75</td>
+<td align="right"><b>796</b></td>
+<td align="right">74</td>
 <td>—</td>
 </tr>
 <tr>

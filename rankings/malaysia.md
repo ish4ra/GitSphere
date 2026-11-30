@@ -191,16 +191,16 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/learn-github"><b>drshahizan/learn-github</b></a><br><sub>A step-by-step guide to getting started with Git and GitHub for beginners.</sub></td>
-<td align="right"><b>1,050</b></td>
-<td align="right">693</td>
+<td><img src="https://github.com/RavinRau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavinRau/Ebooks"><b>RavinRau/Ebooks</b></a><br><sub>A carefully curated collection of life-changing books focused on web technologies, cloud computing, business growth, an…</sub></td>
+<td align="right"><b>1,062</b></td>
+<td align="right">368</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/RavinRau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavinRau/Ebooks"><b>RavinRau/Ebooks</b></a><br><sub>A carefully curated collection of life-changing books focused on web technologies, cloud computing, business growth, an…</sub></td>
-<td align="right"><b>1,048</b></td>
-<td align="right">368</td>
+<td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/learn-github"><b>drshahizan/learn-github</b></a><br><sub>A step-by-step guide to getting started with Git and GitHub for beginners.</sub></td>
+<td align="right"><b>1,052</b></td>
+<td align="right">693</td>
 <td>—</td>
 </tr>
 <tr>
@@ -255,8 +255,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS4PKGTool"><b>pearlxcore/PS4PKGTool</b></a><br><sub>Manage and perform various operations on PS4 PKG.</sub></td>
-<td align="right"><b>791</b></td>
-<td align="right">67</td>
+<td align="right"><b>796</b></td>
+<td align="right">68</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -569,157 +569,157 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/coreworkscool1966.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coreworkscool1966/reaper"><b>coreworkscool1966/reaper</b></a><br><sub>Reaper for Windows 10/11. Records, edits and mixes multitrack audio with virtual instruments, effects and flexible rout…</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/Gustavocode48.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gustavocode48/clickup-desktop"><b>Gustavocode48/clickup-desktop</b></a><br><sub>Clickup Desktop for Windows 10/11. Plans projects, assigns tasks and tracks team goals across lists, boards and docs, t…</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/imartinez900.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imartinez900/softube-chandler-limited"><b>imartinez900/softube-chandler-limited</b></a><br><sub>Softube Chandler Limited for Windows 10/11. Shapes and colors mixes with Chandler EMI and Abbey Road compressor and EQ…</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/Mgupta495.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mgupta495/fabfilter-pro-r"><b>Mgupta495/fabfilter-pro-r</b></a><br><sub>Fabfilter Pro R for Windows 10/11. Sculpts reverb spaces on vocals, drums and full mixes with a visual decay curve, let…</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><img src="https://github.com/therezacuet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therezacuet/Motion-Tab-Bar"><b>therezacuet/Motion-Tab-Bar</b></a><br><sub>A beautiful animated flutter widget package library. The tab bar will attempt to use your current theme out of the box,…</sub></td>
 <td align="right"><b>315</b></td>
 <td align="right">85</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">80</td>
 <td><img src="https://github.com/xiesuichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiesuichao/KLineView"><b>xiesuichao/KLineView</b></a><br><sub>Android股票走势图K线控件</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">72</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">81</td>
 <td><img src="https://github.com/AzimsTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzimsTech/Android_Hacking"><b>AzimsTech/Android&#95;Hacking</b></a><br><sub>All things Android &#124; Happy New Year 🎉 2026️⃣</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">47</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">82</td>
 <td><img src="https://github.com/rc-chuah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rc-chuah/Kali-Nethunter-In-Termux"><b>rc-chuah/Kali-Nethunter-In-Termux</b></a> <sub>archived</sub><br><sub>This is a script by which you can install Kali Nethunter (Kali Linux) in your termux application without rooted phone.</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">50</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">83</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/platform"><b>orchestral/platform</b></a><br><sub>Orchestra Platform Application Skeleton</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">32</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">84</td>
 <td><img src="https://github.com/tmlee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tmlee/time_difference"><b>tmlee/time&#95;difference</b></a><br><sub>The missing Ruby method to print out time difference (duration) in year, month, week, day, hour, minute, and second.</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">85</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">85</td>
 <td><img src="https://github.com/junwen-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junwen-k/ui-x"><b>junwen-k/ui-x</b></a><br><sub>Additional beautifully designed components that you can copy and paste into your apps. Accessible. Customizable. Open S…</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">86</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/json-server-vercel"><b>kitloong/json-server-vercel</b></a><br><sub>Deploy JSON Server to Vercel</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">766</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">87</td>
 <td><img src="https://github.com/fahidattique55.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fahidattique55/FAPaginationLayout"><b>fahidattique55/FAPaginationLayout</b></a><br><sub>Collection view pagination layout</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">40</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">88</td>
 <td><img src="https://github.com/rklyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rklyz/MyRice"><b>rklyz/MyRice</b></a><br><sub>:rice: Beras</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">24</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">89</td>
 <td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/software-engineering"><b>drshahizan/software-engineering</b></a><br><sub>This course is designed to give students an introduction to an engineering approach in the development of high-quality…</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">84</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">90</td>
 <td><img src="https://github.com/kenfai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kenfai/KavSoft-Tutorials-iOS"><b>kenfai/KavSoft-Tutorials-iOS</b></a><br><sub>iOS SwiftUI Tutorials by Kavsoft</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">77</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">91</td>
 <td><img src="https://github.com/zernonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zernonia/madewithsupabase"><b>zernonia/madewithsupabase</b></a><br><sub>A collection of projects made with Supabase – Websites, Mobile Apps, SaaS, Plugins and more!</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">29</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">92</td>
 <td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS5PKGTool"><b>pearlxcore/PS5PKGTool</b></a><br><sub>A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">27</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">93</td>
 <td><img src="https://github.com/jimmy54.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jimmy54/iRime"><b>jimmy54/iRime</b></a><br><sub>iRime</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">55</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">94</td>
 <td><img src="https://github.com/hecongqing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hecongqing/2018-daguan-competition"><b>hecongqing/2018-daguan-competition</b></a><br><sub>2018年&quot;达观杯&quot;文本智能处理挑战赛-长文本分类-rank4</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">73</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">95</td>
 <td><img src="https://github.com/asyraf9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asyraf9/bootstrap-sidebar"><b>asyraf9/bootstrap-sidebar</b></a><br><sub>A responsive sidebar plugin for bootstrap 3. if your menus are too big to fit into a horizontal menubar, or you need to…</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">70</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">96</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/testbench-core"><b>orchestral/testbench-core</b></a><br><sub>The Testing Framework for Laravel Development</sub></td>
 <td align="right"><b>273</b></td>
 <td align="right">47</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/eman1000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eman1000/TaxiApp"><b>eman1000/TaxiApp</b></a></td>
+<td align="right"><b>271</b></td>
+<td align="right">217</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/hecongqing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hecongqing/TensorFlow2.0-Notes"><b>hecongqing/TensorFlow2.0-Notes</b></a><br><sub>Tensorflow 2.0 Notes 提供了TF2.0案例实战以及TF2.0基础实战，目标是帮助那些希望和使用Tensorflow 2.0进行深度学习开发和研究的朋友快速入门，其中包含的Tensorflow 2.0教程基本通过测试保证…</sub></td>
+<td align="right"><b>270</b></td>
+<td align="right">64</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/dark-warlord14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dark-warlord14/JSScanner"><b>dark-warlord14/JSScanner</b></a><br><sub>You can read the writeup on this script here</sub></td>
+<td align="right"><b>269</b></td>
+<td align="right">63</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/govtechmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/govtechmy/myds"><b>govtechmy/myds</b></a><br><sub>A design system for Malaysian government</sub></td>
+<td align="right"><b>268</b></td>
+<td align="right">32</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 273 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 268 stars; 146 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

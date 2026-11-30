@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 22 Nov 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
+| 🟡 Provisional | **27** | 24 Nov 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
 
 </div>
 
@@ -52,10 +52,10 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/encrize"><img src="https://avatars.githubusercontent.com/u/100948491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encrize"><b>encrize</b></a><br><sub>&#64;encrize · 12 followers</sub></td>
-<td align="right"><b>537</b></td>
-<td align="right">478</td>
-<td align="right">12</td>
+<td><a href="https://github.com/encrize"><img src="https://avatars.githubusercontent.com/u/100948491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encrize"><b>encrize</b></a><br><sub>&#64;encrize · 13 followers</sub></td>
+<td align="right"><b>542</b></td>
+<td align="right">483</td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>

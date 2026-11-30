@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 27 Nov 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **14** | 27 Nov 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><img src="https://github.com/theachoem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theachoem/storypad"><b>theachoem/storypad</b></a><br><sub>An open source diary &amp; journal app with over 100k downloads 🪴</sub></td>
 <td align="right"><b>1,050</b></td>
-<td align="right">132</td>
+<td align="right">133</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -112,6 +112,13 @@
 <td align="right">44</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/mrrhak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrrhak/icons_launcher"><b>mrrhak/icons&#95;launcher</b></a><br><sub>Icons Launcher - A command-line tool that simplifies the task of updating your Flutter app&#39;s launcher icon. Full flexib…</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">16</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,8 +127,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 210 stars; 13 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 179 stars; 14 attributed candidates are tracked.
+- 85 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/graphql-middleware"><b>maticzav/graphql-middleware</b></a><br><sub>Split up your GraphQL resolvers in middleware functions</sub></td>
-<td align="right"><b>1,146</b></td>
+<td align="right"><b>1,147</b></td>
 <td align="right">57</td>
 <td>TypeScript</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/bokysan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bokysan/docker-postfix"><b>bokysan/docker-postfix</b></a><br><sub>Multi architecture simple SMTP server (postfix null relay) host for your Docker and Kubernetes containers. Based on Deb…</sub></td>
-<td align="right"><b>823</b></td>
+<td align="right"><b>824</b></td>
 <td align="right">174</td>
 <td>Shell</td>
 </tr>
@@ -443,283 +443,283 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/dennis5heikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dennis5heikh/native-instruments-massive-x"><b>dennis5heikh/native-instruments-massive-x</b></a><br><sub>Native Instruments Massive X for Windows 10/11. Designs and shapes synth patches with wavetable oscillators, drag-and-d…</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/labs-systems.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labs-systems/portraitpro"><b>labs-systems/portraitpro</b></a><br><sub>Portraitpro for Windows 10/11. Retouches portraits by smoothing skin, reshaping faces and adjusting lighting, then expo…</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><img src="https://github.com/vicoslab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vicoslab/mixed-segdec-net-comind2021"><b>vicoslab/mixed-segdec-net-comind2021</b></a><br><sub>Official PyTorch implementation for &quot;Mixed supervision for surface-defect detection: from weakly to fully supervised le…</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">85</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">62</td>
 <td><img src="https://github.com/lexandera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lexandera/Aardwolf"><b>lexandera/Aardwolf</b></a> <sub>archived</sub><br><sub>A remote JavaScript debugger for Android/iOS/WindowsPhone7/BlackBerry6. Written in JavaScript.</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">36</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">63</td>
 <td><img src="https://github.com/rokbenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokbenko/ai-playground"><b>rokbenko/ai-playground</b></a><br><sub>📽️ Code from tutorials presented on the &quot;Code AI with Rok&quot; YouTube channel</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">84</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><img src="https://github.com/naidubruce2008.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naidubruce2008/blender"><b>naidubruce2008/blender</b></a><br><sub>Blender for Windows 10/11. Models and animates 3D scenes with sculpting, rigging and rendering tools, then outputs fini…</sub></td>
-<td align="right"><b>316</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">67</td>
+<td align="right">64</td>
 <td><img src="https://github.com/andrejbauer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrejbauer/homotopy-type-theory-course"><b>andrejbauer/homotopy-type-theory-course</b></a><br><sub>A course on homotopy theory and type theory, taught jointly with Jaka Smrekar</sub></td>
 <td align="right"><b>315</b></td>
 <td align="right">8</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">65</td>
 <td><img src="https://github.com/xtruder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtruder/nix-devcontainer"><b>xtruder/nix-devcontainer</b></a> <sub>archived</sub><br><sub>Swiss army knife container for vscode development environments</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">34</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">66</td>
 <td><img src="https://github.com/aksonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aksonov/react-native-xmpp"><b>aksonov/react-native-xmpp</b></a><br><sub>XMPP library for React Native (iOS and Android native support)</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">95</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/OpenHabitTracker"><b>Jinjinov/OpenHabitTracker</b></a><br><sub>C# .NET 10 Blazor habit tracker application. Works on Web, Windows, Linux, Android, iOS and macOS.</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">29</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">68</td>
 <td><img src="https://github.com/blaz-r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blaz-r/pi_pico_neopixel"><b>blaz-r/pi&#95;pico&#95;neopixel</b></a><br><sub>Pi Pico library for NeoPixel led-strip written in MicroPython. Works with ws2812b (RGB) and sk6812 (RGBW).</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">57</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">69</td>
 <td><img src="https://github.com/rokbenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokbenko/quackd"><b>rokbenko/quackd</b></a><br><sub>The communication layer between people and robots, and between robots. Talk to any robot in your own words, with an LLM…</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">70</td>
 <td><img src="https://github.com/xtruder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtruder/kubenix"><b>xtruder/kubenix</b></a> <sub>archived</sub><br><sub>Replaced by https://github.com/hall/kubenix</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">33</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">71</td>
 <td><img src="https://github.com/dz0ny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dz0ny/klipper-prusa-mk3s"><b>dz0ny/klipper-prusa-mk3s</b></a><br><sub>Structured Klipper config for Prusa MK3s 3D printer</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">78</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">72</td>
 <td><img src="https://github.com/symfony-si.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/symfony-si/symfony-must-watch"><b>symfony-si/symfony-must-watch</b></a><br><sub>🎥 Must-watch videos about Symfony</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Jackysi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jackysi/advancedtomato"><b>Jackysi/advancedtomato</b></a><br><sub>AdvancedTomato firmware repository (Tomato by Shibby fork)</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">69</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">74</td>
 <td><img src="https://github.com/maslick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maslick/koder"><b>maslick/koder</b></a><br><sub>QR/bar code scanner for the Browser</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">75</td>
 <td><img src="https://github.com/andrejbauer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrejbauer/spartan-type-theory"><b>andrejbauer/spartan-type-theory</b></a><br><sub>Spartan type theory</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">18</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">76</td>
 <td><img src="https://github.com/MoffKalast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoffKalast/vizanti"><b>MoffKalast/vizanti</b></a><br><sub>A mission planner and visualizer for controlling outdoor ROS robots.</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">77</td>
 <td><img src="https://github.com/tinrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinrab/meower"><b>tinrab/meower</b></a><br><sub>Social network for cats</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">44</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">78</td>
 <td><img src="https://github.com/inejc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inejc/painters"><b>inejc/painters</b></a><br><sub>:art: Winning solution for the Painter by Numbers competition on Kaggle.</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">55</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Vaskivskyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaskivskyi/ha-asusrouter"><b>Vaskivskyi/ha-asusrouter</b></a><br><sub>Monitor and control your AsusWRT-powered router from Home Assistant</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">80</td>
 <td><img src="https://github.com/IRNAS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNAS/ppk2-api-python"><b>IRNAS/ppk2-api-python</b></a><br><sub>Power Profiling Kit 2 unofficial python api.</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">69</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">81</td>
 <td><img src="https://github.com/inueni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inueni/birdy"><b>inueni/birdy</b></a><br><sub>A super awesome Twitter API client for Python.</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">82</td>
 <td><img src="https://github.com/mitjafelicijan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitjafelicijan/xdgctl"><b>mitjafelicijan/xdgctl</b></a><br><sub>TUI for managing XDG default applications</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">83</td>
 <td><img src="https://github.com/damogranlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damogranlabs/VS-Code-STM32-IDE"><b>damogranlabs/VS-Code-STM32-IDE</b></a> <sub>archived</sub><br><sub>Use VS Code as STM32 IDE with CubeMX</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">50</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">84</td>
 <td><img src="https://github.com/tinrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinrab/go-tensorflow-image-recognition"><b>tinrab/go-tensorflow-image-recognition</b></a><br><sub>Image Recognition API in Go using TensorFlow</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">75</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">85</td>
 <td><img src="https://github.com/canimus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/canimus/cuallee"><b>canimus/cuallee</b></a><br><sub>Possibly the fastest DataFrame-agnostic quality check library in town.</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">86</td>
 <td><img src="https://github.com/titpetric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titpetric/netdata"><b>titpetric/netdata</b></a> <sub>archived</sub><br><sub>Dockerfile for building netdata</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">78</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">87</td>
 <td><img src="https://github.com/damogranlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damogranlabs/classy_blocks"><b>damogranlabs/classy&#95;blocks</b></a><br><sub>Python classes for easier creation of OpenFOAM&#39;s blockMesh dictionaries.</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">88</td>
 <td><img src="https://github.com/tadejmagajna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadejmagajna/HereIsWally"><b>tadejmagajna/HereIsWally</b></a><br><sub>Deep learning project that solves Where&#39;s Wally puzzles by finding Wally in an image</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">50</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">89</td>
 <td><img src="https://github.com/xlab-si.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xlab-si/emmy"><b>xlab-si/emmy</b></a><br><sub>Library for zero-knowledge proof based applications (like anonymous credentials)</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">55</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">90</td>
 <td><img src="https://github.com/cufarvid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cufarvid/lazy-idea"><b>cufarvid/lazy-idea</b></a><br><sub>LazyVim key mappings for JetBrains IDEs. Making IdeaVim feel like home.</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">31</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">91</td>
 <td><img src="https://github.com/litera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/litera/jquery-scrollintoview"><b>litera/jquery-scrollintoview</b></a><br><sub>Animated scroll into view jQuery plugin</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">132</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">92</td>
 <td><img src="https://github.com/biasvariancelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biasvariancelabs/aitlas"><b>biasvariancelabs/aitlas</b></a><br><sub>AiTLAS implements state-of-the-art AI methods for exploratory and predictive analysis of satellite images.</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">93</td>
 <td><img src="https://github.com/dz0ny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dz0ny/lightdm-login-chromeos"><b>dz0ny/lightdm-login-chromeos</b></a> <sub>archived</sub><br><sub>Installs chromiumos-aura window manager to Ubuntu</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">36</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/Ididit"><b>Jinjinov/Ididit</b></a><br><sub>C# .NET 7 Blazor habit tracker application. Works on Web, Windows, Linux, Android, iOS and macOS.</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">26</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">95</td>
 <td><img src="https://github.com/RTEdbg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RTEdbg/RTEdbg"><b>RTEdbg/RTEdbg</b></a><br><sub>A fast and flexible data logging/tracing toolkit for software testing, debugging, and visualization. Features minimally…</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">23</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">96</td>
 <td><img src="https://github.com/blazsolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazsolar/HorizontalPicker"><b>blazsolar/HorizontalPicker</b></a><br><sub>Android widget allowing user to select one item from set of them by swiping left and right.</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">79</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">97</td>
 <td><img src="https://github.com/zbejas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zbejas/portarius"><b>zbejas/portarius</b></a> <sub>archived</sub><br><sub>Portarius is a free, open-source, cross-platform mobile app that allows you to manage your Portainer sessions.</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">22</td>
 <td>Dart</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/sbelak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sbelak/huri"><b>sbelak/huri</b></a><br><sub>Tools for the lazy data scientist</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">16</td>
+<td>Clojure</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/timkmecl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timkmecl/codegpt"><b>timkmecl/codegpt</b></a><br><sub>VSCode extension that allows you to use GPT3 inside the IDE</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">68</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/ink-table"><b>maticzav/ink-table</b></a><br><sub>📐A table component for Ink.</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">36</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 228 stars; 126 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 226 stars; 132 attributed candidates are tracked.
 - 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 27 Nov 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **36** | 28 Nov 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack"><b>DefinetlyNotAI/Solidworks-Crack</b></a><br><sub>Guide/Cheatsheet to install Solidworks</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">23</td>
 <td>—</td>
 </tr>
@@ -252,6 +252,27 @@
 <td align="right">49</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/Ti-03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ti-03/MacDirStat"><b>Ti-03/MacDirStat</b></a><br><sub>See where your disk space went</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">9</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/bilalsammour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bilalsammour/DobList"><b>bilalsammour/DobList</b></a><br><sub>DobLis is an Open Source Android library that provides to ListView adding ProgressBar (or any view) to the footer of Li…</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">35</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/saleh2001k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saleh2001k/react-native-nitro-theme-transition"><b>saleh2001k/react-native-nitro-theme-transition</b></a><br><sub>Native theme transitions for React Native with Nitro Modules</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,7 +281,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 182 stars; 33 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 176 stars; 36 attributed candidates are tracked.
 - 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

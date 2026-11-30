@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **519** | 23 Nov 2026 | <a href="../../data/developers/GH.json">JSON</a> |
+| 🟡 Provisional | **520** | 23 Nov 2026 | <a href="../../data/developers/GH.json">JSON</a> |
 
 </div>
 
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/topboyasante"><img src="https://avatars.githubusercontent.com/u/73991180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/topboyasante"><b>Nana K.</b></a><br><sub>&#64;topboyasante</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">34</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
@@ -3654,6 +3654,13 @@
 <td align="right">0</td>
 <td><sub>0x41414141, Accra</sub></td>
 </tr>
+<tr>
+<td align="right">520</td>
+<td><a href="https://github.com/saviour123"><img src="https://avatars.githubusercontent.com/u/6932272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saviour123"><b>Saviour Gidi</b></a><br><sub>&#64;saviour123</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
 </tbody>
 </table>
 
@@ -3662,7 +3669,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 519 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 520 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

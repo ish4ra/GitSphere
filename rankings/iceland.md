@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/SuprDewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuprDewd/T-414-AFLV"><b>SuprDewd/T-414-AFLV</b></a><br><sub>T-414-ÁFLV: A Competitive Programming Course</sub></td>
-<td align="right"><b>919</b></td>
+<td align="right"><b>920</b></td>
 <td align="right">251</td>
 <td>TeX</td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/glucauze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glucauze/sd-webui-faceswaplab"><b>glucauze/sd-webui-faceswaplab</b></a><br><sub>Extended faceswap extension for StableDiffusion web-ui with multiple faceswaps, inpainting, checkpoints, ....</sub></td>
-<td align="right"><b>818</b></td>
+<td align="right"><b>817</b></td>
 <td align="right">120</td>
 <td>Python</td>
 </tr>
@@ -415,311 +415,311 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/l1angmedia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l1angmedia/lumion-pro"><b>l1angmedia/lumion-pro</b></a><br><sub>Lumion Pro for Windows 10/11. Renders architectural scenes into photorealistic images and animations, letting architect…</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/amina-singh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amina-singh/freeoffice"><b>amina-singh/freeoffice</b></a><br><sub>Freeoffice for Windows 10/11. Creates and edits documents, spreadsheets and presentations, opening and saving Microsoft…</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><img src="https://github.com/LLaMafia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LLaMafia/llamafia.github"><b>LLaMafia/llamafia.github</b></a></td>
-<td align="right"><b>317</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">58</td>
 <td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/vincent-van-git"><b>jh3y/vincent-van-git</b></a><br><sub>Use your Github commit history as a canvas!</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">59</td>
 <td><img src="https://github.com/unidoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unidoc/unipdf-examples"><b>unidoc/unipdf-examples</b></a><br><sub>Examples for creating and processing PDF files with UniPDF https://github.com/unidoc/unipdf</sub></td>
 <td align="right"><b>306</b></td>
 <td align="right">106</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">60</td>
 <td><img src="https://github.com/mattmueller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattmueller/foursquare2"><b>mattmueller/foursquare2</b></a><br><sub>Ruby wrapper for the foursquare v2 api</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">106</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">61</td>
 <td><img src="https://github.com/mecid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mecid/swift-unidirectional-flow"><b>mecid/swift-unidirectional-flow</b></a><br><sub>Unidirectional flow implemented using the latest Swift Generics and Swift Concurrency features.</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">10</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">62</td>
 <td><img src="https://github.com/ueno-llc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ueno-llc/gsap-tools"><b>ueno-llc/gsap-tools</b></a> <sub>archived</sub><br><sub>A simple tool to debug GSAP animations</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">63</td>
 <td><img src="https://github.com/einaregilsson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/einaregilsson/cards.js"><b>einaregilsson/cards.js</b></a><br><sub>Javascript library for card games.</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">174</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">64</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/OpenClaw-PwnKit"><b>imbue-bit/OpenClaw-PwnKit</b></a><br><sub>Get shell to almost any OpenClaw host machine.</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">65</td>
 <td><img src="https://github.com/soidaken.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soidaken/VScrollView"><b>soidaken/VScrollView</b></a><br><sub>基于CocosCreater引擎编辑器的全新滚动组件和虚拟列表,目前仅支持3.8.x版本,其它版本待更新</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">139</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">66</td>
 <td><img src="https://github.com/fannarsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fannarsh/country-list"><b>fannarsh/country-list</b></a><br><sub>Maps ISO 3166-1-alpha-2 codes to English country names and vice versa.</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">85</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">67</td>
 <td><img src="https://github.com/rthor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rthor/isjs"><b>rthor/isjs</b></a><br><sub>Check your data against regular expressions or known keywords.</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">68</td>
 <td><img src="https://github.com/philcockfield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/philcockfield/ui-harness"><b>philcockfield/ui-harness</b></a> <sub>archived</sub><br><sub>Create, isolate and test modular UI components in React.</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">69</td>
 <td><img src="https://github.com/etactica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etactica/mqtt-malaria"><b>etactica/mqtt-malaria</b></a><br><sub>Attacking MQTT systems with Mosquittos (scalability and load testing utilities for MQTT environments)</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">70</td>
 <td><img src="https://github.com/klimeryk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klimeryk/dealwithit"><b>klimeryk/dealwithit</b></a><br><sub>Fully client-side Deal With It GIF emoji generator.</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Jayprecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jayprecode/country-state-dropdown"><b>Jayprecode/country-state-dropdown</b></a><br><sub>This Component is built with Nextjs, Tailwindcss, Shadcn-ui &amp; Zustand for state management</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">72</td>
 <td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/lid-plane"><b>jh3y/lid-plane</b></a><br><sub>Your MacBook has the folding animation at home. A lid-angle-driven progressive blur for macOS.</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">15</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">73</td>
 <td><img src="https://github.com/application-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/application-research/estuary"><b>application-research/estuary</b></a><br><sub>A custom IPFS/Filecoin node that makes it easy to pin IPFS content and make Filecoin deals.</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">64</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">74</td>
 <td><img src="https://github.com/RoiArthurB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoiArthurB/Side-Auto_Sci-Hub"><b>RoiArthurB/Side-Auto&#95;Sci-Hub</b></a><br><sub>Cross-Browser Plugin to open Sci-Hub 🗝 page with the article from your current tab</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">75</td>
 <td><img src="https://github.com/optional-is.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/optional-is/Meyrin"><b>optional-is/Meyrin</b></a><br><sub>The Terminal font-face we created at the CERN Hackday</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">76</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/no_JIT"><b>imbue-bit/no&#95;JIT</b></a><br><sub>Leverage the novel features and advanced financial mathematics introduced in Uniswap V4 to effectively mitigate just-in…</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">159</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">77</td>
 <td><img src="https://github.com/aranja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aranja/rakning-c19-app"><b>aranja/rakning-c19-app</b></a><br><sub>App that helps to analyse individuals’ travel and trace their movements when cases of infection arise.</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Ruvikm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruvikm/Wangdao-Data-Structures"><b>Ruvikm/Wangdao-Data-Structures</b></a><br><sub>2021王道数据结构课后大题代码全部实现</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">35</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">79</td>
 <td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/backend"><b>penguin-statistics/backend</b></a> <sub>archived</sub><br><sub>Penguin Statistics backend.</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">51</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">80</td>
 <td><img src="https://github.com/carbonengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carbonengine/destiny"><b>carbonengine/destiny</b></a><br><sub>Core game world simulation engine for MMOs whose titles start with Eve.</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">57</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">81</td>
 <td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/ArkPlanner"><b>penguin-statistics/ArkPlanner</b></a><br><sub>Farming Strategy Planner for Arknights 明日方舟最优刷图策略规划</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">30</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">82</td>
 <td><img src="https://github.com/DahnJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahnJ/H3-Pandas"><b>DahnJ/H3-Pandas</b></a><br><sub>Integration of H3 with GeoPandas and Pandas</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">20</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">83</td>
 <td><img src="https://github.com/domitry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domitry/nyaplot"><b>domitry/nyaplot</b></a><br><sub>interactive plots generator for Ruby</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">27</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">84</td>
 <td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/meanderer"><b>jh3y/meanderer</b></a><br><sub>A JavaScript micro-library for responsive CSS motion paths! :sparkles:</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Durtur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Durtur/Dungeoneer"><b>Durtur/Dungeoneer</b></a><br><sub>A virtual tabletop designed for 5e D&amp;D, includes a map tool with dynamic lighting, initiative tracker, combat tracker a…</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">86</td>
 <td><img src="https://github.com/borgar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borgar/textile-js"><b>borgar/textile-js</b></a><br><sub>A fully featured Textile parser in JavaScript</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">48</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">87</td>
 <td><img src="https://github.com/darrikonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darrikonn/td-cli"><b>darrikonn/td-cli</b></a><br><sub>A todo command line todo manager ✔️</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">88</td>
 <td><img src="https://github.com/technomancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technomancy/grenchman"><b>technomancy/grenchman</b></a> <sub>archived</sub><br><sub>Sorry about the name</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">8</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">89</td>
 <td><img src="https://github.com/klimeryk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klimeryk/recalendar"><b>klimeryk/recalendar</b></a> <sub>archived</sub><br><sub>ReCalendar - highly customizable calendar for ReMarkable tablets</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">23</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">90</td>
 <td><img src="https://github.com/yybawang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yybawang/laravel-ebank"><b>yybawang/laravel-ebank</b></a><br><sub>:robot: 电商类站内虚拟积分与聚合支付解决方案</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">74</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">91</td>
 <td><img src="https://github.com/plskz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plskz/100-days-of-productivity"><b>plskz/100-days-of-productivity</b></a><br><sub>becoming one percent better everyday.</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ingig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ingig/code-narrator"><b>ingig/code-narrator</b></a><br><sub>Self documenting tool using OpenAI API. It also can document your project</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">28</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">93</td>
 <td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/backend-next"><b>penguin-statistics/backend-next</b></a><br><sub>The refactored Penguin Statistics v3 Backend. Built with Go, fiber, bun and go.uber.org/fx. Uses NATS as MQ and Redis a…</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">20</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">94</td>
 <td><img src="https://github.com/linenoise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linenoise/asemica"><b>linenoise/asemica</b></a><br><sub>An asemic Markov-chained cipher</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">16</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">95</td>
 <td><img src="https://github.com/SHsuperCM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHsuperCM/CITResewn"><b>SHsuperCM/CITResewn</b></a> <sub>archived</sub><br><sub>Fabric implementation of mcpatcher&#39;s cit</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">142</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">96</td>
 <td><img src="https://github.com/flother.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flother/spreet"><b>flother/spreet</b></a><br><sub>Create a spritesheet from a set of SVG images</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">13</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">97</td>
 <td><img src="https://github.com/hjalti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hjalti/mossum"><b>hjalti/mossum</b></a><br><sub>Moss summarizer</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">98</td>
 <td><img src="https://github.com/NoOfficeLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoOfficeLabs/how-to-work-remotely"><b>NoOfficeLabs/how-to-work-remotely</b></a><br><sub>A list of companies or job boards advertising Remote Jobs.</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">9</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/thordursk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thordursk/gauge-ui"><b>thordursk/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/DahnJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahnJ/EO-jobs"><b>DahnJ/EO-jobs</b></a><br><sub>🛰️ List of earth observation companies and job sites</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">12</td>
+<td>Haskell</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 192 stars; 105 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 189 stars; 111 attributed candidates are tracked.
 - 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

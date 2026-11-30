@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/TadesseAsrie"><img src="https://avatars.githubusercontent.com/u/223765537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadesseAsrie"><b>Tadesse Asrie</b></a><br><sub>&#64;TadesseAsrie</sub></td>
-<td align="right"><b>675</b></td>
+<td align="right"><b>677</b></td>
 <td align="right">48</td>
 <td><sub>Addis Ababa Ethiopia</sub></td>
 </tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/gelftheshot"><img src="https://avatars.githubusercontent.com/u/113858444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gelftheshot"><b>Lihon Gebre</b></a><br><sub>&#64;gelftheshot</sub></td>
-<td align="right"><b>283</b></td>
-<td align="right">46</td>
+<td align="right"><b>280</b></td>
+<td align="right">47</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
@@ -283,21 +283,21 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/xautiik"><img src="https://avatars.githubusercontent.com/u/185494575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xautiik"><b>Olyad T.</b></a><br><sub>&#64;xautiik</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>266</b></td>
 <td align="right">77</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/yofabr"><img src="https://avatars.githubusercontent.com/u/169093816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yofabr"><b>Yoftahe Abraham</b></a><br><sub>&#64;yofabr</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">52</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/yeab14"><img src="https://avatars.githubusercontent.com/u/155532389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeab14"><b>Yeabsira Dereje</b></a><br><sub>&#64;yeab14</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">35</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/Dagic-zewdu"><img src="https://avatars.githubusercontent.com/u/68595873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dagic-zewdu"><b>Dagmawi zewdu</b></a><br><sub>&#64;Dagic-zewdu</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">89</td>
 <td><sub>Ethiopia, Addis Ababa</sub></td>
 </tr>

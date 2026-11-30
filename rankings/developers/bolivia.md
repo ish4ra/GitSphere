@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/antonelladev"><img src="https://avatars.githubusercontent.com/u/118008601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonelladev"><b>Linda Antonella</b></a><br><sub>&#64;antonelladev</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">29</td>
 <td><sub>Santa Cruz de la Sierra</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/SergioRibera"><img src="https://avatars.githubusercontent.com/u/56278796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergioRibera"><b>Sergio Alejandro Ribera Costa</b></a><br><sub>&#64;SergioRibera</sub></td>
 <td align="right"><b>261</b></td>
-<td align="right">182</td>
+<td align="right">183</td>
 <td><sub>Santa Cruz de la Sierra, Bolivia</sub></td>
 </tr>
 <tr>

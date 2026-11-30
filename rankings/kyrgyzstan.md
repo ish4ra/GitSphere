@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 27 Nov 2026 | <a href="../data/KG.json">JSON</a> |
+| 🟡 Provisional | **15** | 28 Nov 2026 | <a href="../data/KG.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/eszdman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eszdman/PhotonCamera"><b>eszdman/PhotonCamera</b></a><br><sub>Android Camera that uses Enhanced image processing</sub></td>
-<td align="right"><b>1,128</b></td>
-<td align="right">110</td>
+<td align="right"><b>1,129</b></td>
+<td align="right">111</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -112,6 +112,20 @@
 <td align="right">16</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-maintenancemode"><b>bashu/django-maintenancemode</b></a><br><sub>🛠 django-maintenancemode allows you to temporary shutdown your site for maintenance work</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">35</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/AlexanderBagel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexanderBagel/ProcessMemoryMap"><b>AlexanderBagel/ProcessMemoryMap</b></a><br><sub>Deep memory analysis for Windows processes — the tool that saves you hours of debugging</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">30</td>
+<td>Pascal</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 187 stars; 13 attributed candidates are tracked.
-- 88 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 177 stars; 15 attributed candidates are tracked.
+- 76 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

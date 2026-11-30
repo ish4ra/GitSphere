@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/AE.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/AE.json">JSON</a> |
 
 </div>
 
@@ -381,8 +381,8 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/tryAGI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tryAGI/LangChain"><b>tryAGI/LangChain</b></a><br><sub>C# implementation of LangChain. We try to be as close to the original as possible in terms of abstractions, but are ope…</sub></td>
-<td align="right"><b>1,081</b></td>
-<td align="right">151</td>
+<td align="right"><b>1,082</b></td>
+<td align="right">152</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -395,23 +395,23 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/d35ha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d35ha/CallObfuscator"><b>d35ha/CallObfuscator</b></a><br><sub>Obfuscate specific windows apis with different apis</sub></td>
-<td align="right"><b>1,023</b></td>
+<td align="right"><b>1,024</b></td>
 <td align="right">173</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/matteogobbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matteogobbi/MGSpotyViewController"><b>matteogobbi/MGSpotyViewController</b></a><br><sub>Beautiful viewController with a tableView and amazing effects like a viewController in the Spotify app.</sub></td>
-<td align="right"><b>1,009</b></td>
-<td align="right">100</td>
-<td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Flask-Web-App-Tutorial"><b>techwithtim/Flask-Web-App-Tutorial</b></a><br><sub>Code for the note storing flask web app made during a YouTube video.</sub></td>
 <td align="right"><b>1,008</b></td>
 <td align="right">1,047</td>
 <td>HTML</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/matteogobbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matteogobbi/MGSpotyViewController"><b>matteogobbi/MGSpotyViewController</b></a><br><sub>Beautiful viewController with a tableView and amazing effects like a viewController in the Spotify app.</sub></td>
+<td align="right"><b>1,008</b></td>
+<td align="right">100</td>
+<td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/finom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finom/matreshka"><b>finom/matreshka</b></a><br><sub>An old-school framework, maintained since 2013: two-way data binding for the HTML you already have.</sub></td>
-<td align="right"><b>893</b></td>
+<td align="right"><b>894</b></td>
 <td align="right">66</td>
 <td>JavaScript</td>
 </tr>
@@ -466,7 +466,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/hieuvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hieuvp/react-native-fingerprint-scanner"><b>hieuvp/react-native-fingerprint-scanner</b></a><br><sub>Provide Fingerprint, Touch ID, and Face ID Scanner for React Native (Compatible with both Android and iOS)</sub></td>
 <td align="right"><b>888</b></td>
-<td align="right">298</td>
+<td align="right">297</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/yukinarit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yukinarit/pyserde"><b>yukinarit/pyserde</b></a><br><sub>Yet another serialization library on top of dataclasses, inspired by serde-rs.</sub></td>
 <td align="right"><b>854</b></td>
-<td align="right">71</td>
+<td align="right">72</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -521,7 +521,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/mythxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mythxn/designcode-swiftui"><b>mythxn/designcode-swiftui</b></a><br><sub>📱 an app fully written in swiftui showcasing beautiful design and animations</sub></td>
-<td align="right"><b>828</b></td>
+<td align="right"><b>827</b></td>
 <td align="right">95</td>
 <td>Swift</td>
 </tr>
@@ -548,16 +548,16 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/2captcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2captcha/2captcha-python"><b>2captcha/2captcha-python</b></a><br><sub>Python 3 package for easy integration with the API of 2captcha captcha solving service to bypass recaptcha, сloudflare…</sub></td>
-<td align="right"><b>815</b></td>
-<td align="right">143</td>
+<td><img src="https://github.com/alexal1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexal1/Insomniac"><b>alexal1/Insomniac</b></a> <sub>archived</sub><br><sub>Instagram bot for automated Instagram interaction using Android device via ADB</sub></td>
+<td align="right"><b>816</b></td>
+<td align="right">170</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/alexal1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexal1/Insomniac"><b>alexal1/Insomniac</b></a> <sub>archived</sub><br><sub>Instagram bot for automated Instagram interaction using Android device via ADB</sub></td>
-<td align="right"><b>814</b></td>
-<td align="right">170</td>
+<td><img src="https://github.com/2captcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2captcha/2captcha-python"><b>2captcha/2captcha-python</b></a><br><sub>Python 3 package for easy integration with the API of 2captcha captcha solving service to bypass recaptcha, сloudflare…</sub></td>
+<td align="right"><b>815</b></td>
+<td align="right">143</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -570,8 +570,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/tiiuae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiiuae/Falcon-Perception"><b>tiiuae/Falcon-Perception</b></a><br><sub>Inference repo for Falcon-Perception and Falcon-OCR model, early-fusion, natively multimodal, dense Autoregressive Tran…</sub></td>
-<td align="right"><b>801</b></td>
-<td align="right">80</td>
+<td align="right"><b>803</b></td>
+<td align="right">81</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/HavenDV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HavenDV/H.NotifyIcon"><b>HavenDV/H.NotifyIcon</b></a><br><sub>TrayIcon for WPF/WinUI/Uno/MAUI</sub></td>
-<td align="right"><b>771</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">58</td>
 <td>C#</td>
 </tr>

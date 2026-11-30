@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 23 Nov 2026 | <a href="../../data/developers/MN.json">JSON</a> |
+| 🟡 Provisional | **402** | 24 Nov 2026 | <a href="../../data/developers/MN.json">JSON</a> |
 
 </div>
 
@@ -1691,7 +1691,7 @@
 <td align="right">239</td>
 <td><a href="https://github.com/tgldrchn"><img src="https://avatars.githubusercontent.com/u/110895118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tgldrchn"><b>Tuguldur Chultemsuren</b></a><br><sub>&#64;tgldrchn</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>

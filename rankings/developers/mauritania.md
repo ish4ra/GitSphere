@@ -452,7 +452,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/Shoutshi03"><img src="https://avatars.githubusercontent.com/u/179297057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shoutshi03"><b>Elbou Sidina</b></a><br><sub>&#64;Shoutshi03</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
@@ -2543,7 +2543,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 359 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 5 of 104 in round 1.
+- **Location discovery:** term 8 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Bananz0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bananz0/GalaxyBookEnabler"><b>Bananz0/GalaxyBookEnabler</b></a><br><sub>Enable Samsung Galaxy Book features (Quick Share, Multi Control, Samsung Notes, Galaxy Buds) on any Windows PC. Intelli…</sub></td>
 <td align="right"><b>778</b></td>
-<td align="right">55</td>
+<td align="right">54</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -311,14 +311,14 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/maxwellito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwellito/breaklock"><b>maxwellito/breaklock</b></a><br><sub>Web game, hybrid of Mastermind and the Android pattern lock</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">70</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/free-ai-resources"><b>JohnMwendwa/free-ai-resources</b></a><br><sub>A curated collection of free, high-quality resources for learning about AI, including ML, deep learning, generative AI,…</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">22</td>
 <td>—</td>
 </tr>
@@ -331,395 +331,395 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/Farai155.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Farai155/kilohearts-phase-plant"><b>Farai155/kilohearts-phase-plant</b></a><br><sub>Kilohearts Phase Plant for Windows 10/11. Builds custom synthesizer patches by combining oscillators, samples and effec…</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/gaurav-feng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaurav-feng/esignal"><b>gaurav-feng/esignal</b></a><br><sub>Esignal for Windows 10/11. Tracks real-time stock, options and futures quotes on customizable charts, runs technical sc…</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/margaret-hoang4437.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/margaret-hoang4437/thunder-client"><b>margaret-hoang4437/thunder-client</b></a><br><sub>Thunder Client for Windows 10/11. Sends HTTP requests, inspects responses and organizes API calls into collections, so…</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/is4bellateam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/is4bellateam/softmaker-office"><b>is4bellateam/softmaker-office</b></a><br><sub>Softmaker Office for Windows 10/11. Writes and edits documents, builds spreadsheets and creates presentations, then sav…</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><img src="https://github.com/Borwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Borwe/wasm_nvim"><b>Borwe/wasm&#95;nvim</b></a><br><sub>Wasm platform for nvim.</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">46</td>
 <td><img src="https://github.com/joelkanyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelkanyi/kompose-country-code-picker"><b>joelkanyi/kompose-country-code-picker</b></a><br><sub>A Compose Multiplatform library based on Material 3 (M3) that provides a country code picker for Android, iOS, JVM, JS,…</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">35</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">47</td>
 <td><img src="https://github.com/evansmurithi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evansmurithi/cloak"><b>evansmurithi/cloak</b></a><br><sub>A Command Line OTP Authenticator application.</sub></td>
 <td align="right"><b>309</b></td>
 <td align="right">17</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">48</td>
 <td><img src="https://github.com/CHEGEBB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CHEGEBB/IMEI-TRACKER"><b>CHEGEBB/IMEI-TRACKER</b></a></td>
 <td align="right"><b>304</b></td>
 <td align="right">185</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">49</td>
 <td><img src="https://github.com/kn9ts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kn9ts/project-mulla"><b>kn9ts/project-mulla</b></a><br><sub>Talk to MPESA API via a REST API. Bringing the MPESA G2 API to the 21st century. --</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">117</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">50</td>
 <td><img src="https://github.com/joelkanyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelkanyi/Muviz"><b>joelkanyi/Muviz</b></a><br><sub>A Jetpack compose app that consumes the TMDB API to display movie and Tv shows and their details</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">40</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Ericgacoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ericgacoki/NeatFlix"><b>Ericgacoki/NeatFlix</b></a><br><sub>An android app built using Jetpack Compose that consumes TMDB API to display the current trending, upcoming, top rated,…</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">31</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">52</td>
 <td><img src="https://github.com/krivahtoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krivahtoo/silicon.nvim"><b>krivahtoo/silicon.nvim</b></a><br><sub>Neovim plugin for silicon in Rust</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">53</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/JohnMwendwa"><b>JohnMwendwa/JohnMwendwa</b></a><br><sub>A self-updating github profile</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">64</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">54</td>
 <td><img src="https://github.com/mikeymckay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikeymckay/google-spreadsheet-javascript"><b>mikeymckay/google-spreadsheet-javascript</b></a><br><sub>Read data from google spreadsheets</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">144</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">55</td>
 <td><img src="https://github.com/design-sparx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/design-sparx/antd-multipurpose-dashboard"><b>design-sparx/antd-multipurpose-dashboard</b></a><br><sub>A free, open source, Vite, Typescript admin theme created using Ant Design 5</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">74</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">56</td>
 <td><img src="https://github.com/williamluke4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/williamluke4/Nitro"><b>williamluke4/Nitro</b></a><br><sub>An Example of a PWA using Nextjs, Material-UI, Typescript and Auth0 💗</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">57</td>
 <td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino"><b>fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</b></a><br><sub>OTA update on ESP32 via BLE</sub></td>
 <td align="right"><b>278</b></td>
 <td align="right">55</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Breens-Mbaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Breens-Mbaka/Jetpack-Compose-Tables"><b>Breens-Mbaka/Jetpack-Compose-Tables</b></a><br><sub>🐝 A Compose UI data table library which allows developers to seamless integrate visually appealing and customizable ta…</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">18</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">59</td>
 <td><img src="https://github.com/TralahM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TralahM/blackhat-go"><b>TralahM/blackhat-go</b></a><br><sub>As hackers, we put a premium on function over elegance as time is always scarce. When you need to quickly create a solu…</sub></td>
 <td align="right"><b>273</b></td>
 <td align="right">46</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">60</td>
 <td><img src="https://github.com/waiyaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waiyaki/postgres-express-node-tutorial"><b>waiyaki/postgres-express-node-tutorial</b></a> <sub>archived</sub><br><sub>Repository hosting code for the &quot;Getting Started With NodeJS, Express and Postgres Using Sequelize&quot; blogpost.</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">100</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">61</td>
 <td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/ESP32Time"><b>fbiego/ESP32Time</b></a><br><sub>An Arduino library for setting and retrieving internal RTC time on ESP32 boards</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">47</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">62</td>
 <td><img src="https://github.com/CODEHOMIE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CODEHOMIE/Flutter-Onboarding-UI-Concept"><b>CODEHOMIE/Flutter-Onboarding-UI-Concept</b></a><br><sub>A conceptual design for on boarding screens for mobile apps. This app provides you with all the information you need to…</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">50</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">63</td>
 <td><img src="https://github.com/peter-kimanzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peter-kimanzi/food-ecommerce"><b>peter-kimanzi/food-ecommerce</b></a><br><sub>a website to sell food products</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">49</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">64</td>
 <td><img src="https://github.com/MeshackMusundi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MeshackMusundi/SignalChat"><b>MeshackMusundi/SignalChat</b></a><br><sub>WPF-MVVM instant messaging application using SignalR</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">93</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">919</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">66</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/nextjs-dashboard"><b>JohnMwendwa/nextjs-dashboard</b></a><br><sub>An admin dashboard built with Next.js and Tailwind css</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">67</td>
 <td><img src="https://github.com/xhclintohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhclintohn/Toxic-MD"><b>xhclintohn/Toxic-MD</b></a><br><sub>Simple, Fast Lightweight Baileys Powerd WhatsApp bot multidevice</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">1,695</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">68</td>
 <td><img src="https://github.com/michaelbukachi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelbukachi/django-vuejs-tutorial"><b>michaelbukachi/django-vuejs-tutorial</b></a><br><sub>A tutorial to integrate Vue.js with django</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">51</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">69</td>
 <td><img src="https://github.com/V1V1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V1V1/DecryptTeamViewer"><b>V1V1/DecryptTeamViewer</b></a><br><sub>Enumerate and decrypt TeamViewer credentials from Windows registry</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">55</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">70</td>
 <td><img src="https://github.com/joelkanyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelkanyi/sain"><b>joelkanyi/sain</b></a><br><sub>&#91;サイン&#93; A Compose Multiplatform library for capturing and exporting signatures as ImageBitmap with customizable options.…</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">9</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">71</td>
 <td><img src="https://github.com/chr0n1k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chr0n1k/AH2021Workshop"><b>chr0n1k/AH2021Workshop</b></a><br><sub>Malware development for red teaming workshop</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">42</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">72</td>
 <td><img src="https://github.com/mattgathu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattgathu/duma"><b>mattgathu/duma</b></a><br><sub>Simple file downloader written in Rust</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">28</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">73</td>
 <td><img src="https://github.com/jama5262.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jama5262/CarouselView"><b>jama5262/CarouselView</b></a> <sub>archived</sub><br><sub>An android carousel library for RecyclerView</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">49</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">74</td>
 <td><img src="https://github.com/s4ntrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4ntrx/Cybersecurity-Threats-Guide"><b>s4ntrx/Cybersecurity-Threats-Guide</b></a><br><sub>Cybersecurity Threats &amp; Vulnerabilities Guide is a comprehensive educational resource that provides detailed documentat…</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">75</td>
 <td><img src="https://github.com/jkmaina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkmaina/LangGraphProjects"><b>jkmaina/LangGraphProjects</b></a><br><sub>This is the official companion repository for the book The Complete LangGraph Blueprint: Build 50+ AI Agents for Busine…</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">88</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">76</td>
 <td><img src="https://github.com/officialpkdriller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/officialpkdriller/PK-XMD"><b>officialpkdriller/PK-XMD</b></a><br><sub>𝙋𝙆-𝙓𝙈𝘿 𝘽𝙊𝙏 ♻️🫶 𝙔𝙊𝙐𝙍 𝙊𝙉𝙀 𝙎𝙏𝙊𝙋 𝙎𝙊𝙇𝙐𝙏𝙄𝙊𝙉 𝙁𝙊𝙍 𝙁𝙐𝙉, 𝙐𝙏𝙄𝙇𝙄𝙏𝙔,𝘼𝙉𝘿 𝙈𝙊𝙍𝙀 𝙄𝙉 𝙒…</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">510</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">77</td>
 <td><img src="https://github.com/muigukenneth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muigukenneth/ElegantDialog"><b>muigukenneth/ElegantDialog</b></a><br><sub>A beautiful, customizable and interactive dialog for Android written in Kotlin/Java 😍</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">19</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">78</td>
 <td><img src="https://github.com/LTS-tech-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LTS-tech-community/data-science-resources"><b>LTS-tech-community/data-science-resources</b></a><br><sub>Data science, machine learning books and resources</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">68</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Rogendo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rogendo/Mental-health-Chatbot"><b>Rogendo/Mental-health-Chatbot</b></a><br><sub>This is a MULTILINGUAL bot designed to provide emotional support and assistance to individuals struggling with mental h…</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">93</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">80</td>
 <td><img src="https://github.com/jumaallan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jumaallan/android-mpesa-api"><b>jumaallan/android-mpesa-api</b></a> <sub>archived</sub><br><sub>Android MPESA SDK Library to provide smooth MPESA Experience in Android - Dubbed Daraja</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">191</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">81</td>
 <td><img src="https://github.com/iamckn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamckn/backdoors"><b>iamckn/backdoors</b></a><br><sub>Simple linux backdoors and hiding techniques</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">64</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">82</td>
 <td><img src="https://github.com/danvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danvick/flutter_boilerplate"><b>danvick/flutter&#95;boilerplate</b></a><br><sub>My starter template for Flutter Android and iOS apps.</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">42</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">83</td>
 <td><img src="https://github.com/sammymwangangi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sammymwangangi/TALL-Dashboard"><b>sammymwangangi/TALL-Dashboard</b></a><br><sub>Tailwind CSS + AlpineJS + Laravel + Livewire dashboard (WIP)</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">30</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">84</td>
 <td><img src="https://github.com/alanorth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alanorth/hugo-theme-bootstrap4-blog"><b>alanorth/hugo-theme-bootstrap4-blog</b></a><br><sub>A blogging-centric Bootstrap v4 theme for the Hugo static site generator.</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">124</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">85</td>
 <td><img src="https://github.com/kelvinndmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelvinndmo/ke-accountability"><b>kelvinndmo/ke-accountability</b></a><br><sub>Public tallying system, by developers for the people</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">57</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Raccoon254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raccoon254/Aviator-Automated-Betika-Bot"><b>Raccoon254/Aviator-Automated-Betika-Bot</b></a><br><sub>Automated Aviator Betting Bot for Betika, Spribe &amp; Other Aviator-style sites &#124; Node.js + Puppeteer &#124; Smart bankroll &amp; M…</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">165</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">87</td>
 <td><img src="https://github.com/akabiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akabiru/faker-bot"><b>akabiru/faker-bot</b></a> <sub>archived</sub><br><sub>A tool to make it easier to pick the right Faker methods to generate the fake data you need. 🔍</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">18</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">88</td>
 <td><img src="https://github.com/safaricom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/safaricom/mpesa-php-sdk"><b>safaricom/mpesa-php-sdk</b></a><br><sub>A PHP sdk for the new Mpesa RESTful APIs</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">236</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Willy-Kimura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Willy-Kimura/SharpClipboard"><b>Willy-Kimura/SharpClipboard</b></a><br><sub>A library for anonymously monitoring clipboard entries.</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">90</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/awesome-django-performance"><b>st3v3nmw/awesome-django-performance</b></a> <sub>archived</sub><br><sub>A curated list of libraries, tools, blog articles, and books to help profile and optimize your Django project</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">91</td>
 <td><img src="https://github.com/OpenInstitute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenInstitute/OpenDuka"><b>OpenInstitute/OpenDuka</b></a><br><sub>Open Duka is a project designed by the Open Institute that will provide a freely accessible database of information on…</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">41</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">92</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/react-movies-app"><b>JohnMwendwa/react-movies-app</b></a><br><sub>download HD movies for free without ads</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">35</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">93</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/age-calculator"><b>JohnMwendwa/age-calculator</b></a><br><sub>This is an age calculator app that calculates your age in years, months and days from your birth date</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Beltahmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beltahmd/beltah-md"><b>Beltahmd/beltah-md</b></a><br><sub>𝗕𝗘𝗟𝗧𝗔𝗛 𝗠𝗗 is a multi device WhatsApp bot created by the Beltah Tech Team to bring a joyful moment on your Whats…</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">389</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">95</td>
 <td><img src="https://github.com/jkuatdsc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkuatdsc/form-builder"><b>jkuatdsc/form-builder</b></a><br><sub>A jetpack compose form builder implementation.</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">15</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">96</td>
 <td><img src="https://github.com/renoxvi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/renoxvi/ninecommerce"><b>renoxvi/ninecommerce</b></a></td>
 <td align="right"><b>192</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/alvin-tosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvin-tosh/Infosec-and-Hacking-Scripts"><b>alvin-tosh/Infosec-and-Hacking-Scripts</b></a><br><sub>🚀 This is a collection of hacking🔥 and pentesting 🧐 scripts to help with enumeration, OSINT, exploitation and post e…</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">45</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/chronos-esp32"><b>fbiego/chronos-esp32</b></a><br><sub>A library for ESP32 to interface with Chronos app over BLE</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">41</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/akabiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akabiru/todos-api"><b>akabiru/todos-api</b></a> <sub>archived</sub><br><sub>🍻 🍾 &#64;scotch-io tutorial &quot;Build a RESTful JSON API with Rails 5&quot; codebase.</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">96</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/prodeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prodeveloper/social-share"><b>prodeveloper/social-share</b></a><br><sub>Sharing to Social Networks for Laravel 5</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">66</td>
+<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 192 stars; 103 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 182 stars; 104 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **77** | 27 Nov 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟡 Provisional | **80** | 27 Nov 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Duff89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duff89/parser_avito"><b>Duff89/parser&#95;avito</b></a><br><sub>Avito Parser —бесплатный парсер для автоматического мониторинга новых объявлений Avito и\или выгрузки объявлений в файл</sub></td>
-<td align="right"><b>829</b></td>
+<td align="right"><b>838</b></td>
 <td align="right">210</td>
 <td>Python</td>
 </tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/cyneprepou4uk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly"><b>cyneprepou4uk/NES-Games-Disassembly</b></a><br><sub>Source code of some NES games</sub></td>
-<td align="right"><b>315</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">48</td>
 <td>Assembly</td>
 </tr>
@@ -560,6 +560,27 @@
 <td align="right">30</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/yzh44yzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yzh44yzh/elixir_course"><b>yzh44yzh/elixir&#95;course</b></a><br><sub>Elixir language training course, part 1</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">41</td>
+<td>TeX</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/therepanic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therepanic/openleetcode"><b>therepanic/openleetcode</b></a><br><sub>we have democratized the LeetCode tests</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">6</td>
+<td>Haskell</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/DmitryScaletta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DmitryScaletta/twitch-dlp"><b>DmitryScaletta/twitch-dlp</b></a><br><sub>Download any Twitch VODs from the start during a live broadcast</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">11</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -568,7 +589,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 186 stars; 77 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 175 stars; 80 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 22 Nov 2026 | <a href="../../data/contributors/LV.json">JSON</a> |
+| 🟡 Provisional | **53** | 22 Nov 2026 | <a href="../../data/contributors/LV.json">JSON</a> |
 
 </div>
 
@@ -232,7 +232,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/stanislav-web"><img src="https://avatars.githubusercontent.com/u/5216760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanislav-web"><b>Stanislav WEB</b></a><br><sub>&#64;stanislav-web · 155 followers</sub></td>
+<td><a href="https://github.com/stanislav-web"><img src="https://avatars.githubusercontent.com/u/5216760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanislav-web"><b>Stanislav WEB</b></a><br><sub>&#64;stanislav-web · 156 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">140</td>
 <td align="right">21</td>
@@ -412,6 +412,15 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/darjaorlova"><img src="https://avatars.githubusercontent.com/u/31982778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darjaorlova"><b>Darja Orlova</b></a><br><sub>&#64;darjaorlova · 488 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">5</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/duksis"><img src="https://avatars.githubusercontent.com/u/222101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duksis"><b>Hugo Duksis</b></a><br><sub>&#64;duksis · 145 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
@@ -420,7 +429,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
+<td><a href="https://github.com/miralimammadzada"><img src="https://avatars.githubusercontent.com/u/225620413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miralimammadzada"><b>Mirali Mammadzada</b></a><br><sub>&#64;miralimammadzada · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/0ki"><img src="https://avatars.githubusercontent.com/u/3155267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0ki"><b>Кirils Sоlovjоvs</b></a><br><sub>&#64;0ki · 224 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -429,7 +447,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><a href="https://github.com/lauris"><img src="https://avatars.githubusercontent.com/u/625264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauris"><b>Lauris Dzilums</b></a><br><sub>&#64;lauris · 186 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -438,7 +456,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><a href="https://github.com/tostercx"><img src="https://avatars.githubusercontent.com/u/4965387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tostercx"><b>tostercx</b></a><br><sub>&#64;tostercx · 458 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -447,7 +465,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><a href="https://github.com/martinsbalodis"><img src="https://avatars.githubusercontent.com/u/890132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinsbalodis"><b>Mārtiņš Balodis</b></a><br><sub>&#64;martinsbalodis · 111 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -456,7 +474,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><a href="https://github.com/anazalu"><img src="https://avatars.githubusercontent.com/u/109597957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anazalu"><b>anazalu</b></a><br><sub>&#64;anazalu · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -465,7 +483,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><a href="https://github.com/elnormous"><img src="https://avatars.githubusercontent.com/u/1800338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elnormous"><b>Elviss Strazdins</b></a><br><sub>&#64;elnormous · 197 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -474,7 +492,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">53</td>
 <td><a href="https://github.com/nislamovs"><img src="https://avatars.githubusercontent.com/u/28750089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nislamovs"><b>Nizami Islamovs</b></a><br><sub>&#64;nislamovs · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -489,7 +507,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 64 of 437 discovered developers (373 awaiting measurement).
+- **Measured:** 69 of 438 discovered developers (369 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 136 in round 1.

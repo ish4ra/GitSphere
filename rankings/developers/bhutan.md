@@ -375,7 +375,7 @@
 <td align="right">51</td>
 <td><a href="https://github.com/tasdendu"><img src="https://avatars.githubusercontent.com/u/22294707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tasdendu"><b>Tashi Dendup</b></a><br><sub>&#64;tasdendu</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>

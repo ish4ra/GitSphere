@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/IR.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/IR.json">JSON</a> |
 
 </div>
 
@@ -164,8 +164,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/0xRadikal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRadikal/Free-v2ray-Configs"><b>0xRadikal/Free-v2ray-Configs</b></a><br><sub>🔒 Free V2Ray configs auto-updated every 15m &#124; VLESS, VMess, Trojan, Shadowsocks, Hysteria2, Reality &#124; subscription lin…</sub></td>
-<td align="right"><b>942</b></td>
-<td align="right">65</td>
+<td align="right"><b>957</b></td>
+<td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/ehsannarmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ehsannarmani/ComposeCharts"><b>ehsannarmani/ComposeCharts</b></a><br><sub>Animated &amp; Flexible Practical Charts For Jetpack Compose</sub></td>
-<td align="right"><b>925</b></td>
+<td align="right"><b>926</b></td>
 <td align="right">75</td>
 <td>Kotlin</td>
 </tr>
@@ -192,28 +192,28 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/ramtinak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramtinak/InstagramApiSharp"><b>ramtinak/InstagramApiSharp</b></a><br><sub>A complete Private Instagram API for .NET (C#, VB.NET).</sub></td>
-<td align="right"><b>893</b></td>
-<td align="right">242</td>
+<td align="right"><b>895</b></td>
+<td align="right">243</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Proxy-App"><b>IRNova/Nova-Proxy-App</b></a><br><sub>نوا پروکسی - ابزار پروکسی محلی قدرتمند با قابلیتهای GSA (Google Apps Script) با Domain Fronting، تکهتکهسازی TLS، تزریق…</sub></td>
 <td align="right"><b>865</b></td>
-<td align="right">129</td>
+<td align="right">130</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/mhbashari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhbashari/awesome-persian-nlp-ir"><b>mhbashari/awesome-persian-nlp-ir</b></a><br><sub>Curated List of Persian Natural Language Processing and Information Retrieval Tools and Resources</sub></td>
 <td align="right"><b>773</b></td>
-<td align="right">119</td>
+<td align="right">120</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/junguler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junguler/m3u-radio-music-playlists"><b>junguler/m3u-radio-music-playlists</b></a><br><sub>m3u playlists for radio music, sorted by popularity</sub></td>
-<td align="right"><b>768</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">114</td>
 <td>HTML</td>
 </tr>

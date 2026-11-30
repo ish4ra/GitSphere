@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/zeynallow"><img src="https://avatars.githubusercontent.com/u/7191627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeynallow"><b>Zeynal</b></a><br><sub>&#64;zeynallow</sub></td>
-<td align="right"><b>265</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">20</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
@@ -655,7 +655,7 @@
 <td align="right">91</td>
 <td><a href="https://github.com/Sadiq153993"><img src="https://avatars.githubusercontent.com/u/244832351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sadiq153993"><b>Sadiq</b></a><br><sub>&#64;Sadiq153993</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>

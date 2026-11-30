@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **270** | 23 Nov 2026 | <a href="../../data/developers/RS.json">JSON</a> |
+| 🟡 Provisional | **275** | 23 Nov 2026 | <a href="../../data/developers/RS.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/milanm"><img src="https://avatars.githubusercontent.com/u/578450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milanm"><b>Dr Milan Milanović</b></a><br><sub>&#64;milanm</sub></td>
-<td align="right"><b>2,873</b></td>
+<td align="right"><b>2,872</b></td>
 <td align="right">51</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/StefanTheCode"><img src="https://avatars.githubusercontent.com/u/26662683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanTheCode"><b>Stefan Đokić</b></a><br><sub>&#64;StefanTheCode</sub></td>
-<td align="right"><b>781</b></td>
+<td align="right"><b>780</b></td>
 <td align="right">61</td>
 <td><sub>Nis, Serbia</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/gen2brain"><img src="https://avatars.githubusercontent.com/u/17418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gen2brain"><b>Milan Nikolic</b></a><br><sub>&#64;gen2brain</sub></td>
 <td align="right"><b>436</b></td>
-<td align="right">66</td>
+<td align="right">70</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
@@ -304,15 +304,15 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/igr"><img src="https://avatars.githubusercontent.com/u/2280001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igr"><b>Igor Spasić</b></a><br><sub>&#64;igr</sub></td>
-<td align="right"><b>282</b></td>
+<td align="right"><b>283</b></td>
 <td align="right">91</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/dusanrsc"><img src="https://avatars.githubusercontent.com/u/149257819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusanrsc"><b>Dušan Rosić</b></a><br><sub>&#64;dusanrsc</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">30</td>
+<td align="right"><b>282</b></td>
+<td align="right">31</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/OfeigrTenebris"><img src="https://avatars.githubusercontent.com/u/41381682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OfeigrTenebris"><b>OfeigrTenebris</b></a><br><sub>&#64;OfeigrTenebris</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>268</b></td>
 <td align="right">6</td>
 <td><sub>Belgrade</sub></td>
 </tr>
@@ -1654,258 +1654,293 @@
 </tr>
 <tr>
 <td align="right">234</td>
+<td><a href="https://github.com/zeljkoX"><img src="https://avatars.githubusercontent.com/u/2046481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeljkoX"><b>Zeljko</b></a><br><sub>&#64;zeljkoX</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">0</td>
+<td><sub>Novi Sad, Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">235</td>
 <td><a href="https://github.com/mradovic38"><img src="https://avatars.githubusercontent.com/u/30328073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mradovic38"><b>Mihailo Radović</b></a><br><sub>&#64;mradovic38</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">235</td>
+<td align="right">236</td>
 <td><a href="https://github.com/stkeky"><img src="https://avatars.githubusercontent.com/u/16312404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stkeky"><b>Stefan Ristanović</b></a><br><sub>&#64;stkeky</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">236</td>
+<td align="right">237</td>
 <td><a href="https://github.com/alojzjakob"><img src="https://avatars.githubusercontent.com/u/17972823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alojzjakob"><b>Alojz Jakob</b></a><br><sub>&#64;alojzjakob</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">237</td>
+<td align="right">238</td>
 <td><a href="https://github.com/itechmeat"><img src="https://avatars.githubusercontent.com/u/42838667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itechmeat"><b>Serg Eroshe</b></a><br><sub>&#64;itechmeat</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">238</td>
+<td align="right">239</td>
 <td><a href="https://github.com/Lolomgrofl"><img src="https://avatars.githubusercontent.com/u/46270806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lolomgrofl"><b>Luka Vuksanović</b></a><br><sub>&#64;Lolomgrofl</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">239</td>
+<td align="right">240</td>
 <td><a href="https://github.com/Slowyn"><img src="https://avatars.githubusercontent.com/u/7250604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Slowyn"><b>Konstantin Yakushin</b></a><br><sub>&#64;Slowyn</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Serbia, Belgrade</sub></td>
 </tr>
 <tr>
-<td align="right">240</td>
+<td align="right">241</td>
 <td><a href="https://github.com/soulthreads"><img src="https://avatars.githubusercontent.com/u/314805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soulthreads"><b>Anton Lobashev</b></a><br><sub>&#64;soulthreads</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">241</td>
+<td align="right">242</td>
 <td><a href="https://github.com/Wlada"><img src="https://avatars.githubusercontent.com/u/1298077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wlada"><b>Vladimir</b></a><br><sub>&#64;Wlada</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">242</td>
+<td align="right">243</td>
 <td><a href="https://github.com/xomachine"><img src="https://avatars.githubusercontent.com/u/3051015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xomachine"><b>Dmitry Fomichov</b></a><br><sub>&#64;xomachine</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">244</td>
 <td><a href="https://github.com/nikitowsky"><img src="https://avatars.githubusercontent.com/u/14042959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikitowsky"><b>Nikita Borisovskiy</b></a><br><sub>&#64;nikitowsky</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Serbia, Belgrade</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">245</td>
 <td><a href="https://github.com/StefanKovac"><img src="https://avatars.githubusercontent.com/u/3994155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanKovac"><b>StefanKovac</b></a><br><sub>&#64;StefanKovac</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">246</td>
 <td><a href="https://github.com/blinpete"><img src="https://avatars.githubusercontent.com/u/80287662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blinpete"><b>Peter Blinov</b></a><br><sub>&#64;blinpete</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">247</td>
 <td><a href="https://github.com/Mitrichius"><img src="https://avatars.githubusercontent.com/u/7609386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mitrichius"><b>Dmitry Kolosov</b></a><br><sub>&#64;Mitrichius</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td><sub>Novi Sad</sub></td>
 </tr>
 <tr>
-<td align="right">247</td>
+<td align="right">248</td>
 <td><a href="https://github.com/alexejn"><img src="https://avatars.githubusercontent.com/u/19667729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexejn"><b>Alexej Ne</b></a><br><sub>&#64;alexejn</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade</sub></td>
 </tr>
 <tr>
-<td align="right">248</td>
+<td align="right">249</td>
 <td><a href="https://github.com/OpenSource03"><img src="https://avatars.githubusercontent.com/u/29690431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OpenSource03"><b>Dejan Žegarac</b></a><br><sub>&#64;OpenSource03</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td><sub>Serbia, Belgrade</sub></td>
 </tr>
 <tr>
-<td align="right">249</td>
+<td align="right">250</td>
 <td><a href="https://github.com/vkovic"><img src="https://avatars.githubusercontent.com/u/4613605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vkovic"><b>Vladimir Ković</b></a><br><sub>&#64;vkovic</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td><sub>Bogatić</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">251</td>
 <td><a href="https://github.com/MarkoArsenovic"><img src="https://avatars.githubusercontent.com/u/12167808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarkoArsenovic"><b>Marko Arsenovic</b></a><br><sub>&#64;MarkoArsenovic</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">252</td>
 <td><a href="https://github.com/olegcherr"><img src="https://avatars.githubusercontent.com/u/3730074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olegcherr"><b>Oleg Cherr</b></a><br><sub>&#64;olegcherr</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">253</td>
 <td><a href="https://github.com/vstruhar"><img src="https://avatars.githubusercontent.com/u/6599021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vstruhar"><b>Vladimir Struhar</b></a><br><sub>&#64;vstruhar</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">253</td>
+<td align="right">254</td>
 <td><a href="https://github.com/Ivan-Feofanov"><img src="https://avatars.githubusercontent.com/u/9822135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ivan-Feofanov"><b>Ivan Feofanov</b></a><br><sub>&#64;Ivan-Feofanov</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">254</td>
+<td align="right">255</td>
 <td><a href="https://github.com/sevdokimov"><img src="https://avatars.githubusercontent.com/u/669696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sevdokimov"><b>Sergey Evdokimov</b></a><br><sub>&#64;sevdokimov</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade</sub></td>
 </tr>
 <tr>
-<td align="right">255</td>
+<td align="right">256</td>
 <td><a href="https://github.com/AnastasiyaW"><img src="https://avatars.githubusercontent.com/u/92753226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnastasiyaW"><b>Anastasiia Butova</b></a><br><sub>&#64;AnastasiyaW</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">256</td>
+<td align="right">257</td>
 <td><a href="https://github.com/josshad"><img src="https://avatars.githubusercontent.com/u/755348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josshad"><b>Danila Gusev</b></a><br><sub>&#64;josshad</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade</sub></td>
 </tr>
 <tr>
-<td align="right">257</td>
+<td align="right">258</td>
 <td><a href="https://github.com/predmijat"><img src="https://avatars.githubusercontent.com/u/8684411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/predmijat"><b>Predrag Mijatovic</b></a><br><sub>&#64;predmijat</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade</sub></td>
 </tr>
 <tr>
-<td align="right">258</td>
+<td align="right">259</td>
 <td><a href="https://github.com/M4444"><img src="https://avatars.githubusercontent.com/u/7422442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M4444"><b>Miloš Stojanović</b></a><br><sub>&#64;M4444</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">260</td>
 <td><a href="https://github.com/symstu"><img src="https://avatars.githubusercontent.com/u/19371604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/symstu"><b>Maksym Stukalo</b></a><br><sub>&#64;symstu</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">261</td>
 <td><a href="https://github.com/erm0l0v"><img src="https://avatars.githubusercontent.com/u/1074603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erm0l0v"><b>Kirill Ermolov</b></a><br><sub>&#64;erm0l0v</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Serbia Beograd</sub></td>
 </tr>
 <tr>
-<td align="right">261</td>
+<td align="right">262</td>
+<td><a href="https://github.com/vUdav"><img src="https://avatars.githubusercontent.com/u/7684712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vUdav"><b>Valera Udav</b></a><br><sub>&#64;vUdav</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td><sub>Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">263</td>
+<td><a href="https://github.com/IntellexApps"><img src="https://avatars.githubusercontent.com/u/9035401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IntellexApps"><b>Intellex</b></a><br><sub>&#64;IntellexApps</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td><sub>Belgrade, Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">264</td>
 <td><a href="https://github.com/nenadpnc"><img src="https://avatars.githubusercontent.com/u/2998730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nenadpnc"><b>Nenad Panić</b></a><br><sub>&#64;nenadpnc</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade</sub></td>
 </tr>
 <tr>
-<td align="right">262</td>
+<td align="right">265</td>
+<td><a href="https://github.com/im95able"><img src="https://avatars.githubusercontent.com/u/16592464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/im95able"><b>Igor Mitrovic</b></a><br><sub>&#64;im95able</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td><sub>Serbia, Kragujevac</sub></td>
+</tr>
+<tr>
+<td align="right">266</td>
 <td><a href="https://github.com/Roman86"><img src="https://avatars.githubusercontent.com/u/6422343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roman86"><b>Roman Kozodoi</b></a><br><sub>&#64;Roman86</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Serbia, Novi Sad</sub></td>
 </tr>
 <tr>
-<td align="right">263</td>
+<td align="right">267</td>
 <td><a href="https://github.com/dvoyni"><img src="https://avatars.githubusercontent.com/u/694908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvoyni"><b>Sergey Dvoynikov</b></a><br><sub>&#64;dvoyni</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td><sub>Serbia, Novi Sad</sub></td>
 </tr>
 <tr>
-<td align="right">264</td>
+<td align="right">268</td>
+<td><a href="https://github.com/uros-5"><img src="https://avatars.githubusercontent.com/u/59397844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uros-5"><b>Uros Mrkobrada</b></a><br><sub>&#64;uros-5</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td><sub>Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">269</td>
 <td><a href="https://github.com/Vuk97"><img src="https://avatars.githubusercontent.com/u/38386018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vuk97"><b>Vuk Tanaskovic</b></a><br><sub>&#64;Vuk97</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">265</td>
+<td align="right">270</td>
 <td><a href="https://github.com/nilic"><img src="https://avatars.githubusercontent.com/u/6827325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilic"><b>Nebojsa Ilic</b></a><br><sub>&#64;nilic</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade, RS</sub></td>
 </tr>
 <tr>
-<td align="right">266</td>
+<td align="right">271</td>
 <td><a href="https://github.com/saxon1964"><img src="https://avatars.githubusercontent.com/u/71132278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saxon1964"><b>saxon</b></a><br><sub>&#64;saxon1964</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">267</td>
+<td align="right">272</td>
 <td><a href="https://github.com/grundiss"><img src="https://avatars.githubusercontent.com/u/2481018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grundiss"><b>Grigoriy Karelin</b></a><br><sub>&#64;grundiss</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">16</td>
 <td><sub>Mali Zvornik, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">268</td>
+<td align="right">273</td>
 <td><a href="https://github.com/baneizalfe"><img src="https://avatars.githubusercontent.com/u/2325003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baneizalfe"><b>Marko Milovanovic</b></a><br><sub>&#64;baneizalfe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">269</td>
+<td align="right">274</td>
 <td><a href="https://github.com/emil1ob01"><img src="https://avatars.githubusercontent.com/u/359926697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emil1ob01"><b>emil1ob01</b></a><br><sub>&#64;emil1ob01</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belgrade</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">275</td>
 <td><a href="https://github.com/NomGamni"><img src="https://avatars.githubusercontent.com/u/296436081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NomGamni"><b>Yulia Bezginova</b></a><br><sub>&#64;NomGamni</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -1919,7 +1954,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 270 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 275 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

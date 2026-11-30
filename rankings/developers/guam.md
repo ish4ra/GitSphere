@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/ReyBan82"><img src="https://avatars.githubusercontent.com/u/91646027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReyBan82"><b>Renante B Baniaga</b></a><br><sub>&#64;ReyBan82</sub></td>
-<td align="right"><b>67</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">147</td>
 <td><sub>Guam, United, States</sub></td>
 </tr>
@@ -163,37 +163,37 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/justjohnnyj"><img src="https://avatars.githubusercontent.com/u/177209891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjohnnyj"><b>Johnny T</b></a><br><sub>&#64;justjohnnyj</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td><sub>Guam</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/Rcarganilla"><img src="https://avatars.githubusercontent.com/u/152051437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rcarganilla"><b>Rizalyn T. Carganilla</b></a><br><sub>&#64;Rcarganilla</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/xiaden"><img src="https://avatars.githubusercontent.com/u/3605480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaden"><b>Lucian Hardy</b></a><br><sub>&#64;xiaden</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">22</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/nshoemake"><img src="https://avatars.githubusercontent.com/u/90182862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nshoemake"><b>Nick Shoemake</b></a><br><sub>&#64;nshoemake</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">7</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/Bretia56"><img src="https://avatars.githubusercontent.com/u/13797767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bretia56"><b>Bretia</b></a><br><sub>&#64;Bretia56</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
+<td><sub>Guam</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/justjohnnyj"><img src="https://avatars.githubusercontent.com/u/177209891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjohnnyj"><b>Johnny T</b></a><br><sub>&#64;justjohnnyj</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
@@ -219,17 +219,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/StoneyTi"><img src="https://avatars.githubusercontent.com/u/233216091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StoneyTi"><b>Tim</b></a><br><sub>&#64;StoneyTi</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td><sub>Guam</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/dananreginald"><img src="https://avatars.githubusercontent.com/u/179677647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dananreginald"><b>Reginald Jasper Danan</b></a><br><sub>&#64;dananreginald</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Mangilao, Guam</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/StoneyTi"><img src="https://avatars.githubusercontent.com/u/233216091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StoneyTi"><b>Tim</b></a><br><sub>&#64;StoneyTi</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Guam</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>

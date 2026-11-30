@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -207,27 +207,27 @@
 <td align="right">27</td>
 <td><img src="https://github.com/vue-stripe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vue-stripe/vue-stripe"><b>vue-stripe/vue-stripe</b></a><br><sub>Stripe Elements and Checkout as Vue components</sub></td>
 <td align="right"><b>1,125</b></td>
-<td align="right">140</td>
+<td align="right">141</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32"><b>smoochiee/Bluetooth-jammer-esp32</b></a> <sub>archived</sub><br><sub>Bluetooth jamming esp32 with nrf24l01</sub></td>
-<td align="right"><b>1,117</b></td>
+<td align="right"><b>1,119</b></td>
 <td align="right">238</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/adonespitogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonespitogo/AdoBot"><b>adonespitogo/AdoBot</b></a><br><sub>Open-source android spyware</sub></td>
-<td align="right"><b>1,076</b></td>
-<td align="right">327</td>
+<td align="right"><b>1,078</b></td>
+<td align="right">328</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/markterence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markterence/discord-quest-completer"><b>markterence/discord-quest-completer</b></a><br><sub>A Windows desktop application to complete quests on Discord without installing the full actual games.</sub></td>
-<td align="right"><b>1,013</b></td>
+<td align="right"><b>1,020</b></td>
 <td align="right">101</td>
 <td>Vue</td>
 </tr>
@@ -248,14 +248,14 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/silverbux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silverbux/laravel-angular-admin"><b>silverbux/laravel-angular-admin</b></a> <sub>archived</sub><br><sub>Laravel + Angularjs + Bootstrap + AdminLTE binded by Gulp workflow Admin Dashboard Boilerplate / Starter.</sub></td>
-<td align="right"><b>919</b></td>
+<td align="right"><b>920</b></td>
 <td align="right">403</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/sejjy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sejjy/mechabar"><b>sejjy/mechabar</b></a><br><sub>A mecha-themed Waybar configuration</sub></td>
-<td align="right"><b>888</b></td>
+<td align="right"><b>889</b></td>
 <td align="right">77</td>
 <td>CSS</td>
 </tr>
@@ -276,14 +276,14 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Noisy-boy-esp32-Bluetooth-jammer"><b>smoochiee/Noisy-boy-esp32-Bluetooth-jammer</b></a><br><sub>Bluetooth jammer using esp32 with webserver</sub></td>
-<td align="right"><b>843</b></td>
+<td align="right"><b>844</b></td>
 <td align="right">93</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/jksalcedo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jksalcedo/librefind"><b>jksalcedo/librefind</b></a><br><sub>Discover and replace proprietary apps with FOSS alternatives</sub></td>
-<td align="right"><b>833</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/qxb3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qxb3/conf"><b>qxb3/conf</b></a><br><sub>My hyprland configurations</sub></td>
-<td align="right"><b>801</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>

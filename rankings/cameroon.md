@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 27 Nov 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **16** | 28 Nov 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -126,6 +126,13 @@
 <td align="right">39</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/smswithoutborders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smswithoutborders/RelaySMS-Android"><b>smswithoutborders/RelaySMS-Android</b></a><br><sub>SWOB relies heavily on the security of the messages it transmits. We accomplish this by using tools like Android Apps w…</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">11</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -134,8 +141,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 230 stars; 15 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 177 stars; 16 attributed candidates are tracked.
+- 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

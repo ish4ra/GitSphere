@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 27 Nov 2026 | <a href="../data/PS.json">JSON</a> |
+| 🟡 Provisional | **10** | 28 Nov 2026 | <a href="../data/PS.json">JSON</a> |
 
 </div>
 
@@ -84,6 +84,13 @@
 <td align="right">44</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/skmail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skmail/vue-free-transform"><b>skmail/vue-free-transform</b></a><br><sub>VueJS Free transform tool component</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">27</td>
+<td>Vue</td>
+</tr>
 </tbody>
 </table>
 
@@ -92,8 +99,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 195 stars; 9 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 181 stars; 10 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

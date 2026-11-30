@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/MX.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/MX.json">JSON</a> |
 
 </div>
 
@@ -220,22 +220,22 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/pinyon-shift"><b>arcanite24/pinyon-shift</b></a><br><sub>A playable preview of Forza Horizon static recompilation</sub></td>
-<td align="right"><b>1,100</b></td>
+<td align="right"><b>1,107</b></td>
 <td align="right">50</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ronaldo-avalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronaldo-avalos/Maya"><b>ronaldo-avalos/Maya</b></a><br><sub>🖥️ 📱 ▶️ Wrap your iPhone screen recordings in a beautiful device frame, add cinematic zoom moments, and export ready-…</sub></td>
-<td align="right"><b>1,097</b></td>
+<td align="right"><b>1,099</b></td>
 <td align="right">62</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/kde-material-you-colors"><b>luisbocanegra/kde-material-you-colors</b></a><br><sub>Automatic color scheme generator from your wallpaper for KDE Plasma powered by Material You</sub></td>
-<td align="right"><b>1,074</b></td>
-<td align="right">21</td>
+<td align="right"><b>1,076</b></td>
+<td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-storage"><b>okhosting/awesome-storage</b></a><br><sub>A curated list of storage open source tools. Backups, redundancy, sharing, distribution, encryption, etc.</sub></td>
-<td align="right"><b>1,037</b></td>
+<td align="right"><b>1,038</b></td>
 <td align="right">71</td>
 <td>—</td>
 </tr>
@@ -276,8 +276,8 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/ElectronicCats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicCats/CatSniffer"><b>ElectronicCats/CatSniffer</b></a><br><sub>CatSniffer is an original multiprotocol and multiband board for sniffing, communicating, and attacking IoT (Internet of…</sub></td>
-<td align="right"><b>963</b></td>
-<td align="right">111</td>
+<td align="right"><b>965</b></td>
+<td align="right">112</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Monogatari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Monogatari/Monogatari"><b>Monogatari/Monogatari</b></a><br><sub>Monogatari is a simple web visual novel engine, created to bring Visual Novels to the web.</sub></td>
-<td align="right"><b>897</b></td>
+<td align="right"><b>899</b></td>
 <td align="right">128</td>
 <td>TypeScript</td>
 </tr>
@@ -346,14 +346,14 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/firefox-sweet-theme"><b>EliverLara/firefox-sweet-theme</b></a><br><sub>:candy: A dark and modern theme for firefox with vibrant colors</sub></td>
-<td align="right"><b>821</b></td>
+<td align="right"><b>822</b></td>
 <td align="right">39</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/obie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obie/claude-on-rails"><b>obie/claude-on-rails</b></a><br><sub>A development framework for Ruby on Rails developers using Claude Code, inspired by SuperClaude</sub></td>
-<td align="right"><b>817</b></td>
+<td align="right"><b>818</b></td>
 <td align="right">47</td>
 <td>Ruby</td>
 </tr>
@@ -367,8 +367,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-cyber-security"><b>okhosting/awesome-cyber-security</b></a><br><sub>A curated list of cyber security resources and tools.</sub></td>
-<td align="right"><b>807</b></td>
-<td align="right">153</td>
+<td align="right"><b>810</b></td>
+<td align="right">155</td>
 <td>—</td>
 </tr>
 <tr>

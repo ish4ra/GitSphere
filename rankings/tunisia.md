@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **61** | 27 Nov 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **62** | 27 Nov 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -275,177 +275,184 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/natalianair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/natalianair/autoruns"><b>natalianair/autoruns</b></a><br><sub>Autoruns for Windows 10/11. Manages programs that launch automatically at startup or login, letting you review, disable…</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">86</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><img src="https://github.com/SelimHorri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelimHorri/ecommerce-microservice-backend-app"><b>SelimHorri/ecommerce-microservice-backend-app</b></a><br><sub>Spring Boot microservices app with Spring Cloud, Robust and resilient backend managing e-Commerce app</sub></td>
 <td align="right"><b>315</b></td>
 <td align="right">284</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/XStoreUnlocker"><b>Zephkek/XStoreUnlocker</b></a><br><sub>DLC unlocker for Microsoft Store and Xbox PC games.</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">25</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/TikTokStreamKeyGenerator"><b>Loukious/TikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/Androspy"><b>Cyb0r9/Androspy</b></a><br><sub>Androspy framework is a Backdoor Crypter &amp; Creator with Automatic IP Poisener</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">68</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Hmzbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision"><b>Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision</b></a></td>
 <td align="right"><b>263</b></td>
 <td align="right">73</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><img src="https://github.com/bessemHmidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bessemHmidi/AngularBeans"><b>bessemHmidi/AngularBeans</b></a></td>
 <td align="right"><b>250</b></td>
 <td align="right">85</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/ispy"><b>Cyb0r9/ispy</b></a><br><sub>ispy V1.0 - Eternalblue(ms17-010)/Bluekeep(CVE-2019-0708) Scanner and exploit ( Metasploit automation )</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Afif13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Afif13/CSS-Pattern"><b>Afif13/CSS-Pattern</b></a><br><sub>A collection of background patterns powered by CSS gradients</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">8</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><img src="https://github.com/YassWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YassWorks/Ally"><b>YassWorks/Ally</b></a><br><sub>A private, provider-agnostic AI agent for your terminal.</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><img src="https://github.com/RiadhAdrani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte"><b>RiadhAdrani/slick-portfolio-svelte</b></a><br><sub>Vercel-like style portfolio template for developers.</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">116</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/hamedbaatour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamedbaatour/angularfire-lite"><b>hamedbaatour/angularfire-lite</b></a><br><sub>:zap: Lightweight library to use Firebase API with Angular</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">39</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Safemood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Safemood/discountify"><b>Safemood/discountify</b></a><br><sub>Laravel package for dynamic discounts with custom conditions.</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">20</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/Flutter-Tiktok-UI-API-Clone"><b>X-SLAYER/Flutter-Tiktok-UI-API-Clone</b></a><br><sub>Flutter Tiktok Ui clone with TikTok private API to fetch videos</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">68</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><img src="https://github.com/hxrofo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hxrofo/hotspotphisher"><b>hxrofo/hotspotphisher</b></a> <sub>archived</sub><br><sub>Turn Your Smart Phone into a Phishing Tool</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">40</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Safemood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Safemood/laravel-workflow"><b>Safemood/laravel-workflow</b></a><br><sub>Laravel package that simplifies workflows with clear actions definition and event tracking.</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">9</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/winspy"><b>Cyb0r9/winspy</b></a><br><sub>WinSpy a Windows reverse shell Backdoor creator with an Automatic IP Poisener</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">64</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Kirazul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirazul/Verome-API"><b>Kirazul/Verome-API</b></a><br><sub>A music API built with Deno for searching, streaming, and exploring music data from YouTube Music, YouTube, and Last.fm.</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/InstaPoster"><b>Ademking/InstaPoster</b></a><br><sub>🖼 Instagram Auto-Posting BOT - Post Automatically to instagram</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">74</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/code_timeline_preview"><b>X-SLAYER/code&#95;timeline&#95;preview</b></a><br><sub>Code Visualizer: Transforming Code into Engaging Visual Timelines</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/becem-gharbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/becem-gharbi/nuxt-naiveui"><b>becem-gharbi/nuxt-naiveui</b></a><br><sub>Unofficial Naive UI module for Nuxt</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">20</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/grtcdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grtcdr/startpages"><b>grtcdr/startpages</b></a> <sub>archived</sub><br><sub>A collection of startpages for your favorite browser.</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/harounchebbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harounchebbi/Mern-Stack-Crud-App"><b>harounchebbi/Mern-Stack-Crud-App</b></a><br><sub>Starter project using the MERN Stack. ⚛️</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">82</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/anis-marrouchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anis-marrouchi/chatpdf-gpt"><b>anis-marrouchi/chatpdf-gpt</b></a><br><sub>ChatPDF-GPT is an innovative chat interface application powered by LangChain and OpenAI, allowing users to upload and c…</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">37</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/MohamedNourTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedNourTN/Terminator"><b>MohamedNourTN/Terminator</b></a><br><sub>Terminator metasploit payload generator</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">62</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/SkillPrompts"><b>Ademking/SkillPrompts</b></a><br><sub>A browser extension to create, organize, and reuse customizable AI prompts across multiple AI chat platforms for faster…</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 </tbody>
@@ -456,8 +463,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 182 stars; 61 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 174 stars; 62 attributed candidates are tracked.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

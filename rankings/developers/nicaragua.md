@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/Requenez-Diaz"><img src="https://avatars.githubusercontent.com/u/95236561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Requenez-Diaz"><b>Requenez</b></a><br><sub>&#64;Requenez-Diaz</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><sub>Nueva Guinea, RAAS, Nicaragua</sub></td>
 </tr>
 <tr>
@@ -557,14 +557,14 @@
 <td align="right">77</td>
 <td><a href="https://github.com/xKendoVul"><img src="https://avatars.githubusercontent.com/u/125937483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xKendoVul"><b>Hadyi Dávila</b></a><br><sub>&#64;xKendoVul</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/Alvinferdeveloper"><img src="https://avatars.githubusercontent.com/u/112996444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvinferdeveloper"><b>Albin Fernandez</b></a><br><sub>&#64;Alvinferdeveloper</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Leon, Nicaragua</sub></td>
 </tr>
 <tr>
@@ -1726,7 +1726,7 @@
 <td align="right">244</td>
 <td><a href="https://github.com/Walter-Gaitan"><img src="https://avatars.githubusercontent.com/u/66103278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Walter-Gaitan"><b>Walter Gaitan</b></a><br><sub>&#64;Walter-Gaitan</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">41</td>
+<td align="right">43</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
@@ -2020,7 +2020,7 @@
 <td align="right">286</td>
 <td><a href="https://github.com/Geanrm30"><img src="https://avatars.githubusercontent.com/u/211568769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geanrm30"><b>Geanfranco Rodriguez</b></a><br><sub>&#64;Geanrm30</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>

@@ -156,17 +156,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/Pandede"><img src="https://avatars.githubusercontent.com/u/38829000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pandede"><b>Pandede</b></a><br><sub>&#64;Pandede</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">42</td>
+<td><sub>Macao</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/mugpeng"><img src="https://avatars.githubusercontent.com/u/52995448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mugpeng"><b>Peng</b></a><br><sub>&#64;mugpeng</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">129</td>
 <td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/Pandede"><img src="https://avatars.githubusercontent.com/u/38829000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pandede"><b>Pandede</b></a><br><sub>&#64;Pandede</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">42</td>
-<td><sub>Macao</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sou350121"><b>KenSou</b></a><br><sub>&#64;sou350121</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>42</b></td>
 <td align="right">62</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -2188,7 +2188,7 @@
 <td align="right">310</td>
 <td><a href="https://github.com/Ivyhutting"><img src="https://avatars.githubusercontent.com/u/200253935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ivyhutting"><b>Init Iris</b></a><br><sub>&#64;Ivyhutting</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Macao</sub></td>
 </tr>
 <tr>

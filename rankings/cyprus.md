@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/CY.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/CY.json">JSON</a> |
 
 </div>
 
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/dgutov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgutov/diff-hl"><b>dgutov/diff-hl</b></a><br><sub>Emacs package for highlighting uncommitted changes</sub></td>
-<td align="right"><b>1,123</b></td>
+<td align="right"><b>1,124</b></td>
 <td align="right">74</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardDNS"><b>AdguardTeam/AdGuardDNS</b></a><br><sub>Public DNS resolver that protects you from ad trackers</sub></td>
-<td align="right"><b>971</b></td>
+<td align="right"><b>973</b></td>
 <td align="right">83</td>
 <td>Go</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForWindows"><b>AdguardTeam/AdguardForWindows</b></a><br><sub>AdGuard for Windows open bug tracker</sub></td>
-<td align="right"><b>911</b></td>
+<td align="right"><b>910</b></td>
 <td align="right">85</td>
 <td>—</td>
 </tr>
@@ -234,14 +234,14 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/denote"><b>protesilaos/denote</b></a><br><sub>Efficient file-naming scheme to organise files and write notes with Emacs</sub></td>
-<td align="right"><b>880</b></td>
+<td align="right"><b>881</b></td>
 <td align="right">96</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/sudoguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudoguy/tiktokpy"><b>sudoguy/tiktokpy</b></a><br><sub>Tool for automated TikTok interactions</sub></td>
-<td align="right"><b>878</b></td>
+<td align="right"><b>879</b></td>
 <td align="right">165</td>
 <td>Python</td>
 </tr>
@@ -695,17 +695,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/TerminatorZ"><b>blackhatethicalhacking/TerminatorZ</b></a><br><sub>TerminatorZ is a highly sophisticated and efficient Offensive CVE Exploitation Framework that scans for top potential v…</sub></td>
+<td align="right"><b>333</b></td>
+<td align="right">47</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForMac"><b>AdguardTeam/AdguardForMac</b></a><br><sub>Open bug tracker for Mac version of AdGuard</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">18</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/TerminatorZ"><b>blackhatethicalhacking/TerminatorZ</b></a><br><sub>TerminatorZ is a highly sophisticated and efficient Offensive CVE Exploitation Framework that scans for top potential v…</sub></td>
-<td align="right"><b>332</b></td>
-<td align="right">47</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/Bug_Bounty_Tools_and_Methodology"><b>blackhatethicalhacking/Bug&#95;Bounty&#95;Tools&#95;and&#95;Methodology</b></a><br><sub>Bug Bounty Tools used on Twitch - Recon</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">85</td>
 <td>—</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 327 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 328 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

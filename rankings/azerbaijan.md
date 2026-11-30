@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 27 Nov 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **21** | 27 Nov 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -38,22 +38,22 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/sabuhish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabuhish/fastapi-mail"><b>sabuhish/fastapi-mail</b></a><br><sub>Fastapi mail system sending mails(individual, bulk) attachments(individual, bulk)</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,018</b></td>
 <td align="right">110</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Theyka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Theyka/Turnstile-Solver"><b>Theyka/Turnstile-Solver</b></a><br><sub>Python-based turnstile solver using the patchright library, featuring multi-threaded execution, API integration, and su…</sub></td>
-<td align="right"><b>988</b></td>
-<td align="right">235</td>
+<td align="right"><b>991</b></td>
+<td align="right">234</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/slash"><b>theahmadov/slash</b></a><br><sub>The Slash OSINT Tool</sub></td>
-<td align="right"><b>764</b></td>
-<td align="right">119</td>
+<td align="right"><b>765</b></td>
+<td align="right">120</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -107,69 +107,62 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/dungkumar71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dungkumar71/autodesk-flame"><b>dungkumar71/autodesk-flame</b></a><br><sub>Autodesk Flame for Windows 10/11. Composites VFX shots, grades footage and finishes edits in a node-based timeline, let…</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/bunpod"><b>kamranbekirovyz/bunpod</b></a><br><sub>🎙️ Podcast player with Material 3 Expressive &amp; Flutter</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">32</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><img src="https://github.com/tomipiriyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomipiriyev/Loko"><b>tomipiriyev/Loko</b></a><br><sub>Tiny GPS tracker with LoraWAN</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">50</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><img src="https://github.com/AfigAliyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AfigAliyev/Cinemax"><b>AfigAliyev/Cinemax</b></a><br><sub>Cinemax is a Movies &amp; TV Shows application for Android.</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">29</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><img src="https://github.com/tislib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tislib/apibrew"><b>tislib/apibrew</b></a><br><sub>APIBrew is Low code software to automate building CRUDs from yaml files</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">8</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack"><b>Kenan2000/CDDA-Structured-Kenan-Modpack</b></a><br><sub>Kenan&#39;s personal modpack for Cataclysm - Dark Days Ahead</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">65</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><img src="https://github.com/EminYahyayev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EminYahyayev/udacity-popular-movies"><b>EminYahyayev/udacity-popular-movies</b></a><br><sub>Android developer nanodegree, Projects 1 &amp; 2: Popular Movies app</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">111</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/Otopack-Mods-Updates"><b>Kenan2000/Otopack-Mods-Updates</b></a><br><sub>The Otopack soundpack for Cataclysm - Dark Days Ahead that i will try to maintain from now on and make some new small u…</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><img src="https://github.com/telman03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telman03/gocraft"><b>telman03/gocraft</b></a><br><sub>Create Go projects faster → Auth, DB, gRPC, Docker, Swagger, and monitoring included.</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/vector"><b>theahmadov/vector</b></a><br><sub>Open source osint project.</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">30</td>
@@ -183,8 +176,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 191 stars; 22 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 191 stars; 21 attributed candidates are tracked.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

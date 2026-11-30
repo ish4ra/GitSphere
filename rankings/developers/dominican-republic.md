@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 24 Nov 2026 | <a href="../../data/developers/DO.json">JSON</a> |
+| 🟡 Provisional | **410** | 25 Nov 2026 | <a href="../../data/developers/DO.json">JSON</a> |
 
 </div>
 
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/DannyFeliz"><img src="https://avatars.githubusercontent.com/u/5460365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DannyFeliz"><b>Danny Feliz</b></a><br><sub>&#64;DannyFeliz</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">247</td>
 <td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
@@ -107,16 +107,16 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Jadhielv"><img src="https://avatars.githubusercontent.com/u/24376900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jadhielv"><b>Jadhiel Vélez</b></a><br><sub>&#64;Jadhielv</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">43</td>
+<td><a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevRojo"><b>Kevin Rojo</b></a><br><sub>&#64;KevRojo</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">11</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevRojo"><b>Kevin Rojo</b></a><br><sub>&#64;KevRojo</sub></td>
+<td><a href="https://github.com/Jadhielv"><img src="https://avatars.githubusercontent.com/u/24376900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jadhielv"><b>Jadhiel Vélez</b></a><br><sub>&#64;Jadhielv</sub></td>
 <td align="right"><b>218</b></td>
-<td align="right">11</td>
+<td align="right">43</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/javisperez"><img src="https://avatars.githubusercontent.com/u/4766570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javisperez"><b>Javis V. Pérez</b></a><br><sub>&#64;javisperez</sub></td>
-<td align="right"><b>98</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">58</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>

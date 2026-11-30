@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/EE.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/EE.json">JSON</a> |
 
 </div>
 
@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/icon-sets"><b>iconify/icon-sets</b></a><br><sub>200+ open source icon sets. Icons are validated, cleaned up, optimised, ready to render as SVG. Updated automatically s…</sub></td>
 <td align="right"><b>1,091</b></td>
-<td align="right">99</td>
+<td align="right">100</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -339,23 +339,23 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/martinpaljak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinpaljak/GlobalPlatformPro"><b>martinpaljak/GlobalPlatformPro</b></a><br><sub>Manage applets and keys on JavaCard-s like a pro 🌐 🔐</sub></td>
-<td align="right"><b>962</b></td>
+<td align="right"><b>961</b></td>
 <td align="right">255</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
+<td align="right"><b>958</b></td>
+<td align="right">85</td>
+<td>Markdown</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/x86CSS"><b>rebane2001/x86CSS</b></a><br><sub>x86CSS is a working CSS-only x86 CPU/emulator/computer. No JavaScript required.</sub></td>
 <td align="right"><b>944</b></td>
 <td align="right">24</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>935</b></td>
-<td align="right">82</td>
-<td>Markdown</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -375,7 +375,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/zendtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zendtech/ZendOptimizerPlus"><b>zendtech/ZendOptimizerPlus</b></a></td>
 <td align="right"><b>910</b></td>
-<td align="right">141</td>
+<td align="right">140</td>
 <td>C</td>
 </tr>
 <tr>
@@ -395,28 +395,28 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/wp-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wp-statistics/GeoLite2-City"><b>wp-statistics/GeoLite2-City</b></a><br><sub>Free MaxMind GeoLite2-City database for IP geolocation. Auto-updated, served via jsDelivr CDN. No API keys required.</sub></td>
-<td align="right"><b>889</b></td>
-<td align="right">99</td>
+<td align="right"><b>891</b></td>
+<td align="right">101</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/nordic-institute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nordic-institute/X-Road"><b>nordic-institute/X-Road</b></a><br><sub>Source code of the X-Road® data exchange layer software</sub></td>
-<td align="right"><b>881</b></td>
+<td align="right"><b>880</b></td>
 <td align="right">278</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/srcnalt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srcnalt/OpenAI-Unity"><b>srcnalt/OpenAI-Unity</b></a><br><sub>An unofficial OpenAI Unity Package that aims to help you use OpenAI API directly in Unity Game engine.</sub></td>
-<td align="right"><b>841</b></td>
+<td align="right"><b>842</b></td>
 <td align="right">169</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/tonl-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonl-dev/tonl"><b>tonl-dev/tonl</b></a><br><sub>TONL (Token-Optimized Notation Language)</sub></td>
-<td align="right"><b>833</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">35</td>
 <td>TypeScript</td>
 </tr>
@@ -444,14 +444,14 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/Teamweek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teamweek/instadate"><b>Teamweek/instadate</b></a><br><sub>A minimal high performance date library for Node.js and Browser</sub></td>
-<td align="right"><b>786</b></td>
+<td align="right"><b>785</b></td>
 <td align="right">30</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/carlrannaberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrannaberg/claudekit"><b>carlrannaberg/claudekit</b></a><br><sub>A toolkit of custom commands, hooks, and utilities for Claude Code</sub></td>
-<td align="right"><b>762</b></td>
+<td align="right"><b>763</b></td>
 <td align="right">114</td>
 <td>TypeScript</td>
 </tr>

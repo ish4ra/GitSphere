@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 23 Nov 2026 | <a href="../../data/contributors/GS.json">JSON</a> |
+| 🟡 Provisional | **3** | 29 Nov 2026 | <a href="../../data/contributors/GS.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>23 Nov 2025</b> to <b>23 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>30 Nov 2025</b> to <b>30 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Voblit"><img src="https://avatars.githubusercontent.com/u/246580686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Voblit"><b>Voblit</b></a><br><sub>&#64;Voblit · 8 followers</sub></td>
-<td align="right"><b>568</b></td>
-<td align="right">533</td>
+<td align="right"><b>573</b></td>
+<td align="right">539</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">7</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/PK.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/PK.json">JSON</a> |
 
 </div>
 
@@ -493,70 +493,70 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/codex-cli-best-practice"><b>shanraisshan/codex-cli-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes codex perfect</sub></td>
-<td align="right"><b>1,034</b></td>
+<td align="right"><b>1,038</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Enclavely.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Enclavely/tailor"><b>Enclavely/tailor</b></a><br><sub>Build beautiful page layouts quickly and easily using your favourite WordPress theme.</sub></td>
-<td align="right"><b>1,032</b></td>
+<td align="right"><b>1,031</b></td>
 <td align="right">98</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/production-grade-agentic-system"><b>FareedKhan-dev/production-grade-agentic-system</b></a><br><sub>Core 7 layers of production grade agentic system</sub></td>
-<td align="right"><b>1,025</b></td>
+<td align="right"><b>1,026</b></td>
 <td align="right">240</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/meerilahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meerilahi/Books-Collection"><b>meerilahi/Books-Collection</b></a><br><sub>This repository contains a collection of books I have downloaded related to &#42;&#42;Mathematics&#42;&#42;, &#42;&#42;Artificial Intelligence…</sub></td>
+<td align="right"><b>1,022</b></td>
+<td align="right">355</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/ranahaani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranahaani/GNews"><b>ranahaani/GNews</b></a><br><sub>A Happy and lightweight Python Package that Provides an API to search for articles on Google News and returns a JSON re…</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,018</b></td>
 <td align="right">150</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Rykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rykode/GodotHub"><b>Rykode/GodotHub</b></a><br><sub>What if Unity Hub and GitHub Desktop had a Baby but its Adopted? Yeah..</sub></td>
-<td align="right"><b>1,001</b></td>
+<td align="right"><b>1,005</b></td>
 <td align="right">44</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">73</td>
-<td><img src="https://github.com/meerilahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meerilahi/Books-Collection"><b>meerilahi/Books-Collection</b></a><br><sub>This repository contains a collection of books I have downloaded related to &#42;&#42;Mathematics&#42;&#42;, &#42;&#42;Artificial Intelligence…</sub></td>
-<td align="right"><b>992</b></td>
-<td align="right">347</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">74</td>
-<td><img src="https://github.com/evildevill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evildevill/Devil"><b>evildevill/Devil</b></a><br><sub>Devil is a tool that is basically made for facebook to Hack target accounts , BruteForce Attack , grab friendlist accou…</sub></td>
-<td align="right"><b>988</b></td>
-<td align="right">141</td>
+<td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
+<td align="right"><b>989</b></td>
+<td align="right">240</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
-<td align="right"><b>978</b></td>
-<td align="right">237</td>
+<td><img src="https://github.com/evildevill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evildevill/Devil"><b>evildevill/Devil</b></a><br><sub>Devil is a tool that is basically made for facebook to Hack target accounts , BruteForce Attack , grab friendlist accou…</sub></td>
+<td align="right"><b>989</b></td>
+<td align="right">141</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/streetwriters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetwriters/notesnook-sync-server"><b>streetwriters/notesnook-sync-server</b></a><br><sub>Sync server for Notesnook (self-hosting in alpha)</sub></td>
-<td align="right"><b>959</b></td>
+<td align="right"><b>962</b></td>
 <td align="right">80</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/hash3liZer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hash3liZer/SillyRAT"><b>hash3liZer/SillyRAT</b></a><br><sub>A Python based RAT 🐀 (Remote Access Trojan) for getting reverse shell 🖥️</sub></td>
-<td align="right"><b>945</b></td>
+<td align="right"><b>946</b></td>
 <td align="right">176</td>
 <td>Python</td>
 </tr>
@@ -577,14 +577,14 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/bc160201983.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port"><b>bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port</b></a><br><sub>Uncharted: The Nathan Drake Collection PC port (no game files)</sub></td>
-<td align="right"><b>882</b></td>
-<td align="right">30</td>
+<td align="right"><b>893</b></td>
+<td align="right">31</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/gdm-settings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdm-settings/gdm-settings"><b>gdm-settings/gdm-settings</b></a><br><sub>A settings app for GNOME&#39;s Login Manager, GDM</sub></td>
-<td align="right"><b>872</b></td>
+<td align="right"><b>873</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>
@@ -626,14 +626,14 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/msrbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msrbuilds/elementor-mcp"><b>msrbuilds/elementor-mcp</b></a><br><sub>WordPress MCP server with 234 Free tools and 547 total with Pro for building pages, managing content, and operating you…</sub></td>
-<td align="right"><b>775</b></td>
+<td align="right"><b>774</b></td>
 <td align="right">164</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/github_"><b>byted-technologies/github&#95;</b></a><br><sub>Official Fractal Compute Orchestrations ecosystem hub (v3.1 non-commercial source-available): FractalWorkspace, Fractal…</sub></td>
-<td align="right"><b>773</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>

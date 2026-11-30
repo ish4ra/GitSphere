@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><a href="https://github.com/JeCodeLeSoir"><img src="https://avatars.githubusercontent.com/u/904182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeCodeLeSoir"><b>Aurélien</b></a><br><sub>&#64;JeCodeLeSoir</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Réunion</sub></td>
 </tr>
 <tr>

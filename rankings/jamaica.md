@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 27 Nov 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **20** | 27 Nov 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/CSSFontFace-Exploit"><b>ntfargo/CSSFontFace-Exploit</b></a> <sub>archived</sub><br><sub>WebKit CSSFontFace UAF exploit for PlayStation 4/5</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">85</td>
 <td>JavaScript</td>
 </tr>
@@ -154,6 +154,13 @@
 <td align="right">38</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/profConradi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/profConradi/eigenfish"><b>profConradi/eigenfish</b></a><br><sub># Eigenfish Ideas by the wonderful &#91;&quot;Computational Discovery on Jupyter&quot;&#93;(https://computational-discovery-on-jupyter.gi…</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">12</td>
+<td>Jupyter Notebook</td>
+</tr>
 </tbody>
 </table>
 
@@ -162,8 +169,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 183 stars; 19 attributed candidates are tracked.
-- 52 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 178 stars; 20 attributed candidates are tracked.
+- 50 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

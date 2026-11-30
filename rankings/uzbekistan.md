@@ -150,149 +150,149 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/creative-director-skill"><b>smixs/creative-director-skill</b></a><br><sub>World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Ca…</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">67</td>
+<td align="right"><b>327</b></td>
+<td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/Hubblue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hubblue/languagetool"><b>Hubblue/languagetool</b></a><br><sub>Languagetool for Windows 10/11. Checks your writing for grammar, spelling and style errors in over 25 languages, then s…</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/judy-plus1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judy-plus1/steam-family"><b>judy-plus1/steam-family</b></a><br><sub>Steam Family for Windows 10/11. Manages a shared Steam library across family members with separate save files and paren…</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/luis-wu-1998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luis-wu-1998/rebelle-8"><b>luis-wu-1998/rebelle-8</b></a><br><sub>Rebelle 8 for Windows 10/11. Paints watercolor, oil and acrylic artwork with realistic wet-on-wet blending, drips and c…</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/iva-agent"><b>smixs/iva-agent</b></a><br><sub>AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">69</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">21</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/python-darslar"><b>anvarnarz/python-darslar</b></a><br><sub>Dasturlash asoslari darslari</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">204</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/nixos-config-reborn"><b>Andrey0189/nixos-config-reborn</b></a><br><sub>❄️ Ampersand&#39;s redesigned NixOS Config</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">30</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">23</td>
 <td><img src="https://github.com/kugaevsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kugaevsky/mousetrap-rails"><b>kugaevsky/mousetrap-rails</b></a><br><sub>Rails gem for handling keyboard shortcuts via mousetrap javascript library</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">7</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">24</td>
 <td><img src="https://github.com/MaxFour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaxFour/Music-Player"><b>MaxFour/Music-Player</b></a><br><sub>Lightweight and Material designed Music Player</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">70</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">25</td>
 <td><img src="https://github.com/getspherelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/getspherelabs/anypass-kmp"><b>getspherelabs/anypass-kmp</b></a><br><sub>AnyPass: A Compose Multiplatform app for your all-in-one password manager</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">32</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">26</td>
 <td><img src="https://github.com/akhatkulov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akhatkulov/InstaCracker-CLI"><b>akhatkulov/InstaCracker-CLI</b></a><br><sub>Instagram password cracker - CLI</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">97</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">27</td>
 <td><img src="https://github.com/XusinboyBekchanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XusinboyBekchanov/VisualFBEditor"><b>XusinboyBekchanov/VisualFBEditor</b></a><br><sub>IDE for FreeBasic</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">49</td>
 <td>FreeBASIC</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">28</td>
 <td><img src="https://github.com/mukhriddin-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mukhriddin-dev/mukhriddin-dev"><b>mukhriddin-dev/mukhriddin-dev</b></a></td>
 <td align="right"><b>234</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">29</td>
 <td><img src="https://github.com/S1lentium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S1lentium/IPTools"><b>S1lentium/IPTools</b></a><br><sub>PHP Library for manipulating network addresses (IPv4 and IPv6)</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">55</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">30</td>
 <td><img src="https://github.com/unix3dgforce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unix3dgforce/lpunpack"><b>unix3dgforce/lpunpack</b></a><br><sub>command-line tool for extracting partition images from super</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Jumabek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jumabek/darknet_scripts"><b>Jumabek/darknet&#95;scripts</b></a><br><sub>Auxilary scripts to work with (YOLO) darknet deep learning famework. AKA -&gt; How to generate YOLO anchors?</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">89</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">32</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/humanizer-ru"><b>smixs/humanizer-ru</b></a><br><sub>Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и про…</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">33</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/skill-conductor"><b>smixs/skill-conductor</b></a><br><sub>Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, cross-family-calibrated…</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">34</td>
 <td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">71</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">35</td>
 <td><img src="https://github.com/bendikv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bendikv/simple-range-view"><b>bendikv/simple-range-view</b></a><br><sub>SimpleRangeView is custom view component for Android, that provides for the selection of a range</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">34</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">36</td>
 <td><img src="https://github.com/selectel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selectel/sql-battleships"><b>selectel/sql-battleships</b></a><br><sub>&#91;Community&#93; Play Battleships on PostgreSQL</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">7</td>
 <td>PLpgSQL</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/shrubb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shrubb/latent-pose-reenactment"><b>shrubb/latent-pose-reenactment</b></a><br><sub>The authors&#39; implementation of the &quot;Neural Head Reenactment with Latent Pose Descriptors&quot; (CVPR 2020) paper.</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">35</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/abdurakhmonoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdurakhmonoff/data-structures-and-algorithms-kotlin"><b>abdurakhmonoff/data-structures-and-algorithms-kotlin</b></a><br><sub>Implementation and explanation of Data Structures and Algorithms (DSA) in Kotlin programming language</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">65</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/osint-skill"><b>smixs/osint-skill</b></a><br><sub>OSINT Skill for AI agents (Claude Code, OpenClaw, Codex, OpenCode) — from a name to a scored dossier with psychoprofile…</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">19</td>
+<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -302,8 +302,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 185 stars; 39 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 174 stars; 39 attributed candidates are tracked.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

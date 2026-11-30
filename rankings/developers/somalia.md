@@ -74,13 +74,13 @@
 <td align="right">8</td>
 <td><a href="https://github.com/LibanMoo"><img src="https://avatars.githubusercontent.com/u/189236186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LibanMoo"><b>Liban Hussein</b></a><br><sub>&#64;LibanMoo</sub></td>
 <td align="right"><b>256</b></td>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><sub>Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/halac"><img src="https://avatars.githubusercontent.com/u/5058076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halac"><b>Abdirisak Mohamed</b></a><br><sub>&#64;halac</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>252</b></td>
 <td align="right">17</td>
 <td><sub>Hargeisa, Somaliland</sub></td>
 </tr>

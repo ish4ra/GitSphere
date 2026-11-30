@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/Hashem-Buzer"><img src="https://avatars.githubusercontent.com/u/39719490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hashem-Buzer"><b>Hashem Buzer</b></a><br><sub>&#64;Hashem-Buzer</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Benghazi, Libya</sub></td>
 </tr>
 <tr>

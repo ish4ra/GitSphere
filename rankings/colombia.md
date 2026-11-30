@@ -116,41 +116,41 @@
 <td align="right">14</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-jsgames"><b>proyecto26/awesome-jsgames</b></a><br><sub>A curated list of awesome JavaScript Games 🎮</sub></td>
 <td align="right"><b>997</b></td>
-<td align="right">131</td>
+<td align="right">133</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/savq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/savq/melange-nvim"><b>savq/melange-nvim</b></a><br><sub>🗡️ Warm color scheme for Neovim and beyond</sub></td>
-<td align="right"><b>993</b></td>
+<td align="right"><b>995</b></td>
 <td align="right">82</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/Blueprint"><b>jahirfiquitiva/Blueprint</b></a><br><sub>Free, feature-rich, easily customizable Android dashboard for icon packs</sub></td>
-<td align="right"><b>947</b></td>
-<td align="right">179</td>
+<td align="right"><b>950</b></td>
+<td align="right">180</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold-3"><b>aqlaboratory/openfold-3</b></a><br><sub>A fully open source biomolecular structure prediction model based on AlphaFold3</sub></td>
-<td align="right"><b>933</b></td>
+<td align="right"><b>937</b></td>
 <td align="right">193</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/rohaquinlop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohaquinlop/complexipy"><b>rohaquinlop/complexipy</b></a><br><sub>Blazingly fast cognitive complexity analysis for Python, written in Rust.</sub></td>
-<td align="right"><b>928</b></td>
+<td align="right"><b>931</b></td>
 <td align="right">30</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/proteinnet"><b>aqlaboratory/proteinnet</b></a><br><sub>Standardized data set for machine learning of protein structure</sub></td>
-<td align="right"><b>921</b></td>
+<td align="right"><b>922</b></td>
 <td align="right">137</td>
 <td>Python</td>
 </tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/scastillo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scastillo/not-youtube-dl"><b>scastillo/not-youtube-dl</b></a><br><sub>This is not youtube-dl</sub></td>
 <td align="right"><b>877</b></td>
-<td align="right">322</td>
+<td align="right">321</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -178,8 +178,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/elpapi42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elpapi42/pi-observational-memory"><b>elpapi42/pi-observational-memory</b></a><br><sub>Make Pi sessions feel endless</sub></td>
-<td align="right"><b>764</b></td>
-<td align="right">107</td>
+<td align="right"><b>765</b></td>
+<td align="right">108</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/Valdes-Tresanco-MS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Valdes-Tresanco-MS/gmx_MMPBSA"><b>Valdes-Tresanco-MS/gmx&#95;MMPBSA</b></a><br><sub>gmx&#95;MMPBSA is a new tool based on AMBER&#39;s MMPBSA.py aiming to perform end-state free energy calculations with GROMACS f…</sub></td>
 <td align="right"><b>335</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -576,150 +576,150 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/ercanturner163.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ercanturner163/minitool-partition-wizard"><b>ercanturner163/minitool-partition-wizard</b></a><br><sub>Minitool Partition Wizard for Windows 10/11. Resizes, moves, merges and converts disk partitions without losing data, a…</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><img src="https://github.com/dloperab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dloperab/PyImageSearch-CV-DL-CrashCourse"><b>dloperab/PyImageSearch-CV-DL-CrashCourse</b></a><br><sub>Repository for PyImageSearch Crash Course on Computer Vision and Deep Learning</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">200</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/rgn"><b>aqlaboratory/rgn</b></a><br><sub>Recurrent Geometric Networks for end-to-end differentiable learning of protein structure</sub></td>
 <td align="right"><b>323</b></td>
-<td align="right">83</td>
+<td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/aFelipeSP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aFelipeSP/pdfme"><b>aFelipeSP/pdfme</b></a><br><sub>Make PDFs easily</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/lakebuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakebuild/eventide-blackhole"><b>lakebuild/eventide-blackhole</b></a><br><sub>Eventide Blackhole for Windows 10/11. Applies lush reverb and delay effects to audio tracks, letting musicians and soun…</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/mergelooplab03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mergelooplab03/kdenlive"><b>mergelooplab03/kdenlive</b></a><br><sub>Kdenlive for Windows 10/11. Edits multi-track video projects with timeline trimming, transitions, effects and audio mix…</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/brenda-pro09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenda-pro09/nvidia-geforce-experience"><b>brenda-pro09/nvidia-geforce-experience</b></a><br><sub>Nvidia Geforce Experience for Windows 10/11. Captures gameplay clips and streams, applies optimized game settings autom…</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/high-free-bear03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/high-free-bear03/serif-affinity-publisher-2"><b>high-free-bear03/serif-affinity-publisher-2</b></a><br><sub>Serif Affinity Publisher 2 for Windows 10/11. Designs and lays out magazines, brochures, posters and books with master…</sub></td>
-<td align="right"><b>316</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/Labdev8726.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Labdev8726/arturia-pigments"><b>Labdev8726/arturia-pigments</b></a><br><sub>Arturia Pigments for Windows 10/11. Designs layered synth patches by blending wavetable, virtual analog, sample and gra…</sub></td>
-<td align="right"><b>316</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">89</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Edu4rdSHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edu4rdSHL/tor-router"><b>Edu4rdSHL/tor-router</b></a><br><sub>A tool that allows you to make TOR your default gateway and send all internet connections under TOR (as transparent pro…</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">65</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">84</td>
 <td><img src="https://github.com/srcolinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srcolinas/roadmap-to-AI"><b>srcolinas/roadmap-to-AI</b></a></td>
 <td align="right"><b>312</b></td>
 <td align="right">72</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">85</td>
 <td><img src="https://github.com/jamesmullenbach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamesmullenbach/caml-mimic"><b>jamesmullenbach/caml-mimic</b></a><br><sub>multilabel classification of EHR notes</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">127</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">86</td>
 <td><img src="https://github.com/juan-csv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juan-csv/face_liveness_detection-Anti-spoofing"><b>juan-csv/face&#95;liveness&#95;detection-Anti-spoofing</b></a><br><sub>face liveness detection activate, the script asks the person to generate an action, for example one of the actions they…</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">81</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">87</td>
 <td><img src="https://github.com/medevorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medevorg/nodetskeleton"><b>medevorg/nodetskeleton</b></a><br><sub>A NodeJS Skeleton based in Clean Architecture to use TypeScript with ExpressJS, KoaJS or any other web server framework…</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">32</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">88</td>
 <td><img src="https://github.com/cs3157.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cs3157/recitations"><b>cs3157/recitations</b></a><br><sub>Recitation notes for cs3157, the C systems programming course with a narrative</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">218</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">89</td>
 <td><img src="https://github.com/rmunate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmunate/SpellNumber"><b>rmunate/SpellNumber</b></a><br><sub>🔢 Convert Numbers to Words Effortlessly in Laravel! 🌟🔠 Say goodbye to complex coding! This ingenious library, seamle…</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">49</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">90</td>
 <td><img src="https://github.com/cabol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cabol/shards"><b>cabol/shards</b></a><br><sub>Partitioned ETS tables for Erlang and Elixir</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">36</td>
 <td>Erlang</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">91</td>
 <td><img src="https://github.com/andresilvagomez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresilvagomez/Localize"><b>andresilvagomez/Localize</b></a><br><sub>Localize is a framework writed in swift to localize your projects easier improves i18n, including storyboards and strin…</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">49</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">92</td>
 <td><img src="https://github.com/juanbeniteza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbeniteza/django-rest-framework-crud"><b>juanbeniteza/django-rest-framework-crud</b></a><br><sub>Simple CRUD REST API with Python Django Rest Framework</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">188</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">93</td>
 <td><img src="https://github.com/nivandres.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nivandres/intl-t"><b>nivandres/intl-t</b></a><br><sub>A Fully-Typed Object-Based i18n Translation Library</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">94</td>
 <td><img src="https://github.com/robertoardila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertoardila/support-unity-memoryprofiler"><b>robertoardila/support-unity-memoryprofiler</b></a><br><sub>Extension for the existing Unity memory profiler project</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">68</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/teffcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teffcode/sass-workshop"><b>teffcode/sass-workshop</b></a><br><sub>🎨 MedellinCSS Community 🎨 Slides: https://goo.gl/88Fynk</sub></td>
+<td align="right"><b>281</b></td>
+<td align="right">139</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/Gothsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gothsec/dark-minimal"><b>Gothsec/dark-minimal</b></a><br><sub>Official Astro theme portfolio template built with React, TypeScript &amp; Tailwind CSS. Handcrafted with Figma.</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">155</td>
+<td>Astro</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/npmsearch"><b>nodesource/npmsearch</b></a> <sub>archived</sub><br><sub>blazing fast npm search utility</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">29</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/fugazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fugazi/test-automation-skills-agents"><b>fugazi/test-automation-skills-agents</b></a><br><sub>A practical library of agents, instructions, and skills designed specifically for QA Automation Engineers, focusing on…</sub></td>
+<td align="right"><b>273</b></td>
+<td align="right">54</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/Tulpep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tulpep/SDelete-Gui"><b>Tulpep/SDelete-Gui</b></a><br><sub>Secure delete files with right click. GUI for Sysinternals SDelete tool</sub></td>
+<td align="right"><b>273</b></td>
+<td align="right">32</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/esbanarango.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esbanarango/Competitive-Programming"><b>esbanarango/Competitive-Programming</b></a><br><sub>My solutions from different contests and online judges.</sub></td>
+<td align="right"><b>268</b></td>
+<td align="right">35</td>
+<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 283 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 268 stars; 144 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

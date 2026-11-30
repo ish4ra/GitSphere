@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/ZA.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/ZA.json">JSON</a> |
 
 </div>
 
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/AlexvZyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexvZyl/nordic.nvim"><b>AlexvZyl/nordic.nvim</b></a><br><sub>🌒 Nord for Neovim, but warmer and darker. Supports a variety of plugins and other platforms.</sub></td>
-<td align="right"><b>1,078</b></td>
+<td align="right"><b>1,082</b></td>
 <td align="right">70</td>
 <td>Lua</td>
 </tr>
@@ -193,20 +193,20 @@
 <td align="right">25</td>
 <td><img src="https://github.com/stackworx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stackworx/formik-mui"><b>stackworx/formik-mui</b></a><br><sub>Bindings for using Formik with Material-UI</sub></td>
 <td align="right"><b>972</b></td>
-<td align="right">135</td>
+<td align="right">134</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/JichangTuijian"><b>limbopro/JichangTuijian</b></a><br><sub>毒奶博主的自用机场推荐——150GB/14元/月起，Vless/AnyTLS协议支持，透传，IEPL专线加持，稳定低延迟，ChatGPT 等AI工具支持，Netflix等主流流媒体区域限制解锁；</sub></td>
-<td align="right"><b>952</b></td>
+<td align="right"><b>960</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/dothething"><b>fluffypony/dothething</b></a><br><sub>an autonomous AI agent: you describe the thing, it does the thing.</sub></td>
-<td align="right"><b>872</b></td>
+<td align="right"><b>871</b></td>
 <td align="right">140</td>
 <td>Shell</td>
 </tr>
@@ -234,14 +234,14 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/ubikron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ubikron/Awesome-AI-OSINT"><b>ubikron/Awesome-AI-OSINT</b></a><br><sub>A list of articles, videos, and tools related to the use of AI for OSINT.</sub></td>
-<td align="right"><b>810</b></td>
-<td align="right">122</td>
+<td align="right"><b>817</b></td>
+<td align="right">125</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/micah5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micah5/PSone.css"><b>micah5/PSone.css</b></a><br><sub>🎮 PS1 style CSS Framework, inspired by NES.css</sub></td>
-<td align="right"><b>803</b></td>
+<td align="right"><b>804</b></td>
 <td align="right">35</td>
 <td>CSS</td>
 </tr>
@@ -709,17 +709,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/cloudandthings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudandthings/terraform-aws-clickops-notifier"><b>cloudandthings/terraform-aws-clickops-notifier</b></a><br><sub>Get notified when actions are taken in the AWS Console.</sub></td>
-<td align="right"><b>336</b></td>
-<td align="right">30</td>
-<td>Python</td>
+<td><img src="https://github.com/LukeRenton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeRenton/explore-claude-code"><b>LukeRenton/explore-claude-code</b></a><br><sub>Learn Claude Code by exploring it as it was designed - interactive IDE-style docs for commands, MCP, skills, CLAUDE.md…</sub></td>
+<td align="right"><b>337</b></td>
+<td align="right">36</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/LukeRenton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeRenton/explore-claude-code"><b>LukeRenton/explore-claude-code</b></a><br><sub>Learn Claude Code by exploring it as it was designed - interactive IDE-style docs for commands, MCP, skills, CLAUDE.md…</sub></td>
-<td align="right"><b>335</b></td>
-<td align="right">36</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/cloudandthings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudandthings/terraform-aws-clickops-notifier"><b>cloudandthings/terraform-aws-clickops-notifier</b></a><br><sub>Get notified when actions are taken in the AWS Console.</sub></td>
+<td align="right"><b>337</b></td>
+<td align="right">30</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 335 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 337 stars; 148 attributed candidates are tracked.
 - 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

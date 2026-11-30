@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 27 Nov 2026 | <a href="../data/AL.json">JSON</a> |
+| 🟡 Provisional | **24** | 27 Nov 2026 | <a href="../data/AL.json">JSON</a> |
 
 </div>
 
@@ -175,6 +175,20 @@
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/gutogalego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gutogalego/roadmap-dev"><b>gutogalego/roadmap-dev</b></a></td>
+<td align="right"><b>176</b></td>
+<td align="right">38</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/bet-blocker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bet-blocker/bet-blocker"><b>bet-blocker/bet-blocker</b></a><br><sub>A ideia desse software e servidor como um bloqueador de sites de apostas</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">29</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -183,8 +197,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 210 stars; 22 attributed candidates are tracked.
-- 69 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 175 stars; 24 attributed candidates are tracked.
+- 61 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

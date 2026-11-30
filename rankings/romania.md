@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/RO.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/RO.json">JSON</a> |
 
 </div>
 
@@ -499,23 +499,23 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/BinarCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BinarCode/vue-form-wizard"><b>BinarCode/vue-form-wizard</b></a> <sub>archived</sub><br><sub>Vue.js 2 wizard</sub></td>
-<td align="right"><b>1,095</b></td>
-<td align="right">230</td>
-<td>Vue</td>
+<td><img src="https://github.com/bitdefender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitdefender/bddisasm"><b>bitdefender/bddisasm</b></a><br><sub>bddisasm is a fast, lightweight, x86/x64 instruction decoder. The project also features a fast, basic, x86/x64 instruct…</sub></td>
+<td align="right"><b>1,096</b></td>
+<td align="right">124</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/bitdefender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitdefender/bddisasm"><b>bitdefender/bddisasm</b></a><br><sub>bddisasm is a fast, lightweight, x86/x64 instruction decoder. The project also features a fast, basic, x86/x64 instruct…</sub></td>
-<td align="right"><b>1,094</b></td>
-<td align="right">124</td>
-<td>C</td>
+<td><img src="https://github.com/BinarCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BinarCode/vue-form-wizard"><b>BinarCode/vue-form-wizard</b></a> <sub>archived</sub><br><sub>Vue.js 2 wizard</sub></td>
+<td align="right"><b>1,095</b></td>
+<td align="right">229</td>
+<td>Vue</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/bitpoke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitpoke/mysql-operator"><b>bitpoke/mysql-operator</b></a><br><sub>Asynchronous MySQL Replication on Kubernetes using Percona Server and Openark&#39;s Orchestrator.</sub></td>
 <td align="right"><b>1,091</b></td>
-<td align="right">273</td>
+<td align="right">274</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -528,51 +528,51 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/Win11DisableRoundedCorners"><b>valinet/Win11DisableRoundedCorners</b></a><br><sub>A simple utility that cold patches dwm (uDWM.dll) in order to disable window rounded corners in Windows 11</sub></td>
-<td align="right"><b>1,061</b></td>
+<td align="right"><b>1,062</b></td>
 <td align="right">46</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/carcabot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carcabot/tiktok-signature"><b>carcabot/tiktok-signature</b></a><br><sub>Generate tiktok signature token using node</sub></td>
-<td align="right"><b>1,056</b></td>
-<td align="right">346</td>
+<td align="right"><b>1,057</b></td>
+<td align="right">345</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
+<td align="right"><b>1,056</b></td>
+<td align="right">150</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/ovidiuch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovidiuch/dragdealer"><b>ovidiuch/dragdealer</b></a><br><sub>Drag-based vanilla JS component</sub></td>
 <td align="right"><b>1,041</b></td>
 <td align="right">149</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
+<td><img src="https://github.com/ovexro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovexro/dockpanel"><b>ovexro/dockpanel</b></a><br><sub>Modern server management panel built with Rust and React. Sites, databases, Docker apps, Git deploy, mail, DNS, monitor…</sub></td>
+<td align="right"><b>1,039</b></td>
+<td align="right">163</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/adrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrg/xdg"><b>adrg/xdg</b></a><br><sub>Go implementation of the XDG Base Directory Specification and XDG user directories</sub></td>
 <td align="right"><b>1,031</b></td>
 <td align="right">41</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
-<td align="right"><b>1,014</b></td>
-<td align="right">142</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/haiku"><b>DavidHDev/haiku</b></a><br><sub>A clean &amp; lightweight collection of React Hooks &amp; Utilities!</sub></td>
 <td align="right"><b>1,011</b></td>
 <td align="right">114</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/ovexro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovexro/dockpanel"><b>ovexro/dockpanel</b></a><br><sub>Modern server management panel built with Rust and React. Sites, databases, Docker apps, Git deploy, mail, DNS, monitor…</sub></td>
-<td align="right"><b>1,008</b></td>
-<td align="right">160</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Cling"><b>FuzzyIdeas/Cling</b></a><br><sub>Instant fuzzy find any file on macOS</sub></td>
-<td align="right"><b>944</b></td>
+<td align="right"><b>946</b></td>
 <td align="right">40</td>
 <td>Swift</td>
 </tr>
@@ -605,7 +605,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/xpirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xpirt/sdat2img"><b>xpirt/sdat2img</b></a><br><sub>Convert sparse Android data image to filesystem ext4 image</sub></td>
-<td align="right"><b>932</b></td>
+<td align="right"><b>933</b></td>
 <td align="right">377</td>
 <td>Python</td>
 </tr>
@@ -626,7 +626,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/cosdensolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cosdensolutions/code"><b>cosdensolutions/code</b></a><br><sub>Source code for all Cosden Solutions videos</sub></td>
-<td align="right"><b>914</b></td>
+<td align="right"><b>913</b></td>
 <td align="right">441</td>
 <td>TypeScript</td>
 </tr>
@@ -634,7 +634,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/invergent-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/invergent-ai/surogate"><b>invergent-ai/surogate</b></a><br><sub>Train and serve LLMs at extreme speed and massive throughput.</sub></td>
 <td align="right"><b>896</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -654,7 +654,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/python-hunter"><b>ionelmc/python-hunter</b></a><br><sub>Hunter is a flexible code tracing toolkit.</sub></td>
-<td align="right"><b>873</b></td>
+<td align="right"><b>874</b></td>
 <td align="right">52</td>
 <td>Python</td>
 </tr>
@@ -675,21 +675,21 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/icflorescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icflorescu/trpc-sveltekit"><b>icflorescu/trpc-sveltekit</b></a><br><sub>End-to-end typesafe APIs with tRPC.io for your SvelteKit applications.</sub></td>
-<td align="right"><b>834</b></td>
+<td align="right"><b>833</b></td>
 <td align="right">43</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/CanciuCostin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CanciuCostin/android-spyware"><b>CanciuCostin/android-spyware</b></a><br><sub>Rails c&amp;c web application for spying Android devices</sub></td>
-<td align="right"><b>823</b></td>
+<td align="right"><b>825</b></td>
 <td align="right">190</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/cloudbase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudbase/windows-imaging-tools"><b>cloudbase/windows-imaging-tools</b></a><br><sub>Tools to automate the creation of a Windows image for OpenStack, supporting KVM, Hyper-V, ESXi and more.</sub></td>
-<td align="right"><b>795</b></td>
+<td align="right"><b>796</b></td>
 <td align="right">243</td>
 <td>PowerShell</td>
 </tr>
@@ -709,17 +709,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
+<td align="right"><b>781</b></td>
+<td align="right">153</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/georgebrata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/georgebrata/html-templates"><b>georgebrata/html-templates</b></a><br><sub>100 simple &amp; elegant HTML templates 💯</sub></td>
 <td align="right"><b>781</b></td>
 <td align="right">130</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
-<td align="right"><b>779</b></td>
-<td align="right">153</td>
-<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 779 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 781 stars; 150 attributed candidates are tracked.
 - 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

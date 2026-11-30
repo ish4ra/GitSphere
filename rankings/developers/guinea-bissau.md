@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **57** | 23 Nov 2026 | <a href="../../data/developers/GW.json">JSON</a> |
+| 🟡 Provisional | **57** | 25 Nov 2026 | <a href="../../data/developers/GW.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/USFCodes"><img src="https://avatars.githubusercontent.com/u/256746257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/USFCodes"><b>Yusuf O. Yisa</b></a><br><sub>&#64;USFCodes</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><sub>Guinea-Bissau</sub></td>
 </tr>
 <tr>

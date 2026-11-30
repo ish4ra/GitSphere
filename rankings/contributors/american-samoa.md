@@ -44,8 +44,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/lazzydisa"><img src="https://avatars.githubusercontent.com/u/210579037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazzydisa"><b>DiSa</b></a><br><sub>&#64;lazzydisa · 7 followers</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">74</td>
+<td align="right"><b>78</b></td>
+<td align="right">68</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>

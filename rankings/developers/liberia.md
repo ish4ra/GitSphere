@@ -100,17 +100,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/weahotis"><img src="https://avatars.githubusercontent.com/u/49108808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weahotis"><b>Otis Weah</b></a><br><sub>&#64;weahotis</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">24</td>
-<td><sub>Monrovia Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/tksiakor"><img src="https://avatars.githubusercontent.com/u/736978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tksiakor"><b>Kpetermeni Siakor</b></a><br><sub>&#64;tksiakor</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
 <td><sub>Monrovia, Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/weahotis"><img src="https://avatars.githubusercontent.com/u/49108808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weahotis"><b>Otis Weah</b></a><br><sub>&#64;weahotis</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">24</td>
+<td><sub>Monrovia Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>

@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/bradtraversy"><img src="https://avatars.githubusercontent.com/u/5550850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a><br><sub>&#64;bradtraversy</sub></td>
-<td align="right"><b>76,773</b></td>
+<td align="right"><b>76,774</b></td>
 <td align="right">336</td>
 <td><sub>Massachusetts</sub></td>
 </tr>
@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/addyosmani"><img src="https://avatars.githubusercontent.com/u/110953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addyosmani"><b>Addy Osmani</b></a><br><sub>&#64;addyosmani</sub></td>
-<td align="right"><b>56,062</b></td>
+<td align="right"><b>56,074</b></td>
 <td align="right">363</td>
 <td><sub>Sunnyvale, California</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steipete"><b>Peter Steinberger</b></a><br><sub>&#64;steipete</sub></td>
-<td align="right"><b>53,715</b></td>
+<td align="right"><b>53,721</b></td>
 <td align="right">228</td>
 <td><sub>London / San Francisco</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/getify"><img src="https://avatars.githubusercontent.com/u/150330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/getify"><b>Kyle Simpson</b></a><br><sub>&#64;getify</sub></td>
-<td align="right"><b>45,490</b></td>
+<td align="right"><b>45,489</b></td>
 <td align="right">74</td>
 <td><sub>Austin, TX</sub></td>
 </tr>
@@ -129,14 +129,14 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/geerlingguy"><img src="https://avatars.githubusercontent.com/u/481677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geerlingguy"><b>Jeff Geerling</b></a><br><sub>&#64;geerlingguy</sub></td>
-<td align="right"><b>27,614</b></td>
+<td align="right"><b>27,616</b></td>
 <td align="right">335</td>
 <td><sub>St. Louis, MO</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/gvanrossum"><img src="https://avatars.githubusercontent.com/u/2894642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gvanrossum"><b>Guido van Rossum</b></a><br><sub>&#64;gvanrossum</sub></td>
-<td align="right"><b>27,462</b></td>
+<td align="right"><b>27,494</b></td>
 <td align="right">29</td>
 <td><sub>San Francisco Bay Area</sub></td>
 </tr>
@@ -164,14 +164,14 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/mitchellh"><img src="https://avatars.githubusercontent.com/u/1299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitchellh"><b>Mitchell Hashimoto</b></a><br><sub>&#64;mitchellh</sub></td>
-<td align="right"><b>25,561</b></td>
+<td align="right"><b>25,582</b></td>
 <td align="right">119</td>
 <td><sub>Los Angeles, CA</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/kelseyhightower"><img src="https://avatars.githubusercontent.com/u/1123322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelseyhightower"><b>Kelsey Hightower</b></a><br><sub>&#64;kelseyhightower</sub></td>
-<td align="right"><b>25,035</b></td>
+<td align="right"><b>25,038</b></td>
 <td align="right">196</td>
 <td><sub>Washington</sub></td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/jeresig"><img src="https://avatars.githubusercontent.com/u/1615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeresig"><b>John Resig</b></a><br><sub>&#64;jeresig</sub></td>
-<td align="right"><b>19,246</b></td>
+<td align="right"><b>19,265</b></td>
 <td align="right">111</td>
 <td><sub>Hudson Valley, NY</sub></td>
 </tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw</sub></td>
-<td align="right"><b>18,061</b></td>
+<td align="right"><b>18,069</b></td>
 <td align="right">1,000</td>
 <td><sub>Half Moon Bay, California</sub></td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/danielmiessler"><img src="https://avatars.githubusercontent.com/u/50654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielmiessler"><b>Daniel Miessler 🛡️</b></a><br><sub>&#64;danielmiessler</sub></td>
-<td align="right"><b>17,405</b></td>
+<td align="right"><b>17,422</b></td>
 <td align="right">83</td>
 <td><sub>San Francisco Bay Area</sub></td>
 </tr>
@@ -353,14 +353,14 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/ChrisTitusTech"><img src="https://avatars.githubusercontent.com/u/7896101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrisTitusTech"><b>Chris Titus</b></a><br><sub>&#64;ChrisTitusTech</sub></td>
-<td align="right"><b>17,002</b></td>
+<td align="right"><b>17,003</b></td>
 <td align="right">100</td>
 <td><sub>Dallas, TX</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/codingforentrepreneurs"><img src="https://avatars.githubusercontent.com/u/8030945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codingforentrepreneurs"><b>Coding For Entrepreneurs</b></a><br><sub>&#64;codingforentrepreneurs</sub></td>
-<td align="right"><b>16,957</b></td>
+<td align="right"><b>16,955</b></td>
 <td align="right">232</td>
 <td><sub>Boise, Idaho</sub></td>
 </tr>
@@ -373,31 +373,31 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/leerob"><img src="https://avatars.githubusercontent.com/u/9113740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leerob"><b>Lee Robinson</b></a><br><sub>&#64;leerob</sub></td>
+<td align="right"><b>16,507</b></td>
+<td align="right">39</td>
+<td><sub>Des Moines, IA</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/idimetrix"><img src="https://avatars.githubusercontent.com/u/6536323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idimetrix"><b>Dmitry Selikhov</b></a><br><sub>&#64;idimetrix</sub></td>
 <td align="right"><b>16,505</b></td>
 <td align="right">4,347</td>
 <td><sub>New York</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
-<td><a href="https://github.com/leerob"><img src="https://avatars.githubusercontent.com/u/9113740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leerob"><b>Lee Robinson</b></a><br><sub>&#64;leerob</sub></td>
-<td align="right"><b>16,480</b></td>
-<td align="right">39</td>
-<td><sub>Des Moines, IA</sub></td>
+<td align="right">53</td>
+<td><a href="https://github.com/garrytan"><img src="https://avatars.githubusercontent.com/u/19957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garrytan"><b>Garry Tan</b></a><br><sub>&#64;garrytan</sub></td>
+<td align="right"><b>16,369</b></td>
+<td align="right">25</td>
+<td><sub>San Francisco, CA</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/isaacs"><img src="https://avatars.githubusercontent.com/u/9287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaacs"><b>isaacs</b></a><br><sub>&#64;isaacs</sub></td>
 <td align="right"><b>16,358</b></td>
 <td align="right">490</td>
 <td><sub>Oakland CA</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/garrytan"><img src="https://avatars.githubusercontent.com/u/19957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garrytan"><b>Garry Tan</b></a><br><sub>&#64;garrytan</sub></td>
-<td align="right"><b>16,323</b></td>
-<td align="right">25</td>
-<td><sub>San Francisco, CA</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/johnpapa"><img src="https://avatars.githubusercontent.com/u/1202528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnpapa"><b>John Papa</b></a><br><sub>&#64;johnpapa</sub></td>
-<td align="right"><b>15,366</b></td>
+<td align="right"><b>15,365</b></td>
 <td align="right">161</td>
 <td><sub>Orlando, FL</sub></td>
 </tr>
@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/BurntSushi"><img src="https://avatars.githubusercontent.com/u/456674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BurntSushi"><b>Andrew Gallant</b></a><br><sub>&#64;BurntSushi</sub></td>
-<td align="right"><b>13,793</b></td>
+<td align="right"><b>13,799</b></td>
 <td align="right">182</td>
 <td><sub>Marlborough, MA</sub></td>
 </tr>
@@ -521,14 +521,14 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/gitdagray"><img src="https://avatars.githubusercontent.com/u/31679671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gitdagray"><b>Dave Gray</b></a><br><sub>&#64;gitdagray</sub></td>
-<td align="right"><b>13,494</b></td>
+<td align="right"><b>13,493</b></td>
 <td align="right">175</td>
 <td><sub>Lawrence, Kansas</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/rakyll"><img src="https://avatars.githubusercontent.com/u/108380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakyll"><b>Jaana Dogan</b></a><br><sub>&#64;rakyll</sub></td>
-<td align="right"><b>13,430</b></td>
+<td align="right"><b>13,434</b></td>
 <td align="right">261</td>
 <td><sub>San Francisco, CA</sub></td>
 </tr>
@@ -626,7 +626,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/AllenDowney"><img src="https://avatars.githubusercontent.com/u/1882093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllenDowney"><b>Allen Downey</b></a><br><sub>&#64;AllenDowney</sub></td>
-<td align="right"><b>11,122</b></td>
+<td align="right"><b>11,120</b></td>
 <td align="right">187</td>
 <td><sub>Needham, MA, USA</sub></td>
 </tr>
@@ -654,7 +654,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/nzakas"><img src="https://avatars.githubusercontent.com/u/38546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nzakas"><b>Nicholas C. Zakas</b></a><br><sub>&#64;nzakas</sub></td>
-<td align="right"><b>10,814</b></td>
+<td align="right"><b>10,816</b></td>
 <td align="right">78</td>
 <td><sub>Boston, MA</sub></td>
 </tr>
@@ -752,7 +752,7 @@
 <tr>
 <td align="right">105</td>
 <td><a href="https://github.com/ardalis"><img src="https://avatars.githubusercontent.com/u/782127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ardalis"><b>Steve &quot;Ardalis&quot; Smith</b></a><br><sub>&#64;ardalis</sub></td>
-<td align="right"><b>9,896</b></td>
+<td align="right"><b>9,897</b></td>
 <td align="right">315</td>
 <td><sub>Ohio</sub></td>
 </tr>
@@ -773,7 +773,7 @@
 <tr>
 <td align="right">108</td>
 <td><a href="https://github.com/tenderlove"><img src="https://avatars.githubusercontent.com/u/3124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tenderlove"><b>Aaron Patterson</b></a><br><sub>&#64;tenderlove</sub></td>
-<td align="right"><b>9,884</b></td>
+<td align="right"><b>9,885</b></td>
 <td align="right">392</td>
 <td><sub>Seattle</sub></td>
 </tr>
@@ -801,14 +801,14 @@
 <tr>
 <td align="right">112</td>
 <td><a href="https://github.com/felangel"><img src="https://avatars.githubusercontent.com/u/8855632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felangel"><b>Felix Angelov</b></a><br><sub>&#64;felangel</sub></td>
-<td align="right"><b>9,288</b></td>
+<td align="right"><b>9,287</b></td>
 <td align="right">152</td>
 <td><sub>Chicago</sub></td>
 </tr>
 <tr>
 <td align="right">113</td>
 <td><a href="https://github.com/igrigorik"><img src="https://avatars.githubusercontent.com/u/10652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igrigorik"><b>Ilya Grigorik</b></a><br><sub>&#64;igrigorik</sub></td>
-<td align="right"><b>9,117</b></td>
+<td align="right"><b>9,116</b></td>
 <td align="right">85</td>
 <td><sub>Portland, OR</sub></td>
 </tr>
@@ -829,7 +829,7 @@
 <tr>
 <td align="right">116</td>
 <td><a href="https://github.com/jamesmontemagno"><img src="https://avatars.githubusercontent.com/u/1676321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesmontemagno"><b>James Montemagno</b></a><br><sub>&#64;jamesmontemagno</sub></td>
-<td align="right"><b>8,908</b></td>
+<td align="right"><b>8,909</b></td>
 <td align="right">500</td>
 <td><sub>Pacific Northwest</sub></td>
 </tr>
@@ -1018,7 +1018,7 @@
 <tr>
 <td align="right">143</td>
 <td><a href="https://github.com/charliermarsh"><img src="https://avatars.githubusercontent.com/u/1309177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charliermarsh"><b>Charlie Marsh</b></a><br><sub>&#64;charliermarsh</sub></td>
-<td align="right"><b>7,113</b></td>
+<td align="right"><b>7,125</b></td>
 <td align="right">64</td>
 <td><sub>Brooklyn, NY</sub></td>
 </tr>
@@ -1067,7 +1067,7 @@
 <tr>
 <td align="right">150</td>
 <td><a href="https://github.com/w3cj"><img src="https://avatars.githubusercontent.com/u/14241866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w3cj"><b>CJ</b></a><br><sub>&#64;w3cj</sub></td>
-<td align="right"><b>6,598</b></td>
+<td align="right"><b>6,601</b></td>
 <td align="right">190</td>
 <td><sub>Denver, CO</sub></td>
 </tr>
@@ -1368,14 +1368,14 @@
 <tr>
 <td align="right">193</td>
 <td><a href="https://github.com/migueldeicaza"><img src="https://avatars.githubusercontent.com/u/36863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/migueldeicaza"><b>Miguel de Icaza</b></a><br><sub>&#64;migueldeicaza</sub></td>
-<td align="right"><b>5,311</b></td>
+<td align="right"><b>5,312</b></td>
 <td align="right">226</td>
 <td><sub>Boston, MA.</sub></td>
 </tr>
 <tr>
 <td align="right">194</td>
 <td><a href="https://github.com/kenwheeler"><img src="https://avatars.githubusercontent.com/u/286616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenwheeler"><b>Ken Wheeler</b></a><br><sub>&#64;kenwheeler</sub></td>
-<td align="right"><b>5,308</b></td>
+<td align="right"><b>5,309</b></td>
 <td align="right">110</td>
 <td><sub>Jersey Shore</sub></td>
 </tr>
@@ -1396,7 +1396,7 @@
 <tr>
 <td align="right">197</td>
 <td><a href="https://github.com/DanWahlin"><img src="https://avatars.githubusercontent.com/u/1767249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanWahlin"><b>Dan Wahlin</b></a><br><sub>&#64;DanWahlin</sub></td>
-<td align="right"><b>5,232</b></td>
+<td align="right"><b>5,231</b></td>
 <td align="right">187</td>
 <td><sub>Arizona</sub></td>
 </tr>
@@ -1542,17 +1542,17 @@
 </tr>
 <tr>
 <td align="right">218</td>
+<td><a href="https://github.com/zhanghai"><img src="https://avatars.githubusercontent.com/u/4469895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhanghai"><b>Hai Zhang</b></a><br><sub>&#64;zhanghai</sub></td>
+<td align="right"><b>4,755</b></td>
+<td align="right">121</td>
+<td><sub>San Jose, CA</sub></td>
+</tr>
+<tr>
+<td align="right">219</td>
 <td><a href="https://github.com/petewarden"><img src="https://avatars.githubusercontent.com/u/161459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petewarden"><b>Pete Warden</b></a><br><sub>&#64;petewarden</sub></td>
 <td align="right"><b>4,746</b></td>
 <td align="right">117</td>
 <td><sub>San Francisco, CA</sub></td>
-</tr>
-<tr>
-<td align="right">219</td>
-<td><a href="https://github.com/zhanghai"><img src="https://avatars.githubusercontent.com/u/4469895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhanghai"><b>Hai Zhang</b></a><br><sub>&#64;zhanghai</sub></td>
-<td align="right"><b>4,745</b></td>
-<td align="right">121</td>
-<td><sub>San Jose, CA</sub></td>
 </tr>
 <tr>
 <td align="right">220</td>
@@ -1627,7 +1627,7 @@
 <tr>
 <td align="right">230</td>
 <td><a href="https://github.com/nikomatsakis"><img src="https://avatars.githubusercontent.com/u/155238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikomatsakis"><b>Niko Matsakis</b></a><br><sub>&#64;nikomatsakis</sub></td>
-<td align="right"><b>4,637</b></td>
+<td align="right"><b>4,648</b></td>
 <td align="right">328</td>
 <td><sub>Boston, MA</sub></td>
 </tr>
@@ -1683,7 +1683,7 @@
 <tr>
 <td align="right">238</td>
 <td><a href="https://github.com/jdx"><img src="https://avatars.githubusercontent.com/u/216188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdx"><b>jdx</b></a><br><sub>&#64;jdx</sub></td>
-<td align="right"><b>4,509</b></td>
+<td align="right"><b>4,513</b></td>
 <td align="right">699</td>
 <td><sub>Dallas, TX</sub></td>
 </tr>
@@ -1760,7 +1760,7 @@
 <tr>
 <td align="right">249</td>
 <td><a href="https://github.com/bradfrost"><img src="https://avatars.githubusercontent.com/u/383701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bradfrost"><b>Brad Frost</b></a><br><sub>&#64;bradfrost</sub></td>
-<td align="right"><b>4,359</b></td>
+<td align="right"><b>4,361</b></td>
 <td align="right">59</td>
 <td><sub>Pittsburgh, PA</sub></td>
 </tr>
@@ -1781,7 +1781,7 @@
 <tr>
 <td align="right">252</td>
 <td><a href="https://github.com/k8gege"><img src="https://avatars.githubusercontent.com/u/42312878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k8gege"><b>k8gege</b></a><br><sub>&#64;k8gege</sub></td>
-<td align="right"><b>4,336</b></td>
+<td align="right"><b>4,337</b></td>
 <td align="right">36</td>
 <td><sub>USA</sub></td>
 </tr>
@@ -1809,7 +1809,7 @@
 <tr>
 <td align="right">256</td>
 <td><a href="https://github.com/GeostatsGuy"><img src="https://avatars.githubusercontent.com/u/32042483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeostatsGuy"><b>Michael Pyrcz</b></a><br><sub>&#64;GeostatsGuy</sub></td>
-<td align="right"><b>4,289</b></td>
+<td align="right"><b>4,292</b></td>
 <td align="right">43</td>
 <td><sub>Austin, TX, USA</sub></td>
 </tr>
@@ -1865,7 +1865,7 @@
 <tr>
 <td align="right">264</td>
 <td><a href="https://github.com/harthur"><img src="https://avatars.githubusercontent.com/u/140420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harthur"><b>Heather Arthur</b></a><br><sub>&#64;harthur</sub></td>
-<td align="right"><b>4,211</b></td>
+<td align="right"><b>4,213</b></td>
 <td align="right">67</td>
 <td><sub>New York, NY</sub></td>
 </tr>
@@ -1879,7 +1879,7 @@
 <tr>
 <td align="right">266</td>
 <td><a href="https://github.com/madskristensen"><img src="https://avatars.githubusercontent.com/u/1258877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madskristensen"><b>Mads Kristensen</b></a><br><sub>&#64;madskristensen</sub></td>
-<td align="right"><b>4,193</b></td>
+<td align="right"><b>4,195</b></td>
 <td align="right">364</td>
 <td><sub>Redmond, WA</sub></td>
 </tr>
@@ -2005,7 +2005,7 @@
 <tr>
 <td align="right">284</td>
 <td><a href="https://github.com/progrium"><img src="https://avatars.githubusercontent.com/u/647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/progrium"><b>Jeff Lindsay</b></a><br><sub>&#64;progrium</sub></td>
-<td align="right"><b>4,015</b></td>
+<td align="right"><b>4,016</b></td>
 <td align="right">292</td>
 <td><sub>Oakland, CA</sub></td>
 </tr>
@@ -2054,7 +2054,7 @@
 <tr>
 <td align="right">291</td>
 <td><a href="https://github.com/adamchainz"><img src="https://avatars.githubusercontent.com/u/857609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamchainz"><b>Adam Johnson</b></a><br><sub>&#64;adamchainz</sub></td>
-<td align="right"><b>3,981</b></td>
+<td align="right"><b>3,982</b></td>
 <td align="right">1,361</td>
 <td><sub>London / Lisbon</sub></td>
 </tr>
@@ -2082,7 +2082,7 @@
 <tr>
 <td align="right">295</td>
 <td><a href="https://github.com/skeeto"><img src="https://avatars.githubusercontent.com/u/29988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skeeto"><b>Christopher Wellons</b></a><br><sub>&#64;skeeto</sub></td>
-<td align="right"><b>3,932</b></td>
+<td align="right"><b>3,933</b></td>
 <td align="right">281</td>
 <td><sub>Maryland</sub></td>
 </tr>
@@ -2096,7 +2096,7 @@
 <tr>
 <td align="right">297</td>
 <td><a href="https://github.com/KyleAMathews"><img src="https://avatars.githubusercontent.com/u/71047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KyleAMathews"><b>Kyle Mathews</b></a><br><sub>&#64;KyleAMathews</sub></td>
-<td align="right"><b>3,923</b></td>
+<td align="right"><b>3,924</b></td>
 <td align="right">599</td>
 <td><sub>Salt Lake City</sub></td>
 </tr>
@@ -2376,7 +2376,7 @@
 <tr>
 <td align="right">337</td>
 <td><a href="https://github.com/stevekinney"><img src="https://avatars.githubusercontent.com/u/251000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevekinney"><b>Steve Kinney</b></a><br><sub>&#64;stevekinney</sub></td>
-<td align="right"><b>3,526</b></td>
+<td align="right"><b>3,528</b></td>
 <td align="right">414</td>
 <td><sub>Denver, Colorado, USA</sub></td>
 </tr>
@@ -2683,17 +2683,17 @@
 </tr>
 <tr>
 <td align="right">381</td>
+<td><a href="https://github.com/mikeckennedy"><img src="https://avatars.githubusercontent.com/u/2035561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeckennedy"><b>Michael Kennedy</b></a><br><sub>&#64;mikeckennedy</sub></td>
+<td align="right"><b>3,129</b></td>
+<td align="right">192</td>
+<td><sub>Portland, OR</sub></td>
+</tr>
+<tr>
+<td align="right">382</td>
 <td><a href="https://github.com/coding-horror"><img src="https://avatars.githubusercontent.com/u/1522517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coding-horror"><b>Jeff Atwood</b></a><br><sub>&#64;coding-horror</sub></td>
 <td align="right"><b>3,129</b></td>
 <td align="right">11</td>
 <td><sub>Alameda, CA</sub></td>
-</tr>
-<tr>
-<td align="right">382</td>
-<td><a href="https://github.com/mikeckennedy"><img src="https://avatars.githubusercontent.com/u/2035561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeckennedy"><b>Michael Kennedy</b></a><br><sub>&#64;mikeckennedy</sub></td>
-<td align="right"><b>3,127</b></td>
-<td align="right">192</td>
-<td><sub>Portland, OR</sub></td>
 </tr>
 <tr>
 <td align="right">383</td>
@@ -2726,8 +2726,8 @@
 <tr>
 <td align="right">387</td>
 <td><a href="https://github.com/zeke"><img src="https://avatars.githubusercontent.com/u/2289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeke"><b>Zeke Sikelianos</b></a><br><sub>&#64;zeke</sub></td>
-<td align="right"><b>3,086</b></td>
-<td align="right">1,130</td>
+<td align="right"><b>3,087</b></td>
+<td align="right">1,131</td>
 <td><sub>Berkeley, CA</sub></td>
 </tr>
 <tr>
@@ -2747,7 +2747,7 @@
 <tr>
 <td align="right">390</td>
 <td><a href="https://github.com/leah"><img src="https://avatars.githubusercontent.com/u/45870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leah"><b>Leah Culver</b></a><br><sub>&#64;leah</sub></td>
-<td align="right"><b>3,028</b></td>
+<td align="right"><b>3,029</b></td>
 <td align="right">21</td>
 <td><sub>San Francisco, CA</sub></td>
 </tr>
@@ -2810,7 +2810,7 @@
 <tr>
 <td align="right">399</td>
 <td><a href="https://github.com/jacobian"><img src="https://avatars.githubusercontent.com/u/21148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacobian"><b>Jacob Kaplan-Moss</b></a><br><sub>&#64;jacobian</sub></td>
-<td align="right"><b>2,996</b></td>
+<td align="right"><b>2,997</b></td>
 <td align="right">64</td>
 <td><sub>Oregon</sub></td>
 </tr>
@@ -2823,17 +2823,17 @@
 </tr>
 <tr>
 <td align="right">401</td>
+<td><a href="https://github.com/hamelsmu"><img src="https://avatars.githubusercontent.com/u/1483922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamelsmu"><b>Hamel Husain</b></a><br><sub>&#64;hamelsmu</sub></td>
+<td align="right"><b>2,978</b></td>
+<td align="right">396</td>
+<td><sub>Portland, OR</sub></td>
+</tr>
+<tr>
+<td align="right">402</td>
 <td><a href="https://github.com/SylvanFranklin"><img src="https://avatars.githubusercontent.com/u/103258778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SylvanFranklin"><b>Sylvan Franklin</b></a><br><sub>&#64;SylvanFranklin</sub></td>
 <td align="right"><b>2,977</b></td>
 <td align="right">68</td>
 <td><sub>Burlington Vermont, USA</sub></td>
-</tr>
-<tr>
-<td align="right">402</td>
-<td><a href="https://github.com/hamelsmu"><img src="https://avatars.githubusercontent.com/u/1483922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamelsmu"><b>Hamel Husain</b></a><br><sub>&#64;hamelsmu</sub></td>
-<td align="right"><b>2,970</b></td>
-<td align="right">396</td>
-<td><sub>Portland, OR</sub></td>
 </tr>
 <tr>
 <td align="right">403</td>
@@ -2873,7 +2873,7 @@
 <tr>
 <td align="right">408</td>
 <td><a href="https://github.com/robdodson"><img src="https://avatars.githubusercontent.com/u/1066253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robdodson"><b>Rob Dodson</b></a><br><sub>&#64;robdodson</sub></td>
-<td align="right"><b>2,924</b></td>
+<td align="right"><b>2,925</b></td>
 <td align="right">280</td>
 <td><sub>Oakland, CA</sub></td>
 </tr>
@@ -3041,7 +3041,7 @@
 <tr>
 <td align="right">432</td>
 <td><a href="https://github.com/amanchadha"><img src="https://avatars.githubusercontent.com/u/20895241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amanchadha"><b>Aman Chadha</b></a><br><sub>&#64;amanchadha</sub></td>
-<td align="right"><b>2,732</b></td>
+<td align="right"><b>2,733</b></td>
 <td align="right">88</td>
 <td><sub>San Francisco Bay Area, CA</sub></td>
 </tr>
@@ -3159,24 +3159,24 @@
 </tr>
 <tr>
 <td align="right">449</td>
+<td><a href="https://github.com/mikeroyal"><img src="https://avatars.githubusercontent.com/u/45159366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeroyal"><b>Michael Royal</b></a><br><sub>&#64;mikeroyal</sub></td>
+<td align="right"><b>2,634</b></td>
+<td align="right">393</td>
+<td><sub>California, USA</sub></td>
+</tr>
+<tr>
+<td align="right">450</td>
 <td><a href="https://github.com/ladyada"><img src="https://avatars.githubusercontent.com/u/1214161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ladyada"><b>Limor &quot;Ladyada&quot; Fried</b></a><br><sub>&#64;ladyada</sub></td>
 <td align="right"><b>2,634</b></td>
 <td align="right">143</td>
 <td><sub>New York, NY</sub></td>
 </tr>
 <tr>
-<td align="right">450</td>
+<td align="right">451</td>
 <td><a href="https://github.com/leereilly"><img src="https://avatars.githubusercontent.com/u/121322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leereilly"><b>Lee Reilly</b></a><br><sub>&#64;leereilly</sub></td>
 <td align="right"><b>2,633</b></td>
 <td align="right">485</td>
 <td><sub>San Francisco, CA</sub></td>
-</tr>
-<tr>
-<td align="right">451</td>
-<td><a href="https://github.com/mikeroyal"><img src="https://avatars.githubusercontent.com/u/45159366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeroyal"><b>Michael Royal</b></a><br><sub>&#64;mikeroyal</sub></td>
-<td align="right"><b>2,633</b></td>
-<td align="right">393</td>
-<td><sub>California, USA</sub></td>
 </tr>
 <tr>
 <td align="right">452</td>
@@ -3202,7 +3202,7 @@
 <tr>
 <td align="right">455</td>
 <td><a href="https://github.com/lelandrichardson"><img src="https://avatars.githubusercontent.com/u/1885623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lelandrichardson"><b>Leland Richardson</b></a><br><sub>&#64;lelandrichardson</sub></td>
-<td align="right"><b>2,626</b></td>
+<td align="right"><b>2,627</b></td>
 <td align="right">106</td>
 <td><sub>Denver, CO</sub></td>
 </tr>
@@ -3454,7 +3454,7 @@
 <tr>
 <td align="right">491</td>
 <td><a href="https://github.com/mraible"><img src="https://avatars.githubusercontent.com/u/17892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mraible"><b>Matt Raible</b></a><br><sub>&#64;mraible</sub></td>
-<td align="right"><b>2,506</b></td>
+<td align="right"><b>2,507</b></td>
 <td align="right">227</td>
 <td><sub>Denver, CO</sub></td>
 </tr>
@@ -3559,7 +3559,7 @@
 <tr>
 <td align="right">506</td>
 <td><a href="https://github.com/betomoedano"><img src="https://avatars.githubusercontent.com/u/43630417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/betomoedano"><b>Beto</b></a><br><sub>&#64;betomoedano</sub></td>
-<td align="right"><b>2,470</b></td>
+<td align="right"><b>2,471</b></td>
 <td align="right">180</td>
 <td><sub>Bentonville, Arkansas</sub></td>
 </tr>
@@ -3586,31 +3586,31 @@
 </tr>
 <tr>
 <td align="right">510</td>
+<td><a href="https://github.com/0xSero"><img src="https://avatars.githubusercontent.com/u/69639595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xSero"><b>0xSero</b></a><br><sub>&#64;0xSero</sub></td>
+<td align="right"><b>2,454</b></td>
+<td align="right">143</td>
+<td><sub>United States</sub></td>
+</tr>
+<tr>
+<td align="right">511</td>
 <td><a href="https://github.com/indexzero"><img src="https://avatars.githubusercontent.com/u/4624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/indexzero"><b>Charlie Robbins</b></a><br><sub>&#64;indexzero</sub></td>
 <td align="right"><b>2,453</b></td>
 <td align="right">198</td>
 <td><sub>New York, NY</sub></td>
 </tr>
 <tr>
-<td align="right">511</td>
+<td align="right">512</td>
 <td><a href="https://github.com/scottjehl"><img src="https://avatars.githubusercontent.com/u/214783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scottjehl"><b>Scott Jehl</b></a><br><sub>&#64;scottjehl</sub></td>
 <td align="right"><b>2,451</b></td>
 <td align="right">64</td>
 <td><sub>NYC</sub></td>
 </tr>
 <tr>
-<td align="right">512</td>
+<td align="right">513</td>
 <td><a href="https://github.com/davidtmiller"><img src="https://avatars.githubusercontent.com/u/8400627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidtmiller"><b>David Miller</b></a><br><sub>&#64;davidtmiller</sub></td>
 <td align="right"><b>2,451</b></td>
 <td align="right">5</td>
 <td><sub>Orlando, FL</sub></td>
-</tr>
-<tr>
-<td align="right">513</td>
-<td><a href="https://github.com/0xSero"><img src="https://avatars.githubusercontent.com/u/69639595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xSero"><b>0xSero</b></a><br><sub>&#64;0xSero</sub></td>
-<td align="right"><b>2,450</b></td>
-<td align="right">143</td>
-<td><sub>United States</sub></td>
 </tr>
 <tr>
 <td align="right">514</td>
@@ -4014,7 +4014,7 @@
 <tr>
 <td align="right">571</td>
 <td><a href="https://github.com/kriskowal"><img src="https://avatars.githubusercontent.com/u/60294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kriskowal"><b>Kris Kowal</b></a><br><sub>&#64;kriskowal</sub></td>
-<td align="right"><b>2,240</b></td>
+<td align="right"><b>2,241</b></td>
 <td align="right">170</td>
 <td><sub>San Francisco Bay Area, CA, USA</sub></td>
 </tr>
@@ -4336,7 +4336,7 @@
 <tr>
 <td align="right">617</td>
 <td><a href="https://github.com/aaronpk"><img src="https://avatars.githubusercontent.com/u/113001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaronpk"><b>Aaron Parecki</b></a><br><sub>&#64;aaronpk</sub></td>
-<td align="right"><b>2,068</b></td>
+<td align="right"><b>2,069</b></td>
 <td align="right">188</td>
 <td><sub>Portland, OR</sub></td>
 </tr>
@@ -4405,17 +4405,17 @@
 </tr>
 <tr>
 <td align="right">627</td>
-<td><a href="https://github.com/ask"><img src="https://avatars.githubusercontent.com/u/1558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ask"><b>Ask Solem</b></a><br><sub>&#64;ask</sub></td>
-<td align="right"><b>2,041</b></td>
-<td align="right">86</td>
-<td><sub>Palo Alto, CA</sub></td>
-</tr>
-<tr>
-<td align="right">628</td>
 <td><a href="https://github.com/jbhuang0604"><img src="https://avatars.githubusercontent.com/u/987204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbhuang0604"><b>Jia-Bin Huang</b></a><br><sub>&#64;jbhuang0604</sub></td>
 <td align="right"><b>2,041</b></td>
 <td align="right">24</td>
 <td><sub>College Park, MD</sub></td>
+</tr>
+<tr>
+<td align="right">628</td>
+<td><a href="https://github.com/ask"><img src="https://avatars.githubusercontent.com/u/1558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ask"><b>Ask Solem</b></a><br><sub>&#64;ask</sub></td>
+<td align="right"><b>2,040</b></td>
+<td align="right">86</td>
+<td><sub>Palo Alto, CA</sub></td>
 </tr>
 <tr>
 <td align="right">629</td>
@@ -4441,7 +4441,7 @@
 <tr>
 <td align="right">632</td>
 <td><a href="https://github.com/mGalarnyk"><img src="https://avatars.githubusercontent.com/u/11932986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mGalarnyk"><b>Michael Galarnyk</b></a><br><sub>&#64;mGalarnyk</sub></td>
-<td align="right"><b>2,025</b></td>
+<td align="right"><b>2,026</b></td>
 <td align="right">31</td>
 <td><sub>San Francisco, GA</sub></td>
 </tr>
@@ -4525,7 +4525,7 @@
 <tr>
 <td align="right">644</td>
 <td><a href="https://github.com/win4r"><img src="https://avatars.githubusercontent.com/u/42172631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/win4r"><b>Chao Qin</b></a><br><sub>&#64;win4r</sub></td>
-<td align="right"><b>1,994</b></td>
+<td align="right"><b>1,999</b></td>
 <td align="right">137</td>
 <td><sub>1600 Pennsylvania Ave NW, Washington, DC 20500,…</sub></td>
 </tr>
@@ -4559,17 +4559,17 @@
 </tr>
 <tr>
 <td align="right">649</td>
+<td><a href="https://github.com/RocketGod-git"><img src="https://avatars.githubusercontent.com/u/57732082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RocketGod-git"><b>RocketGod</b></a><br><sub>&#64;RocketGod-git</sub></td>
+<td align="right"><b>1,991</b></td>
+<td align="right">186</td>
+<td><sub>Los Angeles</sub></td>
+</tr>
+<tr>
+<td align="right">650</td>
 <td><a href="https://github.com/toji"><img src="https://avatars.githubusercontent.com/u/805273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toji"><b>Brandon Jones</b></a><br><sub>&#64;toji</sub></td>
 <td align="right"><b>1,991</b></td>
 <td align="right">82</td>
 <td><sub>San Jose, CA</sub></td>
-</tr>
-<tr>
-<td align="right">650</td>
-<td><a href="https://github.com/RocketGod-git"><img src="https://avatars.githubusercontent.com/u/57732082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RocketGod-git"><b>RocketGod</b></a><br><sub>&#64;RocketGod-git</sub></td>
-<td align="right"><b>1,990</b></td>
-<td align="right">186</td>
-<td><sub>Los Angeles</sub></td>
 </tr>
 <tr>
 <td align="right">651</td>
@@ -4602,7 +4602,7 @@
 <tr>
 <td align="right">655</td>
 <td><a href="https://github.com/Alex313031"><img src="https://avatars.githubusercontent.com/u/45863095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alex313031"><b>Alex F.</b></a><br><sub>&#64;Alex313031</sub></td>
-<td align="right"><b>1,984</b></td>
+<td align="right"><b>1,985</b></td>
 <td align="right">461</td>
 <td><sub>USA</sub></td>
 </tr>
@@ -4805,7 +4805,7 @@
 <tr>
 <td align="right">684</td>
 <td><a href="https://github.com/c4pt0r"><img src="https://avatars.githubusercontent.com/u/773853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c4pt0r"><b>dongxu</b></a><br><sub>&#64;c4pt0r</sub></td>
-<td align="right"><b>1,914</b></td>
+<td align="right"><b>1,913</b></td>
 <td align="right">352</td>
 <td><sub>San Francisco Bay Area</sub></td>
 </tr>
@@ -5280,17 +5280,17 @@
 </tr>
 <tr>
 <td align="right">752</td>
-<td><a href="https://github.com/cmiscm"><img src="https://avatars.githubusercontent.com/u/2730116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmiscm"><b>Jongmin Kim</b></a><br><sub>&#64;cmiscm</sub></td>
-<td align="right"><b>1,785</b></td>
-<td align="right">22</td>
-<td><sub>Silicon Valley</sub></td>
-</tr>
-<tr>
-<td align="right">753</td>
 <td><a href="https://github.com/ChungusLord123"><img src="https://avatars.githubusercontent.com/u/214061676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChungusLord123"><b>Omer Zalman</b></a><br><sub>&#64;ChungusLord123</sub></td>
 <td align="right"><b>1,785</b></td>
 <td align="right">5</td>
 <td><sub>USA</sub></td>
+</tr>
+<tr>
+<td align="right">753</td>
+<td><a href="https://github.com/cmiscm"><img src="https://avatars.githubusercontent.com/u/2730116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmiscm"><b>Jongmin Kim</b></a><br><sub>&#64;cmiscm</sub></td>
+<td align="right"><b>1,784</b></td>
+<td align="right">22</td>
+<td><sub>Silicon Valley</sub></td>
 </tr>
 <tr>
 <td align="right">754</td>
@@ -5343,17 +5343,17 @@
 </tr>
 <tr>
 <td align="right">761</td>
+<td><a href="https://github.com/hwdsl2"><img src="https://avatars.githubusercontent.com/u/5104323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hwdsl2"><b>Lin Song</b></a><br><sub>&#64;hwdsl2</sub></td>
+<td align="right"><b>1,755</b></td>
+<td align="right">26</td>
+<td><sub>United States</sub></td>
+</tr>
+<tr>
+<td align="right">762</td>
 <td><a href="https://github.com/RickStrahl"><img src="https://avatars.githubusercontent.com/u/1374013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RickStrahl"><b>Rick Strahl</b></a><br><sub>&#64;RickStrahl</sub></td>
 <td align="right"><b>1,752</b></td>
 <td align="right">132</td>
 <td><sub>Paia, Hawaii</sub></td>
-</tr>
-<tr>
-<td align="right">762</td>
-<td><a href="https://github.com/hwdsl2"><img src="https://avatars.githubusercontent.com/u/5104323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hwdsl2"><b>Lin Song</b></a><br><sub>&#64;hwdsl2</sub></td>
-<td align="right"><b>1,752</b></td>
-<td align="right">26</td>
-<td><sub>United States</sub></td>
 </tr>
 <tr>
 <td align="right">763</td>
@@ -5393,7 +5393,7 @@
 <tr>
 <td align="right">768</td>
 <td><a href="https://github.com/aparrish"><img src="https://avatars.githubusercontent.com/u/125839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aparrish"><b>Allison Parrish</b></a><br><sub>&#64;aparrish</sub></td>
-<td align="right"><b>1,736</b></td>
+<td align="right"><b>1,737</b></td>
 <td align="right">93</td>
 <td><sub>Brooklyn, NY</sub></td>
 </tr>
@@ -5448,17 +5448,17 @@
 </tr>
 <tr>
 <td align="right">776</td>
-<td><a href="https://github.com/keith"><img src="https://avatars.githubusercontent.com/u/283886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keith"><b>Keith Smiley</b></a><br><sub>&#64;keith</sub></td>
-<td align="right"><b>1,721</b></td>
-<td align="right">302</td>
-<td><sub>Seattle, WA</sub></td>
-</tr>
-<tr>
-<td align="right">777</td>
 <td><a href="https://github.com/Bitwise-01"><img src="https://avatars.githubusercontent.com/u/20009943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bitwise-01"><b>Mohamed</b></a><br><sub>&#64;Bitwise-01</sub></td>
 <td align="right"><b>1,721</b></td>
 <td align="right">59</td>
 <td><sub>United States</sub></td>
+</tr>
+<tr>
+<td align="right">777</td>
+<td><a href="https://github.com/keith"><img src="https://avatars.githubusercontent.com/u/283886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keith"><b>Keith Smiley</b></a><br><sub>&#64;keith</sub></td>
+<td align="right"><b>1,720</b></td>
+<td align="right">302</td>
+<td><sub>Seattle, WA</sub></td>
 </tr>
 <tr>
 <td align="right">778</td>
@@ -5526,7 +5526,7 @@
 <tr>
 <td align="right">787</td>
 <td><a href="https://github.com/bitprophet"><img src="https://avatars.githubusercontent.com/u/6088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bitprophet"><b>Jeff Forcier</b></a><br><sub>&#64;bitprophet</sub></td>
-<td align="right"><b>1,697</b></td>
+<td align="right"><b>1,696</b></td>
 <td align="right">53</td>
 <td><sub>Madison, NJ</sub></td>
 </tr>
@@ -5539,52 +5539,52 @@
 </tr>
 <tr>
 <td align="right">789</td>
+<td><a href="https://github.com/cporter202"><img src="https://avatars.githubusercontent.com/u/163957687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cporter202"><b>Chris Porter</b></a><br><sub>&#64;cporter202</sub></td>
+<td align="right"><b>1,685</b></td>
+<td align="right">43</td>
+<td><sub>Erie</sub></td>
+</tr>
+<tr>
+<td align="right">790</td>
 <td><a href="https://github.com/ajlkn"><img src="https://avatars.githubusercontent.com/u/2937342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajlkn"><b>aj</b></a><br><sub>&#64;ajlkn</sub></td>
 <td align="right"><b>1,685</b></td>
 <td align="right">9</td>
 <td><sub>Nashville</sub></td>
 </tr>
 <tr>
-<td align="right">790</td>
+<td align="right">791</td>
 <td><a href="https://github.com/jimhester"><img src="https://avatars.githubusercontent.com/u/205275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimhester"><b>Jim Hester</b></a><br><sub>&#64;jimhester</sub></td>
 <td align="right"><b>1,684</b></td>
 <td align="right">475</td>
 <td><sub>Cleveland, Ohio</sub></td>
 </tr>
 <tr>
-<td align="right">791</td>
+<td align="right">792</td>
 <td><a href="https://github.com/pcwalton"><img src="https://avatars.githubusercontent.com/u/157897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pcwalton"><b>Patrick Walton</b></a><br><sub>&#64;pcwalton</sub></td>
 <td align="right"><b>1,684</b></td>
 <td align="right">198</td>
 <td><sub>San Francisco, CA</sub></td>
 </tr>
 <tr>
-<td align="right">792</td>
+<td align="right">793</td>
 <td><a href="https://github.com/pdichone"><img src="https://avatars.githubusercontent.com/u/318563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pdichone"><b>Paulo</b></a><br><sub>&#64;pdichone</sub></td>
 <td align="right"><b>1,684</b></td>
 <td align="right">169</td>
 <td><sub>Spokane WA</sub></td>
 </tr>
 <tr>
-<td align="right">793</td>
+<td align="right">794</td>
 <td><a href="https://github.com/Trott"><img src="https://avatars.githubusercontent.com/u/718899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trott"><b>Rich Trott</b></a><br><sub>&#64;Trott</sub></td>
 <td align="right"><b>1,683</b></td>
 <td align="right">386</td>
 <td><sub>San Francisco, CA</sub></td>
 </tr>
 <tr>
-<td align="right">794</td>
+<td align="right">795</td>
 <td><a href="https://github.com/aarondfrancis"><img src="https://avatars.githubusercontent.com/u/881931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aarondfrancis"><b>Aaron Francis</b></a><br><sub>&#64;aarondfrancis</sub></td>
 <td align="right"><b>1,683</b></td>
 <td align="right">59</td>
 <td><sub>Dallas, TX</sub></td>
-</tr>
-<tr>
-<td align="right">795</td>
-<td><a href="https://github.com/cporter202"><img src="https://avatars.githubusercontent.com/u/163957687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cporter202"><b>Chris Porter</b></a><br><sub>&#64;cporter202</sub></td>
-<td align="right"><b>1,683</b></td>
-<td align="right">43</td>
-<td><sub>Erie</sub></td>
 </tr>
 <tr>
 <td align="right">796</td>
@@ -5918,7 +5918,7 @@
 <tr>
 <td align="right">843</td>
 <td><a href="https://github.com/ironicbadger"><img src="https://avatars.githubusercontent.com/u/2773080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ironicbadger"><b>Alex Kretzschmar</b></a><br><sub>&#64;ironicbadger</sub></td>
-<td align="right"><b>1,595</b></td>
+<td align="right"><b>1,597</b></td>
 <td align="right">204</td>
 <td><sub>Raleigh, NC</sub></td>
 </tr>
@@ -6197,17 +6197,17 @@
 </tr>
 <tr>
 <td align="right">883</td>
+<td><a href="https://github.com/ztellman"><img src="https://avatars.githubusercontent.com/u/31295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ztellman"><b>Zach Tellman</b></a><br><sub>&#64;ztellman</sub></td>
+<td align="right"><b>1,546</b></td>
+<td align="right">30</td>
+<td><sub>San Francisco, CA</sub></td>
+</tr>
+<tr>
+<td align="right">884</td>
 <td><a href="https://github.com/antiagainst"><img src="https://avatars.githubusercontent.com/u/487928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antiagainst"><b>Lei Zhang</b></a><br><sub>&#64;antiagainst</sub></td>
 <td align="right"><b>1,545</b></td>
 <td align="right">64</td>
 <td><sub>Seattle</sub></td>
-</tr>
-<tr>
-<td align="right">884</td>
-<td><a href="https://github.com/ztellman"><img src="https://avatars.githubusercontent.com/u/31295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ztellman"><b>Zach Tellman</b></a><br><sub>&#64;ztellman</sub></td>
-<td align="right"><b>1,545</b></td>
-<td align="right">30</td>
-<td><sub>San Francisco, CA</sub></td>
 </tr>
 <tr>
 <td align="right">885</td>
@@ -6533,31 +6533,31 @@
 </tr>
 <tr>
 <td align="right">931</td>
-<td><a href="https://github.com/Fryingpannn"><img src="https://avatars.githubusercontent.com/u/59063950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fryingpannn"><b>Duke Pan</b></a><br><sub>&#64;Fryingpannn</sub></td>
-<td align="right"><b>1,467</b></td>
-<td align="right">35</td>
-<td><sub>New York</sub></td>
-</tr>
-<tr>
-<td align="right">932</td>
 <td><a href="https://github.com/sahildua2305"><img src="https://avatars.githubusercontent.com/u/5206277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahildua2305"><b>Sahil Dua</b></a><br><sub>&#64;sahildua2305</sub></td>
 <td align="right"><b>1,466</b></td>
 <td align="right">192</td>
 <td><sub>San Francisco, United States</sub></td>
 </tr>
 <tr>
-<td align="right">933</td>
+<td align="right">932</td>
 <td><a href="https://github.com/jerolss"><img src="https://avatars.githubusercontent.com/u/113720202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerolss"><b>Jeremy Olson</b></a><br><sub>&#64;jerolss</sub></td>
 <td align="right"><b>1,466</b></td>
 <td align="right">65</td>
 <td><sub>United States</sub></td>
 </tr>
 <tr>
-<td align="right">934</td>
+<td align="right">933</td>
 <td><a href="https://github.com/blondiebytes"><img src="https://avatars.githubusercontent.com/u/8669659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blondiebytes"><b>Kathryn Hodge</b></a><br><sub>&#64;blondiebytes</sub></td>
 <td align="right"><b>1,466</b></td>
 <td align="right">63</td>
 <td><sub>Poughkeepsie, NY</sub></td>
+</tr>
+<tr>
+<td align="right">934</td>
+<td><a href="https://github.com/Fryingpannn"><img src="https://avatars.githubusercontent.com/u/59063950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fryingpannn"><b>Duke Pan</b></a><br><sub>&#64;Fryingpannn</sub></td>
+<td align="right"><b>1,466</b></td>
+<td align="right">35</td>
+<td><sub>New York</sub></td>
 </tr>
 <tr>
 <td align="right">935</td>
@@ -6694,17 +6694,17 @@
 </tr>
 <tr>
 <td align="right">954</td>
+<td><a href="https://github.com/HFTrader"><img src="https://avatars.githubusercontent.com/u/11621271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HFTrader"><b>Henrique Bucher</b></a><br><sub>&#64;HFTrader</sub></td>
+<td align="right"><b>1,442</b></td>
+<td align="right">124</td>
+<td><sub>Chicago, IL</sub></td>
+</tr>
+<tr>
+<td align="right">955</td>
 <td><a href="https://github.com/kantorcodes"><img src="https://avatars.githubusercontent.com/u/6068672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kantorcodes"><b>Michael Kantor</b></a><br><sub>&#64;kantorcodes</sub></td>
 <td align="right"><b>1,441</b></td>
 <td align="right">642</td>
 <td><sub>United States</sub></td>
-</tr>
-<tr>
-<td align="right">955</td>
-<td><a href="https://github.com/HFTrader"><img src="https://avatars.githubusercontent.com/u/11621271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HFTrader"><b>Henrique Bucher</b></a><br><sub>&#64;HFTrader</sub></td>
-<td align="right"><b>1,441</b></td>
-<td align="right">124</td>
-<td><sub>Chicago, IL</sub></td>
 </tr>
 <tr>
 <td align="right">956</td>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,067 attributed developers are tracked; the cutoff is 1,387 followers.
+- Organizations are excluded. 2,070 attributed developers are tracked; the cutoff is 1,387 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

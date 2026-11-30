@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 27 Nov 2026 | <a href="../data/OM.json">JSON</a> |
+| 🟡 Provisional | **11** | 27 Nov 2026 | <a href="../data/OM.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/AhmedBafkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedBafkir/DLiPA"><b>AhmedBafkir/DLiPA</b></a><br><sub>An iOS app inspired by the ipatool project. It allows users to download, install, and share App Store applications usin…</sub></td>
-<td align="right"><b>1,055</b></td>
+<td align="right"><b>1,056</b></td>
 <td align="right">59</td>
 <td>—</td>
 </tr>
@@ -91,6 +91,13 @@
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/Aslemammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aslemammad/venode"><b>Aslemammad/venode</b></a><br><sub>🐢🦕 The missing child of Node.js and Deno.</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +106,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 283 stars; 10 attributed candidates are tracked.
-- 85 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 176 stars; 11 attributed candidates are tracked.
+- 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

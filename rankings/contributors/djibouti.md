@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 22 Nov 2026 | <a href="../../data/contributors/DJ.json">JSON</a> |
+| 🟡 Provisional | **37** | 22 Nov 2026 | <a href="../../data/contributors/DJ.json">JSON</a> |
 
 </div>
 
@@ -214,6 +214,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/YACIN-DEV-100"><img src="https://avatars.githubusercontent.com/u/270619145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YACIN-DEV-100"><b>YACIN YOUSSOUF</b></a><br><sub>&#64;YACIN-DEV-100 · 4 followers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">5</td>
+<td align="right">22</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/ABDOURAHMAN-ILTIREH"><img src="https://avatars.githubusercontent.com/u/111226361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABDOURAHMAN-ILTIREH"><b>ABOURAHMAN ILTIREH</b></a><br><sub>&#64;ABDOURAHMAN-ILTIREH · 3 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">28</td>
@@ -222,7 +231,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/AmanAbdillahi"><img src="https://avatars.githubusercontent.com/u/256601725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmanAbdillahi"><b>Aman Abdillahi</b></a><br><sub>&#64;AmanAbdillahi · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">26</td>
@@ -231,7 +240,25 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
+<td><a href="https://github.com/LuxusIX"><img src="https://avatars.githubusercontent.com/u/104922325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuxusIX"><b>Abdourahman A.Daher</b></a><br><sub>&#64;LuxusIX · 5 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">22</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/yahyahoch95-IT"><img src="https://avatars.githubusercontent.com/u/258274247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yahyahoch95-IT"><b>Yahya IT</b></a><br><sub>&#64;yahyahoch95-IT · 0 followers</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/bassim18ramad"><img src="https://avatars.githubusercontent.com/u/85810945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bassim18ramad"><b>BassimRH</b></a><br><sub>&#64;bassim18ramad · 38 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
@@ -240,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">28</td>
 <td><a href="https://github.com/yussuf253"><img src="https://avatars.githubusercontent.com/u/80394142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yussuf253"><b>Youyou</b></a><br><sub>&#64;yussuf253 · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
@@ -249,7 +276,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">29</td>
 <td><a href="https://github.com/adenabdallah-lgtm"><img src="https://avatars.githubusercontent.com/u/279182175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adenabdallah-lgtm"><b>ahmed</b></a><br><sub>&#64;adenabdallah-lgtm · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">4</td>
@@ -258,7 +285,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">30</td>
 <td><a href="https://github.com/hmzeahmd"><img src="https://avatars.githubusercontent.com/u/57949930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmzeahmd"><b>hmze</b></a><br><sub>&#64;hmzeahmd · 5 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -267,7 +294,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">31</td>
 <td><a href="https://github.com/raninewalid6-glitch"><img src="https://avatars.githubusercontent.com/u/277414119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raninewalid6-glitch"><b>RanineDev</b></a><br><sub>&#64;raninewalid6-glitch · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
@@ -276,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">32</td>
 <td><a href="https://github.com/nabolitains"><img src="https://avatars.githubusercontent.com/u/42059248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nabolitains"><b>Charko M.</b></a><br><sub>&#64;nabolitains · 11 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
@@ -285,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">33</td>
 <td><a href="https://github.com/yassinabdi519-svg"><img src="https://avatars.githubusercontent.com/u/356193839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yassinabdi519-svg"><b>Loukman</b></a><br><sub>&#64;yassinabdi519-svg · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
@@ -294,7 +321,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">34</td>
 <td><a href="https://github.com/medisfar"><img src="https://avatars.githubusercontent.com/u/11760958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medisfar"><b>Mohamed Ismail</b></a><br><sub>&#64;medisfar · 4 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -303,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">35</td>
 <td><a href="https://github.com/alitani253"><img src="https://avatars.githubusercontent.com/u/76884007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alitani253"><b>Tani Ali</b></a><br><sub>&#64;alitani253 · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -312,7 +339,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">36</td>
 <td><a href="https://github.com/zeynabhabib"><img src="https://avatars.githubusercontent.com/u/124172575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeynabhabib"><b>Zeinab Habib Hassan</b></a><br><sub>&#64;zeynabhabib · 11 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -321,7 +348,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">37</td>
 <td><a href="https://github.com/kamil6708"><img src="https://avatars.githubusercontent.com/u/73381281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamil6708"><b>kamil6708</b></a><br><sub>&#64;kamil6708 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -336,7 +363,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 71 of 203 discovered developers (132 awaiting measurement).
+- **Measured:** 77 of 203 discovered developers (126 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 10 of 37 in round 1.

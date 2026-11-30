@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/hadpro24"><img src="https://avatars.githubusercontent.com/u/36333565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadpro24"><b>Harouna Diallo</b></a><br><sub>&#64;hadpro24</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">130</td>
 <td><sub>Guinée, Conakry, GN</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/NoxCoreDev"><img src="https://avatars.githubusercontent.com/u/314329191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoxCoreDev"><b>NOX CORE DEV</b></a><br><sub>&#64;NoxCoreDev</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">8</td>
 <td><sub>GUINEA</sub></td>
 </tr>
@@ -674,24 +674,24 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/mamadouwebdev"><img src="https://avatars.githubusercontent.com/u/297207159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadouwebdev"><b>Mamadou</b></a><br><sub>&#64;mamadouwebdev</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">15</td>
+<td><sub>Kankan, Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/armel001"><img src="https://avatars.githubusercontent.com/u/80711695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armel001"><b>Thibaut Armel Chérif GNIMADI</b></a><br><sub>&#64;armel001</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/spierre08"><img src="https://avatars.githubusercontent.com/u/156274047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spierre08"><b>Simon Pierre SAGNO</b></a><br><sub>&#64;spierre08</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Conakry, Republic of Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/mamadouwebdev"><img src="https://avatars.githubusercontent.com/u/297207159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadouwebdev"><b>Mamadou</b></a><br><sub>&#64;mamadouwebdev</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">13</td>
-<td><sub>Kankan, Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>

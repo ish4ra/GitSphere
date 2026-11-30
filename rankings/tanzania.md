@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 27 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **28** | 28 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/spidersuite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spidersuite/SpiderSuite"><b>spidersuite/SpiderSuite</b></a><br><sub>SpiderSuite (web security crawler) releases, wiki and roadmap</sub></td>
-<td align="right"><b>991</b></td>
-<td align="right">125</td>
+<td align="right"><b>992</b></td>
+<td align="right">126</td>
 <td>—</td>
 </tr>
 <tr>
@@ -116,13 +116,13 @@
 <td align="right">14</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Plagiarism-checker-Python"><b>Kalebu/Plagiarism-checker-Python</b></a><br><sub>A python project for checking plagiarism of documents based on cosine similarity</sub></td>
 <td align="right"><b>331</b></td>
-<td align="right">175</td>
+<td align="right">174</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Fred1e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fred1e/FEE-XMD"><b>Fred1e/FEE-XMD</b></a><br><sub>FEE-XMD is a modern, fast, and AI-powered WhatsApp Multi Device bot by FrediAI / Fee&#95;Tech. Built for 2026 with over 150…</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">1,187</td>
 <td>JavaScript</td>
 </tr>
@@ -210,6 +210,13 @@
 <td align="right">73</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/Lazack28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lazack28/Lazack-Device"><b>Lazack28/Lazack-Device</b></a><br><sub>𝐋𝐀𝐙𝐀𝐂𝐊 𝐌𝐃 𝐁𝐎𝐓 𝐂𝐑𝐄𝐀𝐓𝐄𝐃 𝐁𝐘 𝐋𝐀𝐙𝐀𝐂𝐊28 𝐅𝐄𝐄𝐋 𝐅𝐑𝐄𝐄 𝐓𝐎 𝐔𝐒𝐄 𝐈𝐓, 𝐅𝐎𝐑𝐊 𝐀𝐍𝐃 𝐆𝐈𝐕�…</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">374</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -218,8 +225,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 182 stars; 27 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 176 stars; 28 attributed candidates are tracked.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

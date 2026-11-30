@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/EG.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/EG.json">JSON</a> |
 
 </div>
 
@@ -332,14 +332,14 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/harryadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harryadel/AI-ML-Driven-Companies-In-Egypt"><b>harryadel/AI-ML-Driven-Companies-In-Egypt</b></a><br><sub>A list of AI/ML driven companies in Egypt</sub></td>
-<td align="right"><b>1,141</b></td>
+<td align="right"><b>1,142</b></td>
 <td align="right">88</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/streaming-vlm"><b>mit-han-lab/streaming-vlm</b></a><br><sub>StreamingVLM: Real-Time Understanding for Infinite Video Streams</sub></td>
-<td align="right"><b>1,117</b></td>
+<td align="right"><b>1,119</b></td>
 <td align="right">71</td>
 <td>Python</td>
 </tr>
@@ -360,8 +360,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/football_analysis"><b>abdullahtarek/football&#95;analysis</b></a><br><sub>This repository contains a comprehensive computer vision/machine learning football project that uses YOLO for object de…</sub></td>
-<td align="right"><b>1,032</b></td>
-<td align="right">345</td>
+<td align="right"><b>1,034</b></td>
+<td align="right">346</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -374,21 +374,21 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/photoguard"><b>MadryLab/photoguard</b></a><br><sub>Raising the Cost of Malicious AI-Powered Image Editing</sub></td>
-<td align="right"><b>1,008</b></td>
+<td align="right"><b>1,018</b></td>
 <td align="right">93</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/elpscrk"><b>D4Vinci/elpscrk</b></a><br><sub>An Intelligent wordlist generator based on user profiling, permutations, and statistics. (Named after the same tool in…</sub></td>
-<td align="right"><b>975</b></td>
+<td align="right"><b>976</b></td>
 <td align="right">136</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/TinyChatEngine"><b>mit-han-lab/TinyChatEngine</b></a><br><sub>TinyChatEngine: On-Device LLM Inference Library</sub></td>
-<td align="right"><b>972</b></td>
+<td align="right"><b>971</b></td>
 <td align="right">102</td>
 <td>C++</td>
 </tr>
@@ -402,37 +402,37 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/Tiramisu-Compiler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tiramisu-Compiler/tiramisu"><b>Tiramisu-Compiler/tiramisu</b></a><br><sub>A polyhedral compiler for expressing fast and portable data parallel algorithms</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>966</b></td>
 <td align="right">142</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/pear"><b>mit-han-lab/pear</b></a><br><sub>Training Reasoning Models in Simulation to Natively Use Real Robots</sub></td>
+<td align="right"><b>962</b></td>
+<td align="right">66</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/robustness"><b>MadryLab/robustness</b></a><br><sub>A library for experimenting with, training and evaluating neural networks, with a focus on adversarial robustness.</sub></td>
 <td align="right"><b>952</b></td>
 <td align="right">179</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/laramint.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laramint/laravel-brain"><b>laramint/laravel-brain</b></a><br><sub>Visualize your Laravel request lifecycle as an interactive graph</sub></td>
-<td align="right"><b>941</b></td>
+<td align="right"><b>940</b></td>
 <td align="right">53</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/EslaMx7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EslaMx7/ScreenTask"><b>EslaMx7/ScreenTask</b></a><br><sub>🔥 v2 is here - Screen sharing made easy! Share your screen across local devices without internet.</sub></td>
-<td align="right"><b>931</b></td>
-<td align="right">246</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">59</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/pear"><b>mit-han-lab/pear</b></a><br><sub>Training Reasoning Models in Simulation to Natively Use Real Robots</sub></td>
-<td align="right"><b>920</b></td>
-<td align="right">63</td>
-<td>Python</td>
+<td><img src="https://github.com/EslaMx7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EslaMx7/ScreenTask"><b>EslaMx7/ScreenTask</b></a><br><sub>🔥 v2 is here - Screen sharing made easy! Share your screen across local devices without internet.</sub></td>
+<td align="right"><b>933</b></td>
+<td align="right">247</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/EslaMx7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EslaMx7/PasteIntoFile"><b>EslaMx7/PasteIntoFile</b></a><br><sub>Paste Clipboard Contents Into Files Directly (New Version Released 🔥)</sub></td>
-<td align="right"><b>822</b></td>
+<td align="right"><b>823</b></td>
 <td align="right">61</td>
 <td>C#</td>
 </tr>
@@ -485,17 +485,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/alash3al.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alash3al/stash"><b>alash3al/stash</b></a><br><sub>Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server incl…</sub></td>
-<td align="right"><b>771</b></td>
-<td align="right">46</td>
-<td>Go</td>
+<td><img src="https://github.com/bakrianoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakrianoo/mini-rag"><b>bakrianoo/mini-rag</b></a><br><sub>An Educational Project (step by step) to teach how to build a production-ready app for RAG application.</sub></td>
+<td align="right"><b>772</b></td>
+<td align="right">353</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/bakrianoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakrianoo/mini-rag"><b>bakrianoo/mini-rag</b></a><br><sub>An Educational Project (step by step) to teach how to build a production-ready app for RAG application.</sub></td>
-<td align="right"><b>768</b></td>
-<td align="right">352</td>
-<td>Python</td>
+<td><img src="https://github.com/alash3al.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alash3al/stash"><b>alash3al/stash</b></a><br><sub>Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server incl…</sub></td>
+<td align="right"><b>772</b></td>
+<td align="right">46</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">69</td>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **483** | 23 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
+| 🟡 Provisional | **483** | 24 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/semicode-ltd"><img src="https://avatars.githubusercontent.com/u/8860212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/semicode-ltd"><b>SemiCode Inc</b></a><br><sub>&#64;semicode-ltd</sub></td>
-<td align="right"><b>271</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">17</td>
 <td><sub>Khartoum , Sudan</sub></td>
 </tr>

@@ -52,8 +52,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/RicLeP"><img src="https://avatars.githubusercontent.com/u/19726976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicLeP"><b>Ric Le Poidevin</b></a><br><sub>&#64;RicLeP</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">72</td>
+<td align="right"><b>16</b></td>
+<td align="right">71</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>

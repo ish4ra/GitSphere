@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **63** | 27 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟡 Provisional | **64** | 27 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/BYTEDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BYTEDz/PCLink"><b>BYTEDz/PCLink</b></a><br><sub>Cross-platform desktop app for secure remote PC control and management, featuring a lightweight built-in WebUI and API…</sub></td>
-<td align="right"><b>949</b></td>
+<td align="right"><b>951</b></td>
 <td align="right">61</td>
 <td>Python</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/linuxscout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxscout/mishkal"><b>linuxscout/mishkal</b></a><br><sub>Mishkal is an arabic text vocalization software</sub></td>
-<td align="right"><b>324</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">77</td>
 <td>Python</td>
 </tr>
@@ -462,6 +462,13 @@
 <td align="right">47</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/Chaelsoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chaelsoo/Zetsu"><b>Chaelsoo/Zetsu</b></a><br><sub>A personal RAG system for offensive security knowledge</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -470,8 +477,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 187 stars; 63 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 180 stars; 64 attributed candidates are tracked.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

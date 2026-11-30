@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **50** | 27 Nov 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **52** | 27 Nov 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/nodejs-restful-api"><b>adnanrahic/nodejs-restful-api</b></a><br><sub>How to create a RESTful CRUD API using Nodejs?</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">160</td>
 <td>JavaScript</td>
 </tr>
@@ -371,6 +371,20 @@
 <td align="right">50</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/mstijak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mstijak/tdo"><b>mstijak/tdo</b></a><br><sub>Keyboard driven, hackable TODO list</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">25</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/vite-plugin-icons-spritesheet"><b>code-forge-io/vite-plugin-icons-spritesheet</b></a><br><sub>Vite plugin that listens to an icon folder and outputs a spritesheet with optional types to specified location</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -379,7 +393,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 182 stars; 50 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 175 stars; 52 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

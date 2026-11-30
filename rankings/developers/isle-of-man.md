@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **359** | 23 Nov 2026 | <a href="../../data/developers/IM.json">JSON</a> |
+| 🟡 Provisional | **359** | 24 Nov 2026 | <a href="../../data/developers/IM.json">JSON</a> |
 
 </div>
 
@@ -583,168 +583,168 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/PurpleSentinel"><img src="https://avatars.githubusercontent.com/u/199351535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PurpleSentinel"><b>Mark Rodman</b></a><br><sub>&#64;PurpleSentinel</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">10</td>
-<td><sub>Isle of Man</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/TinaFemea"><img src="https://avatars.githubusercontent.com/u/1847077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TinaFemea"><b>TinaFemea</b></a><br><sub>&#64;TinaFemea</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/0xchickenkiev"><img src="https://avatars.githubusercontent.com/u/16121880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xchickenkiev"><b>Kevin</b></a><br><sub>&#64;0xchickenkiev</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Isle Of Man</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/K1erans"><img src="https://avatars.githubusercontent.com/u/178052660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K1erans"><b>Kieran</b></a><br><sub>&#64;K1erans</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Isle of man</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/niclm"><img src="https://avatars.githubusercontent.com/u/20701744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niclm"><b>Nicolas Le Merle</b></a><br><sub>&#64;niclm</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/recone83"><img src="https://avatars.githubusercontent.com/u/124404057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/recone83"><b>Rafal Lesniewski</b></a><br><sub>&#64;recone83</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/stevenmcintosh"><img src="https://avatars.githubusercontent.com/u/611622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevenmcintosh"><b>Steven McIntosh</b></a><br><sub>&#64;stevenmcintosh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/JimmySimmons"><img src="https://avatars.githubusercontent.com/u/70000702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmySimmons"><b>JimmySimmons</b></a><br><sub>&#64;JimmySimmons</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>isle of man</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/oliverSwindlehurst"><img src="https://avatars.githubusercontent.com/u/50767261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oliverSwindlehurst"><b>Oliver Swindlehurst</b></a><br><sub>&#64;oliverSwindlehurst</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/ERevere"><img src="https://avatars.githubusercontent.com/u/82168908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ERevere"><b>Elliot</b></a><br><sub>&#64;ERevere</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Jazzelhawk"><img src="https://avatars.githubusercontent.com/u/7685100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jazzelhawk"><b>Matthew Banning</b></a><br><sub>&#64;Jazzelhawk</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/pierre-buckleigh-hrd"><img src="https://avatars.githubusercontent.com/u/118223378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pierre-buckleigh-hrd"><b>Pierre Buckleigh</b></a><br><sub>&#64;pierre-buckleigh-hrd</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/AndalfTheBeard"><img src="https://avatars.githubusercontent.com/u/6903503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndalfTheBeard"><b>Andalf The Beard</b></a><br><sub>&#64;AndalfTheBeard</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/mikhailsiparau"><img src="https://avatars.githubusercontent.com/u/301794453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikhailsiparau"><b>Mikhail Siparau</b></a><br><sub>&#64;mikhailsiparau</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/PWoodhouse"><img src="https://avatars.githubusercontent.com/u/1055818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PWoodhouse"><b>Paul Woodhouse</b></a><br><sub>&#64;PWoodhouse</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/awtistic"><img src="https://avatars.githubusercontent.com/u/78711932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awtistic"><b>umai</b></a><br><sub>&#64;awtistic</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>isle of man</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/DominikDobosz"><img src="https://avatars.githubusercontent.com/u/14976388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominikDobosz"><b>Dominik Dobosz</b></a><br><sub>&#64;DominikDobosz</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Douglas, Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/netcetera"><img src="https://avatars.githubusercontent.com/u/676931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netcetera"><b>Netcetera</b></a><br><sub>&#64;netcetera</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/tobiasmorrisyb"><img src="https://avatars.githubusercontent.com/u/67913684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobiasmorrisyb"><b>Tobias Morris</b></a><br><sub>&#64;tobiasmorrisyb</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Douglas, Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/andyheggs"><img src="https://avatars.githubusercontent.com/u/141368539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andyheggs"><b>Andy Heggs</b></a><br><sub>&#64;andyheggs</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">160</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">100</td>
 <td><a href="https://github.com/ReayrtNyGit"><img src="https://avatars.githubusercontent.com/u/48753942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReayrtNyGit"><b>John</b></a><br><sub>&#64;ReayrtNyGit</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">38</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">101</td>
 <td><a href="https://github.com/aantia"><img src="https://avatars.githubusercontent.com/u/34405368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aantia"><b>Alexander Antia</b></a><br><sub>&#64;aantia</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">26</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">102</td>
 <td><a href="https://github.com/Devrock2847"><img src="https://avatars.githubusercontent.com/u/93879277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Devrock2847"><b>Feathers McGraw</b></a><br><sub>&#64;Devrock2847</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">12</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">103</td>
 <td><a href="https://github.com/bazauto"><img src="https://avatars.githubusercontent.com/u/5323468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bazauto"><b>Paul Barrett</b></a><br><sub>&#64;bazauto</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">10</td>
+<td><sub>Isle of Man</sub></td>
+</tr>
+<tr>
+<td align="right">104</td>
+<td><a href="https://github.com/PurpleSentinel"><img src="https://avatars.githubusercontent.com/u/199351535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PurpleSentinel"><b>Mark Rodman</b></a><br><sub>&#64;PurpleSentinel</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Isle of Man</sub></td>

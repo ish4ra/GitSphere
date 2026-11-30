@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/ikuzweelisa"><img src="https://avatars.githubusercontent.com/u/163114861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikuzweelisa"><b>Ikuzwe</b></a><br><sub>&#64;ikuzweelisa</sub></td>
-<td align="right"><b>1,667</b></td>
+<td align="right"><b>1,666</b></td>
 <td align="right">29</td>
 <td><sub>Rwanda</sub></td>
 </tr>
@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/ABDUSALIMSUBAHIELBASHI"><img src="https://avatars.githubusercontent.com/u/217039418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABDUSALIMSUBAHIELBASHI"><b>Abdu Salim &#91; Mr push &#93;</b></a><br><sub>&#64;ABDUSALIMSUBAHIELBASHI</sub></td>
-<td align="right"><b>255</b></td>
-<td align="right">71</td>
+<td align="right"><b>262</b></td>
+<td align="right">72</td>
 <td><sub>Rwanda 🇷🇼 Kigali</sub></td>
 </tr>
 <tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/12ELICHA34"><img src="https://avatars.githubusercontent.com/u/196159169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/12ELICHA34"><b>Ishema Elicha promesse</b></a><br><sub>&#64;12ELICHA34</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">2</td>
 <td><sub>kicukiro</sub></td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Jadoiconic"><img src="https://avatars.githubusercontent.com/u/86121130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jadoiconic"><b>NIZEYIMANA Jean de Dieu</b></a><br><sub>&#64;Jadoiconic</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">28</td>
 <td><sub>Kigali</sub></td>
 </tr>
@@ -471,17 +471,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Mubaraklouis"><img src="https://avatars.githubusercontent.com/u/65467434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubaraklouis"><b>Mobarak Kuol Louis</b></a><br><sub>&#64;Mubaraklouis</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">24</td>
-<td><sub>Kigali Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/elyse502"><img src="https://avatars.githubusercontent.com/u/125453474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elyse502"><b>Elysée NIYIBIZI</b></a><br><sub>&#64;elyse502</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">145</td>
 <td><sub>Kigali, Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/Mubaraklouis"><img src="https://avatars.githubusercontent.com/u/65467434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubaraklouis"><b>Mobarak Kuol Louis</b></a><br><sub>&#64;Mubaraklouis</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">24</td>
+<td><sub>Kigali Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -648,7 +648,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/gilbert650"><img src="https://avatars.githubusercontent.com/u/199798267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gilbert650"><b>MUGISHA Gilbert</b></a><br><sub>&#64;gilbert650</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Kigali-Rwanda</sub></td>
 </tr>
 <tr>

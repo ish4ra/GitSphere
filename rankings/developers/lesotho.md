@@ -128,24 +128,24 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/Bothata-desig"><img src="https://avatars.githubusercontent.com/u/79257367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bothata-desig"><b>Bothata Sello</b></a><br><sub>&#64;Bothata-desig</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">22</td>
+<td><sub>Maseru, Lesotho</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/lotesm"><img src="https://avatars.githubusercontent.com/u/34619025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lotesm"><b>Lotes Molapo</b></a><br><sub>&#64;lotesm</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/entsoereng"><img src="https://avatars.githubusercontent.com/u/147482786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/entsoereng"><b>Mokonyana Ntsoereng</b></a><br><sub>&#64;entsoereng</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">26</td>
 <td><sub>Lesotho</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/Bothata-desig"><img src="https://avatars.githubusercontent.com/u/79257367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bothata-desig"><b>Bothata Sello</b></a><br><sub>&#64;Bothata-desig</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">22</td>
-<td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -3733,7 +3733,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 529 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 4 of 47 in round 1.
+- **Location discovery:** term 7 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

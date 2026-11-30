@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 27 Nov 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **30** | 27 Nov 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/marsidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsidev/react-turnstile"><b>marsidev/react-turnstile</b></a><br><sub>Cloudflare Turnstile integration for React.</sub></td>
-<td align="right"><b>874</b></td>
+<td align="right"><b>875</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
@@ -224,6 +224,13 @@
 <td align="right">31</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/Kursor"><b>lusaxweb/Kursor</b></a><br><sub>Cursor style with javascript and css</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">109</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,7 +239,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 184 stars; 29 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 181 stars; 30 attributed candidates are tracked.
 - 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

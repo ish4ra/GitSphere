@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 27 Nov 2026 | <a href="../data/PY.json">JSON</a> |
+| 🟡 Provisional | **14** | 27 Nov 2026 | <a href="../data/PY.json">JSON</a> |
 
 </div>
 
@@ -53,14 +53,14 @@
 <td align="right">5</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/Super-Blur"><b>PavelDoGreat/Super-Blur</b></a><br><sub>Screen and UI gaussian blur for Unity</sub></td>
 <td align="right"><b>1,076</b></td>
-<td align="right">112</td>
+<td align="right">111</td>
 <td>HLSL</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pwh-pwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwh-pwh/aiwechat-vercel"><b>pwh-pwh/aiwechat-vercel</b></a><br><sub>使用vercel的functions，将ai功能加入微信公众号</sub></td>
 <td align="right"><b>803</b></td>
-<td align="right">439</td>
+<td align="right">438</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -112,6 +112,13 @@
 <td align="right">64</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/joeVenner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joeVenner/control-3d-character-using-python"><b>joeVenner/control-3d-character-using-python</b></a><br><sub>&#91;07/2020&#93; Controlling 3D character&#39;s Face Movements using OpenCV and pyhton</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">47</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,8 +127,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 258 stars; 13 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 178 stars; 14 attributed candidates are tracked.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

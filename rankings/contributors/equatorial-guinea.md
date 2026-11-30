@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 22 Nov 2026 | <a href="../../data/contributors/GQ.json">JSON</a> |
+| 🟡 Provisional | **37** | 22 Nov 2026 | <a href="../../data/contributors/GQ.json">JSON</a> |
 
 </div>
 
@@ -340,6 +340,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/Calbert72"><img src="https://avatars.githubusercontent.com/u/282224462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Calbert72"><b>Calbert 72</b></a><br><sub>&#64;Calbert72 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/mbilenakuo"><img src="https://avatars.githubusercontent.com/u/191989046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbilenakuo"><b>María Milagrosa Mbile Nakuo</b></a><br><sub>&#64;mbilenakuo · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -354,7 +363,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 70 of 87 discovered developers (17 awaiting measurement).
+- **Measured:** 75 of 87 discovered developers (12 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 11 of 47 in round 1.

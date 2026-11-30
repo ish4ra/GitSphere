@@ -163,17 +163,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/felixuxx"><img src="https://avatars.githubusercontent.com/u/187205883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixuxx"><b>...</b></a><br><sub>&#64;felixuxx</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">10</td>
+<td><sub>Juba, South Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/JamesMayen"><img src="https://avatars.githubusercontent.com/u/122860076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesMayen"><b>James Mayen</b></a><br><sub>&#64;JamesMayen</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">29</td>
 <td><sub>South Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/felixuxx"><img src="https://avatars.githubusercontent.com/u/187205883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixuxx"><b>...</b></a><br><sub>&#64;felixuxx</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">10</td>
-<td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -317,37 +317,37 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/jameswol-ai"><img src="https://avatars.githubusercontent.com/u/207107002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jameswol-ai"><b>James Wol</b></a><br><sub>&#64;jameswol-ai</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">11</td>
+<td><sub>Juba, South Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/elobijo"><img src="https://avatars.githubusercontent.com/u/56922160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elobijo"><b>elobijo</b></a><br><sub>&#64;elobijo</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Rockavella99"><img src="https://avatars.githubusercontent.com/u/121542529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rockavella99"><b>Nobel K Wani</b></a><br><sub>&#64;Rockavella99</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/loboskuya"><img src="https://avatars.githubusercontent.com/u/143810018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loboskuya"><b>Lodu Bosco John</b></a><br><sub>&#64;loboskuya</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/nhial-cham"><img src="https://avatars.githubusercontent.com/u/138439688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nhial-cham"><b>Nhial Cham</b></a><br><sub>&#64;nhial-cham</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">36</td>
-<td><sub>Juba, South Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/jameswol-ai"><img src="https://avatars.githubusercontent.com/u/207107002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jameswol-ai"><b>James Wol</b></a><br><sub>&#64;jameswol-ai</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">11</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 27 Nov 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **30** | 27 Nov 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -30,8 +30,8 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/KevRojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevRojo/Dulus"><b>KevRojo/Dulus</b></a><br><sub>Dulus Ai — Agentic AI, 100% cache hit rate, Dulus is made to save you money &#91;Gui, Web, Cli, Telegram, 2,000 MCP, 100K S…</sub></td>
-<td align="right"><b>1,105</b></td>
+<td><img src="https://github.com/KevRojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevRojo/Dulus"><b>KevRojo/Dulus</b></a><br><sub>Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Rou…</sub></td>
+<td align="right"><b>1,213</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/tiramisulabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiramisulabs/seyfert"><b>tiramisulabs/seyfert</b></a><br><sub>the black magic Discord framework 🧙♂️</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>336</b></td>
 <td align="right">50</td>
 <td>TypeScript</td>
 </tr>
@@ -217,6 +217,20 @@
 <td align="right">39</td>
 <td>PowerShell</td>
 </tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/raisedapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raisedapp/Hangfire.Storage.SQLite"><b>raisedapp/Hangfire.Storage.SQLite</b></a><br><sub>An Alternative SQLite Storage for Hangfire</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">35</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/rdelrosario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdelrosario/xamarin-plugins"><b>rdelrosario/xamarin-plugins</b></a><br><sub>Cross platform Xamarin &amp; Windows plugins for PCLs</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">155</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -225,8 +239,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 183 stars; 28 attributed candidates are tracked.
-- 70 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 177 stars; 30 attributed candidates are tracked.
+- 63 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

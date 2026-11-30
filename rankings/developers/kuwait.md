@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Mazyod"><img src="https://avatars.githubusercontent.com/u/860511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mazyod"><b>Maz</b></a><br><sub>&#64;Mazyod</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">53</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -198,16 +198,16 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/melsheikh92"><img src="https://avatars.githubusercontent.com/u/5676934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melsheikh92"><b>Mahmoud Elsheikh</b></a><br><sub>&#64;melsheikh92</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">26</td>
+<td><a href="https://github.com/EdwardMuturi"><img src="https://avatars.githubusercontent.com/u/9773206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdwardMuturi"><b>Edward Muturi</b></a><br><sub>&#64;EdwardMuturi</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">73</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/EdwardMuturi"><img src="https://avatars.githubusercontent.com/u/9773206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdwardMuturi"><b>Edward Muturi</b></a><br><sub>&#64;EdwardMuturi</sub></td>
+<td><a href="https://github.com/melsheikh92"><img src="https://avatars.githubusercontent.com/u/5676934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melsheikh92"><b>Mahmoud Elsheikh</b></a><br><sub>&#64;melsheikh92</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">73</td>
+<td align="right">26</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>

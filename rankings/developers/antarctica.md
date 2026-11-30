@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Washi1337"><img src="https://avatars.githubusercontent.com/u/3613449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Washi1337"><b>Washi</b></a><br><sub>&#64;Washi1337</sub></td>
-<td align="right"><b>620</b></td>
+<td align="right"><b>621</b></td>
 <td align="right">29</td>
 <td><sub>McMurdo Station, Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">137</td>
 <td><sub>🇦🇶</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">39</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -760,7 +760,7 @@
 <td align="right">106</td>
 <td><a href="https://github.com/krwg"><img src="https://avatars.githubusercontent.com/u/176070311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krwg"><b>アイダ ミール</b></a><br><sub>&#64;krwg</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

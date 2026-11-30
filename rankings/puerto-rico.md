@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 27 Nov 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **43** | 27 Nov 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -94,8 +94,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/FrenzyExists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrenzyExists/wallpapers"><b>FrenzyExists/wallpapers</b></a><br><sub>My personal Pick of wallpapers</sub></td>
-<td align="right"><b>780</b></td>
-<td align="right">41</td>
+<td align="right"><b>781</b></td>
+<td align="right">42</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -205,17 +205,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/Chain-Love.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chain-Love/chain-love"><b>Chain-Love/chain-love</b></a><br><sub>Open-source collaborative database of all the Web3 infrastructure services. Discover, compare and access Web3 services…</sub></td>
+<td align="right"><b>332</b></td>
+<td align="right">417</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/FrenzyExists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrenzyExists/aquarium-vim"><b>FrenzyExists/aquarium-vim</b></a><br><sub>🌊 Aquarium, a simple vibrant dark theme for vim 🗒</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">15</td>
 <td>Vim Script</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/Chain-Love.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chain-Love/chain-love"><b>Chain-Love/chain-love</b></a><br><sub>Open-source collaborative database of all the Web3 infrastructure services. Discover, compare and access Web3 services…</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">410</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -287,6 +287,41 @@
 <td align="right">28</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/FrenzyExists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrenzyExists/programming-books"><b>FrenzyExists/programming-books</b></a><br><sub>My personal dump of ebooks related to programming and engineering</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">53</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/rschreijer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rschreijer/lutung"><b>rschreijer/lutung</b></a><br><sub>Lutung - A Java Mandrill API Connector</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">115</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/gerardojbaez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardojbaez/laraplans"><b>gerardojbaez/laraplans</b></a><br><sub>SaaS style recurring plans for Laravel.</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">78</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/minlog"><b>EsotericSoftware/minlog</b></a><br><sub>Minimal overhead Java logging</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">33</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/blimpllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blimpllc/django-websocket-request"><b>blimpllc/django-websocket-request</b></a><br><sub>Support for Django&#39;s request/response lifecycle to automatically handle WebSocket messages.</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">9</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -295,7 +330,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 193 stars; 38 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 178 stars; 43 attributed candidates are tracked.
 - 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

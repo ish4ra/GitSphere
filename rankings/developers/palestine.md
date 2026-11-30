@@ -53,13 +53,13 @@
 <td align="right">5</td>
 <td><a href="https://github.com/izadoesdev"><img src="https://avatars.githubusercontent.com/u/59828082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izadoesdev"><b>iza</b></a><br><sub>&#64;izadoesdev</sub></td>
 <td align="right"><b>274</b></td>
-<td align="right">62</td>
+<td align="right">83</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Hadi-Badran"><img src="https://avatars.githubusercontent.com/u/188059273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadi-Badran"><b>Hadi Badran</b></a><br><sub>&#64;Hadi-Badran</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">11</td>
 <td><sub>Palestine-Tulkarm</sub></td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/SarahAbuirmeileh"><img src="https://avatars.githubusercontent.com/u/127017088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SarahAbuirmeileh"><b>Sarah Abu Irmeileh</b></a><br><sub>&#64;SarahAbuirmeileh</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">29</td>
 <td><sub>Palestine</sub></td>
 </tr>

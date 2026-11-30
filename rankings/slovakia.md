@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/SK.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/SK.json">JSON</a> |
 
 </div>
 
@@ -192,23 +192,23 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Kin69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kin69/EasyNotes"><b>Kin69/EasyNotes</b></a><br><sub>EasyNotes: Jetpack Compose MVVM for seamless note-taking. Effortless creation, editing, and organization.</sub></td>
-<td align="right"><b>1,106</b></td>
+<td align="right"><b>1,108</b></td>
 <td align="right">76</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/wessamlauf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wessamlauf/homeassistant-frosted-glass-themes"><b>wessamlauf/homeassistant-frosted-glass-themes</b></a><br><sub>✨ Beautiful and modern Theme for Home Assistant</sub></td>
+<td align="right"><b>1,083</b></td>
+<td align="right">29</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/AlephNullSK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlephNullSK/dnsgen"><b>AlephNullSK/dnsgen</b></a><br><sub>DNSGen is a powerful and flexible DNS name permutation tool designed for security researchers and penetration testers.…</sub></td>
 <td align="right"><b>1,082</b></td>
 <td align="right">131</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/wessamlauf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wessamlauf/homeassistant-frosted-glass-themes"><b>wessamlauf/homeassistant-frosted-glass-themes</b></a><br><sub>✨ Beautiful and modern Theme for Home Assistant</sub></td>
-<td align="right"><b>1,082</b></td>
-<td align="right">28</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Notes"><b>SimpleMobileTools/Simple-Notes</b></a><br><sub>A simple textfield for adding quick notes without ads.</sub></td>
-<td align="right"><b>874</b></td>
+<td align="right"><b>873</b></td>
 <td align="right">283</td>
 <td>Kotlin</td>
 </tr>
@@ -248,21 +248,21 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Contacts"><b>SimpleMobileTools/Simple-Contacts</b></a><br><sub>Easy and quick contact management with no ads, handles groups and favorites too.</sub></td>
-<td align="right"><b>828</b></td>
+<td align="right"><b>827</b></td>
 <td align="right">258</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Camera"><b>SimpleMobileTools/Simple-Camera</b></a><br><sub>Quick photo and video camera with a flash, customizable aspect ratio.</sub></td>
-<td align="right"><b>807</b></td>
+<td align="right"><b>806</b></td>
 <td align="right">286</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/obeli-sk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obeli-sk/obelisk"><b>obeli-sk/obelisk</b></a><br><sub>Durable &amp; Deterministic Workflow Runtime</sub></td>
-<td align="right"><b>769</b></td>
+<td align="right"><b>770</b></td>
 <td align="right">19</td>
 <td>Rust</td>
 </tr>

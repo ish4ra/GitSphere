@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **63** | 27 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **65** | 27 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/sedmelluq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sedmelluq/lavaplayer"><b>sedmelluq/lavaplayer</b></a><br><sub>Audio player library for Discord</sub></td>
-<td align="right"><b>1,003</b></td>
+<td align="right"><b>1,004</b></td>
 <td align="right">242</td>
 <td>Java</td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/aurora"><b>ublue-os/aurora</b></a><br><sub>The ultimate productivity workstation</sub></td>
-<td align="right"><b>842</b></td>
+<td align="right"><b>844</b></td>
 <td align="right">71</td>
 <td>Shell</td>
 </tr>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite-dx"><b>ublue-os/bazzite-dx</b></a> <sub>archived</sub><br><sub>The Bazzite Developer Experience</sub></td>
-<td align="right"><b>339</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">58</td>
 <td>Shell</td>
 </tr>
@@ -462,6 +462,20 @@
 <td align="right">30</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite-arch"><b>ublue-os/bazzite-arch</b></a> <sub>archived</sub><br><sub>A ready-to-game Arch Linux based OCI designed for use exclusively in distrobox.</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">22</td>
+<td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/moneropay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneropay/moneropay"><b>moneropay/moneropay</b></a><br><sub>Standalone Monero payment processor for incoming and outgoing transactions.</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">14</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -470,7 +484,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 183 stars; 63 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 175 stars; 65 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

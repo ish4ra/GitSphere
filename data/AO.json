@@ -5,7 +5,7 @@
 "country": {"code":"AO","name":"Angola","slug":"angola"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":198,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":106,"candidates":7,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":134,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":198,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":7,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":134,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNjU2ODQ1MzU=","name":"100-redteam-projects","nameWithOwner":"kurogai/100-redteam-projects","url":"https://github.com/kurogai/100-redteam-projects","description":"Projects for security students","stars":2940,"forks":414,"primaryLanguage":"Python","license":null,"createdAt":"2020-05-20T20:57:38Z","pushedAt":"2026-03-29T15:40:43Z","archived":false,"owner":{"login":"kurogai","name":"Héber Júlio","type":"User","url":"https://github.com/kurogai","location":"Luanda / Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTYzNjIwNTk=","name":"menu_flutter","nameWithOwner":"braulio94/menu_flutter","url":"https://github.com/braulio94/menu_flutter","description":"🍝 restaurant menu app made with flutter inspired by this design https://goo.gl/jChLBV","stars":620,"forks":134,"primaryLanguage":"Dart","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2018-01-05T08:35:43Z","pushedAt":"2020-07-26T04:18:56Z","archived":false,"owner":{"login":"braulio94","name":"Braulio Cassule","type":"User","url":"https://github.com/braulio94","location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-28"},
@@ -15,8 +15,8 @@
   {"rank":6,"id":"MDEwOlJlcG9zaXRvcnkyMzU0MTIxNjk=","name":"bank_app_neomorphism_flutter","nameWithOwner":"MarcioQuimbundo/bank_app_neomorphism_flutter","url":"https://github.com/MarcioQuimbundo/bank_app_neomorphism_flutter","description":null,"stars":233,"forks":74,"primaryLanguage":"Dart","license":null,"createdAt":"2020-01-21T18:26:52Z","pushedAt":"2020-01-21T18:45:21Z","archived":false,"owner":{"login":"MarcioQuimbundo","name":"Márcio Quimbundo","type":"User","url":"https://github.com/MarcioQuimbundo","location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-28"},
   {"rank":7,"id":"MDEwOlJlcG9zaXRvcnkxNDcwOTc4OTA=","name":"rapidinho","nameWithOwner":"gdgluanda/rapidinho","url":"https://github.com/gdgluanda/rapidinho","description":"Unofficial delivery app for Rapidinho made with Flutter","stars":198,"forks":76,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2018-09-02T15:28:54Z","pushedAt":"2021-05-29T08:36:22Z","archived":false,"owner":{"login":"gdgluanda","name":"GDG Luanda","type":"Organization","url":"https://github.com/gdgluanda","location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "966c27fc17016d56",
-"updatedAt": "2026-11-30T02:35:32.408Z",
+"contentHash": "ebc31e9e520efcb8",
+"updatedAt": "2026-11-30T12:12:46.740Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-30T02:35:32.408Z"
+"generatedAt": "2026-11-30T12:12:46.740Z"
 }

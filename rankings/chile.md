@@ -94,8 +94,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/alexeyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyw/lot-map"><b>alexeyw/lot-map</b></a><br><sub>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks,…</sub></td>
-<td align="right"><b>1,185</b></td>
-<td align="right">123</td>
+<td align="right"><b>1,219</b></td>
+<td align="right">127</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -122,15 +122,15 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/juanbrujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbrujo/listado-apis-publicas-en-chile"><b>juanbrujo/listado-apis-publicas-en-chile</b></a><br><sub>Listado de API&#39;s Públicas para distintos tipos de servicios digitales nacionales</sub></td>
-<td align="right"><b>1,033</b></td>
+<td align="right"><b>1,034</b></td>
 <td align="right">192</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/Pyto"><b>ColdGrub1384/Pyto</b></a><br><sub>Python IDE for iOS with NumPy, Matplotlib, Pandas, SciPy and SciKit-Learn</sub></td>
-<td align="right"><b>1,029</b></td>
-<td align="right">187</td>
+<td align="right"><b>1,030</b></td>
+<td align="right">186</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ramaureirac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramaureirac/godot-tactical-rpg"><b>ramaureirac/godot-tactical-rpg</b></a><br><sub>A tactical role-playing game demo for the Godot Engine</sub></td>
-<td align="right"><b>984</b></td>
+<td align="right"><b>986</b></td>
 <td align="right">118</td>
 <td>GDScript</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/z411.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z411/trackma"><b>z411/trackma</b></a><br><sub>Open multi-site list manager for Unix-like systems. (ex-wMAL)</sub></td>
-<td align="right"><b>888</b></td>
+<td align="right"><b>890</b></td>
 <td align="right">93</td>
 <td>Python</td>
 </tr>
@@ -206,14 +206,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/hollowstrawberry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hollowstrawberry/kohya-colab"><b>hollowstrawberry/kohya-colab</b></a><br><sub>Accessible Google Colab notebooks for Stable Diffusion Lora training, based on the work of kohya-ss and Linaqruf</sub></td>
-<td align="right"><b>822</b></td>
+<td align="right"><b>823</b></td>
 <td align="right">139</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/jsgrrchg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsgrrchg/NeverWrite"><b>jsgrrchg/NeverWrite</b></a><br><sub>Your ultimate agentic markdown workspace</sub></td>
-<td align="right"><b>802</b></td>
+<td align="right"><b>805</b></td>
 <td align="right">75</td>
 <td>TypeScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 259 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 259 stars; 150 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

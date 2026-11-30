@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darula-hpp"><b>Olebogeng Mbedzi</b></a><br><sub>&#64;darula-hpp</sub></td>
-<td align="right"><b>79</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">19</td>
 <td><sub>Gaborone</sub></td>
 </tr>
@@ -492,17 +492,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/lesley-cyborg"><img src="https://avatars.githubusercontent.com/u/122064840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesley-cyborg"><b>Kagiso Lesley Setilo</b></a><br><sub>&#64;lesley-cyborg</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">28</td>
+<td><sub>Francistown, Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/arnold402"><img src="https://avatars.githubusercontent.com/u/62143682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnold402"><b>Arnold Kgabi</b></a><br><sub>&#64;arnold402</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">27</td>
 <td><sub>Gaborone, Francistown, Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/lesley-cyborg"><img src="https://avatars.githubusercontent.com/u/122064840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesley-cyborg"><b>Kagiso Lesley Setilo</b></a><br><sub>&#64;lesley-cyborg</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">27</td>
-<td><sub>Francistown, Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

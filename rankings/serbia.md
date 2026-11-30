@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/RS.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/RS.json">JSON</a> |
 
 </div>
 
@@ -241,30 +241,30 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/wg-obfuscator"><b>ClusterM/wg-obfuscator</b></a><br><sub>WireGuard Obfuscator - simple obfuscator for WireGuard. Useful if your ISP/government blocks WireGuard traffic.</sub></td>
-<td align="right"><b>1,089</b></td>
+<td align="right"><b>1,090</b></td>
 <td align="right">70</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/dreikanter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreikanter/sublime-bookmarks"><b>dreikanter/sublime-bookmarks</b></a><br><sub>Sublime Text essential plugins and resources</sub></td>
-<td align="right"><b>1,076</b></td>
-<td align="right">69</td>
-<td>—</td>
+<td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/claude-motion"><b>whaleyxbt/claude-motion</b></a><br><sub>A motion design toolkit for coding agents.</sub></td>
+<td align="right"><b>1,084</b></td>
+<td align="right">140</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/dreikanter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreikanter/sublime-bookmarks"><b>dreikanter/sublime-bookmarks</b></a><br><sub>Sublime Text essential plugins and resources</sub></td>
+<td align="right"><b>1,076</b></td>
+<td align="right">70</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/nikolalsvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nikolalsvk/render_async"><b>nikolalsvk/render&#95;async</b></a><br><sub>render&#95;async lets you include pages asynchronously with AJAX</sub></td>
 <td align="right"><b>1,068</b></td>
 <td align="right">70</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/claude-motion"><b>whaleyxbt/claude-motion</b></a><br><sub>A motion design toolkit for coding agents.</sub></td>
-<td align="right"><b>1,065</b></td>
-<td align="right">139</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/filiparag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filiparag/wikiman"><b>filiparag/wikiman</b></a><br><sub>Wikiman is a universal offline documentation search engine for manual pages, tldr-pages, ArchWiki, Gentoo Wiki, DevDocs…</sub></td>
-<td align="right"><b>1,035</b></td>
+<td align="right"><b>1,036</b></td>
 <td align="right">27</td>
 <td>Shell</td>
 </tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/StefanTheCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StefanTheCode/dotnet_interview_questions"><b>StefanTheCode/dotnet&#95;interview&#95;questions</b></a></td>
-<td align="right"><b>957</b></td>
+<td align="right"><b>959</b></td>
 <td align="right">275</td>
 <td>C#</td>
 </tr>
@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/jocicmarko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jocicmarko/ultrasound-nerve-segmentation"><b>jocicmarko/ultrasound-nerve-segmentation</b></a><br><sub>Deep Learning Tutorial for Kaggle Ultrasound Nerve Segmentation competition, using Keras</sub></td>
 <td align="right"><b>946</b></td>
-<td align="right">327</td>
+<td align="right">326</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/namishh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namishh/crystal"><b>namishh/crystal</b></a><br><sub>nix dotfiles for chilly people</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>890</b></td>
 <td align="right">21</td>
 <td>Nix</td>
 </tr>
@@ -353,15 +353,15 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/YuriSizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriSizov/boscaceoil-blue"><b>YuriSizov/boscaceoil-blue</b></a><br><sub>A beginner-friendly music making app.</sub></td>
-<td align="right"><b>844</b></td>
+<td align="right"><b>845</b></td>
 <td align="right">43</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/gemini-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gemini-testing/testplane"><b>gemini-testing/testplane</b></a><br><sub>Testplane (ex-hermione) browser test runner based on mocha and wdio</sub></td>
-<td align="right"><b>834</b></td>
-<td align="right">80</td>
+<td align="right"><b>833</b></td>
+<td align="right">82</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-completion"><b>kristijanhusak/vim-dadbod-completion</b></a><br><sub>Database autocompletion powered by https://github.com/tpope/vim-dadbod</sub></td>
 <td align="right"><b>802</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td>Vim Script</td>
 </tr>
 <tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/stefanpejcic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanpejcic/OpenPanel"><b>stefanpejcic/OpenPanel</b></a><br><sub>Open source web hosting control panel built around containers ✌️</sub></td>
-<td align="right"><b>782</b></td>
+<td align="right"><b>784</b></td>
 <td align="right">118</td>
 <td>Go</td>
 </tr>

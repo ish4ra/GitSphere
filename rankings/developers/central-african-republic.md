@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/yadiOs-a-darel"><img src="https://avatars.githubusercontent.com/u/174064804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yadiOs-a-darel"><b>Alphonso Darel</b></a><br><sub>&#64;yadiOs-a-darel</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">6</td>
+<td align="right"><b>3</b></td>
+<td align="right">9</td>
 <td><sub>Bangui, Central African Republic</sub></td>
 </tr>
 <tr>

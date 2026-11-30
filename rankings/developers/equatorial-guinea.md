@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **87** | 23 Nov 2026 | <a href="../../data/developers/GQ.json">JSON</a> |
+| 🟡 Provisional | **87** | 24 Nov 2026 | <a href="../../data/developers/GQ.json">JSON</a> |
 
 </div>
 

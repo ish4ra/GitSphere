@@ -107,36 +107,36 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/wisdom2608"><img src="https://avatars.githubusercontent.com/u/166314552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisdom2608"><b>Julius</b></a><br><sub>&#64;wisdom2608</sub></td>
-<td align="right"><b>283</b></td>
-<td align="right">18</td>
-<td><sub>Buea, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/tchafros"><img src="https://avatars.githubusercontent.com/u/10420295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchafros"><b>Pr.-Dr.-Ing. Franklin Tchakounté</b></a><br><sub>&#64;tchafros</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">8</td>
 <td><sub>Ngaoundéré</sub></td>
 </tr>
 <tr>
+<td align="right">14</td>
+<td><a href="https://github.com/wisdom2608"><img src="https://avatars.githubusercontent.com/u/166314552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisdom2608"><b>Julius</b></a><br><sub>&#64;wisdom2608</sub></td>
+<td align="right"><b>281</b></td>
+<td align="right">18</td>
+<td><sub>Buea, Cameroon</sub></td>
+</tr>
+<tr>
 <td align="right">15</td>
+<td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah</sub></td>
+<td align="right"><b>270</b></td>
+<td align="right">81</td>
+<td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/revbukola"><img src="https://avatars.githubusercontent.com/u/36508202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revbukola"><b>Bukola Adetayo</b></a><br><sub>&#64;revbukola</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">2</td>
 <td><sub>West</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">81</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Level237"><img src="https://avatars.githubusercontent.com/u/84333489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Level237"><b>Balep Martin</b></a><br><sub>&#64;Level237</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">122</td>
 <td><sub>Douala-Cameroun</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel</sub></td>
 <td align="right"><b>145</b></td>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><sub>Yaounde</sub></td>
 </tr>
 <tr>

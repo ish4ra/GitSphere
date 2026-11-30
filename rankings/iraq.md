@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 27 Nov 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **22** | 28 Nov 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -59,22 +59,22 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Xoshbin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xoshbin/asyar"><b>Xoshbin/asyar</b></a><br><sub>The power of Raycast. The speed of Alfred. Privacy by design.</sub></td>
-<td align="right"><b>1,059</b></td>
-<td align="right">86</td>
+<td align="right"><b>1,061</b></td>
+<td align="right">87</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/alexcorvi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcorvi/heic2any"><b>alexcorvi/heic2any</b></a><br><sub>Converting HEIF/HEIF image formats to PNG/GIF/JPEG in the browser</sub></td>
-<td align="right"><b>897</b></td>
+<td align="right"><b>896</b></td>
 <td align="right">101</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/facebook-cracker"><b>Ha3MrX/facebook-cracker</b></a><br><sub>Facebook Cracker Version 1.0 can crack into Facebook Database 100% without Interruption By Facebook Firewall</sub></td>
-<td align="right"><b>778</b></td>
-<td align="right">390</td>
+<td align="right"><b>779</b></td>
+<td align="right">391</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -184,7 +184,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 186 stars; 22 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

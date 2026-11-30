@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **953** | 23 Nov 2026 | <a href="../../data/developers/CD.json">JSON</a> |
+| 🟡 Provisional | **953** | 24 Nov 2026 | <a href="../../data/developers/CD.json">JSON</a> |
 
 </div>
 
@@ -39,29 +39,29 @@
 <td align="right">3</td>
 <td><a href="https://github.com/yveskalume"><img src="https://avatars.githubusercontent.com/u/55670723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yveskalume"><b>Yves Kalume</b></a><br><sub>&#64;yveskalume</sub></td>
 <td align="right"><b>251</b></td>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><sub>Lubumbashi</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fordimalanda"><b>Fordi Malanda</b></a><br><sub>&#64;fordimalanda</sub></td>
+<td align="right"><b>251</b></td>
+<td align="right">34</td>
+<td><sub>Kinshasa, DRC</sub></td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/bernard-ng"><img src="https://avatars.githubusercontent.com/u/31113941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernard-ng"><b>Bernard Ngandu</b></a><br><sub>&#64;bernard-ng</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">23</td>
 <td><sub>DR Congo, Lubumbashi</sub></td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/guillainbisimwa"><img src="https://avatars.githubusercontent.com/u/10418211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillainbisimwa"><b>Guillain bisimwa</b></a><br><sub>&#64;guillainbisimwa</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">114</td>
 <td><sub>DRC</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fordimalanda"><b>Fordi Malanda</b></a><br><sub>&#64;fordimalanda</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">32</td>
-<td><sub>Kinshasa, DRC</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -198,16 +198,16 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/GedeonTS"><img src="https://avatars.githubusercontent.com/u/97834160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GedeonTS"><b>Ushindi Gedeon</b></a><br><sub>&#64;GedeonTS</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">59</td>
+<td><a href="https://github.com/BirushaNdegeya"><img src="https://avatars.githubusercontent.com/u/142086785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BirushaNdegeya"><b>Birusha Ndegeya</b></a><br><sub>&#64;BirushaNdegeya</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">48</td>
 <td><sub>Goma, DR Congo</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/BirushaNdegeya"><img src="https://avatars.githubusercontent.com/u/142086785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BirushaNdegeya"><b>Birusha Ndegeya</b></a><br><sub>&#64;BirushaNdegeya</sub></td>
+<td><a href="https://github.com/GedeonTS"><img src="https://avatars.githubusercontent.com/u/97834160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GedeonTS"><b>Ushindi Gedeon</b></a><br><sub>&#64;GedeonTS</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">48</td>
+<td align="right">59</td>
 <td><sub>Goma, DR Congo</sub></td>
 </tr>
 <tr>
@@ -849,38 +849,38 @@
 </tr>
 <tr>
 <td align="right">119</td>
-<td><a href="https://github.com/EJM0101"><img src="https://avatars.githubusercontent.com/u/212415852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EJM0101"><b>Emman Mlmb</b></a><br><sub>&#64;EJM0101</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">48</td>
-<td><sub>DRC Kinshasa</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
 <td><a href="https://github.com/DanielMwamba"><img src="https://avatars.githubusercontent.com/u/106288230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielMwamba"><b>Daniel Mwamba</b></a><br><sub>&#64;DanielMwamba</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">46</td>
 <td><sub>Kinshasa DRC</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">120</td>
 <td><a href="https://github.com/Beryith"><img src="https://avatars.githubusercontent.com/u/171097493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beryith"><b>Beryith Katanga</b></a><br><sub>&#64;Beryith</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">24</td>
 <td><sub>Kinshasa, DRC</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">121</td>
 <td><a href="https://github.com/mariereine22"><img src="https://avatars.githubusercontent.com/u/141399363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariereine22"><b>Marie-Reine Bigabwa</b></a><br><sub>&#64;mariereine22</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
 <td><sub>Bukavu</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">122</td>
 <td><a href="https://github.com/Jospin6"><img src="https://avatars.githubusercontent.com/u/136075041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jospin6"><b>Jospin Ndagano</b></a><br><sub>&#64;Jospin6</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">66</td>
 <td><sub>Bukavu</sub></td>
+</tr>
+<tr>
+<td align="right">123</td>
+<td><a href="https://github.com/EJM0101"><img src="https://avatars.githubusercontent.com/u/212415852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EJM0101"><b>Emman Mlmb</b></a><br><sub>&#64;EJM0101</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">48</td>
+<td><sub>DRC Kinshasa</sub></td>
 </tr>
 <tr>
 <td align="right">124</td>

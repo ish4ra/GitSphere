@@ -5,13 +5,13 @@
 "country": {"code":"MC","name":"Monaco","slug":"monaco"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":185,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":114,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":23,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":185,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":112,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":23,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKyifRQ","name":"fk-desktop","nameWithOwner":"flowkeeper-org/fk-desktop","url":"https://github.com/flowkeeper-org/fk-desktop","description":"Flowkeeper desktop application","stars":272,"forks":19,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2023-11-27T11:09:51Z","pushedAt":"2026-10-07T10:34:48Z","archived":false,"owner":{"login":"flowkeeper-org","name":"Flowkeeper","type":"Organization","url":"https://github.com/flowkeeper-org","location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk2NjEyNDc=","name":"archived-openrasta-legacy","nameWithOwner":"openrasta/archived-openrasta-legacy","url":"https://github.com/openrasta/archived-openrasta-legacy","description":"A historical repository no longer maintained","stars":185,"forks":48,"primaryLanguage":"C#","license":null,"createdAt":"2010-05-11T17:55:32Z","pushedAt":"2011-10-06T11:44:15Z","archived":false,"owner":{"login":"openrasta","name":"OpenRasta","type":"Organization","url":"https://github.com/openrasta","location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "706e2ad4df8277af",
-"updatedAt": "2026-11-30T02:35:32.408Z",
+"contentHash": "f511339a5c34d015",
+"updatedAt": "2026-11-30T12:12:46.740Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-30T02:35:32.408Z"
+"generatedAt": "2026-11-30T12:12:46.740Z"
 }

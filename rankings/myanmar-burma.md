@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 27 Nov 2026 | <a href="../data/MM.json">JSON</a> |
+| 🟡 Provisional | **16** | 28 Nov 2026 | <a href="../data/MM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/ADB-OTG"><b>KhunHtetzNaing/ADB-OTG</b></a><br><sub>Android Debug Bridge On The Go.</sub></td>
-<td align="right"><b>1,003</b></td>
+<td align="right"><b>1,006</b></td>
 <td align="right">430</td>
 <td>Java</td>
 </tr>
@@ -126,6 +126,13 @@
 <td align="right">92</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/RpcSsImpersonator"><b>sailay1996/RpcSsImpersonator</b></a><br><sub>Privilege Escalation Via RpcSs svc</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">34</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -134,7 +141,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 191 stars; 15 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 179 stars; 16 attributed candidates are tracked.
 - 133 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

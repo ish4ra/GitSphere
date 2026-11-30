@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/VN.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/VN.json">JSON</a> |
 
 </div>
 
@@ -625,52 +625,52 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>3D engine that AI agents drive</sub></td>
+<td align="right"><b>1,095</b></td>
+<td align="right">107</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/toidicode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toidicode/template"><b>toidicode/template</b></a><br><sub>Share 100 templates HTML5 CSS3 for developer or beginner</sub></td>
 <td align="right"><b>1,067</b></td>
 <td align="right">456</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/bluzky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluzky/salad_ui"><b>bluzky/salad&#95;ui</b></a><br><sub>Phoenix Liveview component library inspired by shadcn UI</sub></td>
 <td align="right"><b>1,058</b></td>
-<td align="right">74</td>
+<td align="right">73</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/hnvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hnvn/flutter_image_cropper"><b>hnvn/flutter&#95;image&#95;cropper</b></a><br><sub>A Flutter plugin for Android and iOS supports cropping images</sub></td>
 <td align="right"><b>1,056</b></td>
-<td align="right">479</td>
+<td align="right">478</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/AlbertoMontalesi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlbertoMontalesi/The-complete-guide-to-modern-JavaScript"><b>AlbertoMontalesi/The-complete-guide-to-modern-JavaScript</b></a><br><sub>A comprehensive, easy-to-follow ebook to learn everything from the basics of JavaScript to ES2022. Read more on my blog…</sub></td>
 <td align="right"><b>1,054</b></td>
 <td align="right">167</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/sondnpt00343.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sondnpt00343/tiktok-ui"><b>sondnpt00343/tiktok-ui</b></a><br><sub>Tiktok Clone, dự án thực hành trong khóa ReactJS tại F8: https://fullstack.edu.vn/courses/reactjs</sub></td>
-<td align="right"><b>1,054</b></td>
+<td align="right"><b>1,053</b></td>
 <td align="right">123</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/vnphanquang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vnphanquang/svelte-put"><b>vnphanquang/svelte-put</b></a><br><sub>Useful svelte stuff to put in your projects</sub></td>
 <td align="right"><b>1,043</b></td>
 <td align="right">26</td>
 <td>Svelte</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>3D engine that AI agents drive</sub></td>
-<td align="right"><b>1,037</b></td>
-<td align="right">102</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -682,8 +682,8 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/YangJiiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YangJiiii/3105"><b>YangJiiii/3105</b></a><br><sub>Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.</sub></td>
-<td align="right"><b>1,016</b></td>
-<td align="right">206</td>
+<td align="right"><b>1,021</b></td>
+<td align="right">210</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -696,29 +696,29 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/tuyenvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuyenvm/OpenKey"><b>tuyenvm/OpenKey</b></a><br><sub>Vietnamese Input for macOS, Windows and Linux - Bộ gõ Tiếng Việt nguồn mở đa nền tảng</sub></td>
-<td align="right"><b>982</b></td>
-<td align="right">367</td>
+<td align="right"><b>981</b></td>
+<td align="right">371</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
-<td align="right"><b>926</b></td>
-<td align="right">298</td>
+<td align="right"><b>968</b></td>
+<td align="right">304</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/htkhiem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htkhiem/euphonica"><b>htkhiem/euphonica</b></a><br><sub>Local music player with delusions of grandeur, powered by MPD</sub></td>
-<td align="right"><b>918</b></td>
-<td align="right">32</td>
+<td><img src="https://github.com/vinhnx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinhnx/VTCode"><b>vinhnx/VTCode</b></a><br><sub>VT Code is an open-source coding agent for everyone</sub></td>
+<td align="right"><b>921</b></td>
+<td align="right">103</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/vinhnx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinhnx/VTCode"><b>vinhnx/VTCode</b></a><br><sub>VT Code is an open-source coding agent for everyone</sub></td>
+<td><img src="https://github.com/htkhiem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htkhiem/euphonica"><b>htkhiem/euphonica</b></a><br><sub>Local music player with delusions of grandeur, powered by MPD</sub></td>
 <td align="right"><b>917</b></td>
-<td align="right">101</td>
+<td align="right">32</td>
 <td>Rust</td>
 </tr>
 </tbody>

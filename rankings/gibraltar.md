@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 27 Nov 2026 | <a href="../data/GI.json">JSON</a> |
+| 🟡 Provisional | **12** | 27 Nov 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
 
@@ -98,6 +98,13 @@
 <td align="right">64</td>
 <td>Solidity</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/web-sdk"><b>Holo-Host/web-sdk</b></a><br><sub>Standard development kit for creating Web UIs that work with Holo Hosting.</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -106,7 +113,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 193 stars; 11 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 175 stars; 12 attributed candidates are tracked.
 - 120 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

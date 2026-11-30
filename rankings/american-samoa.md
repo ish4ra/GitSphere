@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 27 Nov 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **30** | 27 Nov 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/metaforge"><b>devlive-community/metaforge</b></a><br><sub>MetaForge is integrated software for data transformation, integration, and visualization. Support a variety of data sou…</sub></td>
-<td align="right"><b>1,070</b></td>
+<td align="right"><b>1,069</b></td>
 <td align="right">142</td>
 <td>Java</td>
 </tr>
@@ -224,6 +224,13 @@
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-emmet"><b>neoclide/coc-emmet</b></a><br><sub>Emmet extension for coc.nvim</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,8 +239,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 188 stars; 29 attributed candidates are tracked.
-- 41 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 180 stars; 30 attributed candidates are tracked.
+- 40 multi-repository owners are queued for expansion.
 - **Location discovery:** term 10 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

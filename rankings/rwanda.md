@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 27 Nov 2026 | <a href="../data/RW.json">JSON</a> |
+| 🟡 Provisional | **10** | 27 Nov 2026 | <a href="../data/RW.json">JSON</a> |
 
 </div>
 
@@ -37,83 +37,55 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/BagusPan36.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BagusPan36/arturia-analog-lab"><b>BagusPan36/arturia-analog-lab</b></a><br><sub>Arturia Analog Lab for Windows 10/11. Plays and layers thousands of classic synth and keyboard sounds, letting producer…</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><img src="https://github.com/ahmed-code17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-code17/mint-desktop"><b>ahmed-code17/mint-desktop</b></a><br><sub>Mint Desktop for Windows 10/11. Organizes your personal finances by linking bank accounts, tracking spending across cat…</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><img src="https://github.com/kernbh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kernbh/microsoft-onenote"><b>kernbh/microsoft-onenote</b></a><br><sub>Microsoft Onenote for Windows 10/11. Captures typed and handwritten notes, clippings and images into shared notebooks,…</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><img src="https://github.com/LukmanWood863.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukmanWood863/character-ai"><b>LukmanWood863/character-ai</b></a><br><sub>Character Ai for Windows 10/11. Chats with AI characters, creates custom personas with voices and backstories, and role…</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><img src="https://github.com/vixalien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vixalien/muzika"><b>vixalien/muzika</b></a> <sub>archived</sub><br><sub>Elegant music streaming app</sub></td>
 <td align="right"><b>316</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">4</td>
 <td><img src="https://github.com/vixalien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vixalien/sticky"><b>vixalien/sticky</b></a><br><sub>A simple sticky notes app for GNOME</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">57</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">5</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/flutter_catalog"><b>david-legend/flutter&#95;catalog</b></a></td>
 <td align="right"><b>301</b></td>
 <td align="right">77</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">6</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/nimbus"><b>david-legend/nimbus</b></a><br><sub>Nimbus is a beautiful portfolio design built using flutter</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">115</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">7</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/david-legend.github.io"><b>david-legend/david-legend.github.io</b></a><br><sub>I present to you the version 2 of my portfolio website https://davidcobbina.com . The design is elegant, simple minimal…</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">68</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">8</td>
 <td><img src="https://github.com/kin-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kin-lang/kin"><b>kin-lang/kin</b></a><br><sub>The Kin Programming Language ( Write computer programs in Kinyarwanda - native language for Rwandans )</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">9</td>
 <td><img src="https://github.com/gasangw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers"><b>gasangw/NestJS-Interview-Questions-And-Answers</b></a><br><sub>This repository aims to be a comprehensive resource for NestJS developers preparing for interviews. Whether you&#39;re a be…</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">48</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">10</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/login_catalog"><b>david-legend/login&#95;catalog</b></a><br><sub>A catalog of beautiful login UI</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">50</td>
@@ -127,8 +99,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 192 stars; 14 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 192 stars; 10 attributed candidates are tracked.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

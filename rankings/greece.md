@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/GR.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/GR.json">JSON</a> |
 
 </div>
 
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/anestisb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anestisb/vdexExtractor"><b>anestisb/vdexExtractor</b></a><br><sub>Tool to decompile &amp; extract Android Dex bytecode from Vdex files</sub></td>
-<td align="right"><b>1,145</b></td>
+<td align="right"><b>1,147</b></td>
 <td align="right">245</td>
 <td>C</td>
 </tr>
@@ -395,35 +395,35 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/skmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skmp/reicast-emulator"><b>skmp/reicast-emulator</b></a> <sub>archived</sub><br><sub>Reicast was a multiplatform Sega Dreamcast emulator</sub></td>
-<td align="right"><b>1,133</b></td>
-<td align="right">350</td>
+<td align="right"><b>1,132</b></td>
+<td align="right">349</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/hardpixel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardpixel/unite-shell"><b>hardpixel/unite-shell</b></a><br><sub>Unite is an extension that makes GNOME Shell look like Ubuntu Unity Shell.</sub></td>
-<td align="right"><b>1,093</b></td>
-<td align="right">73</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><img src="https://github.com/man-c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/man-c/pycoingecko"><b>man-c/pycoingecko</b></a><br><sub>Python wrapper for the CoinGecko API</sub></td>
-<td align="right"><b>1,092</b></td>
+<td align="right"><b>1,093</b></td>
 <td align="right">273</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">56</td>
+<td><img src="https://github.com/hardpixel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardpixel/unite-shell"><b>hardpixel/unite-shell</b></a><br><sub>Unite is an extension that makes GNOME Shell look like Ubuntu Unity Shell.</sub></td>
+<td align="right"><b>1,092</b></td>
+<td align="right">73</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">57</td>
 <td><img src="https://github.com/boubounokefalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boubounokefalos/Ender_SW"><b>boubounokefalos/Ender&#95;SW</b></a><br><sub>This is a full conversion of the popular Ender 3 Pro/V2 to a Voron Switchwire.</sub></td>
-<td align="right"><b>1,079</b></td>
-<td align="right">121</td>
+<td align="right"><b>1,083</b></td>
+<td align="right">122</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2</b></a><br><sub>Raylib C++ Starter Template for VSCODE V2</sub></td>
-<td align="right"><b>1,063</b></td>
+<td align="right"><b>1,067</b></td>
 <td align="right">87</td>
 <td>C++</td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/scoumbourdis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scoumbourdis/grocery-crud"><b>scoumbourdis/grocery-crud</b></a><br><sub>Grocery CRUD is a PHP Codeigniter Framework library that creates a full functional CRUD system without the requirement…</sub></td>
-<td align="right"><b>1,006</b></td>
+<td align="right"><b>1,005</b></td>
 <td align="right">463</td>
 <td>PHP</td>
 </tr>
@@ -479,8 +479,8 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/ConduitPlatform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ConduitPlatform/Conduit"><b>ConduitPlatform/Conduit</b></a><br><sub>Batteries-included backend that works with any stack.</sub></td>
-<td align="right"><b>927</b></td>
-<td align="right">69</td>
+<td align="right"><b>926</b></td>
+<td align="right">70</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -514,14 +514,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/1nikolas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1nikolas/play-integrity-checker-app"><b>1nikolas/play-integrity-checker-app</b></a><br><sub>Get info about your Device Integrity through the Play Intergrity API</sub></td>
-<td align="right"><b>880</b></td>
+<td align="right"><b>884</b></td>
 <td align="right">105</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/dimtpap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimtpap/obs-pipewire-audio-capture"><b>dimtpap/obs-pipewire-audio-capture</b></a><br><sub>Audio device and application capture for OBS Studio using PipeWire</sub></td>
-<td align="right"><b>859</b></td>
+<td align="right"><b>862</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
@@ -549,14 +549,14 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/homelab-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/homelab-00/TranscriptionSuite"><b>homelab-00/TranscriptionSuite</b></a><br><sub>A fully local and private Speech-To-Text app, offering multiple model backends, diarization &amp; calendar mode - Available…</sub></td>
-<td align="right"><b>820</b></td>
+<td align="right"><b>819</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/Mcompetitions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mcompetitions/M4-methods"><b>Mcompetitions/M4-methods</b></a><br><sub>Data, Benchmarks, and methods submitted to the M4 forecasting competition</sub></td>
-<td align="right"><b>817</b></td>
+<td align="right"><b>818</b></td>
 <td align="right">311</td>
 <td>R</td>
 </tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/cyb3rmik3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyb3rmik3/KQL-threat-hunting-queries"><b>cyb3rmik3/KQL-threat-hunting-queries</b></a><br><sub>A repository of KQL queries focused on threat hunting and threat detecting for Microsoft Sentinel &amp; Microsoft XDR (Form…</sub></td>
-<td align="right"><b>809</b></td>
+<td align="right"><b>810</b></td>
 <td align="right">96</td>
 <td>—</td>
 </tr>
@@ -619,7 +619,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/z4p5a9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z4p5a9/blamer.nvim"><b>z4p5a9/blamer.nvim</b></a><br><sub>A git blame plugin for neovim inspired by VS Code&#39;s GitLens plugin</sub></td>
-<td align="right"><b>765</b></td>
+<td align="right"><b>764</b></td>
 <td align="right">39</td>
 <td>Vim Script</td>
 </tr>

@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Bleu-Yves-Sopoude"><img src="https://avatars.githubusercontent.com/u/101183454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bleu-Yves-Sopoude"><b>Bleu Yves Sopoude</b></a><br><sub>&#64;Bleu-Yves-Sopoude</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>282</b></td>
 <td align="right">74</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/houssenedao"><b>Houssene Dao</b></a><br><sub>&#64;houssenedao</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">68</td>
 <td><sub>Côte d&#39;ivoire, Abidjan</sub></td>
 </tr>

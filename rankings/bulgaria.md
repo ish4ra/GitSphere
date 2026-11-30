@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/BG.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/BG.json">JSON</a> |
 
 </div>
 
@@ -457,17 +457,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/emacs-lisp-style-guide"><b>bbatsov/emacs-lisp-style-guide</b></a><br><sub>A community-driven Emacs Lisp style guide</sub></td>
+<td align="right"><b>1,139</b></td>
+<td align="right">54</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/telerik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telerik/UI-For-UWP"><b>telerik/UI-For-UWP</b></a> <sub>archived</sub><br><sub>Telerik UI for Universal Windows Platform (UWP) is no longer supported.</sub></td>
 <td align="right"><b>1,138</b></td>
 <td align="right">226</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/emacs-lisp-style-guide"><b>bbatsov/emacs-lisp-style-guide</b></a><br><sub>A community-driven Emacs Lisp style guide</sub></td>
-<td align="right"><b>1,138</b></td>
-<td align="right">54</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -479,14 +479,14 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/introduction-to-git-and-github-ebook"><b>bobbyiliev/introduction-to-git-and-github-ebook</b></a><br><sub>Free Introduction to Git and GitHub eBook</sub></td>
-<td align="right"><b>1,125</b></td>
-<td align="right">199</td>
+<td align="right"><b>1,126</b></td>
+<td align="right">200</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/ivopetkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivopetkov/responsively-lazy"><b>ivopetkov/responsively-lazy</b></a><br><sub>Lazy load responsive images and HTML</sub></td>
-<td align="right"><b>1,088</b></td>
+<td align="right"><b>1,089</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
@@ -521,7 +521,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Whimfoome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Whimfoome/godot-FirstPersonStarter"><b>Whimfoome/godot-FirstPersonStarter</b></a><br><sub>FPS (First Person Shooter) controller template for Godot 4 to give starter content for a new or already existing projec…</sub></td>
-<td align="right"><b>1,039</b></td>
+<td align="right"><b>1,042</b></td>
 <td align="right">65</td>
 <td>GDScript</td>
 </tr>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/PactInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PactInteractive/image-downloader"><b>PactInteractive/image-downloader</b></a><br><sub>⬇️ Download images from the web with ease. A browser extension for Google Chrome, Microsoft Edge, and Brave.</sub></td>
-<td align="right"><b>994</b></td>
+<td align="right"><b>995</b></td>
 <td align="right">326</td>
 <td>JavaScript</td>
 </tr>
@@ -577,22 +577,22 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/dvmarinoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvmarinoff/Auuki"><b>dvmarinoff/Auuki</b></a><br><sub>Indoor Cycling App for Structured Training</sub></td>
-<td align="right"><b>928</b></td>
-<td align="right">175</td>
+<td align="right"><b>929</b></td>
+<td align="right">176</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/Erudika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erudika/scoold"><b>Erudika/scoold</b></a><br><sub>The Stack Overflow clone for your team (self-hosted or hosted)</sub></td>
-<td align="right"><b>920</b></td>
+<td align="right"><b>919</b></td>
 <td align="right">226</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/djlastnight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djlastnight/KeyboardSplitterXbox"><b>djlastnight/KeyboardSplitterXbox</b></a><br><sub>Creates up to 4 virtual xbox 360 controllers and feeds them via one or more keyboards.</sub></td>
-<td align="right"><b>889</b></td>
-<td align="right">71</td>
+<td align="right"><b>891</b></td>
+<td align="right">72</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -612,8 +612,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/erusev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erusev/parsedown-extra"><b>erusev/parsedown-extra</b></a><br><sub>Markdown Extra Extension for Parsedown</sub></td>
-<td align="right"><b>843</b></td>
-<td align="right">132</td>
+<td align="right"><b>844</b></td>
+<td align="right">131</td>
 <td>PHP</td>
 </tr>
 <tr>

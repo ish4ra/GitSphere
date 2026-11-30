@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 23 Nov 2026 | <a href="../../data/contributors/CF.json">JSON</a> |
+| 🟡 Provisional | **13** | 25 Nov 2026 | <a href="../../data/contributors/CF.json">JSON</a> |
 
 </div>
 
@@ -34,6 +34,15 @@
 </tr>
 <tr>
 <td align="right">2</td>
+<td><a href="https://github.com/yadiOs-a-darel"><img src="https://avatars.githubusercontent.com/u/174064804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yadiOs-a-darel"><b>Alphonso Darel</b></a><br><sub>&#64;yadiOs-a-darel · 3 followers</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">54</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">3</td>
 <td><a href="https://github.com/ExoticTraveler"><img src="https://avatars.githubusercontent.com/u/217196749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExoticTraveler"><b>Fueling Central African Republic🇨🇫</b></a><br><sub>&#64;ExoticTraveler · 0 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">16</td>
@@ -42,20 +51,11 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><a href="https://github.com/ahmatmahamatoumar076-lgtm"><img src="https://avatars.githubusercontent.com/u/248477775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmatmahamatoumar076-lgtm"><b>Mahamat Oumar AHMAT</b></a><br><sub>&#64;ahmatmahamatoumar076-lgtm · 0 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/yadiOs-a-darel"><img src="https://avatars.githubusercontent.com/u/174064804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yadiOs-a-darel"><b>Alphonso Darel</b></a><br><sub>&#64;yadiOs-a-darel · 4 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">8</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

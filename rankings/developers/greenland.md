@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **163** | 23 Nov 2026 | <a href="../../data/developers/GL.json">JSON</a> |
+| 🟡 Provisional | **163** | 24 Nov 2026 | <a href="../../data/developers/GL.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Naxela"><img src="https://avatars.githubusercontent.com/u/5429817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naxela"><b>Alexander Kleemann</b></a><br><sub>&#64;Naxela</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">49</td>
 <td><sub>Greenland</sub></td>
 </tr>
@@ -625,140 +625,140 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/iv-xinnb"><img src="https://avatars.githubusercontent.com/u/144325926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iv-xinnb"><b>iv-xinnb</b></a><br><sub>&#64;iv-xinnb</sub></td>
+<td><a href="https://github.com/FurosImage"><img src="https://avatars.githubusercontent.com/u/200148835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurosImage"><b>Marc Fussing Rosbach</b></a><br><sub>&#64;FurosImage</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/randy-rash"><img src="https://avatars.githubusercontent.com/u/173722095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/randy-rash"><b>C0LDPAW.EX3</b></a><br><sub>&#64;randy-rash</sub></td>
+<td><a href="https://github.com/iv-xinnb"><img src="https://avatars.githubusercontent.com/u/144325926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iv-xinnb"><b>iv-xinnb</b></a><br><sub>&#64;iv-xinnb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/randy-rash"><img src="https://avatars.githubusercontent.com/u/173722095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/randy-rash"><b>C0LDPAW.EX3</b></a><br><sub>&#64;randy-rash</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Greenland</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/Water-H20-Aqua-Love"><img src="https://avatars.githubusercontent.com/u/95429095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Water-H20-Aqua-Love"><b>H2O</b></a><br><sub>&#64;Water-H20-Aqua-Love</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Bench02"><img src="https://avatars.githubusercontent.com/u/171089044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bench02"><b>Bench</b></a><br><sub>&#64;Bench02</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Qeqertarsuatsiaat, Greenland (satire)</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/biobad20"><img src="https://avatars.githubusercontent.com/u/204875409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biobad20"><b>Alea S.</b></a><br><sub>&#64;biobad20</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/EfrenLB"><img src="https://avatars.githubusercontent.com/u/44904152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EfrenLB"><b>Efrén LB</b></a><br><sub>&#64;EfrenLB</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/kalaaleqs"><img src="https://avatars.githubusercontent.com/u/31658397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalaaleqs"><b>daniel9inung6</b></a><br><sub>&#64;kalaaleqs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>greenland</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/MiniScoob"><img src="https://avatars.githubusercontent.com/u/55055972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiniScoob"><b>Brede Jørgensen</b></a><br><sub>&#64;MiniScoob</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/myappsupport"><img src="https://avatars.githubusercontent.com/u/212055289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myappsupport"><b>myappsupport</b></a><br><sub>&#64;myappsupport</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Qaqortoq</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/nensom"><img src="https://avatars.githubusercontent.com/u/8119029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nensom"><b>Mikael Hertig</b></a><br><sub>&#64;nensom</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nuuk Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Nyborg1"><img src="https://avatars.githubusercontent.com/u/95336810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nyborg1"><b>Peter Jørgensen</b></a><br><sub>&#64;Nyborg1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>greenland</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/paalo"><img src="https://avatars.githubusercontent.com/u/7051732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paalo"><b>Paalo Bisgaard</b></a><br><sub>&#64;paalo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/rbnbt"><img src="https://avatars.githubusercontent.com/u/19520937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbnbt"><b>Robin</b></a><br><sub>&#64;rbnbt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/agroprojekt-ilua"><img src="https://avatars.githubusercontent.com/u/273944872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agroprojekt-ilua"><b>Agroprojekt Ilua</b></a><br><sub>&#64;agroprojekt-ilua</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Narsarsuaq, South Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/AndreZhelezinsky"><img src="https://avatars.githubusercontent.com/u/218410322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreZhelezinsky"><b>Folkcoins</b></a><br><sub>&#64;AndreZhelezinsky</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/censn"><img src="https://avatars.githubusercontent.com/u/38377533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/censn"><b>永恒</b></a><br><sub>&#64;censn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Ittoqqortoormiit, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/codex-yml2"><img src="https://avatars.githubusercontent.com/u/311823223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codex-yml2"><b>sam-ai</b></a><br><sub>&#64;codex-yml2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/ForFoxSake00"><img src="https://avatars.githubusercontent.com/u/100345034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ForFoxSake00"><b>William Storch</b></a><br><sub>&#64;ForFoxSake00</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Greenland, Qeqertarsuaq</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
-<td><a href="https://github.com/ftlftl"><img src="https://avatars.githubusercontent.com/u/39105430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ftlftl"><b>ftlftl</b></a><br><sub>&#64;ftlftl</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Greenland</sub></td>
-</tr>
-<tr>
 <td align="right">106</td>
-<td><a href="https://github.com/FurosImage"><img src="https://avatars.githubusercontent.com/u/200148835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurosImage"><b>Marc Fussing Rosbach</b></a><br><sub>&#64;FurosImage</sub></td>
+<td><a href="https://github.com/ftlftl"><img src="https://avatars.githubusercontent.com/u/39105430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ftlftl"><b>ftlftl</b></a><br><sub>&#64;ftlftl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Greenland</sub></td>

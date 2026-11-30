@@ -74,13 +74,13 @@
 <td align="right">8</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-calendar"><b>asantibanez/livewire-calendar</b></a><br><sub>Laravel Livewire component to show Events in a good looking monthly calendar</sub></td>
 <td align="right"><b>967</b></td>
-<td align="right">231</td>
+<td align="right">232</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/voice-satellite-card-integration"><b>jxlarrea/voice-satellite-card-integration</b></a><br><sub>Voice Satellite turns any tablet, phone, or browser into a hands-free voice assistant for Home Assistant</sub></td>
-<td align="right"><b>947</b></td>
+<td align="right"><b>951</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>
@@ -94,8 +94,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-UI"><b>Eddycrack864/UVR5-UI</b></a><br><sub>Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple models</sub></td>
-<td align="right"><b>824</b></td>
-<td align="right">74</td>
+<td align="right"><b>826</b></td>
+<td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -191,143 +191,143 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/fosterroman3866.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fosterroman3866/restream"><b>fosterroman3866/restream</b></a><br><sub>Restream for Windows 10/11. Broadcasts live gameplay and screen content to multiple platforms at once, merging chat fro…</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/chmenon1994.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chmenon1994/deepl-write"><b>chmenon1994/deepl-write</b></a><br><sub>Deepl Write for Windows 10/11. Rewrites and polishes sentences for clarity, tone and grammar, letting you paste a draft…</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><img src="https://github.com/darwin-morocho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwin-morocho/OneCalendarView"><b>darwin-morocho/OneCalendarView</b></a><br><sub>CalendarView Personalizado para desarrolladores android</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">40</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">26</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBotLite-MD"><b>GataNina-Li/GataBotLite-MD</b></a><br><sub>𝗕𝗶𝗲𝗻𝘃𝗲𝗻𝗶𝗱𝗼(𝗮)!! 𝗘𝘅𝗽𝗹𝗼𝗿𝗮 𝗲𝘀𝘁𝗲 𝗿𝗲𝗽𝗼𝘀𝗶𝘁𝗼𝗿𝗶𝗼, 𝗚𝗮𝘁𝗮𝗕𝗼𝘁𝗟𝗶𝘁𝗲-𝗠𝗗 🌸 𝗲𝘀 𝘂𝗻 𝗕�…</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">661</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">27</td>
 <td><img src="https://github.com/shoniisrael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shoniisrael/Platzi-Tests"><b>shoniisrael/Platzi-Tests</b></a><br><sub>Evaluación de cuestionarios de habilidades en Platzi, respuestas y preguntas.</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">158</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">28</td>
 <td><img src="https://github.com/TaurusOmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaurusOmar/psobf"><b>TaurusOmar/psobf</b></a><br><sub>PowerShell Obfuscator</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">35</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">29</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/sssnake"><b>AngelJumbo/sssnake</b></a><br><sub>cli snake game that plays itself</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">17</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">30</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-resource-time-grid"><b>asantibanez/livewire-resource-time-grid</b></a><br><sub>Laravel Livewire component to show Events by time and resource in a good looking grid</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">46</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">31</td>
 <td><img src="https://github.com/CondorCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CondorCoders/github-readme-profile"><b>CondorCoders/github-readme-profile</b></a></td>
 <td align="right"><b>231</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/DarkSMS"><b>Darkmux/DarkSMS</b></a><br><sub>DarkSMS es un script que utiliza la API del sitio web (https://textbelt.com) para enviar un mensaje de texto personaliz…</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">15</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">33</td>
 <td><img src="https://github.com/pedropalau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedropalau/react-bnb-gallery"><b>pedropalau/react-bnb-gallery</b></a><br><sub>Accessible React lightbox and photo gallery component inspired by Airbnb’s image gallery.</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">84</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">34</td>
 <td><img src="https://github.com/darwin-morocho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwin-morocho/flutter-facebook-auth"><b>darwin-morocho/flutter-facebook-auth</b></a><br><sub>A flutter plugin to add login with facebook in your flutter app</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">219</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">35</td>
 <td><img src="https://github.com/olabini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olabini/paipr"><b>olabini/paipr</b></a><br><sub>Paradigms of Artificial Intelligence Programming (in Ruby)</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">19</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">36</td>
 <td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/fzf-checkout.vim"><b>stsewd/fzf-checkout.vim</b></a><br><sub>Manage branches and tags with fzf</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">17</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">37</td>
 <td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/react-native-update-apk"><b>mikehardy/react-native-update-apk</b></a><br><sub>Update apk from non-play store servers, and update ios from app store in React Native.</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">58</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SysO-Termux"><b>Darkmux/SysO-Termux</b></a><br><sub>System Operating Termux</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">20</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">40</td>
 <td><img src="https://github.com/RGJorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RGJorge/ContainerFlow"><b>RGJorge/ContainerFlow</b></a><br><sub>Real-time Docker architecture visualizer with monitoring, alerts and best-practice recommendations</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">41</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">8</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">42</td>
 <td><img src="https://github.com/enmanuelmag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enmanuelmag/agent-harness-kit"><b>enmanuelmag/agent-harness-kit</b></a><br><sub>A provider-agnostic scaffolding kit for running structured multi-agent workflows in your codebase.</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/rnfbdemo"><b>mikehardy/rnfbdemo</b></a><br><sub>Demonstrator App for react-native-firebase</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">135</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBotV2"><b>GataNina-Li/GataBotV2</b></a><br><sub>¡Hola! 😸 este es el repositorio ✅ Oficial de Gata Dios, aquí se hace actualizaciones ⚡️ sobre GataBot ❤️</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">657</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -337,8 +337,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 183 stars; 44 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 175 stars; 44 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

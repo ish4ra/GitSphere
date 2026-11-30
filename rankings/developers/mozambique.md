@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">52</td>
 <td><sub>Quelimane, Mozambique</sub></td>
 </tr>
@@ -688,31 +688,31 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/EdsonMacamo"><img src="https://avatars.githubusercontent.com/u/18603314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdsonMacamo"><b>Edson Macamo</b></a><br><sub>&#64;EdsonMacamo</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">57</td>
-<td><sub>Maputo, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/CesarinoNhabangue"><img src="https://avatars.githubusercontent.com/u/145037953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CesarinoNhabangue"><b>Cesarino Teodoro Nhabangue Júnior</b></a><br><sub>&#64;CesarinoNhabangue</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">24</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/iamzjohn"><img src="https://avatars.githubusercontent.com/u/20513587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamzjohn"><b>zJohn</b></a><br><sub>&#64;iamzjohn</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">15</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/AloneBasilio"><img src="https://avatars.githubusercontent.com/u/95770422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AloneBasilio"><b>Alone Basilio</b></a><br><sub>&#64;AloneBasilio</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">13</td>
 <td><sub>Mozambique, Maputo</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/EdsonMacamo"><img src="https://avatars.githubusercontent.com/u/18603314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdsonMacamo"><b>Edson Macamo</b></a><br><sub>&#64;EdsonMacamo</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">57</td>
+<td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>

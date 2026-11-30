@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 23 Nov 2026 | <a href="../../data/contributors/MP.json">JSON</a> |
+| 🟡 Provisional | **5** | 24 Nov 2026 | <a href="../../data/contributors/MP.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>23 Nov 2025</b> to <b>23 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>30 Nov 2025</b> to <b>30 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/chris-yng"><img src="https://avatars.githubusercontent.com/u/178133294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chris-yng"><b>Christopher Young</b></a><br><sub>&#64;chris-yng · 4 followers</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">194</td>
+<td align="right"><b>184</b></td>
+<td align="right">184</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -78,7 +78,7 @@
 - **Measured:** 17 of 17 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 9 of 26 in round 1.
+- **Location discovery:** term 12 of 26 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

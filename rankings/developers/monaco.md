@@ -317,30 +317,30 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/digitalonyx"><img src="https://avatars.githubusercontent.com/u/56935261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalonyx"><b>DigitalOnyx</b></a><br><sub>&#64;digitalonyx</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">10</td>
-<td><sub>Monaco</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/rodriguezarthur"><img src="https://avatars.githubusercontent.com/u/110430299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodriguezarthur"><b>Arthur Rodriguez</b></a><br><sub>&#64;rodriguezarthur</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/intool"><img src="https://avatars.githubusercontent.com/u/827662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/intool"><b>intool</b></a><br><sub>&#64;intool</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/russonelli"><img src="https://avatars.githubusercontent.com/u/179365890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/russonelli"><b>★</b></a><br><sub>&#64;russonelli</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
+<td><sub>Monaco</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/digitalonyx"><img src="https://avatars.githubusercontent.com/u/56935261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalonyx"><b>DigitalOnyx</b></a><br><sub>&#64;digitalonyx</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">10</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
@@ -2732,7 +2732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 386 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 4 of 23 in round 1.
+- **Location discovery:** term 7 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

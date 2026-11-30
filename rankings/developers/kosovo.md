@@ -135,17 +135,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/armendu"><img src="https://avatars.githubusercontent.com/u/23643036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armendu"><b>Armend Ukëhaxhaj</b></a><br><sub>&#64;armendu</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">25</td>
-<td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/altinukshini"><img src="https://avatars.githubusercontent.com/u/1146789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altinukshini"><b>Altin Ukshini</b></a><br><sub>&#64;altinukshini</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">66</td>
 <td><sub>Pristina, Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/armendu"><img src="https://avatars.githubusercontent.com/u/23643036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armendu"><b>Armend Ukëhaxhaj</b></a><br><sub>&#64;armendu</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">26</td>
+<td><sub>Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>

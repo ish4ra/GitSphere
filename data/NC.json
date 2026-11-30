@@ -5,12 +5,12 @@
 "country": {"code":"NC","name":"New Caledonia","slug":"new-caledonia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1054,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":65,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1054,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":65,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2NjgyMTYzOA==","name":"yaac-another-awesome-cv","nameWithOwner":"darwiin/yaac-another-awesome-cv","url":"https://github.com/darwiin/yaac-another-awesome-cv","description":"YAAC: Another Awesome CV is a template using Font Awesome and Adobe Source Font.","stars":1054,"forks":286,"primaryLanguage":"TeX","license":{"spdxId":"LPPL-1.3c"},"createdAt":"2016-08-29T07:29:23Z","pushedAt":"2022-11-14T22:46:27Z","archived":false,"owner":{"login":"darwiin","name":"Christophe ROGER","type":"User","url":"https://github.com/darwiin","location":"New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-27"}
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2NjgyMTYzOA==","name":"yaac-another-awesome-cv","nameWithOwner":"darwiin/yaac-another-awesome-cv","url":"https://github.com/darwiin/yaac-another-awesome-cv","description":"YAAC: Another Awesome CV is a template using Font Awesome and Adobe Source Font.","stars":1054,"forks":286,"primaryLanguage":"TeX","license":{"spdxId":"LPPL-1.3c"},"createdAt":"2016-08-29T07:29:23Z","pushedAt":"2022-11-14T22:46:27Z","archived":false,"owner":{"login":"darwiin","name":"Christophe ROGER","type":"User","url":"https://github.com/darwiin","location":"New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "bb49d6ce8d646f9b",
-"updatedAt": "2026-11-30T02:35:32.408Z",
-"verifiedOn": "2026-11-27",
-"generatedAt": "2026-11-30T02:35:32.408Z"
+"contentHash": "2f60e2e23e35b577",
+"updatedAt": "2026-11-30T12:12:46.740Z",
+"verifiedOn": "2026-11-30",
+"generatedAt": "2026-11-30T12:12:46.740Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 27 Nov 2026 | <a href="../data/CX.json">JSON</a> |
+| 🟡 Provisional | **3** | 28 Nov 2026 | <a href="../data/CX.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/MateriiApps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MateriiApps/Gloom"><b>MateriiApps/Gloom</b></a><br><sub>GitHub reimagined with Material You</sub></td>
-<td align="right"><b>791</b></td>
+<td align="right"><b>792</b></td>
 <td align="right">38</td>
 <td>Kotlin</td>
 </tr>

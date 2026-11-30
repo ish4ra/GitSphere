@@ -39,13 +39,13 @@
 <td align="right">3</td>
 <td><img src="https://github.com/JPaulMora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JPaulMora/Pyrit"><b>JPaulMora/Pyrit</b></a><br><sub>The famous WPA precomputed cracker, Migrated from Google.</sub></td>
 <td align="right"><b>1,136</b></td>
-<td align="right">271</td>
+<td align="right">270</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/pywal16"><b>eylles/pywal16</b></a><br><sub>16 colors fork of pywal</sub></td>
-<td align="right"><b>831</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">54</td>
 <td>Python</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **70** | 27 Nov 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **74** | 27 Nov 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/terrakube-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakube-io/terrakube"><b>terrakube-io/terrakube</b></a><br><sub>Open source IaC Automation and Collaboration Software.</sub></td>
-<td align="right"><b>1,014</b></td>
+<td align="right"><b>1,015</b></td>
 <td align="right">156</td>
 <td>Java</td>
 </tr>
@@ -137,13 +137,13 @@
 <td align="right">17</td>
 <td><img src="https://github.com/deltaphc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deltaphc/raylib-rs"><b>deltaphc/raylib-rs</b></a><br><sub>Rust bindings for raylib</sub></td>
 <td align="right"><b>942</b></td>
-<td align="right">179</td>
+<td align="right">180</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/AtlantaBot"><b>Androz2091/AtlantaBot</b></a><br><sub>🤖 Another powerful Discord Bot with a web-dashboard used by more than 130k users!</sub></td>
-<td align="right"><b>919</b></td>
+<td align="right"><b>917</b></td>
 <td align="right">555</td>
 <td>Less</td>
 </tr>
@@ -305,13 +305,13 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-giveaways"><b>Androz2091/discord-giveaways</b></a><br><sub>🎉 Complete framework to facilitate the creation of giveaways using discord.js</sub></td>
 <td align="right"><b>332</b></td>
-<td align="right">121</td>
+<td align="right">120</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/jesseward.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseward/jellyfin-plugin-lastfm"><b>jesseward/jellyfin-plugin-lastfm</b></a> <sub>archived</sub><br><sub>LastFM plugin for the Jellyfin media system. Fork of the Emby Last.FM plug-in</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
@@ -511,6 +511,34 @@
 <td align="right">104</td>
 <td>CSS</td>
 </tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/playgo"><b>huytd/playgo</b></a><br><sub>:ghost: a real playful Golang Playground</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">17</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/node-online-game-template"><b>huytd/node-online-game-template</b></a> <sub>archived</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">46</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/XSkinLoader"><b>WindySha/XSkinLoader</b></a><br><sub>侵入性最低，功能强大的Android换肤框架XSkinLoader</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">38</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/cheng-kang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheng-kang/wildfire"><b>cheng-kang/wildfire</b></a><br><sub>🔥From a little spark may burst a flame.</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">18</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -519,8 +547,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 184 stars; 70 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 174 stars; 74 attributed candidates are tracked.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

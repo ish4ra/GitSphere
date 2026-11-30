@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 29 Nov 2026 | <a href="../data/GY.json">JSON</a> |
+| 🟡 Provisional | **3** | 29 Nov 2026 | <a href="../data/GY.json">JSON</a> |
 
 </div>
 
@@ -35,6 +35,13 @@
 <td align="right">71</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">3</td>
+<td><img src="https://github.com/panoply.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panoply/vscode-liquid"><b>panoply/vscode-liquid</b></a><br><sub>💧Liquid language support for VS Code</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">26</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -43,8 +50,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 198 stars; 2 attributed candidates are tracked.
-- 133 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 179 stars; 3 attributed candidates are tracked.
+- 130 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

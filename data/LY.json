@@ -5,14 +5,14 @@
 "country": {"code":"LY","name":"Libya","slug":"libya"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":194,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":27,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":194,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":17,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":108,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzE5MzgwOTU=","name":"AdvancedPageControl","nameWithOwner":"mohn93/AdvancedPageControl","url":"https://github.com/mohn93/AdvancedPageControl","description":"A simple yet powerful animated page control indicator for iOS.","stars":664,"forks":79,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2020-01-05T15:34:56Z","pushedAt":"2026-04-16T17:44:15Z","archived":false,"owner":{"login":"mohn93","name":"Mohaned Benmesken","type":"User","url":"https://github.com/mohn93","location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
   {"rank":2,"id":"R_kgDOHlL6tA","name":"Farhan","nameWithOwner":"tahaak67/Farhan","url":"https://github.com/tahaak67/Farhan","description":"An Android app to help you with phone addiction.","stars":213,"forks":9,"primaryLanguage":"Kotlin","license":{"spdxId":"Apache-2.0"},"createdAt":"2022-06-29T15:49:07Z","pushedAt":"2026-07-12T16:00:14Z","archived":false,"owner":{"login":"tahaak67","name":"Taha Ben Ashur","type":"User","url":"https://github.com/tahaak67","location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
   {"rank":3,"id":"R_kgDOOIbMYA","name":"POC-CVE-2025-24813","nameWithOwner":"absholi7ly/POC-CVE-2025-24813","url":"https://github.com/absholi7ly/POC-CVE-2025-24813","description":"his repository contains an automated Proof of Concept (PoC) script for exploiting **CVE-2025-24813**, a Remote Code Execution (RCE) vulnerability in Apache Tom…","stars":194,"forks":42,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-03-14T07:36:58Z","pushedAt":"2025-03-14T07:57:27Z","archived":false,"owner":{"login":"absholi7ly","name":"Abdualhadi khalifa","type":"User","url":"https://github.com/absholi7ly","location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "c46e47712b566652",
-"updatedAt": "2026-11-30T02:35:32.408Z",
+"contentHash": "013a3b3fdfab8f9d",
+"updatedAt": "2026-11-30T12:12:46.740Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-30T02:35:32.408Z"
+"generatedAt": "2026-11-30T12:12:46.740Z"
 }

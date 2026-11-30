@@ -44,17 +44,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/encrize"><img src="https://avatars.githubusercontent.com/u/100948491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encrize"><b>encrize</b></a><br><sub>&#64;encrize</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">47</td>
+<td><sub>Svalbard og Jan Mayen</sub></td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/JennyJohnsby"><img src="https://avatars.githubusercontent.com/u/152171455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JennyJohnsby"><b>Jenny Johnsby</b></a><br><sub>&#64;JennyJohnsby</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
 <td><sub>Longyearbyen</sub></td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/encrize"><img src="https://avatars.githubusercontent.com/u/100948491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encrize"><b>encrize</b></a><br><sub>&#64;encrize</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">46</td>
-<td><sub>Svalbard og Jan Mayen</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>

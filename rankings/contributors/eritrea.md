@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/rami-star"><img src="https://avatars.githubusercontent.com/u/64677074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rami-star"><b>ራሚኖ</b></a><br><sub>&#64;rami-star · 0 followers</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">26</td>
+<td align="right"><b>62</b></td>
+<td align="right">60</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

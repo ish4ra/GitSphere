@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 27 Nov 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **21** | 27 Nov 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/VLA-Handbook"><b>sou350121/VLA-Handbook</b></a><br><sub>本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战</sub></td>
-<td align="right"><b>798</b></td>
+<td align="right"><b>802</b></td>
 <td align="right">48</td>
 <td>HTML</td>
 </tr>
@@ -154,6 +154,20 @@
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/walkdoer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walkdoer/Life-Time-Tracker"><b>walkdoer/Life-Time-Tracker</b></a> <sub>archived</sub><br><sub>个人时间跟踪，可视化个人活动数据，管理个人生活，利用过去来指导未来，基于柳比歇夫的统计方法</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">44</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/dainachiba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dainachiba/RiichiBooks"><b>dainachiba/RiichiBooks</b></a><br><sub>A book on riichi mahjong strategies</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">17</td>
+<td>TeX</td>
+</tr>
 </tbody>
 </table>
 
@@ -162,7 +176,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 184 stars; 19 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 175 stars; 21 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

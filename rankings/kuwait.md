@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 27 Nov 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **27** | 27 Nov 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -60,13 +60,13 @@
 <td align="right">6</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-RAT"><b>NYAN-x-CAT/Lime-RAT</b></a> <sub>archived</sub><br><sub>LimeRAT &#124; Simple, yet powerful remote administration tool for Windows (RAT)</sub></td>
 <td align="right"><b>1,135</b></td>
-<td align="right">407</td>
+<td align="right">408</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/arabcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabcoders/ytptube"><b>arabcoders/ytptube</b></a><br><sub>Media downloader, automation, and library manager for yt-dlp.</sub></td>
-<td align="right"><b>1,073</b></td>
+<td align="right"><b>1,074</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
@@ -196,6 +196,20 @@
 <td align="right">83</td>
 <td>Visual Basic</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/Mazyod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mazyod/PhoenixSharp"><b>Mazyod/PhoenixSharp</b></a><br><sub>C# Phoenix Channels client. Unity Compatible.</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">28</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/smokeme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smokeme/airstrike"><b>smokeme/airstrike</b></a></td>
+<td align="right"><b>175</b></td>
+<td align="right">25</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,8 +218,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 188 stars; 25 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 175 stars; 27 attributed candidates are tracked.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

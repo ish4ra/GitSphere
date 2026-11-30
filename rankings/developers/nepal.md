@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar</sub></td>
-<td align="right"><b>2,097</b></td>
+<td align="right"><b>2,098</b></td>
 <td align="right">199</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/raijin-asr"><img src="https://avatars.githubusercontent.com/u/97660344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raijin-asr"><b>Ameer Sampang Rai</b></a><br><sub>&#64;raijin-asr</sub></td>
-<td align="right"><b>282</b></td>
+<td align="right"><b>277</b></td>
 <td align="right">78</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -352,17 +352,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/Parajulibkrm"><img src="https://avatars.githubusercontent.com/u/39263700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Parajulibkrm"><b>Bikram Parajuli</b></a><br><sub>&#64;Parajulibkrm</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">55</td>
-<td><sub>Pokhara</sub></td>
+<td><a href="https://github.com/Greycode009"><img src="https://avatars.githubusercontent.com/u/180158752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Greycode009"><b>Dipesh Malla</b></a><br><sub>&#64;Greycode009</sub></td>
+<td align="right"><b>264</b></td>
+<td align="right">30</td>
+<td><sub>Nepalgunj, Banke</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Greycode009"><img src="https://avatars.githubusercontent.com/u/180158752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Greycode009"><b>Dipesh Malla</b></a><br><sub>&#64;Greycode009</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">30</td>
-<td><sub>Nepalgunj, Banke</sub></td>
+<td><a href="https://github.com/Parajulibkrm"><img src="https://avatars.githubusercontent.com/u/39263700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Parajulibkrm"><b>Bikram Parajuli</b></a><br><sub>&#64;Parajulibkrm</sub></td>
+<td align="right"><b>260</b></td>
+<td align="right">55</td>
+<td><sub>Pokhara</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/kzwkt"><img src="https://avatars.githubusercontent.com/u/9437935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzwkt"><b>kzwkt</b></a><br><sub>&#64;kzwkt</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">1,230</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -696,7 +696,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/PrameshKarki"><img src="https://avatars.githubusercontent.com/u/54496134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrameshKarki"><b>Pramesh Karki</b></a><br><sub>&#64;PrameshKarki</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">81</td>
 <td><sub>Kathmandu,Nepal</sub></td>
 </tr>
@@ -891,30 +891,30 @@
 </tr>
 <tr>
 <td align="right">125</td>
+<td><a href="https://github.com/thenishantsapkota"><img src="https://avatars.githubusercontent.com/u/60746512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thenishantsapkota"><b>Nishant Sapkota</b></a><br><sub>&#64;thenishantsapkota</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">82</td>
+<td><sub>Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">126</td>
 <td><a href="https://github.com/realsudarshan"><img src="https://avatars.githubusercontent.com/u/128029723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realsudarshan"><b>Sudarshan Dhakal</b></a><br><sub>&#64;realsudarshan</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">63</td>
 <td><sub>Kathmandu,Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/shivapoudel"><img src="https://avatars.githubusercontent.com/u/3774827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shivapoudel"><b>Shiva Poudel</b></a><br><sub>&#64;shivapoudel</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">13</td>
 <td><sub>Pokhara, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/phil-davis"><img src="https://avatars.githubusercontent.com/u/1535615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phil-davis"><b>Phil Davis</b></a><br><sub>&#64;phil-davis</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">121</td>
-<td><sub>Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/thenishantsapkota"><img src="https://avatars.githubusercontent.com/u/60746512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thenishantsapkota"><b>Nishant Sapkota</b></a><br><sub>&#64;thenishantsapkota</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">82</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
@@ -1073,44 +1073,44 @@
 </tr>
 <tr>
 <td align="right">151</td>
+<td><a href="https://github.com/QaidVoid"><img src="https://avatars.githubusercontent.com/u/12017109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QaidVoid"><b>Rabindra Dhakal</b></a><br><sub>&#64;QaidVoid</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">71</td>
+<td><sub>Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">152</td>
 <td><a href="https://github.com/Manish-Tamang"><img src="https://avatars.githubusercontent.com/u/126256480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manish-Tamang"><b>Manish Tamang</b></a><br><sub>&#64;Manish-Tamang</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">57</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/Roshankc682"><img src="https://avatars.githubusercontent.com/u/25656200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roshankc682"><b>Roshan kc</b></a><br><sub>&#64;Roshankc682</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">73</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/suzan-rana"><img src="https://avatars.githubusercontent.com/u/110159734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suzan-rana"><b>Suzan Rana</b></a><br><sub>&#64;suzan-rana</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">31</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/bibhuticoder"><img src="https://avatars.githubusercontent.com/u/8759270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibhuticoder"><b>Bibhuti Poudyal</b></a><br><sub>&#64;bibhuticoder</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">94</td>
 <td><sub>Kathmandu</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><a href="https://github.com/SantoshKurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SantoshKurmi"><b>Santosh kurmi</b></a><br><sub>&#64;SantoshKurmi</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">74</td>
-<td><sub>Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">156</td>
-<td><a href="https://github.com/QaidVoid"><img src="https://avatars.githubusercontent.com/u/12017109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QaidVoid"><b>Rabindra Dhakal</b></a><br><sub>&#64;QaidVoid</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">71</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>

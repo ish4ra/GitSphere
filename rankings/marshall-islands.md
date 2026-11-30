@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 27 Nov 2026 | <a href="../data/MH.json">JSON</a> |
+| 🟡 Provisional | **8** | 28 Nov 2026 | <a href="../data/MH.json">JSON</a> |
 
 </div>
 
@@ -38,15 +38,15 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-guard"><b>hashgraph-online/hol-guard</b></a><br><sub>Open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious package…</sub></td>
-<td align="right"><b>1,125</b></td>
+<td align="right"><b>1,135</b></td>
 <td align="right">293</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-ai-plugins"><b>hashgraph-online/awesome-ai-plugins</b></a><br><sub>A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini,…</sub></td>
-<td align="right"><b>1,094</b></td>
-<td align="right">1,156</td>
+<td align="right"><b>1,104</b></td>
+<td align="right">1,195</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/standards-sdk-go"><b>hashgraph-online/standards-sdk-go</b></a><br><sub>The official HOL SDK for Go, implementing the Hiero Consensus Specifications (https://github.com/hiero-ledger/hiero-con…</sub></td>
-<td align="right"><b>324</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
@@ -87,7 +87,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 282 stars; 8 attributed candidates are tracked.
 - 42 multi-repository owners are queued for expansion.
-- **Location discovery:** term 9 of 62 in round 1.
+- **Location discovery:** term 12 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

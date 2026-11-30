@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>265</b></td>
 <td align="right">52</td>
 <td><sub>Andorra</sub></td>
 </tr>
@@ -373,23 +373,23 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/im-here"><img src="https://avatars.githubusercontent.com/u/12947399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/im-here"><b>im-here</b></a><br><sub>&#64;im-here</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">136</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/sjuanati"><img src="https://avatars.githubusercontent.com/u/43773820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjuanati"><b>Sergi Juanati</b></a><br><sub>&#64;sjuanati</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">66</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Pau-Marin"><img src="https://avatars.githubusercontent.com/u/6287958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pau-Marin"><b>Pau Marin</b></a><br><sub>&#64;Pau-Marin</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">10</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/im-here"><img src="https://avatars.githubusercontent.com/u/12947399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/im-here"><b>im-here</b></a><br><sub>&#64;im-here</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">136</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

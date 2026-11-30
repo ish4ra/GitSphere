@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 27 Nov 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟡 Provisional | **79** | 27 Nov 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/marcelo-earth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcelo-earth/generative-manim"><b>marcelo-earth/generative-manim</b></a><br><sub>🎨 GPT for video generation ⚡️</sub></td>
-<td align="right"><b>944</b></td>
-<td align="right">139</td>
+<td align="right"><b>945</b></td>
+<td align="right">140</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -318,8 +318,8 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Frave07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Frave07/Flutter-Delivery-App"><b>Frave07/Flutter-Delivery-App</b></a><br><sub>Delivery APP - Flutter</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">178</td>
+<td align="right"><b>338</b></td>
+<td align="right">179</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -345,241 +345,234 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/GuoKaya1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuoKaya1996/imageranger"><b>GuoKaya1996/imageranger</b></a><br><sub>Imageranger for Windows 10/11. Browses, tags and sorts large photo and video libraries by date, camera or folder, then…</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/good-digital2776.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/good-digital2776/autodesk-navisworks"><b>good-digital2776/autodesk-navisworks</b></a><br><sub>Autodesk Navisworks for Windows 10/11. Opens large 3D construction and BIM models to combine multi-discipline designs,…</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><img src="https://github.com/ericktijerou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericktijerou/koleton"><b>ericktijerou/koleton</b></a><br><sub>The easiest library to show skeleton screens in an Android app.</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">28</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Ender-Wang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ender-Wang/EdgeMark"><b>Ender-Wang/EdgeMark</b></a><br><sub>A native macOS side-panel Markdown notes app. Always one edge away.</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">30</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">49</td>
 <td><img src="https://github.com/CodigoCristo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodigoCristo/sublimepatch"><b>CodigoCristo/sublimepatch</b></a><br><sub>Crack para Sublime Text y Merge</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">71</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">50</td>
 <td><img src="https://github.com/csaybar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csaybar/EEwPython"><b>csaybar/EEwPython</b></a><br><sub>A series of Jupyter notebook to learn Google Earth Engine with Python</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">125</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">51</td>
 <td><img src="https://github.com/rogergcc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogergcc/AndroidEducationApp"><b>rogergcc/AndroidEducationApp</b></a><br><sub>Android Education App adding Design Course App UI</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">71</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">52</td>
 <td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 9-billion-parameter language model running on a PS4 GPU. Offline.</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">38</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">53</td>
 <td><img src="https://github.com/elbereth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elbereth/DragonUnPACKer"><b>elbereth/DragonUnPACKer</b></a><br><sub>Free/Open source game file resource explorer/unpacking tool made easy!</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">23</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">54</td>
 <td><img src="https://github.com/escueladigital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/escueladigital/EDgrid"><b>escueladigital/EDgrid</b></a><br><sub>CSS/Sass library for responsive layouts &#124; Libreria CSS/Sass para construir layouts responsive</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">165</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Pablituuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pablituuu/react-video-editor"><b>Pablituuu/react-video-editor</b></a><br><sub>Online video editor alternative to canva and capcut. React video editor.</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">60</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">56</td>
 <td><img src="https://github.com/jaime-olivares.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaime-olivares/yuml-diagram"><b>jaime-olivares/yuml-diagram</b></a><br><sub>UML diagramming package based on the yUML syntax</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">28</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">57</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Special_Configurations"><b>mriscoc/Special&#95;Configurations</b></a><br><sub>In this repository there are the configuration files and releases for the Professional firmware with several features e…</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">101</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">58</td>
 <td><img src="https://github.com/bregydoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bregydoc/gtranslate"><b>bregydoc/gtranslate</b></a><br><sub>Google translate API for unlimited and free translations, gtranslate generates the necessary token to use the Google Tr…</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">53</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">59</td>
 <td><img src="https://github.com/jdiegodcp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdiegodcp/ramlfications"><b>jdiegodcp/ramlfications</b></a><br><sub>Python parser for RAML</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">47</td>
 <td>RAML</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">60</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/next-ga"><b>sergiodxa/next-ga</b></a> <sub>archived</sub><br><sub>Next.js HOC to integrate Google Analytics on every page change</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">61</td>
 <td><img src="https://github.com/bryanjhv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryanjhv/slim-session"><b>bryanjhv/slim-session</b></a><br><sub>A very simple session middleware for Slim Framework 2/3/4.</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">34</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">62</td>
 <td><img src="https://github.com/bregydoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bregydoc/pigment"><b>bregydoc/pigment</b></a><br><sub>A simple but useful package to play with colors in flutter</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">63</td>
 <td><img src="https://github.com/dropzone-ui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dropzone-ui/dropzone-ui-react"><b>dropzone-ui/dropzone-ui-react</b></a><br><sub>The most complete React Library Component for drag’n’drop files. Image and video previews. File validation. Multilangua…</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">64</td>
 <td><img src="https://github.com/matiskay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiskay/html-similarity"><b>matiskay/html-similarity</b></a><br><sub>Compare html similarity using structural and style metrics</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">23</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">65</td>
 <td><img src="https://github.com/joelibaceta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelibaceta/video-keyframe-detector"><b>joelibaceta/video-keyframe-detector</b></a><br><sub>It is a simple python tool to extract key-frames from a video file using peak estimation from frame difference.</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Enriquefft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Enriquefft/openclaw-kapso-whatsapp"><b>Enriquefft/openclaw-kapso-whatsapp</b></a><br><sub>Give your OpenClaw AI agent a WhatsApp number. Official Meta Cloud API via Kapso. No ban risk.</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">24</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">67</td>
 <td><img src="https://github.com/heygonzalocaira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heygonzalocaira/Machine-Learning-Deep-Learning-Resources"><b>heygonzalocaira/Machine-Learning-Deep-Learning-Resources</b></a><br><sub>Completely free access list of resources to learn machine learning and deep learning👨🏻💻🚀</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">56</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">68</td>
 <td><img src="https://github.com/bitmakerla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitmakerla/estela"><b>bitmakerla/estela</b></a><br><sub>estela, an elastic web scraping cluster 🕸</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">69</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-auth-oauth2"><b>sergiodxa/remix-auth-oauth2</b></a><br><sub>A OAuth2Strategy for Remix Auth</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">63</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">70</td>
 <td><img src="https://github.com/romellfudi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romellfudi/VoIpUSSD"><b>romellfudi/VoIpUSSD</b></a><br><sub>:octocat: 📞 IMEI (USSD) Library in Android Devices by &#64;romellfudi</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">115</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">71</td>
 <td><img src="https://github.com/jaime-olivares.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaime-olivares/zipstorer"><b>jaime-olivares/zipstorer</b></a><br><sub>A Pure C# Class to Store Files in Zip</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">65</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">72</td>
 <td><img src="https://github.com/bespoken.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bespoken/bst"><b>bespoken/bst</b></a> <sub>archived</sub><br><sub>:wrench: Bespoken Tools - Tools for making voice apps faster and better</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">73</td>
 <td><img src="https://github.com/enzoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzoftware/hotelyn"><b>enzoftware/hotelyn</b></a><br><sub>Explore a sleek Flutter demo for a hotel booking app 🏩 ❤️ Witness the synergy of code and care, delivering a polished…</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">60</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">74</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/grial"><b>sergiodxa/grial</b></a> <sub>archived</sub><br><sub>A Node.js framework for creating GraphQL API servers easily and without a lot of boilerplate.</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">75</td>
 <td><img src="https://github.com/rcaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcaos/TVToday"><b>rcaos/TVToday</b></a><br><sub>iOS TV Shows app with TMDb Api. Async-await, MVVM + Coordinator. Modular Architecture. Swift Package Manager</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">33</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">76</td>
 <td><img src="https://github.com/xavimondev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xavimondev/easyreadme"><b>xavimondev/easyreadme</b></a> <sub>archived</sub><br><sub>Easyreadme helps you simplify README creation and generate visually stunning ones with the help of AI and elegant pre-d…</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">77</td>
 <td><img src="https://github.com/noriaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noriaku/FirefoxMonolite"><b>noriaku/FirefoxMonolite</b></a><br><sub>Minimal theme &amp; startpage for geek people. Monochromatic &amp; pastel colors. Keyboard centered.</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">9</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">78</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800_DHO900"><b>mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800&#95;DHO900</b></a><br><sub>Sparrow Android GUI project for Rigol DHO800 and DHO900 series Oscilloscopes</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">13</td>
 <td>Smali</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/carlosal1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlosal1015/Books"><b>carlosal1015/Books</b></a><br><sub>Math &amp; Physics Books</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">54</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -589,7 +582,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 182 stars; 80 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 177 stars; 79 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
