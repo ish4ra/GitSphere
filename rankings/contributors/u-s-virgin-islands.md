@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 23 Nov 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
+| 🟡 Provisional | **14** | 24 Nov 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
 
 </div>
 
@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/david-hensley"><img src="https://avatars.githubusercontent.com/u/159852297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-hensley"><b>David A. Hensley</b></a><br><sub>&#64;david-hensley · 0 followers</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">192</td>
+<td align="right"><b>215</b></td>
+<td align="right">212</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

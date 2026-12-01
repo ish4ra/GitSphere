@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **414** | 24 Nov 2026 | <a href="../../data/developers/CM.json">JSON</a> |
+| 🟡 Provisional | **414** | 25 Nov 2026 | <a href="../../data/developers/CM.json">JSON</a> |
 
 </div>
 
@@ -142,23 +142,23 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/tegha-romeo"><img src="https://avatars.githubusercontent.com/u/180978410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tegha-romeo"><b>tegha-romeo</b></a><br><sub>&#64;tegha-romeo</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">37</td>
-<td><sub>Bangante, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/Kanjo-Elkamira-Ndi"><img src="https://avatars.githubusercontent.com/u/97769140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kanjo-Elkamira-Ndi"><b>Alchemy Codes</b></a><br><sub>&#64;Kanjo-Elkamira-Ndi</sub></td>
-<td align="right"><b>234</b></td>
+<td align="right"><b>235</b></td>
 <td align="right">60</td>
 <td><sub>Yaoundé Cameroon</sub></td>
 </tr>
 <tr>
+<td align="right">19</td>
+<td><a href="https://github.com/tegha-romeo"><img src="https://avatars.githubusercontent.com/u/180978410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tegha-romeo"><b>tegha-romeo</b></a><br><sub>&#64;tegha-romeo</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">37</td>
+<td><sub>Bangante, Cameroon</sub></td>
+</tr>
+<tr>
 <td align="right">20</td>
 <td><a href="https://github.com/patrick-thadeus01"><img src="https://avatars.githubusercontent.com/u/140690836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrick-thadeus01"><b>Ichu Thadeus N.</b></a><br><sub>&#64;patrick-thadeus01</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">37</td>
+<td align="right"><b>227</b></td>
+<td align="right">38</td>
 <td><sub>Douala Cameroon</sub></td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/xSavitar"><img src="https://avatars.githubusercontent.com/u/4872561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xSavitar"><b>Derick Alangi</b></a><br><sub>&#64;xSavitar</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">26</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>

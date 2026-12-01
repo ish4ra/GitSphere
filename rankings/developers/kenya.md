@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1,000** | 23 Nov 2026 | <a href="../../data/developers/KE.json">JSON</a> |
+| 🟡 Provisional | **1,000** | 25 Nov 2026 | <a href="../../data/developers/KE.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/JohnMwendwa"><img src="https://avatars.githubusercontent.com/u/72663882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMwendwa"><b>John Mwendwa</b></a><br><sub>&#64;JohnMwendwa</sub></td>
-<td align="right"><b>45,762</b></td>
+<td align="right"><b>45,774</b></td>
 <td align="right">112</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/CHEGEBB"><img src="https://avatars.githubusercontent.com/u/123733116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CHEGEBB"><b>&#64;BrianChege</b></a><br><sub>&#64;CHEGEBB</sub></td>
-<td align="right"><b>1,023</b></td>
+<td align="right"><b>1,022</b></td>
 <td align="right">117</td>
 <td><sub>Nairobi</sub></td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/HarunMbaabu"><img src="https://avatars.githubusercontent.com/u/51136314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HarunMbaabu"><b>Harun Mbaabu</b></a><br><sub>&#64;HarunMbaabu</sub></td>
-<td align="right"><b>983</b></td>
+<td align="right"><b>984</b></td>
 <td align="right">138</td>
 <td><sub>Nairobi, Kenya.</sub></td>
 </tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/joelkanyi"><img src="https://avatars.githubusercontent.com/u/50293753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelkanyi"><b>Joel Kanyi</b></a><br><sub>&#64;joelkanyi</sub></td>
-<td align="right"><b>621</b></td>
+<td align="right"><b>622</b></td>
 <td align="right">43</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
@@ -1262,171 +1262,171 @@
 </tr>
 <tr>
 <td align="right">178</td>
+<td><a href="https://github.com/kihuni"><img src="https://avatars.githubusercontent.com/u/64348925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kihuni"><b>Stephen kihuni</b></a><br><sub>&#64;kihuni</sub></td>
+<td align="right"><b>252</b></td>
+<td align="right">219</td>
+<td><sub>Nairobi, Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">179</td>
 <td><a href="https://github.com/ArnoldKebaso"><img src="https://avatars.githubusercontent.com/u/117968549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnoldKebaso"><b>Arnold Kebaso</b></a><br><sub>&#64;ArnoldKebaso</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">56</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">179</td>
-<td><a href="https://github.com/frankieokoth"><img src="https://avatars.githubusercontent.com/u/114023703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankieokoth"><b>Frankie Okoth</b></a><br><sub>&#64;frankieokoth</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">37</td>
-<td><sub>Nairobi, Kenya</sub></td>
-</tr>
-<tr>
 <td align="right">180</td>
-<td><a href="https://github.com/kihuni"><img src="https://avatars.githubusercontent.com/u/64348925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kihuni"><b>Stephen kihuni</b></a><br><sub>&#64;kihuni</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">219</td>
-<td><sub>Nairobi, Kenya</sub></td>
-</tr>
-<tr>
-<td align="right">181</td>
 <td><a href="https://github.com/B-6219"><img src="https://avatars.githubusercontent.com/u/153866848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B-6219"><b>Brian</b></a><br><sub>&#64;B-6219</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">58</td>
 <td><sub>Nairobi Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">182</td>
+<td align="right">181</td>
 <td><a href="https://github.com/TonnyBlank"><img src="https://avatars.githubusercontent.com/u/183842417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TonnyBlank"><b>Tonny</b></a><br><sub>&#64;TonnyBlank</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">15</td>
 <td><sub>Mombasa</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
+<td align="right">182</td>
 <td><a href="https://github.com/salma1877"><img src="https://avatars.githubusercontent.com/u/248363729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salma1877"><b>TermuxX &#124; Ai Ethical Hacking</b></a><br><sub>&#64;salma1877</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">9</td>
 <td><sub>Nairobi Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">184</td>
+<td align="right">183</td>
 <td><a href="https://github.com/mayeedwin"><img src="https://avatars.githubusercontent.com/u/17247358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayeedwin"><b>Maye Edwin</b></a><br><sub>&#64;mayeedwin</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">8</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">184</td>
 <td><a href="https://github.com/MurungaOwen"><img src="https://avatars.githubusercontent.com/u/122882250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MurungaOwen"><b>0x01</b></a><br><sub>&#64;MurungaOwen</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">106</td>
 <td><sub>Nairobi</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">185</td>
 <td><a href="https://github.com/Gakiri001"><img src="https://avatars.githubusercontent.com/u/97273544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gakiri001"><b>Julius Irungu</b></a><br><sub>&#64;Gakiri001</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">69</td>
 <td><sub>Murang&#39;a</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">186</td>
 <td><a href="https://github.com/wathika-eng"><img src="https://avatars.githubusercontent.com/u/71040609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wathika-eng"><b>wathika</b></a><br><sub>&#64;wathika-eng</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">39</td>
 <td><sub>Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">187</td>
 <td><a href="https://github.com/mulieriq"><img src="https://avatars.githubusercontent.com/u/44473888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mulieriq"><b>Eric Muli</b></a><br><sub>&#64;mulieriq</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">272</td>
 <td><sub>Nairobi , Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
-<td><a href="https://github.com/kisese"><img src="https://avatars.githubusercontent.com/u/6500360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kisese"><b>Brian Kisese</b></a><br><sub>&#64;kisese</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">103</td>
-<td><sub>Nairobi, Kenya</sub></td>
-</tr>
-<tr>
-<td align="right">190</td>
+<td align="right">188</td>
 <td><a href="https://github.com/Mahiuha"><img src="https://avatars.githubusercontent.com/u/35099243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahiuha"><b>Joseph Mahiuha</b></a><br><sub>&#64;Mahiuha</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">66</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">191</td>
+<td align="right">189</td>
+<td><a href="https://github.com/frankieokoth"><img src="https://avatars.githubusercontent.com/u/114023703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankieokoth"><b>Frankie Okoth</b></a><br><sub>&#64;frankieokoth</sub></td>
+<td align="right"><b>246</b></td>
+<td align="right">37</td>
+<td><sub>Nairobi, Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">190</td>
 <td><a href="https://github.com/anjiri1684"><img src="https://avatars.githubusercontent.com/u/103266807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjiri1684"><b>Vincent Anjiri</b></a><br><sub>&#64;anjiri1684</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">329</td>
 <td><sub>nairobi</sub></td>
 </tr>
 <tr>
+<td align="right">191</td>
+<td><a href="https://github.com/indieka900"><img src="https://avatars.githubusercontent.com/u/94950880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/indieka900"><b>Joseph Indieka💻</b></a><br><sub>&#64;indieka900</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">95</td>
+<td><sub>Nairobi</sub></td>
+</tr>
+<tr>
 <td align="right">192</td>
+<td><a href="https://github.com/kisese"><img src="https://avatars.githubusercontent.com/u/6500360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kisese"><b>Brian Kisese</b></a><br><sub>&#64;kisese</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">103</td>
+<td><sub>Nairobi, Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">193</td>
 <td><a href="https://github.com/GhislainMitahi"><img src="https://avatars.githubusercontent.com/u/74502009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GhislainMitahi"><b>Ghislain Mitahi</b></a><br><sub>&#64;GhislainMitahi</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">80</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">193</td>
+<td align="right">194</td>
 <td><a href="https://github.com/cmwrxh"><img src="https://avatars.githubusercontent.com/u/94879757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmwrxh"><b>The Brilliant Unicorn</b></a><br><sub>&#64;cmwrxh</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">62</td>
 <td><sub>Nairobi</sub></td>
 </tr>
 <tr>
-<td align="right">194</td>
+<td align="right">195</td>
 <td><a href="https://github.com/melau-eddy"><img src="https://avatars.githubusercontent.com/u/154497946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melau-eddy"><b>Eddy</b></a><br><sub>&#64;melau-eddy</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">54</td>
 <td><sub>Nairobi</sub></td>
 </tr>
 <tr>
-<td align="right">195</td>
+<td align="right">196</td>
 <td><a href="https://github.com/CABON-TECH"><img src="https://avatars.githubusercontent.com/u/93788167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CABON-TECH"><b>BONII-M</b></a><br><sub>&#64;CABON-TECH</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">28</td>
 <td><sub>kenya</sub></td>
 </tr>
 <tr>
-<td align="right">196</td>
-<td><a href="https://github.com/remmy300"><img src="https://avatars.githubusercontent.com/u/174131496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/remmy300"><b>JENTAH REHEMA</b></a><br><sub>&#64;remmy300</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">22</td>
-<td><sub>Nairobi Kenya</sub></td>
-</tr>
-<tr>
 <td align="right">197</td>
-<td><a href="https://github.com/indieka900"><img src="https://avatars.githubusercontent.com/u/94950880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/indieka900"><b>Joseph Indieka💻</b></a><br><sub>&#64;indieka900</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">95</td>
+<td><a href="https://github.com/Rogendo"><img src="https://avatars.githubusercontent.com/u/62094358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rogendo"><b>Peter</b></a><br><sub>&#64;Rogendo</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">85</td>
 <td><sub>Nairobi</sub></td>
 </tr>
 <tr>
 <td align="right">198</td>
-<td><a href="https://github.com/ianjuma"><img src="https://avatars.githubusercontent.com/u/1404985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianjuma"><b>I Juma</b></a><br><sub>&#64;ianjuma</sub></td>
+<td><a href="https://github.com/Reagan27"><img src="https://avatars.githubusercontent.com/u/115206922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reagan27"><b>Reagan Lutta</b></a><br><sub>&#64;Reagan27</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">67</td>
+<td><sub>Nairobi, Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">199</td>
+<td><a href="https://github.com/ianjuma"><img src="https://avatars.githubusercontent.com/u/1404985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianjuma"><b>Ian Juma</b></a><br><sub>&#64;ianjuma</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">30</td>
 <td><sub>Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
-<td><a href="https://github.com/Rogendo"><img src="https://avatars.githubusercontent.com/u/62094358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rogendo"><b>Peter</b></a><br><sub>&#64;Rogendo</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">85</td>
-<td><sub>Nairobi</sub></td>
-</tr>
-<tr>
 <td align="right">200</td>
-<td><a href="https://github.com/Reagan27"><img src="https://avatars.githubusercontent.com/u/115206922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reagan27"><b>Reagan Lutta</b></a><br><sub>&#64;Reagan27</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">67</td>
-<td><sub>Nairobi, Kenya</sub></td>
-</tr>
-<tr>
-<td align="right">201</td>
 <td><a href="https://github.com/BILLKOLOS"><img src="https://avatars.githubusercontent.com/u/117803237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BILLKOLOS"><b>BILL CLINTON OOKO</b></a><br><sub>&#64;BILLKOLOS</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">61</td>
 <td><sub>Mombasa</sub></td>
+</tr>
+<tr>
+<td align="right">201</td>
+<td><a href="https://github.com/JacksCodeVault"><img src="https://avatars.githubusercontent.com/u/129906717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacksCodeVault"><b>Jack Ojango</b></a><br><sub>&#64;JacksCodeVault</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">20</td>
+<td><sub>Nakuru</sub></td>
 </tr>
 <tr>
 <td align="right">202</td>
@@ -1437,52 +1437,52 @@
 </tr>
 <tr>
 <td align="right">203</td>
+<td><a href="https://github.com/remmy300"><img src="https://avatars.githubusercontent.com/u/174131496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/remmy300"><b>JENTAH REHEMA</b></a><br><sub>&#64;remmy300</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">22</td>
+<td><sub>Nairobi Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">204</td>
 <td><a href="https://github.com/Fortunatusmokaya"><img src="https://avatars.githubusercontent.com/u/86984286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fortunatusmokaya"><b>Fortunatus Mokaya ☠️</b></a><br><sub>&#64;Fortunatusmokaya</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">10</td>
 <td><sub>Kisii</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">205</td>
 <td><a href="https://github.com/Dantechdevs"><img src="https://avatars.githubusercontent.com/u/56880881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dantechdevs"><b>Daniel Ngwasi</b></a><br><sub>&#64;Dantechdevs</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">230</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">206</td>
 <td><a href="https://github.com/pmutua"><img src="https://avatars.githubusercontent.com/u/16241851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmutua"><b>Philip Mutua</b></a><br><sub>&#64;pmutua</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">180</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
-<td><a href="https://github.com/JacksCodeVault"><img src="https://avatars.githubusercontent.com/u/129906717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacksCodeVault"><b>Jack Ojango</b></a><br><sub>&#64;JacksCodeVault</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">20</td>
-<td><sub>Nakuru</sub></td>
-</tr>
-<tr>
 <td align="right">207</td>
-<td><a href="https://github.com/tobias-barakaa"><img src="https://avatars.githubusercontent.com/u/103282432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobias-barakaa"><b>Baraka Ngaira</b></a><br><sub>&#64;tobias-barakaa</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">91</td>
-<td><sub>Luxembourg, Kenya</sub></td>
+<td><a href="https://github.com/Njengah"><img src="https://avatars.githubusercontent.com/u/11137483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Njengah"><b>Joe</b></a><br><sub>&#64;Njengah</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">144</td>
+<td><sub>Nairobi Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">208</td>
-<td><a href="https://github.com/n-h-e-z-r-o-n"><img src="https://avatars.githubusercontent.com/u/55835551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n-h-e-z-r-o-n"><b>Hezron Na</b></a><br><sub>&#64;n-h-e-z-r-o-n</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">46</td>
-<td><sub>Nairobi - Kenya</sub></td>
+<td><a href="https://github.com/otsembo"><img src="https://avatars.githubusercontent.com/u/38042565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/otsembo"><b>Ian Otsembo</b></a><br><sub>&#64;otsembo</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">246</td>
+<td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">209</td>
-<td><a href="https://github.com/Njengah"><img src="https://avatars.githubusercontent.com/u/11137483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Njengah"><b>Joe</b></a><br><sub>&#64;Njengah</sub></td>
+<td><a href="https://github.com/tobias-barakaa"><img src="https://avatars.githubusercontent.com/u/103282432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobias-barakaa"><b>Baraka Ngaira</b></a><br><sub>&#64;tobias-barakaa</sub></td>
 <td align="right"><b>231</b></td>
-<td align="right">144</td>
-<td><sub>Nairobi Kenya</sub></td>
+<td align="right">91</td>
+<td><sub>Luxembourg, Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">210</td>
@@ -1500,10 +1500,10 @@
 </tr>
 <tr>
 <td align="right">212</td>
-<td><a href="https://github.com/otsembo"><img src="https://avatars.githubusercontent.com/u/38042565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/otsembo"><b>Ian Otsembo</b></a><br><sub>&#64;otsembo</sub></td>
+<td><a href="https://github.com/n-h-e-z-r-o-n"><img src="https://avatars.githubusercontent.com/u/55835551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n-h-e-z-r-o-n"><b>Hezron Na</b></a><br><sub>&#64;n-h-e-z-r-o-n</sub></td>
 <td align="right"><b>230</b></td>
-<td align="right">246</td>
-<td><sub>Nairobi, Kenya</sub></td>
+<td align="right">46</td>
+<td><sub>Nairobi - Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">213</td>
@@ -1515,86 +1515,86 @@
 <tr>
 <td align="right">214</td>
 <td><a href="https://github.com/Mechantchulo"><img src="https://avatars.githubusercontent.com/u/108677764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mechantchulo"><b>Erick Mutua</b></a><br><sub>&#64;Mechantchulo</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">72</td>
 <td><sub>Nakuru</sub></td>
 </tr>
 <tr>
 <td align="right">215</td>
-<td><a href="https://github.com/MasterCaleb254"><img src="https://avatars.githubusercontent.com/u/188622150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MasterCaleb254"><b>Caleb Rutto</b></a><br><sub>&#64;MasterCaleb254</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">34</td>
-<td><sub>kenya</sub></td>
-</tr>
-<tr>
-<td align="right">216</td>
-<td><a href="https://github.com/kelvink96"><img src="https://avatars.githubusercontent.com/u/26582923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelvink96"><b>Kelvin Kiprop</b></a><br><sub>&#64;kelvink96</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">107</td>
-<td><sub>Nairobi, Kenya</sub></td>
-</tr>
-<tr>
-<td align="right">217</td>
-<td><a href="https://github.com/trevorsaudi"><img src="https://avatars.githubusercontent.com/u/38811409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevorsaudi"><b>Trevor Saudi&#39;;&quot;/&gt;&lt;/p&gt;&lt;h1&gt;hey&lt;/h1&gt;</b></a><br><sub>&#64;trevorsaudi</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">39</td>
-<td><sub>Nairobi</sub></td>
-</tr>
-<tr>
-<td align="right">218</td>
-<td><a href="https://github.com/programmingChiira"><img src="https://avatars.githubusercontent.com/u/60813291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/programmingChiira"><b>Dennis Chiira</b></a><br><sub>&#64;programmingChiira</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">34</td>
-<td><sub>Kenya</sub></td>
-</tr>
-<tr>
-<td align="right">219</td>
-<td><a href="https://github.com/MamboBryan"><img src="https://avatars.githubusercontent.com/u/40160345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamboBryan"><b>MamboBryan</b></a><br><sub>&#64;MamboBryan</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">153</td>
-<td><sub>Nairobi, Kenya</sub></td>
-</tr>
-<tr>
-<td align="right">220</td>
 <td><a href="https://github.com/Jigishas"><img src="https://avatars.githubusercontent.com/u/143906665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jigishas"><b>Joseph Gachuru</b></a><br><sub>&#64;Jigishas</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">98</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">221</td>
-<td><a href="https://github.com/Reinhardt254"><img src="https://avatars.githubusercontent.com/u/56647015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reinhardt254"><b>Reinhardt Lagat</b></a><br><sub>&#64;Reinhardt254</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">86</td>
+<td align="right">216</td>
+<td><a href="https://github.com/trevorsaudi"><img src="https://avatars.githubusercontent.com/u/38811409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevorsaudi"><b>Trevor Saudi&#39;;&quot;/&gt;&lt;/p&gt;&lt;h1&gt;hey&lt;/h1&gt;</b></a><br><sub>&#64;trevorsaudi</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">39</td>
+<td><sub>Nairobi</sub></td>
+</tr>
+<tr>
+<td align="right">217</td>
+<td><a href="https://github.com/programmingChiira"><img src="https://avatars.githubusercontent.com/u/60813291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/programmingChiira"><b>Dennis Chiira</b></a><br><sub>&#64;programmingChiira</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">34</td>
+<td><sub>Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">218</td>
+<td><a href="https://github.com/MamboBryan"><img src="https://avatars.githubusercontent.com/u/40160345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamboBryan"><b>MamboBryan</b></a><br><sub>&#64;MamboBryan</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">153</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">219</td>
+<td><a href="https://github.com/kelvink96"><img src="https://avatars.githubusercontent.com/u/26582923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelvink96"><b>Kelvin Kiprop</b></a><br><sub>&#64;kelvink96</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">106</td>
+<td><sub>Nairobi, Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">220</td>
 <td><a href="https://github.com/bnjunge"><img src="https://avatars.githubusercontent.com/u/34906115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnjunge"><b>Ben Njunge</b></a><br><sub>&#64;bnjunge</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">75</td>
 <td><sub>Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">221</td>
 <td><a href="https://github.com/loneverse"><img src="https://avatars.githubusercontent.com/u/47101888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loneverse"><b>Ayub Njambuya</b></a><br><sub>&#64;loneverse</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">32</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">222</td>
+<td><a href="https://github.com/Reinhardt254"><img src="https://avatars.githubusercontent.com/u/56647015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reinhardt254"><b>Reinhardt Lagat</b></a><br><sub>&#64;Reinhardt254</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">86</td>
+<td><sub>Nairobi, Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">223</td>
 <td><a href="https://github.com/Baraka-Mulumia"><img src="https://avatars.githubusercontent.com/u/65751779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baraka-Mulumia"><b>Baraka Mulumia</b></a><br><sub>&#64;Baraka-Mulumia</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">13</td>
 <td><sub>Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">224</td>
 <td><a href="https://github.com/Fbada006"><img src="https://avatars.githubusercontent.com/u/33724380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fbada006"><b>Ferdinand Bada</b></a><br><sub>&#64;Fbada006</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">152</td>
 <td><sub>Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">225</td>
+<td><a href="https://github.com/MasterCaleb254"><img src="https://avatars.githubusercontent.com/u/188622150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MasterCaleb254"><b>Caleb Rutto</b></a><br><sub>&#64;MasterCaleb254</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">34</td>
+<td><sub>kenya</sub></td>
 </tr>
 <tr>
 <td align="right">226</td>
@@ -1640,17 +1640,17 @@
 </tr>
 <tr>
 <td align="right">232</td>
+<td><a href="https://github.com/officialpkdriller"><img src="https://avatars.githubusercontent.com/u/183200857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/officialpkdriller"><b>《°★PK★~☆TECH☆ ■○€○¤○¡》</b></a><br><sub>&#64;officialpkdriller</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">12</td>
+<td><sub>Nairobi</sub></td>
+</tr>
+<tr>
+<td align="right">233</td>
 <td><a href="https://github.com/Marx-wrld"><img src="https://avatars.githubusercontent.com/u/105711066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marx-wrld"><b>Ian Marx</b></a><br><sub>&#64;Marx-wrld</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">319</td>
 <td><sub>Nairobi, Kenya</sub></td>
-</tr>
-<tr>
-<td align="right">233</td>
-<td><a href="https://github.com/officialpkdriller"><img src="https://avatars.githubusercontent.com/u/183200857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/officialpkdriller"><b>《°★PK★~☆TECH☆ ■○€○¤○¡》</b></a><br><sub>&#64;officialpkdriller</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">12</td>
-<td><sub>Nairobi</sub></td>
 </tr>
 <tr>
 <td align="right">234</td>
@@ -2690,101 +2690,101 @@
 </tr>
 <tr>
 <td align="right">382</td>
-<td><a href="https://github.com/tenmark86"><img src="https://avatars.githubusercontent.com/u/83606182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tenmark86"><b>Mark Mutuota</b></a><br><sub>&#64;tenmark86</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">221</td>
-<td><sub>Nairobi kenya</sub></td>
-</tr>
-<tr>
-<td align="right">383</td>
 <td><a href="https://github.com/CowPeas"><img src="https://avatars.githubusercontent.com/u/62021900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CowPeas"><b>Derrick Macharia</b></a><br><sub>&#64;CowPeas</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">190</td>
 <td><sub>Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">384</td>
+<td align="right">383</td>
 <td><a href="https://github.com/ProgramKingAbel"><img src="https://avatars.githubusercontent.com/u/33475814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProgramKingAbel"><b>Abel Matunda Morara</b></a><br><sub>&#64;ProgramKingAbel</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">94</td>
 <td><sub>Nairobi Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">385</td>
+<td align="right">384</td>
 <td><a href="https://github.com/wambugu71"><img src="https://avatars.githubusercontent.com/u/95144881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wambugu71"><b>Wambugu Kinyua</b></a><br><sub>&#64;wambugu71</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">84</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">386</td>
+<td align="right">385</td>
 <td><a href="https://github.com/Gichbuoy"><img src="https://avatars.githubusercontent.com/u/116671634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gichbuoy"><b>Alex Maina</b></a><br><sub>&#64;Gichbuoy</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">74</td>
 <td><sub>Nairobi</sub></td>
 </tr>
 <tr>
-<td align="right">387</td>
+<td align="right">386</td>
 <td><a href="https://github.com/Denisganga"><img src="https://avatars.githubusercontent.com/u/105491463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denisganga"><b>Denis Nganga</b></a><br><sub>&#64;Denisganga</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">57</td>
 <td><sub>Thika, Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">388</td>
+<td align="right">387</td>
 <td><a href="https://github.com/ombima56"><img src="https://avatars.githubusercontent.com/u/149178815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ombima56"><b>Hillary Ombima</b></a><br><sub>&#64;ombima56</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">49</td>
 <td><sub>Kisumu,Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">389</td>
+<td align="right">388</td>
 <td><a href="https://github.com/abdulrahmankhla"><img src="https://avatars.githubusercontent.com/u/301918816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulrahmankhla"><b>Njoroge</b></a><br><sub>&#64;abdulrahmankhla</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">2</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">390</td>
+<td align="right">389</td>
 <td><a href="https://github.com/cyberpunkmania"><img src="https://avatars.githubusercontent.com/u/101291544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberpunkmania"><b>lloyd katila</b></a><br><sub>&#64;cyberpunkmania</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">89</td>
 <td><sub>Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">391</td>
+<td align="right">390</td>
 <td><a href="https://github.com/danvick"><img src="https://avatars.githubusercontent.com/u/7383575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danvick"><b>Danvick Miller</b></a><br><sub>&#64;danvick</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">43</td>
 <td><sub>Nairobi</sub></td>
 </tr>
 <tr>
-<td align="right">392</td>
+<td align="right">391</td>
 <td><a href="https://github.com/Samue-l1"><img src="https://avatars.githubusercontent.com/u/141226873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samue-l1"><b>King Sam</b></a><br><sub>&#64;Samue-l1</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">38</td>
 <td><sub>Nairobi - Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">393</td>
+<td align="right">392</td>
 <td><a href="https://github.com/Emogy-reunion"><img src="https://avatars.githubusercontent.com/u/116461245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emogy-reunion"><b>Mark Victor Mugendi</b></a><br><sub>&#64;Emogy-reunion</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">34</td>
 <td><sub>Nairobi-Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">394</td>
+<td align="right">393</td>
 <td><a href="https://github.com/mul1sh"><img src="https://avatars.githubusercontent.com/u/2150634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mul1sh"><b>Mulili Nzuki</b></a><br><sub>&#64;mul1sh</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">594</td>
 <td><sub>Nairobi</sub></td>
 </tr>
 <tr>
-<td align="right">395</td>
+<td align="right">394</td>
 <td><a href="https://github.com/benniematiko"><img src="https://avatars.githubusercontent.com/u/36801983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benniematiko"><b>Ben Matiko</b></a><br><sub>&#64;benniematiko</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">385</td>
 <td><sub>Nairobi, Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">395</td>
+<td><a href="https://github.com/tenmark86"><img src="https://avatars.githubusercontent.com/u/83606182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tenmark86"><b>Mark Mutuota</b></a><br><sub>&#64;tenmark86</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">221</td>
+<td><sub>Nairobi kenya</sub></td>
 </tr>
 <tr>
 <td align="right">396</td>
@@ -2886,38 +2886,38 @@
 </tr>
 <tr>
 <td align="right">410</td>
-<td><a href="https://github.com/MuchokiDavid"><img src="https://avatars.githubusercontent.com/u/39527412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuchokiDavid"><b>David Muchoki</b></a><br><sub>&#64;MuchokiDavid</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">223</td>
-<td><sub>Nairobi</sub></td>
-</tr>
-<tr>
-<td align="right">411</td>
 <td><a href="https://github.com/Awinja-j"><img src="https://avatars.githubusercontent.com/u/27197463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awinja-j"><b>Joan Awinja Ingari</b></a><br><sub>&#64;Awinja-j</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">54</td>
 <td><sub>Nairobi</sub></td>
 </tr>
 <tr>
-<td align="right">412</td>
+<td align="right">411</td>
 <td><a href="https://github.com/Nkunja"><img src="https://avatars.githubusercontent.com/u/67855162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkunja"><b>Denis Nkunja</b></a><br><sub>&#64;Nkunja</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">54</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">413</td>
+<td align="right">412</td>
 <td><a href="https://github.com/Chacha-A-Chacha"><img src="https://avatars.githubusercontent.com/u/67250655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chacha-A-Chacha"><b>Chacha Chacha</b></a><br><sub>&#64;Chacha-A-Chacha</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">88</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">414</td>
+<td align="right">413</td>
 <td><a href="https://github.com/william2032"><img src="https://avatars.githubusercontent.com/u/124117751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/william2032"><b>william Goodman</b></a><br><sub>&#64;william2032</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">98</td>
 <td><sub>Nairobi ,Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">414</td>
+<td><a href="https://github.com/MuchokiDavid"><img src="https://avatars.githubusercontent.com/u/39527412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuchokiDavid"><b>David Muchoki</b></a><br><sub>&#64;MuchokiDavid</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">224</td>
+<td><sub>Nairobi</sub></td>
 </tr>
 <tr>
 <td align="right">415</td>
@@ -3712,52 +3712,52 @@
 </tr>
 <tr>
 <td align="right">528</td>
-<td><a href="https://github.com/louisoduor"><img src="https://avatars.githubusercontent.com/u/103877838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louisoduor"><b>Oduor</b></a><br><sub>&#64;louisoduor</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">219</td>
-<td><sub>Nairobi , Kenya</sub></td>
-</tr>
-<tr>
-<td align="right">529</td>
 <td><a href="https://github.com/kevin-gatimu"><img src="https://avatars.githubusercontent.com/u/57180726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin-gatimu"><b>Kevin Gatimu</b></a><br><sub>&#64;kevin-gatimu</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">200</td>
 <td><sub>Nyeri ,Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">530</td>
+<td align="right">529</td>
 <td><a href="https://github.com/peter-wachira"><img src="https://avatars.githubusercontent.com/u/40171013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peter-wachira"><b>PeteHack</b></a><br><sub>&#64;peter-wachira</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">146</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">531</td>
+<td align="right">530</td>
 <td><a href="https://github.com/Mosesomo"><img src="https://avatars.githubusercontent.com/u/107793010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mosesomo"><b>Moses omondi</b></a><br><sub>&#64;Mosesomo</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">89</td>
 <td><sub>Nairobi</sub></td>
 </tr>
 <tr>
-<td align="right">532</td>
+<td align="right">531</td>
 <td><a href="https://github.com/osala-eng"><img src="https://avatars.githubusercontent.com/u/64925863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osala-eng"><b>Jashon Osala</b></a><br><sub>&#64;osala-eng</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">73</td>
 <td><sub>Mombasa Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">533</td>
+<td align="right">532</td>
 <td><a href="https://github.com/phantom-kali"><img src="https://avatars.githubusercontent.com/u/72069127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phantom-kali"><b>Fidel Eliud</b></a><br><sub>&#64;phantom-kali</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">54</td>
 <td><sub>Nairoibi Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">534</td>
+<td align="right">533</td>
 <td><a href="https://github.com/superstructor"><img src="https://avatars.githubusercontent.com/u/350450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/superstructor"><b>Isaac Johnston</b></a><br><sub>&#64;superstructor</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">26</td>
 <td><sub>Kenya</sub></td>
+</tr>
+<tr>
+<td align="right">534</td>
+<td><a href="https://github.com/louisoduor"><img src="https://avatars.githubusercontent.com/u/103877838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louisoduor"><b>Oduor</b></a><br><sub>&#64;louisoduor</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">219</td>
+<td><sub>Nairobi , Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">535</td>

@@ -66,30 +66,30 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/xbze3"><img src="https://avatars.githubusercontent.com/u/155508437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbze3"><b>Ezra Minty</b></a><br><sub>&#64;xbze3</sub></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">24</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/mysourheart"><img src="https://avatars.githubusercontent.com/u/270855049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mysourheart"><b>(⸝⸝•⩊•⸝⸝)⠀𝒮our⠀ノ⠀𑂘ilas⠀+</b></a><br><sub>&#64;mysourheart</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">3</td>
+<td><sub>꒰ঌ . mcyt area, phighting area, or wandering w/…</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/starfelltraveler"><img src="https://avatars.githubusercontent.com/u/178031920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starfelltraveler"><b>⑅ ． haruヽzai</b></a><br><sub>&#64;starfelltraveler</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">0</td>
 <td><sub>𓂅 docks・mcyt・gi area・w/ friends</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/nortsplant"><img src="https://avatars.githubusercontent.com/u/215615293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nortsplant"><b>﹒florescental</b></a><br><sub>&#64;nortsplant</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">1</td>
 <td><sub>ㅤfound at docks (mainly w/ friends) usually in…</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/mysourheart"><img src="https://avatars.githubusercontent.com/u/270855049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mysourheart"><b>(˶ˆ꒳ˆ˵)⠀꯱ׁׅ֒our / ʂilas⠀˖</b></a><br><sub>&#64;mysourheart</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">2</td>
-<td><sub>꒰ঌ . mcyt area, phighting area, or wandering w/…</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/BadMastropiero"><img src="https://avatars.githubusercontent.com/u/48738823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BadMastropiero"><b>Noel de Jesús Rodríguez Hernández</b></a><br><sub>&#64;BadMastropiero</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">39</td>
 <td><sub>Managua, NIcaragua</sub></td>
 </tr>

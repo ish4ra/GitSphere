@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 27 Nov 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **48** | 28 Nov 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -329,6 +329,34 @@
 <td align="right">657</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/GabySol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GabySol/OmesTutorials2020"><b>GabySol/OmesTutorials2020</b></a><br><sub>Programas realizados en el canal de youtube OMES.</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">162</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/tree-sitter-comment"><b>stsewd/tree-sitter-comment</b></a><br><sub>Tree-sitter grammar for comment tags like TODO, FIXME(user).</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">20</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/bayasdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayasdev/nvidia-gpu-off"><b>bayasdev/nvidia-gpu-off</b></a> <sub>archived</sub><br><sub>The definitive guide to completely turn off your Nvidia dedicated GPU on Optimus laptops running Linux</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/olabini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olabini/ioke"><b>olabini/ioke</b></a><br><sub>ioke is a new language for the JVM, based on Io and other languages.</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">22</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -337,8 +365,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 175 stars; 44 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 167 stars; 48 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

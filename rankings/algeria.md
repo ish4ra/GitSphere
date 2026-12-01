@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 27 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟡 Provisional | **69** | 28 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -469,6 +469,41 @@
 <td align="right">12</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/Younes-Charfaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younes-Charfaoui/Daily-Coding-Problem"><b>Younes-Charfaoui/Daily-Coding-Problem</b></a><br><sub>Series of the problem 💯 and solution ✅ asked by Daily Coding problem👨🎓 website.</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">56</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/YasserNull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserNull/setbox"><b>YasserNull/setbox</b></a> <sub>archived</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">10</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">41</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/RabehX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RabehX/Securify"><b>RabehX/Securify</b></a><br><sub>Yet Another Root Checker and Play Integrity API Application.</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">6</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/aave-flashloan-arbitrage"><b>kaymen99/aave-flashloan-arbitrage</b></a><br><sub>This a smart contract for performing arbitrage with AAVE flashloan between Uniswap &amp; Sushiswap</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">49</td>
+<td>Solidity</td>
+</tr>
 </tbody>
 </table>
 
@@ -477,8 +512,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 180 stars; 64 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 168 stars; 69 attributed candidates are tracked.
+- 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

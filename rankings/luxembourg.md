@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **90** | 27 Nov 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟡 Provisional | **95** | 28 Nov 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -347,13 +347,13 @@
 <td align="right">47</td>
 <td><img src="https://github.com/phcollignon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phcollignon/helm3"><b>phcollignon/helm3</b></a><br><sub>Ressources for &quot;Packaging Applications with Helm for Kubernetes&quot; &#64; Pluralsight (Helm version 3)</sub></td>
 <td align="right"><b>306</b></td>
-<td align="right">534</td>
+<td align="right">532</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/dns"><b>qdm12/dns</b></a><br><sub>Docker DNS server on steroids to access DNS-over-TLS from Cloudflare, Google, Quad9, Quadrant or CleanBrowsing</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>300</b></td>
 <td align="right">44</td>
 <td>Go</td>
 </tr>
@@ -368,7 +368,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/prowide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prowide/prowide-core"><b>prowide/prowide-core</b></a><br><sub>Model and parsers for all SWIFT MT (FIN) messages</sub></td>
 <td align="right"><b>296</b></td>
-<td align="right">131</td>
+<td align="right">130</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -651,6 +651,41 @@
 <td align="right">8</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/0xrawsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrawsec/gene"><b>0xrawsec/gene</b></a><br><sub>Signature engine for all your logs</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">18</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/gz_moveit2_examples"><b>AndrejOrsula/gz&#95;moveit2&#95;examples</b></a><br><sub>C++ &amp; Python examples of using MoveIt 2 inside Gazebo</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">27</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/tinesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinesoft/ngx-cookieconsent"><b>tinesoft/ngx-cookieconsent</b></a><br><sub>Cookie :cookie: Consent module for Angular.</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">31</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/0xrawsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrawsec/golang-evtx"><b>0xrawsec/golang-evtx</b></a></td>
+<td align="right"><b>171</b></td>
+<td align="right">29</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/boringthegod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boringthegod/postmaniac"><b>boringthegod/postmaniac</b></a><br><sub>Postman OSINT tool to extract creds, token, username, email &amp; more from Postman Public Workspaces</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">18</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -659,8 +694,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 174 stars; 90 attributed candidates are tracked.
-- 52 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 168 stars; 95 attributed candidates are tracked.
+- 47 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

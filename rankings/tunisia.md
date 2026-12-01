@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **62** | 27 Nov 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **65** | 28 Nov 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/XStoreUnlocker"><b>Zephkek/XStoreUnlocker</b></a><br><sub>DLC unlocker for Microsoft Store and Xbox PC games.</sub></td>
-<td align="right"><b>303</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">25</td>
 <td>C++</td>
 </tr>
@@ -455,6 +455,27 @@
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/use-nemo"><b>Ademking/use-nemo</b></a><br><sub>Custom React directives</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/quasar"><b>Cyb0r9/quasar</b></a><br><sub>Quasar : An Information Gathering Framework For Lazy Penetration Testers</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">48</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Card-Game-Animation"><b>MohamedRejeb/Card-Game-Animation</b></a><br><sub>Sample card game app made using Jetpack Compose. Contains some complex animations.</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">12</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -463,7 +484,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 174 stars; 62 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 165 stars; 65 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

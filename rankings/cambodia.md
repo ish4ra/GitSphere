@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 27 Nov 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **16** | 28 Nov 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -119,6 +119,20 @@
 <td align="right">16</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/cheat2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheat2001/angkorgit"><b>cheat2001/angkorgit</b></a><br><sub>Everyday Git, made delightful. A modern, fast, beautiful open-source Git client for macOS, Windows, and Linux.</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">27</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/uvr"><b>seanghay/uvr</b></a><br><sub>Ultimate Vocal Remover CLI</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,8 +141,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 179 stars; 14 attributed candidates are tracked.
-- 85 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 170 stars; 16 attributed candidates are tracked.
+- 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

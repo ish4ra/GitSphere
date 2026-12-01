@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Tom5521"><img src="https://avatars.githubusercontent.com/u/88908582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tom5521"><b>Tom</b></a><br><sub>&#64;Tom5521</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">37</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/skyvanguard"><img src="https://avatars.githubusercontent.com/u/237478962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyvanguard"><b>skyvanguard</b></a><br><sub>&#64;skyvanguard</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">25</td>
+<td align="right"><b>175</b></td>
+<td align="right">26</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
@@ -480,14 +480,14 @@
 <td align="right">66</td>
 <td><a href="https://github.com/alexisbareiro94"><img src="https://avatars.githubusercontent.com/u/129114811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexisbareiro94"><b>Alexis Bareiro</b></a><br><sub>&#64;alexisbareiro94</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><sub>Luque - Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/alesilvaa"><img src="https://avatars.githubusercontent.com/u/64124078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alesilvaa"><b>Alejandro</b></a><br><sub>&#64;alesilvaa</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>

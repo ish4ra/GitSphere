@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/manuelcunga"><img src="https://avatars.githubusercontent.com/u/52803570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuelcunga"><b>Lázaro Manuel Cunga</b></a><br><sub>&#64;manuelcunga</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">69</td>
 <td><sub>Angola/Luanda</sub></td>
 </tr>

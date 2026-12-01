@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 27 Nov 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **31** | 28 Nov 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -231,6 +231,13 @@
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/view-shadcn-ui"><b>devlive-community/view-shadcn-ui</b></a><br><sub>View Shadcn UI 是一个基于 Tailwind CSS 构建的 Vue3 组件库。</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">26</td>
+<td>Vue</td>
+</tr>
 </tbody>
 </table>
 
@@ -239,8 +246,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 180 stars; 30 attributed candidates are tracked.
-- 40 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 173 stars; 31 attributed candidates are tracked.
+- 39 multi-repository owners are queued for expansion.
 - **Location discovery:** term 10 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

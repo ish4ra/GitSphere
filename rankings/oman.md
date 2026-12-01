@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 27 Nov 2026 | <a href="../data/OM.json">JSON</a> |
+| 🟡 Provisional | **11** | 28 Nov 2026 | <a href="../data/OM.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc"><b>shihabal3amri/tekken-tag-tournament-2-pc</b></a><br><sub>Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data…</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">31</td>
 <td>C++</td>
 </tr>
@@ -107,7 +107,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 176 stars; 11 attributed candidates are tracked.
-- 79 multi-repository owners are queued for expansion.
+- 73 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

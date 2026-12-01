@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **84** | 27 Nov 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟡 Provisional | **91** | 28 Nov 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -609,6 +609,55 @@
 <td align="right">75</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/telegramForwarder"><b>adityathebe/telegramForwarder</b></a> <sub>archived</sub><br><sub>Telegram bot to forward messages</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">113</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/nodebeats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodebeats/nodebeats"><b>nodebeats/nodebeats</b></a><br><sub>An Open Source Content Management System built using MEAN Framework</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">65</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/exendahal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exendahal/ecommerce_maui"><b>exendahal/ecommerce&#95;maui</b></a><br><sub>e-commerce design using .NET MAUI (.NET 11)</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">56</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/isDipesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isDipesh/gnome-shell-extension-sensors"><b>isDipesh/gnome-shell-extension-sensors</b></a><br><sub>Gnome shell extension: Shows CPU temperature, HDD temperature, voltage and fan RPM</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">164</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/sunil9813.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunil9813/Education-Website-Using-ReactJS"><b>sunil9813/Education-Website-Using-ReactJS</b></a></td>
+<td align="right"><b>167</b></td>
+<td align="right">136</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/Bishalsarang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bishalsarang/Leetcode-Questions-Scraper"><b>Bishalsarang/Leetcode-Questions-Scraper</b></a><br><sub>Scrape Algorithm Questions from leetcode and generate html and epub file</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">47</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/evolutionSimulator"><b>adityathebe/evolutionSimulator</b></a><br><sub>Evolution Simulator with Box2D</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">17</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -617,7 +666,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 177 stars; 84 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 166 stars; 91 attributed candidates are tracked.
 - 97 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -655,7 +655,7 @@
 <td align="right">91</td>
 <td><a href="https://github.com/mowamed"><img src="https://avatars.githubusercontent.com/u/6616967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mowamed"><b>Bakayoko Mohamed</b></a><br><sub>&#64;mowamed</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>

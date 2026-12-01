@@ -5,7 +5,7 @@
 "country": {"code":"MU","name":"Mauritius","slug":"mauritius"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":181,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":9,"candidates":18,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":94,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":181,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":4,"candidates":18,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":94,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzOTc2MDA3NjY=","name":"balena-rpiplay","nameWithOwner":"rahul-thakoor/balena-rpiplay","url":"https://github.com/rahul-thakoor/balena-rpiplay","description":"Turn a Raspberry Pi into an Airplay server using RPiPlay to enable screen mirroring on tvs, monitors and projectors.","stars":1425,"forks":53,"primaryLanguage":"Shell","license":null,"createdAt":"2021-08-18T12:57:05Z","pushedAt":"2022-03-28T13:05:33Z","archived":false,"owner":{"login":"rahul-thakoor","name":"Rahul Thakoor","type":"User","url":"https://github.com/rahul-thakoor","location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"R_kgDOGnQfxA","name":"Cybersecurity-Roadmap","nameWithOwner":"thatstraw/Cybersecurity-Roadmap","url":"https://github.com/thatstraw/Cybersecurity-Roadmap","description":null,"stars":739,"forks":68,"primaryLanguage":null,"license":{"spdxId":"GPL-2.0"},"createdAt":"2022-01-02T16:44:47Z","pushedAt":"2024-09-24T16:15:57Z","archived":false,"owner":{"login":"thatstraw","name":"Traw","type":"User","url":"https://github.com/thatstraw","location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
@@ -26,8 +26,8 @@
   {"rank":17,"id":"R_kgDOGX2X_g","name":"Linux-Privilege-Escalation-MindMap","nameWithOwner":"thatstraw/Linux-Privilege-Escalation-MindMap","url":"https://github.com/thatstraw/Linux-Privilege-Escalation-MindMap","description":"OSCP Privilege Escalation MindMap/Guide","stars":200,"forks":41,"primaryLanguage":null,"license":{"spdxId":"GPL-3.0"},"createdAt":"2021-11-13T12:39:58Z","pushedAt":"2022-04-04T18:56:20Z","archived":false,"owner":{"login":"thatstraw","name":"Traw","type":"User","url":"https://github.com/thatstraw","location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
   {"rank":18,"id":"R_kgDOLUmnYg","name":"YouTube-Video-Archive","nameWithOwner":"SharCodin/YouTube-Video-Archive","url":"https://github.com/SharCodin/YouTube-Video-Archive","description":"A repo to store files I share in video.","stars":181,"forks":47,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-02-19T11:09:33Z","pushedAt":"2026-05-14T18:25:58Z","archived":false,"owner":{"login":"SharCodin","name":"Code Crafters Corner","type":"User","url":"https://github.com/SharCodin","location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "b881edd60bbb35f0",
-"updatedAt": "2026-11-30T12:12:46.740Z",
+"contentHash": "a1222229787660e8",
+"updatedAt": "2026-12-01T02:37:47.564Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-30T12:12:46.740Z"
+"generatedAt": "2026-12-01T02:37:47.564Z"
 }

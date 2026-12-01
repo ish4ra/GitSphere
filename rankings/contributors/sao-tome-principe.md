@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 24 Nov 2026 | <a href="../../data/contributors/ST.json">JSON</a> |
+| 🟡 Provisional | **6** | 27 Nov 2026 | <a href="../../data/contributors/ST.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/EdmyPenhor"><img src="https://avatars.githubusercontent.com/u/85233095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdmyPenhor"><b>Edmilson Penhor</b></a><br><sub>&#64;EdmyPenhor · 0 followers</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">38</td>
+<td align="right"><b>43</b></td>
+<td align="right">40</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -87,7 +87,7 @@
 - **Measured:** 21 of 21 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 9 of 33 in round 1.
+- **Location discovery:** term 12 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

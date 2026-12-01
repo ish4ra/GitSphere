@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 23 Nov 2026 | <a href="../../data/developers/CK.json">JSON</a> |
+| 🟡 Provisional | **32** | 24 Nov 2026 | <a href="../../data/developers/CK.json">JSON</a> |
 
 </div>
 
@@ -30,17 +30,17 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/FriedKhan"><img src="https://avatars.githubusercontent.com/u/19413019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FriedKhan"><b>Fried</b></a><br><sub>&#64;FriedKhan</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">4</td>
-<td><sub>Cook Islands</sub></td>
-</tr>
-<tr>
-<td align="right">3</td>
 <td><a href="https://github.com/Jasielprogramador"><img src="https://avatars.githubusercontent.com/u/49266452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jasielprogramador"><b>Asier</b></a><br><sub>&#64;Jasielprogramador</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">108</td>
 <td><sub>Islas cook</sub></td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td><a href="https://github.com/FriedKhan"><img src="https://avatars.githubusercontent.com/u/19413019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FriedKhan"><b>Fried</b></a><br><sub>&#64;FriedKhan</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">4</td>
+<td><sub>Cook Islands</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>

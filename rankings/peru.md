@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **79** | 27 Nov 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟡 Provisional | **81** | 28 Nov 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Ender-Wang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ender-Wang/EdgeMark"><b>Ender-Wang/EdgeMark</b></a><br><sub>A native macOS side-panel Markdown notes app. Always one edge away.</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">30</td>
 <td>Swift</td>
 </tr>
@@ -574,6 +574,20 @@
 <td align="right">54</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/erickdc7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erickdc7/coffee-shop-website-design"><b>erickdc7/coffee-shop-website-design</b></a><br><sub>Coffee Shop Website</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">121</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/bregydoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bregydoc/bcidatasetIV2a"><b>bregydoc/bcidatasetIV2a</b></a><br><sub>This is a repository for BCI Competition 2008 dataset IV 2a fixed and optimized for python and numpy. This dataset is r…</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">20</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -582,7 +596,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 177 stars; 79 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 168 stars; 81 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

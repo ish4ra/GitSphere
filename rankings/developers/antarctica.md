@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/CaichaoGitHub"><img src="https://avatars.githubusercontent.com/u/12059897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaichaoGitHub"><b>panda</b></a><br><sub>&#64;CaichaoGitHub</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -1054,7 +1054,7 @@
 <td align="right">148</td>
 <td><a href="https://github.com/hoverdart"><img src="https://avatars.githubusercontent.com/u/66713007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoverdart"><b>Shaurya Verma</b></a><br><sub>&#64;hoverdart</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

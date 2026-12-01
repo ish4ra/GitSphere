@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 28 Nov 2026 | <a href="../data/BM.json">JSON</a> |
+| 🟡 Provisional | **11** | 28 Nov 2026 | <a href="../data/BM.json">JSON</a> |
 
 </div>
 
@@ -91,6 +91,13 @@
 <td align="right">50</td>
 <td>Batchfile</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/ika"><b>DesktopECHO/ika</b></a><br><sub>Android 16 Desktop/TV with GPU acceleration for x86-64 and Apple Silicon. Ika-build creates a LineageOS VM from source…</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">7</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +106,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 207 stars; 10 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 172 stars; 11 attributed candidates are tracked.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

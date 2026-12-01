@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **85** | 27 Nov 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟡 Provisional | **88** | 28 Nov 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/yetanotherco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yetanotherco/aligned_layer"><b>yetanotherco/aligned&#95;layer</b></a><br><sub>Aligned builds the tools that turn Ethereum into the world’s financial backend. One-click solution for wallets, rollups…</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>315</b></td>
 <td align="right">401</td>
 <td>Rust</td>
 </tr>
@@ -616,6 +616,27 @@
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/oj_serializers"><b>ElMassimo/oj&#95;serializers</b></a><br><sub>⚡️ Faster JSON serialization for Ruby on Rails. Easily migrate away from Active Model Serializers.</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">9</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/santimattius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santimattius/structured-coroutines"><b>santimattius/structured-coroutines</b></a><br><sub>The definitive toolkit for enforcing safety, predictability, and efficiency in Kotlin Coroutines.</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">4</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/creyesp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creyesp/Awesome-recsys"><b>creyesp/Awesome-recsys</b></a><br><sub>Curated list of recommnedation system topics</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">17</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -624,7 +645,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 174 stars; 85 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 165 stars; 88 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

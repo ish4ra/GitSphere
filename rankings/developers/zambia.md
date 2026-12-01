@@ -45,21 +45,21 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/KMKCODER"><img src="https://avatars.githubusercontent.com/u/66021442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KMKCODER"><b>Kapembwa Kangali</b></a><br><sub>&#64;KMKCODER</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">35</td>
+<td align="right"><b>240</b></td>
+<td align="right">36</td>
 <td><sub>Ndola, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Joshk21758"><img src="https://avatars.githubusercontent.com/u/147214909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshk21758"><b>Mwansa kunda</b></a><br><sub>&#64;Joshk21758</sub></td>
-<td align="right"><b>234</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">11</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/marksikaundi"><img src="https://avatars.githubusercontent.com/u/58531374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marksikaundi"><b>Mark Sikaundi</b></a><br><sub>&#64;marksikaundi</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">294</td>
 <td><sub>Zambia</sub></td>
 </tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/ceethedev"><img src="https://avatars.githubusercontent.com/u/112832809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceethedev"><b>Cheelo</b></a><br><sub>&#64;ceethedev</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">35</td>
 <td><sub>Lusaka, Zambia.</sub></td>
 </tr>

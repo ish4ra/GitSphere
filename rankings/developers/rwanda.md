@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **435** | 24 Nov 2026 | <a href="../../data/developers/RW.json">JSON</a> |
+| 🟡 Provisional | **435** | 25 Nov 2026 | <a href="../../data/developers/RW.json">JSON</a> |
 
 </div>
 
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Mucyo-chris"><img src="https://avatars.githubusercontent.com/u/183734587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mucyo-chris"><b>Christian MUCYO</b></a><br><sub>&#64;Mucyo-chris</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">20</td>
 <td><sub>KIGALI-RWANDA</sub></td>
 </tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/IMENAKING"><img src="https://avatars.githubusercontent.com/u/197406005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IMENAKING"><b>IMENA KING</b></a><br><sub>&#64;IMENAKING</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">3</td>
 <td><sub>rwanda</sub></td>
 </tr>
@@ -506,17 +506,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">16</td>
+<td><sub>rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/mourice-dev"><img src="https://avatars.githubusercontent.com/u/145772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourice-dev"><b>Nshuti Maurice</b></a><br><sub>&#64;mourice-dev</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">71</td>
 <td><sub>Rwanda, Kigali</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">16</td>
-<td><sub>rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>

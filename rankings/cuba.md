@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 27 Nov 2026 | <a href="../data/CU.json">JSON</a> |
+| 🟡 Provisional | **5** | 28 Nov 2026 | <a href="../data/CU.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/GamerHack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GamerHack/GamerHack.github.io"><b>GamerHack/GamerHack.github.io</b></a><br><sub>PS4 Jailbreak for all exploitable firmwares</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">236</td>
+<td align="right"><b>311</b></td>
+<td align="right">241</td>
 <td>HTML</td>
 </tr>
 <tr>

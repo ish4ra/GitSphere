@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | 27 Nov 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **46** | 28 Nov 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -322,6 +322,27 @@
 <td align="right">9</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/Sparragus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sparragus/platzi-badges"><b>Sparragus/platzi-badges</b></a><br><sub>Código del proyecto del Curso de React.js de Platzi</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">329</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Meterpreter-Scripts"><b>darkoperator/Meterpreter-Scripts</b></a><br><sub>Meterpreter Scripts that I&#39;m working on</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">54</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/jgmdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgmdev/wl-color-picker"><b>jgmdev/wl-color-picker</b></a><br><sub>A wayland color picker that also works on wlroots</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">18</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -330,8 +351,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 178 stars; 43 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 169 stars; 46 attributed candidates are tracked.
+- 83 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **1,000** | 24 Nov 2026 | <a href="../../data/developers/IR.json">JSON</a> |
+| 🟢 Published | **1,000** | 25 Nov 2026 | <a href="../../data/developers/IR.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Ali-hey-0"><img src="https://avatars.githubusercontent.com/u/157505360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-hey-0"><b>Ali Heydari</b></a><br><sub>&#64;Ali-hey-0</sub></td>
-<td align="right"><b>13,491</b></td>
+<td align="right"><b>13,534</b></td>
 <td align="right">90</td>
 <td><sub>iran,zanjan</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ircfspace"><img src="https://avatars.githubusercontent.com/u/128790947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ircfspace"><b>IRCF</b></a><br><sub>&#64;ircfspace</sub></td>
-<td align="right"><b>2,580</b></td>
+<td align="right"><b>2,579</b></td>
 <td align="right">28</td>
 <td><sub>Iran</sub></td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/mahdinazmi"><img src="https://avatars.githubusercontent.com/u/29691479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahdinazmi"><b>Mahdi</b></a><br><sub>&#64;mahdinazmi</sub></td>
-<td align="right"><b>790</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">48</td>
 <td><sub>Tabriz</sub></td>
 </tr>
@@ -1570,24 +1570,24 @@
 </tr>
 <tr>
 <td align="right">222</td>
+<td><a href="https://github.com/sohrabkhanbadr"><img src="https://avatars.githubusercontent.com/u/65416303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sohrabkhanbadr"><b>Sohrab Khanbadr</b></a><br><sub>&#64;sohrabkhanbadr</sub></td>
+<td align="right"><b>325</b></td>
+<td align="right">86</td>
+<td><sub>Tehran, Iran</sub></td>
+</tr>
+<tr>
+<td align="right">223</td>
 <td><a href="https://github.com/morilog"><img src="https://avatars.githubusercontent.com/u/4139179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morilog"><b>Morteza Parvini</b></a><br><sub>&#64;morilog</sub></td>
 <td align="right"><b>325</b></td>
 <td align="right">33</td>
 <td><sub>Tehran, Iran</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">224</td>
 <td><a href="https://github.com/rtkktr"><img src="https://avatars.githubusercontent.com/u/75384606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtkktr"><b>Reza Taghavi</b></a><br><sub>&#64;rtkktr</sub></td>
 <td align="right"><b>325</b></td>
 <td align="right">2</td>
 <td><sub>Tehran</sub></td>
-</tr>
-<tr>
-<td align="right">224</td>
-<td><a href="https://github.com/sohrabkhanbadr"><img src="https://avatars.githubusercontent.com/u/65416303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sohrabkhanbadr"><b>Sohrab Khanbadr</b></a><br><sub>&#64;sohrabkhanbadr</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">86</td>
-<td><sub>Tehran, Iran</sub></td>
 </tr>
 <tr>
 <td align="right">225</td>
@@ -1598,17 +1598,17 @@
 </tr>
 <tr>
 <td align="right">226</td>
-<td><a href="https://github.com/erfjab"><img src="https://avatars.githubusercontent.com/u/143827987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erfjab"><b>Erfan</b></a><br><sub>&#64;erfjab</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">36</td>
-<td><sub>Iran</sub></td>
-</tr>
-<tr>
-<td align="right">227</td>
 <td><a href="https://github.com/MaryamKalantarii"><img src="https://avatars.githubusercontent.com/u/137641133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaryamKalantarii"><b>Maryam</b></a><br><sub>&#64;MaryamKalantarii</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">23</td>
 <td><sub>Iran,Tehran</sub></td>
+</tr>
+<tr>
+<td align="right">227</td>
+<td><a href="https://github.com/erfjab"><img src="https://avatars.githubusercontent.com/u/143827987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erfjab"><b>Erfan</b></a><br><sub>&#64;erfjab</sub></td>
+<td align="right"><b>322</b></td>
+<td align="right">36</td>
+<td><sub>Iran</sub></td>
 </tr>
 <tr>
 <td align="right">228</td>
@@ -2242,57 +2242,57 @@
 </tr>
 <tr>
 <td align="right">318</td>
-<td><a href="https://github.com/mohammad8186"><img src="https://avatars.githubusercontent.com/u/106542280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammad8186"><b>Mohammad Hosein Shahbazi</b></a><br><sub>&#64;mohammad8186</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">23</td>
-<td><sub>Tehran</sub></td>
-</tr>
-<tr>
-<td align="right">319</td>
 <td><a href="https://github.com/niloofardehghani"><img src="https://avatars.githubusercontent.com/u/330981581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niloofardehghani"><b>niloofar dehghani</b></a><br><sub>&#64;niloofardehghani</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">1</td>
 <td><sub>iran</sub></td>
 </tr>
 <tr>
-<td align="right">320</td>
+<td align="right">319</td>
 <td><a href="https://github.com/Morteza-Rahmani-2005"><img src="https://avatars.githubusercontent.com/u/191166114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morteza-Rahmani-2005"><b>Morteza Rahmani</b></a><br><sub>&#64;Morteza-Rahmani-2005</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">27</td>
 <td><sub>Mashhad, Razavi Khorasan, Iran</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
-<td><a href="https://github.com/Sina-Taghizadeh"><img src="https://avatars.githubusercontent.com/u/162900845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sina-Taghizadeh"><b>Sina Taghizadeh</b></a><br><sub>&#64;Sina-Taghizadeh</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">14</td>
-<td><sub>Iran, Tehran</sub></td>
-</tr>
-<tr>
-<td align="right">322</td>
+<td align="right">320</td>
 <td><a href="https://github.com/danial137"><img src="https://avatars.githubusercontent.com/u/98286210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danial137"><b>DanialFakhrabadi</b></a><br><sub>&#64;danial137</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">52</td>
 <td><sub>tehran</sub></td>
 </tr>
 <tr>
-<td align="right">323</td>
+<td align="right">321</td>
 <td><a href="https://github.com/HosseinHeydari2004"><img src="https://avatars.githubusercontent.com/u/170966518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HosseinHeydari2004"><b>Hossein Heydari</b></a><br><sub>&#64;HosseinHeydari2004</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">41</td>
 <td><sub>Iran,Semnan</sub></td>
 </tr>
 <tr>
-<td align="right">324</td>
+<td align="right">322</td>
 <td><a href="https://github.com/MahanManouchehri"><img src="https://avatars.githubusercontent.com/u/170728439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahanManouchehri"><b>Mahan Manouchehri</b></a><br><sub>&#64;MahanManouchehri</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">16</td>
 <td><sub>Tehran</sub></td>
 </tr>
 <tr>
+<td align="right">323</td>
+<td><a href="https://github.com/hanaaidev"><img src="https://avatars.githubusercontent.com/u/222611585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanaaidev"><b>FatemehMousavizade</b></a><br><sub>&#64;hanaaidev</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">4</td>
+<td><sub>Shiraz</sub></td>
+</tr>
+<tr>
+<td align="right">324</td>
+<td><a href="https://github.com/roshanakkarimi19-dotcom"><img src="https://avatars.githubusercontent.com/u/330955717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roshanakkarimi19-dotcom"><b>mahbubehkarimi</b></a><br><sub>&#64;roshanakkarimi19-dotcom</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">3</td>
+<td><sub>iran</sub></td>
+</tr>
+<tr>
 <td align="right">325</td>
 <td><a href="https://github.com/seyed0123"><img src="https://avatars.githubusercontent.com/u/121795226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seyed0123"><b>Seyed</b></a><br><sub>&#64;seyed0123</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">57</td>
 <td><sub>Tehran, Iran</sub></td>
 </tr>
@@ -2312,458 +2312,458 @@
 </tr>
 <tr>
 <td align="right">328</td>
-<td><a href="https://github.com/roshanakkarimi19-dotcom"><img src="https://avatars.githubusercontent.com/u/330955717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roshanakkarimi19-dotcom"><b>mahbubehkarimi</b></a><br><sub>&#64;roshanakkarimi19-dotcom</sub></td>
+<td><a href="https://github.com/mohammad8186"><img src="https://avatars.githubusercontent.com/u/106542280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammad8186"><b>Mohammad Hosein Shahbazi</b></a><br><sub>&#64;mohammad8186</sub></td>
 <td align="right"><b>245</b></td>
-<td align="right">3</td>
-<td><sub>iran</sub></td>
+<td align="right">23</td>
+<td><sub>Tehran</sub></td>
 </tr>
 <tr>
 <td align="right">329</td>
-<td><a href="https://github.com/hemansadeghi"><img src="https://avatars.githubusercontent.com/u/171784848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hemansadeghi"><b>Hêmn sadeghi</b></a><br><sub>&#64;hemansadeghi</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">44</td>
-<td><sub>tehran / sanandaj</sub></td>
+<td><a href="https://github.com/Sina-Taghizadeh"><img src="https://avatars.githubusercontent.com/u/162900845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sina-Taghizadeh"><b>Sina Taghizadeh</b></a><br><sub>&#64;Sina-Taghizadeh</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">14</td>
+<td><sub>Iran, Tehran</sub></td>
 </tr>
 <tr>
 <td align="right">330</td>
 <td><a href="https://github.com/amirreza91-13"><img src="https://avatars.githubusercontent.com/u/297359489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirreza91-13"><b>Amirreza Mirhaj</b></a><br><sub>&#64;amirreza91-13</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">10</td>
 <td><sub>Iran, Isfahan Province</sub></td>
 </tr>
 <tr>
 <td align="right">331</td>
 <td><a href="https://github.com/pg69j445kj-crypto"><img src="https://avatars.githubusercontent.com/u/330875868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pg69j445kj-crypto"><b>Hossein</b></a><br><sub>&#64;pg69j445kj-crypto</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">1</td>
 <td><sub>iran</sub></td>
 </tr>
 <tr>
 <td align="right">332</td>
-<td><a href="https://github.com/hanaaidev"><img src="https://avatars.githubusercontent.com/u/222611585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanaaidev"><b>FatemehMousavizade</b></a><br><sub>&#64;hanaaidev</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">3</td>
-<td><sub>Shiraz</sub></td>
-</tr>
-<tr>
-<td align="right">333</td>
 <td><a href="https://github.com/smf8"><img src="https://avatars.githubusercontent.com/u/14906511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smf8"><b>Mohammad Fatemi</b></a><br><sub>&#64;smf8</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">50</td>
 <td><sub>Tehran, Iran</sub></td>
 </tr>
 <tr>
+<td align="right">333</td>
+<td><a href="https://github.com/hemansadeghi"><img src="https://avatars.githubusercontent.com/u/171784848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hemansadeghi"><b>Hêmn sadeghi</b></a><br><sub>&#64;hemansadeghi</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">44</td>
+<td><sub>tehran / sanandaj</sub></td>
+</tr>
+<tr>
 <td align="right">334</td>
-<td><a href="https://github.com/Kurdeus"><img src="https://avatars.githubusercontent.com/u/111803918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kurdeus"><b>Shahabadin Muhammadi</b></a><br><sub>&#64;Kurdeus</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">22</td>
-<td><sub>Kurdistan</sub></td>
-</tr>
-<tr>
-<td align="right">335</td>
-<td><a href="https://github.com/reza-khalili-dev"><img src="https://avatars.githubusercontent.com/u/201611627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reza-khalili-dev"><b>Reza Khalili</b></a><br><sub>&#64;reza-khalili-dev</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">16</td>
-<td><sub>Remote &#124; Based in Iran &#124; Open to work</sub></td>
-</tr>
-<tr>
-<td align="right">336</td>
-<td><a href="https://github.com/themehdihn"><img src="https://avatars.githubusercontent.com/u/102525944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themehdihn"><b>Mehdi Hosseini</b></a><br><sub>&#64;themehdihn</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">11</td>
-<td><sub>iran</sub></td>
-</tr>
-<tr>
-<td align="right">337</td>
-<td><a href="https://github.com/AhmadMessbah"><img src="https://avatars.githubusercontent.com/u/32597745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadMessbah"><b>Ahmad Mesbah</b></a><br><sub>&#64;AhmadMessbah</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">83</td>
-<td><sub>Tehran</sub></td>
-</tr>
-<tr>
-<td align="right">338</td>
 <td><a href="https://github.com/amirreza-akbari"><img src="https://avatars.githubusercontent.com/u/123993165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirreza-akbari"><b>amirrezaakbari</b></a><br><sub>&#64;amirreza-akbari</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">32</td>
 <td><sub>Iran/Kerman</sub></td>
 </tr>
 <tr>
-<td align="right">339</td>
-<td><a href="https://github.com/Arvinrjb"><img src="https://avatars.githubusercontent.com/u/97807007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arvinrjb"><b>Arvin</b></a><br><sub>&#64;Arvinrjb</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">3</td>
-<td><sub>Mashhad, Iran</sub></td>
+<td align="right">335</td>
+<td><a href="https://github.com/AhmadMessbah"><img src="https://avatars.githubusercontent.com/u/32597745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadMessbah"><b>Ahmad Mesbah</b></a><br><sub>&#64;AhmadMessbah</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">83</td>
+<td><sub>Tehran</sub></td>
 </tr>
 <tr>
-<td align="right">340</td>
+<td align="right">336</td>
+<td><a href="https://github.com/Kurdeus"><img src="https://avatars.githubusercontent.com/u/111803918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kurdeus"><b>Shahabadin Muhammadi</b></a><br><sub>&#64;Kurdeus</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">21</td>
+<td><sub>Kurdistan</sub></td>
+</tr>
+<tr>
+<td align="right">337</td>
+<td><a href="https://github.com/sara-moradii"><img src="https://avatars.githubusercontent.com/u/75073541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sara-moradii"><b>Sara Moradi</b></a><br><sub>&#64;sara-moradii</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">24</td>
+<td><sub>Tehran</sub></td>
+</tr>
+<tr>
+<td align="right">338</td>
+<td><a href="https://github.com/reza-khalili-dev"><img src="https://avatars.githubusercontent.com/u/201611627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reza-khalili-dev"><b>Reza Khalili</b></a><br><sub>&#64;reza-khalili-dev</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">16</td>
+<td><sub>Remote &#124; Based in Iran &#124; Open to work</sub></td>
+</tr>
+<tr>
+<td align="right">339</td>
 <td><a href="https://github.com/anvari1313"><img src="https://avatars.githubusercontent.com/u/13101885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anvari1313"><b>Ahmad Anvari</b></a><br><sub>&#64;anvari1313</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">54</td>
 <td><sub>Tehran, Iran</sub></td>
 </tr>
 <tr>
-<td align="right">341</td>
+<td align="right">340</td>
 <td><a href="https://github.com/alibo"><img src="https://avatars.githubusercontent.com/u/5338482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alibo"><b>Ali Borhani</b></a><br><sub>&#64;alibo</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">50</td>
 <td><sub>Iran, Mashhad</sub></td>
 </tr>
 <tr>
-<td align="right">342</td>
+<td align="right">341</td>
 <td><a href="https://github.com/saman2000hoseini"><img src="https://avatars.githubusercontent.com/u/46269505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saman2000hoseini"><b>Saman Hoseini</b></a><br><sub>&#64;saman2000hoseini</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">44</td>
 <td><sub>Tehran</sub></td>
 </tr>
 <tr>
-<td align="right">343</td>
-<td><a href="https://github.com/sara-moradii"><img src="https://avatars.githubusercontent.com/u/75073541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sara-moradii"><b>Sara Moradi</b></a><br><sub>&#64;sara-moradii</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">24</td>
-<td><sub>Tehran</sub></td>
-</tr>
-<tr>
-<td align="right">344</td>
+<td align="right">342</td>
 <td><a href="https://github.com/oneHamidreza"><img src="https://avatars.githubusercontent.com/u/15339409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oneHamidreza"><b>Hamidreza Etebarian</b></a><br><sub>&#64;oneHamidreza</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">32</td>
 <td><sub>Isfahan, Iran</sub></td>
 </tr>
 <tr>
+<td align="right">343</td>
+<td><a href="https://github.com/Amir-Afshar-1"><img src="https://avatars.githubusercontent.com/u/139485541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amir-Afshar-1"><b>Amir Afshar</b></a><br><sub>&#64;Amir-Afshar-1</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">3</td>
+<td><sub>Shiraz City, Fars Province, Iran</sub></td>
+</tr>
+<tr>
+<td align="right">344</td>
+<td><a href="https://github.com/Arvinrjb"><img src="https://avatars.githubusercontent.com/u/97807007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arvinrjb"><b>Arvin</b></a><br><sub>&#64;Arvinrjb</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">3</td>
+<td><sub>Mashhad, Iran</sub></td>
+</tr>
+<tr>
 <td align="right">345</td>
+<td><a href="https://github.com/frmesk"><img src="https://avatars.githubusercontent.com/u/95685298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frmesk"><b>samadrahimi</b></a><br><sub>&#64;frmesk</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">26</td>
+<td><sub>kurdistan</sub></td>
+</tr>
+<tr>
+<td align="right">346</td>
 <td><a href="https://github.com/ImanRHT"><img src="https://avatars.githubusercontent.com/u/140803257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ImanRHT"><b>Iman Rahmaty</b></a><br><sub>&#64;ImanRHT</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">18</td>
 <td><sub>Iran</sub></td>
 </tr>
 <tr>
-<td align="right">346</td>
+<td align="right">347</td>
 <td><a href="https://github.com/NABEGHEHACOM"><img src="https://avatars.githubusercontent.com/u/74573961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NABEGHEHACOM"><b>NABEGHEHA</b></a><br><sub>&#64;NABEGHEHACOM</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">11</td>
 <td><sub>Tehran</sub></td>
 </tr>
 <tr>
-<td align="right">347</td>
-<td><a href="https://github.com/Amir-Afshar-1"><img src="https://avatars.githubusercontent.com/u/139485541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amir-Afshar-1"><b>Amir Afshar</b></a><br><sub>&#64;Amir-Afshar-1</sub></td>
+<td align="right">348</td>
+<td><a href="https://github.com/themehdihn"><img src="https://avatars.githubusercontent.com/u/102525944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themehdihn"><b>Mehdi Hosseini</b></a><br><sub>&#64;themehdihn</sub></td>
 <td align="right"><b>235</b></td>
-<td align="right">3</td>
-<td><sub>Shiraz City, Fars Province, Iran</sub></td>
+<td align="right">11</td>
+<td><sub>iran</sub></td>
 </tr>
 <tr>
-<td align="right">348</td>
+<td align="right">349</td>
 <td><a href="https://github.com/mhbashari"><img src="https://avatars.githubusercontent.com/u/4939481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhbashari"><b>Hassan Bashari</b></a><br><sub>&#64;mhbashari</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">93</td>
 <td><sub>Qom,Iran</sub></td>
 </tr>
 <tr>
-<td align="right">349</td>
-<td><a href="https://github.com/AmirMohamadBabaee"><img src="https://avatars.githubusercontent.com/u/58423896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirMohamadBabaee"><b>Amir01</b></a><br><sub>&#64;AmirMohamadBabaee</sub></td>
+<td align="right">350</td>
+<td><a href="https://github.com/karimianelina2007-ux"><img src="https://avatars.githubusercontent.com/u/330622362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimianelina2007-ux"><b>Elina</b></a><br><sub>&#64;karimianelina2007-ux</sub></td>
 <td align="right"><b>233</b></td>
+<td align="right">1</td>
+<td><sub>Iran, Shiraz</sub></td>
+</tr>
+<tr>
+<td align="right">351</td>
+<td><a href="https://github.com/melinahji6-boop"><img src="https://avatars.githubusercontent.com/u/330581508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melinahji6-boop"><b>melina</b></a><br><sub>&#64;melinahji6-boop</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">1</td>
+<td><sub>iran-shiraz</sub></td>
+</tr>
+<tr>
+<td align="right">352</td>
+<td><a href="https://github.com/AmirMohamadBabaee"><img src="https://avatars.githubusercontent.com/u/58423896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirMohamadBabaee"><b>Amir01</b></a><br><sub>&#64;AmirMohamadBabaee</sub></td>
+<td align="right"><b>232</b></td>
 <td align="right">48</td>
 <td><sub>Iran</sub></td>
 </tr>
 <tr>
-<td align="right">350</td>
-<td><a href="https://github.com/frmesk"><img src="https://avatars.githubusercontent.com/u/95685298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frmesk"><b>samadrahimi</b></a><br><sub>&#64;frmesk</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">26</td>
-<td><sub>kurdistan</sub></td>
-</tr>
-<tr>
-<td align="right">351</td>
+<td align="right">353</td>
 <td><a href="https://github.com/mahdi00021"><img src="https://avatars.githubusercontent.com/u/9013165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahdi00021"><b>mahdi norouzi</b></a><br><sub>&#64;mahdi00021</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">13</td>
 <td><sub>iran</sub></td>
 </tr>
 <tr>
-<td align="right">352</td>
-<td><a href="https://github.com/Nima-sltn"><img src="https://avatars.githubusercontent.com/u/110777961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nima-sltn"><b>Nima</b></a><br><sub>&#64;Nima-sltn</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">11</td>
-<td><sub>Iran, Fars, Shiraz</sub></td>
-</tr>
-<tr>
-<td align="right">353</td>
-<td><a href="https://github.com/karimianelina2007-ux"><img src="https://avatars.githubusercontent.com/u/330622362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimianelina2007-ux"><b>Elina</b></a><br><sub>&#64;karimianelina2007-ux</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">1</td>
-<td><sub>Iran, Shiraz</sub></td>
-</tr>
-<tr>
 <td align="right">354</td>
-<td><a href="https://github.com/melinahji6-boop"><img src="https://avatars.githubusercontent.com/u/330581508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melinahji6-boop"><b>melina</b></a><br><sub>&#64;melinahji6-boop</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">1</td>
-<td><sub>iran-shiraz</sub></td>
+<td><a href="https://github.com/MurtezaSadiqi"><img src="https://avatars.githubusercontent.com/u/148966866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MurtezaSadiqi"><b>Murteza Sadiqi</b></a><br><sub>&#64;MurtezaSadiqi</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">3</td>
+<td><sub>Iran</sub></td>
 </tr>
 <tr>
 <td align="right">355</td>
+<td><a href="https://github.com/Alimojaveri"><img src="https://avatars.githubusercontent.com/u/329918342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alimojaveri"><b>Ali Mojaveri</b></a><br><sub>&#64;Alimojaveri</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">0</td>
+<td><sub>Shiraz, Iran</sub></td>
+</tr>
+<tr>
+<td align="right">356</td>
+<td><a href="https://github.com/B3hnamR"><img src="https://avatars.githubusercontent.com/u/24478741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B3hnamR"><b>B3hnAM</b></a><br><sub>&#64;B3hnamR</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">19</td>
+<td><sub>Iran</sub></td>
+</tr>
+<tr>
+<td align="right">357</td>
+<td><a href="https://github.com/hmtnzhad-png"><img src="https://avatars.githubusercontent.com/u/331148378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmtnzhad-png"><b>Hossein Hemmat</b></a><br><sub>&#64;hmtnzhad-png</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">1</td>
+<td><sub>Iran/shiraz</sub></td>
+</tr>
+<tr>
+<td align="right">358</td>
 <td><a href="https://github.com/codehaks"><img src="https://avatars.githubusercontent.com/u/6712828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codehaks"><b>Hakim</b></a><br><sub>&#64;codehaks</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">183</td>
 <td><sub>Iran</sub></td>
 </tr>
 <tr>
-<td align="right">356</td>
-<td><a href="https://github.com/MurtezaSadiqi"><img src="https://avatars.githubusercontent.com/u/148966866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MurtezaSadiqi"><b>Murteza Sadiqi</b></a><br><sub>&#64;MurtezaSadiqi</sub></td>
+<td align="right">359</td>
+<td><a href="https://github.com/amirhossein2856"><img src="https://avatars.githubusercontent.com/u/330618807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirhossein2856"><b>amirhossein</b></a><br><sub>&#64;amirhossein2856</sub></td>
 <td align="right"><b>228</b></td>
-<td align="right">3</td>
-<td><sub>Iran</sub></td>
+<td align="right">7</td>
+<td><sub>shiraz</sub></td>
 </tr>
 <tr>
-<td align="right">357</td>
+<td align="right">360</td>
+<td><a href="https://github.com/maryammehboodi0169"><img src="https://avatars.githubusercontent.com/u/330899926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maryammehboodi0169"><b>maryam</b></a><br><sub>&#64;maryammehboodi0169</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">1</td>
+<td><sub>Shiraz,Iran</sub></td>
+</tr>
+<tr>
+<td align="right">361</td>
 <td><a href="https://github.com/ARYAN-NIKNEZHAD"><img src="https://avatars.githubusercontent.com/u/127540182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ARYAN-NIKNEZHAD"><b>Aryan</b></a><br><sub>&#64;ARYAN-NIKNEZHAD</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">34</td>
 <td><sub>Iran</sub></td>
 </tr>
 <tr>
-<td align="right">358</td>
-<td><a href="https://github.com/alireza-abarian786"><img src="https://avatars.githubusercontent.com/u/186422191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alireza-abarian786"><b>Alireza-Abarian</b></a><br><sub>&#64;alireza-abarian786</sub></td>
+<td align="right">362</td>
+<td><a href="https://github.com/Nima-sltn"><img src="https://avatars.githubusercontent.com/u/110777961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nima-sltn"><b>Nima</b></a><br><sub>&#64;Nima-sltn</sub></td>
 <td align="right"><b>227</b></td>
-<td align="right">5</td>
-<td><sub>IRAN, Razavi Khorasan</sub></td>
+<td align="right">11</td>
+<td><sub>Iran, Fars, Shiraz</sub></td>
 </tr>
 <tr>
-<td align="right">359</td>
-<td><a href="https://github.com/Alimojaveri"><img src="https://avatars.githubusercontent.com/u/329918342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alimojaveri"><b>Ali Mojaveri</b></a><br><sub>&#64;Alimojaveri</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">0</td>
-<td><sub>Shiraz, Iran</sub></td>
-</tr>
-<tr>
-<td align="right">360</td>
-<td><a href="https://github.com/mablue"><img src="https://avatars.githubusercontent.com/u/5004900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mablue"><b>Masoud Azizi</b></a><br><sub>&#64;mablue</sub></td>
+<td align="right">363</td>
+<td><a href="https://github.com/kamranadavi00"><img src="https://avatars.githubusercontent.com/u/84276160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamranadavi00"><b>kamranadavi</b></a><br><sub>&#64;kamranadavi00</sub></td>
 <td align="right"><b>226</b></td>
-<td align="right">104</td>
+<td align="right">5</td>
+<td><sub>Tehran-Iran</sub></td>
+</tr>
+<tr>
+<td align="right">364</td>
+<td><a href="https://github.com/aylingolzar"><img src="https://avatars.githubusercontent.com/u/331257864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aylingolzar"><b>Aylin Golzar</b></a><br><sub>&#64;aylingolzar</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">2</td>
+<td><sub>Iran,Shiraz</sub></td>
+</tr>
+<tr>
+<td align="right">365</td>
+<td><a href="https://github.com/plotfi1384-netizen"><img src="https://avatars.githubusercontent.com/u/240292108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plotfi1384-netizen"><b>Parsa Lotfi</b></a><br><sub>&#64;plotfi1384-netizen</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">1</td>
+<td><sub>Shiraz</sub></td>
+</tr>
+<tr>
+<td align="right">366</td>
+<td><a href="https://github.com/satan88fighter-arch"><img src="https://avatars.githubusercontent.com/u/330855831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/satan88fighter-arch"><b>محدثه محمدی</b></a><br><sub>&#64;satan88fighter-arch</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">1</td>
+<td><sub>iran</sub></td>
+</tr>
+<tr>
+<td align="right">367</td>
+<td><a href="https://github.com/nazaninizadi5"><img src="https://avatars.githubusercontent.com/u/330856029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazaninizadi5"><b>Nazanin Izadi</b></a><br><sub>&#64;nazaninizadi5</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">0</td>
+<td><sub>Iran</sub></td>
+</tr>
+<tr>
+<td align="right">368</td>
+<td><a href="https://github.com/mablue"><img src="https://avatars.githubusercontent.com/u/5004900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mablue"><b>Masoud Azizi</b></a><br><sub>&#64;mablue</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">105</td>
 <td><sub>Tabriz-Iran</sub></td>
 </tr>
 <tr>
-<td align="right">361</td>
-<td><a href="https://github.com/amirhossein2856"><img src="https://avatars.githubusercontent.com/u/330618807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirhossein2856"><b>amirhossein</b></a><br><sub>&#64;amirhossein2856</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">7</td>
-<td><sub>shiraz</sub></td>
-</tr>
-<tr>
-<td align="right">362</td>
+<td align="right">369</td>
 <td><a href="https://github.com/mohamadkhoshnava"><img src="https://avatars.githubusercontent.com/u/16540000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadkhoshnava"><b>Mohammad Khoshnava</b></a><br><sub>&#64;mohamadkhoshnava</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">27</td>
 <td><sub>IRAN</sub></td>
 </tr>
 <tr>
-<td align="right">363</td>
-<td><a href="https://github.com/hmtnzhad-png"><img src="https://avatars.githubusercontent.com/u/331148378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmtnzhad-png"><b>Hossein Hemmat</b></a><br><sub>&#64;hmtnzhad-png</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">1</td>
-<td><sub>Iran/shiraz</sub></td>
-</tr>
-<tr>
-<td align="right">364</td>
-<td><a href="https://github.com/amirziyacode"><img src="https://avatars.githubusercontent.com/u/75315732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirziyacode"><b>AmirAli ZiyaZadeh</b></a><br><sub>&#64;amirziyacode</sub></td>
+<td align="right">370</td>
+<td><a href="https://github.com/arxyzan"><img src="https://avatars.githubusercontent.com/u/38841793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arxyzan"><b>Aryan Shekarlaban</b></a><br><sub>&#64;arxyzan</sub></td>
 <td align="right"><b>224</b></td>
-<td align="right">48</td>
-<td><sub>IRAN</sub></td>
+<td align="right">22</td>
+<td><sub>Tehran, Iran</sub></td>
 </tr>
 <tr>
-<td align="right">365</td>
+<td align="right">371</td>
 <td><a href="https://github.com/ErfanRht"><img src="https://avatars.githubusercontent.com/u/68302442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErfanRht"><b>Erfan Rahmati</b></a><br><sub>&#64;ErfanRht</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">22</td>
 <td><sub>Iran,Tehran</sub></td>
 </tr>
 <tr>
-<td align="right">366</td>
-<td><a href="https://github.com/MojiWasp"><img src="https://avatars.githubusercontent.com/u/218305222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MojiWasp"><b>Moji</b></a><br><sub>&#64;MojiWasp</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">2</td>
-<td><sub>Tehran</sub></td>
-</tr>
-<tr>
-<td align="right">367</td>
-<td><a href="https://github.com/maryammehboodi0169"><img src="https://avatars.githubusercontent.com/u/330899926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maryammehboodi0169"><b>maryam</b></a><br><sub>&#64;maryammehboodi0169</sub></td>
+<td align="right">372</td>
+<td><a href="https://github.com/kraha768-arch"><img src="https://avatars.githubusercontent.com/u/330927938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kraha768-arch"><b>reyhaneh kohan</b></a><br><sub>&#64;kraha768-arch</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">1</td>
-<td><sub>Shiraz,Iran</sub></td>
+<td><sub>Iran Shiraz</sub></td>
 </tr>
 <tr>
-<td align="right">368</td>
-<td><a href="https://github.com/nazaninizadi5"><img src="https://avatars.githubusercontent.com/u/330856029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazaninizadi5"><b>Nazanin Izadi</b></a><br><sub>&#64;nazaninizadi5</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">0</td>
-<td><sub>Iran</sub></td>
-</tr>
-<tr>
-<td align="right">369</td>
-<td><a href="https://github.com/aminzare2005"><img src="https://avatars.githubusercontent.com/u/142733089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminzare2005"><b>Amin Zare</b></a><br><sub>&#64;aminzare2005</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">27</td>
-<td><sub>Shiraz, Iran</sub></td>
-</tr>
-<tr>
-<td align="right">370</td>
+<td align="right">373</td>
 <td><a href="https://github.com/amosavian"><img src="https://avatars.githubusercontent.com/u/6725192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosavian"><b>Amir Abbas Mousavian</b></a><br><sub>&#64;amosavian</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">22</td>
 <td><sub>Tehran, Iran</sub></td>
 </tr>
 <tr>
-<td align="right">371</td>
-<td><a href="https://github.com/arxyzan"><img src="https://avatars.githubusercontent.com/u/38841793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arxyzan"><b>Aryan Shekarlaban</b></a><br><sub>&#64;arxyzan</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">22</td>
-<td><sub>Tehran, Iran</sub></td>
-</tr>
-<tr>
-<td align="right">372</td>
-<td><a href="https://github.com/B3hnamR"><img src="https://avatars.githubusercontent.com/u/24478741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B3hnamR"><b>B3hnAM</b></a><br><sub>&#64;B3hnamR</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">17</td>
-<td><sub>Iran</sub></td>
-</tr>
-<tr>
-<td align="right">373</td>
-<td><a href="https://github.com/kraha768-arch"><img src="https://avatars.githubusercontent.com/u/330927938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kraha768-arch"><b>reyhaneh kohan</b></a><br><sub>&#64;kraha768-arch</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">1</td>
-<td><sub>Iran Shiraz</sub></td>
-</tr>
-<tr>
 <td align="right">374</td>
-<td><a href="https://github.com/Mobin-Heydari"><img src="https://avatars.githubusercontent.com/u/178998063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mobin-Heydari"><b>Mobin Heydari</b></a><br><sub>&#64;Mobin-Heydari</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">9</td>
-<td><sub>iran/tehran</sub></td>
+<td><a href="https://github.com/alireza-abarian786"><img src="https://avatars.githubusercontent.com/u/186422191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alireza-abarian786"><b>Alireza-Abarian</b></a><br><sub>&#64;alireza-abarian786</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">5</td>
+<td><sub>IRAN, Razavi Khorasan</sub></td>
 </tr>
 <tr>
 <td align="right">375</td>
-<td><a href="https://github.com/aylingolzar"><img src="https://avatars.githubusercontent.com/u/331257864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aylingolzar"><b>Aylin Golzar</b></a><br><sub>&#64;aylingolzar</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">2</td>
-<td><sub>Iran,Shiraz</sub></td>
+<td><a href="https://github.com/behdad222"><img src="https://avatars.githubusercontent.com/u/3942191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/behdad222"><b>Behdad</b></a><br><sub>&#64;behdad222</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">61</td>
+<td><sub>Tehran</sub></td>
 </tr>
 <tr>
 <td align="right">376</td>
-<td><a href="https://github.com/satan88fighter-arch"><img src="https://avatars.githubusercontent.com/u/330855831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/satan88fighter-arch"><b>محدثه محمدی</b></a><br><sub>&#64;satan88fighter-arch</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">1</td>
-<td><sub>iran</sub></td>
-</tr>
-<tr>
-<td align="right">377</td>
 <td><a href="https://github.com/ramtinak"><img src="https://avatars.githubusercontent.com/u/8324235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramtinak"><b>Ramtin Jokar</b></a><br><sub>&#64;ramtinak</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">33</td>
 <td><sub>IRAN !</sub></td>
 </tr>
 <tr>
-<td align="right">378</td>
-<td><a href="https://github.com/kamranadavi00"><img src="https://avatars.githubusercontent.com/u/84276160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamranadavi00"><b>kamranadavi</b></a><br><sub>&#64;kamranadavi00</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">5</td>
-<td><sub>Tehran-Iran</sub></td>
-</tr>
-<tr>
-<td align="right">379</td>
-<td><a href="https://github.com/behdad222"><img src="https://avatars.githubusercontent.com/u/3942191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/behdad222"><b>Behdad</b></a><br><sub>&#64;behdad222</sub></td>
-<td align="right"><b>220</b></td>
-<td align="right">61</td>
-<td><sub>Tehran</sub></td>
-</tr>
-<tr>
-<td align="right">380</td>
+<td align="right">377</td>
 <td><a href="https://github.com/aiaaee"><img src="https://avatars.githubusercontent.com/u/112581116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiaaee"><b>Amin Alaee</b></a><br><sub>&#64;aiaaee</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">33</td>
 <td><sub>Tehran</sub></td>
 </tr>
 <tr>
-<td align="right">381</td>
-<td><a href="https://github.com/plotfi1384-netizen"><img src="https://avatars.githubusercontent.com/u/240292108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plotfi1384-netizen"><b>Parsa Lotfi</b></a><br><sub>&#64;plotfi1384-netizen</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">1</td>
+<td align="right">378</td>
+<td><a href="https://github.com/aminzare2005"><img src="https://avatars.githubusercontent.com/u/142733089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminzare2005"><b>Amin Zare</b></a><br><sub>&#64;aminzare2005</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">27</td>
+<td><sub>Shiraz, Iran</sub></td>
+</tr>
+<tr>
+<td align="right">379</td>
+<td><a href="https://github.com/amirbr7"><img src="https://avatars.githubusercontent.com/u/331282395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirbr7"><b>Amirhossein</b></a><br><sub>&#64;amirbr7</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">0</td>
 <td><sub>Shiraz</sub></td>
 </tr>
 <tr>
-<td align="right">382</td>
+<td align="right">380</td>
+<td><a href="https://github.com/amirziyacode"><img src="https://avatars.githubusercontent.com/u/75315732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirziyacode"><b>AmirAli ZiyaZadeh</b></a><br><sub>&#64;amirziyacode</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">48</td>
+<td><sub>IRAN</sub></td>
+</tr>
+<tr>
+<td align="right">381</td>
 <td><a href="https://github.com/tohidlo"><img src="https://avatars.githubusercontent.com/u/106374521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tohidlo"><b>amir tohidlo</b></a><br><sub>&#64;tohidlo</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">9</td>
 <td><sub>iran</sub></td>
 </tr>
 <tr>
+<td align="right">382</td>
+<td><a href="https://github.com/MojiWasp"><img src="https://avatars.githubusercontent.com/u/218305222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MojiWasp"><b>Moji</b></a><br><sub>&#64;MojiWasp</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">2</td>
+<td><sub>Tehran</sub></td>
+</tr>
+<tr>
 <td align="right">383</td>
-<td><a href="https://github.com/arminazimi"><img src="https://avatars.githubusercontent.com/u/33401832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arminazimi"><b>Armin Azimi</b></a><br><sub>&#64;arminazimi</sub></td>
-<td align="right"><b>217</b></td>
-<td align="right">9</td>
+<td><a href="https://github.com/AmirGH07"><img src="https://avatars.githubusercontent.com/u/331149186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirGH07"><b>AmirGH07</b></a><br><sub>&#64;AmirGH07</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">1</td>
 <td><sub>Iran</sub></td>
 </tr>
 <tr>
 <td align="right">384</td>
+<td><a href="https://github.com/arminazimi"><img src="https://avatars.githubusercontent.com/u/33401832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arminazimi"><b>Armin Azimi</b></a><br><sub>&#64;arminazimi</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">12</td>
+<td><sub>Iran</sub></td>
+</tr>
+<tr>
+<td align="right">385</td>
 <td><a href="https://github.com/electronicjob"><img src="https://avatars.githubusercontent.com/u/58946976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/electronicjob"><b>Anahita Pahlevan</b></a><br><sub>&#64;electronicjob</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">6</td>
 <td><sub>Iran</sub></td>
 </tr>
 <tr>
-<td align="right">385</td>
+<td align="right">386</td>
 <td><a href="https://github.com/Yalda-Khoshbahar"><img src="https://avatars.githubusercontent.com/u/133539176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yalda-Khoshbahar"><b>Yalda Khoshbahar</b></a><br><sub>&#64;Yalda-Khoshbahar</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">11</td>
 <td><sub>Iran, Tabriz</sub></td>
 </tr>
 <tr>
-<td align="right">386</td>
-<td><a href="https://github.com/amirbr7"><img src="https://avatars.githubusercontent.com/u/331282395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirbr7"><b>Amirhossein</b></a><br><sub>&#64;amirbr7</sub></td>
+<td align="right">387</td>
+<td><a href="https://github.com/melikaahmadi-dev"><img src="https://avatars.githubusercontent.com/u/334279526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melikaahmadi-dev"><b>melika ahmadi</b></a><br><sub>&#64;melikaahmadi-dev</sub></td>
 <td align="right"><b>216</b></td>
-<td align="right">0</td>
-<td><sub>Shiraz</sub></td>
+<td align="right">1</td>
+<td><sub>shiraz,iran</sub></td>
 </tr>
 <tr>
-<td align="right">387</td>
+<td align="right">388</td>
 <td><a href="https://github.com/parsaaes"><img src="https://avatars.githubusercontent.com/u/32741675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parsaaes"><b>Parsa Eskandarnejad</b></a><br><sub>&#64;parsaaes</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">36</td>
 <td><sub>Tehran, Iran</sub></td>
 </tr>
 <tr>
-<td align="right">388</td>
+<td align="right">389</td>
 <td><a href="https://github.com/samanhoseinpour"><img src="https://avatars.githubusercontent.com/u/105006550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samanhoseinpour"><b>Saman Hoseinpour</b></a><br><sub>&#64;samanhoseinpour</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">33</td>
 <td><sub>Tehran</sub></td>
 </tr>
 <tr>
-<td align="right">389</td>
+<td align="right">390</td>
+<td><a href="https://github.com/Mobin-Heydari"><img src="https://avatars.githubusercontent.com/u/178998063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mobin-Heydari"><b>Mobin Heydari</b></a><br><sub>&#64;Mobin-Heydari</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">10</td>
+<td><sub>iran/tehran</sub></td>
+</tr>
+<tr>
+<td align="right">391</td>
 <td><a href="https://github.com/Dashboard-Design"><img src="https://avatars.githubusercontent.com/u/90431965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dashboard-Design"><b>Sajjad Ahmadi</b></a><br><sub>&#64;Dashboard-Design</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">14</td>
 <td><sub>Iran, Tehran</sub></td>
 </tr>
 <tr>
-<td align="right">390</td>
-<td><a href="https://github.com/AmirGH07"><img src="https://avatars.githubusercontent.com/u/331149186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirGH07"><b>AmirGH07</b></a><br><sub>&#64;AmirGH07</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">1</td>
-<td><sub>Iran</sub></td>
-</tr>
-<tr>
-<td align="right">391</td>
+<td align="right">392</td>
 <td><a href="https://github.com/fardina69"><img src="https://avatars.githubusercontent.com/u/93097700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fardina69"><b>fardina69</b></a><br><sub>&#64;fardina69</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">1</td>
 <td><sub>Tehran</sub></td>
-</tr>
-<tr>
-<td align="right">392</td>
-<td><a href="https://github.com/melikaahmadi-dev"><img src="https://avatars.githubusercontent.com/u/334279526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melikaahmadi-dev"><b>melika ahmadi</b></a><br><sub>&#64;melikaahmadi-dev</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">1</td>
-<td><sub>shiraz,iran</sub></td>
 </tr>
 <tr>
 <td align="right">393</td>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,299 attributed developers are tracked; the cutoff is 100 followers.
+- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 100 followers.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

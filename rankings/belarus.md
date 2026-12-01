@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 27 Nov 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟡 Provisional | **88** | 28 Nov 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -581,6 +581,62 @@
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitExtensions"><b>Nice3point/RevitExtensions</b></a><br><sub>Extensions for Revit plugin development</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">47</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/YauhenKavalchuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YauhenKavalchuk/design-patterns"><b>YauhenKavalchuk/design-patterns</b></a><br><sub>Код учебного курса “JavaScript Паттерны” на YouTube-канале webDev (https://tinyurl.com/m2yabk7z)</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">81</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/ekokotov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ekokotov/object-table"><b>ekokotov/object-table</b></a><br><sub>Angular directive to easy create dynamic tables from source or URL with sorting, filtering and pagination. Smart templa…</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">52</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/sbeliakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sbeliakou/playpit-labs"><b>sbeliakou/playpit-labs</b></a></td>
+<td align="right"><b>169</b></td>
+<td align="right">55</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/awwit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awwit/httpserver"><b>awwit/httpserver</b></a><br><sub>Http server is written on C++14 language. Dynamic libraries act as applications for the server (&#42;.so - linux, &#42;.dll - w…</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">68</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/oleg-py.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oleg-py/meow-mtl"><b>oleg-py/meow-mtl</b></a><br><sub>Next Level MTL for Scala</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">20</td>
+<td>Scala</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/WiNE-iNEFF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WiNE-iNEFF/Simple_Prompt_Generator"><b>WiNE-iNEFF/Simple&#95;Prompt&#95;Generator</b></a><br><sub>A user-friendly tool for generating high-quality text prompts for AI image generation models like Midjourney, DALL-E, S…</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">21</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/k1ngmang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k1ngmang/lazurite"><b>k1ngmang/lazurite</b></a><br><sub>simple functional programming language</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">14</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -589,8 +645,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 175 stars; 80 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 166 stars; 88 attributed candidates are tracked.
+- 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

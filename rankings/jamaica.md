@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 27 Nov 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **20** | 28 Nov 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/tiannaparris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiannaparris/Data-Analysis-Portfolio"><b>tiannaparris/Data-Analysis-Portfolio</b></a><br><sub>This is a repository that I have created to showcase skills, share projects and track my progress in Data Analytics / D…</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">97</td>
 <td>—</td>
 </tr>
@@ -170,7 +170,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 178 stars; 20 attributed candidates are tracked.
-- 50 multi-repository owners are queued for expansion.
+- 43 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 28 Nov 2026 | <a href="../data/MH.json">JSON</a> |
+| 🟡 Provisional | **11** | 28 Nov 2026 | <a href="../data/MH.json">JSON</a> |
 
 </div>
 
@@ -77,6 +77,27 @@
 <td align="right">86</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/-228-"><b>Charles-Hello/-228-</b></a><br><sub>ast完整视频课程学习，魔改浏览器chromium，通杀全网devtool检测，某音jsvmp解释器、recaptcha、cf、阿里x82y231纯算,阿里滑块x82y227,228,140算法，瑞数456vmp全套，京东登录cookie…</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">16</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/portable-lce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portable-lce/portable-lce"><b>portable-lce/portable-lce</b></a><br><sub>Portable version of your favorite block game.</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">39</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/skill-publish"><b>hashgraph-online/skill-publish</b></a><br><sub>GitHub Action and CLI to validate, monitor, and publish verifiable skills (SKILL.md) via Registry Broker</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -85,7 +106,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 282 stars; 8 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 168 stars; 11 attributed candidates are tracked.
 - 42 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

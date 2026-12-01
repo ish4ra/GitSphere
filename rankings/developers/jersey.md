@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 23 Nov 2026 | <a href="../../data/developers/JE.json">JSON</a> |
+| 🟡 Provisional | **64** | 24 Nov 2026 | <a href="../../data/developers/JE.json">JSON</a> |
 
 </div>
 
@@ -58,38 +58,38 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/ColinLubout"><img src="https://avatars.githubusercontent.com/u/8437419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColinLubout"><b>Colin Lubout</b></a><br><sub>&#64;ColinLubout</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Jersey (Channel Islands)</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/Richard-Sims"><img src="https://avatars.githubusercontent.com/u/89517567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richard-Sims"><b>Richard Sims</b></a><br><sub>&#64;Richard-Sims</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>St Martin, Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/riddhishah1989"><img src="https://avatars.githubusercontent.com/u/6160077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riddhishah1989"><b>Riddhi Shah</b></a><br><sub>&#64;riddhishah1989</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Westfield New Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/ablanco24"><img src="https://avatars.githubusercontent.com/u/22401037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ablanco24"><b>Andrew Blanco</b></a><br><sub>&#64;ablanco24</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>North New Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/alexriley"><img src="https://avatars.githubusercontent.com/u/5170741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexriley"><b>Alex Riley</b></a><br><sub>&#64;alexriley</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>South Jersey (Greater Philadelphia)</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/ColinLubout"><img src="https://avatars.githubusercontent.com/u/8437419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColinLubout"><b>Colin Lubout</b></a><br><sub>&#64;ColinLubout</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Jersey (Channel Islands)</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

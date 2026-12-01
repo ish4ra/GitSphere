@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **501** | 24 Nov 2026 | <a href="../../data/developers/UZ.json">JSON</a> |
+| 🟡 Provisional | **501** | 25 Nov 2026 | <a href="../../data/developers/UZ.json">JSON</a> |
 
 </div>
 
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Abduraxmonnn"><img src="https://avatars.githubusercontent.com/u/90904737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abduraxmonnn"><b>Abdurakhmon</b></a><br><sub>&#64;Abduraxmonnn</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">48</td>
 <td><sub>Uzbekistan, Tashkent</sub></td>
 </tr>
@@ -297,14 +297,14 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/professorDeveloper"><img src="https://avatars.githubusercontent.com/u/108933534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/professorDeveloper"><b>Azamov X</b></a><br><sub>&#64;professorDeveloper</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">124</td>
+<td align="right"><b>245</b></td>
+<td align="right">125</td>
 <td><sub>Uzbekistan &#124; Tashkent</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/elmur0d11"><img src="https://avatars.githubusercontent.com/u/171179909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmur0d11"><b>Elmurod Torayev</b></a><br><sub>&#64;elmur0d11</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">33</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -324,43 +324,43 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/shoxa0707"><img src="https://avatars.githubusercontent.com/u/101471964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoxa0707"><b>Shaxboz Zohidov</b></a><br><sub>&#64;shoxa0707</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">25</td>
+<td><sub>Tashkent and Karshi cities, Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/Davronov-Alimardon"><img src="https://avatars.githubusercontent.com/u/147716247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davronov-Alimardon"><b>Alimardon Davronov</b></a><br><sub>&#64;Davronov-Alimardon</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">45</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/cristianoronaldo22092011-dev"><img src="https://avatars.githubusercontent.com/u/226124205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristianoronaldo22092011-dev"><b>Asadbek&#95;cw</b></a><br><sub>&#64;cristianoronaldo22092011-dev</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">8</td>
 <td><sub>Uzbekistan, Namangan</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/ZiyovuddinTolipov"><img src="https://avatars.githubusercontent.com/u/86546933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZiyovuddinTolipov"><b>Ziyovuddin</b></a><br><sub>&#64;ZiyovuddinTolipov</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">102</td>
 <td><sub>Fergana Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/khusanmeliev"><img src="https://avatars.githubusercontent.com/u/84919026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khusanmeliev"><b>Khusan</b></a><br><sub>&#64;khusanmeliev</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">33</td>
 <td><sub>Uzbekistan, Samarkand</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><a href="https://github.com/shoxa0707"><img src="https://avatars.githubusercontent.com/u/101471964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoxa0707"><b>Shaxboz Zohidov</b></a><br><sub>&#64;shoxa0707</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">25</td>
-<td><sub>Tashkent and Karshi cities, Uzbekistan</sub></td>
-</tr>
-<tr>
 <td align="right">49</td>
 <td><a href="https://github.com/drygdryg"><img src="https://avatars.githubusercontent.com/u/43933400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drygdryg"><b>Victor Golovanenko</b></a><br><sub>&#64;drygdryg</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">42</td>
 <td><sub>Donbass region</sub></td>
 </tr>
@@ -647,7 +647,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/nafderlin"><img src="https://avatars.githubusercontent.com/u/216635476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nafderlin"><b>Abubakr</b></a><br><sub>&#64;nafderlin</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">47</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>

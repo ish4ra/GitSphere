@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/elias-ba"><img src="https://avatars.githubusercontent.com/u/86059666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elias-ba"><b>Elias Waly Ba</b></a><br><sub>&#64;elias-ba</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">19</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/EpsilonCoder"><img src="https://avatars.githubusercontent.com/u/68117410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EpsilonCoder"><b>Epsilon</b></a><br><sub>&#64;EpsilonCoder</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">140</td>
 <td><sub>Dakar ,Senegal</sub></td>
 </tr>
@@ -233,23 +233,23 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">69</td>
-<td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gblack98"><b>Ibrahima Gabar Diop</b></a><br><sub>&#64;Gblack98</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">65</td>
 <td><sub>Thies, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/LaurianeMD"><img src="https://avatars.githubusercontent.com/u/127349712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaurianeMD"><b>Lauriane Mbagdje Dorenan</b></a><br><sub>&#64;LaurianeMD</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">52</td>
+<td><sub>Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">69</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
@@ -802,7 +802,7 @@
 <td align="right">112</td>
 <td><a href="https://github.com/TiDev00"><img src="https://avatars.githubusercontent.com/u/41845110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiDev00"><b>Thierno</b></a><br><sub>&#64;TiDev00</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>

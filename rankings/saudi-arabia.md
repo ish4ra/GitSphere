@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **84** | 27 Nov 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟡 Provisional | **90** | 28 Nov 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -324,17 +324,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/SamiEnazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamiEnazi/infamous2-port"><b>SamiEnazi/infamous2-port</b></a><br><sub>inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilat…</sub></td>
+<td align="right"><b>315</b></td>
+<td align="right">8</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/hadialqattan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadialqattan/pycln"><b>hadialqattan/pycln</b></a><br><sub>A formatter for finding and removing unused import statements.</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">24</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/SamiEnazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamiEnazi/infamous2-port"><b>SamiEnazi/infamous2-port</b></a><br><sub>inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilat…</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">7</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -609,6 +609,48 @@
 <td align="right">16</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/SallaApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SallaApp/ZATCA"><b>SallaApp/ZATCA</b></a><br><sub>An unofficial package maintained by Salla to help developers to implement ZATCA (Fatoora) QR code easily which required…</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">81</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/xiaomi-miband-cocoa"><b>paulgavrikov/xiaomi-miband-cocoa</b></a><br><sub>Access Xiaomi MiBand from OS X via Bluetooth LE.</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">41</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/Touseefelahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Touseefelahi/GigeVision"><b>Touseefelahi/GigeVision</b></a><br><sub>Simple GigeVision implementation, GVSP, GVCP protocol implemented</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">52</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/Jaseemakhtar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaseemakhtar/ComposeCG"><b>Jaseemakhtar/ComposeCG</b></a></td>
+<td align="right"><b>167</b></td>
+<td align="right">7</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/SEAbdulbasit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEAbdulbasit/KMP-Compose-Template"><b>SEAbdulbasit/KMP-Compose-Template</b></a><br><sub>This repo is a template from getting started with Compose Multiplatform or Kotlin Multiplatform with support for Androi…</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">14</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -617,8 +659,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 176 stars; 84 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 166 stars; 90 attributed candidates are tracked.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

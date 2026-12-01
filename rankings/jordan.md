@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 28 Nov 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **38** | 28 Nov 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -273,6 +273,20 @@
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/rakanalh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakanalh/pocket-cli"><b>rakanalh/pocket-cli</b></a> <sub>archived</sub><br><sub>A terminal application for Pocket</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Antoine"><b>NSAntoine/Antoine</b></a><br><sub>System Log UI for iOS</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">16</td>
+<td>Swift</td>
+</tr>
 </tbody>
 </table>
 
@@ -281,8 +295,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 176 stars; 36 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 167 stars; 38 attributed candidates are tracked.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

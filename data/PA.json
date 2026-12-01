@@ -5,7 +5,7 @@
 "country": {"code":"PA","name":"Panama","slug":"panama"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":187,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":81,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":187,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":81,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOU4zrqA","name":"vapi-network","nameWithOwner":"vAPI-Network/vapi-network","url":"https://github.com/vAPI-Network/vapi-network","description":"Buyer-controlled client for x402 API payments in USDC on Base.","stars":5975,"forks":196,"primaryLanguage":"TypeScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-10-02T13:05:19Z","pushedAt":"2026-11-27T12:41:53Z","archived":false,"owner":{"login":"vAPI-Network","name":"vAPI Network","type":"Organization","url":"https://github.com/vAPI-Network","location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk5NTI4MTcwOQ==","name":"PowerBIRESTAPI","nameWithOwner":"migueesc123/PowerBIRESTAPI","url":"https://github.com/migueesc123/PowerBIRESTAPI","description":"A Microsoft Power BI Data Connector or Power Query Connector for the Power BI REST API","stars":257,"forks":85,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2017-06-24T07:06:59Z","pushedAt":"2023-08-30T23:35:17Z","archived":false,"owner":{"login":"migueesc123","name":"Miguel Escobar","type":"User","url":"https://github.com/migueesc123","location":"Panamá","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-28"},
@@ -13,8 +13,8 @@
   {"rank":4,"id":"R_kgDOOQRD_g","name":"QLCodec","nameWithOwner":"Oil3/QLCodec","url":"https://github.com/Oil3/QLCodec","description":"Quick Look Previewer extension to 'quicklook-play' every video and audio formats not natively supported by macOS.","stars":189,"forks":2,"primaryLanguage":"Swift","license":{"spdxId":"NOASSERTION"},"createdAt":"2025-03-28T13:52:42Z","pushedAt":"2026-02-13T09:12:23Z","archived":false,"owner":{"login":"Oil3","name":"Quet Almahdi Morris","type":"User","url":"https://github.com/Oil3","location":"Panamá","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-30"},
   {"rank":5,"id":"R_kgDOJywWag","name":"instagram-media-scraper","nameWithOwner":"ahmedrangel/instagram-media-scraper","url":"https://github.com/ahmedrangel/instagram-media-scraper","description":"A simple Node.js code to get public information and media from every Instagram post or reel URL without API. Working 2025","stars":187,"forks":25,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2023-06-22T14:32:52Z","pushedAt":"2025-01-16T04:18:42Z","archived":false,"owner":{"login":"ahmedrangel","name":"Ahmed Rangel","type":"User","url":"https://github.com/ahmedrangel","location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "58574e90c3b41e19",
-"updatedAt": "2026-11-30T12:12:46.740Z",
+"contentHash": "d258aa2d1859fd0b",
+"updatedAt": "2026-12-01T02:37:47.564Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-30T12:12:46.740Z"
+"generatedAt": "2026-12-01T02:37:47.564Z"
 }

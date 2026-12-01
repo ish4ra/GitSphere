@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 27 Nov 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **50** | 28 Nov 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -329,6 +329,48 @@
 <td align="right">70</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/mbj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbj/anima"><b>mbj/anima</b></a><br><sub>Object initializer from attributes hash</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">9</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/mazedigital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mazedigital/Web-Ticker"><b>mazedigital/Web-Ticker</b></a><br><sub>A jQuery web ticker</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">96</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/mbj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbj/stratosphere"><b>mbj/stratosphere</b></a><br><sub>Haskell EDSL and type-checker for AWS CloudFormation templates</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">22</td>
+<td>Haskell</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/xiaocong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiaocong/android-uiautomator-server"><b>xiaocong/android-uiautomator-server</b></a></td>
+<td align="right"><b>169</b></td>
+<td align="right">104</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/graphite-graph-dsl"><b>ripienaar/graphite-graph-dsl</b></a> <sub>archived</sub><br><sub>A small DSL to describe graphite graphs</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">40</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/scalytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scalytics/kafSIEM"><b>scalytics/kafSIEM</b></a><br><sub>Entity graph platform for air-gapped defense and critical infrastructure. Kafka-native OSINT, OT fusion, and immutable…</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">30</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -337,8 +379,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 179 stars; 44 attributed candidates are tracked.
-- 41 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 167 stars; 50 attributed candidates are tracked.
+- 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

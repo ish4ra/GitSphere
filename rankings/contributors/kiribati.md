@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 23 Nov 2026 | <a href="../../data/contributors/KI.json">JSON</a> |
+| 🟡 Provisional | **16** | 24 Nov 2026 | <a href="../../data/contributors/KI.json">JSON</a> |
 
 </div>
 
@@ -35,7 +35,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/bekarakaranabutae-oss"><img src="https://avatars.githubusercontent.com/u/246492569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekarakaranabutae-oss"><b>KEVIN TAAKE</b></a><br><sub>&#64;bekarakaranabutae-oss · 4 followers</sub></td>
-<td align="right"><b>159</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">138</td>
 <td align="right">0</td>
 <td align="right">0</td>

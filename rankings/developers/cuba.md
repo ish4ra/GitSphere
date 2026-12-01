@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/GamerHack"><img src="https://avatars.githubusercontent.com/u/76641485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GamerHack"><b>GamerHack</b></a><br><sub>&#64;GamerHack</sub></td>
-<td align="right"><b>239</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">1</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Aran-tm"><img src="https://avatars.githubusercontent.com/u/113542332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aran-tm"><b>Aran</b></a><br><sub>&#64;Aran-tm</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">32</td>
 <td><sub>Habana</sub></td>
 </tr>
@@ -1432,7 +1432,7 @@
 <td align="right">202</td>
 <td><a href="https://github.com/palmerovicdev"><img src="https://avatars.githubusercontent.com/u/117776704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/palmerovicdev"><b>Víctor Manuel Palmero Valdés</b></a><br><sub>&#64;palmerovicdev</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Santa Clara, Cuba.</sub></td>
 </tr>
 <tr>

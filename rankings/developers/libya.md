@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/tahaelfitouri"><img src="https://avatars.githubusercontent.com/u/232692906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tahaelfitouri"><b>Taha Elfitouri</b></a><br><sub>&#64;tahaelfitouri</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">1</td>
+<td align="right"><b>225</b></td>
+<td align="right">2</td>
 <td><sub>Tripoli, Libya</sub></td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/MohamedFarag6"><img src="https://avatars.githubusercontent.com/u/176765276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedFarag6"><b>Mohamed Farag</b></a><br><sub>&#64;MohamedFarag6</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">34</td>
 <td><sub>Benghazi, Libya</sub></td>
 </tr>

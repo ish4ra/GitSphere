@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/samccone"><img src="https://avatars.githubusercontent.com/u/883126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samccone"><b>Sam Saccone</b></a><br><sub>&#64;samccone</sub></td>
-<td align="right"><b>2,264</b></td>
+<td align="right"><b>2,263</b></td>
 <td align="right">415</td>
 <td><sub>∆∆∆&lt;script&gt;alert(prompt(&#39;why&#39;))&lt;/script&gt;</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/RshaCuDeVidro"><img src="https://avatars.githubusercontent.com/u/68353146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RshaCuDeVidro"><b>Rsha</b></a><br><sub>&#64;RshaCuDeVidro</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">0</td>
 <td><sub>away</sub></td>
 </tr>
@@ -198,45 +198,45 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/mathyeoyel"><img src="https://avatars.githubusercontent.com/u/103266724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathyeoyel"><b>Mathew Yelose</b></a><br><sub>&#64;mathyeoyel</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">9</td>
-<td><sub>Juba, South Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davelee001"><b>David Leek</b></a><br><sub>&#64;davelee001</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">20</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/yyenki"><img src="https://avatars.githubusercontent.com/u/6957957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yyenki"><b>Yine Nyika</b></a><br><sub>&#64;yyenki</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/cholthi"><img src="https://avatars.githubusercontent.com/u/4463755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cholthi"><b>cholthipaul</b></a><br><sub>&#64;cholthi</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">57</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Bitnumbry"><img src="https://avatars.githubusercontent.com/u/97397022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bitnumbry"><b>Bill Ochunke</b></a><br><sub>&#64;Bitnumbry</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">19</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/jidumalith"><img src="https://avatars.githubusercontent.com/u/64606277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jidumalith"><b>Malith Dut</b></a><br><sub>&#64;jidumalith</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">17</td>
 <td><sub>Juba,South Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/mathyeoyel"><img src="https://avatars.githubusercontent.com/u/103266724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathyeoyel"><b>Mathew Yelose</b></a><br><sub>&#64;mathyeoyel</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">9</td>
+<td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -2599,7 +2599,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 367 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 5 of 47 in round 1.
+- **Location discovery:** term 8 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

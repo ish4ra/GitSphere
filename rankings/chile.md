@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -555,17 +555,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
+<td align="right"><b>317</b></td>
+<td align="right">53</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/jgpavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgpavez/LSTM---Stock-prediction"><b>jgpavez/LSTM---Stock-prediction</b></a><br><sub>A long term short term memory recurrent neural network to predict forex data time series</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">151</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
-<td align="right"><b>310</b></td>
-<td align="right">51</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -599,7 +599,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>837 CLI commands. Multi-operator C2. 153 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + bu…</sub></td>
 <td align="right"><b>302</b></td>
-<td align="right">64</td>
+<td align="right">65</td>
 <td>Python</td>
 </tr>
 <tr>

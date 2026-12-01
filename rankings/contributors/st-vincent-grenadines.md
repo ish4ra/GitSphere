@@ -34,12 +34,12 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/devroshancodes"><img src="https://avatars.githubusercontent.com/u/152079282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devroshancodes"><b>Roshan Andrews</b></a><br><sub>&#64;devroshancodes · 0 followers</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">204</td>
-<td align="right">10</td>
+<td><a href="https://github.com/livecoded"><img src="https://avatars.githubusercontent.com/u/152079282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/livecoded"><b>Roshan Andrews</b></a><br><sub>&#64;livecoded · 0 followers</sub></td>
+<td align="right"><b>265</b></td>
+<td align="right">241</td>
+<td align="right">14</td>
 <td align="right">1</td>
-<td align="right">2</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -62,8 +62,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/dellon28"><img src="https://avatars.githubusercontent.com/u/88873783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dellon28"><b>Dellonte Boucher</b></a><br><sub>&#64;dellon28 · 1 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">18</td>
+<td align="right"><b>19</b></td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

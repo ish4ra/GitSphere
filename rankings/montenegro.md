@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 27 Nov 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **25** | 28 Nov 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -182,6 +182,20 @@
 <td align="right">14</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/aparshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aparshin/leaflet-boundary-canvas"><b>aparshin/leaflet-boundary-canvas</b></a><br><sub>Leaflet plugin to draw raster layers with arbitrary boundary</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">39</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/melishev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melishev/strapi-plugin-react-editorjs"><b>melishev/strapi-plugin-react-editorjs</b></a> <sub>archived</sub><br><sub>📝 Plugin for Strapi Headless CMS, hiding the standard WYSIWYG editor on Editor.js</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">85</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -190,7 +204,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 178 stars; 23 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 167 stars; 25 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ABAASA-BYOONA"><img src="https://avatars.githubusercontent.com/u/205238180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAASA-BYOONA"><b>ABAASA</b></a><br><sub>&#64;ABAASA-BYOONA</sub></td>
-<td align="right"><b>505</b></td>
+<td align="right"><b>506</b></td>
 <td align="right">17</td>
 <td><sub>kampala</sub></td>
 </tr>
@@ -136,22 +136,22 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/chardso"><img src="https://avatars.githubusercontent.com/u/71114711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chardso"><b>&#64;chardso (CTO hardware org)</b></a><br><sub>&#64;chardso</sub></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">94</td>
 <td><sub>Adjumani uganda</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/kbjude"><img src="https://avatars.githubusercontent.com/u/16952288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbjude"><b>kbjude</b></a><br><sub>&#64;kbjude</sub></td>
-<td align="right"><b>215</b></td>
+<td align="right"><b>214</b></td>
 <td align="right">97</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ceasor-elvis"><img src="https://avatars.githubusercontent.com/u/155080563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceasor-elvis"><b>Elvis Joseph Kawalya</b></a><br><sub>&#64;ceasor-elvis</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">19</td>
+<td align="right"><b>203</b></td>
+<td align="right">21</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/innocentmukjr"><img src="https://avatars.githubusercontent.com/u/230938414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocentmukjr"><b>Mukwaya Innocent Junior</b></a><br><sub>&#64;innocentmukjr</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">19</td>
 <td><sub>Uganda</sub></td>
 </tr>
@@ -464,37 +464,37 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">14</td>
-<td><sub>Kampala, Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/trekab"><img src="https://avatars.githubusercontent.com/u/8253667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trekab"><b>Treasure Kabareebe</b></a><br><sub>&#64;trekab</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">82</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/markocira42-cmd"><img src="https://avatars.githubusercontent.com/u/284610149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markocira42-cmd"><b>Mark Ocira</b></a><br><sub>&#64;markocira42-cmd</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">8</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/vanheaven-ui"><img src="https://avatars.githubusercontent.com/u/56204496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanheaven-ui"><b>Mworekwa Ezekiel</b></a><br><sub>&#64;vanheaven-ui</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">92</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/ace411"><img src="https://avatars.githubusercontent.com/u/11040337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ace411"><b>Lochemem Bruno Michael</b></a><br><sub>&#64;ace411</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">47</td>
+<td><sub>Kampala, Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">14</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 24 Nov 2026 | <a href="../../data/contributors/CK.json">JSON</a> |
+| 🟡 Provisional | **10** | 25 Nov 2026 | <a href="../../data/contributors/CK.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/FriedKhan"><img src="https://avatars.githubusercontent.com/u/19413019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FriedKhan"><b>Fried</b></a><br><sub>&#64;FriedKhan · 9 followers</sub></td>
+<td><a href="https://github.com/FriedKhan"><img src="https://avatars.githubusercontent.com/u/19413019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FriedKhan"><b>Fried</b></a><br><sub>&#64;FriedKhan · 8 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/SI.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/SI.json">JSON</a> |
 
 </div>
 
@@ -478,17 +478,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/aksonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aksonov/react-native-xmpp"><b>aksonov/react-native-xmpp</b></a><br><sub>XMPP library for React Native (iOS and Android native support)</sub></td>
-<td align="right"><b>311</b></td>
-<td align="right">95</td>
-<td>Objective-C</td>
+<td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/OpenHabitTracker"><b>Jinjinov/OpenHabitTracker</b></a><br><sub>C# .NET 10 Blazor habit tracker application. Works on Web, Windows, Linux, Android, iOS and macOS.</sub></td>
+<td align="right"><b>313</b></td>
+<td align="right">29</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/OpenHabitTracker"><b>Jinjinov/OpenHabitTracker</b></a><br><sub>C# .NET 10 Blazor habit tracker application. Works on Web, Windows, Linux, Android, iOS and macOS.</sub></td>
+<td><img src="https://github.com/aksonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aksonov/react-native-xmpp"><b>aksonov/react-native-xmpp</b></a><br><sub>XMPP library for React Native (iOS and Android native support)</sub></td>
 <td align="right"><b>311</b></td>
-<td align="right">29</td>
-<td>C#</td>
+<td align="right">94</td>
+<td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 226 stars; 132 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 226 stars; 135 attributed candidates are tracked.
 - 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

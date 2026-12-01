@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/0xpanicError"><img src="https://avatars.githubusercontent.com/u/107622640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xpanicError"><b>Yash Saraswat</b></a><br><sub>&#64;0xpanicError</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>84</b></td>
 <td align="right">38</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/gregorydaval345"><img src="https://avatars.githubusercontent.com/u/27903043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregorydaval345"><b>Daval Gregory</b></a><br><sub>&#64;gregorydaval345</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">2</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>

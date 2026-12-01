@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 28 Nov 2026 | <a href="../data/SY.json">JSON</a> |
+| 🟡 Provisional | **6** | 28 Nov 2026 | <a href="../data/SY.json">JSON</a> |
 
 </div>
 
@@ -56,6 +56,13 @@
 <td align="right">12</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/musamatini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/musamatini/WarpKey"><b>musamatini/WarpKey</b></a><br><sub>The Ultimate Hotkey Manager for Your Apps, Files, URLs, and Scripts.</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">9</td>
+<td>Swift</td>
+</tr>
 </tbody>
 </table>
 
@@ -64,8 +71,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 267 stars; 5 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 173 stars; 6 attributed candidates are tracked.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

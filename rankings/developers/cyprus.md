@@ -198,23 +198,23 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/mdevaev"><img src="https://avatars.githubusercontent.com/u/416259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdevaev"><b>Maxim Devaev</b></a><br><sub>&#64;mdevaev</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">54</td>
+<td><sub>Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/kstep"><img src="https://avatars.githubusercontent.com/u/28537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kstep"><b>Konstantin Stepanov</b></a><br><sub>&#64;kstep</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">153</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><a href="https://github.com/polterguy"><img src="https://avatars.githubusercontent.com/u/8466933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polterguy"><b>Thomas Hansen</b></a><br><sub>&#64;polterguy</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">89</td>
-<td><sub>Cyprus</sub></td>
-</tr>
-<tr>
 <td align="right">28</td>
-<td><a href="https://github.com/mdevaev"><img src="https://avatars.githubusercontent.com/u/416259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdevaev"><b>Maxim Devaev</b></a><br><sub>&#64;mdevaev</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">54</td>
+<td><a href="https://github.com/polterguy"><img src="https://avatars.githubusercontent.com/u/8466933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polterguy"><b>Thomas Hansen</b></a><br><sub>&#64;polterguy</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">89</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/chromealex"><img src="https://avatars.githubusercontent.com/u/5654506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chromealex"><b>Alex Silaev</b></a><br><sub>&#64;chromealex</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">70</td>
 <td><sub>Paphos, Cyprus</sub></td>
 </tr>

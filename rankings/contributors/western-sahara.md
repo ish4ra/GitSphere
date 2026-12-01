@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 24 Nov 2026 | <a href="../../data/contributors/EH.json">JSON</a> |
+| 🟡 Provisional | **3** | 26 Nov 2026 | <a href="../../data/contributors/EH.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,9 +26,9 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/ob-aion"><img src="https://avatars.githubusercontent.com/u/18260163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ob-aion"><b>OB</b></a><br><sub>&#64;ob-aion · 7 followers</sub></td>
-<td align="right"><b>665</b></td>
-<td align="right">361</td>
-<td align="right">227</td>
+<td align="right"><b>668</b></td>
+<td align="right">362</td>
+<td align="right">229</td>
 <td align="right">62</td>
 <td align="right">8</td>
 </tr>

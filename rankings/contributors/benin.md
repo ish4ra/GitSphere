@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 23 Nov 2026 | <a href="../../data/contributors/BJ.json">JSON</a> |
+| 🟡 Provisional | **16** | 24 Nov 2026 | <a href="../../data/contributors/BJ.json">JSON</a> |
 
 </div>
 
@@ -35,15 +35,15 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/MikeCHOKKI"><img src="https://avatars.githubusercontent.com/u/76479445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeCHOKKI"><b>&#64;Ekim&#39;s</b></a><br><sub>&#64;MikeCHOKKI · 374 followers</sub></td>
-<td align="right"><b>678</b></td>
-<td align="right">499</td>
-<td align="right">119</td>
-<td align="right">0</td>
-<td align="right">52</td>
+<td align="right"><b>730</b></td>
+<td align="right">533</td>
+<td align="right">130</td>
+<td align="right">1</td>
+<td align="right">58</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/koladev32"><img src="https://avatars.githubusercontent.com/u/32314456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koladev32"><b>Mangabo Kolawole</b></a><br><sub>&#64;koladev32 · 240 followers</sub></td>
+<td><a href="https://github.com/koladev32"><img src="https://avatars.githubusercontent.com/u/32314456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koladev32"><b>Mangabo Kolawole</b></a><br><sub>&#64;koladev32 · 239 followers</sub></td>
 <td align="right"><b>538</b></td>
 <td align="right">295</td>
 <td align="right">116</td>
@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/yusions"><img src="https://avatars.githubusercontent.com/u/223691277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusions"><b>not very active rn</b></a><br><sub>&#64;yusions · 585 followers</sub></td>
+<td><a href="https://github.com/yusions"><img src="https://avatars.githubusercontent.com/u/223691277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusions"><b>not very active rn</b></a><br><sub>&#64;yusions · 588 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">116</td>
 <td align="right">0</td>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/rakviyem"><img src="https://avatars.githubusercontent.com/u/205751150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakviyem"><b>the entity&#39;s #1 fan</b></a><br><sub>&#64;rakviyem · 465 followers</sub></td>
+<td><a href="https://github.com/rakviyem"><img src="https://avatars.githubusercontent.com/u/205751150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakviyem"><b>the entity&#39;s #1 fan</b></a><br><sub>&#64;rakviyem · 468 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
 <td align="right">0</td>

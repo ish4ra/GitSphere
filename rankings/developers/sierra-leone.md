@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/mmsesay"><img src="https://avatars.githubusercontent.com/u/39523312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmsesay"><b>Muhammad Sesay</b></a><br><sub>&#64;mmsesay</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">163</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
@@ -156,24 +156,24 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarrieLAJ"><b>Alhaji Abubakarr Barrie</b></a><br><sub>&#64;BarrieLAJ</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">30</td>
-<td><sub>Freetown, Sierra Leone</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/mjames21"><img src="https://avatars.githubusercontent.com/u/11080309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjames21"><b>Mohamed James</b></a><br><sub>&#64;mjames21</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">11</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/gokoururi"><img src="https://avatars.githubusercontent.com/u/7470303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokoururi"><b>Gokou Ruri</b></a><br><sub>&#64;gokoururi</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarrieLAJ"><b>Alhaji Abubakarr Barrie</b></a><br><sub>&#64;BarrieLAJ</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">30</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -5742,7 +5742,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 816 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 0 of 69 in round 1.
+- **Location discovery:** term 3 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

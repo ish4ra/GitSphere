@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 27 Nov 2026 | <a href="../data/LK.json">JSON</a> |
+| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/LK.json">JSON</a> |
 
 </div>
 
@@ -520,17 +520,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/Sameera-Perera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App"><b>Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App</b></a><br><sub>A modern E-Commerce mobile application built with Flutter, TDD, Clean Architecture, and BLoC.</sub></td>
+<td align="right"><b>307</b></td>
+<td align="right">103</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/grpc-demo"><b>poorna-soysa/grpc-demo</b></a><br><sub>This repository contains a sample application built with .NET 8, demonstrating the use of gRPC for high-performance rem…</sub></td>
 <td align="right"><b>306</b></td>
 <td align="right">156</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/Sameera-Perera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App"><b>Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App</b></a><br><sub>A modern E-Commerce mobile application built with Flutter, TDD, Clean Architecture, and BLoC.</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">103</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 219 stars; 117 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 219 stars; 121 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

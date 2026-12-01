@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/andymalo43"><img src="https://avatars.githubusercontent.com/u/87163807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andymalo43"><b>Andy MALO</b></a><br><sub>&#64;andymalo43</sub></td>
-<td align="right"><b>12</b></td>
+<td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td><sub>New-Caledonia</sub></td>
 </tr>

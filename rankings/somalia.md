@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 28 Nov 2026 | <a href="../data/SO.json">JSON</a> |
+| 🟡 Provisional | **8** | 28 Nov 2026 | <a href="../data/SO.json">JSON</a> |
 
 </div>
 
@@ -70,6 +70,13 @@
 <td align="right">88</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/abdorizak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdorizak/Expense-Tracker-App"><b>abdorizak/Expense-Tracker-App</b></a><br><sub>Expense Tracker 🫰 is a financial app that used to track daily Expense from you Income</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">26</td>
+<td>Swift</td>
+</tr>
 </tbody>
 </table>
 
@@ -78,8 +85,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 179 stars; 7 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 170 stars; 8 attributed candidates are tracked.
+- 73 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 99 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

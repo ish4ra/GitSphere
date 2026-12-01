@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **429** | 23 Nov 2026 | <a href="../../data/developers/CR.json">JSON</a> |
+| 🟡 Provisional | **429** | 24 Nov 2026 | <a href="../../data/developers/CR.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,643</b></td>
+<td align="right"><b>15,642</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>

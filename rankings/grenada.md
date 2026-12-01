@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 27 Nov 2026 | <a href="../data/GD.json">JSON</a> |
+| 🟡 Provisional | **9** | 28 Nov 2026 | <a href="../data/GD.json">JSON</a> |
 
 </div>
 
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/dmolina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmolina/DaemonMode.jl"><b>dmolina/DaemonMode.jl</b></a><br><sub>Client-Daemon workflow to run faster scripts in Julia</sub></td>
 <td align="right"><b>304</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td>Julia</td>
 </tr>
 <tr>
@@ -93,7 +93,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 199 stars; 9 attributed candidates are tracked.
-- 69 multi-repository owners are queued for expansion.
+- 68 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 15 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

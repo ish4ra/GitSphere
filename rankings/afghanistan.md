@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 27 Nov 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **24** | 28 Nov 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/bwhaley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bwhaley/ssmsh"><b>bwhaley/ssmsh</b></a><br><sub>A shell for the EC2 Parameter Store</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">15</td>
 <td>Go</td>
 </tr>
@@ -198,7 +198,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 177 stars; 24 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

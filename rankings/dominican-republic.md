@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 27 Nov 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **31** | 28 Nov 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -231,6 +231,13 @@
 <td align="right">155</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/piXelicidio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piXelicidio/locas-ants"><b>piXelicidio/locas-ants</b></a><br><sub>A modern Lua+Löve2D remake of my Ant Colony Simulation</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">25</td>
+<td>Lua</td>
+</tr>
 </tbody>
 </table>
 
@@ -239,8 +246,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 177 stars; 30 attributed candidates are tracked.
-- 63 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 167 stars; 31 attributed candidates are tracked.
+- 57 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

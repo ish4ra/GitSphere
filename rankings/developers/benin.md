@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 24 Nov 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
+| 🟡 Provisional | **20** | 25 Nov 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
 
 </div>
 
@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/yusions"><img src="https://avatars.githubusercontent.com/u/223691277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusions"><b>not very active rn</b></a><br><sub>&#64;yusions</sub></td>
-<td align="right"><b>585</b></td>
+<td align="right"><b>588</b></td>
 <td align="right">1</td>
 <td><sub>・・・・・ hi im ley / cinna / holli</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/rakviyem"><img src="https://avatars.githubusercontent.com/u/205751150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakviyem"><b>the entity&#39;s #1 fan</b></a><br><sub>&#64;rakviyem</sub></td>
-<td align="right"><b>465</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">1</td>
 <td><sub>almost always (semi) near the bakery.</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/koladev32"><img src="https://avatars.githubusercontent.com/u/32314456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koladev32"><b>Mangabo Kolawole</b></a><br><sub>&#64;koladev32</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">241</td>
 <td><sub>Benin, Cotonou</sub></td>
 </tr>

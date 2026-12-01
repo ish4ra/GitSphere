@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdm12"><b>Quentin McGaw</b></a><br><sub>&#64;qdm12</sub></td>
-<td align="right"><b>860</b></td>
+<td align="right"><b>859</b></td>
 <td align="right">71</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/AndrejOrsula"><img src="https://avatars.githubusercontent.com/u/22929099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrejOrsula"><b>Andrej Orsula</b></a><br><sub>&#64;AndrejOrsula</sub></td>
 <td align="right"><b>226</b></td>
-<td align="right">84</td>
+<td align="right">90</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>

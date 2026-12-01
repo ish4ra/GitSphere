@@ -5,15 +5,15 @@
 "country": {"code":"KN","name":"St. Kitts & Nevis","slug":"st-kitts-nevis"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":410,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":42,"candidates":4,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":410,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":40,"candidates":4,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzE4MTY5MTQ=","name":"cake_wallet","nameWithOwner":"cake-tech/cake_wallet","url":"https://github.com/cake-tech/cake_wallet","description":"The open source repository for Cake Wallet, a noncustodial multi-currency wallet, and Monero.com, a noncustodial Monero-only wallet. Need help? Check out https…","stars":2042,"forks":417,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2020-01-04T19:26:17Z","pushedAt":"2026-11-29T04:51:14Z","archived":false,"owner":{"login":"cake-tech","name":"Cake Labs","type":"Organization","url":"https://github.com/cake-tech","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODMzNDc5MTI=","name":"bittensor","nameWithOwner":"RaoFoundation/bittensor","url":"https://github.com/RaoFoundation/bittensor","description":"Internet-scale Neural Networks","stars":1465,"forks":468,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2020-07-28T23:12:38Z","pushedAt":"2026-07-10T17:43:54Z","archived":true,"owner":{"login":"RaoFoundation","name":"RaoFoundation","type":"Organization","url":"https://github.com/RaoFoundation","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
   {"rank":3,"id":"MDEwOlJlcG9zaXRvcnkxMDg5NDAxMjY=","name":"bench-scripts","nameWithOwner":"haydenjames/bench-scripts","url":"https://github.com/haydenjames/bench-scripts","description":"A compilation of Linux server benchmarking scripts.","stars":1193,"forks":167,"primaryLanguage":null,"license":{"spdxId":"GPL-3.0"},"createdAt":"2017-10-31T03:26:44Z","pushedAt":"2024-07-01T19:11:02Z","archived":false,"owner":{"login":"haydenjames","name":"Hayden James","type":"User","url":"https://github.com/haydenjames","location":"Saint Kitts","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-29"},
   {"rank":4,"id":"R_kgDOJEfHFA","name":"subtensor","nameWithOwner":"RaoFoundation/subtensor","url":"https://github.com/RaoFoundation/subtensor","description":"Bittensor","stars":410,"forks":361,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2023-03-02T14:27:24Z","pushedAt":"2026-11-29T02:12:11Z","archived":false,"owner":{"login":"RaoFoundation","name":"RaoFoundation","type":"Organization","url":"https://github.com/RaoFoundation","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "d952a972229eafbc",
-"updatedAt": "2026-11-30T02:35:32.408Z",
+"contentHash": "5b218d166c6edc32",
+"updatedAt": "2026-12-01T02:37:47.564Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-11-30T02:35:32.408Z"
+"generatedAt": "2026-12-01T02:37:47.564Z"
 }

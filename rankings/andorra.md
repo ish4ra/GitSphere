@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 27 Nov 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **21** | 28 Nov 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot"><b>Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot</b></a><br><sub>Source code to generate the &quot;Hands-on Elixir &amp; OTP: Cryptocurrency trading bot&quot; book</sub></td>
 <td align="right"><b>302</b></td>
-<td align="right">47</td>
+<td align="right">46</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -177,7 +177,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 191 stars; 21 attributed candidates are tracked.
-- 67 multi-repository owners are queued for expansion.
+- 63 multi-repository owners are queued for expansion.
 - **Location discovery:** term 6 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

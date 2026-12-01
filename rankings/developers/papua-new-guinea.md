@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">10</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
@@ -282,7 +282,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/zuqongtech"><img src="https://avatars.githubusercontent.com/u/63514245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuqongtech"><b>Gideon Zozingao</b></a><br><sub>&#64;zuqongtech</sub></td>
+<td><a href="https://github.com/zuqongcoder"><img src="https://avatars.githubusercontent.com/u/63514245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuqongcoder"><b>Gideon Zozingao</b></a><br><sub>&#64;zuqongcoder</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td><sub>Port Moreby, Papua New Guinea</sub></td>
@@ -3873,7 +3873,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 549 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 3 of 68 in round 1.
+- **Location discovery:** term 6 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

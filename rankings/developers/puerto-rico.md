@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/darkoperator"><img src="https://avatars.githubusercontent.com/u/521246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkoperator"><b>Carlos Perez</b></a><br><sub>&#64;darkoperator</sub></td>
-<td align="right"><b>2,200</b></td>
+<td align="right"><b>2,201</b></td>
 <td align="right">97</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/jgmdev"><img src="https://avatars.githubusercontent.com/u/1702572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgmdev"><b>Jefferson González</b></a><br><sub>&#64;jgmdev</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">72</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
@@ -1682,17 +1682,17 @@
 </tr>
 <tr>
 <td align="right">238</td>
+<td><a href="https://github.com/Goodboycat"><img src="https://avatars.githubusercontent.com/u/93154307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goodboycat"><b>Goodboycat</b></a><br><sub>&#64;Goodboycat</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">29</td>
+<td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">239</td>
 <td><a href="https://github.com/johelpadilla"><img src="https://avatars.githubusercontent.com/u/9067460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johelpadilla"><b>Johel Padilla-Villanueva</b></a><br><sub>&#64;johelpadilla</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">239</td>
-<td><a href="https://github.com/Goodboycat"><img src="https://avatars.githubusercontent.com/u/93154307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goodboycat"><b>Goodboycat</b></a><br><sub>&#64;Goodboycat</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">26</td>
-<td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">240</td>

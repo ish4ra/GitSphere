@@ -3,9 +3,9 @@
 "mode": "developers",
 "methodologyVersion": "1.0.0",
 "country": {"code":"SX","name":"Sint Maarten","slug":"sint-maarten"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":27,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":10,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":27,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":10,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjkwNTgwMjIy","login":"SxMAbel","name":"SXM_ABEL","url":"https://github.com/SxMAbel","avatarUrl":"https://avatars.githubusercontent.com/u/90580222?s=80&v=4","followers":9,"publicRepos":19,"location":"Philipsburg, Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"U_kgDOBtayzg","login":"repro-code","name":"Maarten Plonk","url":"https://github.com/repro-code","avatarUrl":"https://avatars.githubusercontent.com/u/114733774?s=80&v=4","followers":3,"publicRepos":18,"location":"Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
@@ -14,9 +14,9 @@
   {"rank":5,"id":"MDQ6VXNlcjI2MzgzMDI5","login":"ccnicholls99","name":"Craig Nicholls","url":"https://github.com/ccnicholls99","avatarUrl":"https://avatars.githubusercontent.com/u/26383029?s=80&v=4","followers":0,"publicRepos":8,"location":"Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
   {"rank":6,"id":"U_kgDOCuCVFw","login":"sunshinepuku","name":null,"url":"https://github.com/sunshinepuku","avatarUrl":"https://avatars.githubusercontent.com/u/182490391?s=80&v=4","followers":0,"publicRepos":8,"location":"Sint Maarten (SX)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-30"},
   {"rank":7,"id":"MDQ6VXNlcjYwMDE1MDE=","login":"maartenSXM","name":"Maarten Koning","url":"https://github.com/maartenSXM","avatarUrl":"https://avatars.githubusercontent.com/u/6001501?s=80&v=4","followers":0,"publicRepos":7,"location":"Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
-  {"rank":8,"id":"U_kgDOCtH3ng","login":"loforeenanikefeed","name":null,"url":"https://github.com/loforeenanikefeed","avatarUrl":"https://avatars.githubusercontent.com/u/181532574?s=80&v=4","followers":0,"publicRepos":6,"location":"Sint-Maarten (SX)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-24"},
-  {"rank":9,"id":"U_kgDOCuA7gQ","login":"twittyobiron","name":null,"url":"https://github.com/twittyobiron","avatarUrl":"https://avatars.githubusercontent.com/u/182467457?s=80&v=4","followers":0,"publicRepos":6,"location":"Sint Maarten (SX)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-24"},
-  {"rank":10,"id":"U_kgDOCt_97Q","login":"frizythidden","name":null,"url":"https://github.com/frizythidden","avatarUrl":"https://avatars.githubusercontent.com/u/182451693?s=80&v=4","followers":0,"publicRepos":5,"location":"Sint-Maarten (SX)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-24"},
+  {"rank":8,"id":"U_kgDOCtH3ng","login":"loforeenanikefeed","name":null,"url":"https://github.com/loforeenanikefeed","avatarUrl":"https://avatars.githubusercontent.com/u/181532574?s=80&v=4","followers":0,"publicRepos":6,"location":"Sint-Maarten (SX)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-01"},
+  {"rank":9,"id":"U_kgDOCuA7gQ","login":"twittyobiron","name":null,"url":"https://github.com/twittyobiron","avatarUrl":"https://avatars.githubusercontent.com/u/182467457?s=80&v=4","followers":0,"publicRepos":6,"location":"Sint Maarten (SX)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-01"},
+  {"rank":10,"id":"U_kgDOCt_97Q","login":"frizythidden","name":null,"url":"https://github.com/frizythidden","avatarUrl":"https://avatars.githubusercontent.com/u/182451693?s=80&v=4","followers":0,"publicRepos":5,"location":"Sint-Maarten (SX)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-01"},
   {"rank":11,"id":"U_kgDOBgIrOQ","login":"steveduzanson","name":"Steve Duzanson","url":"https://github.com/steveduzanson","avatarUrl":"https://avatars.githubusercontent.com/u/100805433?s=80&v=4","followers":0,"publicRepos":5,"location":"Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
   {"rank":12,"id":"MDQ6VXNlcjEwNzgwOTQz","login":"dannyacosta","name":"Danny J. Acosta","url":"https://github.com/dannyacosta","avatarUrl":"https://avatars.githubusercontent.com/u/10780943?s=80&v=4","followers":0,"publicRepos":4,"location":"Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
   {"rank":13,"id":"U_kgDOCTIV6Q","login":"SleepyBunny24k","name":"SleepyBunny24k","url":"https://github.com/SleepyBunny24k","avatarUrl":"https://avatars.githubusercontent.com/u/154277353?s=80&v=4","followers":0,"publicRepos":4,"location":"Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-25"},
@@ -35,8 +35,8 @@
   {"rank":26,"id":"MDQ6VXNlcjUwMzI2Njc1","login":"neo115162","name":"Terrance Baptiste","url":"https://github.com/neo115162","avatarUrl":"https://avatars.githubusercontent.com/u/50326675?s=80&v=4","followers":0,"publicRepos":0,"location":"Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27"},
   {"rank":27,"id":"U_kgDODBSc8Q","login":"sxmcaesar","name":"Esexem","url":"https://github.com/sxmcaesar","avatarUrl":"https://avatars.githubusercontent.com/u/202677489?s=80&v=4","followers":0,"publicRepos":0,"location":"Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "8188f9eed2709754",
-"updatedAt": "2026-11-30T12:12:46.740Z",
+"contentHash": "f24eb6aa9185c698",
+"updatedAt": "2026-12-01T02:37:47.564Z",
 "verifiedOn": "2026-11-24",
-"generatedAt": "2026-11-30T12:12:46.740Z"
+"generatedAt": "2026-12-01T02:37:47.564Z"
 }

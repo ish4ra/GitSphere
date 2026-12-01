@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 27 Nov 2026 | <a href="../data/AL.json">JSON</a> |
+| 🟡 Provisional | **26** | 28 Nov 2026 | <a href="../data/AL.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/NiazMorshed2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiazMorshed2007/shadcn-tour"><b>NiazMorshed2007/shadcn-tour</b></a></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
@@ -189,6 +189,20 @@
 <td align="right">29</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/fadion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadion/Maneuver"><b>fadion/Maneuver</b></a><br><sub>Easily deploy Laravel projects via FTP or SFTP, using Git for versioning</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">26</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/edisonneza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edisonneza/jspdf-invoice-template"><b>edisonneza/jspdf-invoice-template</b></a><br><sub>PDF template created to generate invoices based on props object. Using jsPDF library.</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">43</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -197,8 +211,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 175 stars; 24 attributed candidates are tracked.
-- 61 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 170 stars; 26 attributed candidates are tracked.
+- 57 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

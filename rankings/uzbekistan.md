@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 27 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **41** | 28 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -157,14 +157,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/iva-agent"><b>smixs/iva-agent</b></a><br><sub>AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.</sub></td>
-<td align="right"><b>312</b></td>
-<td align="right">69</td>
+<td align="right"><b>315</b></td>
+<td align="right">70</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/python-darslar"><b>anvarnarz/python-darslar</b></a><br><sub>Dasturlash asoslari darslari</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">204</td>
 <td>Python</td>
 </tr>
@@ -294,6 +294,20 @@
 <td align="right">19</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/bexgboost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bexgboost/tricking-data-science"><b>bexgboost/tricking-data-science</b></a><br><sub>A book of subtle code tricks and gem resources for all things data, machine learning and deep learning.</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">29</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/Kitsune-App"><b>professorDeveloper/Kitsune-App</b></a><br><sub>An Android Anilist &amp; MAL client. Working With Apollo</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">8</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -302,8 +316,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 174 stars; 39 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 169 stars; 41 attributed candidates are tracked.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

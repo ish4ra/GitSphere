@@ -471,23 +471,23 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/dmoed"><img src="https://avatars.githubusercontent.com/u/5294187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmoed"><b>&lt;Don/&gt;</b></a><br><sub>&#64;dmoed</sub></td>
+<td><a href="https://github.com/Arnvvch"><img src="https://avatars.githubusercontent.com/u/72463249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnvvch"><b>Arnvvch</b></a><br><sub>&#64;Arnvvch</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">11</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/twilightlink64"><img src="https://avatars.githubusercontent.com/u/65262098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twilightlink64"><b>Twilightlink64</b></a><br><sub>&#64;twilightlink64</sub></td>
+<td><a href="https://github.com/dmoed"><img src="https://avatars.githubusercontent.com/u/5294187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmoed"><b>&lt;Don/&gt;</b></a><br><sub>&#64;dmoed</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">11</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/Arnvvch"><img src="https://avatars.githubusercontent.com/u/72463249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnvvch"><b>Arnvvch</b></a><br><sub>&#64;Arnvvch</sub></td>
+<td><a href="https://github.com/twilightlink64"><img src="https://avatars.githubusercontent.com/u/65262098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twilightlink64"><b>Twilightlink64</b></a><br><sub>&#64;twilightlink64</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
@@ -1843,7 +1843,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 259 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 7 of 33 in round 1.
+- **Location discovery:** term 10 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

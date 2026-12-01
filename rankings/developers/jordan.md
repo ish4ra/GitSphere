@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **424** | 23 Nov 2026 | <a href="../../data/developers/JO.json">JSON</a> |
+| 🟡 Provisional | **424** | 24 Nov 2026 | <a href="../../data/developers/JO.json">JSON</a> |
 
 </div>
 
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/OmarAzizi"><img src="https://avatars.githubusercontent.com/u/110500643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarAzizi"><b>Kryptonite</b></a><br><sub>&#64;OmarAzizi</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">41</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>

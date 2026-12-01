@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 23 Nov 2026 | <a href="../../data/contributors/AI.json">JSON</a> |
+| 🟡 Provisional | **10** | 24 Nov 2026 | <a href="../../data/contributors/AI.json">JSON</a> |
 
 </div>
 
@@ -43,6 +43,15 @@
 </tr>
 <tr>
 <td align="right">3</td>
+<td><a href="https://github.com/vincecate"><img src="https://avatars.githubusercontent.com/u/37512606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincecate"><b>Vincent Cate</b></a><br><sub>&#64;vincecate · 4 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">30</td>
+<td align="right">25</td>
+<td align="right">0</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/EdithmarTorres"><img src="https://avatars.githubusercontent.com/u/116964558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdithmarTorres"><b>Edithmar</b></a><br><sub>&#64;EdithmarTorres · 0 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">47</td>
@@ -51,22 +60,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/apasilacyans"><img src="https://avatars.githubusercontent.com/u/236508511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apasilacyans"><b>Antti Pasila</b></a><br><sub>&#64;apasilacyans · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">30</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/vincecate"><img src="https://avatars.githubusercontent.com/u/37512606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincecate"><b>Vincent Cate</b></a><br><sub>&#64;vincecate · 4 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">1</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">6</td>

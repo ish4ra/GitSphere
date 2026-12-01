@@ -5,15 +5,15 @@
 "country": {"code":"TD","name":"Chad","slug":"chad"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":180,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":125,"candidates":4,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":74,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":180,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":124,"candidates":4,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":74,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMjUzODEzMTg=","name":"adversarial-robustness-toolbox","nameWithOwner":"Trusted-AI/adversarial-robustness-toolbox","url":"https://github.com/Trusted-AI/adversarial-robustness-toolbox","description":"Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams","stars":6331,"forks":1359,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2018-03-15T14:40:43Z","pushedAt":"2026-11-27T10:08:17Z","archived":false,"owner":{"login":"Trusted-AI","name":"Trusted-AI","type":"Organization","url":"https://github.com/Trusted-AI","location":"IBM","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-28"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNDU3NjExMjM=","name":"AIF360","nameWithOwner":"Trusted-AI/AIF360","url":"https://github.com/Trusted-AI/AIF360","description":"A comprehensive set of fairness metrics for datasets and machine learning models, explanations for these metrics, and algorithms to mitigate bias in datasets a…","stars":2886,"forks":931,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2018-08-22T20:47:15Z","pushedAt":"2026-06-15T19:55:33Z","archived":false,"owner":{"login":"Trusted-AI","name":"Trusted-AI","type":"Organization","url":"https://github.com/Trusted-AI","location":"IBM","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-29"},
   {"rank":3,"id":"MDEwOlJlcG9zaXRvcnkxOTYzNDA5MDc=","name":"AIX360","nameWithOwner":"Trusted-AI/AIX360","url":"https://github.com/Trusted-AI/AIX360","description":"Interpretability and explainability of data and machine learning models","stars":1810,"forks":329,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2019-07-11T07:17:48Z","pushedAt":"2026-09-05T16:08:26Z","archived":false,"owner":{"login":"Trusted-AI","name":"Trusted-AI","type":"Organization","url":"https://github.com/Trusted-AI","location":"IBM","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-29"},
   {"rank":4,"id":"R_kgDOJRlHMw","name":"rust-book-es","nameWithOwner":"RustLangES/rust-book-es","url":"https://github.com/RustLangES/rust-book-es","description":"Libro oficial de Rust en traducido al Español por la comunidad!","stars":180,"forks":50,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2023-04-02T03:06:55Z","pushedAt":"2026-11-24T16:18:42Z","archived":false,"owner":{"login":"RustLangES","name":"RustLang en Español","type":"Organization","url":"https://github.com/RustLangES","location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "cbe21af04fdd242e",
-"updatedAt": "2026-11-30T12:12:46.740Z",
+"contentHash": "3ec52e1333ae448c",
+"updatedAt": "2026-12-01T02:37:47.564Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-30T12:12:46.740Z"
+"generatedAt": "2026-12-01T02:37:47.564Z"
 }

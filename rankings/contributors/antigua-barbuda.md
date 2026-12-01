@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 23 Nov 2026 | <a href="../../data/contributors/AG.json">JSON</a> |
+| 🟡 Provisional | **23** | 24 Nov 2026 | <a href="../../data/contributors/AG.json">JSON</a> |
 
 </div>
 
@@ -142,18 +142,18 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/autumnToT"><img src="https://avatars.githubusercontent.com/u/144826429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/autumnToT"><b>Autumn M. Charles</b></a><br><sub>&#64;autumnToT · 3 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">6</td>
+<td><a href="https://github.com/peyssoa"><img src="https://avatars.githubusercontent.com/u/20736070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peyssoa"><b>Christiane Celeste</b></a><br><sub>&#64;peyssoa · 24 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/peyssoa"><img src="https://avatars.githubusercontent.com/u/20736070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peyssoa"><b>Christiane Celeste</b></a><br><sub>&#64;peyssoa · 24 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">5</td>
+<td><a href="https://github.com/autumnToT"><img src="https://avatars.githubusercontent.com/u/144826429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/autumnToT"><b>Autumn M. Charles</b></a><br><sub>&#64;autumnToT · 3 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

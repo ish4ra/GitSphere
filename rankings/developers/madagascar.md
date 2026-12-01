@@ -163,24 +163,24 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Stephan30206"><img src="https://avatars.githubusercontent.com/u/184386435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephan30206"><b>Stéphan ANDRIAMITANTSOA</b></a><br><sub>&#64;Stephan30206</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">33</td>
-<td><sub>Antananarivo</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/tokyramarozaka"><img src="https://avatars.githubusercontent.com/u/101268219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokyramarozaka"><b>Tokimahery</b></a><br><sub>&#64;tokyramarozaka</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">131</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/LizkaRyan"><img src="https://avatars.githubusercontent.com/u/168926850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LizkaRyan"><b>Ryan</b></a><br><sub>&#64;LizkaRyan</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">25</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/Stephan30206"><img src="https://avatars.githubusercontent.com/u/184386435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephan30206"><b>Stéphan ANDRIAMITANTSOA</b></a><br><sub>&#64;Stephan30206</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">33</td>
+<td><sub>Antananarivo</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -324,16 +324,16 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/judicaelandria"><img src="https://avatars.githubusercontent.com/u/46365844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judicaelandria"><b>Judicael</b></a><br><sub>&#64;judicaelandria</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">107</td>
+<td><a href="https://github.com/HeryTal"><img src="https://avatars.githubusercontent.com/u/142089902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeryTal"><b>RAHERINIRINA Jocelyn</b></a><br><sub>&#64;HeryTal</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">32</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/HeryTal"><img src="https://avatars.githubusercontent.com/u/142089902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeryTal"><b>RAHERINIRINA Jocelyn</b></a><br><sub>&#64;HeryTal</sub></td>
+<td><a href="https://github.com/judicaelandria"><img src="https://avatars.githubusercontent.com/u/46365844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judicaelandria"><b>Judicael</b></a><br><sub>&#64;judicaelandria</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">31</td>
+<td align="right">107</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
@@ -520,17 +520,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/naojulius"><img src="https://avatars.githubusercontent.com/u/32788004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naojulius"><b>Nao Julius</b></a><br><sub>&#64;naojulius</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">36</td>
+<td><sub>Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/hbeanjarah"><img src="https://avatars.githubusercontent.com/u/55980797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hbeanjarah"><b>Be Anjara Houssen</b></a><br><sub>&#64;hbeanjarah</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">33</td>
 <td><sub>Antananarivo Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/naojulius"><img src="https://avatars.githubusercontent.com/u/32788004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naojulius"><b>Nao Julius</b></a><br><sub>&#64;naojulius</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">31</td>
-<td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>

@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Zangetsu38"><img src="https://avatars.githubusercontent.com/u/5261759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangetsu38"><b>Zangetsu</b></a><br><sub>&#64;Zangetsu38</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">8</td>
 <td><sub>French</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 23 Nov 2026 | <a href="../../data/developers/ER.json">JSON</a> |
+| 🟡 Provisional | **27** | 24 Nov 2026 | <a href="../../data/developers/ER.json">JSON</a> |
 
 </div>
 
@@ -149,69 +149,62 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Yuri4423"><img src="https://avatars.githubusercontent.com/u/307662243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yuri4423"><b>Georgina</b></a><br><sub>&#64;Yuri4423</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Nueva Eritrea</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/branskreelan"><img src="https://avatars.githubusercontent.com/u/183142817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/branskreelan"><b>branskreelan</b></a><br><sub>&#64;branskreelan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Eritrea (ER)</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/dawithax"><img src="https://avatars.githubusercontent.com/u/29952029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawithax"><b>Dawit Semere</b></a><br><sub>&#64;dawithax</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Eritrea</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/zeroprinmrzadrot"><img src="https://avatars.githubusercontent.com/u/182708569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeroprinmrzadrot"><b>zeroprinmrzadrot</b></a><br><sub>&#64;zeroprinmrzadrot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Eritrea (ER)</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/elpewpew"><img src="https://avatars.githubusercontent.com/u/129577468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpewpew"><b>elpewpew</b></a><br><sub>&#64;elpewpew</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Eritrea, papua nueva guinea 3</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/SamoneII"><img src="https://avatars.githubusercontent.com/u/25828947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamoneII"><b>Samuel</b></a><br><sub>&#64;SamoneII</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Eritrea</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/SiemMeb"><img src="https://avatars.githubusercontent.com/u/322962789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiemMeb"><b>Siem Mebrahtu</b></a><br><sub>&#64;SiemMeb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Eritrea</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/maryosu"><img src="https://avatars.githubusercontent.com/u/240302810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maryosu"><b>Mary</b></a><br><sub>&#64;maryosu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Eritrea</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/MAYDIMA"><img src="https://avatars.githubusercontent.com/u/71394717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAYDIMA"><b>MAYDIMA</b></a><br><sub>&#64;MAYDIMA</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>ERITREA</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Momochallange"><img src="https://avatars.githubusercontent.com/u/154280055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Momochallange"><b>Momochallange</b></a><br><sub>&#64;Momochallange</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -225,7 +218,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 28 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 27 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 12 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

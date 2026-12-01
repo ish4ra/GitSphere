@@ -5,7 +5,7 @@
 "country": {"code":"TZ","name":"Tanzania","slug":"tanzania"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":176,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":28,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":145,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":176,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":28,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":145,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzcyNzI1NDQ=","name":"3DTilesRendererJS","nameWithOwner":"NASA-AMMOS/3DTilesRendererJS","url":"https://github.com/NASA-AMMOS/3DTilesRendererJS","description":"Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f","stars":2549,"forks":437,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2020-01-30T17:59:39Z","pushedAt":"2026-11-11T09:50:28Z","archived":false,"owner":{"login":"NASA-AMMOS","name":"NASA Advanced Multi-Mission Operations System","type":"Organization","url":"https://github.com/NASA-AMMOS","location":"NASA","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk0MjU3MzE3MA==","name":"utron","nameWithOwner":"gernest/utron","url":"https://github.com/gernest/utron","description":"A lightweight MVC framework for Go(Golang)","stars":2209,"forks":145,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2015-09-16T07:55:54Z","pushedAt":"2018-10-28T20:04:59Z","archived":true,"owner":{"login":"gernest","name":"Geofrey Ernest","type":"User","url":"https://github.com/gernest","location":"Arusha, Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-29"},
@@ -36,8 +36,8 @@
   {"rank":27,"id":"MDEwOlJlcG9zaXRvcnkyOTk4NTc5NDE=","name":"Python-phonenumber-tracker-App","nameWithOwner":"Kalebu/Python-phonenumber-tracker-App","url":"https://github.com/Kalebu/Python-phonenumber-tracker-App","description":"Tracks location of a phone number with python","stars":182,"forks":73,"primaryLanguage":"Python","license":null,"createdAt":"2020-09-30T08:36:07Z","pushedAt":"2021-01-13T20:32:35Z","archived":false,"owner":{"login":"Kalebu","name":"Jordan Kalebu","type":"User","url":"https://github.com/Kalebu","location":"Dar es Salaam , Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-30"},
   {"rank":28,"id":"R_kgDOL_RG8g","name":"Lazack-Device","nameWithOwner":"Lazack28/Lazack-Device","url":"https://github.com/Lazack28/Lazack-Device","description":"𝐋𝐀𝐙𝐀𝐂𝐊 𝐌𝐃 𝐁𝐎𝐓 𝐂𝐑𝐄𝐀𝐓𝐄𝐃 𝐁𝐘 𝐋𝐀𝐙𝐀𝐂𝐊28 𝐅𝐄𝐄𝐋 𝐅𝐑𝐄𝐄 𝐓𝐎 𝐔𝐒𝐄 𝐈𝐓, 𝐅𝐎𝐑𝐊 𝐀𝐍𝐃 𝐆𝐈𝐕𝐄 𝐌𝐄 𝐀 𝐒𝐓𝐀𝐑 🌟","stars":176,"forks":374,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2024-05-22T19:23:51Z","pushedAt":"2025-12-09T11:14:42Z","archived":false,"owner":{"login":"Lazack28","name":"Lazack","type":"User","url":"https://github.com/Lazack28","location":"DODOMA","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "b99e884ab12add09",
-"updatedAt": "2026-11-30T12:12:46.740Z",
+"contentHash": "edf069480dfbabb6",
+"updatedAt": "2026-12-01T02:37:47.564Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-30T12:12:46.740Z"
+"generatedAt": "2026-12-01T02:37:47.564Z"
 }

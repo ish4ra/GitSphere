@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/obetancourthunicah"><img src="https://avatars.githubusercontent.com/u/10153724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obetancourthunicah"><b>Orlando J Betancourth Alvarenga</b></a><br><sub>&#64;obetancourthunicah</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">186</td>
+<td align="right"><b>236</b></td>
+<td align="right">187</td>
 <td><sub>Tegucigalpa Honduras</sub></td>
 </tr>
 <tr>

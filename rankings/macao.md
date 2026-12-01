@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 27 Nov 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **24** | 28 Nov 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -168,6 +168,27 @@
 <td align="right">17</td>
 <td>TeX</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/yczhou001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM"><b>yczhou001/Awesome-Diffusion-LLM</b></a><br><sub>paper list, tutorial, and nano code snippet for Diffusion Large Language Models.</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">16</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/Awesome-Scene-Change-Detection"><b>DoongLi/Awesome-Scene-Change-Detection</b></a><br><sub>This repo contains a curative list of scene change detection(SCD), including papers, videos, codes, and related website…</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">11</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/JacksonTai2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacksonTai2007/cc-unlock"><b>JacksonTai2007/cc-unlock</b></a></td>
+<td align="right"><b>169</b></td>
+<td align="right">23</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,7 +197,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 175 stars; 21 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 169 stars; 24 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

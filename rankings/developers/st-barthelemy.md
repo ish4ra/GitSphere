@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 23 Nov 2026 | <a href="../../data/developers/BL.json">JSON</a> |
+| 🟡 Provisional | **11** | 24 Nov 2026 | <a href="../../data/developers/BL.json">JSON</a> |
 
 </div>
 
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><a href="https://github.com/Moxxie-GIT"><img src="https://avatars.githubusercontent.com/u/68204117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moxxie-GIT"><b>Moxxie</b></a><br><sub>&#64;Moxxie-GIT</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">2</td>
+<td align="right">4</td>
 <td><sub>Saint Barthélemy</sub></td>
 </tr>
 <tr>

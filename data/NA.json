@@ -5,14 +5,14 @@
 "country": {"code":"NA","name":"Namibia","slug":"namibia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":176,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":111,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":91,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":176,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":91,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1NTczMzgyNg==","name":"ebook","nameWithOwner":"dolotech/ebook","url":"https://github.com/dolotech/ebook","description":"学习资料","stars":2096,"forks":743,"primaryLanguage":"Vim Script","license":null,"createdAt":"2016-04-07T23:03:04Z","pushedAt":"2021-12-02T03:11:16Z","archived":false,"owner":{"login":"dolotech","name":"photo","type":"User","url":"https://github.com/dolotech","location":"photo","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"R_kgDOL-7ZRg","name":"BossZhiPin_Job_Search","nameWithOwner":"longsizhuo/BossZhiPin_Job_Search","url":"https://github.com/longsizhuo/BossZhiPin_Job_Search","description":"BOSS直聘自动打招呼工具——自动过滤非相关岗位","stars":223,"forks":29,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-05-22T05:39:22Z","pushedAt":"2026-10-31T08:44:02Z","archived":false,"owner":{"login":"longsizhuo","name":"Siz Long","type":"User","url":"https://github.com/longsizhuo","location":"Aus","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-29"},
   {"rank":3,"id":"MDEwOlJlcG9zaXRvcnkxMjkxMjM4ODQ=","name":"Texas-Hold-em-Poker","nameWithOwner":"dolotech/Texas-Hold-em-Poker","url":"https://github.com/dolotech/Texas-Hold-em-Poker","description":"德州扑克服务器Go实现","stars":176,"forks":64,"primaryLanguage":"Go","license":null,"createdAt":"2018-04-11T16:38:10Z","pushedAt":"2018-05-31T06:35:52Z","archived":false,"owner":{"login":"dolotech","name":"photo","type":"User","url":"https://github.com/dolotech","location":"photo","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "00745edcc75966dc",
-"updatedAt": "2026-11-30T12:12:46.740Z",
+"contentHash": "03b6ce6e1b47973d",
+"updatedAt": "2026-12-01T02:37:47.564Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-11-30T12:12:46.740Z"
+"generatedAt": "2026-12-01T02:37:47.564Z"
 }

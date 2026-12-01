@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 27 Nov 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **15** | 28 Nov 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/hikmah-academic-quarto"><b>andrewheiss/hikmah-academic-quarto</b></a><br><sub>A set of nice Quarto templates</sub></td>
 <td align="right"><b>292</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td>Typst</td>
 </tr>
 <tr>
@@ -105,6 +105,27 @@
 <td align="right">25</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/DefenseEvasionTechniques"><b>Offensive-Panda/DefenseEvasionTechniques</b></a><br><sub>This comprehensive and central repository is designed for cybersecurity enthusiasts, researchers, and professionals see…</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">30</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/Refresh-Token-Next-Auth"><b>vahid-nejad/Refresh-Token-Next-Auth</b></a></td>
+<td align="right"><b>169</b></td>
+<td align="right">25</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/llmxcpg"><b>qcri/llmxcpg</b></a><br><sub>Source code for LLMxCPG paper</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">25</td>
+<td>Jupyter Notebook</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 188 stars; 12 attributed candidates are tracked.
-- 68 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 167 stars; 15 attributed candidates are tracked.
+- 63 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

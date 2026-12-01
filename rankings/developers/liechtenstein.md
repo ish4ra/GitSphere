@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **254** | 23 Nov 2026 | <a href="../../data/developers/LI.json">JSON</a> |
+| 🟡 Provisional | **253** | 23 Nov 2026 | <a href="../../data/developers/LI.json">JSON</a> |
 
 </div>
 
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/xenok69"><img src="https://avatars.githubusercontent.com/u/97119602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xenok69"><b>xenok1</b></a><br><sub>&#64;xenok69</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
@@ -912,31 +912,31 @@
 </tr>
 <tr>
 <td align="right">128</td>
+<td><a href="https://github.com/tinur5"><img src="https://avatars.githubusercontent.com/u/4281458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinur5"><b>mgdev</b></a><br><sub>&#64;tinur5</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">9</td>
+<td><sub>Liechtenstein</sub></td>
+</tr>
+<tr>
+<td align="right">129</td>
 <td><a href="https://github.com/FurryMAO"><img src="https://avatars.githubusercontent.com/u/115504808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurryMAO"><b>毛毛怪</b></a><br><sub>&#64;FurryMAO</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/sanyalelizabet"><img src="https://avatars.githubusercontent.com/u/44682392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanyalelizabet"><b>Elizabet Sanyal</b></a><br><sub>&#64;sanyalelizabet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/theezachyg"><img src="https://avatars.githubusercontent.com/u/212582811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theezachyg"><b>Zachariah Green</b></a><br><sub>&#64;theezachyg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Vaduz, Liechtenstein</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/tinur5"><img src="https://avatars.githubusercontent.com/u/4281458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinur5"><b>mgdev</b></a><br><sub>&#64;tinur5</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
 <td align="right">132</td>
@@ -1052,748 +1052,741 @@
 </tr>
 <tr>
 <td align="right">148</td>
-<td><a href="https://github.com/TheisSimonsen"><img src="https://avatars.githubusercontent.com/u/29035189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheisSimonsen"><b>Theis Simonsen</b></a><br><sub>&#64;TheisSimonsen</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Liechtenstein</sub></td>
-</tr>
-<tr>
-<td align="right">149</td>
 <td><a href="https://github.com/thomasoehri"><img src="https://avatars.githubusercontent.com/u/18571472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasoehri"><b>Thomas Oehri</b></a><br><sub>&#64;thomasoehri</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">149</td>
 <td><a href="https://github.com/VengeanceDivine"><img src="https://avatars.githubusercontent.com/u/134137707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VengeanceDivine"><b>d+&#95;+b</b></a><br><sub>&#64;VengeanceDivine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">150</td>
 <td><a href="https://github.com/Zazaniel"><img src="https://avatars.githubusercontent.com/u/159760138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zazaniel"><b>Daniel</b></a><br><sub>&#64;Zazaniel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Triesen</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">151</td>
 <td><a href="https://github.com/123-Marco"><img src="https://avatars.githubusercontent.com/u/237196143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/123-Marco"><b>Marco</b></a><br><sub>&#64;123-Marco</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">152</td>
 <td><a href="https://github.com/alaure"><img src="https://avatars.githubusercontent.com/u/4420976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaure"><b>Adrian Laurence</b></a><br><sub>&#64;alaure</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">153</td>
 <td><a href="https://github.com/AndreewAK"><img src="https://avatars.githubusercontent.com/u/165080715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreewAK"><b>Andrew Krivonosov</b></a><br><sub>&#64;AndreewAK</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">154</td>
 <td><a href="https://github.com/cff243698"><img src="https://avatars.githubusercontent.com/u/44964940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cff243698"><b>Pinkie O&#39;Hara</b></a><br><sub>&#64;cff243698</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>4107 ,Kertzmann Ridges ,Alysaberg ,Washington ,…</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">155</td>
 <td><a href="https://github.com/coobx"><img src="https://avatars.githubusercontent.com/u/16610854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coobx"><b>Coobx</b></a><br><sub>&#64;coobx</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Balzers, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">156</td>
 <td><a href="https://github.com/Denise5151"><img src="https://avatars.githubusercontent.com/u/82455065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denise5151"><b>Denise da Cruz Campitelli</b></a><br><sub>&#64;Denise5151</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">157</td>
 <td><a href="https://github.com/enttechnologies"><img src="https://avatars.githubusercontent.com/u/130492170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enttechnologies"><b>Entity</b></a><br><sub>&#64;enttechnologies</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">158</td>
 <td><a href="https://github.com/GuerreroAzteca"><img src="https://avatars.githubusercontent.com/u/17184159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuerreroAzteca"><b>Adrian Bettag</b></a><br><sub>&#64;GuerreroAzteca</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Vaduz, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">159</td>
 <td><a href="https://github.com/Innovationscoach"><img src="https://avatars.githubusercontent.com/u/83532974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Innovationscoach"><b>Uwe Seeske</b></a><br><sub>&#64;Innovationscoach</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Ruggell, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">160</td>
 <td><a href="https://github.com/Khithar"><img src="https://avatars.githubusercontent.com/u/56253988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khithar"><b>Palu</b></a><br><sub>&#64;Khithar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">161</td>
 <td><a href="https://github.com/lucamcwood"><img src="https://avatars.githubusercontent.com/u/96908267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucamcwood"><b>lucamcwood</b></a><br><sub>&#64;lucamcwood</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">162</td>
 <td><a href="https://github.com/MahshidNK"><img src="https://avatars.githubusercontent.com/u/90500432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahshidNK"><b>Mahshid Narimani Kenari</b></a><br><sub>&#64;MahshidNK</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">163</td>
 <td><a href="https://github.com/danielkaufmann"><img src="https://avatars.githubusercontent.com/u/7673677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkaufmann"><b>danielkaufmann</b></a><br><sub>&#64;danielkaufmann</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">164</td>
 <td><a href="https://github.com/DaniM05"><img src="https://avatars.githubusercontent.com/u/237191147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaniM05"><b>Dani Manevich</b></a><br><sub>&#64;DaniM05</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
+<td align="right">165</td>
 <td><a href="https://github.com/doriumteam"><img src="https://avatars.githubusercontent.com/u/36530286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doriumteam"><b>Kurt</b></a><br><sub>&#64;doriumteam</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Vaduz, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">167</td>
+<td align="right">166</td>
 <td><a href="https://github.com/enginmon"><img src="https://avatars.githubusercontent.com/u/31434924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enginmon"><b>Engin Can Erköseoglu</b></a><br><sub>&#64;enginmon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">168</td>
+<td align="right">167</td>
 <td><a href="https://github.com/Faiint"><img src="https://avatars.githubusercontent.com/u/5764279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faiint"><b>Maximilian Meyer</b></a><br><sub>&#64;Faiint</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">169</td>
+<td align="right">168</td>
 <td><a href="https://github.com/fschadler"><img src="https://avatars.githubusercontent.com/u/72598616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fschadler"><b>Florin Schädler</b></a><br><sub>&#64;fschadler</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">170</td>
+<td align="right">169</td>
 <td><a href="https://github.com/HardySch"><img src="https://avatars.githubusercontent.com/u/46487325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HardySch"><b>Hardy</b></a><br><sub>&#64;HardySch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">171</td>
+<td align="right">170</td>
 <td><a href="https://github.com/IF-BZ"><img src="https://avatars.githubusercontent.com/u/120166318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IF-BZ"><b>Bernhard Zoebl</b></a><br><sub>&#64;IF-BZ</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">172</td>
+<td align="right">171</td>
 <td><a href="https://github.com/innoforce-dev"><img src="https://avatars.githubusercontent.com/u/20574773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innoforce-dev"><b>INNOFORCE DEV</b></a><br><sub>&#64;innoforce-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">173</td>
+<td align="right">172</td>
 <td><a href="https://github.com/insolutionat"><img src="https://avatars.githubusercontent.com/u/22842317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/insolutionat"><b>Elrico Tschann</b></a><br><sub>&#64;insolutionat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">174</td>
+<td align="right">173</td>
 <td><a href="https://github.com/jabba79"><img src="https://avatars.githubusercontent.com/u/1337049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jabba79"><b>Stefan Neyer</b></a><br><sub>&#64;jabba79</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>LIECHTENSTEIN</sub></td>
 </tr>
 <tr>
-<td align="right">175</td>
+<td align="right">174</td>
 <td><a href="https://github.com/jb-1337"><img src="https://avatars.githubusercontent.com/u/91141026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jb-1337"><b>jb-1337</b></a><br><sub>&#64;jb-1337</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Vaduz, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">176</td>
+<td align="right">175</td>
 <td><a href="https://github.com/jbaertsc"><img src="https://avatars.githubusercontent.com/u/32170776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbaertsc"><b>Julian Bärtschi</b></a><br><sub>&#64;jbaertsc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Vaduz, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">177</td>
+<td align="right">176</td>
 <td><a href="https://github.com/magnat-fund"><img src="https://avatars.githubusercontent.com/u/255158196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magnat-fund"><b>MAGNAT</b></a><br><sub>&#64;magnat-fund</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">178</td>
+<td align="right">177</td>
 <td><a href="https://github.com/manuel-stadelmann"><img src="https://avatars.githubusercontent.com/u/77914943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuel-stadelmann"><b>Manuel Stadelmann</b></a><br><sub>&#64;manuel-stadelmann</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">179</td>
+<td align="right">178</td>
 <td><a href="https://github.com/martinbundschuh2017"><img src="https://avatars.githubusercontent.com/u/31408387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinbundschuh2017"><b>Martin Bundschuh</b></a><br><sub>&#64;martinbundschuh2017</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">180</td>
+<td align="right">179</td>
 <td><a href="https://github.com/namua12"><img src="https://avatars.githubusercontent.com/u/63704159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/namua12"><b>Tobias Beck</b></a><br><sub>&#64;namua12</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">181</td>
+<td align="right">180</td>
 <td><a href="https://github.com/pathwrit"><img src="https://avatars.githubusercontent.com/u/269493550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pathwrit"><b>pathwrit</b></a><br><sub>&#64;pathwrit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">182</td>
+<td align="right">181</td>
 <td><a href="https://github.com/RedBlueCrown"><img src="https://avatars.githubusercontent.com/u/174655627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedBlueCrown"><b>MaGra</b></a><br><sub>&#64;RedBlueCrown</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
+<td align="right">182</td>
 <td><a href="https://github.com/ritter1"><img src="https://avatars.githubusercontent.com/u/43343003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritter1"><b>Marcel Ritter</b></a><br><sub>&#64;ritter1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">184</td>
+<td align="right">183</td>
 <td><a href="https://github.com/Slyear"><img src="https://avatars.githubusercontent.com/u/94637777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Slyear"><b>Levin</b></a><br><sub>&#64;Slyear</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">184</td>
 <td><a href="https://github.com/trendda"><img src="https://avatars.githubusercontent.com/u/44479332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trendda"><b>Alex Berezovskyi</b></a><br><sub>&#64;trendda</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">185</td>
 <td><a href="https://github.com/w512work"><img src="https://avatars.githubusercontent.com/u/126255998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w512work"><b>w512work</b></a><br><sub>&#64;w512work</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">186</td>
 <td><a href="https://github.com/xArchitekt"><img src="https://avatars.githubusercontent.com/u/256471745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xArchitekt"><b>Emmanuel Leonidas</b></a><br><sub>&#64;xArchitekt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>LIECHTENSTEIN</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">187</td>
 <td><a href="https://github.com/01001110011001010110111101111000"><img src="https://avatars.githubusercontent.com/u/124503721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/01001110011001010110111101111000"><b>Neox</b></a><br><sub>&#64;01001110011001010110111101111000</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
+<td align="right">188</td>
 <td><a href="https://github.com/Adensys-code"><img src="https://avatars.githubusercontent.com/u/316952747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adensys-code"><b>Adensys-code</b></a><br><sub>&#64;Adensys-code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Triesen, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">190</td>
+<td align="right">189</td>
 <td><a href="https://github.com/AlexWiese98"><img src="https://avatars.githubusercontent.com/u/237190515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexWiese98"><b>AlexanderWiesenegger</b></a><br><sub>&#64;AlexWiese98</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">191</td>
+<td align="right">190</td>
 <td><a href="https://github.com/alperenm28"><img src="https://avatars.githubusercontent.com/u/112067227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alperenm28"><b>Alperen Mertek</b></a><br><sub>&#64;alperenm28</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">192</td>
+<td align="right">191</td>
 <td><a href="https://github.com/arndgross"><img src="https://avatars.githubusercontent.com/u/230259119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arndgross"><b>A. Groß</b></a><br><sub>&#64;arndgross</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">193</td>
+<td align="right">192</td>
 <td><a href="https://github.com/BE-WID"><img src="https://avatars.githubusercontent.com/u/204866224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BE-WID"><b>Bernhard Widmann</b></a><br><sub>&#64;BE-WID</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">194</td>
+<td align="right">193</td>
 <td><a href="https://github.com/bernaspmpsconvexis"><img src="https://avatars.githubusercontent.com/u/223898761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernaspmpsconvexis"><b>Bernardo Pinto Machado Portugal Sequeira</b></a><br><sub>&#64;bernaspmpsconvexis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">195</td>
+<td align="right">194</td>
 <td><a href="https://github.com/bonyf"><img src="https://avatars.githubusercontent.com/u/31012240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonyf"><b>Sven Delmoitié</b></a><br><sub>&#64;bonyf</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">196</td>
+<td align="right">195</td>
 <td><a href="https://github.com/CryptoPhD"><img src="https://avatars.githubusercontent.com/u/50886229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CryptoPhD"><b>Demelza</b></a><br><sub>&#64;CryptoPhD</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">197</td>
+<td align="right">196</td>
 <td><a href="https://github.com/cryptostable"><img src="https://avatars.githubusercontent.com/u/107893904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cryptostable"><b>cryptostable</b></a><br><sub>&#64;cryptostable</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">198</td>
+<td align="right">197</td>
 <td><a href="https://github.com/deonberishaa"><img src="https://avatars.githubusercontent.com/u/332982623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deonberishaa"><b>Deon</b></a><br><sub>&#64;deonberishaa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">198</td>
 <td><a href="https://github.com/DjoHaj"><img src="https://avatars.githubusercontent.com/u/285510421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DjoHaj"><b>Hajer Ben Ghalloum</b></a><br><sub>&#64;DjoHaj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">199</td>
 <td><a href="https://github.com/ERMESH-Coop"><img src="https://avatars.githubusercontent.com/u/345928958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ERMESH-Coop"><b>Pieter van Ysseldijk</b></a><br><sub>&#64;ERMESH-Coop</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">200</td>
 <td><a href="https://github.com/eternalyst-architect"><img src="https://avatars.githubusercontent.com/u/287751316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eternalyst-architect"><b>Robert Seyfert</b></a><br><sub>&#64;eternalyst-architect</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">201</td>
 <td><a href="https://github.com/eternalyst-cto"><img src="https://avatars.githubusercontent.com/u/276088128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eternalyst-cto"><b>CTO &#124; Eternalyst AG</b></a><br><sub>&#64;eternalyst-cto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">202</td>
 <td><a href="https://github.com/fabirueh"><img src="https://avatars.githubusercontent.com/u/130294081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabirueh"><b>Fabian Rührnschopf</b></a><br><sub>&#64;fabirueh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vaduz, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">203</td>
 <td><a href="https://github.com/floriangopp"><img src="https://avatars.githubusercontent.com/u/158145492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/floriangopp"><b>Florian Gopp</b></a><br><sub>&#64;floriangopp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Ruggell, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">204</td>
 <td><a href="https://github.com/franzallmayer"><img src="https://avatars.githubusercontent.com/u/197755314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franzallmayer"><b>franzallmayer</b></a><br><sub>&#64;franzallmayer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">205</td>
 <td><a href="https://github.com/gerhard-DCE"><img src="https://avatars.githubusercontent.com/u/70505585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerhard-DCE"><b>Gerhard Schober</b></a><br><sub>&#64;gerhard-DCE</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">207</td>
+<td align="right">206</td>
 <td><a href="https://github.com/GH0ST74"><img src="https://avatars.githubusercontent.com/u/131298951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GH0ST74"><b>Janarthan Gnanaselvam</b></a><br><sub>&#64;GH0ST74</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">208</td>
+<td align="right">207</td>
 <td><a href="https://github.com/herm89"><img src="https://avatars.githubusercontent.com/u/39286357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/herm89"><b>Herm Banzer</b></a><br><sub>&#64;herm89</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
+<td align="right">208</td>
 <td><a href="https://github.com/herrvogt"><img src="https://avatars.githubusercontent.com/u/61734017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/herrvogt"><b>herrvogt</b></a><br><sub>&#64;herrvogt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">210</td>
+<td align="right">209</td>
 <td><a href="https://github.com/hmoritz"><img src="https://avatars.githubusercontent.com/u/9659227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmoritz"><b>hmoritz</b></a><br><sub>&#64;hmoritz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">210</td>
 <td><a href="https://github.com/interumaki"><img src="https://avatars.githubusercontent.com/u/282585356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/interumaki"><b>Anton Kikels</b></a><br><sub>&#64;interumaki</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Schaan, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">211</td>
 <td><a href="https://github.com/jessschaedler-glitch"><img src="https://avatars.githubusercontent.com/u/269389042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jessschaedler-glitch"><b>Jess-Glitch</b></a><br><sub>&#64;jessschaedler-glitch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">212</td>
 <td><a href="https://github.com/JharaNet"><img src="https://avatars.githubusercontent.com/u/69868247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JharaNet"><b>Jhara</b></a><br><sub>&#64;JharaNet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">213</td>
 <td><a href="https://github.com/JohnnyTribi"><img src="https://avatars.githubusercontent.com/u/145910144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnnyTribi"><b>JohnnyTribi</b></a><br><sub>&#64;JohnnyTribi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">214</td>
 <td><a href="https://github.com/kitaputa"><img src="https://avatars.githubusercontent.com/u/109126926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitaputa"><b>kitaputa</b></a><br><sub>&#64;kitaputa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">215</td>
 <td><a href="https://github.com/LarianTech"><img src="https://avatars.githubusercontent.com/u/95140063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LarianTech"><b>LarianTech</b></a><br><sub>&#64;LarianTech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">216</td>
 <td><a href="https://github.com/Lazybone666"><img src="https://avatars.githubusercontent.com/u/10507512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lazybone666"><b>Lazybone666</b></a><br><sub>&#64;Lazybone666</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">217</td>
 <td><a href="https://github.com/liech86"><img src="https://avatars.githubusercontent.com/u/60328395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liech86"><b>liech86</b></a><br><sub>&#64;liech86</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">219</td>
+<td align="right">218</td>
 <td><a href="https://github.com/LieGEOruad"><img src="https://avatars.githubusercontent.com/u/94849096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LieGEOruad"><b>Andre R.</b></a><br><sub>&#64;LieGEOruad</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">220</td>
+<td align="right">219</td>
 <td><a href="https://github.com/Lonszalke"><img src="https://avatars.githubusercontent.com/u/268837382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lonszalke"><b>Ola Skowronska</b></a><br><sub>&#64;Lonszalke</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">221</td>
+<td align="right">220</td>
 <td><a href="https://github.com/m4r1y4s3m4n"><img src="https://avatars.githubusercontent.com/u/169453109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m4r1y4s3m4n"><b>Maria Semenova</b></a><br><sub>&#64;m4r1y4s3m4n</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">221</td>
 <td><a href="https://github.com/manawel"><img src="https://avatars.githubusercontent.com/u/112688351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manawel"><b>Manawel</b></a><br><sub>&#64;manawel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">222</td>
 <td><a href="https://github.com/MarcelPortmann73"><img src="https://avatars.githubusercontent.com/u/199393329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcelPortmann73"><b>Marcel Portmann</b></a><br><sub>&#64;MarcelPortmann73</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">223</td>
 <td><a href="https://github.com/markussprenger-plugin-engineering"><img src="https://avatars.githubusercontent.com/u/357760452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markussprenger-plugin-engineering"><b>Markus Sprenger</b></a><br><sub>&#64;markussprenger-plugin-engineering</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">224</td>
 <td><a href="https://github.com/marvindelgardo"><img src="https://avatars.githubusercontent.com/u/199357393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marvindelgardo"><b>Marvin Delgardo</b></a><br><sub>&#64;marvindelgardo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">226</td>
+<td align="right">225</td>
 <td><a href="https://github.com/MikeLiechtenstein"><img src="https://avatars.githubusercontent.com/u/89464913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeLiechtenstein"><b>Michael Schmid</b></a><br><sub>&#64;MikeLiechtenstein</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">227</td>
+<td align="right">226</td>
 <td><a href="https://github.com/monrjas"><img src="https://avatars.githubusercontent.com/u/151677811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monrjas"><b>Jason Monroe</b></a><br><sub>&#64;monrjas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Schann, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">228</td>
+<td align="right">227</td>
 <td><a href="https://github.com/montymetzger"><img src="https://avatars.githubusercontent.com/u/33631964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/montymetzger"><b>Monty C. M. Metzger</b></a><br><sub>&#64;montymetzger</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">229</td>
+<td align="right">228</td>
 <td><a href="https://github.com/mrTF007"><img src="https://avatars.githubusercontent.com/u/260431457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrTF007"><b>mrTF007</b></a><br><sub>&#64;mrTF007</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">230</td>
+<td align="right">229</td>
 <td><a href="https://github.com/Muaddib64"><img src="https://avatars.githubusercontent.com/u/34340527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muaddib64"><b>Paul Atreides</b></a><br><sub>&#64;Muaddib64</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">231</td>
+<td align="right">230</td>
 <td><a href="https://github.com/nfsparq"><img src="https://avatars.githubusercontent.com/u/75387831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nfsparq"><b>Niklas Frick</b></a><br><sub>&#64;nfsparq</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">232</td>
+<td align="right">231</td>
 <td><a href="https://github.com/noahgassner"><img src="https://avatars.githubusercontent.com/u/19287731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahgassner"><b>Noah Gassner</b></a><br><sub>&#64;noahgassner</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">233</td>
+<td align="right">232</td>
 <td><a href="https://github.com/norbert-seeger-liechtenstein"><img src="https://avatars.githubusercontent.com/u/279898429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norbert-seeger-liechtenstein"><b>Norbert Seeger Liechtenstein</b></a><br><sub>&#64;norbert-seeger-liechtenstein</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">234</td>
+<td align="right">233</td>
 <td><a href="https://github.com/palemorrow"><img src="https://avatars.githubusercontent.com/u/344564797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/palemorrow"><b>palemorrow</b></a><br><sub>&#64;palemorrow</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vaduz, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">235</td>
+<td align="right">234</td>
 <td><a href="https://github.com/PeterRitzer"><img src="https://avatars.githubusercontent.com/u/7883920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterRitzer"><b>Peter Ritzer</b></a><br><sub>&#64;PeterRitzer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">236</td>
+<td align="right">235</td>
 <td><a href="https://github.com/philippwittwer"><img src="https://avatars.githubusercontent.com/u/100412729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philippwittwer"><b>Philipp Wittwer</b></a><br><sub>&#64;philippwittwer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">237</td>
+<td align="right">236</td>
 <td><a href="https://github.com/phios-daniel-mueller"><img src="https://avatars.githubusercontent.com/u/264129017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phios-daniel-mueller"><b>Daniel Müller</b></a><br><sub>&#64;phios-daniel-mueller</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Ruggell, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">238</td>
+<td align="right">237</td>
 <td><a href="https://github.com/PLDevelopment"><img src="https://avatars.githubusercontent.com/u/16877338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PLDevelopment"><b>PL DEV</b></a><br><sub>&#64;PLDevelopment</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">239</td>
+<td align="right">238</td>
 <td><a href="https://github.com/Plectar"><img src="https://avatars.githubusercontent.com/u/116709062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Plectar"><b>Plectar</b></a><br><sub>&#64;Plectar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">240</td>
+<td align="right">239</td>
 <td><a href="https://github.com/possessivamaluca"><img src="https://avatars.githubusercontent.com/u/113320576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/possessivamaluca"><b>possessivamaluca</b></a><br><sub>&#64;possessivamaluca</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">241</td>
+<td align="right">240</td>
 <td><a href="https://github.com/punkt3"><img src="https://avatars.githubusercontent.com/u/46073845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/punkt3"><b>Alfred Halbeisen</b></a><br><sub>&#64;punkt3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">242</td>
+<td align="right">241</td>
 <td><a href="https://github.com/SeanKoch"><img src="https://avatars.githubusercontent.com/u/37137820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeanKoch"><b>Sean Koch</b></a><br><sub>&#64;SeanKoch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">242</td>
 <td><a href="https://github.com/sgroeschel"><img src="https://avatars.githubusercontent.com/u/169891376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgroeschel"><b>Sven Gröschel</b></a><br><sub>&#64;sgroeschel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">243</td>
 <td><a href="https://github.com/ShoaibAshraf9909"><img src="https://avatars.githubusercontent.com/u/248349448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShoaibAshraf9909"><b>Shoaib Ashraf</b></a><br><sub>&#64;ShoaibAshraf9909</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">244</td>
 <td><a href="https://github.com/SitewalkAdmin"><img src="https://avatars.githubusercontent.com/u/130749495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SitewalkAdmin"><b>Sitewalk</b></a><br><sub>&#64;SitewalkAdmin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">245</td>
 <td><a href="https://github.com/SkuLzi"><img src="https://avatars.githubusercontent.com/u/240081702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SkuLzi"><b>Violence</b></a><br><sub>&#64;SkuLzi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">247</td>
+<td align="right">246</td>
 <td><a href="https://github.com/SmartPlacesProtocol"><img src="https://avatars.githubusercontent.com/u/89640589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SmartPlacesProtocol"><b>SmartPlacesProtocol.io</b></a><br><sub>&#64;SmartPlacesProtocol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">248</td>
+<td align="right">247</td>
 <td><a href="https://github.com/stevenschubert"><img src="https://avatars.githubusercontent.com/u/45174234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevenschubert"><b>stevenschubert</b></a><br><sub>&#64;stevenschubert</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">249</td>
+<td align="right">248</td>
 <td><a href="https://github.com/stevezimmer"><img src="https://avatars.githubusercontent.com/u/29943628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevezimmer"><b>Steve Zimmer</b></a><br><sub>&#64;stevezimmer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">249</td>
 <td><a href="https://github.com/sto-io-market-com"><img src="https://avatars.githubusercontent.com/u/1327931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sto-io-market-com"><b>Thomas Stocker</b></a><br><sub>&#64;sto-io-market-com</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">250</td>
 <td><a href="https://github.com/stromer71-cmd"><img src="https://avatars.githubusercontent.com/u/253907906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stromer71-cmd"><b>Kami Blues</b></a><br><sub>&#64;stromer71-cmd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">251</td>
 <td><a href="https://github.com/svesa"><img src="https://avatars.githubusercontent.com/u/3844307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svesa"><b>Sven Sauter</b></a><br><sub>&#64;svesa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">253</td>
+<td align="right">252</td>
 <td><a href="https://github.com/tomschaepper"><img src="https://avatars.githubusercontent.com/u/15275738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomschaepper"><b>tomschaepper</b></a><br><sub>&#64;tomschaepper</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">254</td>
+<td align="right">253</td>
 <td><a href="https://github.com/Zombie-Ciao"><img src="https://avatars.githubusercontent.com/u/12533154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zombie-Ciao"><b>Jerik Eakins</b></a><br><sub>&#64;Zombie-Ciao</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -1807,7 +1800,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 254 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 253 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 8 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

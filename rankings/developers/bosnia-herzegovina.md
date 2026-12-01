@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **421** | 24 Nov 2026 | <a href="../../data/developers/BA.json">JSON</a> |
+| 🟡 Provisional | **421** | 25 Nov 2026 | <a href="../../data/developers/BA.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/izzetfurkancari"><img src="https://avatars.githubusercontent.com/u/99566878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izzetfurkancari"><b>izzetfurkancari</b></a><br><sub>&#64;izzetfurkancari</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">55</td>
 <td><sub>Bosnia</sub></td>
 </tr>
@@ -648,7 +648,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/armanossiloko"><img src="https://avatars.githubusercontent.com/u/16511442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armanossiloko"><b>Arman Ossi Loko</b></a><br><sub>&#64;armanossiloko</sub></td>
 <td align="right"><b>27</b></td>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><sub>Bugojno, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>

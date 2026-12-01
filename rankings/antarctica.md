@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 27 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **67** | 28 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/ghidra-nativeaot"><b>Washi1337/ghidra-nativeaot</b></a><br><sub>Ghidra .NET Native AOT Analyzer Plugin</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">49</td>
 <td>Java</td>
 </tr>
@@ -476,6 +476,20 @@
 <td align="right">14</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/curveresearch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curveresearch/curvesim"><b>curveresearch/curvesim</b></a><br><sub>Simulates Curve Finance pools</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">33</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kromgo"><b>home-operations/kromgo</b></a><br><sub>Build badges and graphs from PromQL and share them in your READMEs</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">8</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -484,7 +498,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 175 stars; 65 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 166 stars; 67 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

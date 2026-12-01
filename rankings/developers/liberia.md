@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **827** | 23 Nov 2026 | <a href="../../data/developers/LR.json">JSON</a> |
+| 🟡 Provisional | **827** | 24 Nov 2026 | <a href="../../data/developers/LR.json">JSON</a> |
 
 </div>
 
@@ -289,107 +289,107 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/acquahSon"><img src="https://avatars.githubusercontent.com/u/99019907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acquahSon"><b>Jamel Acquah</b></a><br><sub>&#64;acquahSon</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">3</td>
+<td><sub>Monrovia, Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/mysterioux"><img src="https://avatars.githubusercontent.com/u/1122263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mysterioux"><b>Christian Emenike</b></a><br><sub>&#64;mysterioux</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">95</td>
 <td><sub>Monrovia-Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/seaniaborbor"><img src="https://avatars.githubusercontent.com/u/111107480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seaniaborbor"><b>Tarnue Pythagoras Borbor</b></a><br><sub>&#64;seaniaborbor</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">75</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Ogiwara-unu"><img src="https://avatars.githubusercontent.com/u/115027613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ogiwara-unu"><b>Randall Alv</b></a><br><sub>&#64;Ogiwara-unu</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">48</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/tommyiversonj"><img src="https://avatars.githubusercontent.com/u/75326197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommyiversonj"><b>Tommy Iverson Johnson</b></a><br><sub>&#64;tommyiversonj</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">40</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Prodigy-J"><img src="https://avatars.githubusercontent.com/u/59250149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prodigy-J"><b>Jerome N Tokpa</b></a><br><sub>&#64;Prodigy-J</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">26</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Tej2488-mass"><img src="https://avatars.githubusercontent.com/u/201295941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tej2488-mass"><b>Varney Massaley</b></a><br><sub>&#64;Tej2488-mass</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Monrovia,, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/RichlueToure"><img src="https://avatars.githubusercontent.com/u/59611820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichlueToure"><b>RichlueToure</b></a><br><sub>&#64;RichlueToure</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/eNyanforh"><img src="https://avatars.githubusercontent.com/u/111320115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eNyanforh"><b>Emmanuel N. Nyanforh</b></a><br><sub>&#64;eNyanforh</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">42</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/ValeryApps"><img src="https://avatars.githubusercontent.com/u/40743049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ValeryApps"><b>Valery Guhena</b></a><br><sub>&#64;ValeryApps</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">41</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/UptonMonmia"><img src="https://avatars.githubusercontent.com/u/45142589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UptonMonmia"><b>Upton Monmia</b></a><br><sub>&#64;UptonMonmia</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">32</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/davewonnah"><img src="https://avatars.githubusercontent.com/u/110246198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davewonnah"><b>Dave Wonnah</b></a><br><sub>&#64;davewonnah</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">26</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/stanleytmmenbahjr-gif"><img src="https://avatars.githubusercontent.com/u/233772670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanleytmmenbahjr-gif"><b>Stanley T M Menbah Jr</b></a><br><sub>&#64;stanleytmmenbahjr-gif</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">18</td>
 <td><sub>Paynesville Monrovia Liberia 🇱🇷</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/deginmulbah"><img src="https://avatars.githubusercontent.com/u/48864692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deginmulbah"><b>Jenkins D.Mulbah</b></a><br><sub>&#64;deginmulbah</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">8</td>
 <td><sub>Liberia,Monrovia</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/robgonmes"><img src="https://avatars.githubusercontent.com/u/48066596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robgonmes"><b>Robert Gonpou Mesleh Jr</b></a><br><sub>&#64;robgonmes</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
-<td><sub>Monrovia, Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/acquahSon"><img src="https://avatars.githubusercontent.com/u/99019907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acquahSon"><b>Jamel Acquah</b></a><br><sub>&#64;acquahSon</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
@@ -464,100 +464,100 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/Big-Logic"><img src="https://avatars.githubusercontent.com/u/96799441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Big-Logic"><b>Alfred Ngwayah</b></a><br><sub>&#64;Big-Logic</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">11</td>
-<td><sub>Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/prince14-D"><img src="https://avatars.githubusercontent.com/u/69342525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prince14-D"><b>Dr. Prince W Dahn Jr</b></a><br><sub>&#64;prince14-D</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">72</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/JessesCUkaegbu"><img src="https://avatars.githubusercontent.com/u/85634164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JessesCUkaegbu"><b>JessesCUkaegbu</b></a><br><sub>&#64;JessesCUkaegbu</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">44</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Stephenparteh"><img src="https://avatars.githubusercontent.com/u/138071179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephenparteh"><b>Stephen Parteh</b></a><br><sub>&#64;Stephenparteh</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">39</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/JohannFonseca"><img src="https://avatars.githubusercontent.com/u/152025025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohannFonseca"><b>Johann Curry</b></a><br><sub>&#64;JohannFonseca</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">31</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/Abayoh"><img src="https://avatars.githubusercontent.com/u/7985268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abayoh"><b>Alexander Bayoh</b></a><br><sub>&#64;Abayoh</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">26</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/kpainay"><img src="https://avatars.githubusercontent.com/u/67069809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpainay"><b>KPAINAY</b></a><br><sub>&#64;kpainay</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">25</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/dorbor"><img src="https://avatars.githubusercontent.com/u/15108883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorbor"><b>Dorbor Richards</b></a><br><sub>&#64;dorbor</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">24</td>
 <td><sub>Monrovia Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/nyenneh"><img src="https://avatars.githubusercontent.com/u/193652463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyenneh"><b>Tom N. Nyenneh</b></a><br><sub>&#64;nyenneh</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">16</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/wimade"><img src="https://avatars.githubusercontent.com/u/58364939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wimade"><b>Joseph S. K. Pambu Jr.</b></a><br><sub>&#64;wimade</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">15</td>
 <td><sub>Capitol Hill, Capitol Byepass, Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/ChrisOctavius"><img src="https://avatars.githubusercontent.com/u/185520968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrisOctavius"><b>Chris Octavius</b></a><br><sub>&#64;ChrisOctavius</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">13</td>
 <td><sub>9 Street Sinkor, Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/pantoejr"><img src="https://avatars.githubusercontent.com/u/82458067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pantoejr"><b>Joel Pantoe Jr</b></a><br><sub>&#64;pantoejr</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">13</td>
 <td><sub>72nd Boulevard, Paynesville City, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/ThomasNah5"><img src="https://avatars.githubusercontent.com/u/42077964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThomasNah5"><b>Thomas Nah</b></a><br><sub>&#64;ThomasNah5</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">13</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/robertsundaye"><img src="https://avatars.githubusercontent.com/u/111018257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertsundaye"><b>Robert Sundaye</b></a><br><sub>&#64;robertsundaye</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">12</td>
+<td><sub>Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/Big-Logic"><img src="https://avatars.githubusercontent.com/u/96799441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Big-Logic"><b>Alfred Ngwayah</b></a><br><sub>&#64;Big-Logic</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">11</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
@@ -593,7 +593,7 @@
 <td><a href="https://github.com/onlineconnection"><img src="https://avatars.githubusercontent.com/u/288315490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onlineconnection"><b>Mombo Roland Tuan</b></a><br><sub>&#64;onlineconnection</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
-<td><sub>Monrovia Liberia</sub></td>
+<td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -660,24 +660,24 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/Rolandzogbay"><img src="https://avatars.githubusercontent.com/u/90728183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rolandzogbay"><b>Roland Zogbay</b></a><br><sub>&#64;Rolandzogbay</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">21</td>
+<td><sub>Paynesville City, Monrovia Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/DoeIsaac"><img src="https://avatars.githubusercontent.com/u/105209794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoeIsaac"><b>Isaac Doe</b></a><br><sub>&#64;DoeIsaac</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/tokpahsanjue"><img src="https://avatars.githubusercontent.com/u/142995232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokpahsanjue"><b>Tokpah V. Sanjue</b></a><br><sub>&#64;tokpahsanjue</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>17th Street, Sinkor, Monrovia, Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/Rolandzogbay"><img src="https://avatars.githubusercontent.com/u/90728183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rolandzogbay"><b>Roland Zogbay</b></a><br><sub>&#64;Rolandzogbay</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">17</td>
-<td><sub>Paynesville City, Monrovia Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -688,7 +688,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/que-won"><img src="https://avatars.githubusercontent.com/u/223307432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/que-won"><b>TECH-TONIC</b></a><br><sub>&#64;que-won</sub></td>
+<td><a href="https://github.com/que-won"><img src="https://avatars.githubusercontent.com/u/223307432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/que-won"><b>Archie Quewon</b></a><br><sub>&#64;que-won</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td><sub>Liberia</sub></td>
@@ -709,318 +709,318 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/nonSerp"><img src="https://avatars.githubusercontent.com/u/85399281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nonSerp"><b>fredfarwenel</b></a><br><sub>&#64;nonSerp</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Monrovia, Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/armandosolisvillegas-max"><img src="https://avatars.githubusercontent.com/u/226398952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armandosolisvillegas-max"><b>Armando José Solís Villegas</b></a><br><sub>&#64;armandosolisvillegas-max</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">100</td>
 <td><a href="https://github.com/GTI231"><img src="https://avatars.githubusercontent.com/u/104442737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GTI231"><b>Yarzue Tarlee Zolia</b></a><br><sub>&#64;GTI231</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">101</td>
 <td><a href="https://github.com/Professional-J"><img src="https://avatars.githubusercontent.com/u/111165101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Professional-J"><b>John Ebenezer</b></a><br><sub>&#64;Professional-J</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
-<td><a href="https://github.com/sackie1"><img src="https://avatars.githubusercontent.com/u/182000288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sackie1"><b>James M Sackie</b></a><br><sub>&#64;sackie1</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Paynesville City, Monrovia, Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
+<td align="right">102</td>
 <td><a href="https://github.com/codewithfrancis"><img src="https://avatars.githubusercontent.com/u/80791057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewithfrancis"><b>Francis F. Massaquoi Jr.</b></a><br><sub>&#64;codewithfrancis</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">103</td>
+<td><a href="https://github.com/Darius-dev998"><img src="https://avatars.githubusercontent.com/u/126496887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darius-dev998"><b>Darius Youconto Taye</b></a><br><sub>&#64;Darius-dev998</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">4</td>
+<td><sub>Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">104</td>
 <td><a href="https://github.com/TammaCorporation"><img src="https://avatars.githubusercontent.com/u/49072596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TammaCorporation"><b>Tamma Corporation</b></a><br><sub>&#64;TammaCorporation</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Oldest Congo Town, Montserrado, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">105</td>
 <td><a href="https://github.com/Codex26"><img src="https://avatars.githubusercontent.com/u/319941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Codex26"><b>LIB-Social Network</b></a><br><sub>&#64;Codex26</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
-<td><a href="https://github.com/Darius-dev998"><img src="https://avatars.githubusercontent.com/u/126496887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darius-dev998"><b>Darius Youconto Taye</b></a><br><sub>&#64;Darius-dev998</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
+<td align="right">106</td>
 <td><a href="https://github.com/Nepeh"><img src="https://avatars.githubusercontent.com/u/20706528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nepeh"><b>Alexie Nepeh</b></a><br><sub>&#64;Nepeh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Liberia, Monrovia</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">107</td>
 <td><a href="https://github.com/jo0730"><img src="https://avatars.githubusercontent.com/u/62843309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jo0730"><b>Joseph W. Govergo Jr.</b></a><br><sub>&#64;jo0730</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Red-light, Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">108</td>
 <td><a href="https://github.com/astainy79"><img src="https://avatars.githubusercontent.com/u/100186416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astainy79"><b>Christian A. Harris</b></a><br><sub>&#64;astainy79</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Harper City, Maryland County - Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">109</td>
 <td><a href="https://github.com/liightwilliams"><img src="https://avatars.githubusercontent.com/u/187242979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liightwilliams"><b>Liight Williams</b></a><br><sub>&#64;liightwilliams</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">110</td>
 <td><a href="https://github.com/Weah1990"><img src="https://avatars.githubusercontent.com/u/65736556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Weah1990"><b>Abraham Morris weah</b></a><br><sub>&#64;Weah1990</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">111</td>
 <td><a href="https://github.com/dadwonkulahjr"><img src="https://avatars.githubusercontent.com/u/68390101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dadwonkulahjr"><b>Dad S. Wonkulah Jr</b></a><br><sub>&#64;dadwonkulahjr</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">79</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">112</td>
 <td><a href="https://github.com/jdaltonll02"><img src="https://avatars.githubusercontent.com/u/234013161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdaltonll02"><b>John Dalton Gibson</b></a><br><sub>&#64;jdaltonll02</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">58</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">113</td>
 <td><a href="https://github.com/AlexUG0104"><img src="https://avatars.githubusercontent.com/u/186003917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexUG0104"><b>Alexander Umaña</b></a><br><sub>&#64;AlexUG0104</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">36</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">114</td>
 <td><a href="https://github.com/FitzgeraldChallar"><img src="https://avatars.githubusercontent.com/u/67168506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FitzgeraldChallar"><b>Fitzgerald Challar</b></a><br><sub>&#64;FitzgeraldChallar</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">30</td>
 <td><sub>Ontario, Canada &amp; Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">115</td>
 <td><a href="https://github.com/colemanvictor25"><img src="https://avatars.githubusercontent.com/u/141645829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colemanvictor25"><b>Victor Edet Coleman</b></a><br><sub>&#64;colemanvictor25</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">28</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">116</td>
 <td><a href="https://github.com/thompsontheo155"><img src="https://avatars.githubusercontent.com/u/248514770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thompsontheo155"><b>Theo T. Thompson</b></a><br><sub>&#64;thompsontheo155</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">23</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">117</td>
 <td><a href="https://github.com/decargar"><img src="https://avatars.githubusercontent.com/u/167926406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/decargar"><b>decargar</b></a><br><sub>&#64;decargar</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">22</td>
 <td><sub>Paynesville, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">118</td>
 <td><a href="https://github.com/Zubykings"><img src="https://avatars.githubusercontent.com/u/90424302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zubykings"><b>Nzubechukwu Alikah</b></a><br><sub>&#64;Zubykings</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">22</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">119</td>
 <td><a href="https://github.com/baysahguwor"><img src="https://avatars.githubusercontent.com/u/92314340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baysahguwor"><b>Baysah Guwor</b></a><br><sub>&#64;baysahguwor</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">21</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">120</td>
 <td><a href="https://github.com/CodeWithTec"><img src="https://avatars.githubusercontent.com/u/158636974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeWithTec"><b>codewithtec.com</b></a><br><sub>&#64;CodeWithTec</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">21</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">121</td>
 <td><a href="https://github.com/Alfredino10"><img src="https://avatars.githubusercontent.com/u/65241113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfredino10"><b>Alfred Ngwayah</b></a><br><sub>&#64;Alfredino10</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">20</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">122</td>
 <td><a href="https://github.com/randallmoore397"><img src="https://avatars.githubusercontent.com/u/30422904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/randallmoore397"><b>Randall Alexander Moore</b></a><br><sub>&#64;randallmoore397</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">20</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">123</td>
 <td><a href="https://github.com/abubakar3rd"><img src="https://avatars.githubusercontent.com/u/106789838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abubakar3rd"><b>Abu-Bakar Abdullah Kanneh</b></a><br><sub>&#64;abubakar3rd</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">18</td>
 <td><sub>Airfield, Sinkor, Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">124</td>
 <td><a href="https://github.com/ibrahimjal"><img src="https://avatars.githubusercontent.com/u/34615151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimjal"><b>Ibrahim Jalloh</b></a><br><sub>&#64;ibrahimjal</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">16</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">125</td>
 <td><a href="https://github.com/David-coder-56"><img src="https://avatars.githubusercontent.com/u/178384280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-coder-56"><b>David Bankole</b></a><br><sub>&#64;David-coder-56</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">15</td>
 <td><sub>Johnsonville, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">126</td>
 <td><a href="https://github.com/KayZee52"><img src="https://avatars.githubusercontent.com/u/133055899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KayZee52"><b>Kelvin Zammie</b></a><br><sub>&#64;KayZee52</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">127</td>
 <td><a href="https://github.com/SediDaniel"><img src="https://avatars.githubusercontent.com/u/97616608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SediDaniel"><b>DANIEL LASANA SEDI</b></a><br><sub>&#64;SediDaniel</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>LIBERIA</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">128</td>
 <td><a href="https://github.com/Smartdosso"><img src="https://avatars.githubusercontent.com/u/166629341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Smartdosso"><b>Souleymane Dosso</b></a><br><sub>&#64;Smartdosso</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">129</td>
 <td><a href="https://github.com/Marvel-Technologies"><img src="https://avatars.githubusercontent.com/u/72860736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marvel-Technologies"><b>Marvel</b></a><br><sub>&#64;Marvel-Technologies</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">13</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">130</td>
 <td><a href="https://github.com/andrewtokpah"><img src="https://avatars.githubusercontent.com/u/240855961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewtokpah"><b>Andrew Maneply Tokpah</b></a><br><sub>&#64;andrewtokpah</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">11</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">131</td>
 <td><a href="https://github.com/habasr"><img src="https://avatars.githubusercontent.com/u/61626567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habasr"><b>S. Abel Haba</b></a><br><sub>&#64;habasr</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">11</td>
 <td><sub>Monrovia-Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">132</td>
 <td><a href="https://github.com/princeyeaboah"><img src="https://avatars.githubusercontent.com/u/24295754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princeyeaboah"><b>Roman Yeboah</b></a><br><sub>&#64;princeyeaboah</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">11</td>
 <td><sub>West Africa, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">133</td>
 <td><a href="https://github.com/Jean-Marie97"><img src="https://avatars.githubusercontent.com/u/20934367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jean-Marie97"><b>Alexander Hemans-Yankey</b></a><br><sub>&#64;Jean-Marie97</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">134</td>
 <td><a href="https://github.com/Jogifty"><img src="https://avatars.githubusercontent.com/u/160623311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jogifty"><b>JOSEPHINE GIFTY GHON-TAY</b></a><br><sub>&#64;Jogifty</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>LIBERIA</sub></td>
 </tr>
 <tr>
-<td align="right">137</td>
+<td align="right">135</td>
 <td><a href="https://github.com/kamara72"><img src="https://avatars.githubusercontent.com/u/65227406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamara72"><b>Bangalee Kamara Jr</b></a><br><sub>&#64;kamara72</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">138</td>
+<td align="right">136</td>
 <td><a href="https://github.com/Forratino21"><img src="https://avatars.githubusercontent.com/u/74380768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Forratino21"><b>Courage J. F. T Chileegbo</b></a><br><sub>&#64;Forratino21</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">139</td>
+<td align="right">137</td>
+<td><a href="https://github.com/nonSerp"><img src="https://avatars.githubusercontent.com/u/85399281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nonSerp"><b>fredfarwenel</b></a><br><sub>&#64;nonSerp</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">8</td>
+<td><sub>Monrovia, Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">138</td>
 <td><a href="https://github.com/redmondking"><img src="https://avatars.githubusercontent.com/u/32210929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redmondking"><b>Calvin Felix Coleman</b></a><br><sub>&#64;redmondking</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">140</td>
-<td><a href="https://github.com/smirnovrv"><img src="https://avatars.githubusercontent.com/u/100464986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smirnovrv"><b>Смирнов Роман</b></a><br><sub>&#64;smirnovrv</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">141</td>
+<td align="right">139</td>
 <td><a href="https://github.com/Jerry2001397"><img src="https://avatars.githubusercontent.com/u/195163245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerry2001397"><b>Emmanuel Jerry Jr</b></a><br><sub>&#64;Jerry2001397</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">142</td>
+<td align="right">140</td>
+<td><a href="https://github.com/smirnovrv"><img src="https://avatars.githubusercontent.com/u/100464986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smirnovrv"><b>Смирнов Роман</b></a><br><sub>&#64;smirnovrv</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">7</td>
+<td><sub>Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">141</td>
 <td><a href="https://github.com/ActsArt277"><img src="https://avatars.githubusercontent.com/u/115120391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ActsArt277"><b>Actz200</b></a><br><sub>&#64;ActsArt277</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">143</td>
+<td align="right">142</td>
 <td><a href="https://github.com/easytechlr"><img src="https://avatars.githubusercontent.com/u/37259720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/easytechlr"><b>Easy Technology Solution</b></a><br><sub>&#64;easytechlr</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">143</td>
+<td><a href="https://github.com/sackie1"><img src="https://avatars.githubusercontent.com/u/182000288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sackie1"><b>James M Sackie</b></a><br><sub>&#64;sackie1</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">6</td>
+<td><sub>Paynesville City, Monrovia, Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">144</td>
@@ -1787,80 +1787,80 @@
 </tr>
 <tr>
 <td align="right">253</td>
+<td><a href="https://github.com/softwarevalalib"><img src="https://avatars.githubusercontent.com/u/241515831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softwarevalalib"><b>Software Vala Liberia</b></a><br><sub>&#64;softwarevalalib</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">9</td>
+<td><sub>Paynesville, Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">254</td>
 <td><a href="https://github.com/Teage"><img src="https://avatars.githubusercontent.com/u/75318497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Teage"><b>Teage</b></a><br><sub>&#64;Teage</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">254</td>
+<td align="right">255</td>
 <td><a href="https://github.com/WilliamCole88"><img src="https://avatars.githubusercontent.com/u/52712376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WilliamCole88"><b>William S. F. Cole</b></a><br><sub>&#64;WilliamCole88</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">255</td>
+<td align="right">256</td>
 <td><a href="https://github.com/Wilmot2025"><img src="https://avatars.githubusercontent.com/u/236068153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilmot2025"><b>Wilmot</b></a><br><sub>&#64;Wilmot2025</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">256</td>
+<td align="right">257</td>
 <td><a href="https://github.com/ayooluwa1120-ui"><img src="https://avatars.githubusercontent.com/u/311539487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayooluwa1120-ui"><b>Ayooluwa</b></a><br><sub>&#64;ayooluwa1120-ui</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Paynesville, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">257</td>
+<td align="right">258</td>
 <td><a href="https://github.com/baysahelijahk"><img src="https://avatars.githubusercontent.com/u/108732783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baysahelijahk"><b>Elijah K. Baysah</b></a><br><sub>&#64;baysahelijahk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Paynesville, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">258</td>
+<td align="right">259</td>
 <td><a href="https://github.com/deptechcto"><img src="https://avatars.githubusercontent.com/u/102807498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deptechcto"><b>Jonathan Mator</b></a><br><sub>&#64;deptechcto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Liberia, Monrovia</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">260</td>
 <td><a href="https://github.com/MohammedMorrisKamara"><img src="https://avatars.githubusercontent.com/u/36460044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedMorrisKamara"><b>Mohammed Morris Kamara</b></a><br><sub>&#64;MohammedMorrisKamara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">261</td>
 <td><a href="https://github.com/mpaykai"><img src="https://avatars.githubusercontent.com/u/83337852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mpaykai"><b>mpaykai</b></a><br><sub>&#64;mpaykai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Monrovia-Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">261</td>
+<td align="right">262</td>
 <td><a href="https://github.com/NeutranKhan"><img src="https://avatars.githubusercontent.com/u/137360920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeutranKhan"><b>Michael Khan</b></a><br><sub>&#64;NeutranKhan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">262</td>
+<td align="right">263</td>
 <td><a href="https://github.com/paulmikirhotel-ops"><img src="https://avatars.githubusercontent.com/u/234253500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulmikirhotel-ops"><b>paul miki</b></a><br><sub>&#64;paulmikirhotel-ops</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Congo town Monrovia Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">263</td>
-<td><a href="https://github.com/softwarevalalib"><img src="https://avatars.githubusercontent.com/u/241515831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softwarevalalib"><b>Software Vala Liberia</b></a><br><sub>&#64;softwarevalalib</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Paynesville, Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">264</td>
