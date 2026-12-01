@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/blazsolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazsolar/FlowLayout"><b>blazsolar/FlowLayout</b></a><br><sub>Android implementation of FlowLayout. Layout arranges its children in multiple rows depending on their width.</sub></td>
-<td align="right"><b>744</b></td>
+<td align="right"><b>743</b></td>
 <td align="right">144</td>
 <td>Java</td>
 </tr>
@@ -296,8 +296,8 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/GregaVrbancic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GregaVrbancic/fastapi-celery"><b>GregaVrbancic/fastapi-celery</b></a><br><sub>Minimal example utilizing fastapi and celery with RabbitMQ for task queue, Redis for celery backend and flower for moni…</sub></td>
-<td align="right"><b>663</b></td>
+<td><img src="https://github.com/GregaVrbancic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GregaVrbancic/fastapi-celery"><b>GregaVrbancic/fastapi-celery</b></a> <sub>archived</sub><br><sub>Minimal example utilizing fastapi and celery with RabbitMQ for task queue, Redis for celery backend and flower for moni…</sub></td>
+<td align="right"><b>664</b></td>
 <td align="right">112</td>
 <td>Python</td>
 </tr>
@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/metayeti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metayeti/mINI"><b>metayeti/mINI</b></a><br><sub>INI file reader and writer</sub></td>
 <td align="right"><b>661</b></td>
-<td align="right">120</td>
+<td align="right">119</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/swift-graphql"><b>maticzav/swift-graphql</b></a><br><sub>A GraphQL client that lets you forget about GraphQL.</sub></td>
-<td align="right"><b>621</b></td>
+<td align="right"><b>622</b></td>
 <td align="right">68</td>
 <td>Swift</td>
 </tr>
@@ -332,8 +332,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/RedPitaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedPitaya/RedPitaya"><b>RedPitaya/RedPitaya</b></a><br><sub>Red Pitaya Ecosystem and Applications</sub></td>
-<td align="right"><b>572</b></td>
-<td align="right">650</td>
+<td align="right"><b>573</b></td>
+<td align="right">652</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -534,22 +534,22 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/andrejbauer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrejbauer/spartan-type-theory"><b>andrejbauer/spartan-type-theory</b></a><br><sub>Spartan type theory</sub></td>
+<td align="right"><b>278</b></td>
+<td align="right">18</td>
+<td>OCaml</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/maslick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maslick/koder"><b>maslick/koder</b></a><br><sub>QR/bar code scanner for the Browser</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
-<td><img src="https://github.com/andrejbauer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrejbauer/spartan-type-theory"><b>andrejbauer/spartan-type-theory</b></a><br><sub>Spartan type theory</sub></td>
-<td align="right"><b>277</b></td>
-<td align="right">18</td>
-<td>OCaml</td>
-</tr>
-<tr>
 <td align="right">76</td>
 <td><img src="https://github.com/MoffKalast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoffKalast/vizanti"><b>MoffKalast/vizanti</b></a><br><sub>A mission planner and visualizer for controlling outdoor ROS robots.</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>276</b></td>
 <td align="right">67</td>
 <td>JavaScript</td>
 </tr>
@@ -562,22 +562,22 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/Vaskivskyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaskivskyi/ha-asusrouter"><b>Vaskivskyi/ha-asusrouter</b></a><br><sub>Monitor and control your AsusWRT-powered router from Home Assistant</sub></td>
+<td align="right"><b>264</b></td>
+<td align="right">32</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/inejc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inejc/painters"><b>inejc/painters</b></a><br><sub>:art: Winning solution for the Painter by Numbers competition on Kaggle.</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">55</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/Vaskivskyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaskivskyi/ha-asusrouter"><b>Vaskivskyi/ha-asusrouter</b></a><br><sub>Monitor and control your AsusWRT-powered router from Home Assistant</sub></td>
-<td align="right"><b>263</b></td>
-<td align="right">35</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">80</td>
 <td><img src="https://github.com/IRNAS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNAS/ppk2-api-python"><b>IRNAS/ppk2-api-python</b></a><br><sub>Power Profiling Kit 2 unofficial python api.</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>260</b></td>
 <td align="right">69</td>
 <td>Python</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 226 stars; 135 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 226 stars; 146 attributed candidates are tracked.
 - 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

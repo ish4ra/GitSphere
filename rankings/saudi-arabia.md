@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **90** | 28 Nov 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟡 Provisional | **95** | 28 Nov 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -100,17 +100,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/visualkeras"><b>paulgavrikov/visualkeras</b></a><br><sub>Visualkeras is a Python package to help visualize Keras (either standalone or included in TensorFlow) neural network ar…</sub></td>
+<td align="right"><b>663</b></td>
+<td align="right">77</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/zaidalyafeai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaidalyafeai/ml-projects"><b>zaidalyafeai/ml-projects</b></a><br><sub>Implementation of web friendly ML models using TensorFlow.js. pix2pix, face segmentation, fast style transfer and many…</sub></td>
 <td align="right"><b>662</b></td>
 <td align="right">252</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/visualkeras"><b>paulgavrikov/visualkeras</b></a><br><sub>Visualkeras is a Python package to help visualize Keras (either standalone or included in TensorFlow) neural network ar…</sub></td>
-<td align="right"><b>662</b></td>
-<td align="right">77</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -338,38 +338,38 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/drmakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drmakerr/DrPasswords"><b>drmakerr/DrPasswords</b></a><br><sub>Open-source physical password manager built with ESP32-S3 with HID typing and TOTP support.</sub></td>
+<td align="right"><b>292</b></td>
+<td align="right">48</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/AzizAK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzizAK/react-native-detector"><b>AzizAK/react-native-detector</b></a><br><sub>a screenshot detector for react native</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><img src="https://github.com/drmakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drmakerr/DrPasswords"><b>drmakerr/DrPasswords</b></a><br><sub>Open-source physical password manager built with ESP32-S3 with HID typing and TOTP support.</sub></td>
-<td align="right"><b>290</b></td>
 <td align="right">48</td>
-<td>C++</td>
+<td><img src="https://github.com/Mosaibah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mosaibah/oreilly-ingest"><b>Mosaibah/oreilly-ingest</b></a><br><sub>Oreilly Downloader (PDF, EPUB, Markdown, JSON, Text)</sub></td>
+<td align="right"><b>290</b></td>
+<td align="right">72</td>
+<td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/mcanini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcanini/SysML-reading-list"><b>mcanini/SysML-reading-list</b></a><br><sub>Systems for ML/AI &amp; ML/AI for Systems paper reading list: A curated reading list of computer science research for work…</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">40</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/KAUST-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KAUST-Academy/2025_Artificial-Intelligence-Summer"><b>KAUST-Academy/2025&#95;Artificial-Intelligence-Summer</b></a><br><sub>KAUST Academy Artificial Intelligence Summer 2025</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">37</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/Mosaibah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mosaibah/oreilly-ingest"><b>Mosaibah/oreilly-ingest</b></a><br><sub>Oreilly Downloader (PDF, EPUB, Markdown, JSON, Text)</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">72</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -424,7 +424,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/rn0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rn0x/Quran-Data"><b>rn0x/Quran-Data</b></a><br><sub>يوفر المشروع قواعد البيانات للقرآن الكريم بصيغ متعددة مثل JSON و CSV و SQLite، ويشمل أيضًا واجهة برمجة تطبيقات (API) لع…</sub></td>
 <td align="right"><b>252</b></td>
-<td align="right">51</td>
+<td align="right">50</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -651,6 +651,41 @@
 <td align="right">14</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/Discord-Bots-Hack"><b>REVENGE977/Discord-Bots-Hack</b></a><br><sub>Discord Bots Hacking</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">122</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/aniskoubaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aniskoubaa/ros_essentials_cpp"><b>aniskoubaa/ros&#95;essentials&#95;cpp</b></a></td>
+<td align="right"><b>163</b></td>
+<td align="right">149</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/Shoogn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shoogn/OAuth20Server"><b>Shoogn/OAuth20Server</b></a><br><sub>This is OAtuh 2.0 Server and OpenId Connect Provider, implemented by ASP.NET Core</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">74</td>
+<td>SCSS</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/Almo7aya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Almo7aya/openingh.nvim"><b>Almo7aya/openingh.nvim</b></a><br><sub>Open file or project in GitHub for neovim written in lua</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">29</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/FarisHijazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarisHijazi/localCopilot"><b>FarisHijazi/localCopilot</b></a><br><sub>A self-hosted github copilot guide using oobabooga webui</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -659,8 +694,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 166 stars; 90 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 160 stars; 95 attributed candidates are tracked.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

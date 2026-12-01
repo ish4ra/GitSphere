@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **438** | 23 Nov 2026 | <a href="../../data/developers/KP.json">JSON</a> |
+| 🟡 Provisional | **438** | 24 Nov 2026 | <a href="../../data/developers/KP.json">JSON</a> |
 
 </div>
 
@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/iam-orsu"><img src="https://avatars.githubusercontent.com/u/96541358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-orsu"><b>Vamsi Krishna</b></a><br><sub>&#64;iam-orsu</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">92</td>
+<td align="right">90</td>
 <td><sub>North Korea</sub></td>
 </tr>
 <tr>

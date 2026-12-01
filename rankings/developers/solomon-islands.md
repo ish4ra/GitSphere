@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/anikwai"><img src="https://avatars.githubusercontent.com/u/15828026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anikwai"><b>Watson Cyrus Anikwai</b></a><br><sub>&#64;anikwai</sub></td>
-<td align="right"><b>31</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">220</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>

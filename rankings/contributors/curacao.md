@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,29 +26,29 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/BalusC"><img src="https://avatars.githubusercontent.com/u/173372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BalusC"><b>Bauke Scholtz</b></a><br><sub>&#64;BalusC · 448 followers</sub></td>
-<td align="right"><b>3,909</b></td>
-<td align="right">3,043</td>
-<td align="right">591</td>
-<td align="right">41</td>
-<td align="right">220</td>
+<td align="right"><b>4,090</b></td>
+<td align="right">3,206</td>
+<td align="right">610</td>
+<td align="right">38</td>
+<td align="right">221</td>
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10 · 2 followers</sub></td>
-<td align="right"><b>712</b></td>
-<td align="right">612</td>
-<td align="right">77</td>
-<td align="right">0</td>
+<td><a href="https://github.com/kloostermanw"><img src="https://avatars.githubusercontent.com/u/50216197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kloostermanw"><b>Wiebe</b></a><br><sub>&#64;kloostermanw · 2 followers</sub></td>
+<td align="right"><b>785</b></td>
+<td align="right">607</td>
+<td align="right">86</td>
 <td align="right">1</td>
+<td align="right">79</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/kloostermanw"><img src="https://avatars.githubusercontent.com/u/50216197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kloostermanw"><b>Wiebe</b></a><br><sub>&#64;kloostermanw · 2 followers</sub></td>
-<td align="right"><b>603</b></td>
-<td align="right">452</td>
-<td align="right">70</td>
+<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10 · 3 followers</sub></td>
+<td align="right"><b>719</b></td>
+<td align="right">618</td>
+<td align="right">77</td>
+<td align="right">0</td>
 <td align="right">1</td>
-<td align="right">68</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/rscoopcur"><img src="https://avatars.githubusercontent.com/u/65142924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rscoopcur"><b>Richard Scoop</b></a><br><sub>&#64;rscoopcur · 12 followers</sub></td>
+<td><a href="https://github.com/rscoopcur"><img src="https://avatars.githubusercontent.com/u/65142924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rscoopcur"><b>Richard Scoop</b></a><br><sub>&#64;rscoopcur · 13 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">7</td>
 <td align="right">2</td>

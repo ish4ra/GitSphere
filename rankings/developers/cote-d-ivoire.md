@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **406** | 23 Nov 2026 | <a href="../../data/developers/CI.json">JSON</a> |
+| 🟡 Provisional | **406** | 24 Nov 2026 | <a href="../../data/developers/CI.json">JSON</a> |
 
 </div>
 
@@ -1586,7 +1586,7 @@
 <td align="right">224</td>
 <td><a href="https://github.com/Kouakouy"><img src="https://avatars.githubusercontent.com/u/93944772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kouakouy"><b>Esperance yannick Kouakou</b></a><br><sub>&#64;Kouakouy</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><sub>Abidjan, Ivory Coast</sub></td>
 </tr>
 <tr>

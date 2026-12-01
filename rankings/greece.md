@@ -640,15 +640,15 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/Lovely-Sim-Racing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lovely-Sim-Racing/lovely-dashboard"><b>Lovely-Sim-Racing/lovely-dashboard</b></a><br><sub>A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stream Overlay.</sub></td>
-<td align="right"><b>753</b></td>
+<td align="right"><b>755</b></td>
 <td align="right">52</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/Ilias1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ilias1988/Hacking-Cheatsheets"><b>Ilias1988/Hacking-Cheatsheets</b></a><br><sub>A comprehensive collection of penetration testing cheatsheets, guides, and tools.</sub></td>
-<td align="right"><b>747</b></td>
-<td align="right">99</td>
+<td align="right"><b>750</b></td>
+<td align="right">100</td>
 <td>—</td>
 </tr>
 <tr>
@@ -676,13 +676,13 @@
 <td align="right">94</td>
 <td><img src="https://github.com/AmmarkoV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarkoV/SAM3DBody-cpp"><b>AmmarkoV/SAM3DBody-cpp</b></a><br><sub>Real-time 3D full-body reconstruction from a single camera, Multiperson BVH output, Pure C++ runtime, ONNX + ggml, 70-j…</sub></td>
 <td align="right"><b>724</b></td>
-<td align="right">103</td>
+<td align="right">102</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/OFFTKP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OFFTKP/felix86"><b>OFFTKP/felix86</b></a><br><sub>Run x86 and x86-64 games on RISC‑V Linux</sub></td>
-<td align="right"><b>716</b></td>
+<td align="right"><b>719</b></td>
 <td align="right">37</td>
 <td>C++</td>
 </tr>
@@ -710,15 +710,15 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/makdosx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/makdosx/mip22"><b>makdosx/mip22</b></a><br><sub>:computer: :iphone: mip22 is a advanced phishing tool</sub></td>
-<td align="right"><b>695</b></td>
+<td align="right"><b>696</b></td>
 <td align="right">142</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/klipitkas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klipitkas/tunnl.gg"><b>klipitkas/tunnl.gg</b></a><br><sub>A minimal SSH tunneling service. Expose your local apps to the internet with a single command.</sub></td>
-<td align="right"><b>694</b></td>
-<td align="right">53</td>
+<td align="right"><b>695</b></td>
+<td align="right">52</td>
 <td>Go</td>
 </tr>
 </tbody>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 694 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 695 stars; 150 attributed candidates are tracked.
 - 123 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

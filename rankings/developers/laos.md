@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **609** | 23 Nov 2026 | <a href="../../data/developers/LA.json">JSON</a> |
+| 🟡 Provisional | **609** | 24 Nov 2026 | <a href="../../data/developers/LA.json">JSON</a> |
 
 </div>
 
@@ -282,73 +282,73 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/kothsada"><img src="https://avatars.githubusercontent.com/u/863760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kothsada"><b>kothsada</b></a><br><sub>&#64;kothsada</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">246</td>
+<td><sub>Laos</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/med1213"><img src="https://avatars.githubusercontent.com/u/68408358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/med1213"><b>Med</b></a><br><sub>&#64;med1213</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">44</td>
 <td><sub>Laos, Vientaince</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Phoudthavisack"><img src="https://avatars.githubusercontent.com/u/66727427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phoudthavisack"><b>Phoudthavisack</b></a><br><sub>&#64;Phoudthavisack</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">42</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Yingyony0097"><img src="https://avatars.githubusercontent.com/u/32405885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yingyony0097"><b>Saimond</b></a><br><sub>&#64;Yingyony0097</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">38</td>
 <td><sub>Vientaine, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Doe-P"><img src="https://avatars.githubusercontent.com/u/86103003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doe-P"><b>Doe</b></a><br><sub>&#64;Doe-P</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">36</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/LethDz"><img src="https://avatars.githubusercontent.com/u/49860142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LethDz"><b>Lê Thanh Dũng</b></a><br><sub>&#64;LethDz</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">28</td>
 <td><sub>Ha Noi, East Laos</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/beetnk"><img src="https://avatars.githubusercontent.com/u/829462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beetnk"><b>Thinnakone Bouasavanh</b></a><br><sub>&#64;beetnk</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">19</td>
 <td><sub>Vientiane, Lao PDR</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/grapongz"><img src="https://avatars.githubusercontent.com/u/85826116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grapongz"><b>Pong Keosithong</b></a><br><sub>&#64;grapongz</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>Salavan, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/vongkeo"><img src="https://avatars.githubusercontent.com/u/47017366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vongkeo"><b>Mr Vongkeo KSV</b></a><br><sub>&#64;vongkeo</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>vientaine laos</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/iwp78499"><img src="https://avatars.githubusercontent.com/u/53011024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iwp78499"><b>Kai Seeha</b></a><br><sub>&#64;iwp78499</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td><sub>Vientiane, Laos</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/kothsada"><img src="https://avatars.githubusercontent.com/u/863760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kothsada"><b>kothsada</b></a><br><sub>&#64;kothsada</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">245</td>
-<td><sub>Laos</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

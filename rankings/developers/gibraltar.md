@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **272** | 23 Nov 2026 | <a href="../../data/developers/GI.json">JSON</a> |
+| 🟡 Provisional | **272** | 24 Nov 2026 | <a href="../../data/developers/GI.json">JSON</a> |
 
 </div>
 
@@ -135,23 +135,23 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/BeyondZ"><img src="https://avatars.githubusercontent.com/u/63467300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeyondZ"><b>Beyond Zuo</b></a><br><sub>&#64;BeyondZ</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">88</td>
-<td><sub>Gibraltar</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/vfiodor"><img src="https://avatars.githubusercontent.com/u/12601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vfiodor"><b>Fiodor Veresciaka</b></a><br><sub>&#64;vfiodor</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/VPSServerCom"><img src="https://avatars.githubusercontent.com/u/45171206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VPSServerCom"><b>VPS Server</b></a><br><sub>&#64;VPSServerCom</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
+<td><sub>Gibraltar</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/BeyondZ"><img src="https://avatars.githubusercontent.com/u/63467300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeyondZ"><b>Beyond Zuo</b></a><br><sub>&#64;BeyondZ</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">88</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>

@@ -429,59 +429,59 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
+<td align="right"><b>813</b></td>
+<td align="right">121</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/twirl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twirl/The-API-Book"><b>twirl/The-API-Book</b></a><br><sub>‘The API’ book by Sergey Konstantinov</sub></td>
 <td align="right"><b>809</b></td>
 <td align="right">49</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/moll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moll/vim-node"><b>moll/vim-node</b></a><br><sub>Tools and environment to make Vim superb for developing with Node.js. Like Rails.vim for Node.</sub></td>
 <td align="right"><b>798</b></td>
 <td align="right">58</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Teamweek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teamweek/instadate"><b>Teamweek/instadate</b></a><br><sub>A minimal high performance date library for Node.js and Browser</sub></td>
 <td align="right"><b>785</b></td>
 <td align="right">30</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/carlrannaberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrannaberg/claudekit"><b>carlrannaberg/claudekit</b></a><br><sub>A toolkit of custom commands, hooks, and utilities for Claude Code</sub></td>
 <td align="right"><b>763</b></td>
 <td align="right">114</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/mrts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrts/docker-postgresql-multiple-databases"><b>mrts/docker-postgresql-multiple-databases</b></a><br><sub>Using multiple databases with the official PostgreSQL Docker image</sub></td>
 <td align="right"><b>752</b></td>
 <td align="right">266</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
-<td align="right"><b>748</b></td>
-<td align="right">105</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">65</td>
-<td><img src="https://github.com/joshuaalpuerto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joshuaalpuerto/node-ddd-boilerplate"><b>joshuaalpuerto/node-ddd-boilerplate</b></a><br><sub>Node DDD Boilerplate</sub></td>
-<td align="right"><b>745</b></td>
-<td align="right">143</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/Braffolk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Braffolk/fable5-world-demo"><b>Braffolk/fable5-world-demo</b></a><br><sub>Laas: 3D world built by Claude Fable 5 to test its capabilities using three.js</sub></td>
+<td align="right"><b>747</b></td>
+<td align="right">119</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/Braffolk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Braffolk/fable5-world-demo"><b>Braffolk/fable5-world-demo</b></a><br><sub>Laas: 3D world built by Claude Fable 5 to test its capabilities using three.js</sub></td>
-<td align="right"><b>745</b></td>
-<td align="right">119</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/joshuaalpuerto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joshuaalpuerto/node-ddd-boilerplate"><b>joshuaalpuerto/node-ddd-boilerplate</b></a><br><sub>Node DDD Boilerplate</sub></td>
+<td align="right"><b>744</b></td>
+<td align="right">143</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -514,7 +514,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/zone-eu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zone-eu/zone-mta"><b>zone-eu/zone-mta</b></a><br><sub>📤 Modern outbound MTA cross platform and extendable server application</sub></td>
-<td align="right"><b>674</b></td>
+<td align="right"><b>675</b></td>
 <td align="right">110</td>
 <td>JavaScript</td>
 </tr>
@@ -522,7 +522,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia.Templates"><b>AvaloniaUI/Avalonia.Templates</b></a><br><sub>Avalonia Templates for &#96;dotnet new&#96;</sub></td>
 <td align="right"><b>674</b></td>
-<td align="right">101</td>
+<td align="right">100</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/daniilrobnikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daniilrobnikov/vits2"><b>daniilrobnikov/vits2</b></a><br><sub>VITS2: Improving Quality and Efficiency of Single-Stage Text-to-Speech with Adversarial Learning and Architecture Design</sub></td>
-<td align="right"><b>647</b></td>
+<td align="right"><b>645</b></td>
 <td align="right">75</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -578,7 +578,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/ali-zahedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ali-zahedi/az-iranian-bank-gateways"><b>ali-zahedi/az-iranian-bank-gateways</b></a><br><sub>درگاه اتصال به بانک های ایرانی ( درگاه پرداخت بانک ملی ایران،بانک سامان، بانک ملت، درگاه پرداخت زرین پال و ... ) با است…</sub></td>
 <td align="right"><b>619</b></td>
-<td align="right">114</td>
+<td align="right">115</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/openscoring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openscoring/openscoring"><b>openscoring/openscoring</b></a><br><sub>REST web service for the true real-time scoring (&lt;1 ms) of Scikit-Learn, R and Apache Spark models</sub></td>
 <td align="right"><b>587</b></td>
-<td align="right">173</td>
+<td align="right">174</td>
 <td>Java</td>
 </tr>
 <tr>

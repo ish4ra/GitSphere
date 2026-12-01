@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:15:10.854Z",
 "terms": {"count":29,"fingerprint":"29:70f30e8b"},
-"termIndex": 9,
-"specIndex": 0,
-"active": null,
+"termIndex": 11,
+"specIndex": 1,
+"active": {"term":"United States Minor Outlying Islands","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-01T19:26:57.420Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":18,"pages":18,"accounts":7},
-"updatedAt": "2026-11-29T01:29:56.980Z"
+"stats": {"requests":24,"pages":24,"accounts":61},
+"updatedAt": "2026-12-01T19:26:57.420Z"
 }

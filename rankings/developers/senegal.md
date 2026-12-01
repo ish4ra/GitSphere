@@ -73,14 +73,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PapiHack"><img src="https://avatars.githubusercontent.com/u/26209571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PapiHack"><b>Meissa (Papi) Mbaye</b></a><br><sub>&#64;PapiHack</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">109</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/MedouneSGB"><img src="https://avatars.githubusercontent.com/u/40875400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MedouneSGB"><b>Médoune Siby Georges Baldé</b></a><br><sub>&#64;MedouneSGB</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">84</td>
 <td><sub>Dakar</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takanome-dev"><b>El Hadji Malick Seck</b></a><br><sub>&#64;takanome-dev</sub></td>
 <td align="right"><b>193</b></td>
-<td align="right">139</td>
+<td align="right">140</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **57** | 22 Nov 2026 | <a href="../../data/contributors/TN.json">JSON</a> |
+| 🟡 Provisional | **58** | 22 Nov 2026 | <a href="../../data/contributors/TN.json">JSON</a> |
 
 </div>
 
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/ChaoukiBayoudhi"><img src="https://avatars.githubusercontent.com/u/41877049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChaoukiBayoudhi"><b>Chaouki Bayoudhi</b></a><br><sub>&#64;ChaoukiBayoudhi · 208 followers</sub></td>
+<td><a href="https://github.com/ChaoukiBayoudhi"><img src="https://avatars.githubusercontent.com/u/41877049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChaoukiBayoudhi"><b>Chaouki Bayoudhi</b></a><br><sub>&#64;ChaoukiBayoudhi · 211 followers</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">313</td>
 <td align="right">2</td>
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/khalillakhdhar"><img src="https://avatars.githubusercontent.com/u/12435165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalillakhdhar"><b>Khalil Lakhdhar</b></a><br><sub>&#64;khalillakhdhar · 206 followers</sub></td>
+<td><a href="https://github.com/khalillakhdhar"><img src="https://avatars.githubusercontent.com/u/12435165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalillakhdhar"><b>Khalil Lakhdhar</b></a><br><sub>&#64;khalillakhdhar · 207 followers</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">225</td>
 <td align="right">2</td>
@@ -466,6 +466,15 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/fawzeus"><img src="https://avatars.githubusercontent.com/u/45331914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fawzeus"><b>Faouzi RJILI</b></a><br><sub>&#64;fawzeus · 293 followers</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/ShaheenJawadi"><img src="https://avatars.githubusercontent.com/u/25234311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaheenJawadi"><b>Shaheen Jawadi</b></a><br><sub>&#64;ShaheenJawadi · 641 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
@@ -474,7 +483,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/krankos"><img src="https://avatars.githubusercontent.com/u/20163748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krankos"><b>kronk0s</b></a><br><sub>&#64;krankos · 122 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
@@ -483,7 +492,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/novarva"><img src="https://avatars.githubusercontent.com/u/138613202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novarva"><b>Nova</b></a><br><sub>&#64;novarva · 195 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -492,7 +501,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/sayedhamdi"><img src="https://avatars.githubusercontent.com/u/32652375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayedhamdi"><b>Sayed Hamdi</b></a><br><sub>&#64;sayedhamdi · 103 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -501,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/AmineFouzai"><img src="https://avatars.githubusercontent.com/u/54685665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmineFouzai"><b>Fouzai Mohamed Amine</b></a><br><sub>&#64;AmineFouzai · 125 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -510,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/khaledayed"><img src="https://avatars.githubusercontent.com/u/11633130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledayed"><b>KhaledDev</b></a><br><sub>&#64;khaledayed · 345 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -519,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Naderab"><img src="https://avatars.githubusercontent.com/u/34838945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naderab"><b>Nader Abdellaoui</b></a><br><sub>&#64;Naderab · 128 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -528,7 +537,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Adembc"><img src="https://avatars.githubusercontent.com/u/71262172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adembc"><b>Adem Baccara</b></a><br><sub>&#64;Adembc · 105 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -543,7 +552,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 65 of 516 discovered developers (451 awaiting measurement).
+- **Measured:** 67 of 517 discovered developers (450 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

@@ -44,24 +44,24 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
+<td align="right"><b>1,037</b></td>
+<td align="right">227</td>
+<td><sub>Tallinn</sub></td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/joe-bell"><img src="https://avatars.githubusercontent.com/u/7349341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joe-bell"><b>Joe Bell</b></a><br><sub>&#64;joe-bell</sub></td>
 <td align="right"><b>1,031</b></td>
 <td align="right">17</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/bxcodec"><img src="https://avatars.githubusercontent.com/u/11002383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bxcodec"><b>Iman Tumorang</b></a><br><sub>&#64;bxcodec</sub></td>
 <td align="right"><b>1,000</b></td>
 <td align="right">41</td>
 <td><sub>Tallinn, Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>988</b></td>
-<td align="right">227</td>
-<td><sub>Tallinn</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -472,7 +472,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/raydac"><img src="https://avatars.githubusercontent.com/u/3008810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raydac"><b>Igor Maznitsa</b></a><br><sub>&#64;raydac</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">50</td>
 <td><sub>Estonia, Tallinn</sub></td>
 </tr>
@@ -520,24 +520,24 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azdanov"><b>Anton Ždanov</b></a><br><sub>&#64;azdanov</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">32</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/flaki"><img src="https://avatars.githubusercontent.com/u/2089432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flaki"><b>István Szmozsánszky</b></a><br><sub>&#64;flaki</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">153</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/mcanet"><img src="https://avatars.githubusercontent.com/u/308759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcanet"><b>Mar Canet Sola</b></a><br><sub>&#64;mcanet</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">73</td>
 <td><sub>Tallinn</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azdanov"><b>Anton Ždanov</b></a><br><sub>&#64;azdanov</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">32</td>
-<td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -766,7 +766,7 @@
 <tr>
 <td align="right">107</td>
 <td><a href="https://github.com/joshuaalpuerto"><img src="https://avatars.githubusercontent.com/u/7126484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuaalpuerto"><b>Joshua Alpuerto</b></a><br><sub>&#64;joshuaalpuerto</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">0</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -787,7 +787,7 @@
 <tr>
 <td align="right">110</td>
 <td><a href="https://github.com/Braffolk"><img src="https://avatars.githubusercontent.com/u/7544836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Braffolk"><b>Braffolk</b></a><br><sub>&#64;Braffolk</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td><sub>Estonia</sub></td>
 </tr>

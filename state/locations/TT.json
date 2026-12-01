@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:13:50.064Z",
 "terms": {"count":46,"fingerprint":"46:15cdf55b"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Trinidad & Tobago","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-29T01:29:06.447Z","stats":{"pages":1}},
+"termIndex": 3,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":18,"pages":18,"accounts":877},
-"updatedAt": "2026-11-29T01:29:06.447Z"
+"stats": {"requests":24,"pages":24,"accounts":937},
+"updatedAt": "2026-12-01T19:25:50.134Z"
 }

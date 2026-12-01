@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 23 Nov 2026 | <a href="../../data/developers/AO.json">JSON</a> |
+| 🟡 Provisional | **402** | 24 Nov 2026 | <a href="../../data/developers/AO.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/MarcioQuimbundo"><img src="https://avatars.githubusercontent.com/u/29952508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcioQuimbundo"><b>Márcio Quimbundo</b></a><br><sub>&#64;MarcioQuimbundo</sub></td>
-<td align="right"><b>605</b></td>
+<td align="right"><b>604</b></td>
 <td align="right">168</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/trupakufi"><img src="https://avatars.githubusercontent.com/u/72455038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trupakufi"><b>Mário Varela</b></a><br><sub>&#64;trupakufi</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">17</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>

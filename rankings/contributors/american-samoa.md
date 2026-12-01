@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 24 Nov 2026 | <a href="../../data/contributors/AS.json">JSON</a> |
+| 🟡 Provisional | **11** | 25 Nov 2026 | <a href="../../data/contributors/AS.json">JSON</a> |
 
 </div>
 
@@ -61,6 +61,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/EptLov8936"><img src="https://avatars.githubusercontent.com/u/201343368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EptLov8936"><b>Lov Ept</b></a><br><sub>&#64;EptLov8936 · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/oplbbs"><img src="https://avatars.githubusercontent.com/u/317838155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oplbbs"><b>oplbbs</b></a><br><sub>&#64;oplbbs · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -69,7 +78,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/Canonball90"><img src="https://avatars.githubusercontent.com/u/46059283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Canonball90"><b>CanonBall90</b></a><br><sub>&#64;Canonball90 · 11 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -78,7 +87,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/KCOMPER"><img src="https://avatars.githubusercontent.com/u/317842503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KCOMPER"><b>KCOMPER</b></a><br><sub>&#64;KCOMPER · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -87,7 +96,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/qrcodedi"><img src="https://avatars.githubusercontent.com/u/311732831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qrcodedi"><b>qrcodedi</b></a><br><sub>&#64;qrcodedi · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -96,7 +105,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/stoner448"><img src="https://avatars.githubusercontent.com/u/360251557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stoner448"><b>stoner</b></a><br><sub>&#64;stoner448 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -105,7 +114,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/asapswiki"><img src="https://avatars.githubusercontent.com/u/258975001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asapswiki"><b>Sweetie R. Tufele</b></a><br><sub>&#64;asapswiki · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -120,7 +129,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 26 of 26 discovered developers (0 awaiting measurement).
+- **Measured:** 27 of 27 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 10 of 34 in round 1.

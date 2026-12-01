@@ -199,14 +199,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/gamonoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gamonoid/icehrm"><b>gamonoid/icehrm</b></a><br><sub>Manage your employees easily with a robust and efficient Human Resource Management System</sub></td>
-<td align="right"><b>741</b></td>
-<td align="right">429</td>
+<td align="right"><b>742</b></td>
+<td align="right">430</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/safrazik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/safrazik/vue-file-agent"><b>safrazik/vue-file-agent</b></a><br><sub>The most beautiful and full featured file upload component for Vue JS</sub></td>
-<td align="right"><b>725</b></td>
+<td align="right"><b>724</b></td>
 <td align="right">86</td>
 <td>TypeScript</td>
 </tr>
@@ -227,14 +227,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/IsuruMaduranga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IsuruMaduranga/harness-engineering-101"><b>IsuruMaduranga/harness-engineering-101</b></a><br><sub>Harness Engineering 101 — building AI agents from first principles. The LLM is the brain; the harness is the body.</sub></td>
-<td align="right"><b>666</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/khr898.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khr898/ntfsmac"><b>khr898/ntfsmac</b></a><br><sub>NTFS read/write on Apple Silicon macOS — no kernel extension, no SIP modification.</sub></td>
-<td align="right"><b>657</b></td>
+<td align="right"><b>660</b></td>
 <td align="right">22</td>
 <td>Swift</td>
 </tr>
@@ -256,21 +256,21 @@
 <td align="right">34</td>
 <td><img src="https://github.com/nisalgunawardhana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nisalgunawardhana/Github-for-beginners"><b>nisalgunawardhana/Github-for-beginners</b></a><br><sub>Welcome to the GitHub for Beginners practice repository! This repo is designed to help you learn and practice essential…</sub></td>
 <td align="right"><b>607</b></td>
-<td align="right">1,056</td>
+<td align="right">1,057</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AUNaseef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AUNaseef/protonup"><b>AUNaseef/protonup</b></a><br><sub>Install and Update Proton-GE</sub></td>
-<td align="right"><b>600</b></td>
+<td align="right"><b>599</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/JavatoDev-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices"><b>JavatoDev-com/internet-banking-concept-microservices</b></a><br><sub>Internet Banking Concept Microservices</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">306</td>
+<td align="right"><b>590</b></td>
+<td align="right">307</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -590,22 +590,22 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
+<td align="right"><b>284</b></td>
+<td align="right">126</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/arunoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arunoda/meteor-streams"><b>arunoda/meteor-streams</b></a><br><sub>Realtime messaging for Meteor</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">96</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
-<td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">121</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">84</td>
 <td><img src="https://github.com/miyurudassanayake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miyurudassanayake/sni-injector"><b>miyurudassanayake/sni-injector</b></a><br><sub>SNI Injecting tool for free internet (HTTP Injector)</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>277</b></td>
 <td align="right">91</td>
 <td>Python</td>
 </tr>
@@ -620,7 +620,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/heshanera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heshanera/HealthPlus"><b>heshanera/HealthPlus</b></a><br><sub>A Management System for a Health Care Facility. The system includes Registration of patients, Making appointments, Stor…</sub></td>
 <td align="right"><b>267</b></td>
-<td align="right">137</td>
+<td align="right">138</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -640,8 +640,8 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/upekshaip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/upekshaip/tg-ytdlp-bot"><b>upekshaip/tg-ytdlp-bot</b></a><br><sub>This is a telegram deployable bot for downloading any private video files from any site (Intergrated with yt-dlp). Also…</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">130</td>
+<td align="right"><b>259</b></td>
+<td align="right">129</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 219 stars; 121 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 219 stars; 125 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

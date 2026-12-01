@@ -37,17 +37,17 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/mayonorris"><img src="https://avatars.githubusercontent.com/u/78285134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayonorris"><b>Mayo Takémsi Norris KADANGA</b></a><br><sub>&#64;mayonorris</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">38</td>
-<td><sub>Lomé, Togo</sub></td>
+<td><a href="https://github.com/IrouKaizen"><img src="https://avatars.githubusercontent.com/u/122926735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrouKaizen"><b>irouKaizen</b></a><br><sub>&#64;IrouKaizen</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">116</td>
+<td><sub>Lomé</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/IrouKaizen"><img src="https://avatars.githubusercontent.com/u/122926735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrouKaizen"><b>irouKaizen</b></a><br><sub>&#64;IrouKaizen</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">116</td>
-<td><sub>Lomé</sub></td>
+<td><a href="https://github.com/mayonorris"><img src="https://avatars.githubusercontent.com/u/78285134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayonorris"><b>Mayo Takémsi Norris KADANGA</b></a><br><sub>&#64;mayonorris</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">38</td>
+<td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -1432,7 +1432,7 @@
 <td align="right">202</td>
 <td><a href="https://github.com/Djanfarouhanif"><img src="https://avatars.githubusercontent.com/u/151390450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djanfarouhanif"><b>Djanfarou</b></a><br><sub>&#64;Djanfarouhanif</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><sub>TOGO</sub></td>
 </tr>
 <tr>

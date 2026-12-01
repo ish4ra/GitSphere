@@ -342,8 +342,8 @@
   {"rank":333,"id":"MDQ6VXNlcjE1Nzk1NjA=","login":"jehzlau","name":"J L","url":"https://github.com/jehzlau","avatarUrl":"https://avatars.githubusercontent.com/u/1579560?s=80&v=4","followers":0,"publicRepos":123,"location":"Timbuktu, Mali","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-11-25"},
   {"rank":334,"id":"MDQ6VXNlcjQ0MjY4NzA2","login":"akad97","name":"Alou Koniba DEMBELE","url":"https://github.com/akad97","avatarUrl":"https://avatars.githubusercontent.com/u/44268706?s=80&v=4","followers":0,"publicRepos":56,"location":"Bamako","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-11-27"},
   {"rank":335,"id":"MDQ6VXNlcjU4MDcyNTc0","login":"jumeau97","name":"Alassane SANOGO","url":"https://github.com/jumeau97","avatarUrl":"https://avatars.githubusercontent.com/u/58072574?s=80&v=4","followers":0,"publicRepos":36,"location":"Bamako, Mali","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-11-29"},
-  {"rank":336,"id":"U_kgDOEW5wbg","login":"diakitemoussa-dot","name":"Moussa Diakité","url":"https://github.com/diakitemoussa-dot","avatarUrl":"https://avatars.githubusercontent.com/u/292450414?s=80&v=4","followers":0,"publicRepos":30,"location":"Bamako","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-11-24"},
-  {"rank":337,"id":"U_kgDOCQ5ziw","login":"Aissatha","name":null,"url":"https://github.com/Aissatha","avatarUrl":"https://avatars.githubusercontent.com/u/151942027?s=80&v=4","followers":0,"publicRepos":29,"location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-11-25"},
+  {"rank":336,"id":"U_kgDOEW5wbg","login":"diakitemoussa-dot","name":"Moussa Diakité","url":"https://github.com/diakitemoussa-dot","avatarUrl":"https://avatars.githubusercontent.com/u/292450414?s=80&v=4","followers":0,"publicRepos":30,"location":"Bamako","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-01"},
+  {"rank":337,"id":"U_kgDOCQ5ziw","login":"Aissatha","name":null,"url":"https://github.com/Aissatha","avatarUrl":"https://avatars.githubusercontent.com/u/151942027?s=80&v=4","followers":0,"publicRepos":29,"location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-01"},
   {"rank":338,"id":"U_kgDOCaW6gg","login":"Moh0401","name":"Mohamed Traore","url":"https://github.com/Moh0401","avatarUrl":"https://avatars.githubusercontent.com/u/161856130?s=80&v=4","followers":0,"publicRepos":24,"location":"BAMAKO","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-11-24"},
   {"rank":339,"id":"U_kgDOB1nacA","login":"Abdoulaye-T","name":"Abdoulaye","url":"https://github.com/Abdoulaye-T","avatarUrl":"https://avatars.githubusercontent.com/u/123329136?s=80&v=4","followers":0,"publicRepos":19,"location":"Mali, Bamako","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-11-25"},
   {"rank":340,"id":"U_kgDOBYMQrQ","login":"CoulibalySourouga","name":"Sourouga Coulibaly","url":"https://github.com/CoulibalySourouga","avatarUrl":"https://avatars.githubusercontent.com/u/92475565?s=80&v=4","followers":0,"publicRepos":19,"location":"Bamako, Mali","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-11-25"},
@@ -644,8 +644,8 @@
   {"rank":635,"id":"U_kgDOFQgHAA","login":"zoom21-hash","name":"Zoumana Koné","url":"https://github.com/zoom21-hash","avatarUrl":"https://avatars.githubusercontent.com/u/352847616?s=80&v=4","followers":0,"publicRepos":0,"location":"Bamako/Mali","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-11-25"},
   {"rank":636,"id":"U_kgDOFWr2Cg","login":"zoumannadiallo","name":"Zoumana Diallo","url":"https://github.com/zoumannadiallo","avatarUrl":"https://avatars.githubusercontent.com/u/359331338?s=80&v=4","followers":0,"publicRepos":0,"location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-11-25"}
 ],
-"contentHash": "07365c756383b2b2",
-"updatedAt": "2026-12-01T02:37:47.564Z",
+"contentHash": "5043fd7b51a984cf",
+"updatedAt": "2026-12-01T19:53:33.993Z",
 "verifiedOn": "2026-11-24",
-"generatedAt": "2026-12-01T02:37:47.564Z"
+"generatedAt": "2026-12-01T19:53:33.993Z"
 }

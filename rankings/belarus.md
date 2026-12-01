@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **88** | 28 Nov 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟡 Provisional | **95** | 28 Nov 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -179,13 +179,13 @@
 <td align="right">23</td>
 <td><img src="https://github.com/oleg-py.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oleg-py/better-monadic-for"><b>oleg-py/better-monadic-for</b></a><br><sub>Desugaring scala &#96;for&#96; without implicit &#96;withFilter&#96;s</sub></td>
 <td align="right"><b>710</b></td>
-<td align="right">31</td>
+<td align="right">30</td>
 <td>Scala</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Bayselonarrend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayselonarrend/OpenIntegrations"><b>Bayselonarrend/OpenIntegrations</b></a><br><sub>Набор инструментов интеграции с популярными сервисами и технологиями для 1С:Предприятие, OneScript и CLI+MCP (Telegram,…</sub></td>
-<td align="right"><b>704</b></td>
+<td align="right"><b>703</b></td>
 <td align="right">84</td>
 <td>1C Enterprise</td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
-<td align="right"><b>687</b></td>
+<td align="right"><b>694</b></td>
 <td align="right">59</td>
 <td>Swift</td>
 </tr>
@@ -381,22 +381,22 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/npupko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npupko/awesome-helix"><b>npupko/awesome-helix</b></a><br><sub>A curated list of awesome Helix editor resources, plugins, themes, and tools.</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>266</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/MitrofD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MitrofD/AnalogJoystick"><b>MitrofD/AnalogJoystick</b></a><br><sub>A customizable analog joystick for SpriteKit with circular or square movement, supporting events for begin, move, and e…</sub></td>
-<td align="right"><b>256</b></td>
-<td align="right">41</td>
+<td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/LBox"><b>Lolendor/LBox</b></a><br><sub>A native iOS repository manager and downloader offering seamless integration with LiveContainer. Browse public sources,…</sub></td>
+<td align="right"><b>257</b></td>
+<td align="right">20</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/LBox"><b>Lolendor/LBox</b></a><br><sub>A native iOS repository manager and downloader offering seamless integration with LiveContainer. Browse public sources,…</sub></td>
+<td><img src="https://github.com/MitrofD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MitrofD/AnalogJoystick"><b>MitrofD/AnalogJoystick</b></a><br><sub>A customizable analog joystick for SpriteKit with circular or square movement, supporting events for begin, move, and e…</sub></td>
 <td align="right"><b>256</b></td>
-<td align="right">20</td>
+<td align="right">41</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -637,6 +637,55 @@
 <td align="right">14</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/Stiffstream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiffstream/json_dto"><b>Stiffstream/json&#95;dto</b></a><br><sub>A small header-only library for converting data between json representation and c++ structs</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">19</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/AndreiDrang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndreiDrang/python3-anticaptcha"><b>AndreiDrang/python3-anticaptcha</b></a><br><sub>Python library for AntiCaptcha.</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">39</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/androidbroadcast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/androidbroadcast/Android-Notification-DSL"><b>androidbroadcast/Android-Notification-DSL</b></a> <sub>archived</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">5</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/xsltdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsltdev/nodejsdev.ru"><b>xsltdev/nodejsdev.ru</b></a><br><sub>Справочник Node.js</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">33</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/xsltdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsltdev/xsltdev.ru"><b>xsltdev/xsltdev.ru</b></a><br><sub>Справочник XSLT и XPath</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">33</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">16</td>
+<td>ASL</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/tryhackme"><b>BEPb/tryhackme</b></a></td>
+<td align="right"><b>159</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -645,8 +694,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 166 stars; 88 attributed candidates are tracked.
-- 88 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 159 stars; 95 attributed candidates are tracked.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

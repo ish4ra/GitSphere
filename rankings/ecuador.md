@@ -109,13 +109,13 @@
 <td align="right">13</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBot-MD"><b>GataNina-Li/GataBot-MD</b></a><br><sub>🐈 Este es el Repositorio Oficial de GataBot-MD. Si te ha gustado lo que ves, ¡nos encantaría que nos apoyaras con una…</sub></td>
 <td align="right"><b>678</b></td>
-<td align="right">1,967</td>
+<td align="right">1,972</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/lavat"><b>AngelJumbo/lavat</b></a><br><sub>Lava lamp simulation using metaballs in the terminal</sub></td>
-<td align="right"><b>644</b></td>
+<td align="right"><b>645</b></td>
 <td align="right">17</td>
 <td>C</td>
 </tr>

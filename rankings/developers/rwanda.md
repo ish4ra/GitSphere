@@ -226,17 +226,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/njosuedev"><img src="https://avatars.githubusercontent.com/u/149709646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njosuedev"><b>NIYOMWUNGERI Josue</b></a><br><sub>&#64;njosuedev</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">5</td>
-<td><sub>kigali,Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">57</td>
 <td><sub>Kigali</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/njosuedev"><img src="https://avatars.githubusercontent.com/u/149709646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njosuedev"><b>NIYOMWUNGERI Josue</b></a><br><sub>&#64;njosuedev</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">5</td>
+<td><sub>kigali,Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -262,8 +262,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/obed-niyomugisha"><img src="https://avatars.githubusercontent.com/u/204957866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obed-niyomugisha"><b>Obed Niyomugisha</b></a><br><sub>&#64;obed-niyomugisha</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">15</td>
+<td align="right"><b>166</b></td>
+<td align="right">17</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>

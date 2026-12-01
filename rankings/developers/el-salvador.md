@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/huytd"><img src="https://avatars.githubusercontent.com/u/613943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huytd"><b>Huy</b></a><br><sub>&#64;huytd</sub></td>
-<td align="right"><b>1,890</b></td>
+<td align="right"><b>1,891</b></td>
 <td align="right">441</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/honghaoz"><img src="https://avatars.githubusercontent.com/u/3926785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honghaoz"><b>Honghao</b></a><br><sub>&#64;honghaoz</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">97</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/pietrozullo"><img src="https://avatars.githubusercontent.com/u/62951181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pietrozullo"><b>Pietro Zullo</b></a><br><sub>&#64;pietrozullo</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">55</td>
 <td><sub>San Francisco, US</sub></td>
 </tr>

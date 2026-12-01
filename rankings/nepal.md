@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **91** | 28 Nov 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟡 Provisional | **97** | 28 Nov 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/moest-np.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moest-np/center-randomize"><b>moest-np/center-randomize</b></a><br><sub>Script is to assign exam centers to students</sub></td>
 <td align="right"><b>728</b></td>
-<td align="right">347</td>
+<td align="right">346</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -658,6 +658,48 @@
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/vijaydwivedi75.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaydwivedi75/lrgb"><b>vijaydwivedi75/lrgb</b></a><br><sub>Long Range Graph Benchmark, NeurIPS 2022 Track on D&amp;B</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">25</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/neplexlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplexlabs/commandkit"><b>neplexlabs/commandkit</b></a><br><sub>The discord.js meta-framework with features such as AI-powered command handler, analytics, feature flags, and more</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">23</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/Azathothas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azathothas/Toolpacks"><b>Azathothas/Toolpacks</b></a> <sub>archived</sub><br><sub>Moved to:: https://github.com/pkgforge/soarpkgs</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">18</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/Subash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Subash/mkcert"><b>Subash/mkcert</b></a><br><sub>Create self signed tls certificates without OpenSSL</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">15</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">33</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/rowheat02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rowheat02/osm-gpt"><b>rowheat02/osm-gpt</b></a></td>
+<td align="right"><b>160</b></td>
+<td align="right">30</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -666,8 +708,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 166 stars; 91 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 160 stars; 97 attributed candidates are tracked.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

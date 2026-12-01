@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/A-Hemeda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/A-Hemeda/Remote-Jobs-List"><b>A-Hemeda/Remote-Jobs-List</b></a></td>
-<td align="right"><b>754</b></td>
+<td align="right"><b>755</b></td>
 <td align="right">44</td>
 <td>—</td>
 </tr>
@@ -515,7 +515,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/ahmedbna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedbna/ui"><b>ahmedbna/ui</b></a><br><sub>BNA UI - Expo, React Native components library</sub></td>
 <td align="right"><b>741</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/Trending-Deep-Learning"><b>mbadry1/Trending-Deep-Learning</b></a><br><sub>Top 100 trending deep learning repositories sorted by the number of stars gained on a specific day.</sub></td>
-<td align="right"><b>712</b></td>
+<td align="right"><b>711</b></td>
 <td align="right">218</td>
 <td>Python</td>
 </tr>
@@ -592,13 +592,13 @@
 <td align="right">82</td>
 <td><img src="https://github.com/AhmedElywa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedElywa/prisma-tools"><b>AhmedElywa/prisma-tools</b></a><br><sub>Prisma tools to help you generate CRUD system for GraphQL servers</sub></td>
 <td align="right"><b>696</b></td>
-<td align="right">61</td>
+<td align="right">60</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/dinaashraf20003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dinaashraf20003/Software-Internship-Guide"><b>dinaashraf20003/Software-Internship-Guide</b></a><br><sub>Software Internship Guide for Egyptian Undergraduates</sub></td>
-<td align="right"><b>694</b></td>
+<td align="right"><b>696</b></td>
 <td align="right">20</td>
 <td>—</td>
 </tr>
@@ -612,8 +612,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/MindPatch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MindPatch/scant3r"><b>MindPatch/scant3r</b></a><br><sub>ScanT3r - Module based Bug Bounty Automation Tool ( use Lotus instead github.com/bugBlocker/lotus )</sub></td>
-<td align="right"><b>684</b></td>
-<td align="right">148</td>
+<td align="right"><b>685</b></td>
+<td align="right">149</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -627,27 +627,27 @@
 <td align="right">87</td>
 <td><img src="https://github.com/marcozakaria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcozakaria/URP-LWRP-Shaders"><b>marcozakaria/URP-LWRP-Shaders</b></a><br><sub>A Collection of Shader For URP(LWRP) Render Pipeline</sub></td>
 <td align="right"><b>655</b></td>
-<td align="right">64</td>
+<td align="right">63</td>
 <td>ShaderLab</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/hart"><b>mit-han-lab/hart</b></a><br><sub>HART: Efficient Visual Generation with Hybrid Autoregressive Transformer</sub></td>
 <td align="right"><b>651</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/Davenchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davenchy/live-torrent"><b>Davenchy/live-torrent</b></a> <sub>archived</sub><br><sub>Torrent Web Client</sub></td>
-<td align="right"><b>632</b></td>
+<td align="right"><b>631</b></td>
 <td align="right">201</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/ywmaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot"><b>ywmaa/Advanced-Movement-System-Godot</b></a><br><sub>This project is a template for creating advanced Third/First Person movement in GODOT</sub></td>
-<td align="right"><b>628</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">51</td>
 <td>GDScript</td>
 </tr>
@@ -667,23 +667,23 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/radial-attention"><b>mit-han-lab/radial-attention</b></a><br><sub>&#91;NeurIPS 2025&#93; Radial Attention: O(nlogn) Sparse Attention with Energy Decay for Long Video Generation</sub></td>
+<td align="right"><b>611</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/donn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donn/nudelta"><b>donn/nudelta</b></a><br><sub>Open source NuPhy Console alternative</sub></td>
 <td align="right"><b>611</b></td>
 <td align="right">30</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/radial-attention"><b>mit-han-lab/radial-attention</b></a><br><sub>&#91;NeurIPS 2025&#93; Radial Attention: O(nlogn) Sparse Attention with Energy Decay for Long Video Generation</sub></td>
-<td align="right"><b>610</b></td>
-<td align="right">36</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">95</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/lite-transformer"><b>mit-han-lab/lite-transformer</b></a> <sub>archived</sub><br><sub>&#91;ICLR 2020&#93; Lite Transformer with Long-Short Range Attention</sub></td>
 <td align="right"><b>609</b></td>
-<td align="right">83</td>
+<td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/a7medev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a7medev/react-native-ml-kit"><b>a7medev/react-native-ml-kit</b></a><br><sub>React Native On-Device Machine Learning w/ Google ML Kit</sub></td>
 <td align="right"><b>588</b></td>
-<td align="right">86</td>
+<td align="right">87</td>
 <td>Java</td>
 </tr>
 <tr>

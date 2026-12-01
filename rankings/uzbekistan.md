@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **41** | 28 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **44** | 28 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -65,17 +65,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/visual-skills"><b>smixs/visual-skills</b></a><br><sub>AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance…</sub></td>
+<td align="right"><b>800</b></td>
+<td align="right">91</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/Maxmudjon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maxmudjon/Get_MiHome_devices_token"><b>Maxmudjon/Get&#95;MiHome&#95;devices&#95;token</b></a><br><sub>Get Mi Home devices token Windows/MacOS app.</sub></td>
 <td align="right"><b>792</b></td>
 <td align="right">72</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/visual-skills"><b>smixs/visual-skills</b></a><br><sub>AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance…</sub></td>
-<td align="right"><b>776</b></td>
-<td align="right">89</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ramziddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramziddin/solid-skills"><b>ramziddin/solid-skills</b></a><br><sub>AI agent skill for writing senior-engineer quality code through SOLID principles, TDD, and clean architecture</sub></td>
-<td align="right"><b>642</b></td>
-<td align="right">73</td>
+<td align="right"><b>649</b></td>
+<td align="right">75</td>
 <td>—</td>
 </tr>
 <tr>
@@ -308,6 +308,27 @@
 <td align="right">8</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/DASAR-zz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DASAR-zz/ShiftColorPicker"><b>DASAR-zz/ShiftColorPicker</b></a><br><sub>Simple color picker view for Android</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">41</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">38</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/kugaevsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kugaevsky/jquery-phoenix"><b>kugaevsky/jquery-phoenix</b></a><br><sub>Phoenix is a jQuery plugin that saves form state to Local Storage via HMTL5 Web Storage APIs</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">25</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -316,7 +337,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 169 stars; 41 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 163 stars; 44 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

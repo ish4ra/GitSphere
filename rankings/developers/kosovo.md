@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 23 Nov 2026 | <a href="../../data/developers/XK.json">JSON</a> |
+| 🟡 Provisional | **401** | 24 Nov 2026 | <a href="../../data/developers/XK.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/kujtimiihoxha"><img src="https://avatars.githubusercontent.com/u/14311743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kujtimiihoxha"><b>Kujtim Hoxha</b></a><br><sub>&#64;kujtimiihoxha</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>596</b></td>
 <td align="right">80</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/naimsulejmani"><img src="https://avatars.githubusercontent.com/u/12331526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naimsulejmani"><b>Naim Sulejmani</b></a><br><sub>&#64;naimsulejmani</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">159</td>
+<td align="right">161</td>
 <td><sub>Fushë Kosovë, Republic of Kosovo</sub></td>
 </tr>
 <tr>

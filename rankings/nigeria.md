@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/davidakpele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidakpele/wifi-densepose"><b>davidakpele/wifi-densepose</b></a><br><sub>Production-ready implementation of InvisPose - a revolutionary WiFi-based dense human pose estimation system that enabl…</sub></td>
-<td align="right"><b>704</b></td>
-<td align="right">214</td>
+<td align="right"><b>714</b></td>
+<td align="right">215</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/CommunityPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CommunityPro/portfolio-html"><b>CommunityPro/portfolio-html</b></a><br><sub>🌍 Open source portfolio template built with plain Html, CSS and JavaScript for developers to create their portfolio we…</sub></td>
 <td align="right"><b>672</b></td>
-<td align="right">299</td>
+<td align="right">300</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -247,22 +247,22 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V4"><b>DavidCyrilTech/Anita-V4</b></a><br><sub>Powered by David Cyril Tech</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">1,800</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><img src="https://github.com/thecodearcher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodearcher/limen"><b>thecodearcher/limen</b></a><br><sub>Modern, composable authentication for Go</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">29</td>
 <td>Go</td>
 </tr>
 <tr>
+<td align="right">34</td>
+<td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V4"><b>DavidCyrilTech/Anita-V4</b></a><br><sub>Powered by David Cyril Tech</sub></td>
+<td align="right"><b>586</b></td>
+<td align="right">1,800</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ayoisaiah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoisaiah/focus"><b>ayoisaiah/focus</b></a><br><sub>A fully featured productivity timer for the command line, based on the Pomodoro Technique. Supports Linux, Windows, and…</sub></td>
-<td align="right"><b>582</b></td>
+<td align="right"><b>581</b></td>
 <td align="right">37</td>
 <td>Go</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 174 stars; 103 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 174 stars; 110 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

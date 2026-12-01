@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **431** | 23 Nov 2026 | <a href="../../data/developers/CV.json">JSON</a> |
+| 🟡 Provisional | **431** | 24 Nov 2026 | <a href="../../data/developers/CV.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/amazingandyyy"><img src="https://avatars.githubusercontent.com/u/7886068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amazingandyyy"><b>Andy Chen</b></a><br><sub>&#64;amazingandyyy</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">368</td>
 <td><sub>SF, CA</sub></td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/deveyNull"><img src="https://avatars.githubusercontent.com/u/9810527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deveyNull"><b>Dennis Devey</b></a><br><sub>&#64;deveyNull</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">47</td>
 <td><sub>Mo&#39; B</sub></td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/arthurhenrique"><img src="https://avatars.githubusercontent.com/u/3329711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurhenrique"><b>Arthur Henrique</b></a><br><sub>&#64;arthurhenrique</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">51</td>
 <td><sub>são paulo, br</sub></td>
 </tr>
@@ -289,66 +289,66 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/anaximeno"><img src="https://avatars.githubusercontent.com/u/63073056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaximeno"><b>Anaxímeno Brito</b></a><br><sub>&#64;anaximeno</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">82</td>
-<td><sub>Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/Mell-B2"><img src="https://avatars.githubusercontent.com/u/304657841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mell-B2"><b>Melissa Baptista</b></a><br><sub>&#64;Mell-B2</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">5</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/hacles100"><img src="https://avatars.githubusercontent.com/u/71661551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hacles100"><b>Héricles</b></a><br><sub>&#64;hacles100</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">64</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Stivifortes"><img src="https://avatars.githubusercontent.com/u/48479009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stivifortes"><b>Stiven Fortes</b></a><br><sub>&#64;Stivifortes</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">62</td>
 <td><sub>Mindelo, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/lauro-silva44"><img src="https://avatars.githubusercontent.com/u/81446578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauro-silva44"><b>Lauro Silva</b></a><br><sub>&#64;lauro-silva44</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">59</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Brocy"><img src="https://avatars.githubusercontent.com/u/7512554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brocy"><b>Brocy Centeio</b></a><br><sub>&#64;Brocy</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">46</td>
 <td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/leorodrigues10"><img src="https://avatars.githubusercontent.com/u/78082912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leorodrigues10"><b>Leonel Rodrigues</b></a><br><sub>&#64;leorodrigues10</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">19</td>
 <td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Admilson-Landim"><img src="https://avatars.githubusercontent.com/u/24432443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Admilson-Landim"><b>Admilson Landim</b></a><br><sub>&#64;Admilson-Landim</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">10</td>
 <td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/thismoon44"><img src="https://avatars.githubusercontent.com/u/79278824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thismoon44"><b>Sandro Fonseca</b></a><br><sub>&#64;thismoon44</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td><sub>Cape Verde</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/anaximeno"><img src="https://avatars.githubusercontent.com/u/63073056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaximeno"><b>Anaxímeno Brito</b></a><br><sub>&#64;anaximeno</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">82</td>
+<td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

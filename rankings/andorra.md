@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-harness"><b>ericrisco/rsc-harness</b></a><br><sub>Your agent invents things because it has no memory, and can&#39;t touch your database because it has no arms. rsc is the me…</sub></td>
-<td align="right"><b>677</b></td>
+<td align="right"><b>695</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>
@@ -136,9 +136,9 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">34</td>
-<td>Cuda</td>
+<td align="right"><b>279</b></td>
+<td align="right">37</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -177,8 +177,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 191 stars; 21 attributed candidates are tracked.
-- 63 multi-repository owners are queued for expansion.
-- **Location discovery:** term 6 of 23 in round 1.
+- 60 multi-repository owners are queued for expansion.
+- **Location discovery:** term 9 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

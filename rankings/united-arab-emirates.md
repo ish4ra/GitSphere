@@ -627,7 +627,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/knqyf263.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knqyf263/go-plugin"><b>knqyf263/go-plugin</b></a><br><sub>Go Plugin System over WebAssembly</sub></td>
 <td align="right"><b>735</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -639,23 +639,23 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
+<td align="right"><b>733</b></td>
+<td align="right">273</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/anup-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anup-a/svgwave"><b>anup-a/svgwave</b></a><br><sub>SVG Wave is a tiny, free and beautiful SVG gradient waves generator for your next design.</sub></td>
 <td align="right"><b>727</b></td>
 <td align="right">73</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
-<td align="right"><b>723</b></td>
-<td align="right">275</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">91</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Sudoku-GUI-Solver"><b>techwithtim/Sudoku-GUI-Solver</b></a><br><sub>This is a sudoku solver using the backtracking algorithm. It includes a graphical GUI as well as a text based version.</sub></td>
 <td align="right"><b>721</b></td>
-<td align="right">338</td>
+<td align="right">337</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -683,7 +683,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/furqanZafar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/furqanZafar/react-selectize"><b>furqanZafar/react-selectize</b></a></td>
 <td align="right"><b>701</b></td>
-<td align="right">131</td>
+<td align="right">130</td>
 <td>LiveScript</td>
 </tr>
 <tr>
@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/NajiElKotob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NajiElKotob/Awesome-Power-BI"><b>NajiElKotob/Awesome-Power-BI</b></a><br><sub>Awesome Power BI</sub></td>
 <td align="right"><b>676</b></td>
-<td align="right">216</td>
+<td align="right">217</td>
 <td>—</td>
 </tr>
 <tr>

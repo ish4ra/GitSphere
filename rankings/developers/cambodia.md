@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **409** | 25 Nov 2026 | <a href="../../data/developers/KH.json">JSON</a> |
+| 🟡 Provisional | **409** | 26 Nov 2026 | <a href="../../data/developers/KH.json">JSON</a> |
 
 </div>
 
@@ -114,16 +114,16 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/pinmonyvicheaa"><img src="https://avatars.githubusercontent.com/u/82379492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinmonyvicheaa"><b>Pin Monyvichea</b></a><br><sub>&#64;pinmonyvicheaa</sub></td>
+<td><a href="https://github.com/JessicaaSun"><img src="https://avatars.githubusercontent.com/u/111196908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JessicaaSun"><b>Jessica Sun</b></a><br><sub>&#64;JessicaaSun</sub></td>
 <td align="right"><b>214</b></td>
-<td align="right">28</td>
+<td align="right">52</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/JessicaaSun"><img src="https://avatars.githubusercontent.com/u/111196908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JessicaaSun"><b>Jessica Sun</b></a><br><sub>&#64;JessicaaSun</sub></td>
+<td><a href="https://github.com/pinmonyvicheaa"><img src="https://avatars.githubusercontent.com/u/82379492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinmonyvicheaa"><b>Pin Monyvichea</b></a><br><sub>&#64;pinmonyvicheaa</sub></td>
 <td align="right"><b>213</b></td>
-<td align="right">52</td>
+<td align="right">28</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
@@ -1241,21 +1241,21 @@
 </tr>
 <tr>
 <td align="right">175</td>
+<td><a href="https://github.com/novhun"><img src="https://avatars.githubusercontent.com/u/92631433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novhun"><b>Nov Hun</b></a><br><sub>&#64;novhun</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">27</td>
+<td><sub>Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">176</td>
 <td><a href="https://github.com/sophart"><img src="https://avatars.githubusercontent.com/u/30227314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sophart"><b>Sophart</b></a><br><sub>&#64;sophart</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">27</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">176</td>
-<td><a href="https://github.com/anbeong"><img src="https://avatars.githubusercontent.com/u/44140029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anbeong"><b>B1</b></a><br><sub>&#64;anbeong</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">25</td>
-<td><sub>Cambodia</sub></td>
-</tr>
-<tr>
 <td align="right">177</td>
-<td><a href="https://github.com/novhun"><img src="https://avatars.githubusercontent.com/u/92631433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novhun"><b>Nov Hun</b></a><br><sub>&#64;novhun</sub></td>
+<td><a href="https://github.com/anbeong"><img src="https://avatars.githubusercontent.com/u/44140029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anbeong"><b>B1</b></a><br><sub>&#64;anbeong</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">25</td>
 <td><sub>Cambodia</sub></td>

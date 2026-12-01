@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/maria-rcks"><img src="https://avatars.githubusercontent.com/u/254055478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maria-rcks"><b>maria</b></a><br><sub>&#64;maria-rcks</sub></td>
-<td align="right"><b>855</b></td>
+<td align="right"><b>857</b></td>
 <td align="right">30</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/juanbrujo"><img src="https://avatars.githubusercontent.com/u/362186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanbrujo"><b>Jorge Epuñan</b></a><br><sub>&#64;juanbrujo</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>276</b></td>
 <td align="right">232</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -380,31 +380,31 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/alevllgs"><img src="https://avatars.githubusercontent.com/u/62567977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alevllgs"><b>Alejandro Villegas</b></a><br><sub>&#64;alevllgs</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">5</td>
-<td><sub>Santiago, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/EstebanFuentealba"><img src="https://avatars.githubusercontent.com/u/442927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstebanFuentealba"><b>Esteban Fuentealba</b></a><br><sub>&#64;EstebanFuentealba</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">208</td>
 <td><sub>Talcahuano, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/s1kr10s"><img src="https://avatars.githubusercontent.com/u/5374475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s1kr10s"><b>s1kr10s</b></a><br><sub>&#64;s1kr10s</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">174</td>
 <td><sub>chile</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/dayanMichelle"><img src="https://avatars.githubusercontent.com/u/65741174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dayanMichelle"><b>Dayan Arango</b></a><br><sub>&#64;dayanMichelle</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">38</td>
 <td><sub>santiago de chile</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/alevllgs"><img src="https://avatars.githubusercontent.com/u/62567977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alevllgs"><b>Alejandro Villegas</b></a><br><sub>&#64;alevllgs</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">5</td>
+<td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -417,7 +417,7 @@
 <td align="right">57</td>
 <td><a href="https://github.com/CleoMenezesJr"><img src="https://avatars.githubusercontent.com/u/54215258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CleoMenezesJr"><b>Cleo Menezes Jr.</b></a><br><sub>&#64;CleoMenezesJr</sub></td>
 <td align="right"><b>210</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><sub>Viña del mar - Chile</sub></td>
 </tr>
 <tr>
@@ -429,9 +429,9 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/vicenteconejerosdelacruz"><img src="https://avatars.githubusercontent.com/u/10147674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vicenteconejerosdelacruz"><b>Vicente Conejeros de la Cruz</b></a><br><sub>&#64;vicenteconejerosdelacruz</sub></td>
+<td><a href="https://github.com/cmartinezs"><img src="https://avatars.githubusercontent.com/u/8823837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmartinezs"><b>Carlos F. Martínez Sánchez</b></a><br><sub>&#64;cmartinezs</sub></td>
 <td align="right"><b>205</b></td>
-<td align="right">10</td>
+<td align="right">42</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
@@ -443,17 +443,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/cmartinezs"><img src="https://avatars.githubusercontent.com/u/8823837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmartinezs"><b>Carlos F. Martínez Sánchez</b></a><br><sub>&#64;cmartinezs</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">42</td>
-<td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/Marcelo-Crisostomo"><img src="https://avatars.githubusercontent.com/u/60080929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcelo-Crisostomo"><b>Marcelo Crisóstomo</b></a><br><sub>&#64;Marcelo-Crisostomo</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">161</td>
 <td><sub>Llanquihue, Chile.</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/gsanchezd"><img src="https://avatars.githubusercontent.com/u/539503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsanchezd"><b>Gonzalo Sánchez D</b></a><br><sub>&#64;gsanchezd</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">77</td>
+<td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -464,38 +464,38 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/gsanchezd"><img src="https://avatars.githubusercontent.com/u/539503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsanchezd"><b>Gonzalo Sánchez D</b></a><br><sub>&#64;gsanchezd</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">77</td>
-<td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/gonzafg2"><img src="https://avatars.githubusercontent.com/u/5702027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gonzafg2"><b>Gonzalo Fleming</b></a><br><sub>&#64;gonzafg2</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">176</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/bidah"><img src="https://avatars.githubusercontent.com/u/1574028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bidah"><b>Rodrigo Figueroa</b></a><br><sub>&#64;bidah</sub></td>
 <td align="right"><b>198</b></td>
-<td align="right">387</td>
+<td align="right">388</td>
 <td><sub>Maitencillo, Valparaiso, Chile.</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/sudachen"><img src="https://avatars.githubusercontent.com/u/1428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudachen"><b>Alexey Sudachen</b></a><br><sub>&#64;sudachen</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">166</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/aamatte"><img src="https://avatars.githubusercontent.com/u/7615277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aamatte"><b>Andrés Matte</b></a><br><sub>&#64;aamatte</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">12</td>
 <td><sub>Santiago, Chile</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/vicenteconejerosdelacruz"><img src="https://avatars.githubusercontent.com/u/10147674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vicenteconejerosdelacruz"><b>Vicente Conejeros de la Cruz</b></a><br><sub>&#64;vicenteconejerosdelacruz</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">10</td>
+<td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -555,45 +555,45 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/darkxex"><img src="https://avatars.githubusercontent.com/u/17991404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkxex"><b>AngelXex</b></a><br><sub>&#64;darkxex</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">159</td>
+<td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/ferbaco86"><img src="https://avatars.githubusercontent.com/u/52765379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferbaco86"><b>Fernando Bahamondes</b></a><br><sub>&#64;ferbaco86</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">43</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Moriort"><img src="https://avatars.githubusercontent.com/u/23667884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moriort"><b>Moriort</b></a><br><sub>&#64;Moriort</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">15</td>
 <td><sub>Antofagasta</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/GrinGraz"><img src="https://avatars.githubusercontent.com/u/6061374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrinGraz"><b>Christopher Ruz</b></a><br><sub>&#64;GrinGraz</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">40</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/paulovillarroel"><img src="https://avatars.githubusercontent.com/u/52899164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulovillarroel"><b>Paulo Villarroel</b></a><br><sub>&#64;paulovillarroel</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">101</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/damiancclarke"><img src="https://avatars.githubusercontent.com/u/6189574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damiancclarke"><b>Damian Clarke</b></a><br><sub>&#64;damiancclarke</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">81</td>
 <td><sub>Santiago, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/darkxex"><img src="https://avatars.githubusercontent.com/u/17991404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkxex"><b>AngelXex</b></a><br><sub>&#64;darkxex</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">159</td>
-<td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>

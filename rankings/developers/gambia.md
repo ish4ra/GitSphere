@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **421** | 23 Nov 2026 | <a href="../../data/developers/GM.json">JSON</a> |
+| 🟡 Provisional | **421** | 24 Nov 2026 | <a href="../../data/developers/GM.json">JSON</a> |
 
 </div>
 
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/Dawdaborje"><img src="https://avatars.githubusercontent.com/u/99279232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dawdaborje"><b>Dawda Börje Kujabi</b></a><br><sub>&#64;Dawdaborje</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
@@ -331,17 +331,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Dion-verse"><img src="https://avatars.githubusercontent.com/u/246143059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dion-verse"><b>Dawda Mbowe</b></a><br><sub>&#64;Dion-verse</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">81</td>
-<td><sub>gambia</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/C-Jalloh"><img src="https://avatars.githubusercontent.com/u/100509637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C-Jalloh"><b>Ebrima S Jallow</b></a><br><sub>&#64;C-Jalloh</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">64</td>
 <td><sub>the Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/Dion-verse"><img src="https://avatars.githubusercontent.com/u/246143059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dion-verse"><b>Dawda Mbowe</b></a><br><sub>&#64;Dion-verse</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">26</td>
+<td><sub>gambia</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>

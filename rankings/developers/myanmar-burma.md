@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **287** | 23 Nov 2026 | <a href="../../data/developers/MM.json">JSON</a> |
+| 🟡 Provisional | **287** | 24 Nov 2026 | <a href="../../data/developers/MM.json">JSON</a> |
 
 </div>
 
@@ -199,14 +199,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Hein-HtetSan"><img src="https://avatars.githubusercontent.com/u/99192842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hein-HtetSan"><b>dev&#64;hnhts</b></a><br><sub>&#64;Hein-HtetSan</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">89</td>
 <td><sub>Myanmar, Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/thenayjourney"><img src="https://avatars.githubusercontent.com/u/45455924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thenayjourney"><b>Nay Yaung Lin Lakk</b></a><br><sub>&#64;thenayjourney</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">35</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -535,7 +535,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/DrKaung-Khant-Ko-Ko-Han"><img src="https://avatars.githubusercontent.com/u/86125293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrKaung-Khant-Ko-Ko-Han"><b>Kaung Khant Ko Ko Han (Kent)</b></a><br><sub>&#64;DrKaung-Khant-Ko-Ko-Han</sub></td>
-<td align="right"><b>13</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">178</td>
 <td><sub>Burma</sub></td>
 </tr>

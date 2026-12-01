@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **102** | 23 Nov 2026 | <a href="../../data/developers/GD.json">JSON</a> |
+| 🟡 Provisional | **102** | 24 Nov 2026 | <a href="../../data/developers/GD.json">JSON</a> |
 
 </div>
 
@@ -67,14 +67,14 @@
 <td align="right">7</td>
 <td><a href="https://github.com/dmolina"><img src="https://avatars.githubusercontent.com/u/527605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmolina"><b>Daniel Molina</b></a><br><sub>&#64;dmolina</sub></td>
 <td align="right"><b>88</b></td>
-<td align="right">0</td>
+<td align="right">103</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/lupidan"><img src="https://avatars.githubusercontent.com/u/1314521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lupidan"><b>Daniel Lupiañez Casares</b></a><br><sub>&#64;lupidan</sub></td>
 <td align="right"><b>73</b></td>
-<td align="right">0</td>
+<td align="right">27</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>

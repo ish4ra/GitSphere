@@ -494,7 +494,7 @@
 <td align="right">68</td>
 <td><a href="https://github.com/Nikhcodes"><img src="https://avatars.githubusercontent.com/u/183808393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nikhcodes"><b>Nikhcodes</b></a><br><sub>&#64;Nikhcodes</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Paramaribo</sub></td>
 </tr>
 <tr>

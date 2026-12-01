@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **72** | 22 Nov 2026 | <a href="../../data/contributors/BH.json">JSON</a> |
+| 🟡 Provisional | **73** | 22 Nov 2026 | <a href="../../data/contributors/BH.json">JSON</a> |
 
 </div>
 
@@ -610,6 +610,15 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/ihamadfuad"><img src="https://avatars.githubusercontent.com/u/20824376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihamadfuad"><b>Hamad Fuad</b></a><br><sub>&#64;ihamadfuad · 6 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/1-u"><img src="https://avatars.githubusercontent.com/u/40472964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1-u"><b>mAZIN</b></a><br><sub>&#64;1-u · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -618,7 +627,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/tichagodwill"><img src="https://avatars.githubusercontent.com/u/94400191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tichagodwill"><b>The Vibe Coder</b></a><br><sub>&#64;tichagodwill · 13 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -627,7 +636,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/a7md0"><img src="https://avatars.githubusercontent.com/u/10885603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a7md0"><b>Ahmed Naser</b></a><br><sub>&#64;a7md0 · 10 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -636,7 +645,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/0xRar"><img src="https://avatars.githubusercontent.com/u/33517160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xRar"><b>0xRar</b></a><br><sub>&#64;0xRar · 115 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -645,7 +654,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/sayedather"><img src="https://avatars.githubusercontent.com/u/887098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayedather"><b>Ather Akber</b></a><br><sub>&#64;sayedather · 7 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -654,7 +663,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/0acf"><img src="https://avatars.githubusercontent.com/u/72168008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0acf"><b>0xMarco</b></a><br><sub>&#64;0acf · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -663,7 +672,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/vinodkumarbheel61"><img src="https://avatars.githubusercontent.com/u/53635936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinodkumarbheel61"><b>Vinod Kumar</b></a><br><sub>&#64;vinodkumarbheel61 · 5 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -678,7 +687,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 87 of 398 discovered developers (311 awaiting measurement).
+- **Measured:** 90 of 398 discovered developers (308 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 18 in round 1.

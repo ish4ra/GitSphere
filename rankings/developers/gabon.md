@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **360** | 23 Nov 2026 | <a href="../../data/developers/GA.json">JSON</a> |
+| 🟡 Provisional | **360** | 24 Nov 2026 | <a href="../../data/developers/GA.json">JSON</a> |
 
 </div>
 
@@ -79,24 +79,24 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/El-GeorgesW"><img src="https://avatars.githubusercontent.com/u/35881726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-GeorgesW"><b>El Georges William</b></a><br><sub>&#64;El-GeorgesW</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">95</td>
-<td><sub>Libreville, Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/Steeven1995"><img src="https://avatars.githubusercontent.com/u/40131929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Steeven1995"><b>Gabin Moundziegou</b></a><br><sub>&#64;Steeven1995</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">19</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/stoneC0der"><img src="https://avatars.githubusercontent.com/u/11365636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stoneC0der"><b>Cedric Megnie N.</b></a><br><sub>&#64;stoneC0der</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">137</td>
 <td><sub>Libreville/Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/El-GeorgesW"><img src="https://avatars.githubusercontent.com/u/35881726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-GeorgesW"><b>El Georges William</b></a><br><sub>&#64;El-GeorgesW</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">95</td>
+<td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>

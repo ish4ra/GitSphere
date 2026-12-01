@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **83** | 23 Nov 2026 | <a href="../../data/developers/CW.json">JSON</a> |
+| 🟡 Provisional | **83** | 24 Nov 2026 | <a href="../../data/developers/CW.json">JSON</a> |
 
 </div>
 
@@ -79,17 +79,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/rscoopcur"><img src="https://avatars.githubusercontent.com/u/65142924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rscoopcur"><b>Richard Scoop</b></a><br><sub>&#64;rscoopcur</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">31</td>
+<td><sub>Willemstad, Curaçao, Dutch Caribbean</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/r3c4ll"><img src="https://avatars.githubusercontent.com/u/346041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r3c4ll"><b>Ali Moreno</b></a><br><sub>&#64;r3c4ll</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">15</td>
 <td><sub>Willemstad, Curaçao.</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/rscoopcur"><img src="https://avatars.githubusercontent.com/u/65142924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rscoopcur"><b>Richard Scoop</b></a><br><sub>&#64;rscoopcur</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">31</td>
-<td><sub>Willemstad, Curaçao, Dutch Caribbean</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -142,37 +142,37 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">23</td>
+<td><sub>Willemstad, Curaçao</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/05v"><img src="https://avatars.githubusercontent.com/u/64431087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/05v"><b>Vlad Verheij</b></a><br><sub>&#64;05v</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/mvdgun"><img src="https://avatars.githubusercontent.com/u/51729581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvdgun"><b>Mauro van der Gun</b></a><br><sub>&#64;mvdgun</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/SMART-OBC"><img src="https://avatars.githubusercontent.com/u/86059790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SMART-OBC"><b>SMART-OBC</b></a><br><sub>&#64;SMART-OBC</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao, Willemstad</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/kloostermanw"><img src="https://avatars.githubusercontent.com/u/50216197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kloostermanw"><b>Wiebe</b></a><br><sub>&#64;kloostermanw</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">49</td>
-<td><sub>Willemstad, Curaçao</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">22</td>
 <td><sub>Willemstad, Curaçao</sub></td>
 </tr>
 <tr>

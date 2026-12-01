@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **367** | 23 Nov 2026 | <a href="../../data/developers/SS.json">JSON</a> |
+| 🟡 Provisional | **367** | 24 Nov 2026 | <a href="../../data/developers/SS.json">JSON</a> |
 
 </div>
 
@@ -872,7 +872,7 @@
 <td align="right">122</td>
 <td><a href="https://github.com/gopherstud"><img src="https://avatars.githubusercontent.com/u/124481088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gopherstud"><b>gopher student</b></a><br><sub>&#64;gopherstud</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Kafia Kingi</sub></td>
 </tr>
 <tr>
@@ -926,31 +926,31 @@
 </tr>
 <tr>
 <td align="right">130</td>
+<td><a href="https://github.com/gatdongk"><img src="https://avatars.githubusercontent.com/u/227011016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatdongk"><b>Gatdong Kim</b></a><br><sub>&#64;gatdongk</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">10</td>
+<td><sub>South Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">131</td>
 <td><a href="https://github.com/melvinocta103-cloud"><img src="https://avatars.githubusercontent.com/u/268964397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melvinocta103-cloud"><b>darklord</b></a><br><sub>&#64;melvinocta103-cloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/sharif-omer"><img src="https://avatars.githubusercontent.com/u/173549632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharif-omer"><b>Sharif Omer Huseen</b></a><br><sub>&#64;sharif-omer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Juba , South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><a href="https://github.com/Baraka1994"><img src="https://avatars.githubusercontent.com/u/14923787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baraka1994"><b>Baraka Martin Manas</b></a><br><sub>&#64;Baraka1994</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Juba, South Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/gatdongk"><img src="https://avatars.githubusercontent.com/u/227011016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatdongk"><b>Gatdong Kim</b></a><br><sub>&#64;gatdongk</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>South Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">134</td>

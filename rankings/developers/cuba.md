@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **397** | 23 Nov 2026 | <a href="../../data/developers/CU.json">JSON</a> |
+| 🟡 Provisional | **397** | 24 Nov 2026 | <a href="../../data/developers/CU.json">JSON</a> |
 
 </div>
 
@@ -248,8 +248,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/AlexSanchez-bit"><img src="https://avatars.githubusercontent.com/u/67154693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexSanchez-bit"><b>Alex Sánchez</b></a><br><sub>&#64;AlexSanchez-bit</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">39</td>
+<td align="right"><b>46</b></td>
+<td align="right">40</td>
 <td><sub>Havana Cuba</sub></td>
 </tr>
 <tr>
@@ -809,7 +809,7 @@
 <td align="right">113</td>
 <td><a href="https://github.com/acevedoesteban999"><img src="https://avatars.githubusercontent.com/u/79018768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acevedoesteban999"><b>Esteban Acevedo Santana</b></a><br><sub>&#64;acevedoesteban999</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
@@ -900,7 +900,7 @@
 <td align="right">126</td>
 <td><a href="https://github.com/drenepiedra"><img src="https://avatars.githubusercontent.com/u/209814436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drenepiedra"><b>Dann</b></a><br><sub>&#64;drenepiedra</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><sub>La Habana,Cuba</sub></td>
 </tr>
 <tr>

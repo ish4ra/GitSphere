@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/trimstray"><img src="https://avatars.githubusercontent.com/u/31127917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trimstray"><b>Michał Ży</b></a><br><sub>&#64;trimstray</sub></td>
-<td align="right"><b>6,007</b></td>
+<td align="right"><b>6,015</b></td>
 <td align="right">17</td>
 <td><sub>Poland</sub></td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/bartlomieju"><img src="https://avatars.githubusercontent.com/u/13602871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartlomieju"><b>Bartek Iwańczuk</b></a><br><sub>&#64;bartlomieju</sub></td>
-<td align="right"><b>1,323</b></td>
+<td align="right"><b>1,331</b></td>
 <td align="right">199</td>
 <td><sub>Warsaw, PL</sub></td>
 </tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/Mati365"><img src="https://avatars.githubusercontent.com/u/3949262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mati365"><b>Mateusz Bagiński</b></a><br><sub>&#64;Mati365</sub></td>
-<td align="right"><b>934</b></td>
+<td align="right"><b>933</b></td>
 <td align="right">53</td>
 <td><sub>Polska</sub></td>
 </tr>
@@ -983,7 +983,7 @@
 <tr>
 <td align="right">138</td>
 <td><a href="https://github.com/pwittchen"><img src="https://avatars.githubusercontent.com/u/695319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwittchen"><b>Piotr Wittchen</b></a><br><sub>&#64;pwittchen</sub></td>
-<td align="right"><b>474</b></td>
+<td align="right"><b>475</b></td>
 <td align="right">167</td>
 <td><sub>Gliwice, Poland</sub></td>
 </tr>
@@ -2053,17 +2053,17 @@
 </tr>
 <tr>
 <td align="right">291</td>
-<td><a href="https://github.com/4IceG"><img src="https://avatars.githubusercontent.com/u/59826889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4IceG"><b>Rafał Wabik</b></a><br><sub>&#64;4IceG</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">54</td>
-<td><sub>Radom, 🇵🇱 Poland</sub></td>
-</tr>
-<tr>
-<td align="right">292</td>
 <td><a href="https://github.com/piaskowyk"><img src="https://avatars.githubusercontent.com/u/36106620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piaskowyk"><b>Krzysztof Piaskowy</b></a><br><sub>&#64;piaskowyk</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">104</td>
 <td><sub>Poland</sub></td>
+</tr>
+<tr>
+<td align="right">292</td>
+<td><a href="https://github.com/4IceG"><img src="https://avatars.githubusercontent.com/u/59826889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4IceG"><b>Rafał Wabik</b></a><br><sub>&#64;4IceG</sub></td>
+<td align="right"><b>261</b></td>
+<td align="right">54</td>
+<td><sub>Radom, 🇵🇱 Poland</sub></td>
 </tr>
 <tr>
 <td align="right">293</td>
@@ -2768,7 +2768,7 @@
 <tr>
 <td align="right">393</td>
 <td><a href="https://github.com/zalun"><img src="https://avatars.githubusercontent.com/u/97885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zalun"><b>Piotr Zalewa</b></a><br><sub>&#64;zalun</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">126</td>
 <td><sub>Toruń, Poland</sub></td>
 </tr>
@@ -2795,37 +2795,37 @@
 </tr>
 <tr>
 <td align="right">397</td>
-<td><a href="https://github.com/nineinchnick"><img src="https://avatars.githubusercontent.com/u/795177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nineinchnick"><b>Jan Waś</b></a><br><sub>&#64;nineinchnick</sub></td>
+<td><a href="https://github.com/LifeNode777"><img src="https://avatars.githubusercontent.com/u/238032684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LifeNode777"><b>Krzysztof Baran</b></a><br><sub>&#64;LifeNode777</sub></td>
 <td align="right"><b>210</b></td>
-<td align="right">118</td>
-<td><sub>Białystok, Poland</sub></td>
+<td align="right">10</td>
+<td><sub>Poland</sub></td>
 </tr>
 <tr>
 <td align="right">398</td>
 <td><a href="https://github.com/rustatian"><img src="https://avatars.githubusercontent.com/u/8040338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rustatian"><b>Valery Piashchynski</b></a><br><sub>&#64;rustatian</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">70</td>
 <td><sub>Poland, Wrocław</sub></td>
 </tr>
 <tr>
 <td align="right">399</td>
-<td><a href="https://github.com/alufers"><img src="https://avatars.githubusercontent.com/u/5400940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alufers"><b>Albert Koczy</b></a><br><sub>&#64;alufers</sub></td>
-<td align="right"><b>207</b></td>
-<td align="right">128</td>
-<td><sub>Poland</sub></td>
+<td><a href="https://github.com/Noniv"><img src="https://avatars.githubusercontent.com/u/80125277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noniv"><b>Maksymilian Dendura</b></a><br><sub>&#64;Noniv</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">23</td>
+<td><sub>Rzeszów</sub></td>
 </tr>
 <tr>
 <td align="right">400</td>
-<td><a href="https://github.com/tborzyszkowski"><img src="https://avatars.githubusercontent.com/u/1172070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tborzyszkowski"><b>Tomasz Borzyszkowski</b></a><br><sub>&#64;tborzyszkowski</sub></td>
-<td align="right"><b>207</b></td>
-<td align="right">91</td>
-<td><sub>Gdańsk, Poland</sub></td>
+<td><a href="https://github.com/nineinchnick"><img src="https://avatars.githubusercontent.com/u/795177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nineinchnick"><b>Jan Waś</b></a><br><sub>&#64;nineinchnick</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">118</td>
+<td><sub>Białystok, Poland</sub></td>
 </tr>
 <tr>
 <td align="right">401</td>
-<td><a href="https://github.com/LifeNode777"><img src="https://avatars.githubusercontent.com/u/238032684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LifeNode777"><b>Krzysztof Baran</b></a><br><sub>&#64;LifeNode777</sub></td>
+<td><a href="https://github.com/alufers"><img src="https://avatars.githubusercontent.com/u/5400940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alufers"><b>Albert Koczy</b></a><br><sub>&#64;alufers</sub></td>
 <td align="right"><b>207</b></td>
-<td align="right">10</td>
+<td align="right">128</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
@@ -2844,17 +2844,17 @@
 </tr>
 <tr>
 <td align="right">404</td>
-<td><a href="https://github.com/dusta"><img src="https://avatars.githubusercontent.com/u/9001348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusta"><b>Sławomir Kaleta</b></a><br><sub>&#64;dusta</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">43</td>
-<td><sub>Gdynia, Polska</sub></td>
-</tr>
-<tr>
-<td align="right">405</td>
 <td><a href="https://github.com/Nadrin"><img src="https://avatars.githubusercontent.com/u/615654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadrin"><b>Michał Siejak</b></a><br><sub>&#64;Nadrin</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">20</td>
 <td><sub>Poznań, Poland</sub></td>
+</tr>
+<tr>
+<td align="right">405</td>
+<td><a href="https://github.com/tborzyszkowski"><img src="https://avatars.githubusercontent.com/u/1172070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tborzyszkowski"><b>Tomasz Borzyszkowski</b></a><br><sub>&#64;tborzyszkowski</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">92</td>
+<td><sub>Gdańsk, Poland</sub></td>
 </tr>
 <tr>
 <td align="right">406</td>
@@ -2866,7 +2866,7 @@
 <tr>
 <td align="right">407</td>
 <td><a href="https://github.com/pieh"><img src="https://avatars.githubusercontent.com/u/419821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pieh"><b>Michal Piechowiak</b></a><br><sub>&#64;pieh</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">322</td>
 <td><sub>Poland</sub></td>
 </tr>
@@ -2879,87 +2879,87 @@
 </tr>
 <tr>
 <td align="right">409</td>
+<td><a href="https://github.com/dusta"><img src="https://avatars.githubusercontent.com/u/9001348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusta"><b>Sławomir Kaleta</b></a><br><sub>&#64;dusta</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">43</td>
+<td><sub>Gdynia, Polska</sub></td>
+</tr>
+<tr>
+<td align="right">410</td>
+<td><a href="https://github.com/Trancever"><img src="https://avatars.githubusercontent.com/u/18584155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trancever"><b>Dawid Urbaniak</b></a><br><sub>&#64;Trancever</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">39</td>
+<td><sub>Poland</sub></td>
+</tr>
+<tr>
+<td align="right">411</td>
 <td><a href="https://github.com/bmstefanski"><img src="https://avatars.githubusercontent.com/u/28964599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmstefanski"><b>Bart Stefanski</b></a><br><sub>&#64;bmstefanski</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">35</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">410</td>
+<td align="right">412</td>
 <td><a href="https://github.com/ilonajulczuk"><img src="https://avatars.githubusercontent.com/u/2233160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilonajulczuk"><b>Justyna Ilczuk</b></a><br><sub>&#64;ilonajulczuk</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">95</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">411</td>
+<td align="right">413</td>
 <td><a href="https://github.com/wkrzywiec"><img src="https://avatars.githubusercontent.com/u/25372667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wkrzywiec"><b>Wojtek Krzywiec</b></a><br><sub>&#64;wkrzywiec</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">54</td>
 <td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">412</td>
+<td align="right">414</td>
 <td><a href="https://github.com/michalchudziak"><img src="https://avatars.githubusercontent.com/u/7837457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michalchudziak"><b>Michał Chudziak</b></a><br><sub>&#64;michalchudziak</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">43</td>
 <td><sub>Wrocław</sub></td>
 </tr>
 <tr>
-<td align="right">413</td>
-<td><a href="https://github.com/Trancever"><img src="https://avatars.githubusercontent.com/u/18584155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trancever"><b>Dawid Urbaniak</b></a><br><sub>&#64;Trancever</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">39</td>
-<td><sub>Poland</sub></td>
-</tr>
-<tr>
-<td align="right">414</td>
+<td align="right">415</td>
 <td><a href="https://github.com/tomkowz"><img src="https://avatars.githubusercontent.com/u/2303177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomkowz"><b>Tomasz Szulc</b></a><br><sub>&#64;tomkowz</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">14</td>
 <td><sub>Szczecin, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">415</td>
+<td align="right">416</td>
+<td><a href="https://github.com/igorczechak221"><img src="https://avatars.githubusercontent.com/u/236542285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorczechak221"><b>Smart Dev</b></a><br><sub>&#64;igorczechak221</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">12</td>
+<td><sub>Warsaw, Poland</sub></td>
+</tr>
+<tr>
+<td align="right">417</td>
 <td><a href="https://github.com/furas"><img src="https://avatars.githubusercontent.com/u/654432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/furas"><b>Bartłomiej &quot;furas&quot; Burek</b></a><br><sub>&#64;furas</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">39</td>
 <td><sub>Torun, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">416</td>
+<td align="right">418</td>
 <td><a href="https://github.com/AmirAli5"><img src="https://avatars.githubusercontent.com/u/41503327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirAli5"><b>Amir Ali</b></a><br><sub>&#64;AmirAli5</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">26</td>
 <td><sub>Krakow, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">417</td>
+<td align="right">419</td>
 <td><a href="https://github.com/psprint"><img src="https://avatars.githubusercontent.com/u/6049288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psprint"><b>Sebastian Gniazdowski</b></a><br><sub>&#64;psprint</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">23</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">418</td>
-<td><a href="https://github.com/aerosol"><img src="https://avatars.githubusercontent.com/u/173738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aerosol"><b>Adam</b></a><br><sub>&#64;aerosol</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">231</td>
-<td><sub>Warszawa</sub></td>
-</tr>
-<tr>
-<td align="right">419</td>
-<td><a href="https://github.com/Noniv"><img src="https://avatars.githubusercontent.com/u/80125277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noniv"><b>Maksymilian Dendura</b></a><br><sub>&#64;Noniv</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">19</td>
-<td><sub>Rzeszów</sub></td>
-</tr>
-<tr>
 <td align="right">420</td>
-<td><a href="https://github.com/igorczechak221"><img src="https://avatars.githubusercontent.com/u/236542285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorczechak221"><b>Smart Dev</b></a><br><sub>&#64;igorczechak221</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">12</td>
-<td><sub>Warsaw, Poland</sub></td>
+<td><a href="https://github.com/codcreater1"><img src="https://avatars.githubusercontent.com/u/141832088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codcreater1"><b>Murat Can</b></a><br><sub>&#64;codcreater1</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">101</td>
+<td><sub>Warsaw</sub></td>
 </tr>
 <tr>
 <td align="right">421</td>
@@ -2970,87 +2970,87 @@
 </tr>
 <tr>
 <td align="right">422</td>
+<td><a href="https://github.com/aerosol"><img src="https://avatars.githubusercontent.com/u/173738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aerosol"><b>Adam</b></a><br><sub>&#64;aerosol</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">231</td>
+<td><sub>Warszawa</sub></td>
+</tr>
+<tr>
+<td align="right">423</td>
+<td><a href="https://github.com/ciembor"><img src="https://avatars.githubusercontent.com/u/702108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ciembor"><b>Maciej Ciemborowicz</b></a><br><sub>&#64;ciembor</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">84</td>
+<td><sub>Kraków, Poland</sub></td>
+</tr>
+<tr>
+<td align="right">424</td>
 <td><a href="https://github.com/anvar-muzaffarli"><img src="https://avatars.githubusercontent.com/u/76660152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anvar-muzaffarli"><b>MCT, Ph.D Anvar Khalid</b></a><br><sub>&#64;anvar-muzaffarli</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">72</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">423</td>
-<td><a href="https://github.com/codcreater1"><img src="https://avatars.githubusercontent.com/u/141832088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codcreater1"><b>Murat Can</b></a><br><sub>&#64;codcreater1</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">100</td>
-<td><sub>Warsaw</sub></td>
-</tr>
-<tr>
-<td align="right">424</td>
+<td align="right">425</td>
 <td><a href="https://github.com/tombaranowicz"><img src="https://avatars.githubusercontent.com/u/851131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tombaranowicz"><b>Tomasz Baranowicz</b></a><br><sub>&#64;tombaranowicz</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">44</td>
 <td><sub>Wroclaw</sub></td>
 </tr>
 <tr>
-<td align="right">425</td>
+<td align="right">426</td>
 <td><a href="https://github.com/h0ek"><img src="https://avatars.githubusercontent.com/u/4890300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h0ek"><b>hoek</b></a><br><sub>&#64;h0ek</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">25</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">426</td>
+<td align="right">427</td>
 <td><a href="https://github.com/rezoner"><img src="https://avatars.githubusercontent.com/u/1395544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rezoner"><b>Przemysław Sikorski</b></a><br><sub>&#64;rezoner</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">14</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">427</td>
-<td><a href="https://github.com/ciembor"><img src="https://avatars.githubusercontent.com/u/702108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ciembor"><b>Maciej Ciemborowicz</b></a><br><sub>&#64;ciembor</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">0</td>
-<td><sub>Kraków, Poland</sub></td>
+<td align="right">428</td>
+<td><a href="https://github.com/PeterPorzuczek"><img src="https://avatars.githubusercontent.com/u/24259570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterPorzuczek"><b>Piotr Porzuczek</b></a><br><sub>&#64;PeterPorzuczek</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">47</td>
+<td><sub>Gdańsk, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">428</td>
+<td align="right">429</td>
 <td><a href="https://github.com/mg6maciej"><img src="https://avatars.githubusercontent.com/u/1316369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mg6maciej"><b>Maciej Górski</b></a><br><sub>&#64;mg6maciej</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">117</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">429</td>
+<td align="right">430</td>
 <td><a href="https://github.com/Byterprogram"><img src="https://avatars.githubusercontent.com/u/137158715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Byterprogram"><b>Byter</b></a><br><sub>&#64;Byterprogram</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">58</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">430</td>
+<td align="right">431</td>
 <td><a href="https://github.com/feimosi"><img src="https://avatars.githubusercontent.com/u/5721520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feimosi"><b>Marek Grzybek</b></a><br><sub>&#64;feimosi</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">55</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">431</td>
-<td><a href="https://github.com/PeterPorzuczek"><img src="https://avatars.githubusercontent.com/u/24259570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterPorzuczek"><b>Piotr Porzuczek</b></a><br><sub>&#64;PeterPorzuczek</sub></td>
+<td align="right">432</td>
+<td><a href="https://github.com/Psyhackological"><img src="https://avatars.githubusercontent.com/u/47569716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Psyhackological"><b>Konrad Konieczny</b></a><br><sub>&#64;Psyhackological</sub></td>
 <td align="right"><b>193</b></td>
-<td align="right">46</td>
-<td><sub>Gdańsk, Poland</sub></td>
+<td align="right">52</td>
+<td><sub>Wrocław, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">432</td>
+<td align="right">433</td>
 <td><a href="https://github.com/danielpacak"><img src="https://avatars.githubusercontent.com/u/1322923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielpacak"><b>Daniel Pacak</b></a><br><sub>&#64;danielpacak</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">6</td>
 <td><sub>Warsaw, Poland</sub></td>
-</tr>
-<tr>
-<td align="right">433</td>
-<td><a href="https://github.com/Psyhackological"><img src="https://avatars.githubusercontent.com/u/47569716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Psyhackological"><b>Konrad Konieczny</b></a><br><sub>&#64;Psyhackological</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">52</td>
-<td><sub>Wrocław, Poland</sub></td>
 </tr>
 <tr>
 <td align="right">434</td>
@@ -3166,17 +3166,17 @@
 </tr>
 <tr>
 <td align="right">450</td>
+<td><a href="https://github.com/Bartek532"><img src="https://avatars.githubusercontent.com/u/57185551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bartek532"><b>Bartosz Zagrodzki</b></a><br><sub>&#64;Bartek532</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">31</td>
+<td><sub>Poland, Katowice</sub></td>
+</tr>
+<tr>
+<td align="right">451</td>
 <td><a href="https://github.com/wojciech-bilicki"><img src="https://avatars.githubusercontent.com/u/10365887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wojciech-bilicki"><b>Wojciech Bilicki</b></a><br><sub>&#64;wojciech-bilicki</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">79</td>
 <td><sub>Gdańsk</sub></td>
-</tr>
-<tr>
-<td align="right">451</td>
-<td><a href="https://github.com/Bartek532"><img src="https://avatars.githubusercontent.com/u/57185551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bartek532"><b>Bartosz Zagrodzki</b></a><br><sub>&#64;Bartek532</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">31</td>
-<td><sub>Poland, Katowice</sub></td>
 </tr>
 <tr>
 <td align="right">452</td>
@@ -6001,51 +6001,51 @@
 </tr>
 <tr>
 <td align="right">855</td>
+<td><a href="https://github.com/lszl84"><img src="https://avatars.githubusercontent.com/u/42072702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lszl84"><b>Luke &#124; DevMindscape</b></a><br><sub>&#64;lszl84</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">89</td>
+<td><sub>Poland</sub></td>
+</tr>
+<tr>
+<td align="right">856</td>
 <td><a href="https://github.com/mbiesiad"><img src="https://avatars.githubusercontent.com/u/18367606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbiesiad"><b>Michal Biesiada</b></a><br><sub>&#64;mbiesiad</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">79</td>
 <td><sub>Europe, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">856</td>
+<td align="right">857</td>
 <td><a href="https://github.com/ikhlestov"><img src="https://avatars.githubusercontent.com/u/9900548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikhlestov"><b>Illarion</b></a><br><sub>&#64;ikhlestov</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">37</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">857</td>
+<td align="right">858</td>
 <td><a href="https://github.com/EmilMalanczak"><img src="https://avatars.githubusercontent.com/u/53233583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmilMalanczak"><b>Missit</b></a><br><sub>&#64;EmilMalanczak</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">19</td>
 <td><sub>Warszawa, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">858</td>
+<td align="right">859</td>
 <td><a href="https://github.com/adamziaja"><img src="https://avatars.githubusercontent.com/u/1296443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamziaja"><b>Adam Ziaja</b></a><br><sub>&#64;adamziaja</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">17</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">859</td>
+<td align="right">860</td>
 <td><a href="https://github.com/paweljw"><img src="https://avatars.githubusercontent.com/u/770796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paweljw"><b>Paweł J. Wal</b></a><br><sub>&#64;paweljw</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">15</td>
 <td><sub>Sosnowiec, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">860</td>
+<td align="right">861</td>
 <td><a href="https://github.com/janisozaur"><img src="https://avatars.githubusercontent.com/u/550290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janisozaur"><b>Michał Janiszewski</b></a><br><sub>&#64;janisozaur</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">385</td>
-<td><sub>Poland</sub></td>
-</tr>
-<tr>
-<td align="right">861</td>
-<td><a href="https://github.com/lszl84"><img src="https://avatars.githubusercontent.com/u/42072702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lszl84"><b>Luke &#124; DevMindscape</b></a><br><sub>&#64;lszl84</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">89</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
@@ -6570,7 +6570,7 @@
 <td align="right">936</td>
 <td><a href="https://github.com/kosma"><img src="https://avatars.githubusercontent.com/u/1089580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosma"><b>Kosma Moczek</b></a><br><sub>&#64;kosma</sub></td>
 <td align="right"><b>89</b></td>
-<td align="right">0</td>
+<td align="right">25</td>
 <td><sub>Wrocław, Poland</sub></td>
 </tr>
 <tr>
@@ -6848,178 +6848,178 @@
 </tr>
 <tr>
 <td align="right">976</td>
+<td><a href="https://github.com/awulkiew"><img src="https://avatars.githubusercontent.com/u/1226951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awulkiew"><b>Adam Wulkiewicz</b></a><br><sub>&#64;awulkiew</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">0</td>
+<td><sub>Poland</sub></td>
+</tr>
+<tr>
+<td align="right">977</td>
 <td><a href="https://github.com/dranikpg"><img src="https://avatars.githubusercontent.com/u/20553775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dranikpg"><b>Vladislav</b></a><br><sub>&#64;dranikpg</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">0</td>
 <td><sub>Warsaw</sub></td>
 </tr>
 <tr>
-<td align="right">977</td>
+<td align="right">978</td>
 <td><a href="https://github.com/jelni"><img src="https://avatars.githubusercontent.com/u/25802745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jelni"><b>jel</b></a><br><sub>&#64;jelni</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">0</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">978</td>
+<td align="right">979</td>
 <td><a href="https://github.com/maniekx86"><img src="https://avatars.githubusercontent.com/u/104389805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maniekx86"><b>Piotr Grzesik</b></a><br><sub>&#64;maniekx86</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">0</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">979</td>
+<td align="right">980</td>
+<td><a href="https://github.com/kamgurgul"><img src="https://avatars.githubusercontent.com/u/6876371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamgurgul"><b>Kamil Gurgul</b></a><br><sub>&#64;kamgurgul</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">22</td>
+<td><sub>Poland</sub></td>
+</tr>
+<tr>
+<td align="right">981</td>
 <td><a href="https://github.com/h4570"><img src="https://avatars.githubusercontent.com/u/32263891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h4570"><b>Sandro Sobczyński</b></a><br><sub>&#64;h4570</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">980</td>
+<td align="right">982</td>
 <td><a href="https://github.com/jayu"><img src="https://avatars.githubusercontent.com/u/11561585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jayu"><b>Jakub Mazurek</b></a><br><sub>&#64;jayu</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">0</td>
 <td><sub>Remote from Poland</sub></td>
 </tr>
 <tr>
-<td align="right">981</td>
+<td align="right">983</td>
 <td><a href="https://github.com/semazurek"><img src="https://avatars.githubusercontent.com/u/85984736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/semazurek"><b>Sebastian</b></a><br><sub>&#64;semazurek</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">0</td>
 <td><sub>Poznan, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">982</td>
+<td align="right">984</td>
 <td><a href="https://github.com/souhe"><img src="https://avatars.githubusercontent.com/u/1694993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/souhe"><b>Jakub Kłobus</b></a><br><sub>&#64;souhe</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">0</td>
 <td><sub>Wrocław</sub></td>
 </tr>
 <tr>
-<td align="right">983</td>
+<td align="right">985</td>
 <td><a href="https://github.com/damianstasik"><img src="https://avatars.githubusercontent.com/u/920747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damianstasik"><b>Damian Stasik</b></a><br><sub>&#64;damianstasik</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">0</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">984</td>
-<td><a href="https://github.com/kamgurgul"><img src="https://avatars.githubusercontent.com/u/6876371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamgurgul"><b>Kamil Gurgul</b></a><br><sub>&#64;kamgurgul</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">0</td>
-<td><sub>Poland</sub></td>
-</tr>
-<tr>
-<td align="right">985</td>
+<td align="right">986</td>
 <td><a href="https://github.com/LTe"><img src="https://avatars.githubusercontent.com/u/160962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LTe"><b>Piotr Niełacny</b></a><br><sub>&#64;LTe</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">0</td>
 <td><sub>Wrocław, PL</sub></td>
 </tr>
 <tr>
-<td align="right">986</td>
+<td align="right">987</td>
 <td><a href="https://github.com/MajkiIT"><img src="https://avatars.githubusercontent.com/u/11302675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MajkiIT"><b>MajkiIT</b></a><br><sub>&#64;MajkiIT</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">0</td>
 <td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">987</td>
+<td align="right">988</td>
 <td><a href="https://github.com/NeVeSpl"><img src="https://avatars.githubusercontent.com/u/11632757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeVeSpl"><b>NeVeS</b></a><br><sub>&#64;NeVeSpl</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">0</td>
 <td><sub>Cracow, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">988</td>
+<td align="right">989</td>
+<td><a href="https://github.com/pyxelr"><img src="https://avatars.githubusercontent.com/u/30161753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pyxelr"><b>Paweł Cisło</b></a><br><sub>&#64;pyxelr</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">0</td>
+<td><sub>Rzeszów, Poland</sub></td>
+</tr>
+<tr>
+<td align="right">990</td>
 <td><a href="https://github.com/Tunous"><img src="https://avatars.githubusercontent.com/u/5156340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tunous"><b>Łukasz Rutkowski</b></a><br><sub>&#64;Tunous</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">0</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">989</td>
+<td align="right">991</td>
+<td><a href="https://github.com/jan-warchol"><img src="https://avatars.githubusercontent.com/u/1368508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jan-warchol"><b>Jan Warchoł</b></a><br><sub>&#64;jan-warchol</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">58</td>
+<td><sub>Poland</sub></td>
+</tr>
+<tr>
+<td align="right">992</td>
 <td><a href="https://github.com/dariusz-wozniak"><img src="https://avatars.githubusercontent.com/u/5969160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dariusz-wozniak"><b>Dariusz Woźniak</b></a><br><sub>&#64;dariusz-wozniak</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">0</td>
 <td><sub>Kraków, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">990</td>
+<td align="right">993</td>
 <td><a href="https://github.com/DimaKudosh"><img src="https://avatars.githubusercontent.com/u/8223315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DimaKudosh"><b>Dima Kudosh</b></a><br><sub>&#64;DimaKudosh</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">0</td>
 <td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">991</td>
+<td align="right">994</td>
 <td><a href="https://github.com/Jacajack"><img src="https://avatars.githubusercontent.com/u/6173262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jacajack"><b>Jacek Wieczorek</b></a><br><sub>&#64;Jacajack</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">0</td>
 <td><sub>Earth (for now), Poland, Katowice</sub></td>
 </tr>
 <tr>
-<td align="right">992</td>
-<td><a href="https://github.com/jan-warchol"><img src="https://avatars.githubusercontent.com/u/1368508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jan-warchol"><b>Jan Warchoł</b></a><br><sub>&#64;jan-warchol</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">0</td>
-<td><sub>Poland</sub></td>
-</tr>
-<tr>
-<td align="right">993</td>
+<td align="right">995</td>
 <td><a href="https://github.com/jaskie"><img src="https://avatars.githubusercontent.com/u/1919742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaskie"><b>Jerzy Jaśkiewicz</b></a><br><sub>&#64;jaskie</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">0</td>
 <td><sub>Szczecin, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
+<td align="right">996</td>
 <td><a href="https://github.com/jgautheron"><img src="https://avatars.githubusercontent.com/u/683888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgautheron"><b>Jon</b></a><br><sub>&#64;jgautheron</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">0</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
-<td align="right">995</td>
+<td align="right">997</td>
 <td><a href="https://github.com/pashutk"><img src="https://avatars.githubusercontent.com/u/4306737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pashutk"><b>Pavel Glushkov</b></a><br><sub>&#64;pashutk</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">0</td>
 <td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">996</td>
+<td align="right">998</td>
 <td><a href="https://github.com/RomanKubiak"><img src="https://avatars.githubusercontent.com/u/6026128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomanKubiak"><b>Roman Kubiak</b></a><br><sub>&#64;RomanKubiak</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">0</td>
 <td><sub>Warsaw / Poland</sub></td>
 </tr>
 <tr>
-<td align="right">997</td>
+<td align="right">999</td>
 <td><a href="https://github.com/kgoralski"><img src="https://avatars.githubusercontent.com/u/11910191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kgoralski"><b>Krzysztof Góralski</b></a><br><sub>&#64;kgoralski</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">0</td>
 <td><sub>Poland, Poznań</sub></td>
 </tr>
 <tr>
-<td align="right">998</td>
+<td align="right">1000</td>
 <td><a href="https://github.com/konrad-kaminski"><img src="https://avatars.githubusercontent.com/u/9315811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konrad-kaminski"><b>Konrad Kamiński</b></a><br><sub>&#64;konrad-kaminski</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">0</td>
 <td><sub>Warsaw, Poland</sub></td>
-</tr>
-<tr>
-<td align="right">999</td>
-<td><a href="https://github.com/mrk-its"><img src="https://avatars.githubusercontent.com/u/920204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrk-its"><b>Mariusz Kryński</b></a><br><sub>&#64;mrk-its</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">0</td>
-<td><sub>Warsaw</sub></td>
-</tr>
-<tr>
-<td align="right">1000</td>
-<td><a href="https://github.com/niedakh"><img src="https://avatars.githubusercontent.com/u/291663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niedakh"><b>Piotr Szymański</b></a><br><sub>&#64;niedakh</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">0</td>
-<td><sub>Wrocław, Poland</sub></td>
 </tr>
 </tbody>
 </table>

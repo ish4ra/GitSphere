@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **111** | 23 Nov 2026 | <a href="../../data/developers/AX.json">JSON</a> |
+| 🟡 Provisional | **111** | 24 Nov 2026 | <a href="../../data/developers/AX.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/tomsun"><img src="https://avatars.githubusercontent.com/u/442510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomsun"><b>Tom Sundstrom</b></a><br><sub>&#64;tomsun</sub></td>
-<td align="right"><b>37</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">42</td>
 <td><sub>Åland</sub></td>
 </tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hosynS"><img src="https://avatars.githubusercontent.com/u/66473521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hosynS"><b>S.Hussain</b></a><br><sub>&#64;hosynS</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">49</td>
+<td align="right"><b>15</b></td>
+<td align="right">50</td>
 <td><sub>Mariehamn, Åland</sub></td>
 </tr>
 <tr>

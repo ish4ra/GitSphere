@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/desktop"><b>raindropio/desktop</b></a><br><sub>Official Raindrop.io Desktop App</sub></td>
 <td align="right"><b>705</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/android"><b>raindropio/android</b></a><br><sub>Official Raindrop.io mobile app for Android</sub></td>
 <td align="right"><b>667</b></td>
-<td align="right">98</td>
+<td align="right">99</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -241,8 +241,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Nai64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nai64/Nai64Patches"><b>Nai64/Nai64Patches</b></a><br><sub>A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks,…</sub></td>
-<td align="right"><b>619</b></td>
-<td align="right">15</td>
+<td align="right"><b>625</b></td>
+<td align="right">16</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 186 stars; 111 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 186 stars; 115 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

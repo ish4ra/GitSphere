@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 28 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟡 Provisional | **73** | 28 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/SamBelkacem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamBelkacem/AI-ML-cheatsheets"><b>SamBelkacem/AI-ML-cheatsheets</b></a><br><sub>Cheatsheets for AI and Machine Learning</sub></td>
-<td align="right"><b>739</b></td>
-<td align="right">242</td>
+<td align="right"><b>740</b></td>
+<td align="right">243</td>
 <td>—</td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/YasserNull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserNull/shappky"><b>YasserNull/shappky</b></a><br><sub>A simple app to boost performance by stopping background apps, relying on Root/Shizuku permissions.</sub></td>
-<td align="right"><b>660</b></td>
+<td align="right"><b>664</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/syvixor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syvixor/skills-icons"><b>syvixor/skills-icons</b></a><br><sub>showcase skills in projects or profiles effortlessly.</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">43</td>
 <td>TypeScript</td>
 </tr>
@@ -318,23 +318,23 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/ipenywis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ipenywis/laya-ultrafast"><b>ipenywis/laya-ultrafast</b></a><br><sub>Same as jev-ultrafast but using Laya</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/skuza-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skuza-oss/downhill-revived"><b>skuza-oss/downhill-revived</b></a><br><sub>A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.</sub></td>
+<td align="right"><b>259</b></td>
+<td align="right">39</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/redouane59.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redouane59/twittered"><b>redouane59/twittered</b></a><br><sub>Twitter API client for Java developers</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">63</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/skuza-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skuza-oss/downhill-revived"><b>skuza-oss/downhill-revived</b></a><br><sub>A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">38</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -504,6 +504,34 @@
 <td align="right">49</td>
 <td>Solidity</td>
 </tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/linuxscout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxscout/arramooz"><b>linuxscout/arramooz</b></a><br><sub>Arabic Dictionary for Morphological analysis</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/cybdom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cybdom/flutter-habit-tracker"><b>cybdom/flutter-habit-tracker</b></a></td>
+<td align="right"><b>163</b></td>
+<td align="right">49</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/CVE-2024-3400"><b>h4x0r-dz/CVE-2024-3400</b></a><br><sub>CVE-2024-3400 Palo Alto OS Command Injection</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">25</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/cybdom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cybdom/hotel_booking_ui"><b>cybdom/hotel&#95;booking&#95;ui</b></a><br><sub>Flutter Hotel Booking UI</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">61</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -512,8 +540,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 168 stars; 69 attributed candidates are tracked.
-- 88 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 160 stars; 73 attributed candidates are tracked.
+- 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

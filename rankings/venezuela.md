@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 28 Nov 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **33** | 28 Nov 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -66,15 +66,15 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/maxsteeel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxsteeel/nomount"><b>maxsteeel/nomount</b></a><br><sub>NoMount is a VFS (Virtual File System) path redirection framework for Android kernels.</sub></td>
-<td align="right"><b>753</b></td>
-<td align="right">99</td>
+<td align="right"><b>778</b></td>
+<td align="right">102</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mardous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mardous/BoomingMusic"><b>mardous/BoomingMusic</b></a><br><sub>Clean, fast, and Material-driven Android music player with powerful features.</sub></td>
-<td align="right"><b>634</b></td>
-<td align="right">63</td>
+<td align="right"><b>641</b></td>
+<td align="right">64</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -128,17 +128,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/cabrerahector.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cabrerahector/wordpress-popular-posts"><b>cabrerahector/wordpress-popular-posts</b></a><br><sub>WP Popular Posts - A highly customizable WordPress widget that displays your most popular posts.</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">82</td>
-<td>PHP</td>
+<td><img src="https://github.com/engeldlgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engeldlgado/toshllm"><b>engeldlgado/toshllm</b></a><br><sub>Run large language models locally on Intel Macs with AMD GPUs - native macOS app with Metal acceleration</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">32</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/engeldlgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engeldlgado/toshllm"><b>engeldlgado/toshllm</b></a><br><sub>Run large language models locally on Intel Macs with AMD GPUs - native macOS app with Metal acceleration</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">32</td>
-<td>Swift</td>
+<td><img src="https://github.com/cabrerahector.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cabrerahector/wordpress-popular-posts"><b>cabrerahector/wordpress-popular-posts</b></a><br><sub>WP Popular Posts - A highly customizable WordPress widget that displays your most popular posts.</sub></td>
+<td align="right"><b>281</b></td>
+<td align="right">81</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -238,6 +238,20 @@
 <td align="right">16</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/Gabominated.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabominated/PCSX2"><b>Gabominated/PCSX2</b></a><br><sub>Compilation of 50/60 FPS, widescreen and improvement patches for PCSX2 and ARMSX2 emulator</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/jeandv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeandv/jeanrondon.dev"><b>jeandv/jeanrondon.dev</b></a><br><sub>Antiguo portfolio + Blog &#124; Next.js, TypeScript, Tailwind and Sanity CMS</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">15</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,8 +260,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 168 stars; 31 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 160 stars; 33 attributed candidates are tracked.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

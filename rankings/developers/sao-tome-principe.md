@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/JoelGraca"><img src="https://avatars.githubusercontent.com/u/142855289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoelGraca"><b>Joel da Graça</b></a><br><sub>&#64;JoelGraca</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">19</td>
 <td><sub>São Tomé e Príncipe</sub></td>
 </tr>

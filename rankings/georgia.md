@@ -171,28 +171,28 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/DuckDB.NET"><b>Giorgi/DuckDB.NET</b></a><br><sub>Bindings and ADO.NET Provider for DuckDB</sub></td>
-<td align="right"><b>729</b></td>
+<td align="right"><b>730</b></td>
 <td align="right">97</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/andy-landy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andy-landy/traceback_with_variables"><b>andy-landy/traceback&#95;with&#95;variables</b></a><br><sub>Adds variables to python traceback. Simple, lightweight, controllable. Customize formats and colors. Debug reasons of e…</sub></td>
+<td align="right"><b>702</b></td>
+<td align="right">31</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/laravel-vue-ecommerce"><b>thecodeholic/laravel-vue-ecommerce</b></a><br><sub>E-commerce project with Laravel and Vue.js</sub></td>
 <td align="right"><b>701</b></td>
 <td align="right">211</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">24</td>
-<td><img src="https://github.com/andy-landy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andy-landy/traceback_with_variables"><b>andy-landy/traceback&#95;with&#95;variables</b></a><br><sub>Adds variables to python traceback. Simple, lightweight, controllable. Customize formats and colors. Debug reasons of e…</sub></td>
-<td align="right"><b>700</b></td>
-<td align="right">31</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EFCore.Visualizer"><b>Giorgi/EFCore.Visualizer</b></a><br><sub>Entity Framework Core queries debugger visualizer for Visual Studio, VS Code, Rider and LINQPad.</sub></td>
-<td align="right"><b>700</b></td>
+<td align="right"><b>701</b></td>
 <td align="right">23</td>
 <td>Kotlin</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Nikita-Filonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nikita-Filonov/ai-review"><b>Nikita-Filonov/ai-review</b></a><br><sub>🚀 AI-powered code review tool for GitHub, GitLab, Bitbucket Cloud, Bitbucket Server, Azure DevOps and Gitea — built wi…</sub></td>
-<td align="right"><b>615</b></td>
+<td align="right"><b>619</b></td>
 <td align="right">105</td>
 <td>Python</td>
 </tr>
@@ -228,7 +228,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/create-react-library"><b>DimiMikadze/create-react-library</b></a><br><sub>React NPM library starter kit based on Facebook&#39;s create react app</sub></td>
 <td align="right"><b>599</b></td>
-<td align="right">59</td>
+<td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -248,8 +248,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-server"><b>h-mdm/hmdm-server</b></a><br><sub>Mobile Device Management System for Android: web control panel. Manage Android devices, install and update apps, get de…</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">274</td>
+<td align="right"><b>574</b></td>
+<td align="right">276</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -528,14 +528,14 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ncherepashka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncherepashka/game-store"><b>ncherepashka/game-store</b></a></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/JubaKitiashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JubaKitiashvili/expo-pretext"><b>JubaKitiashvili/expo-pretext</b></a><br><sub>Predict React Native text heights before rendering. Native TextKit/TextPaint measurement + ~0.0002ms JS layout. FlashLi…</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 188 stars; 110 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 188 stars; 114 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

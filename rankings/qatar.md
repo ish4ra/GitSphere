@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 28 Nov 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **18** | 28 Nov 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -126,6 +126,27 @@
 <td align="right">25</td>
 <td>Jupyter Notebook</td>
 </tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/nestjs"><b>vahid-nejad/nestjs</b></a></td>
+<td align="right"><b>163</b></td>
+<td align="right">28</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/ath-quarto"><b>andrewheiss/ath-quarto</b></a><br><sub>Code and content for andrewheiss.com</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">23</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/alotaiba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alotaiba/FlyJSONP"><b>alotaiba/FlyJSONP</b></a> <sub>archived</sub><br><sub>FlyJSONP is a small JavaScript library, that allows you to do cross-domain GET and POST requests, with JSON response.</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">22</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -134,8 +155,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 167 stars; 15 attributed candidates are tracked.
-- 63 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 160 stars; 18 attributed candidates are tracked.
+- 57 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

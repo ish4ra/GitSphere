@@ -213,49 +213,49 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/Frames"><b>jahirfiquitiva/Frames</b></a><br><sub>Free, feature-rich, easily customizable Android dashboard for wallpapers apps</sub></td>
-<td align="right"><b>651</b></td>
-<td align="right">135</td>
+<td align="right"><b>650</b></td>
+<td align="right">134</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/jonalxh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonalxh/Flask-Admin-Dashboard"><b>jonalxh/Flask-Admin-Dashboard</b></a><br><sub>Flask Admin customized using AdminLTE bootstrap template and flask security to offer a better Dashboard UX</sub></td>
-<td align="right"><b>626</b></td>
+<td align="right"><b>625</b></td>
 <td align="right">195</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/AngelSanchezT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelSanchezT/books-1"><b>AngelSanchezT/books-1</b></a><br><sub>Books about Nodejs, Angular2, Agile, Clean Code, Docker, Golang, Microservices, REST, TDD, BDD, and Startups.</sub></td>
-<td align="right"><b>623</b></td>
+<td align="right"><b>624</b></td>
 <td align="right">231</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/zarfadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zarfadev/Navicat_Patch_v18"><b>zarfadev/Navicat&#95;Patch&#95;v18</b></a><br><sub>This repository provides a simple and effective solution to unlock all premium features of Navicat Premium v18. Follow…</sub></td>
-<td align="right"><b>598</b></td>
-<td align="right">107</td>
+<td align="right"><b>602</b></td>
+<td align="right">108</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/DevCop95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCop95/bugbounty-lab101"><b>DevCop95/bugbounty-lab101</b></a><br><sub>A complete bug bounty workspace for HackerOne researchers. Includes scope enforcement, automated recon/vuln pipeline (4…</sub></td>
+<td align="right"><b>591</b></td>
+<td align="right">95</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/JesusChapman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JesusChapman/termux-desktop-xfce"><b>JesusChapman/termux-desktop-xfce</b></a> <sub>archived</sub><br><sub>Set up a beautiful xfce desktop in termux</sub></td>
 <td align="right"><b>588</b></td>
 <td align="right">68</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><img src="https://github.com/DevCop95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCop95/bugbounty-lab101"><b>DevCop95/bugbounty-lab101</b></a><br><sub>A complete bug bounty workspace for HackerOne researchers. Includes scope enforcement, automated recon/vuln pipeline (4…</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">94</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">34</td>
 <td><img src="https://github.com/DiegoRBaquero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiegoRBaquero/BTorrent"><b>DiegoRBaquero/BTorrent</b></a><br><sub>:globe&#95;with&#95;meridians: Fully-featured WebTorrent Client</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>583</b></td>
 <td align="right">98</td>
 <td>HTML</td>
 </tr>
@@ -676,7 +676,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/robertoardila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertoardila/support-unity-memoryprofiler"><b>robertoardila/support-unity-memoryprofiler</b></a><br><sub>Extension for the existing Unity memory profiler project</sub></td>
 <td align="right"><b>283</b></td>
-<td align="right">68</td>
+<td align="right">67</td>
 <td>C#</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 28 Nov 2026 | <a href="../data/AX.json">JSON</a> |
+| 🟡 Provisional | **4** | 29 Nov 2026 | <a href="../data/AX.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/mayabot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mayabot/mynlp"><b>mayabot/mynlp</b></a> <sub>archived</sub><br><sub>一个生产级、高性能、模块化、可扩展的中文NLP工具包。（中文分词、平均感知机、fastText、拼音、新词发现、分词纠错、BM25、人名识别、命名实体、自定义词典）</sub></td>
 <td align="right"><b>686</b></td>
-<td align="right">87</td>
+<td align="right">86</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -58,7 +58,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 200 stars; 4 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 10 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

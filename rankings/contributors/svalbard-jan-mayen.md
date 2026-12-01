@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,18 +26,18 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/PrinsFrank"><img src="https://avatars.githubusercontent.com/u/25006490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinsFrank"><b>PrinsFrank</b></a><br><sub>&#64;PrinsFrank · 108 followers</sub></td>
-<td align="right"><b>1,263</b></td>
-<td align="right">768</td>
-<td align="right">397</td>
-<td align="right">46</td>
+<td align="right"><b>1,283</b></td>
+<td align="right">776</td>
+<td align="right">408</td>
+<td align="right">47</td>
 <td align="right">32</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/10d9e"><img src="https://avatars.githubusercontent.com/u/1556714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/10d9e"><b>lodge</b></a><br><sub>&#64;10d9e · 107 followers</sub></td>
-<td align="right"><b>822</b></td>
+<td align="right"><b>823</b></td>
 <td align="right">496</td>
-<td align="right">304</td>
+<td align="right">305</td>
 <td align="right">5</td>
 <td align="right">0</td>
 </tr>

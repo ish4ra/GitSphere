@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 22 Nov 2026 | <a href="../../data/contributors/SM.json">JSON</a> |
+| 🟡 Provisional | **39** | 22 Nov 2026 | <a href="../../data/contributors/SM.json">JSON</a> |
 
 </div>
 
@@ -169,6 +169,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/ACE27rsm"><img src="https://avatars.githubusercontent.com/u/42338212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACE27rsm"><b>Daniele Salvatori</b></a><br><sub>&#64;ACE27rsm · 1 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">26</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/thomasrenzini"><img src="https://avatars.githubusercontent.com/u/182883989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasrenzini"><b>Thomas Renzini</b></a><br><sub>&#64;thomasrenzini · 1 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">23</td>
@@ -177,7 +186,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/robertgasperoni"><img src="https://avatars.githubusercontent.com/u/38502586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertgasperoni"><b>Robert Gasperoni</b></a><br><sub>&#64;robertgasperoni · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
@@ -186,7 +195,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/gioele-santi"><img src="https://avatars.githubusercontent.com/u/23379041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gioele-santi"><b>gioele-santi</b></a><br><sub>&#64;gioele-santi · 2 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">22</td>
@@ -195,7 +204,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/brunodotgg"><img src="https://avatars.githubusercontent.com/u/35509391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunodotgg"><b>Bruno</b></a><br><sub>&#64;brunodotgg · 1 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">17</td>
@@ -204,7 +213,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/AlessandroBenti"><img src="https://avatars.githubusercontent.com/u/6095166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlessandroBenti"><b>Alessandro</b></a><br><sub>&#64;AlessandroBenti · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">17</td>
@@ -213,7 +222,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/lmacchiavelli"><img src="https://avatars.githubusercontent.com/u/1948896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmacchiavelli"><b>Lorenzo Macchiavelli</b></a><br><sub>&#64;lmacchiavelli · 3 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">14</td>
@@ -222,7 +231,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/CastFX"><img src="https://avatars.githubusercontent.com/u/13741570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CastFX"><b>Chris</b></a><br><sub>&#64;CastFX · 4 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">11</td>
@@ -231,7 +240,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/GBerardi"><img src="https://avatars.githubusercontent.com/u/24650716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GBerardi"><b>Gianluca</b></a><br><sub>&#64;GBerardi · 3 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
@@ -240,7 +249,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/ellenico77"><img src="https://avatars.githubusercontent.com/u/1744861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellenico77"><b>Lorenzo Nicoletti</b></a><br><sub>&#64;ellenico77 · 18 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
@@ -249,7 +258,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/eliapasqualini"><img src="https://avatars.githubusercontent.com/u/14938275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliapasqualini"><b>Elia Pasqualini</b></a><br><sub>&#64;eliapasqualini · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
@@ -258,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/giacomobartoli"><img src="https://avatars.githubusercontent.com/u/2913435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giacomobartoli"><b>Giacomo Bartoli</b></a><br><sub>&#64;giacomobartoli · 16 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -267,7 +276,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/GioeEng"><img src="https://avatars.githubusercontent.com/u/87013463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GioeEng"><b>GioeEng</b></a><br><sub>&#64;GioeEng · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -276,7 +285,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Goddari"><img src="https://avatars.githubusercontent.com/u/135111290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goddari"><b>Carlo Martone</b></a><br><sub>&#64;Goddari · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -285,7 +294,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/v1rx"><img src="https://avatars.githubusercontent.com/u/19215260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1rx"><b>v1r</b></a><br><sub>&#64;v1rx · 16 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -294,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/gennaris"><img src="https://avatars.githubusercontent.com/u/43071148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gennaris"><b>Simone Gennari</b></a><br><sub>&#64;gennaris · 2 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -303,7 +312,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/AleRiccardi"><img src="https://avatars.githubusercontent.com/u/9944310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleRiccardi"><b>Alessandro Riccardi</b></a><br><sub>&#64;AleRiccardi · 32 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -312,7 +321,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/maximtchmil"><img src="https://avatars.githubusercontent.com/u/94842267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximtchmil"><b>STIMA</b></a><br><sub>&#64;maximtchmil · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -321,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/3N37"><img src="https://avatars.githubusercontent.com/u/49634356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3N37"><b>frank</b></a><br><sub>&#64;3N37 · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -330,7 +339,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/simonefalcini"><img src="https://avatars.githubusercontent.com/u/1196854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonefalcini"><b>Simone</b></a><br><sub>&#64;simonefalcini · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -339,7 +348,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/andreaventuri"><img src="https://avatars.githubusercontent.com/u/1456430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreaventuri"><b>Andrea</b></a><br><sub>&#64;andreaventuri · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -348,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/nicorsm"><img src="https://avatars.githubusercontent.com/u/2906234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicorsm"><b>Nicola Giancecchi</b></a><br><sub>&#64;nicorsm · 36 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -357,7 +366,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/eneaextera"><img src="https://avatars.githubusercontent.com/u/4630216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eneaextera"><b>Enea</b></a><br><sub>&#64;eneaextera · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -372,7 +381,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 67 of 130 discovered developers (63 awaiting measurement).
+- **Measured:** 69 of 130 discovered developers (61 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 10 of 21 in round 1.

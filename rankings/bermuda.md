@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/Pi-hole-for-Android"><b>DesktopECHO/Pi-hole-for-Android</b></a><br><sub>Pi-hole/Unbound Raspbian APK Installer for Android 5.0+ devices (requires root)</sub></td>
-<td align="right"><b>671</b></td>
-<td align="right">59</td>
+<td align="right"><b>673</b></td>
+<td align="right">60</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -107,7 +107,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 172 stars; 11 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

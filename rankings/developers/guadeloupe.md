@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **267** | 23 Nov 2026 | <a href="../../data/developers/GP.json">JSON</a> |
+| 🟡 Provisional | **267** | 24 Nov 2026 | <a href="../../data/developers/GP.json">JSON</a> |
 
 </div>
 
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/RomainLAU"><img src="https://avatars.githubusercontent.com/u/91966189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomainLAU"><b>Romain LAURENT</b></a><br><sub>&#64;RomainLAU</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><sub>Baie-Mahault, Guadeloupe</sub></td>
 </tr>
 <tr>

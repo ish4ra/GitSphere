@@ -72,17 +72,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/kculz"><img src="https://avatars.githubusercontent.com/u/52626263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kculz"><b>Kudzai Munyama</b></a><br><sub>&#64;kculz</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">66</td>
-<td><sub>Mutare, Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/who0sy"><img src="https://avatars.githubusercontent.com/u/40428449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/who0sy"><b>小二</b></a><br><sub>&#64;who0sy</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">312</td>
 <td><sub>Arcturus</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/kculz"><img src="https://avatars.githubusercontent.com/u/52626263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kculz"><b>Kudzai Munyama</b></a><br><sub>&#64;kculz</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">66</td>
+<td><sub>Mutare, Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>

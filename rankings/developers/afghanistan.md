@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **406** | 23 Nov 2026 | <a href="../../data/developers/AF.json">JSON</a> |
+| 🟡 Provisional | **406** | 24 Nov 2026 | <a href="../../data/developers/AF.json">JSON</a> |
 
 </div>
 
@@ -534,108 +534,108 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/asadullah-sayeedi"><img src="https://avatars.githubusercontent.com/u/256515519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asadullah-sayeedi"><b>Asadullah SaYeedi</b></a><br><sub>&#64;asadullah-sayeedi</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">7</td>
+<td><sub>Kabul-Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/EidmohammadYosufzai"><img src="https://avatars.githubusercontent.com/u/169972797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EidmohammadYosufzai"><b>Eidmohammd Yousuzai</b></a><br><sub>&#64;EidmohammadYosufzai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Prozha Jadid KhairaKhana Kabul-Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/farshadosmani"><img src="https://avatars.githubusercontent.com/u/75152955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farshadosmani"><b>Farshad Gharwal osmani</b></a><br><sub>&#64;farshadosmani</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>kabul Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Hassib22"><img src="https://avatars.githubusercontent.com/u/115822291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hassib22"><b>Hassib22</b></a><br><sub>&#64;Hassib22</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/khaldazimi97-hub"><img src="https://avatars.githubusercontent.com/u/238314537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaldazimi97-hub"><b>Khalid Afghan</b></a><br><sub>&#64;khaldazimi97-hub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/AbdulWahahb"><img src="https://avatars.githubusercontent.com/u/135337726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulWahahb"><b>AbdulWahab</b></a><br><sub>&#64;AbdulWahahb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/aimal786"><img src="https://avatars.githubusercontent.com/u/128462951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimal786"><b>Aimal &quot;fazli&quot;</b></a><br><sub>&#64;aimal786</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kabul-Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Ali-Samey"><img src="https://avatars.githubusercontent.com/u/203414618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Samey"><b>Ali Abuddin Samey</b></a><br><sub>&#64;Ali-Samey</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/arezo-code"><img src="https://avatars.githubusercontent.com/u/279466546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arezo-code"><b>Arezo Noori</b></a><br><sub>&#64;arezo-code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/bahramcollatz-png"><img src="https://avatars.githubusercontent.com/u/232135209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahramcollatz-png"><b>bahram</b></a><br><sub>&#64;bahramcollatz-png</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Khosti ha street, 4th District , Sheberghan, Ja…</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/faridaquraishi335-boop"><img src="https://avatars.githubusercontent.com/u/236576714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faridaquraishi335-boop"><b>Astronomy Facts</b></a><br><sub>&#64;faridaquraishi335-boop</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/mastora2008"><img src="https://avatars.githubusercontent.com/u/306806794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mastora2008"><b>Mastora&#95;Sayeedy</b></a><br><sub>&#64;mastora2008</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Salarja"><img src="https://avatars.githubusercontent.com/u/159593397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Salarja"><b>Salar jassor</b></a><br><sub>&#64;Salarja</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kabul Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/shafiqdevv"><img src="https://avatars.githubusercontent.com/u/337673857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shafiqdevv"><b>Shafiq Wahidi</b></a><br><sub>&#64;shafiqdevv</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kabul Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/ZainullahZiarmal"><img src="https://avatars.githubusercontent.com/u/77505417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZainullahZiarmal"><b>Zainullah Ziarmal</b></a><br><sub>&#64;ZainullahZiarmal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Khost Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/asadullah-sayeedi"><img src="https://avatars.githubusercontent.com/u/256515519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asadullah-sayeedi"><b>Asadullah SaYeedi</b></a><br><sub>&#64;asadullah-sayeedi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Kabul-Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

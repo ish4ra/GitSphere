@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 25 Nov 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
+| 🟡 Provisional | **21** | 25 Nov 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
 
 </div>
 
@@ -149,13 +149,20 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/KurtzL"><img src="https://avatars.githubusercontent.com/u/26407866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KurtzL"><b>Zegue Kurt</b></a><br><sub>&#64;KurtzL</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">11</td>
+<td><sub>Cotonou, Benin</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/kamhix"><img src="https://avatars.githubusercontent.com/u/8557426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamhix"><b>Hakim Ouake</b></a><br><sub>&#64;kamhix</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">9</td>
 <td><sub>Cotonou, Benin</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Eliel-Emmanuel"><img src="https://avatars.githubusercontent.com/u/85111124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eliel-Emmanuel"><b>apovo-eliel</b></a><br><sub>&#64;Eliel-Emmanuel</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
@@ -169,7 +176,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 20 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 21 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

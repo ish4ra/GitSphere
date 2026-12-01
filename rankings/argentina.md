@@ -689,7 +689,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/silvestreh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silvestreh/onScreen"><b>silvestreh/onScreen</b></a> <sub>archived</sub><br><sub>A light library that does stuff when the matched elements enter or leave the viewport</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>751</b></td>
 <td align="right">265</td>
 <td>JavaScript</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **282** | 23 Nov 2026 | <a href="../../data/developers/GY.json">JSON</a> |
+| 🟡 Provisional | **282** | 24 Nov 2026 | <a href="../../data/developers/GY.json">JSON</a> |
 
 </div>
 
@@ -80,21 +80,21 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/starfelltraveler"><img src="https://avatars.githubusercontent.com/u/178031920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starfelltraveler"><b>⑅ ． haruヽzai</b></a><br><sub>&#64;starfelltraveler</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">0</td>
 <td><sub>𓂅 docks・mcyt・gi area・w/ friends</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/nortsplant"><img src="https://avatars.githubusercontent.com/u/215615293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nortsplant"><b>﹒florescental</b></a><br><sub>&#64;nortsplant</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">1</td>
 <td><sub>ㅤfound at docks (mainly w/ friends) usually in…</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Pikaboo-x3"><img src="https://avatars.githubusercontent.com/u/204652527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pikaboo-x3"><b>Pikaboo / Dree</b></a><br><sub>&#64;Pikaboo-x3</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">0</td>
 <td><sub>mostly around. Crk area or near spawn/above bak…</sub></td>
 </tr>

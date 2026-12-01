@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 29 Nov 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **16** | 29 Nov 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -119,6 +119,20 @@
 <td align="right">56</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/Abstract-Foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abstract-Foundation/examples"><b>Abstract-Foundation/examples</b></a><br><sub>Cloneable starter templates &amp; example repos to help kickstart your next project on Abstract.</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">78</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/codefund"><b>gitcoinco/codefund</b></a> <sub>archived</sub><br><sub>Deprecated. Please go to https://github.com/gitcoinco/code&#95;fund&#95;ads</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">34</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,8 +141,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 169 stars; 14 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 163 stars; 16 attributed candidates are tracked.
+- 76 multi-repository owners are queued for expansion.
 - **Location discovery:** term 7 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

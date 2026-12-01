@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 24 Nov 2026 | <a href="../../data/contributors/MH.json">JSON</a> |
+| 🟡 Provisional | **9** | 25 Nov 2026 | <a href="../../data/contributors/MH.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Naville"><img src="https://avatars.githubusercontent.com/u/5205699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naville"><b>Zhang</b></a><br><sub>&#64;Naville · 1,319 followers</sub></td>
+<td><a href="https://github.com/Naville"><img src="https://avatars.githubusercontent.com/u/5205699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naville"><b>Zhang</b></a><br><sub>&#64;Naville · 1,318 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">11</td>
 <td align="right">2</td>

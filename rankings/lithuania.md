@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/rokups.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokups/ImNodes"><b>rokups/ImNodes</b></a><br><sub>Node graph implementation for Dear ImGui. Used in https://github.com/rokups/rbfx</sub></td>
-<td align="right"><b>750</b></td>
+<td align="right"><b>749</b></td>
 <td align="right">59</td>
 <td>C++</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
-<td align="right"><b>725</b></td>
+<td align="right"><b>736</b></td>
 <td align="right">55</td>
 <td>C</td>
 </tr>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/mvarnagiris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvarnagiris/financius"><b>mvarnagiris/financius</b></a><br><sub>Personal expense manager</sub></td>
-<td align="right"><b>625</b></td>
+<td align="right"><b>624</b></td>
 <td align="right">251</td>
 <td>Java</td>
 </tr>
@@ -284,13 +284,13 @@
 <td align="right">38</td>
 <td><img src="https://github.com/podo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/podo/awesome-framer"><b>podo/awesome-framer</b></a><br><sub>A curated list of awesome things related to Framer prototyping tool</sub></td>
 <td align="right"><b>621</b></td>
-<td align="right">54</td>
+<td align="right">53</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Insality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Insality/druid"><b>Insality/druid</b></a><br><sub>Powerful Defold UI component framework</sub></td>
-<td align="right"><b>617</b></td>
+<td align="right"><b>620</b></td>
 <td align="right">60</td>
 <td>Lua</td>
 </tr>
@@ -304,14 +304,14 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/ekvedaras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ekvedaras/redis-gui"><b>ekvedaras/redis-gui</b></a><br><sub>🔬 Modern graphical user interface to peek into redis database</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">39</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/if-not-nil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/if-not-nil/revo"><b>if-not-nil/revo</b></a><br><sub>a dynamic language for the joy of programming</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>585</b></td>
 <td align="right">25</td>
 <td>Zig</td>
 </tr>
@@ -688,38 +688,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/jvitkauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvitkauskas/m-flasher"><b>jvitkauskas/m-flasher</b></a></td>
+<td align="right"><b>294</b></td>
+<td align="right">11</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/CreativeIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreativeIT/getmdl-select"><b>CreativeIT/getmdl-select</b></a><br><sub>Select for material-design-lite</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">82</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/domasx2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domasx2/sequelize-fixtures"><b>domasx2/sequelize-fixtures</b></a><br><sub>Load data from json, yaml or js to sequelize</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">81</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mgedmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgedmin/check-manifest"><b>mgedmin/check-manifest</b></a><br><sub>Tool to check the completeness of MANIFEST.in for Python packages</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/OzymandiasTheGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OzymandiasTheGreat/emoji-keyboard"><b>OzymandiasTheGreat/emoji-keyboard</b></a> <sub>archived</sub><br><sub>Type emoji easily! Virtual keyboard-like emoji palette for Linux with &#91;fewer&#93; of features.</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/rokups.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokups/virtual-reality"><b>rokups/virtual-reality</b></a><br><sub>Stealthy backdoor for Windows operating systems</sub></td>
-<td align="right"><b>286</b></td>
-<td align="right">46</td>
-<td>C</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 286 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 287 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

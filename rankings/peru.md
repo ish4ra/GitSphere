@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **81** | 28 Nov 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟡 Provisional | **85** | 28 Nov 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-i18next"><b>sergiodxa/remix-i18next</b></a><br><sub>The easiest way to translate your React Router framework mode apps</sub></td>
 <td align="right"><b>711</b></td>
-<td align="right">54</td>
+<td align="right">53</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -373,17 +373,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 9-billion-parameter language model running on a PS4 GPU. Offline.</sub></td>
+<td align="right"><b>281</b></td>
+<td align="right">42</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/rogergcc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogergcc/AndroidEducationApp"><b>rogergcc/AndroidEducationApp</b></a><br><sub>Android Education App adding Design Course App UI</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">71</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 9-billion-parameter language model running on a PS4 GPU. Offline.</sub></td>
-<td align="right"><b>272</b></td>
-<td align="right">38</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -588,6 +588,34 @@
 <td align="right">20</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/utecrobotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/utecrobotics/ur5"><b>utecrobotics/ur5</b></a><br><sub>UR5 Robot with a Robotiq gripper</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">38</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/ghondar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghondar/react-native-vlc-player"><b>ghondar/react-native-vlc-player</b></a><br><sub>VLC Player for react-native</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">37</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/soymichaelpacheco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soymichaelpacheco/flores-amarillas-tres"><b>soymichaelpacheco/flores-amarillas-tres</b></a><br><sub>PROYECTO 2: FLORES AMARILLAS</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">362</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/gerardokaztro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardokaztro/cloudsec-ninja"><b>gerardokaztro/cloudsec-ninja</b></a><br><sub>Become a CloudSecurity Engineer using the AWS Cloud for free. ☁️🔐🥷</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">22</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -596,8 +624,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 168 stars; 81 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 160 stars; 85 attributed candidates are tracked.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

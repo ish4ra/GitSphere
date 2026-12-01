@@ -311,23 +311,23 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/baudm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baudm/parseq"><b>baudm/parseq</b></a><br><sub>Scene Text Recognition with Permuted Autoregressive Sequence Models (ECCV 2022)</sub></td>
-<td align="right"><b>749</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">161</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/seroval"><b>lxsmnsyc/seroval</b></a><br><sub>Stringify JS values</sub></td>
-<td align="right"><b>744</b></td>
-<td align="right">20</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
+<td align="right"><b>750</b></td>
+<td align="right">57</td>
+<td>QML</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
-<td align="right"><b>742</b></td>
-<td align="right">54</td>
-<td>QML</td>
+<td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/seroval"><b>lxsmnsyc/seroval</b></a><br><sub>Stringify JS values</sub></td>
+<td align="right"><b>743</b></td>
+<td align="right">21</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/pacholoamit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacholoamit/chatgpt-prompts"><b>pacholoamit/chatgpt-prompts</b></a><br><sub>A NodeJS ChatGPT prompts library that contains more than 140+ awesome prompts</sub></td>
-<td align="right"><b>719</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">80</td>
 <td>TypeScript</td>
 </tr>
@@ -353,14 +353,14 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/dominicstop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dominicstop/react-native-ios-context-menu"><b>dominicstop/react-native-ios-context-menu</b></a><br><sub>A react-native component to use context menu&#39;s (UIMenu) on iOS 13/14+</sub></td>
-<td align="right"><b>699</b></td>
+<td align="right"><b>698</b></td>
 <td align="right">46</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/dyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dyu/ffi-overhead"><b>dyu/ffi-overhead</b></a><br><sub>comparing the c ffi (foreign function interface) overhead on various programming languages</sub></td>
-<td align="right"><b>698</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">45</td>
 <td>C</td>
 </tr>
@@ -368,7 +368,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/search-light"><b>icedman/search-light</b></a><br><sub>Gnome Extension to bring macOS&#39;s Spotlight functionality</sub></td>
 <td align="right"><b>693</b></td>
-<td align="right">86</td>
+<td align="right">88</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/FN-FAL113.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FN-FAL113/cs2-server-picker"><b>FN-FAL113/cs2-server-picker</b></a><br><sub>A portable and lightweight server picker windows app for Counter Strike 2 or even Deadlock! (Legacy)</sub></td>
-<td align="right"><b>629</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">31</td>
 <td>Visual Basic .NET</td>
 </tr>
@@ -445,7 +445,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/alvincrisuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvincrisuy/clashX"><b>alvincrisuy/clashX</b></a><br><sub>A rule based shadowsocks proxy with GUI for Mac base on clash.</sub></td>
 <td align="right"><b>600</b></td>
-<td align="right">4,685</td>
+<td align="right">4,682</td>
 <td>Swift</td>
 </tr>
 <tr>

@@ -5,13 +5,13 @@
 "country": {"code":"YT","name":"Mayotte","slug":"mayotte"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":64,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":56,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":64,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":56,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM0NDcxMzg=","login":"beeraw","name":"Jean-Luc Petit","url":"https://github.com/beeraw","avatarUrl":"https://avatars.githubusercontent.com/u/3447138?s=80&v=4","followers":34,"publicRepos":13,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-26"},
   {"rank":2,"id":"MDQ6VXNlcjEzODY1Nzk=","login":"ssrb","name":"Sebastian","url":"https://github.com/ssrb","avatarUrl":"https://avatars.githubusercontent.com/u/1386579?s=80&v=4","followers":17,"publicRepos":16,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
   {"rank":3,"id":"MDQ6VXNlcjYwMTE1Nzk=","login":"gbourel","name":null,"url":"https://github.com/gbourel","avatarUrl":"https://avatars.githubusercontent.com/u/6011579?s=80&v=4","followers":10,"publicRepos":45,"location":"Mamoudzou, Mayotte","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-01"},
-  {"rank":4,"id":"MDQ6VXNlcjYzMDA2NjU5","login":"bacardeveloper","name":"niwradCodera","url":"https://github.com/bacardeveloper","avatarUrl":"https://avatars.githubusercontent.com/u/63006659?s=80&v=4","followers":8,"publicRepos":37,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
-  {"rank":5,"id":"MDQ6VXNlcjI3MDY2ODU=","login":"nykopol","name":null,"url":"https://github.com/nykopol","avatarUrl":"https://avatars.githubusercontent.com/u/2706685?s=80&v=4","followers":6,"publicRepos":40,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
+  {"rank":4,"id":"MDQ6VXNlcjYzMDA2NjU5","login":"bacardeveloper","name":"niwradCodera","url":"https://github.com/bacardeveloper","avatarUrl":"https://avatars.githubusercontent.com/u/63006659?s=80&v=4","followers":8,"publicRepos":38,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
+  {"rank":5,"id":"MDQ6VXNlcjI3MDY2ODU=","login":"nykopol","name":null,"url":"https://github.com/nykopol","avatarUrl":"https://avatars.githubusercontent.com/u/2706685?s=80&v=4","followers":6,"publicRepos":40,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
   {"rank":6,"id":"MDQ6VXNlcjI4NzA4MzM=","login":"toiha","name":"Issihaca Toiha","url":"https://github.com/toiha","avatarUrl":"https://avatars.githubusercontent.com/u/2870833?s=80&v=4","followers":5,"publicRepos":14,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-26"},
   {"rank":7,"id":"MDQ6VXNlcjI0Mzk2Mjg5","login":"anniou21","name":"Anniou","url":"https://github.com/anniou21","avatarUrl":"https://avatars.githubusercontent.com/u/24396289?s=80&v=4","followers":4,"publicRepos":19,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
   {"rank":8,"id":"MDQ6VXNlcjU5OTAwNzc=","login":"nuthered","name":null,"url":"https://github.com/nuthered","avatarUrl":"https://avatars.githubusercontent.com/u/5990077?s=80&v=4","followers":4,"publicRepos":16,"location":"East Kevinbury, Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-25"},
@@ -72,8 +72,8 @@
   {"rank":63,"id":"U_kgDOBX--UA","login":"rbnlepeti72","name":"Rbnlepeti72","url":"https://github.com/rbnlepeti72","avatarUrl":"https://avatars.githubusercontent.com/u/92257872?s=80&v=4","followers":0,"publicRepos":0,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
   {"rank":64,"id":"MDQ6VXNlcjg4ODMwMzEy","login":"Syl20-Ghysens","name":"SYLVAIN GHYSENS","url":"https://github.com/Syl20-Ghysens","avatarUrl":"https://avatars.githubusercontent.com/u/88830312?s=80&v=4","followers":0,"publicRepos":0,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "d314f473a87f3354",
-"updatedAt": "2026-12-01T02:37:47.564Z",
+"contentHash": "909f12cf4c9b1ccb",
+"updatedAt": "2026-12-01T19:53:33.993Z",
 "verifiedOn": "2026-11-24",
-"generatedAt": "2026-12-01T02:37:47.564Z"
+"generatedAt": "2026-12-01T19:53:33.993Z"
 }

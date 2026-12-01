@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/CuarzoSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CuarzoSoftware/Louvre"><b>CuarzoSoftware/Louvre</b></a><br><sub>C++ library for building Wayland compositors.</sub></td>
-<td align="right"><b>695</b></td>
+<td align="right"><b>696</b></td>
 <td align="right">29</td>
 <td>C++</td>
 </tr>
@@ -282,29 +282,29 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/ppizarror.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppizarror/pygame-menu"><b>ppizarror/pygame-menu</b></a><br><sub>A menu for pygame (pygame-ce also supported!). Simple, and easy to use</sub></td>
-<td align="right"><b>610</b></td>
-<td align="right">150</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><img src="https://github.com/madkote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madkote/fastapi-plugins"><b>madkote/fastapi-plugins</b></a><br><sub>FastAPI framework plugins</sub></td>
 <td align="right"><b>610</b></td>
 <td align="right">28</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">39</td>
+<td><img src="https://github.com/ppizarror.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppizarror/pygame-menu"><b>ppizarror/pygame-menu</b></a><br><sub>A menu for pygame (pygame-ce also supported!). Simple, and easy to use</sub></td>
+<td align="right"><b>609</b></td>
+<td align="right">150</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">40</td>
 <td><img src="https://github.com/iegomez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iegomez/mosquitto-go-auth"><b>iegomez/mosquitto-go-auth</b></a> <sub>archived</sub><br><sub>Auth plugin for mosquitto.</sub></td>
-<td align="right"><b>603</b></td>
+<td align="right"><b>604</b></td>
 <td align="right">225</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/darkxex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkxex/ProsperoStore"><b>darkxex/ProsperoStore</b></a><br><sub>Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B</sub></td>
-<td align="right"><b>582</b></td>
+<td align="right"><b>593</b></td>
 <td align="right">33</td>
 <td>C++</td>
 </tr>
@@ -653,17 +653,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
+<td align="right"><b>277</b></td>
+<td align="right">60</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/ecaminero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ecaminero/nestjs-ddd"><b>ecaminero/nestjs-ddd</b></a><br><sub>Nestjs DDD</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">56</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">93</td>

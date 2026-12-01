@@ -282,65 +282,65 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/Koigor97"><img src="https://avatars.githubusercontent.com/u/96601470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koigor97"><b>Koigor Fogbawa</b></a><br><sub>&#64;Koigor97</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">29</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/Morie55"><img src="https://avatars.githubusercontent.com/u/57179507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morie55"><b>Morie Keita</b></a><br><sub>&#64;Morie55</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">19</td>
 <td><sub>Sierra leone</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/EstherSarianSow"><img src="https://avatars.githubusercontent.com/u/86640723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstherSarianSow"><b>EstherSarianSow</b></a><br><sub>&#64;EstherSarianSow</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walonCode"><b>Mohamed Lamin Walon Jalloh</b></a><br><sub>&#64;walonCode</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">56</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/solomon-wilson"><img src="https://avatars.githubusercontent.com/u/93185107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomon-wilson"><b>Solomon Wilson MBCS, MBA, BSc</b></a><br><sub>&#64;solomon-wilson</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">54</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/moses-j-coker"><img src="https://avatars.githubusercontent.com/u/200528811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moses-j-coker"><b>Moses Joshua Coker</b></a><br><sub>&#64;moses-j-coker</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">23</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/abu-bakarr"><img src="https://avatars.githubusercontent.com/u/22318580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abu-bakarr"><b>abu-bakarr</b></a><br><sub>&#64;abu-bakarr</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">99</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/ulricayodemeji"><img src="https://avatars.githubusercontent.com/u/40013637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulricayodemeji"><b>ulric ayodemeji</b></a><br><sub>&#64;ulricayodemeji</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">55</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/beodw"><img src="https://avatars.githubusercontent.com/u/48998844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beodw"><b>Beod Wilson</b></a><br><sub>&#64;beodw</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">49</td>
-<td><sub>Freetown, Sierra Leone</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/Koigor97"><img src="https://avatars.githubusercontent.com/u/96601470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koigor97"><b>Koigor Fogbawa</b></a><br><sub>&#64;Koigor97</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">29</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>

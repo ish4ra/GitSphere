@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 28 Nov 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **37** | 28 Nov 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -38,15 +38,15 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/crsolver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crsolver/claude-pxl"><b>crsolver/claude-pxl</b></a></td>
-<td align="right"><b>748</b></td>
-<td align="right">97</td>
+<td align="right"><b>753</b></td>
+<td align="right">100</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/mas-talento"><b>Klerith/mas-talento</b></a><br><sub>Repositorio con las hojas de atajo y presentaciones de mis cursos</sub></td>
-<td align="right"><b>747</b></td>
-<td align="right">203</td>
+<td align="right"><b>750</b></td>
+<td align="right">206</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -164,14 +164,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/skylartaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skylartaylor/gbos-vm"><b>skylartaylor/gbos-vm</b></a><br><sub>Run Googlebook OS in a GPU-accelerated VM on Apple Silicon Macs</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/nest-heroes-backend"><b>Klerith/nest-heroes-backend</b></a></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -266,6 +266,20 @@
 <td align="right">116</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/kstaats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kstaats/karoo_gp"><b>kstaats/karoo&#95;gp</b></a><br><sub>A Genetic Programming platform for Python with TensorFlow for wicked-fast CPU and GPU support.</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">62</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/avallbona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avallbona/Impostor"><b>avallbona/Impostor</b></a><br><sub>Django app that enables staff to log in as other users using their own credentials.</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">30</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -274,8 +288,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 167 stars; 35 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 161 stars; 37 attributed candidates are tracked.
+- 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

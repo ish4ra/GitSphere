@@ -247,16 +247,16 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/kemo"><img src="https://avatars.githubusercontent.com/u/100160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kemo"><b>kemo</b></a><br><sub>&#64;kemo</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">39</td>
+<td><a href="https://github.com/esensar"><img src="https://avatars.githubusercontent.com/u/2764831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esensar"><b>Ensar Sarajčić</b></a><br><sub>&#64;esensar</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">0</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/esensar"><img src="https://avatars.githubusercontent.com/u/2764831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esensar"><b>Ensar Sarajčić</b></a><br><sub>&#64;esensar</sub></td>
+<td><a href="https://github.com/kemo"><img src="https://avatars.githubusercontent.com/u/100160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kemo"><b>kemo</b></a><br><sub>&#64;kemo</sub></td>
 <td align="right"><b>66</b></td>
-<td align="right">0</td>
+<td align="right">39</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>

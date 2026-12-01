@@ -5,10 +5,10 @@
 "country": {"code":"SH","name":"St. Helena","slug":"st-helena"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":21,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":20,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":22,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "0918e294a771ccb4",
-"updatedAt": "2026-12-01T02:37:47.564Z",
+"contentHash": "c415224acd9b4877",
+"updatedAt": "2026-12-01T19:53:33.993Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-01T02:37:47.564Z"
+"generatedAt": "2026-12-01T19:53:33.993Z"
 }

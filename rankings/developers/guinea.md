@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **363** | 23 Nov 2026 | <a href="../../data/developers/GN.json">JSON</a> |
+| 🟡 Provisional | **363** | 24 Nov 2026 | <a href="../../data/developers/GN.json">JSON</a> |
 
 </div>
 
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/sitatec"><img src="https://avatars.githubusercontent.com/u/62622509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitatec"><b>Sita Bérété</b></a><br><sub>&#64;sitatec</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><sub>Conakry, Guinea</sub></td>
 </tr>
 <tr>

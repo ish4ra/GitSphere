@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 28 Nov 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **40** | 28 Nov 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Santander"><b>NSAntoine/Santander</b></a><br><sub>Unsandboxed File System manager for iOS devices</sub></td>
 <td align="right"><b>572</b></td>
-<td align="right">187</td>
+<td align="right">189</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -287,6 +287,20 @@
 <td align="right">16</td>
 <td>Swift</td>
 </tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/rakanalh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakanalh/django-pushy"><b>rakanalh/django-pushy</b></a> <sub>archived</sub><br><sub>Your push notifications handled at scale.</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/hsen-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hsen-dev/vscode-elastic"><b>hsen-dev/vscode-elastic</b></a><br><sub>Elasticsearch for VSCode</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">30</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -295,8 +309,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 167 stars; 38 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 164 stars; 40 attributed candidates are tracked.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

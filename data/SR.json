@@ -5,12 +5,12 @@
 "country": {"code":"SR","name":"Suriname","slug":"suriname"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":238,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":125,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":238,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":123,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":33,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOTWrd4w","name":"pulsar","nameWithOwner":"giannisanni/pulsar","url":"https://github.com/giannisanni/pulsar","description":"SSD-streaming inference engine for giant MoE models (Rust + CUDA). GLM 5.2 743B at 2 tok/s and Hy3 295B at 7 tok/s on two consumer 16GB GPUs. Zero-config multi…","stars":238,"forks":30,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-07-13T04:08:14Z","pushedAt":"2026-09-01T17:59:13Z","archived":false,"owner":{"login":"giannisanni","name":"Gianni Sanrochman","type":"User","url":"https://github.com/giannisanni","location":"Paramaribo, Suriname","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "71603b7a4512e895",
-"updatedAt": "2026-12-01T02:37:47.564Z",
+"contentHash": "7941b715740c21e2",
+"updatedAt": "2026-12-01T19:53:33.993Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-12-01T02:37:47.564Z"
+"generatedAt": "2026-12-01T19:53:33.993Z"
 }

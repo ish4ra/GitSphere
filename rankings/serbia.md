@@ -437,23 +437,23 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/azure-cheat-sheet"><b>milanm/azure-cheat-sheet</b></a><br><sub>Every product, feature and service in the Azure family.</sub></td>
-<td align="right"><b>725</b></td>
+<td align="right"><b>726</b></td>
 <td align="right">160</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
+<td align="right"><b>713</b></td>
+<td align="right">103</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/kornrunner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kornrunner/php-blurhash"><b>kornrunner/php-blurhash</b></a><br><sub>Pure PHP implementation of Blurhash (https://github.com/woltapp/blurhash)</sub></td>
 <td align="right"><b>712</b></td>
 <td align="right">19</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
-<td align="right"><b>709</b></td>
-<td align="right">102</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/sevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sevdokimov/log-viewer"><b>sevdokimov/log-viewer</b></a><br><sub>Web UI for viewing logs</sub></td>
-<td align="right"><b>701</b></td>
+<td align="right"><b>702</b></td>
 <td align="right">139</td>
 <td>Java</td>
 </tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/artginzburg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artginzburg/sudo-touchid"><b>artginzburg/sudo-touchid</b></a><br><sub> Permanent TouchID support 👆 for &#96;sudo&#96;.</sub></td>
-<td align="right"><b>688</b></td>
+<td align="right"><b>689</b></td>
 <td align="right">16</td>
 <td>Shell</td>
 </tr>
@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/go-fitz"><b>gen2brain/go-fitz</b></a><br><sub>Golang wrapper for the MuPDF Fitz library</sub></td>
-<td align="right"><b>646</b></td>
+<td align="right"><b>647</b></td>
 <td align="right">138</td>
 <td>C</td>
 </tr>
@@ -522,14 +522,14 @@
 <td align="right">72</td>
 <td><img src="https://github.com/bojanz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bojanz/currency"><b>bojanz/currency</b></a><br><sub>Currency handling for Go.</sub></td>
 <td align="right"><b>643</b></td>
-<td align="right">58</td>
+<td align="right">57</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/open-bamboo-networking"><b>ClusterM/open-bamboo-networking</b></a><br><sub>Open-source drop-in replacement for Bambu Studio&#39;s proprietary &#96;bambu&#95;networking&#96; plugin.</sub></td>
-<td align="right"><b>637</b></td>
-<td align="right">153</td>
+<td align="right"><b>639</b></td>
+<td align="right">154</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -541,36 +541,36 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/itechmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itechmeat/open-second-brain"><b>itechmeat/open-second-brain</b></a><br><sub>Local-first 🧠 memory for Hermes Agent that lives in your Obsidian vault and remembers project context. Nightly 😴 drea…</sub></td>
+<td align="right"><b>636</b></td>
+<td align="right">88</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/slevithan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevithan/regex"><b>slevithan/regex</b></a><br><sub>JS regexes ➕ future. A template tag for readable, high-performance, native JS regexes with extended syntax, context-awa…</sub></td>
 <td align="right"><b>635</b></td>
 <td align="right">16</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/misa-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misa-j/social-network"><b>misa-j/social-network</b></a><br><sub>Mini social network that I made as my first web app project.</sub></td>
 <td align="right"><b>634</b></td>
-<td align="right">135</td>
+<td align="right">134</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/itechmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itechmeat/open-second-brain"><b>itechmeat/open-second-brain</b></a><br><sub>Local-first 🧠 memory for Hermes Agent that lives in your Obsidian vault and remembers project context. Nightly 😴 drea…</sub></td>
-<td align="right"><b>631</b></td>
-<td align="right">87</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/Tenderly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tenderly/tenderly-cli"><b>Tenderly/tenderly-cli</b></a><br><sub>CLI tool for Smart Contract error tracking, monitoring and alerting.</sub></td>
-<td align="right"><b>590</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">185</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/stn1slv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stn1slv/awesome-integration"><b>stn1slv/awesome-integration</b></a><br><sub>A curated list of awesome system integration software and resources.</sub></td>
-<td align="right"><b>574</b></td>
+<td align="right"><b>573</b></td>
 <td align="right">96</td>
 <td>Markdown</td>
 </tr>

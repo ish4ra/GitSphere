@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/lalinsky"><img src="https://avatars.githubusercontent.com/u/220839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalinsky"><b>Lukáš Lalinský</b></a><br><sub>&#64;lalinsky</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">112</td>
 <td><sub>Trenčín, Slovakia</sub></td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ckissi"><img src="https://avatars.githubusercontent.com/u/5107590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ckissi"><b>Csaba Kissi</b></a><br><sub>&#64;ckissi</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">78</td>
 <td><sub>Slovakia</sub></td>
 </tr>
@@ -184,16 +184,16 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/LOM-instruments"><img src="https://avatars.githubusercontent.com/u/3316541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LOM-instruments"><b>LOM</b></a><br><sub>&#64;LOM-instruments</sub></td>
-<td align="right"><b>228</b></td>
-<td align="right">13</td>
+<td><a href="https://github.com/developer-samuel"><img src="https://avatars.githubusercontent.com/u/56800212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer-samuel"><b>Samuel Šteiner</b></a><br><sub>&#64;developer-samuel</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">10</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/developer-samuel"><img src="https://avatars.githubusercontent.com/u/56800212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer-samuel"><b>Samuel Šteiner</b></a><br><sub>&#64;developer-samuel</sub></td>
+<td><a href="https://github.com/LOM-instruments"><img src="https://avatars.githubusercontent.com/u/3316541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LOM-instruments"><b>LOM</b></a><br><sub>&#64;LOM-instruments</sub></td>
 <td align="right"><b>228</b></td>
-<td align="right">10</td>
+<td align="right">13</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -212,16 +212,16 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/mrshu"><img src="https://avatars.githubusercontent.com/u/461491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrshu"><b>Marek Šuppa</b></a><br><sub>&#64;mrshu</sub></td>
+<td><a href="https://github.com/sneakyevil"><img src="https://avatars.githubusercontent.com/u/29150970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sneakyevil"><b>sneakyevil</b></a><br><sub>&#64;sneakyevil</sub></td>
 <td align="right"><b>202</b></td>
-<td align="right">401</td>
+<td align="right">39</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/sneakyevil"><img src="https://avatars.githubusercontent.com/u/29150970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sneakyevil"><b>sneakyevil</b></a><br><sub>&#64;sneakyevil</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">39</td>
+<td><a href="https://github.com/mrshu"><img src="https://avatars.githubusercontent.com/u/461491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrshu"><b>Marek Šuppa</b></a><br><sub>&#64;mrshu</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">402</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>

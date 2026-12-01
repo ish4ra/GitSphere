@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 28 Nov 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **25** | 28 Nov 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/rasadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasadov/EcommerceAPI"><b>rasadov/EcommerceAPI</b></a><br><sub>Modular e-commerce backend with a GraphQL gateway and gRPC microservices for accounts, products, orders, payments, and…</sub></td>
-<td align="right"><b>698</b></td>
+<td align="right"><b>699</b></td>
 <td align="right">108</td>
 <td>Go</td>
 </tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/tislib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tislib/apibrew"><b>tislib/apibrew</b></a><br><sub>APIBrew is Low code software to automate building CRUDs from yaml files</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">8</td>
 <td>Go</td>
 </tr>
@@ -182,6 +182,20 @@
 <td align="right">29</td>
 <td>Astro</td>
 </tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/nicefaa6waa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicefaa6waa/genshin-sddm-theme"><b>nicefaa6waa/genshin-sddm-theme</b></a><br><sub>Animated Genshin Log in screen theme for SDMM</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">12</td>
+<td>QML</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/clevis"><b>nazarli-shabnam/clevis</b></a><br><sub>Self-hosted GitHub security dashboard — tracks org security checks (MFA, branch protection, scanning) with score trends…</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">141</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -190,7 +204,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 169 stars; 23 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 164 stars; 25 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

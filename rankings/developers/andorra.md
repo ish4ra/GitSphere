@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **497** | 23 Nov 2026 | <a href="../../data/developers/AD.json">JSON</a> |
+| 🟡 Provisional | **497** | 24 Nov 2026 | <a href="../../data/developers/AD.json">JSON</a> |
 
 </div>
 
@@ -44,17 +44,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco</sub></td>
+<td align="right"><b>266</b></td>
+<td align="right">52</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/John-Lluch"><img src="https://avatars.githubusercontent.com/u/1282248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/John-Lluch"><b>Joan Lluch</b></a><br><sub>&#64;John-Lluch</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">8</td>
 <td><sub>Escaldes - Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">52</td>
-<td><sub>Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/l3wi"><img src="https://avatars.githubusercontent.com/u/1716917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3wi"><b>Lewis Freiberg</b></a><br><sub>&#64;l3wi</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">107</td>
 <td><sub>Andorra</sub></td>
 </tr>
@@ -3509,7 +3509,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 497 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 6 of 23 in round 1.
+- **Location discovery:** term 9 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

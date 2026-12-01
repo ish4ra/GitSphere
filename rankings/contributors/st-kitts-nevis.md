@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 24 Nov 2026 | <a href="../../data/contributors/KN.json">JSON</a> |
+| 🟡 Provisional | **16** | 26 Nov 2026 | <a href="../../data/contributors/KN.json">JSON</a> |
 
 </div>
 

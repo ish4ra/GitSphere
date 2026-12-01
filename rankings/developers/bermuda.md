@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **272** | 23 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
+| 🟡 Provisional | **272** | 24 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/DesktopECHO"><img src="https://avatars.githubusercontent.com/u/33142753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DesktopECHO"><b>DesktopECHO</b></a><br><sub>&#64;DesktopECHO</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">45</td>
 <td><sub>Hamilton, Bermuda</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/littleblack111"><img src="https://avatars.githubusercontent.com/u/97672521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/littleblack111"><b>littleblack111</b></a><br><sub>&#64;littleblack111</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>

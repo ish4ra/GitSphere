@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/geeksblabla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geeksblabla/awesome-morocco"><b>geeksblabla/awesome-morocco</b></a><br><sub>👩💻 🇲🇦List of awesome Moroccan things for developers 🇲🇦👨🏻💻</sub></td>
-<td align="right"><b>755</b></td>
+<td align="right"><b>754</b></td>
 <td align="right">175</td>
 <td>TypeScript</td>
 </tr>
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/anasfik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasfik/openai"><b>anasfik/openai</b></a><br><sub>A typed OpenAI SDK for Dart and Flutter, with streaming and support for OpenAI-compatible providers.</sub></td>
 <td align="right"><b>665</b></td>
-<td align="right">228</td>
+<td align="right">227</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -535,7 +535,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/amjarmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amjarmed/Awesome-AnyType-Resources"><b>amjarmed/Awesome-AnyType-Resources</b></a><br><sub>🎉 A curated collection of useful links, tutorials, and resources for the AnyType app – a knowledge management and orga…</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">13</td>
 <td>—</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 208 stars; 131 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 208 stars; 138 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/NiazMorshed2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiazMorshed2007/shadcn-tiptap"><b>NiazMorshed2007/shadcn-tiptap</b></a><br><sub>Sets of custom extensions &amp; toolbars for tiptap editor. Install with shadcn/cli.</sub></td>
-<td align="right"><b>704</b></td>
+<td align="right"><b>705</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/jp7677.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jp7677/dxvk-nvapi"><b>jp7677/dxvk-nvapi</b></a><br><sub>Alternative NVAPI implementation on top of DXVK.</sub></td>
-<td align="right"><b>679</b></td>
+<td align="right"><b>680</b></td>
 <td align="right">74</td>
 <td>C++</td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/NiazMorshed2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiazMorshed2007/jev-review"><b>NiazMorshed2007/jev-review</b></a><br><sub>Local-first MCP plugin for continuous software-quality review by AI coding agents, powered by Jev.</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>260</b></td>
 <td align="right">27</td>
 <td>TypeScript</td>
 </tr>
@@ -212,7 +212,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 170 stars; 26 attributed candidates are tracked.
-- 57 multi-repository owners are queued for expansion.
+- 39 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

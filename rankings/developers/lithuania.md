@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **481** | 23 Nov 2026 | <a href="../../data/developers/LT.json">JSON</a> |
+| 🟡 Provisional | **481** | 25 Nov 2026 | <a href="../../data/developers/LT.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/aras-p"><img src="https://avatars.githubusercontent.com/u/348087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aras-p"><b>Aras Pranckevičius</b></a><br><sub>&#64;aras-p</sub></td>
-<td align="right"><b>2,552</b></td>
+<td align="right"><b>2,551</b></td>
 <td align="right">112</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/rokups"><img src="https://avatars.githubusercontent.com/u/19151258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rokups"><b>Rokas Kupstys</b></a><br><sub>&#64;rokups</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">84</td>
 <td><sub>Šiauliai</sub></td>
 </tr>
@@ -149,17 +149,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/ArnasDon"><img src="https://avatars.githubusercontent.com/u/61235555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnasDon"><b>Arnas Donauskas</b></a><br><sub>&#64;ArnasDon</sub></td>
+<td align="right"><b>206</b></td>
+<td align="right">47</td>
+<td><sub>Kaunas</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/pbrilius"><img src="https://avatars.githubusercontent.com/u/8288767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pbrilius"><b>Povilas Brilius</b></a><br><sub>&#64;pbrilius</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">75</td>
 <td><sub>Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/ArnasDon"><img src="https://avatars.githubusercontent.com/u/61235555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnasDon"><b>Arnas Donauskas</b></a><br><sub>&#64;ArnasDon</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">47</td>
-<td><sub>Kaunas</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/ErikasRamaneckas"><img src="https://avatars.githubusercontent.com/u/88393745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErikasRamaneckas"><b>Erikas Ramaneckas</b></a><br><sub>&#64;ErikasRamaneckas</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">1</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/kronihias"><img src="https://avatars.githubusercontent.com/u/1053120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kronihias"><b>Matthias Kronlachner</b></a><br><sub>&#64;kronihias</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">36</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
@@ -548,1022 +548,1022 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/vincaslt"><img src="https://avatars.githubusercontent.com/u/944727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincaslt"><b>Vincas Stonys</b></a><br><sub>&#64;vincaslt</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">0</td>
+<td><sub>Vilnius, Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/chemicstry"><img src="https://avatars.githubusercontent.com/u/326232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chemicstry"><b>Jurgis</b></a><br><sub>&#64;chemicstry</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/erkexzcx"><img src="https://avatars.githubusercontent.com/u/5955795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erkexzcx"><b>Erikas</b></a><br><sub>&#64;erkexzcx</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania, Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/kedder"><img src="https://avatars.githubusercontent.com/u/59499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kedder"><b>Andrey Lebedev</b></a><br><sub>&#64;kedder</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/FedorovAlexander"><img src="https://avatars.githubusercontent.com/u/21294642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FedorovAlexander"><b>Aleks Fedorov</b></a><br><sub>&#64;FedorovAlexander</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/palaima"><img src="https://avatars.githubusercontent.com/u/5595382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/palaima"><b>Mantas</b></a><br><sub>&#64;palaima</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/piratuks"><img src="https://avatars.githubusercontent.com/u/8760197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piratuks"><b>Evaldas L.</b></a><br><sub>&#64;piratuks</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td><sub>Klaipėda</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/pypt"><img src="https://avatars.githubusercontent.com/u/181949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pypt"><b>Linas Valiukas</b></a><br><sub>&#64;pypt</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/aurimasg"><img src="https://avatars.githubusercontent.com/u/2410516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aurimasg"><b>Aurimas Gasiulis</b></a><br><sub>&#64;aurimasg</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/razzmatazz"><img src="https://avatars.githubusercontent.com/u/563556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/razzmatazz"><b>Saulius Menkevičius</b></a><br><sub>&#64;razzmatazz</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/iberflow"><img src="https://avatars.githubusercontent.com/u/402965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iberflow"><b>Ignas Bernotas</b></a><br><sub>&#64;iberflow</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/podo"><img src="https://avatars.githubusercontent.com/u/136778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/podo"><b>Giedrius Jaloveckas</b></a><br><sub>&#64;podo</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
+<td><a href="https://github.com/jvitkauskas"><img src="https://avatars.githubusercontent.com/u/9928675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvitkauskas"><b>Julius Vitkauskas</b></a><br><sub>&#64;jvitkauskas</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">0</td>
+<td><sub>Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/zmedelis"><img src="https://avatars.githubusercontent.com/u/171114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmedelis"><b>Žygimantas Medelis</b></a><br><sub>&#64;zmedelis</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><a href="https://github.com/jvitkauskas"><img src="https://avatars.githubusercontent.com/u/9928675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvitkauskas"><b>Julius Vitkauskas</b></a><br><sub>&#64;jvitkauskas</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">0</td>
-<td><sub>Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/dainiusjocas"><img src="https://avatars.githubusercontent.com/u/230044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dainiusjocas"><b>Dainius Jocas</b></a><br><sub>&#64;dainiusjocas</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/jakutis"><img src="https://avatars.githubusercontent.com/u/4760120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakutis"><b>Vytautas Jakutis</b></a><br><sub>&#64;jakutis</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/walmis"><img src="https://avatars.githubusercontent.com/u/3736730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walmis"><b>Valmantas Palikša</b></a><br><sub>&#64;walmis</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/alvyxaz"><img src="https://avatars.githubusercontent.com/u/3227731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvyxaz"><b>Alvydas Poškevičius</b></a><br><sub>&#64;alvyxaz</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/txdv"><img src="https://avatars.githubusercontent.com/u/116642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/txdv"><b>Andrius Bentkus</b></a><br><sub>&#64;txdv</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania, Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/TitasGailius"><img src="https://avatars.githubusercontent.com/u/12625773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TitasGailius"><b>Titas Gailius</b></a><br><sub>&#64;TitasGailius</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/ekvedaras"><img src="https://avatars.githubusercontent.com/u/3586184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ekvedaras"><b>Ernestas Kvedaras</b></a><br><sub>&#64;ekvedaras</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/justasm"><img src="https://avatars.githubusercontent.com/u/1081815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justasm"><b>Justas Medeišis</b></a><br><sub>&#64;justasm</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/OzymandiasTheGreat"><img src="https://avatars.githubusercontent.com/u/17731419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OzymandiasTheGreat"><b>Tomas Ravinskas</b></a><br><sub>&#64;OzymandiasTheGreat</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/vkuznecovas"><img src="https://avatars.githubusercontent.com/u/18392269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vkuznecovas"><b>Viktoras</b></a><br><sub>&#64;vkuznecovas</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/edvinaskrucas"><img src="https://avatars.githubusercontent.com/u/2177571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edvinaskrucas"><b>Edvinas Kručas</b></a><br><sub>&#64;edvinaskrucas</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">0</td>
 <td><sub>LTU</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/edgar-zigis"><img src="https://avatars.githubusercontent.com/u/2557008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edgar-zigis"><b>Edgar Žigis</b></a><br><sub>&#64;edgar-zigis</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/domasx2"><img src="https://avatars.githubusercontent.com/u/847684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domasx2"><b>Domas</b></a><br><sub>&#64;domasx2</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/justas-d"><img src="https://avatars.githubusercontent.com/u/10726335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justas-d"><b>Justas Dabrila</b></a><br><sub>&#64;justas-d</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/MrR0807"><img src="https://avatars.githubusercontent.com/u/24605837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrR0807"><b>Laurynas</b></a><br><sub>&#64;MrR0807</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/MRX8024"><img src="https://avatars.githubusercontent.com/u/57844100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MRX8024"><b>Maksim Bolgov</b></a><br><sub>&#64;MRX8024</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/alexantr"><img src="https://avatars.githubusercontent.com/u/4941848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexantr"><b>Alex Yashkin</b></a><br><sub>&#64;alexantr</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><a href="https://github.com/jasonbaciulis"><img src="https://avatars.githubusercontent.com/u/18900226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonbaciulis"><b>Jason Baciulis</b></a><br><sub>&#64;jasonbaciulis</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/Seitanas"><img src="https://avatars.githubusercontent.com/u/6713389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seitanas"><b>Tadas Ustinavičius</b></a><br><sub>&#64;Seitanas</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><a href="https://github.com/m-khvoinitsky"><img src="https://avatars.githubusercontent.com/u/16675892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-khvoinitsky"><b>Mikhail Khvoinitsky</b></a><br><sub>&#64;m-khvoinitsky</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><a href="https://github.com/olshevski"><img src="https://avatars.githubusercontent.com/u/5606565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olshevski"><b>Vitali Olshevski</b></a><br><sub>&#64;olshevski</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">111</td>
 <td><a href="https://github.com/fitbeard"><img src="https://avatars.githubusercontent.com/u/18698204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitbeard"><b>Tadas Sutkaitis</b></a><br><sub>&#64;fitbeard</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/ArtiomTr"><img src="https://avatars.githubusercontent.com/u/44021713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArtiomTr"><b>Artiom Tretjakovas</b></a><br><sub>&#64;ArtiomTr</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/arnas"><img src="https://avatars.githubusercontent.com/u/13507001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnas"><b>Arnas Gečas</b></a><br><sub>&#64;arnas</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/kasteckis"><img src="https://avatars.githubusercontent.com/u/41127259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasteckis"><b>Valentinas Kasteckis</b></a><br><sub>&#64;kasteckis</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania, Kaunas</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><a href="https://github.com/arminask"><img src="https://avatars.githubusercontent.com/u/72100724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arminask"><b>Arminas Keršys</b></a><br><sub>&#64;arminask</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/karolis-sh"><img src="https://avatars.githubusercontent.com/u/3521740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karolis-sh"><b>Karolis Šarapnickis</b></a><br><sub>&#64;karolis-sh</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><a href="https://github.com/nmklotas"><img src="https://avatars.githubusercontent.com/u/4801422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmklotas"><b>Julius</b></a><br><sub>&#64;nmklotas</sub></td>
-<td align="right"><b>21</b></td>
+<td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/qgindi"><img src="https://avatars.githubusercontent.com/u/15153357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qgindi"><b>Gintaras Didžgalvis</b></a><br><sub>&#64;qgindi</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><a href="https://github.com/KiraLT"><img src="https://avatars.githubusercontent.com/u/10944908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiraLT"><b>Luke</b></a><br><sub>&#64;KiraLT</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/xHasKx"><img src="https://avatars.githubusercontent.com/u/1585990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xHasKx"><b>Alexander</b></a><br><sub>&#64;xHasKx</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania/Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><a href="https://github.com/vytskalt"><img src="https://avatars.githubusercontent.com/u/35194709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vytskalt"><b>vytskalt</b></a><br><sub>&#64;vytskalt</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/Hoffs"><img src="https://avatars.githubusercontent.com/u/5737899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hoffs"><b>Ignas</b></a><br><sub>&#64;Hoffs</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/MariusAlch"><img src="https://avatars.githubusercontent.com/u/11492675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariusAlch"><b>MariusAlch</b></a><br><sub>&#64;MariusAlch</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/augisbud"><img src="https://avatars.githubusercontent.com/u/20900574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/augisbud"><b>Augustas Budnikas</b></a><br><sub>&#64;augisbud</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/subotkevic"><img src="https://avatars.githubusercontent.com/u/2277261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/subotkevic"><b>Artur Subotkevič</b></a><br><sub>&#64;subotkevic</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><a href="https://github.com/LittleTrickster"><img src="https://avatars.githubusercontent.com/u/46981484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LittleTrickster"><b>Vladas Maksimkinas</b></a><br><sub>&#64;LittleTrickster</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/ramojus"><img src="https://avatars.githubusercontent.com/u/41536253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramojus"><b>Ramojus Lapinskas</b></a><br><sub>&#64;ramojus</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/Ausra"><img src="https://avatars.githubusercontent.com/u/1241177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ausra"><b>Ausra</b></a><br><sub>&#64;Ausra</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/keverza"><img src="https://avatars.githubusercontent.com/u/50418780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keverza"><b>keverza</b></a><br><sub>&#64;keverza</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/edgmic"><img src="https://avatars.githubusercontent.com/u/8367101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edgmic"><b>Edgaras Mickus</b></a><br><sub>&#64;edgmic</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/Kaya-konstantin-6"><img src="https://avatars.githubusercontent.com/u/359916916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaya-konstantin-6"><b>Kaya-konstantin-6</b></a><br><sub>&#64;Kaya-konstantin-6</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/KatsiarynaMizhuryna"><img src="https://avatars.githubusercontent.com/u/117839428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KatsiarynaMizhuryna"><b>KatsiarynaMizhuryna</b></a><br><sub>&#64;KatsiarynaMizhuryna</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">35</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><a href="https://github.com/doadom5"><img src="https://avatars.githubusercontent.com/u/109035068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doadom5"><b>Dovile</b></a><br><sub>&#64;doadom5</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">134</td>
 <td><a href="https://github.com/asfer00786"><img src="https://avatars.githubusercontent.com/u/172007937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asfer00786"><b>Night Owl Coder</b></a><br><sub>&#64;asfer00786</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">135</td>
 <td><a href="https://github.com/ArminasGriesius"><img src="https://avatars.githubusercontent.com/u/88167077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArminasGriesius"><b>Arminas Griesius</b></a><br><sub>&#64;ArminasGriesius</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">136</td>
 <td><a href="https://github.com/SandraMarciukaitiene"><img src="https://avatars.githubusercontent.com/u/117384211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SandraMarciukaitiene"><b>SandraMarciukaitiene</b></a><br><sub>&#64;SandraMarciukaitiene</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">137</td>
 <td><a href="https://github.com/tvitas"><img src="https://avatars.githubusercontent.com/u/36035664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tvitas"><b>Vitalijus Trainys</b></a><br><sub>&#64;tvitas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">137</td>
+<td align="right">138</td>
 <td><a href="https://github.com/4tunea"><img src="https://avatars.githubusercontent.com/u/111729183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4tunea"><b>Robertas</b></a><br><sub>&#64;4tunea</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Lithuania, Kaunas</sub></td>
 </tr>
 <tr>
-<td align="right">138</td>
+<td align="right">139</td>
 <td><a href="https://github.com/albertbarkovski"><img src="https://avatars.githubusercontent.com/u/181886055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertbarkovski"><b>Albert</b></a><br><sub>&#64;albertbarkovski</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">139</td>
+<td align="right">140</td>
 <td><a href="https://github.com/Dara0002"><img src="https://avatars.githubusercontent.com/u/170197830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dara0002"><b>Grafas</b></a><br><sub>&#64;Dara0002</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">140</td>
+<td align="right">141</td>
 <td><a href="https://github.com/disusen"><img src="https://avatars.githubusercontent.com/u/55763781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disusen"><b>Gvidas</b></a><br><sub>&#64;disusen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">141</td>
+<td align="right">142</td>
 <td><a href="https://github.com/thameeeh"><img src="https://avatars.githubusercontent.com/u/141772041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thameeeh"><b>Karolis Nagys</b></a><br><sub>&#64;thameeeh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">142</td>
+<td align="right">143</td>
 <td><a href="https://github.com/01E0E1"><img src="https://avatars.githubusercontent.com/u/2233191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/01E0E1"><b>Gediminas Žebrovskis</b></a><br><sub>&#64;01E0E1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">143</td>
+<td align="right">144</td>
 <td><a href="https://github.com/Acoptex"><img src="https://avatars.githubusercontent.com/u/113382837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acoptex"><b>ALEKSANDR CUCHRIAJEV</b></a><br><sub>&#64;Acoptex</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">144</td>
+<td align="right">145</td>
 <td><a href="https://github.com/AgentCoconut"><img src="https://avatars.githubusercontent.com/u/33160985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgentCoconut"><b>AgentCoconut</b></a><br><sub>&#64;AgentCoconut</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kaunas, Lithuania.</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">146</td>
 <td><a href="https://github.com/agne29"><img src="https://avatars.githubusercontent.com/u/17515786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agne29"><b>Agne Pyrantaite</b></a><br><sub>&#64;agne29</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">147</td>
 <td><a href="https://github.com/aleksasp"><img src="https://avatars.githubusercontent.com/u/70145867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleksasp"><b>Aleksas Pielikis</b></a><br><sub>&#64;aleksasp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>vilnius, lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">147</td>
+<td align="right">148</td>
 <td><a href="https://github.com/AnastasiyaTur"><img src="https://avatars.githubusercontent.com/u/107920646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnastasiyaTur"><b>Anastasiya T</b></a><br><sub>&#64;AnastasiyaTur</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">148</td>
+<td align="right">149</td>
 <td><a href="https://github.com/andriusbuivydas"><img src="https://avatars.githubusercontent.com/u/8418331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andriusbuivydas"><b>Andrius Buivydas</b></a><br><sub>&#64;andriusbuivydas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">149</td>
+<td align="right">150</td>
 <td><a href="https://github.com/Andy2510"><img src="https://avatars.githubusercontent.com/u/27851526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andy2510"><b>Andy</b></a><br><sub>&#64;Andy2510</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">151</td>
 <td><a href="https://github.com/AnyIdeasAds"><img src="https://avatars.githubusercontent.com/u/28716208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnyIdeasAds"><b>UAB Latgala</b></a><br><sub>&#64;AnyIdeasAds</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><a href="https://github.com/ap0026"><img src="https://avatars.githubusercontent.com/u/45033328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ap0026"><b>Agnius Pazecka</b></a><br><sub>&#64;ap0026</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/arasbutauskas"><img src="https://avatars.githubusercontent.com/u/90449471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arasbutauskas"><b>Aras Butauskas</b></a><br><sub>&#64;arasbutauskas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/armanaviciute"><img src="https://avatars.githubusercontent.com/u/48790548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armanaviciute"><b>Ineta</b></a><br><sub>&#64;armanaviciute</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania, Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/arminas"><img src="https://avatars.githubusercontent.com/u/1838790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arminas"><b>Arminas Grigalius</b></a><br><sub>&#64;arminas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><a href="https://github.com/ArsenArn"><img src="https://avatars.githubusercontent.com/u/61152024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArsenArn"><b>Arsen Arn</b></a><br><sub>&#64;ArsenArn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">157</td>
 <td><a href="https://github.com/ArthurMolo"><img src="https://avatars.githubusercontent.com/u/96820515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurMolo"><b>Arthur</b></a><br><sub>&#64;ArthurMolo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">158</td>
 <td><a href="https://github.com/ArturasJancis"><img src="https://avatars.githubusercontent.com/u/133977892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArturasJancis"><b>ggm</b></a><br><sub>&#64;ArturasJancis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">159</td>
 <td><a href="https://github.com/ASkliutas"><img src="https://avatars.githubusercontent.com/u/38948122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASkliutas"><b>Adomas Skliutas</b></a><br><sub>&#64;ASkliutas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">160</td>
 <td><a href="https://github.com/augustinas-banikonis"><img src="https://avatars.githubusercontent.com/u/149003278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/augustinas-banikonis"><b>Augustinas</b></a><br><sub>&#64;augustinas-banikonis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">161</td>
 <td><a href="https://github.com/augzal"><img src="https://avatars.githubusercontent.com/u/48912846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/augzal"><b>Augustas Zaltauskas</b></a><br><sub>&#64;augzal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><a href="https://github.com/av34as"><img src="https://avatars.githubusercontent.com/u/83602979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/av34as"><b>av34as</b></a><br><sub>&#64;av34as</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><a href="https://github.com/b1cloud"><img src="https://avatars.githubusercontent.com/u/17758579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b1cloud"><b>b1cloud</b></a><br><sub>&#64;b1cloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Klaipeda, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">164</td>
 <td><a href="https://github.com/Balisz"><img src="https://avatars.githubusercontent.com/u/98579767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Balisz"><b>Balis Susnys</b></a><br><sub>&#64;Balisz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><a href="https://github.com/bekkho"><img src="https://avatars.githubusercontent.com/u/23411188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekkho"><b>Bekhzod</b></a><br><sub>&#64;bekkho</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><a href="https://github.com/birutelauzonyte"><img src="https://avatars.githubusercontent.com/u/103526392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birutelauzonyte"><b>Birute Lauzonyte</b></a><br><sub>&#64;birutelauzonyte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
+<td align="right">167</td>
 <td><a href="https://github.com/bjalas"><img src="https://avatars.githubusercontent.com/u/41367645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjalas"><b>Allan Bjerrum</b></a><br><sub>&#64;bjalas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">167</td>
+<td align="right">168</td>
 <td><a href="https://github.com/BlueElixir"><img src="https://avatars.githubusercontent.com/u/35626159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlueElixir"><b>BlueElixir</b></a><br><sub>&#64;BlueElixir</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">168</td>
+<td align="right">169</td>
 <td><a href="https://github.com/BurningMAAN"><img src="https://avatars.githubusercontent.com/u/57627483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BurningMAAN"><b>Tomas Bumbulis</b></a><br><sub>&#64;BurningMAAN</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><a href="https://github.com/cellardoor2627"><img src="https://avatars.githubusercontent.com/u/42354613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cellardoor2627"><b>Martynas Zaloga</b></a><br><sub>&#64;cellardoor2627</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">170</td>
+<td align="right">171</td>
 <td><a href="https://github.com/codingnomadgirl"><img src="https://avatars.githubusercontent.com/u/103807157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codingnomadgirl"><b>Gia Vitkute</b></a><br><sub>&#64;codingnomadgirl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">171</td>
+<td align="right">172</td>
 <td><a href="https://github.com/danielius1grigalis"><img src="https://avatars.githubusercontent.com/u/72137299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielius1grigalis"><b>Danielius</b></a><br><sub>&#64;danielius1grigalis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">172</td>
+<td align="right">173</td>
 <td><a href="https://github.com/darioskis"><img src="https://avatars.githubusercontent.com/u/32499463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darioskis"><b>Darius Vileikis</b></a><br><sub>&#64;darioskis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">173</td>
+<td align="right">174</td>
 <td><a href="https://github.com/den258258"><img src="https://avatars.githubusercontent.com/u/49818484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/den258258"><b>Denis Dissonance</b></a><br><sub>&#64;den258258</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">174</td>
+<td align="right">175</td>
 <td><a href="https://github.com/Diegas"><img src="https://avatars.githubusercontent.com/u/26540279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diegas"><b>Viljamas</b></a><br><sub>&#64;Diegas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">175</td>
+<td align="right">176</td>
 <td><a href="https://github.com/Dmitrijus9001"><img src="https://avatars.githubusercontent.com/u/28182370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmitrijus9001"><b>Dmitrijus</b></a><br><sub>&#64;Dmitrijus9001</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania.</sub></td>
 </tr>
 <tr>
-<td align="right">176</td>
+<td align="right">177</td>
 <td><a href="https://github.com/doaqj-wkd"><img src="https://avatars.githubusercontent.com/u/43720873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doaqj-wkd"><b>Gintarė</b></a><br><sub>&#64;doaqj-wkd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">177</td>
+<td align="right">178</td>
 <td><a href="https://github.com/DomasPiragius"><img src="https://avatars.githubusercontent.com/u/45875523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DomasPiragius"><b>Domas Piragius</b></a><br><sub>&#64;DomasPiragius</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">178</td>
+<td align="right">179</td>
 <td><a href="https://github.com/Domcxz"><img src="https://avatars.githubusercontent.com/u/61622708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Domcxz"><b>Domcxz</b></a><br><sub>&#64;Domcxz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius (Lithuania)</sub></td>
 </tr>
 <tr>
-<td align="right">179</td>
+<td align="right">180</td>
 <td><a href="https://github.com/este-microondas"><img src="https://avatars.githubusercontent.com/u/147736788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/este-microondas"><b>Georgij M</b></a><br><sub>&#64;este-microondas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">180</td>
+<td align="right">181</td>
 <td><a href="https://github.com/Gleb-Kosachov"><img src="https://avatars.githubusercontent.com/u/80635954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gleb-Kosachov"><b>Gleb-Kosachov</b></a><br><sub>&#64;Gleb-Kosachov</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">181</td>
+<td align="right">182</td>
 <td><a href="https://github.com/GoKarolis"><img src="https://avatars.githubusercontent.com/u/57593258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GoKarolis"><b>GoKarolis</b></a><br><sub>&#64;GoKarolis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">182</td>
+<td align="right">183</td>
 <td><a href="https://github.com/HellDuke"><img src="https://avatars.githubusercontent.com/u/11627831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HellDuke"><b>HellDuke</b></a><br><sub>&#64;HellDuke</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
+<td align="right">184</td>
 <td><a href="https://github.com/KA-MIS"><img src="https://avatars.githubusercontent.com/u/58037289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KA-MIS"><b>Kami</b></a><br><sub>&#64;KA-MIS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">184</td>
+<td align="right">185</td>
 <td><a href="https://github.com/Koushik-Gandi"><img src="https://avatars.githubusercontent.com/u/47925723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koushik-Gandi"><b>Mrudhukoushik&#95;Gandi</b></a><br><sub>&#64;Koushik-Gandi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">186</td>
 <td><a href="https://github.com/mindaugas-karla"><img src="https://avatars.githubusercontent.com/u/55843894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mindaugas-karla"><b>Mindaugas Karla</b></a><br><sub>&#64;mindaugas-karla</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania, Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">187</td>
 <td><a href="https://github.com/motiejuskasp"><img src="https://avatars.githubusercontent.com/u/32435225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/motiejuskasp"><b>motiejuskasp</b></a><br><sub>&#64;motiejuskasp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">188</td>
 <td><a href="https://github.com/Mucson"><img src="https://avatars.githubusercontent.com/u/19779768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mucson"><b>Vladimir</b></a><br><sub>&#64;Mucson</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">189</td>
 <td><a href="https://github.com/Roobke"><img src="https://avatars.githubusercontent.com/u/14007096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roobke"><b>Robertas Nikiferovičius</b></a><br><sub>&#64;Roobke</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
+<td align="right">190</td>
 <td><a href="https://github.com/sadenis23"><img src="https://avatars.githubusercontent.com/u/122790864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadenis23"><b>iscodingstillcool</b></a><br><sub>&#64;sadenis23</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">190</td>
+<td align="right">191</td>
 <td><a href="https://github.com/Tarantulo"><img src="https://avatars.githubusercontent.com/u/20028587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tarantulo"><b>Edward</b></a><br><sub>&#64;Tarantulo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">191</td>
+<td align="right">192</td>
 <td><a href="https://github.com/taurasale"><img src="https://avatars.githubusercontent.com/u/123117410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taurasale"><b>Tauras Aleksandravičius</b></a><br><sub>&#64;taurasale</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">192</td>
+<td align="right">193</td>
 <td><a href="https://github.com/TerribleOP"><img src="https://avatars.githubusercontent.com/u/79869740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TerribleOP"><b>Edvinas Urbonas</b></a><br><sub>&#64;TerribleOP</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">193</td>
+<td align="right">194</td>
 <td><a href="https://github.com/trustnftOfficial"><img src="https://avatars.githubusercontent.com/u/93659098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trustnftOfficial"><b>TrsutNFT</b></a><br><sub>&#64;trustnftOfficial</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">194</td>
+<td align="right">195</td>
 <td><a href="https://github.com/xrva"><img src="https://avatars.githubusercontent.com/u/76825283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xrva"><b>Domas</b></a><br><sub>&#64;xrva</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">195</td>
+<td align="right">196</td>
 <td><a href="https://github.com/agnevar"><img src="https://avatars.githubusercontent.com/u/50881262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agnevar"><b>Agne Varanauskiene</b></a><br><sub>&#64;agnevar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">196</td>
+<td align="right">197</td>
 <td><a href="https://github.com/Agniii"><img src="https://avatars.githubusercontent.com/u/25977665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agniii"><b>Agnė</b></a><br><sub>&#64;Agniii</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">197</td>
+<td align="right">198</td>
 <td><a href="https://github.com/Aivaraz"><img src="https://avatars.githubusercontent.com/u/96263413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aivaraz"><b>Aivarasz</b></a><br><sub>&#64;Aivaraz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Klaipėda, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">198</td>
+<td align="right">199</td>
 <td><a href="https://github.com/AliaksandrNaumkin"><img src="https://avatars.githubusercontent.com/u/141508497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliaksandrNaumkin"><b>Aliaksandr Naumkin</b></a><br><sub>&#64;AliaksandrNaumkin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">200</td>
 <td><a href="https://github.com/ALingys"><img src="https://avatars.githubusercontent.com/u/33727495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALingys"><b>Augustas Lingys</b></a><br><sub>&#64;ALingys</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">201</td>
 <td><a href="https://github.com/alviju"><img src="https://avatars.githubusercontent.com/u/7807294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alviju"><b>alvile</b></a><br><sub>&#64;alviju</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">202</td>
 <td><a href="https://github.com/anastasija-z"><img src="https://avatars.githubusercontent.com/u/94617076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anastasija-z"><b>Anastasija Židovlenkova</b></a><br><sub>&#64;anastasija-z</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><a href="https://github.com/andr0genas"><img src="https://avatars.githubusercontent.com/u/151615868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andr0genas"><b>andr0genas</b></a><br><sub>&#64;andr0genas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">204</td>
 <td><a href="https://github.com/Andrelissss"><img src="https://avatars.githubusercontent.com/u/80877847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrelissss"><b>Andrelissss</b></a><br><sub>&#64;Andrelissss</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">205</td>
 <td><a href="https://github.com/Andrius-Burba"><img src="https://avatars.githubusercontent.com/u/112240682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrius-Burba"><b>Andrius Burba</b></a><br><sub>&#64;Andrius-Burba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Varėna, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">206</td>
 <td><a href="https://github.com/AndriusV4"><img src="https://avatars.githubusercontent.com/u/23295820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndriusV4"><b>Andrius</b></a><br><sub>&#64;AndriusV4</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">207</td>
 <td><a href="https://github.com/andsok2"><img src="https://avatars.githubusercontent.com/u/21226647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andsok2"><b>Andrzej Sokolowski</b></a><br><sub>&#64;andsok2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">207</td>
+<td align="right">208</td>
 <td><a href="https://github.com/anonimo9"><img src="https://avatars.githubusercontent.com/u/13675696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonimo9"><b>anonimo</b></a><br><sub>&#64;anonimo9</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">208</td>
+<td align="right">209</td>
 <td><a href="https://github.com/Apentacon-zz"><img src="https://avatars.githubusercontent.com/u/19615925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Apentacon-zz"><b>Justinas Sapezinskas</b></a><br><sub>&#64;Apentacon-zz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
+<td align="right">210</td>
 <td><a href="https://github.com/Ar0"><img src="https://avatars.githubusercontent.com/u/960611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ar0"><b>Arnas Kasparas</b></a><br><sub>&#64;Ar0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">210</td>
+<td align="right">211</td>
 <td><a href="https://github.com/Arnelioo"><img src="https://avatars.githubusercontent.com/u/119897331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnelioo"><b>Arnas</b></a><br><sub>&#64;Arnelioo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">212</td>
 <td><a href="https://github.com/Aruidas"><img src="https://avatars.githubusercontent.com/u/86117093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aruidas"><b>Audrius</b></a><br><sub>&#64;Aruidas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">213</td>
 <td><a href="https://github.com/arunasf"><img src="https://avatars.githubusercontent.com/u/7847766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arunasf"><b>Arūnas Franckevičius</b></a><br><sub>&#64;arunasf</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">214</td>
 <td><a href="https://github.com/arunciss"><img src="https://avatars.githubusercontent.com/u/8280827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arunciss"><b>Arūnas Pikelis</b></a><br><sub>&#64;arunciss</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">215</td>
 <td><a href="https://github.com/AugustasKras"><img src="https://avatars.githubusercontent.com/u/12384045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AugustasKras"><b>Augustas Krasauskas</b></a><br><sub>&#64;AugustasKras</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">216</td>
 <td><a href="https://github.com/AugVait"><img src="https://avatars.githubusercontent.com/u/20753735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AugVait"><b>Dr. Augustas Vaitkevičius</b></a><br><sub>&#64;AugVait</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Vinius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">217</td>
 <td><a href="https://github.com/auxtheias"><img src="https://avatars.githubusercontent.com/u/48551938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auxtheias"><b>Vytenis</b></a><br><sub>&#64;auxtheias</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">218</td>
 <td><a href="https://github.com/baltramiejusgrite"><img src="https://avatars.githubusercontent.com/u/101483501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baltramiejusgrite"><b>Baltramiejus Grite</b></a><br><sub>&#64;baltramiejusgrite</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania, Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">219</td>
 <td><a href="https://github.com/BangisBanginis"><img src="https://avatars.githubusercontent.com/u/3920552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BangisBanginis"><b>Darius Kirna</b></a><br><sub>&#64;BangisBanginis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">219</td>
+<td align="right">220</td>
 <td><a href="https://github.com/baseptr"><img src="https://avatars.githubusercontent.com/u/111014286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baseptr"><b>Mikhail</b></a><br><sub>&#64;baseptr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">220</td>
-<td><a href="https://github.com/BeemoCoder"><img src="https://avatars.githubusercontent.com/u/128261056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeemoCoder"><b>BeemoCoder</b></a><br><sub>&#64;BeemoCoder</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Vilnius, Lithuania</sub></td>
-</tr>
-<tr>
 <td align="right">221</td>
-<td><a href="https://github.com/BerryGelan"><img src="https://avatars.githubusercontent.com/u/92273168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BerryGelan"><b>Paulius Kazokas</b></a><br><sub>&#64;BerryGelan</sub></td>
+<td><a href="https://github.com/BeemoCoder"><img src="https://avatars.githubusercontent.com/u/128261056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeemoCoder"><b>BeemoCoder</b></a><br><sub>&#64;BeemoCoder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Vilnius, Lithuania</sub></td>

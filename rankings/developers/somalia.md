@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/miirshe"><img src="https://avatars.githubusercontent.com/u/126691024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miirshe"><b>Abdikafi Isse Isak</b></a><br><sub>&#64;miirshe</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">191</td>
 <td><sub>Somalia</sub></td>
 </tr>

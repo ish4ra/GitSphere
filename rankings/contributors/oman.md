@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **61** | 22 Nov 2026 | <a href="../../data/contributors/OM.json">JSON</a> |
+| 🟡 Provisional | **62** | 22 Nov 2026 | <a href="../../data/contributors/OM.json">JSON</a> |
 
 </div>
 
@@ -295,7 +295,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Aslemammad"><img src="https://avatars.githubusercontent.com/u/37929992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aslemammad"><b>Mohammad Bagher Abiyat</b></a><br><sub>&#64;Aslemammad · 894 followers</sub></td>
+<td><a href="https://github.com/Aslemammad"><img src="https://avatars.githubusercontent.com/u/37929992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aslemammad"><b>Mohammad Bagher Abiyat</b></a><br><sub>&#64;Aslemammad · 893 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">56</td>
 <td align="right">8</td>
@@ -493,6 +493,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/123usef"><img src="https://avatars.githubusercontent.com/u/37602197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/123usef"><b>Yousif Mohamed</b></a><br><sub>&#64;123usef · 88 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/Anisi"><img src="https://avatars.githubusercontent.com/u/7829372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anisi"><b>Mojtaba</b></a><br><sub>&#64;Anisi · 34 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">13</td>
@@ -501,7 +510,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/fatbrain1"><img src="https://avatars.githubusercontent.com/u/190656890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatbrain1"><b>Adam Whitehair</b></a><br><sub>&#64;fatbrain1 · 1 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
@@ -510,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/ahsan-iftikhar"><img src="https://avatars.githubusercontent.com/u/15010008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahsan-iftikhar"><b>Ahsan Iftikhar Qureshi</b></a><br><sub>&#64;ahsan-iftikhar · 9 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">8</td>
@@ -519,7 +528,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/dev-habsi"><img src="https://avatars.githubusercontent.com/u/31031935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-habsi"><b>Khamis Al Habsi</b></a><br><sub>&#64;dev-habsi · 4 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
@@ -528,7 +537,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/NishivSingh"><img src="https://avatars.githubusercontent.com/u/106587694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NishivSingh"><b>Nishiv Singh</b></a><br><sub>&#64;NishivSingh · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
@@ -537,7 +546,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/alguerocode"><img src="https://avatars.githubusercontent.com/u/75932477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alguerocode"><b>salah alhashmi</b></a><br><sub>&#64;alguerocode · 47 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -546,7 +555,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Iman-Alzadajli"><img src="https://avatars.githubusercontent.com/u/184036237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iman-Alzadajli"><b>Iman Alzadjali</b></a><br><sub>&#64;Iman-Alzadajli · 9 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -555,7 +564,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/wassemalaaiddin"><img src="https://avatars.githubusercontent.com/u/111182475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wassemalaaiddin"><b>W.A.</b></a><br><sub>&#64;wassemalaaiddin · 4 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -564,7 +573,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Fa19959"><img src="https://avatars.githubusercontent.com/u/67780740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fa19959"><b>Fatma Almamari</b></a><br><sub>&#64;Fa19959 · 40 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -579,7 +588,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 70 of 400 discovered developers (330 awaiting measurement).
+- **Measured:** 72 of 400 discovered developers (328 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 41 in round 1.

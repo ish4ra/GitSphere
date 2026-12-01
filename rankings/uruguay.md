@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **88** | 28 Nov 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟡 Provisional | **93** | 28 Nov 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-tempest"><b>git-artes/gr-tempest</b></a><br><sub>An implementation of TEMPEST en GNU Radio</sub></td>
-<td align="right"><b>660</b></td>
+<td align="right"><b>662</b></td>
 <td align="right">73</td>
 <td>C++</td>
 </tr>
@@ -338,24 +338,24 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
+<td align="right"><b>285</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/san650.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/san650/ember-cli-page-object"><b>san650/ember-cli-page-object</b></a><br><sub>This ember-cli addon eases the construction of page objects on your acceptance and integration tests</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">91</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/zevarito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zevarito/mixpanel"><b>zevarito/mixpanel</b></a><br><sub>Simple lib to track events in Mixpanel service. It can be used in any rack based framework.</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">82</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -637,6 +637,41 @@
 <td align="right">17</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/mollerjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mollerjorge/gulpie-web"><b>mollerjorge/gulpie-web</b></a><br><sub>This is the marketing site for a fictitious company called Gulpie</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">18</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/celador.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/celador/ForceCode"><b>celador/ForceCode</b></a><br><sub>ForceCode is a Visual Studio Code extension for Salesforce development</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">66</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/ionicthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionicthemes/ionic-forms-and-validations"><b>ionicthemes/ionic-forms-and-validations</b></a><br><sub>📝 Ionic Tutorial - Learn to use Forms and Validations in Ionic Angular apps. Get a FREE Ionic 5 Forms Starter App and…</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">103</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/pln-fing-udelar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pln-fing-udelar/fast-krippendorff"><b>pln-fing-udelar/fast-krippendorff</b></a><br><sub>Fast computation of Krippendorff&#39;s alpha agreement measure in Python.</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">18</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/vite-plugin-environment"><b>ElMassimo/vite-plugin-environment</b></a><br><sub>Easily expose environment variables in Vite.js</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -645,8 +680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 165 stars; 88 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 161 stars; 93 attributed candidates are tracked.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

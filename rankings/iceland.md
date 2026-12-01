@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/sveinbjornt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sveinbjornt/hear"><b>sveinbjornt/hear</b></a><br><sub>Command line interface for the built-in speech recognition and transcription capabilities in macOS.</sub></td>
-<td align="right"><b>670</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">35</td>
 <td>Objective-C</td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/driveway"><b>jh3y/driveway</b></a><br><sub>pure CSS masonry layouts</sub></td>
-<td align="right"><b>638</b></td>
+<td align="right"><b>639</b></td>
 <td align="right">85</td>
 <td>HTML</td>
 </tr>
@@ -464,24 +464,24 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/OpenClaw-PwnKit"><b>imbue-bit/OpenClaw-PwnKit</b></a><br><sub>Get shell to almost any OpenClaw host machine.</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">36</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><img src="https://github.com/soidaken.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soidaken/VScrollView"><b>soidaken/VScrollView</b></a><br><sub>基于CocosCreater引擎编辑器的全新滚动组件和虚拟列表,目前仅支持3.8.x版本,其它版本待更新</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">139</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/fannarsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fannarsh/country-list"><b>fannarsh/country-list</b></a><br><sub>Maps ISO 3166-1-alpha-2 codes to English country names and vice versa.</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">85</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/OpenClaw-PwnKit"><b>imbue-bit/OpenClaw-PwnKit</b></a><br><sub>Get shell to almost any OpenClaw host machine.</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">36</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 189 stars; 117 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 189 stars; 122 attributed candidates are tracked.
 - 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

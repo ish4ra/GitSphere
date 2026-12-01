@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Kgermando"><img src="https://avatars.githubusercontent.com/u/36142147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kgermando"><b>Kgermain</b></a><br><sub>&#64;Kgermando</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">97</td>
+<td align="right"><b>195</b></td>
+<td align="right">98</td>
 <td><sub>Kinshasa</sub></td>
 </tr>
 <tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/foocker"><img src="https://avatars.githubusercontent.com/u/21965361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foocker"><b>fq</b></a><br><sub>&#64;foocker</sub></td>
-<td align="right"><b>98</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">0</td>
 <td><sub>CD</sub></td>
 </tr>

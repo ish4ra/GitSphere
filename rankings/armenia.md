@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/Real-ESRGAN"><b>ai-forever/Real-ESRGAN</b></a><br><sub>PyTorch implementation of Real-ESRGAN model</sub></td>
-<td align="right"><b>656</b></td>
+<td align="right"><b>657</b></td>
 <td align="right">225</td>
 <td>Python</td>
 </tr>
@@ -248,8 +248,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/UStore"><b>unum-cloud/UStore</b></a><br><sub>Embedded transactional database for blobs, documents &amp; graphs, with kernel-bypass NVMe through io&#95;uring &amp; SPDK, GPU com…</sub></td>
-<td align="right"><b>649</b></td>
-<td align="right">35</td>
+<td align="right"><b>651</b></td>
+<td align="right">36</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -577,8 +577,8 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/rasjonell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasjonell/dashbrew"><b>rasjonell/dashbrew</b></a><br><sub>TUI dashboard builder that lets you visualize data from scripts and APIs right in your console</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">7</td>
+<td align="right"><b>282</b></td>
+<td align="right">8</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -634,7 +634,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/EngineerSpock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EngineerSpock/postgres-course-ru"><b>EngineerSpock/postgres-course-ru</b></a></td>
 <td align="right"><b>250</b></td>
-<td align="right">210</td>
+<td align="right">209</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 228 stars; 128 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 228 stars; 133 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

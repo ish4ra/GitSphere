@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 24 Nov 2026 | <a href="../../data/developers/UM.json">JSON</a> |
+| 🟡 Provisional | **15** | 24 Nov 2026 | <a href="../../data/developers/UM.json">JSON</a> |
 
 </div>
 
@@ -93,13 +93,34 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/lavada65098"><img src="https://avatars.githubusercontent.com/u/26137266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavada65098"><b>Lavada Jacobson</b></a><br><sub>&#64;lavada65098</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>United States Minor Outlying Islands</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/pikaqiu1001"><img src="https://avatars.githubusercontent.com/u/128129461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pikaqiu1001"><b>Patrick Rosario</b></a><br><sub>&#64;pikaqiu1001</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>6096 ,Hans Walks ,Francescoshire ,Arkansas ,Uni…</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/RanchoSM"><img src="https://avatars.githubusercontent.com/u/165817987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RanchoSM"><b>Frederic Avila</b></a><br><sub>&#64;RanchoSM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>U.S. Outlying Islands</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
+<td><a href="https://github.com/kaylie30"><img src="https://avatars.githubusercontent.com/u/22398239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaylie30"><b>Schmidt</b></a><br><sub>&#64;kaylie30</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>United States Minor Outlying Islands</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/session96706"><img src="https://avatars.githubusercontent.com/u/98303433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/session96706"><b>Jordan S.</b></a><br><sub>&#64;session96706</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -113,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 12 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 9 of 29 in round 1.
+- Organizations are excluded. 15 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 11 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

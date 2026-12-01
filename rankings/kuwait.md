@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 28 Nov 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **29** | 28 Nov 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -121,7 +121,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/halfwhey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/halfwhey/claudraband"><b>halfwhey/claudraband</b></a><br><sub>Claude Code for the Power User</sub></td>
+<td><img src="https://github.com/halfwhey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/halfwhey/claudraband"><b>halfwhey/claudraband</b></a> <sub>archived</sub><br><sub>Claude Code for the Power User</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
@@ -217,6 +217,13 @@
 <td align="right">57</td>
 <td>Ruby</td>
 </tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/LafiAlmutairi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LafiAlmutairi/Pentest-Handbook"><b>LafiAlmutairi/Pentest-Handbook</b></a><br><sub>This a notes/handbook i made and gathered from a great resources on the internet. It consist of a very detailed cheat s…</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">16</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -225,8 +232,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 169 stars; 28 attributed candidates are tracked.
-- 79 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 165 stars; 29 attributed candidates are tracked.
+- 71 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

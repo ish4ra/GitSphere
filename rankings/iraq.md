@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 28 Nov 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **23** | 28 Nov 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/devmuaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmuaz/flutter-clean-architecture"><b>devmuaz/flutter-clean-architecture</b></a><br><sub>A flutter clean architecture series, the way we build clean apps.</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>583</b></td>
 <td align="right">149</td>
 <td>Dart</td>
 </tr>
@@ -150,8 +150,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/GitTool"><b>Ha3MrX/GitTool</b></a><br><sub>Git Best Tools Hacking For Kali Linux 2018</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">61</td>
+<td align="right"><b>282</b></td>
+<td align="right">62</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -175,6 +175,13 @@
 <td align="right">17</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/sa4hnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sa4hnd/vibra-code"><b>sa4hnd/vibra-code</b></a><br><sub>Open-Source AI App Builder for Mobile — Build apps with AI like vibecodeapp, rork, lovable &amp; bolt.new but fully open so…</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">44</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -183,8 +190,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 186 stars; 22 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 159 stars; 23 attributed candidates are tracked.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

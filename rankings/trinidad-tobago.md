@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 28 Nov 2026 | <a href="../data/TT.json">JSON</a> |
+| 🟡 Provisional | **27** | 28 Nov 2026 | <a href="../data/TT.json">JSON</a> |
 
 </div>
 
@@ -80,14 +80,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/inket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inket/Autoclick"><b>inket/Autoclick</b></a> <sub>archived</sub><br><sub>A simple Mac app that simulates mouse clicks</sub></td>
-<td align="right"><b>622</b></td>
+<td align="right"><b>620</b></td>
 <td align="right">361</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/gommon"><b>labstack/gommon</b></a><br><sub>Common packages for Go</sub></td>
-<td align="right"><b>598</b></td>
+<td align="right"><b>597</b></td>
 <td align="right">106</td>
 <td>Go</td>
 </tr>
@@ -189,6 +189,27 @@
 <td align="right">101</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/chrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisdev/wagtail-cookiecutter-foundation"><b>chrisdev/wagtail-cookiecutter-foundation</b></a><br><sub>A Cookiecutter template for Wagtail CMS using Zurb Foundation 6</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">40</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/pitot"><b>labstack/pitot</b></a><br><sub>Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB.</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">3</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/Material-Menu"><b>callmenick/Material-Menu</b></a><br><sub>Off canvas menu inspired by Google&#39;s material design</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">53</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -197,9 +218,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 210 stars; 24 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
-- **Location discovery:** term 0 of 46 in round 1.
+- **Cutoff:** the last listed repository has 163 stars; 27 attributed candidates are tracked.
+- 76 multi-repository owners are queued for expansion.
+- **Location discovery:** term 3 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/tortuvshin"><img src="https://avatars.githubusercontent.com/u/9257227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tortuvshin"><b>Turtuvshin Byambaa</b></a><br><sub>&#64;tortuvshin</sub></td>
-<td align="right"><b>1,661</b></td>
+<td align="right"><b>1,660</b></td>
 <td align="right">49</td>
 <td><sub>Mongolia</sub></td>
 </tr>

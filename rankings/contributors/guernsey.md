@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/damieng"><img src="https://avatars.githubusercontent.com/u/118951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damieng"><b>Damien Guard</b></a><br><sub>&#64;damieng · 780 followers</sub></td>
+<td><a href="https://github.com/damieng"><img src="https://avatars.githubusercontent.com/u/118951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damieng"><b>Damien Guard</b></a><br><sub>&#64;damieng · 779 followers</sub></td>
 <td align="right"><b>2,640</b></td>
 <td align="right">2,362</td>
 <td align="right">173</td>
@@ -354,7 +354,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 76 of 145 discovered developers (69 awaiting measurement).
+- **Measured:** 79 of 145 discovered developers (66 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 11 of 24 in round 1.

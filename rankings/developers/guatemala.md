@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **409** | 23 Nov 2026 | <a href="../../data/developers/GT.json">JSON</a> |
+| 🟡 Provisional | **409** | 24 Nov 2026 | <a href="../../data/developers/GT.json">JSON</a> |
 
 </div>
 
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/JPaulMora"><img src="https://avatars.githubusercontent.com/u/8335656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JPaulMora"><b>John Mora</b></a><br><sub>&#64;JPaulMora</sub></td>
 <td align="right"><b>213</b></td>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/jonathansamines"><img src="https://avatars.githubusercontent.com/u/1268268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathansamines"><b>Jonathan Samines</b></a><br><sub>&#64;jonathansamines</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">145</td>
 <td><sub>Guatemala</sub></td>
 </tr>

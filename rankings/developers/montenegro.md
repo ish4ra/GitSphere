@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **395** | 23 Nov 2026 | <a href="../../data/developers/ME.json">JSON</a> |
+| 🟡 Provisional | **395** | 24 Nov 2026 | <a href="../../data/developers/ME.json">JSON</a> |
 
 </div>
 
@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/YuriiMotov"><img src="https://avatars.githubusercontent.com/u/109919500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuriiMotov"><b>Yurii Motov</b></a><br><sub>&#64;YuriiMotov</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">32</td>
+<td align="right"><b>200</b></td>
+<td align="right">36</td>
 <td><sub>Bar, Montenegro</sub></td>
 </tr>
 <tr>
@@ -2426,7 +2426,7 @@
 <td align="right">344</td>
 <td><a href="https://github.com/JadeRemi"><img src="https://avatars.githubusercontent.com/u/85193527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JadeRemi"><b>JadeRemi</b></a><br><sub>&#64;JadeRemi</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>

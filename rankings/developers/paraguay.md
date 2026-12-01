@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nemesiscodex"><b>Julio Daniel Reyes</b></a><br><sub>&#64;nemesiscodex</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">144</td>
+<td align="right"><b>209</b></td>
+<td align="right">146</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
@@ -95,22 +95,22 @@
 <td align="right">11</td>
 <td><a href="https://github.com/prolic"><img src="https://avatars.githubusercontent.com/u/394428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prolic"><b>Sascha-Oliver Prolić</b></a><br><sub>&#64;prolic</sub></td>
 <td align="right"><b>199</b></td>
-<td align="right">228</td>
+<td align="right">229</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/VincentMardon"><img src="https://avatars.githubusercontent.com/u/14007483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentMardon"><b>Vincent Mardon</b></a><br><sub>&#64;VincentMardon</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">16</td>
-<td><sub>Cosmos</sub></td>
+<td><a href="https://github.com/kennym"><img src="https://avatars.githubusercontent.com/u/160117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennym"><b>Kenny Meyer</b></a><br><sub>&#64;kennym</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">218</td>
+<td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/kennym"><img src="https://avatars.githubusercontent.com/u/160117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennym"><b>Kenny Meyer</b></a><br><sub>&#64;kennym</sub></td>
+<td><a href="https://github.com/VincentMardon"><img src="https://avatars.githubusercontent.com/u/14007483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentMardon"><b>Vincent Mardon</b></a><br><sub>&#64;VincentMardon</sub></td>
 <td align="right"><b>196</b></td>
-<td align="right">218</td>
-<td><sub>Paraguay</sub></td>
+<td align="right">16</td>
+<td><sub>Cosmos</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>

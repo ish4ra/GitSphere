@@ -716,9 +716,9 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/ihabunek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihabunek/twitch-dl"><b>ihabunek/twitch-dl</b></a><br><sub>CLI tool for downloading videos from Twitch.</sub></td>
+<td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/identYwaf"><b>stamparm/identYwaf</b></a><br><sub>Blind WAF identification tool</sub></td>
 <td align="right"><b>759</b></td>
-<td align="right">79</td>
+<td align="right">128</td>
 <td>Python</td>
 </tr>
 </tbody>

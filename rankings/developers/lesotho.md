@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **529** | 23 Nov 2026 | <a href="../../data/developers/LS.json">JSON</a> |
+| 🟡 Provisional | **529** | 24 Nov 2026 | <a href="../../data/developers/LS.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/LomNtetha"><img src="https://avatars.githubusercontent.com/u/67831973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LomNtetha"><b>Lumkile Ntetha</b></a><br><sub>&#64;LomNtetha</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">18</td>
+<td align="right"><b>213</b></td>
+<td align="right">19</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
@@ -170,24 +170,24 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/bonzysalesman"><img src="https://avatars.githubusercontent.com/u/818828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonzysalesman"><b>Bonzy Salesman</b></a><br><sub>&#64;bonzysalesman</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">14</td>
-<td><sub>Maseru</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/Lite30"><img src="https://avatars.githubusercontent.com/u/93738982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lite30"><b>Liteboho Maseli</b></a><br><sub>&#64;Lite30</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">29</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/SimonThoabaladev"><img src="https://avatars.githubusercontent.com/u/130991558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimonThoabaladev"><b>Simon Thoabala</b></a><br><sub>&#64;SimonThoabaladev</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">25</td>
 <td><sub>Maseru, Lesotho</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/bonzysalesman"><img src="https://avatars.githubusercontent.com/u/818828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonzysalesman"><b>Bonzy Salesman</b></a><br><sub>&#64;bonzysalesman</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">14</td>
+<td><sub>Maseru</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>

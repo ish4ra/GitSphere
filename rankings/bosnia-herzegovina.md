@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **53** | 28 Nov 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **54** | 28 Nov 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nadirbad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadirbad/VerticalSliceArchitecture"><b>nadirbad/VerticalSliceArchitecture</b></a><br><sub>Vertical Slice Architecture solution template in .NET 10</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">100</td>
 <td>C#</td>
 </tr>
@@ -392,6 +392,13 @@
 <td align="right">66</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/xiprox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiprox/SimpleRatingView"><b>xiprox/SimpleRatingView</b></a><br><sub>A rating toggle for Android which switches between 3 rating levels: positive, neutral, and negative.</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">27</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -400,7 +407,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 172 stars; 53 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 160 stars; 54 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

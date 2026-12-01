@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 28 Nov 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **32** | 28 Nov 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/lab-cosmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab-cosmo/upet"><b>lab-cosmo/upet</b></a><br><sub>Universal machine-learning models for advanced atomistic simulations</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
@@ -238,6 +238,13 @@
 <td align="right">25</td>
 <td>Lua</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/gbaldera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gbaldera/ShoppingCartExample"><b>gbaldera/ShoppingCartExample</b></a><br><sub>A simple shopping cart example iOS App</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">58</td>
+<td>Objective-C</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,8 +253,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 167 stars; 31 attributed candidates are tracked.
-- 57 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 162 stars; 32 attributed candidates are tracked.
+- 51 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

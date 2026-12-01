@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 28 Nov 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **21** | 28 Nov 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -52,28 +52,28 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/adilmohak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adilmohak/django-lms"><b>adilmohak/django-lms</b></a> <sub>archived</sub><br><sub>A learning management system using django web framework. Course add and drop, grade and assessment result management, o…</sub></td>
-<td align="right"><b>730</b></td>
+<td align="right"><b>732</b></td>
 <td align="right">309</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/SkyCascade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SkyCascade/SkyLearn"><b>SkyCascade/SkyLearn</b></a><br><sub>The world’s lightweight learning management system. Using django web framework. Basic staff like course add and drop, g…</sub></td>
-<td align="right"><b>667</b></td>
+<td align="right"><b>668</b></td>
 <td align="right">216</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Eul45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eul45/omni-search"><b>Eul45/omni-search</b></a><br><sub>High-performance Windows file search + duplicate finder using NTFS USN/MFT, with Android LAN sync. Built with Tauri, Ru…</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>618</b></td>
 <td align="right">48</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/noahabe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noahabe/database_system_concepts_answers"><b>noahabe/database&#95;system&#95;concepts&#95;answers</b></a><br><sub>🗄️ Solutions to Database System Concepts Seventh Edition</sub></td>
-<td align="right"><b>599</b></td>
+<td align="right"><b>597</b></td>
 <td align="right">127</td>
 <td>Python</td>
 </tr>
@@ -154,6 +154,20 @@
 <td align="right">66</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/Estifanos12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Estifanos12/OpenType"><b>Estifanos12/OpenType</b></a><br><sub>A minimalistic typing speed testing app</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">23</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/pm3"><b>frectonz/pm3</b></a><br><sub>A process manager with TOML configuration.</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">6</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -162,8 +176,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 170 stars; 19 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 160 stars; 21 attributed candidates are tracked.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

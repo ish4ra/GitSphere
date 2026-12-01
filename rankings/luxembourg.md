@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **95** | 28 Nov 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟡 Provisional | **98** | 28 Nov 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/jdel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdel/sspks"><b>jdel/sspks</b></a><br><sub>A very simple Synology Package Server, reverse engineered from the official Synology package repository and SynoCommuni…</sub></td>
 <td align="right"><b>284</b></td>
-<td align="right">65</td>
+<td align="right">66</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -408,17 +408,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/TokenySolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenySolutions/T-REX"><b>TokenySolutions/T-REX</b></a> <sub>archived</sub><br><sub>T-REX is a suite of smart contracts implementing the EIP 3643 and developed by Tokeny to manage and transfer financial…</sub></td>
-<td align="right"><b>271</b></td>
-<td align="right">243</td>
-<td>Solidity</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/SvenGDK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvenGDK/RetroMultiTools"><b>SvenGDK/RetroMultiTools</b></a> <sub>archived</sub><br><sub>A cross-platform desktop utility for managing, inspecting, modifying, patching &amp; launching retro game ROMs.</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">5</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/TokenySolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenySolutions/T-REX"><b>TokenySolutions/T-REX</b></a> <sub>archived</sub><br><sub>T-REX is a suite of smart contracts implementing the EIP 3643 and developed by Tokeny to manage and transfer financial…</sub></td>
+<td align="right"><b>270</b></td>
+<td align="right">244</td>
+<td>Solidity</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/righel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/righel/gitlab-version-nse"><b>righel/gitlab-version-nse</b></a><br><sub>Nmap script to guess&#42; a GitLab version.</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
@@ -686,6 +686,27 @@
 <td align="right">18</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/wierklu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wierklu/ciphereditor"><b>wierklu/ciphereditor</b></a><br><sub>Web app for cryptography, coding and data encouraging beginners and pros alike to explore new operations and build own…</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">30</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/eLvErDe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eLvErDe/museek-plus"><b>eLvErDe/museek-plus</b></a><br><sub>Museek+: Client/server mode client for the SoulSeek peer-to-peer system</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">34</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/kissalexandra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kissalexandra/Kayoko"><b>kissalexandra/Kayoko</b></a> <sub>archived</sub><br><sub>Clipboard manager for iOS.</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">43</td>
+<td>Objective-C</td>
+</tr>
 </tbody>
 </table>
 
@@ -694,8 +715,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 168 stars; 95 attributed candidates are tracked.
-- 47 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 160 stars; 98 attributed candidates are tracked.
+- 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

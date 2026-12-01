@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **672** | 23 Nov 2026 | <a href="../../data/developers/HT.json">JSON</a> |
+| 🟡 Provisional | **672** | 24 Nov 2026 | <a href="../../data/developers/HT.json">JSON</a> |
 
 </div>
 
@@ -345,59 +345,59 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/ezetechlabs"><img src="https://avatars.githubusercontent.com/u/17713562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezetechlabs"><b>Ezechiel DESTINE</b></a><br><sub>&#64;ezetechlabs</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">280</td>
-<td><sub>Port-au-prince, Haiti.</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/tichif"><img src="https://avatars.githubusercontent.com/u/44842859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tichif"><b>Dalzon Charles-Hébert</b></a><br><sub>&#64;tichif</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">111</td>
 <td><sub>Port-au-Prince,Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/roodjinocherilus"><img src="https://avatars.githubusercontent.com/u/24461671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roodjinocherilus"><b>Roodjino Cherilus</b></a><br><sub>&#64;roodjinocherilus</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">57</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/ycazeau"><img src="https://avatars.githubusercontent.com/u/37384232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ycazeau"><b>Yves Ronaldo CAZEAU</b></a><br><sub>&#64;ycazeau</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">32</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/mama00"><img src="https://avatars.githubusercontent.com/u/39074101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mama00"><b>Marceus jethro</b></a><br><sub>&#64;mama00</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">31</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/MarvelAmazon"><img src="https://avatars.githubusercontent.com/u/45379329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarvelAmazon"><b>Yvel Marcelin</b></a><br><sub>&#64;MarvelAmazon</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">29</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Djeevs-Jean"><img src="https://avatars.githubusercontent.com/u/70175062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djeevs-Jean"><b>Jean-Yves BADETTE</b></a><br><sub>&#64;Djeevs-Jean</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">21</td>
 <td><sub>haiti</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/creaturefeaturelarry"><img src="https://avatars.githubusercontent.com/u/289495189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creaturefeaturelarry"><b>Larry</b></a><br><sub>&#64;creaturefeaturelarry</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Larry</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/ezetechlabs"><img src="https://avatars.githubusercontent.com/u/17713562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezetechlabs"><b>Ezechiel DESTINE</b></a><br><sub>&#64;ezetechlabs</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">280</td>
+<td><sub>Port-au-prince, Haiti.</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

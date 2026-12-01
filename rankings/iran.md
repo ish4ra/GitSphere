@@ -227,9 +227,9 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/webkiller"><b>ultrasecurity/webkiller</b></a><br><sub>agentic recon &amp; exploitation engine for bug bounty &amp; pentest.</sub></td>
-<td align="right"><b>753</b></td>
+<td align="right"><b>755</b></td>
 <td align="right">176</td>
-<td>JavaScript</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -241,14 +241,14 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/MatinGhanbari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatinGhanbari/v2ray-configs"><b>MatinGhanbari/v2ray-configs</b></a><br><sub>♾️ Free V2ray Configs, Updating Every 15 minutes.</sub></td>
-<td align="right"><b>723</b></td>
-<td align="right">84</td>
+<td align="right"><b>724</b></td>
+<td align="right">86</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/v2ray-worker-sub"><b>vfarid/v2ray-worker-sub</b></a> <sub>archived</sub><br><sub>A Cloudflare&#39;s Worker script to gather free v2ray configs and mix them with worker in order to make them work over filt…</sub></td>
-<td align="right"><b>707</b></td>
+<td align="right"><b>706</b></td>
 <td align="right">293</td>
 <td>TypeScript</td>
 </tr>
@@ -283,8 +283,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/icubaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icubaby/SideRail"><b>icubaby/SideRail</b></a><br><sub>Bold control panel for your server, one-click deploy on Railway</sub></td>
-<td align="right"><b>597</b></td>
-<td align="right">1,586</td>
+<td align="right"><b>598</b></td>
+<td align="right">1,589</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 28 Nov 2026 | <a href="../data/MU.json">JSON</a> |
+| 🟡 Provisional | **19** | 28 Nov 2026 | <a href="../data/MU.json">JSON</a> |
 
 </div>
 
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Cybersecurity-Roadmap"><b>thatstraw/Cybersecurity-Roadmap</b></a></td>
 <td align="right"><b>739</b></td>
-<td align="right">68</td>
+<td align="right">67</td>
 <td>—</td>
 </tr>
 <tr>
@@ -73,14 +73,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Abdur-rahmaanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdur-rahmaanJ/shopcube"><b>Abdur-rahmaanJ/shopcube</b></a><br><sub>🛒 POS &amp; ecommerce solution for Shops. (Woo-commerce for Python) Complete with cart and wishlist.</sub></td>
-<td align="right"><b>278</b></td>
-<td align="right">134</td>
+<td align="right"><b>277</b></td>
+<td align="right">133</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-FLOAT"><b>yuvraj108c/ComfyUI-FLOAT</b></a><br><sub>Generative Motion Latent Flow Matching for Audio-driven Talking Portrait</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
@@ -147,6 +147,13 @@
 <td align="right">47</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Linux-Commands-A-Z"><b>thatstraw/Linux-Commands-A-Z</b></a><br><sub>Every Linux Command I know A-Z</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">27</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,8 +162,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 181 stars; 18 attributed candidates are tracked.
-- 4 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 162 stars; 19 attributed candidates are tracked.
 - **Location discovery:** term 0 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

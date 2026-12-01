@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **397** | 23 Nov 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
+| 🟡 Provisional | **397** | 24 Nov 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
 
 </div>
 
@@ -282,16 +282,16 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/FreshPenguin112"><img src="https://avatars.githubusercontent.com/u/93781766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreshPenguin112"><b>FreshPenguin112</b></a><br><sub>&#64;FreshPenguin112</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">139</td>
+<td><a href="https://github.com/sabotagebeats"><img src="https://avatars.githubusercontent.com/u/27985126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabotagebeats"><b>SB</b></a><br><sub>&#64;sabotagebeats</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">31</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/sabotagebeats"><img src="https://avatars.githubusercontent.com/u/27985126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabotagebeats"><b>SB</b></a><br><sub>&#64;sabotagebeats</sub></td>
+<td><a href="https://github.com/FreshPenguin112"><img src="https://avatars.githubusercontent.com/u/93781766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreshPenguin112"><b>FreshPenguin112</b></a><br><sub>&#64;FreshPenguin112</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">31</td>
+<td align="right">139</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/enriquephl"><img src="https://avatars.githubusercontent.com/u/70942788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enriquephl"><b>enriquephl</b></a><br><sub>&#64;enriquephl</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">246</td>
 <td><sub>Antarctica</sub></td>
 </tr>

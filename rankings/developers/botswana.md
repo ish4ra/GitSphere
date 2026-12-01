@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 23 Nov 2026 | <a href="../../data/developers/BW.json">JSON</a> |
+| 🟡 Provisional | **399** | 24 Nov 2026 | <a href="../../data/developers/BW.json">JSON</a> |
 
 </div>
 
@@ -611,45 +611,45 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/Todd366"><img src="https://avatars.githubusercontent.com/u/204419550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Todd366"><b>BSTM Ecosystem</b></a><br><sub>&#64;Todd366</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">25</td>
+<td><sub>Botswana 🇧🇼</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/quantamc"><img src="https://avatars.githubusercontent.com/u/23459338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quantamc"><b>Thabo Malete</b></a><br><sub>&#64;quantamc</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">23</td>
 <td><sub>Gaborone, Botswana Africa</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Ed1ezac"><img src="https://avatars.githubusercontent.com/u/19576625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ed1ezac"><b>Edgar Kealeboga</b></a><br><sub>&#64;Ed1ezac</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">13</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/JasonSeretse"><img src="https://avatars.githubusercontent.com/u/159271510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonSeretse"><b>Jason Seretse &#124; BI &amp; Data Analytics</b></a><br><sub>&#64;JasonSeretse</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">11</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/tatendatobaiwa"><img src="https://avatars.githubusercontent.com/u/143606127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatendatobaiwa"><b>Tatenda Tobaiwa</b></a><br><sub>&#64;tatendatobaiwa</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td><sub>Palapye, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/BLKamau"><img src="https://avatars.githubusercontent.com/u/89029980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BLKamau"><b>THABO MANTSIMA</b></a><br><sub>&#64;BLKamau</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td><sub>Palapye, Central-District Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/Todd366"><img src="https://avatars.githubusercontent.com/u/204419550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Todd366"><b>BSTM Ecosystem</b></a><br><sub>&#64;Todd366</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">24</td>
-<td><sub>Botswana 🇧🇼</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>

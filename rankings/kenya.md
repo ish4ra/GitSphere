@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/su-sid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/su-sid/Microsoft-Office-2021"><b>su-sid/Microsoft-Office-2021</b></a><br><sub>Download and Activate Microsoft Office 2021 (Latest) for free. (Legal)</sub></td>
-<td align="right"><b>710</b></td>
-<td align="right">412</td>
+<td align="right"><b>714</b></td>
+<td align="right">414</td>
 <td>—</td>
 </tr>
 <tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/design-sparx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/design-sparx/antd-multipurpose-dashboard"><b>design-sparx/antd-multipurpose-dashboard</b></a><br><sub>A free, open source, Vite, Typescript admin theme created using Ant Design 5</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">74</td>
 <td>TypeScript</td>
 </tr>
@@ -429,17 +429,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/waiyaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waiyaki/postgres-express-node-tutorial"><b>waiyaki/postgres-express-node-tutorial</b></a> <sub>archived</sub><br><sub>Repository hosting code for the &quot;Getting Started With NodeJS, Express and Postgres Using Sequelize&quot; blogpost.</sub></td>
+<td align="right"><b>273</b></td>
+<td align="right">100</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/TralahM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TralahM/blackhat-go"><b>TralahM/blackhat-go</b></a><br><sub>As hackers, we put a premium on function over elegance as time is always scarce. When you need to quickly create a solu…</sub></td>
 <td align="right"><b>273</b></td>
 <td align="right">46</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/waiyaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waiyaki/postgres-express-node-tutorial"><b>waiyaki/postgres-express-node-tutorial</b></a> <sub>archived</sub><br><sub>Repository hosting code for the &quot;Getting Started With NodeJS, Express and Postgres Using Sequelize&quot; blogpost.</sub></td>
-<td align="right"><b>272</b></td>
-<td align="right">100</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -450,17 +450,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/peter-kimanzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peter-kimanzi/food-ecommerce"><b>peter-kimanzi/food-ecommerce</b></a><br><sub>a website to sell food products</sub></td>
+<td align="right"><b>266</b></td>
+<td align="right">49</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/CODEHOMIE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CODEHOMIE/Flutter-Onboarding-UI-Concept"><b>CODEHOMIE/Flutter-Onboarding-UI-Concept</b></a><br><sub>A conceptual design for on boarding screens for mobile apps. This app provides you with all the information you need to…</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">50</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/peter-kimanzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peter-kimanzi/food-ecommerce"><b>peter-kimanzi/food-ecommerce</b></a><br><sub>a website to sell food products</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">49</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -472,8 +472,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">919</td>
+<td align="right"><b>252</b></td>
+<td align="right">923</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 182 stars; 107 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 182 stars; 111 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

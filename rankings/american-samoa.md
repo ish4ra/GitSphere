@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 28 Nov 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **30** | 28 Nov 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -65,174 +65,167 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/KitionAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KitionAI/kition"><b>KitionAI/kition</b></a><br><sub>Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent</sub></td>
-<td align="right"><b>714</b></td>
-<td align="right">46</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-python"><b>neoclide/coc-python</b></a> <sub>archived</sub><br><sub>Python extension for coc.nvim, fork of vscode-python</sub></td>
 <td align="right"><b>567</b></td>
 <td align="right">48</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-prettier"><b>neoclide/coc-prettier</b></a><br><sub>Prettier extension for coc.nvim.</sub></td>
 <td align="right"><b>537</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-java"><b>neoclide/coc-java</b></a><br><sub>Java extension for coc.nvim</sub></td>
 <td align="right"><b>470</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/flash-tokenizer"><b>NLPOptimize/flash-tokenizer</b></a><br><sub>EFFICIENT AND OPTIMIZED TOKENIZER ENGINE FOR LLM INFERENCE SERVING</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">11</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-tabnine"><b>neoclide/coc-tabnine</b></a> <sub>archived</sub><br><sub>Tabnine integration of coc.nvim</sub></td>
 <td align="right"><b>455</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-git"><b>neoclide/coc-git</b></a><br><sub>Git integration of coc.nvim</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/dbm"><b>devlive-community/dbm</b></a><br><sub>Full platform database management tool, supports ClickHouse, Presto, Trino, MySQL, PostgreSQL, Apache Druid, ElasticSea…</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">52</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-eslint"><b>neoclide/coc-eslint</b></a><br><sub>Eslint extension for coc.nvim</sub></td>
 <td align="right"><b>392</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-rls"><b>neoclide/coc-rls</b></a> <sub>archived</sub><br><sub>Rust language server support for coc.nvim</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-pairs"><b>neoclide/coc-pairs</b></a><br><sub>Basic auto pairs extension of coc.nvim</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/vim-jsx-improve"><b>neoclide/vim-jsx-improve</b></a><br><sub>Syntax and indent plugin for React jsx.</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">23</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-lists"><b>neoclide/coc-lists</b></a><br><sub>Common lists for coc.nvim</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-yaml"><b>neoclide/coc-yaml</b></a><br><sub>Yaml language server extension for coc.nvim</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-json"><b>neoclide/coc-json</b></a><br><sub>Json language extension for coc.nvim</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/VPay"><b>Vpay-Collection/VPay</b></a><br><sub>个人第四方收款方案</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">73</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-highlight"><b>neoclide/coc-highlight</b></a><br><sub>Document highlight and document colors LSP support for coc.nvim</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-vetur"><b>neoclide/coc-vetur</b></a><br><sub>Vue language server extension for coc.nvim</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-sources"><b>neoclide/coc-sources</b></a><br><sub>Additional common sources of coc.nvim</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-html"><b>neoclide/coc-html</b></a><br><sub>Html language server extension for coc.nvim.</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-solargraph"><b>neoclide/coc-solargraph</b></a><br><sub>Solargraph extension for coc.nvim</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-css"><b>neoclide/coc-css</b></a><br><sub>Css language server extension for coc.nvim</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-yank"><b>neoclide/coc-yank</b></a><br><sub>Yank highlight and persist yank history support for vim</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-emmet"><b>neoclide/coc-emmet</b></a><br><sub>Emmet extension for coc.nvim</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/view-shadcn-ui"><b>devlive-community/view-shadcn-ui</b></a><br><sub>View Shadcn UI 是一个基于 Tailwind CSS 构建的 Vue3 组件库。</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">26</td>
@@ -246,7 +239,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 173 stars; 31 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 173 stars; 30 attributed candidates are tracked.
 - 39 multi-repository owners are queued for expansion.
 - **Location discovery:** term 10 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

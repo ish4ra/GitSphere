@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **67** | 28 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **68** | 28 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -157,15 +157,15 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/main"><b>ublue-os/main</b></a><br><sub>OCI base images of Fedora with batteries included</sub></td>
-<td align="right"><b>708</b></td>
+<td align="right"><b>709</b></td>
 <td align="right">87</td>
 <td>Just</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/ucore"><b>ublue-os/ucore</b></a><br><sub>An OCI base image of Fedora CoreOS with batteries included</sub></td>
-<td align="right"><b>706</b></td>
-<td align="right">62</td>
+<td align="right"><b>707</b></td>
+<td align="right">63</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/AutoBuildMarlin"><b>MarlinFirmware/AutoBuildMarlin</b></a><br><sub>Visual Studio Code extension to more easily build Marlin Firmware</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">70</td>
 <td>JavaScript</td>
 </tr>
@@ -332,22 +332,22 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/thongtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thongtech/go-legacy-win7"><b>thongtech/go-legacy-win7</b></a><br><sub>Go programming language with Windows 7/8/8.1, early Windows 10 and Server 2008 R2/2012/2012 R2/2016/2019 support, plus…</sub></td>
-<td align="right"><b>276</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/Echo"><b>Washi1337/Echo</b></a><br><sub>Generic static analysis framework.</sub></td>
-<td align="right"><b>265</b></td>
+<td align="right"><b>266</b></td>
 <td align="right">39</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/TheProjectLumina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheProjectLumina/LuminaClient"><b>TheProjectLumina/LuminaClient</b></a><br><sub>Lumina Client For Android With Cross Platform Proxy Support</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">75</td>
+<td align="right"><b>263</b></td>
+<td align="right">76</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -490,6 +490,13 @@
 <td align="right">8</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/enriquephl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enriquephl/QuantumultX_config"><b>enriquephl/QuantumultX&#95;config</b></a><br><sub>Personal use. Just serve my purpose.</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">9</td>
+<td>Vim Snippet</td>
+</tr>
 </tbody>
 </table>
 
@@ -498,7 +505,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 166 stars; 67 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 164 stars; 68 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 28 Nov 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **25** | 28 Nov 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-rejects"><b>AntiCope/meteor-rejects</b></a><br><sub>An addon to Meteor Client with features that won&#39;t be added to Meteor. Because they were either rejected or are ports f…</sub></td>
-<td align="right"><b>694</b></td>
-<td align="right">225</td>
+<td align="right"><b>695</b></td>
+<td align="right">227</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -189,6 +189,13 @@
 <td align="right">42</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/habibmhamadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibmhamadi/multi-select-tag"><b>habibmhamadi/multi-select-tag</b></a></td>
+<td align="right"><b>164</b></td>
+<td align="right">33</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -197,7 +204,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 177 stars; 24 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 164 stars; 25 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

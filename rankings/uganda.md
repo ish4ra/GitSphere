@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 28 Nov 2026 | <a href="../data/UG.json">JSON</a> |
+| 🟡 Provisional | **11** | 28 Nov 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plydata"><b>has2k1/plydata</b></a><br><sub>A grammar for data manipulation in Python</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
@@ -84,6 +84,20 @@
 <td align="right">25</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/CryceTruly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CryceTruly/trulyexpensesyoutube"><b>CryceTruly/trulyexpensesyoutube</b></a><br><sub>Income expense mgt website w Django</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">156</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/leaderruvuna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs"><b>leaderruvuna/TaxiApp-ReactNative-ExpressJs</b></a><br><sub>A taxi booking app with two parts, the driver and the rider part. The rider needs to request a ride and wait for the dr…</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">65</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -92,7 +106,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 167 stars; 9 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 161 stars; 11 attributed candidates are tracked.
 - 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

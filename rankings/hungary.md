@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/tevelee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tevelee/SwiftUI-Flow"><b>tevelee/SwiftUI-Flow</b></a><br><sub>Flow Layout implemented in SwiftUI</sub></td>
-<td align="right"><b>749</b></td>
+<td align="right"><b>748</b></td>
 <td align="right">67</td>
 <td>Swift</td>
 </tr>
@@ -605,7 +605,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/adamtheone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamtheone/canDrive"><b>adamtheone/canDrive</b></a><br><sub>Tools for hacking your car</sub></td>
-<td align="right"><b>696</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">179</td>
 <td>C</td>
 </tr>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/balzss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balzss/luxbar"><b>balzss/luxbar</b></a> <sub>archived</sub><br><sub>:cocktail: Featherweight, Responsive, CSS Only Navigation Bar</sub></td>
 <td align="right"><b>693</b></td>
-<td align="right">57</td>
+<td align="right">56</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -632,24 +632,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
+<td align="right"><b>674</b></td>
+<td align="right">33</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/mirzemehdi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirzemehdi/KMPNotifier"><b>mirzemehdi/KMPNotifier</b></a><br><sub>Kotlin Multiplatform Push Notification Library targetting android, iOS, Desktop and Web (JS and Wasm)</sub></td>
-<td align="right"><b>672</b></td>
+<td align="right"><b>673</b></td>
 <td align="right">48</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/omnom"><b>asciimoo/omnom</b></a><br><sub>A web content preservation service</sub></td>
-<td align="right"><b>670</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">41</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
-<td align="right"><b>663</b></td>
-<td align="right">31</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -662,7 +662,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/JSModeler"><b>kovacsv/JSModeler</b></a><br><sub>A JavaScript framework to create and visualize 3D models.</sub></td>
 <td align="right"><b>652</b></td>
-<td align="right">123</td>
+<td align="right">122</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -697,13 +697,13 @@
 <td align="right">97</td>
 <td><img src="https://github.com/VoidXH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VoidXH/Cavern"><b>VoidXH/Cavern</b></a><br><sub>Object-based audio engine and codec pack with Dolby Atmos rendering, room correction, HRTF, one-click Unity audio takeo…</sub></td>
 <td align="right"><b>618</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/scr34m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scr34m/php-malware-scanner"><b>scr34m/php-malware-scanner</b></a><br><sub>Scans PHP files for malwares and known threats</sub></td>
-<td align="right"><b>608</b></td>
+<td align="right"><b>609</b></td>
 <td align="right">103</td>
 <td>PHP</td>
 </tr>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/dr34mhacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dr34mhacks/JwtAuditor"><b>dr34mhacks/JwtAuditor</b></a><br><sub>JWT Auditor – Analyze, break, and understand your tokens like a pro.</sub></td>
-<td align="right"><b>598</b></td>
+<td align="right"><b>599</b></td>
 <td align="right">92</td>
 <td>HTML</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 598 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 599 stars; 150 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

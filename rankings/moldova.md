@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | 28 Nov 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **45** | 28 Nov 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/btdu"><b>CyberShadow/btdu</b></a><br><sub>sampling disk usage profiler for btrfs</sub></td>
 <td align="right"><b>693</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td>D</td>
 </tr>
 <tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/trimcheck"><b>CyberShadow/trimcheck</b></a><br><sub>SSD TRIM check tool for Windows</sub></td>
-<td align="right"><b>282</b></td>
+<td align="right"><b>283</b></td>
 <td align="right">25</td>
 <td>D</td>
 </tr>
@@ -219,24 +219,24 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/fextify"><b>face-hh/fextify</b></a><br><sub>A simple text editor written in Rust using Tauri, inspired by Obsidian.</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">22</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><img src="https://github.com/ebs-integrator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebs-integrator/ebs-design"><b>ebs-integrator/ebs-design</b></a><br><sub>A React-based UI toolkit for enterprise grade applications</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/lyntr"><b>face-hh/lyntr</b></a> <sub>archived</sub><br><sub>Micro-blogging social media - with an IQ test. https://lyntr.com</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">63</td>
 <td>Svelte</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/fextify"><b>face-hh/fextify</b></a><br><sub>A simple text editor written in Rust using Tauri, inspired by Obsidian.</sub></td>
+<td align="right"><b>251</b></td>
+<td align="right">22</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -322,6 +322,20 @@
 <td align="right">39</td>
 <td>Astro</td>
 </tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/imodeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imodeveloper/dskit"><b>imodeveloper/dskit</b></a><br><sub>A design system with a collection of reusable components, guided by clear standards, that can be assembled together to…</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">24</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/alisnic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alisnic/stackprof-webnav"><b>alisnic/stackprof-webnav</b></a><br><sub>Web UI for viewing stackprof dumps</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">18</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -330,8 +344,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 168 stars; 43 attributed candidates are tracked.
-- 48 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 162 stars; 45 attributed candidates are tracked.
+- 40 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

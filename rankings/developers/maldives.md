@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **869** | 23 Nov 2026 | <a href="../../data/developers/MV.json">JSON</a> |
+| 🟡 Provisional | **869** | 24 Nov 2026 | <a href="../../data/developers/MV.json">JSON</a> |
 
 </div>
 
@@ -536,7 +536,7 @@
 <td align="right">74</td>
 <td><a href="https://github.com/ashrafmajdee"><img src="https://avatars.githubusercontent.com/u/3441250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashrafmajdee"><b>Ashraf</b></a><br><sub>&#64;ashrafmajdee</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">442</td>
+<td align="right">443</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

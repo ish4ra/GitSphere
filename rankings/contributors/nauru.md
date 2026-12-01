@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 24 Nov 2026 | <a href="../../data/contributors/NR.json">JSON</a> |
+| 🟡 Provisional | **4** | 26 Nov 2026 | <a href="../../data/contributors/NR.json">JSON</a> |
 
 </div>
 
@@ -44,11 +44,11 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Melonbwead"><img src="https://avatars.githubusercontent.com/u/1523107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Melonbwead"><b>Melon</b></a><br><sub>&#64;Melonbwead · 115 followers</sub></td>
-<td align="right"><b>1</b></td>
+<td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">4</td>

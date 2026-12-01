@@ -58,17 +58,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/gornostay25.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gornostay25/svelte-adapter-bun"><b>gornostay25/svelte-adapter-bun</b></a> <sub>archived</sub><br><sub>A SvelteKit adapter for Bun</sub></td>
-<td align="right"><b>660</b></td>
-<td align="right">62</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/QuasarApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuasarApp/CQtDeployer"><b>QuasarApp/CQtDeployer</b></a><br><sub>This project is used to deploy applications written using QML, qt or other С / С++ frameworks.</sub></td>
+<td align="right"><b>658</b></td>
+<td align="right">93</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/QuasarApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuasarApp/CQtDeployer"><b>QuasarApp/CQtDeployer</b></a><br><sub>This project is used to deploy applications written using QML, qt or other С / С++ frameworks.</sub></td>
-<td align="right"><b>657</b></td>
-<td align="right">94</td>
-<td>C++</td>
+<td><img src="https://github.com/gornostay25.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gornostay25/svelte-adapter-bun"><b>gornostay25/svelte-adapter-bun</b></a> <sub>archived</sub><br><sub>A SvelteKit adapter for Bun</sub></td>
+<td align="right"><b>658</b></td>
+<td align="right">62</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>

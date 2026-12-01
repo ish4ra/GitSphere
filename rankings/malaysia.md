@@ -284,7 +284,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/nextjs-dashboard"><b>kitloong/nextjs-dashboard</b></a><br><sub>A Next.JS boilerplate with the famous Open Source Boostrap Admin Template, CoreUI.</sub></td>
 <td align="right"><b>683</b></td>
-<td align="right">239</td>
+<td align="right">240</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -297,35 +297,35 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/cs-chan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cs-chan/Exclusively-Dark-Image-Dataset"><b>cs-chan/Exclusively-Dark-Image-Dataset</b></a><br><sub>Exclusively Dark (ExDARK) dataset which to the best of our knowledge, is the largest collection of low-light images tak…</sub></td>
-<td align="right"><b>658</b></td>
+<td align="right"><b>657</b></td>
 <td align="right">116</td>
 <td>MATLAB</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-Adfree"><b>EXALAB/AnLinux-Adfree</b></a><br><sub>AnLinux, Ad free version.</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>632</b></td>
 <td align="right">60</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/NightFurySL2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightFurySL2001/CJK-character-count"><b>NightFurySL2001/CJK-character-count</b></a><br><sub>Program that counts the amount of CJK characters based on Unicode ranges and Chinese encoding standards 字体汉字计数软件</sub></td>
-<td align="right"><b>620</b></td>
+<td align="right"><b>619</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/bluwy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluwy/create-vite-extra"><b>bluwy/create-vite-extra</b></a><br><sub>Extra Vite templates</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">102</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/heiswayi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heiswayi/thinkspace"><b>heiswayi/thinkspace</b></a><br><sub>Just another minimalist Jekyll theme which designed for technical writing blog.</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>591</b></td>
 <td align="right">341</td>
 <td>HTML</td>
 </tr>
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/shiburagi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shiburagi/Drawer-Behavior"><b>shiburagi/Drawer-Behavior</b></a><br><sub>Drawer behavior is a library that provide an extra behavior on drawer, such as, move view or scaling view&#39;s height whil…</sub></td>
 <td align="right"><b>589</b></td>
-<td align="right">103</td>
+<td align="right">102</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/AbedElazizShe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbedElazizShe/LightCompressor"><b>AbedElazizShe/LightCompressor</b></a> <sub>archived</sub><br><sub>A powerful and easy-to-use video compression library for android uses MediaCodec API.</sub></td>
 <td align="right"><b>584</b></td>
-<td align="right">134</td>
+<td align="right">133</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -618,59 +618,59 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS5PKGTool"><b>pearlxcore/PS5PKGTool</b></a><br><sub>A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.</sub></td>
+<td align="right"><b>302</b></td>
+<td align="right">27</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/json-server-vercel"><b>kitloong/json-server-vercel</b></a><br><sub>Deploy JSON Server to Vercel</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">766</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/fahidattique55.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fahidattique55/FAPaginationLayout"><b>fahidattique55/FAPaginationLayout</b></a><br><sub>Collection view pagination layout</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">40</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
+<td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/software-engineering"><b>drshahizan/software-engineering</b></a><br><sub>This course is designed to give students an introduction to an engineering approach in the development of high-quality…</sub></td>
+<td align="right"><b>288</b></td>
+<td align="right">84</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/rklyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rklyz/MyRice"><b>rklyz/MyRice</b></a><br><sub>:rice: Beras</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">24</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/software-engineering"><b>drshahizan/software-engineering</b></a><br><sub>This course is designed to give students an introduction to an engineering approach in the development of high-quality…</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">84</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/kenfai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kenfai/KavSoft-Tutorials-iOS"><b>kenfai/KavSoft-Tutorials-iOS</b></a><br><sub>iOS SwiftUI Tutorials by Kavsoft</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">77</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/zernonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zernonia/madewithsupabase"><b>zernonia/madewithsupabase</b></a><br><sub>A collection of projects made with Supabase – Websites, Mobile Apps, SaaS, Plugins and more!</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">29</td>
-<td>Vue</td>
-</tr>
-<tr>
 <td align="right">92</td>
-<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS5PKGTool"><b>pearlxcore/PS5PKGTool</b></a><br><sub>A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">27</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><img src="https://github.com/jimmy54.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jimmy54/iRime"><b>jimmy54/iRime</b></a><br><sub>iRime</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">55</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/zernonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zernonia/madewithsupabase"><b>zernonia/madewithsupabase</b></a><br><sub>A collection of projects made with Supabase – Websites, Mobile Apps, SaaS, Plugins and more!</sub></td>
+<td align="right"><b>284</b></td>
+<td align="right">29</td>
+<td>Vue</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -690,7 +690,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/testbench-core"><b>orchestral/testbench-core</b></a><br><sub>The Testing Framework for Laravel Development</sub></td>
 <td align="right"><b>273</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -718,7 +718,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/govtechmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/govtechmy/myds"><b>govtechmy/myds</b></a><br><sub>A design system for Malaysian government</sub></td>
 <td align="right"><b>268</b></td>
-<td align="right">32</td>
+<td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 </tbody>

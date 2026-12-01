@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/ckurtm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckurtm/FabButton"><b>ckurtm/FabButton</b></a> <sub>archived</sub><br><sub>Android Floating ActionButton with a progress indicator ring</sub></td>
 <td align="right"><b>756</b></td>
-<td align="right">149</td>
+<td align="right">148</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -282,87 +282,87 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/smarzban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarzban/herdr-file-viewer"><b>smarzban/herdr-file-viewer</b></a><br><sub>A git-aware, read-only file viewer for herdr. Mouse friendly, keyboard-driven TUI: tree + content pane with diffs, rend…</sub></td>
-<td align="right"><b>728</b></td>
-<td align="right">67</td>
-<td>Rust</td>
+<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
+<td align="right"><b>731</b></td>
+<td align="right">28</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/bookdash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bookdash/bookdash-android-app"><b>bookdash/bookdash-android-app</b></a><br><sub>An Android app that lets you download free children&#39;s books in different languages from non-profit publisher Book Dash</sub></td>
-<td align="right"><b>711</b></td>
-<td align="right">257</td>
-<td>Java</td>
+<td><img src="https://github.com/smarzban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarzban/herdr-file-viewer"><b>smarzban/herdr-file-viewer</b></a><br><sub>A git-aware, read-only file viewer for herdr. Mouse friendly, keyboard-driven TUI: tree + content pane with diffs, rend…</sub></td>
+<td align="right"><b>727</b></td>
+<td align="right">68</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/jcass77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcass77/django-apscheduler"><b>jcass77/django-apscheduler</b></a><br><sub>APScheduler for Django</sub></td>
+<td><img src="https://github.com/bookdash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bookdash/bookdash-android-app"><b>bookdash/bookdash-android-app</b></a><br><sub>An Android app that lets you download free children&#39;s books in different languages from non-profit publisher Book Dash</sub></td>
 <td align="right"><b>711</b></td>
-<td align="right">102</td>
-<td>Python</td>
+<td align="right">256</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/davidfraser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidfraser/pyan"><b>davidfraser/pyan</b></a> <sub>archived</sub><br><sub>pyan is a Python module that performs static analysis of Python code to determine a call dependency graph between funct…</sub></td>
-<td align="right"><b>709</b></td>
-<td align="right">128</td>
+<td><img src="https://github.com/jcass77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcass77/django-apscheduler"><b>jcass77/django-apscheduler</b></a><br><sub>APScheduler for Django</sub></td>
+<td align="right"><b>711</b></td>
+<td align="right">101</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/davidfraser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidfraser/pyan"><b>davidfraser/pyan</b></a> <sub>archived</sub><br><sub>pyan is a Python module that performs static analysis of Python code to determine a call dependency graph between funct…</sub></td>
+<td align="right"><b>708</b></td>
+<td align="right">128</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/tobykurien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tobykurien/rpi_lcars"><b>tobykurien/rpi&#95;lcars</b></a> <sub>archived</sub><br><sub>Star Trek LCARS interface for Raspberry Pi using Pygame</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">144</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/VernonGrant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VernonGrant/gnu-c-language-manual"><b>VernonGrant/gnu-c-language-manual</b></a><br><sub>This is a mirror of Richard Stallman&#39;s GNU C Language Intro and Reference, available in Markdown and PDF.</sub></td>
 <td align="right"><b>695</b></td>
 <td align="right">44</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/tiaanduplessis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiaanduplessis/awesome-react-talks"><b>tiaanduplessis/awesome-react-talks</b></a><br><sub>:sunglasses: A curated list of talks about React or topics related to React</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">42</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/tiaanduplessis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiaanduplessis/wenk"><b>tiaanduplessis/wenk</b></a><br><sub>:wink: Lightweight pure CSS tooltip for the greater good</sub></td>
 <td align="right"><b>683</b></td>
 <td align="right">41</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/AbsaOSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbsaOSS/spline"><b>AbsaOSS/spline</b></a><br><sub>Data Lineage Tracking And Visualization Solution</sub></td>
 <td align="right"><b>669</b></td>
 <td align="right">154</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/goccmack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goccmack/gocc"><b>goccmack/gocc</b></a><br><sub>Parser / Scanner Generator</sub></td>
 <td align="right"><b>665</b></td>
 <td align="right">50</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/ej52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ej52/proxmox-scripts"><b>ej52/proxmox-scripts</b></a></td>
 <td align="right"><b>663</b></td>
 <td align="right">306</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
-<td align="right"><b>655</b></td>
-<td align="right">26</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/ZubeidHendricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZubeidHendricks/youtube-mcp-server"><b>ZubeidHendricks/youtube-mcp-server</b></a><br><sub>MCP Server for YouTube API, enabling video management, Shorts creation, and advanced analytics</sub></td>
-<td align="right"><b>613</b></td>
+<td align="right"><b>615</b></td>
 <td align="right">150</td>
 <td>TypeScript</td>
 </tr>
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/Louisvdw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Louisvdw/dbus-serialbattery"><b>Louisvdw/dbus-serialbattery</b></a><br><sub>Battery Monitor driver for serial battery in VenusOS GX systems</sub></td>
 <td align="right"><b>592</b></td>
-<td align="right">144</td>
+<td align="right">143</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -402,8 +402,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/SFBdragon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SFBdragon/talc"><b>SFBdragon/talc</b></a><br><sub>A fast and flexible allocator for no&#95;std and WebAssembly</sub></td>
-<td align="right"><b>576</b></td>
-<td align="right">23</td>
+<td align="right"><b>577</b></td>
+<td align="right">24</td>
 <td>Rust</td>
 </tr>
 <tr>

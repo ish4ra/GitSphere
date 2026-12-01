@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 28 Nov 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **68** | 28 Nov 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmedmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedmani/pairipfix"><b>ahmedmani/pairipfix</b></a><br><sub>A simple LSPosed module to bypass signature checks for apks installed from outside google play</sub></td>
-<td align="right"><b>722</b></td>
+<td align="right"><b>726</b></td>
 <td align="right">55</td>
 <td>Java</td>
 </tr>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/hamedbaatour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamedbaatour/minimus"><b>hamedbaatour/minimus</b></a><br><sub>🌦️ A fully featured production ready Angular weather app (tutorial)</sub></td>
 <td align="right"><b>629</b></td>
-<td align="right">328</td>
+<td align="right">327</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/TikTokStreamKeyGenerator"><b>Loukious/TikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio</sub></td>
-<td align="right"><b>291</b></td>
+<td align="right"><b>293</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>
@@ -476,6 +476,27 @@
 <td align="right">12</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/state-municipality-tunisia"><b>mn-youssef/state-municipality-tunisia</b></a></td>
+<td align="right"><b>163</b></td>
+<td align="right">56</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/postagga"><b>turbopape/postagga</b></a><br><sub>A Library to parse natural language in pure Clojure and ClojureScript</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">15</td>
+<td>Clojure</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/thevpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thevpc/nuts"><b>thevpc/nuts</b></a><br><sub>Nuts Java Package Manager</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">7</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -484,8 +505,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 165 stars; 65 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 162 stars; 68 attributed candidates are tracked.
+- 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 28 Nov 2026 | <a href="../data/LI.json">JSON</a> |
+| 🟡 Provisional | **12** | 29 Nov 2026 | <a href="../data/LI.json">JSON</a> |
 
 </div>
 
@@ -98,6 +98,13 @@
 <td align="right">51</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/mnesia_rocksdb"><b>aeternity/mnesia&#95;rocksdb</b></a><br><sub>A RocksDB backend plugin for mnesia, based on mnesia&#95;eleveldb</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">46</td>
+<td>Erlang</td>
+</tr>
 </tbody>
 </table>
 
@@ -106,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 172 stars; 11 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 161 stars; 12 attributed candidates are tracked.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 8 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/DiAuto"><b>shihabal3amri/DiAuto</b></a><br><sub>Wireless and USB Android Auto receiver for BYD DiLink. No extra phone app or dongle.</sub></td>
-<td align="right"><b>582</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">80</td>
 <td>Kotlin</td>
 </tr>
@@ -107,7 +107,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 176 stars; 11 attributed candidates are tracked.
-- 73 multi-repository owners are queued for expansion.
+- 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
