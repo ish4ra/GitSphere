@@ -277,7 +277,7 @@
 <td align="right">37</td>
 <td><a href="https://github.com/tolobial"><img src="https://avatars.githubusercontent.com/u/2273317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tolobial"><b>Patrick PLACIDE</b></a><br><sub>&#64;tolobial</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>

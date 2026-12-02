@@ -25,98 +25,98 @@
 <td align="right">1</td>
 <td><img src="https://github.com/iluwatar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iluwatar/java-design-patterns"><b>iluwatar/java-design-patterns</b></a><br><sub>Design patterns implemented in Java</sub></td>
 <td align="right"><b>94,912</b></td>
-<td align="right">27,307</td>
+<td align="right">27,305</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-Python"><b>Asabeneh/30-Days-Of-Python</b></a><br><sub>The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days…</sub></td>
-<td align="right"><b>79,730</b></td>
-<td align="right">14,266</td>
+<td align="right"><b>80,019</b></td>
+<td align="right">14,304</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-JavaScript"><b>Asabeneh/30-Days-Of-JavaScript</b></a><br><sub>30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days…</sub></td>
-<td align="right"><b>47,011</b></td>
-<td align="right">10,450</td>
+<td align="right"><b>47,034</b></td>
+<td align="right">10,457</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-React"><b>Asabeneh/30-Days-Of-React</b></a><br><sub>30 Days of React challenge is a step by step guide to learn React in 30 days. These videos may help too: https://www.yo…</sub></td>
-<td align="right"><b>27,531</b></td>
-<td align="right">7,652</td>
+<td align="right"><b>27,534</b></td>
+<td align="right">7,653</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mxgmn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxgmn/WaveFunctionCollapse"><b>mxgmn/WaveFunctionCollapse</b></a><br><sub>Bitmap &amp; tilemap generation from a single example with the help of ideas from quantum mechanics</sub></td>
-<td align="right"><b>25,563</b></td>
-<td align="right">1,371</td>
+<td align="right"><b>25,589</b></td>
+<td align="right">1,374</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/wekan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wekan/wekan"><b>wekan/wekan</b></a><br><sub>FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at ht…</sub></td>
-<td align="right"><b>21,179</b></td>
-<td align="right">3,002</td>
+<td align="right"><b>21,183</b></td>
+<td align="right">2,999</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/petkaantonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petkaantonov/bluebird"><b>petkaantonov/bluebird</b></a><br><sub>:bird: :zap: Bluebird is a full featured promise library with unmatched performance.</sub></td>
-<td align="right"><b>20,452</b></td>
+<td align="right"><b>20,453</b></td>
 <td align="right">2,297</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/amosblomqvist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amosblomqvist/learnharness"><b>amosblomqvist/learnharness</b></a><br><sub>Agent harness for learning difficult things.</sub></td>
-<td align="right"><b>13,218</b></td>
-<td align="right">1,658</td>
+<td align="right"><b>14,550</b></td>
+<td align="right">1,800</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/haltu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haltu/muuri"><b>haltu/muuri</b></a><br><sub>Infinite responsive, sortable, filterable and draggable layouts</sub></td>
 <td align="right"><b>10,935</b></td>
-<td align="right">644</td>
+<td align="right">645</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Atarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atarity/deploy-your-own-saas"><b>Atarity/deploy-your-own-saas</b></a><br><sub>List of &quot;only yours&quot; cloud services for everyday needs :black&#95;flag:</sub></td>
-<td align="right"><b>10,221</b></td>
-<td align="right">760</td>
+<td align="right"><b>10,231</b></td>
+<td align="right">759</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nuejs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuejs/nue"><b>nuejs/nue</b></a><br><sub>Fastest way to build modern websites</sub></td>
-<td align="right"><b>8,802</b></td>
+<td align="right"><b>8,801</b></td>
 <td align="right">260</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mxgmn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxgmn/MarkovJunior"><b>mxgmn/MarkovJunior</b></a><br><sub>Probabilistic language based on pattern matching and constraint propagation, 153 examples</sub></td>
-<td align="right"><b>8,599</b></td>
-<td align="right">368</td>
+<td align="right"><b>8,639</b></td>
+<td align="right">371</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/TeamVanced.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TeamVanced/VancedManager"><b>TeamVanced/VancedManager</b></a> <sub>archived</sub><br><sub>Vanced Installer</sub></td>
-<td align="right"><b>8,110</b></td>
-<td align="right">1,071</td>
+<td align="right"><b>8,107</b></td>
+<td align="right">1,070</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/tulir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tulir/whatsmeow"><b>tulir/whatsmeow</b></a><br><sub>Go library for the WhatsApp web multidevice API</sub></td>
-<td align="right"><b>7,961</b></td>
-<td align="right">1,340</td>
+<td align="right"><b>8,007</b></td>
+<td align="right">1,348</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/apscheduler"><b>agronholm/apscheduler</b></a><br><sub>Task scheduling library for Python</sub></td>
-<td align="right"><b>7,725</b></td>
-<td align="right">843</td>
+<td align="right"><b>7,727</b></td>
+<td align="right">847</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -150,21 +150,21 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/jerry-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jerry-git/learn-python3"><b>jerry-git/learn-python3</b></a><br><sub>Jupyter notebooks for teaching/learning Python 3</sub></td>
-<td align="right"><b>6,877</b></td>
-<td align="right">1,839</td>
+<td align="right"><b>6,879</b></td>
+<td align="right">1,838</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-WanVideoWrapper"><b>kijai/ComfyUI-WanVideoWrapper</b></a></td>
-<td align="right"><b>6,840</b></td>
-<td align="right">722</td>
+<td align="right"><b>6,846</b></td>
+<td align="right">724</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/marlonrichert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marlonrichert/zsh-autocomplete"><b>marlonrichert/zsh-autocomplete</b></a><br><sub>🤖 Real-time type-ahead completion for Zsh. Asynchronous find-as-you-type autocompletion.</sub></td>
-<td align="right"><b>6,806</b></td>
+<td align="right"><b>6,807</b></td>
 <td align="right">209</td>
 <td>Shell</td>
 </tr>
@@ -178,63 +178,63 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/youssefHosni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers"><b>youssefHosni/Data-Science-Interview-Questions-Answers</b></a><br><sub>Curated list of data science interview questions and answers</sub></td>
-<td align="right"><b>5,914</b></td>
+<td align="right"><b>5,915</b></td>
 <td align="right">1,291</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/memononen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/memononen/nanovg"><b>memononen/nanovg</b></a><br><sub>Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations.</sub></td>
-<td align="right"><b>5,749</b></td>
-<td align="right">818</td>
+<td align="right"><b>5,752</b></td>
+<td align="right">817</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/i-tu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/i-tu/Hasklig"><b>i-tu/Hasklig</b></a><br><sub>Hasklig - a code font with monospaced ligatures</sub></td>
-<td align="right"><b>5,711</b></td>
+<td align="right"><b>5,712</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/amosgyamfi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amosgyamfi/open-swiftui-animations"><b>amosgyamfi/open-swiftui-animations</b></a><br><sub>You don&#39;t need an animation library to add a simple effect to your SwiftUI app. Create it yourself with SwiftUI. This r…</sub></td>
-<td align="right"><b>5,695</b></td>
-<td align="right">297</td>
+<td align="right"><b>5,697</b></td>
+<td align="right">296</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/sallar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sallar/github-contributions-chart"><b>sallar/github-contributions-chart</b></a><br><sub>:octocat: Generate an image of all your Github contributions</sub></td>
-<td align="right"><b>5,618</b></td>
+<td align="right"><b>5,616</b></td>
 <td align="right">269</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/lhartikk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lhartikk/naivechain"><b>lhartikk/naivechain</b></a><br><sub>A blockchain implementation in 200 lines of code</sub></td>
-<td align="right"><b>5,291</b></td>
-<td align="right">1,119</td>
+<td align="right"><b>5,290</b></td>
+<td align="right">1,118</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/dherault.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dherault/serverless-offline"><b>dherault/serverless-offline</b></a><br><sub>Emulate AWS λ and API Gateway locally when developing your Serverless project</sub></td>
 <td align="right"><b>5,259</b></td>
-<td align="right">810</td>
+<td align="right">809</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/szabodanika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szabodanika/microbin"><b>szabodanika/microbin</b></a><br><sub>A secure, configurable file-sharing and URL shortening web app written in Rust.</sub></td>
-<td align="right"><b>4,649</b></td>
+<td align="right"><b>4,648</b></td>
 <td align="right">332</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/tapio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tapio/live-server"><b>tapio/live-server</b></a><br><sub>A simple development http server with live reload capability.</sub></td>
-<td align="right"><b>4,570</b></td>
+<td align="right"><b>4,571</b></td>
 <td align="right">488</td>
 <td>JavaScript</td>
 </tr>

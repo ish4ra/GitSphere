@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/RO.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/RO.json">JSON</a> |
 
 </div>
 
@@ -24,43 +24,43 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/app-ideas"><b>florinpop17/app-ideas</b></a><br><sub>A Collection of application ideas which can be used to improve your coding skills.</sub></td>
-<td align="right"><b>98,770</b></td>
-<td align="right">10,676</td>
+<td align="right"><b>98,816</b></td>
+<td align="right">10,675</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/react-bits"><b>DavidHDev/react-bits</b></a><br><sub>The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building stan…</sub></td>
-<td align="right"><b>52,883</b></td>
-<td align="right">2,680</td>
+<td align="right"><b>53,264</b></td>
+<td align="right">2,703</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/eugenp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eugenp/tutorials"><b>eugenp/tutorials</b></a><br><sub>Getting Started with Spring Boot 3:</sub></td>
 <td align="right"><b>37,305</b></td>
-<td align="right">53,008</td>
+<td align="right">52,992</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/ExplorerPatcher"><b>valinet/ExplorerPatcher</b></a><br><sub>This project aims to enhance the working environment on Windows</sub></td>
-<td align="right"><b>34,454</b></td>
-<td align="right">1,398</td>
+<td align="right"><b>34,478</b></td>
+<td align="right">1,395</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ntdevlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntdevlabs/tiny11builder"><b>ntdevlabs/tiny11builder</b></a><br><sub>WinUI app for building smaller, customized Windows 11 images.</sub></td>
-<td align="right"><b>22,643</b></td>
-<td align="right">1,710</td>
+<td align="right"><b>22,757</b></td>
+<td align="right">1,717</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/kleampa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kleampa/not-paid"><b>kleampa/not-paid</b></a><br><sub>Client did not pay? Add opacity to the body tag and decrease it every day until their site completely fades away</sub></td>
-<td align="right"><b>15,695</b></td>
-<td align="right">1,028</td>
+<td align="right"><b>15,693</b></td>
+<td align="right">1,029</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -73,37 +73,37 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/serbanghita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serbanghita/Mobile-Detect"><b>serbanghita/Mobile-Detect</b></a><br><sub>Mobile&#95;Detect is a lightweight PHP class for detecting mobile devices (including tablets). It uses the User-Agent strin…</sub></td>
-<td align="right"><b>10,679</b></td>
-<td align="right">2,586</td>
+<td align="right"><b>10,680</b></td>
+<td align="right">2,585</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ionuttbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionuttbara/windows-defender-remover"><b>ionuttbara/windows-defender-remover</b></a><br><sub>A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11.</sub></td>
-<td align="right"><b>8,777</b></td>
-<td align="right">552</td>
+<td align="right"><b>8,804</b></td>
+<td align="right">551</td>
 <td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/mishoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishoo/UglifyJS-old"><b>mishoo/UglifyJS-old</b></a><br><sub>JavaScript parser / mangler / compressor / beautifier library for NodeJS</sub></td>
-<td align="right"><b>7,802</b></td>
-<td align="right">652</td>
+<td align="right"><b>7,800</b></td>
+<td align="right">653</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/canvas-ui"><b>DavidHDev/canvas-ui</b></a><br><sub>A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.</sub></td>
+<td align="right"><b>5,765</b></td>
+<td align="right">293</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/alin23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alin23/Lunar"><b>alin23/Lunar</b></a><br><sub>Intelligent adaptive brightness for your external monitors</sub></td>
 <td align="right"><b>5,745</b></td>
 <td align="right">151</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/canvas-ui"><b>DavidHDev/canvas-ui</b></a><br><sub>A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.</sub></td>
-<td align="right"><b>5,666</b></td>
-<td align="right">291</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/froala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/froala/wysiwyg-editor"><b>froala/wysiwyg-editor</b></a><br><sub>The next generation Javascript WYSIWYG HTML Editor.</sub></td>
-<td align="right"><b>5,393</b></td>
+<td align="right"><b>5,392</b></td>
 <td align="right">4</td>
 <td>CSS</td>
 </tr>
@@ -123,28 +123,28 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/dramatiq"><b>Bogdanp/dramatiq</b></a><br><sub>A fast and reliable background task processing library for Python 3.</sub></td>
 <td align="right"><b>5,340</b></td>
-<td align="right">388</td>
+<td align="right">389</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/percollate"><b>danburzo/percollate</b></a><br><sub>A command-line tool to turn web pages into readable PDF, EPUB, HTML, or Markdown docs.</sub></td>
-<td align="right"><b>4,701</b></td>
+<td align="right"><b>4,700</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/vue-bits"><b>DavidHDev/vue-bits</b></a><br><sub>An open source collection of animated, interactive &amp; fully customizable Vue components for building stunning, memorable…</sub></td>
-<td align="right"><b>4,680</b></td>
-<td align="right">182</td>
+<td align="right"><b>4,681</b></td>
+<td align="right">184</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/wmariuss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wmariuss/awesome-devops"><b>wmariuss/awesome-devops</b></a><br><sub>A curated list of awesome DevOps platforms, tools, practices and resources</sub></td>
 <td align="right"><b>4,478</b></td>
-<td align="right">1,076</td>
+<td align="right">1,082</td>
 <td>JavaScript</td>
 </tr>
 <tr>

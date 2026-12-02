@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/darkoperator"><img src="https://avatars.githubusercontent.com/u/521246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkoperator"><b>Carlos Perez</b></a><br><sub>&#64;darkoperator</sub></td>
-<td align="right"><b>2,201</b></td>
+<td align="right"><b>2,202</b></td>
 <td align="right">97</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/shawntabrizi"><img src="https://avatars.githubusercontent.com/u/1860335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawntabrizi"><b>Shawn Tabrizi</b></a><br><sub>&#64;shawntabrizi</sub></td>
-<td align="right"><b>1,110</b></td>
+<td align="right"><b>1,109</b></td>
 <td align="right">149</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>

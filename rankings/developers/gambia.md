@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/tamsirdev"><img src="https://avatars.githubusercontent.com/u/176211507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamsirdev"><b>Tamsir Njie</b></a><br><sub>&#64;tamsirdev</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">12</td>
 <td><sub>The Gambia</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/ModouLaminJagne"><img src="https://avatars.githubusercontent.com/u/89850614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ModouLaminJagne"><b>Modou Lamin Jagne</b></a><br><sub>&#64;ModouLaminJagne</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>

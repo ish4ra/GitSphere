@@ -380,24 +380,24 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/Jerry-523"><img src="https://avatars.githubusercontent.com/u/92488227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerry-523"><b>Péricles Borges</b></a><br><sub>&#64;Jerry-523</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">80</td>
+<td><sub>Mindelo, Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/Yannick-Martins"><img src="https://avatars.githubusercontent.com/u/106596993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yannick-Martins"><b>Yannick Martins</b></a><br><sub>&#64;Yannick-Martins</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">4</td>
 <td><sub>Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/varellacellso"><img src="https://avatars.githubusercontent.com/u/83243277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/varellacellso"><b>Celso Varela</b></a><br><sub>&#64;varellacellso</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/Jerry-523"><img src="https://avatars.githubusercontent.com/u/92488227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerry-523"><b>Péricles Borges</b></a><br><sub>&#64;Jerry-523</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">80</td>
-<td><sub>Mindelo, Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

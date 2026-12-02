@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **118** | 24 Nov 2026 | <a href="../../data/developers/TO.json">JSON</a> |
+| 🟡 Provisional | **117** | 24 Nov 2026 | <a href="../../data/developers/TO.json">JSON</a> |
 
 </div>
 
@@ -191,24 +191,24 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/brobertson89"><img src="https://avatars.githubusercontent.com/u/334205752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brobertson89"><b>Bradley Robertson</b></a><br><sub>&#64;brobertson89</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td><sub>Birdhaven, Tonga</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/zayronnn"><img src="https://avatars.githubusercontent.com/u/45888349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zayronnn"><b>Zayron</b></a><br><sub>&#64;zayronnn</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/abyss-furina"><img src="https://avatars.githubusercontent.com/u/299859925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abyss-furina"><b>abyss-furina</b></a><br><sub>&#64;abyss-furina</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Tonga</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/brobertson89"><img src="https://avatars.githubusercontent.com/u/334205752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brobertson89"><b>Bradley Robertson</b></a><br><sub>&#64;brobertson89</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Birdhaven, Tonga</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -709,139 +709,132 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/jalvv1u3"><img src="https://avatars.githubusercontent.com/u/321611635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jalvv1u3"><b>Beverly Ramos</b></a><br><sub>&#64;jalvv1u3</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Heidiview, Tonga</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/LeandroLeite23"><img src="https://avatars.githubusercontent.com/u/108896733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeandroLeite23"><b>Leandro Leite</b></a><br><sub>&#64;LeandroLeite23</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">100</td>
 <td><a href="https://github.com/lilyonemau-web"><img src="https://avatars.githubusercontent.com/u/230247198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lilyonemau-web"><b>lilyonemau-web</b></a><br><sub>&#64;lilyonemau-web</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Tonga</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">101</td>
 <td><a href="https://github.com/LittleIceScream"><img src="https://avatars.githubusercontent.com/u/24305311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LittleIceScream"><b>IceScream</b></a><br><sub>&#64;LittleIceScream</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">102</td>
 <td><a href="https://github.com/Lufscox"><img src="https://avatars.githubusercontent.com/u/199963426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lufscox"><b>Lufscox Official</b></a><br><sub>&#64;Lufscox</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>1600 Amphitheatre Parkway Mountain View, CA 940…</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">103</td>
 <td><a href="https://github.com/mafileoj"><img src="https://avatars.githubusercontent.com/u/308177955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafileoj"><b>Joseph Mafileo</b></a><br><sub>&#64;mafileoj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Tonga</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">104</td>
 <td><a href="https://github.com/manopeppa07"><img src="https://avatars.githubusercontent.com/u/315990420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manopeppa07"><b>Mano Peppa</b></a><br><sub>&#64;manopeppa07</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">105</td>
 <td><a href="https://github.com/marcodelinooo-spec"><img src="https://avatars.githubusercontent.com/u/280897878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcodelinooo-spec"><b>mzl</b></a><br><sub>&#64;marcodelinooo-spec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>eua</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">106</td>
 <td><a href="https://github.com/Marques2"><img src="https://avatars.githubusercontent.com/u/46433063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marques2"><b>Marques2</b></a><br><sub>&#64;Marques2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">107</td>
 <td><a href="https://github.com/mau222"><img src="https://avatars.githubusercontent.com/u/51320315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mau222"><b>S Lilo Vakauta</b></a><br><sub>&#64;mau222</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kingdom of Tonga</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">108</td>
 <td><a href="https://github.com/nevesaugusto147-oss"><img src="https://avatars.githubusercontent.com/u/229468807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nevesaugusto147-oss"><b>NevesDEV</b></a><br><sub>&#64;nevesaugusto147-oss</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Eua</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">109</td>
 <td><a href="https://github.com/noahcpu"><img src="https://avatars.githubusercontent.com/u/84203494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahcpu"><b>Usernoahwilys</b></a><br><sub>&#64;noahcpu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Eua</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">110</td>
 <td><a href="https://github.com/ofalaunga"><img src="https://avatars.githubusercontent.com/u/85494920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ofalaunga"><b>ofalaunga</b></a><br><sub>&#64;ofalaunga</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Tonga Tapu</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">111</td>
 <td><a href="https://github.com/riquelindo"><img src="https://avatars.githubusercontent.com/u/172602824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riquelindo"><b>Sophia Alves</b></a><br><sub>&#64;riquelindo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">112</td>
 <td><a href="https://github.com/silakoula"><img src="https://avatars.githubusercontent.com/u/18450198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silakoula"><b>&#39;Etuate Fonua</b></a><br><sub>&#64;silakoula</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nuku&#39;alofa, Tonga</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">113</td>
 <td><a href="https://github.com/skunkrekt10"><img src="https://avatars.githubusercontent.com/u/68715157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skunkrekt10"><b>skunkrekt</b></a><br><sub>&#64;skunkrekt10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">114</td>
 <td><a href="https://github.com/Sytan666"><img src="https://avatars.githubusercontent.com/u/99150469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sytan666"><b>Sytan</b></a><br><sub>&#64;Sytan666</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Tonga</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">115</td>
 <td><a href="https://github.com/trojan920"><img src="https://avatars.githubusercontent.com/u/297289875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trojan920"><b>t204</b></a><br><sub>&#64;trojan920</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">116</td>
 <td><a href="https://github.com/vibearticles"><img src="https://avatars.githubusercontent.com/u/318354106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vibearticles"><b>VibeArticles</b></a><br><sub>&#64;vibearticles</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">117</td>
 <td><a href="https://github.com/viki617"><img src="https://avatars.githubusercontent.com/u/297436369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viki617"><b>Viki</b></a><br><sub>&#64;viki617</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -855,7 +848,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 118 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 117 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 10 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

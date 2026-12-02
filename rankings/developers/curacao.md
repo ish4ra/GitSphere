@@ -79,17 +79,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/r3c4ll"><img src="https://avatars.githubusercontent.com/u/346041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r3c4ll"><b>Ali Moreno</b></a><br><sub>&#64;r3c4ll</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">15</td>
+<td><sub>Willemstad, Curaçao.</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/rscoopcur"><img src="https://avatars.githubusercontent.com/u/65142924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rscoopcur"><b>Richard Scoop</b></a><br><sub>&#64;rscoopcur</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">31</td>
 <td><sub>Willemstad, Curaçao, Dutch Caribbean</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/r3c4ll"><img src="https://avatars.githubusercontent.com/u/346041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r3c4ll"><b>Ali Moreno</b></a><br><sub>&#64;r3c4ll</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">15</td>
-<td><sub>Willemstad, Curaçao.</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

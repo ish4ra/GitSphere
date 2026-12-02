@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/255kb"><img src="https://avatars.githubusercontent.com/u/7489814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/255kb"><b>Guillaume</b></a><br><sub>&#64;255kb</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">25</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Vedenin"><img src="https://avatars.githubusercontent.com/u/9007838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vedenin"><b>Slava Vedenin</b></a><br><sub>&#64;Vedenin</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">32</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/tales1982"><img src="https://avatars.githubusercontent.com/u/102876696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tales1982"><b>Tales Lima</b></a><br><sub>&#64;tales1982</sub></td>
 <td align="right"><b>133</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>luxembourg</sub></td>
 </tr>
 <tr>

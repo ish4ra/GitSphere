@@ -5,7 +5,7 @@
 "country": {"code":"ZW","name":"Zimbabwe","slug":"zimbabwe"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":172,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":95,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":66,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":172,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":66,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOOUZaeg","name":"MALVIN-XD","nameWithOwner":"MalvinTechInfo/MALVIN-XD","url":"https://github.com/MalvinTechInfo/MALVIN-XD","description":"MALVIN XD Whatsapp Bot | World Best Whatsapp Bot | Made In Zimbabwe ɓy Malvin King","stars":1591,"forks":3758,"primaryLanguage":"JavaScript","license":null,"createdAt":"2025-04-05T10:39:29Z","pushedAt":"2026-10-15T10:57:36Z","archived":false,"owner":{"login":"MalvinTechInfo","name":"Malvin Tech","type":"Organization","url":"https://github.com/MalvinTechInfo","location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"R_kgDOO_8xKA","name":"star-xd","nameWithOwner":"mrxdking/star-xd","url":"https://github.com/mrxdking/star-xd","description":"✨ Star XD - Advanced WhatsApp bot with AI features, media tools, and group management. Built on Baileys by Malvin King.","stars":630,"forks":1393,"primaryLanguage":"Python","license":null,"createdAt":"2025-06-22T15:23:52Z","pushedAt":"2026-09-21T19:17:51Z","archived":false,"owner":{"login":"mrxdking","name":"Malvin King","type":"User","url":"https://github.com/mrxdking","location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-01"},
@@ -17,8 +17,8 @@
   {"rank":8,"id":"R_kgDOHp_QUQ","name":"zimbot-v4","nameWithOwner":"zim-bot/zimbot-v4","url":"https://github.com/zim-bot/zimbot-v4","description":"WhatsApp Bot with rich features","stars":174,"forks":805,"primaryLanguage":"JavaScript","license":{"spdxId":"AGPL-3.0"},"createdAt":"2022-07-14T06:44:40Z","pushedAt":"2024-04-16T21:24:22Z","archived":false,"owner":{"login":"zim-bot","name":"DRIPS MEMES BLENNIE BLESSED TUNA","type":"User","url":"https://github.com/zim-bot","location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-30"},
   {"rank":9,"id":"R_kgDOGdrFIg","name":"grapesjs-tailwind","nameWithOwner":"Ju99ernaut/grapesjs-tailwind","url":"https://github.com/Ju99ernaut/grapesjs-tailwind","description":"Tailwind integration for grapesjs","stars":172,"forks":76,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2021-12-01T09:45:43Z","pushedAt":"2025-10-23T12:52:33Z","archived":false,"owner":{"login":"Ju99ernaut","name":"Brendon Ngirazi","type":"User","url":"https://github.com/Ju99ernaut","location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-01"}
 ],
-"contentHash": "eca48b67c3abb26a",
-"updatedAt": "2026-12-01T19:53:33.993Z",
+"contentHash": "13284ca9ffe9e676",
+"updatedAt": "2026-12-02T16:22:57.579Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-01T19:53:33.993Z"
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

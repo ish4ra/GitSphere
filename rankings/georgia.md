@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/databasus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/databasus/databasus"><b>databasus/databasus</b></a><br><sub>PostgreSQL backup tool with Point-In-Time-Recovery and restore verification</sub></td>
-<td align="right"><b>9,351</b></td>
-<td align="right">623</td>
+<td align="right"><b>9,376</b></td>
+<td align="right">624</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/rlidwka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rlidwka/sinopia"><b>rlidwka/sinopia</b></a><br><sub>Private npm repository server</sub></td>
 <td align="right"><b>5,467</b></td>
-<td align="right">628</td>
+<td align="right">627</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/gokadzev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokadzev/Musify"><b>gokadzev/Musify</b></a><br><sub>Unlock the full potential of music: Stream effortlessly with one app!</sub></td>
-<td align="right"><b>4,488</b></td>
-<td align="right">438</td>
+<td align="right"><b>4,501</b></td>
+<td align="right">440</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -254,17 +254,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/zgabievi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zgabievi/laravel-promocodes"><b>zgabievi/laravel-promocodes</b></a> <sub>archived</sub><br><sub>Coupons and promotional codes generator for Laravel.</sub></td>
-<td align="right"><b>568</b></td>
-<td align="right">136</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><img src="https://github.com/andreyvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyvit/SoloComponents-iOS"><b>andreyvit/SoloComponents-iOS</b></a><br><sub>Self-contained, two-file (.h/.m) iPhone/iPad components that are dead-easy to drop into your projects</sub></td>
 <td align="right"><b>568</b></td>
 <td align="right">64</td>
 <td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/zgabievi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zgabievi/laravel-promocodes"><b>zgabievi/laravel-promocodes</b></a> <sub>archived</sub><br><sub>Coupons and promotional codes generator for Laravel.</sub></td>
+<td align="right"><b>567</b></td>
+<td align="right">136</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -541,17 +541,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
+<td align="right"><b>255</b></td>
+<td align="right">41</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/georgegach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/georgegach/flowiz"><b>georgegach/flowiz</b></a><br><sub>Converts Optical Flow files to images and optionally compiles them to a video. Flow viewer GUI is also available. Check…</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">39</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/m-burst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-burst/flake8-pytest-style"><b>m-burst/flake8-pytest-style</b></a><br><sub>A flake8 plugin checking common style issues or inconsistencies with pytest-based tests.</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/Heyosseus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Heyosseus/sloppy"><b>Heyosseus/sloppy</b></a><br><sub>Static analysis for the debt AI agents leave in PHP: 34 rules, Claude Code hooks, git-diff review, a Rector and Pint fi…</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 188 stars; 114 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 188 stars; 117 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

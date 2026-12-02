@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/wahengchang"><img src="https://avatars.githubusercontent.com/u/5538753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wahengchang"><b>peterchang</b></a><br><sub>&#64;wahengchang</sub></td>
-<td align="right"><b>98</b></td>
+<td align="right"><b>97</b></td>
 <td align="right">325</td>
 <td><sub>macau</sub></td>
 </tr>
@@ -648,7 +648,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/yuzhang-zhong"><img src="https://avatars.githubusercontent.com/u/154724006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuzhang-zhong"><b>Yuzhang Zhong</b></a><br><sub>&#64;yuzhang-zhong</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Chicago/Beijing/Macau</sub></td>
 </tr>
 <tr>

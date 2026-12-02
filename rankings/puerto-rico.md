@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **46** | 28 Nov 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **47** | 29 Nov 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -25,20 +25,20 @@
 <td align="right">1</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/kryo"><b>EsotericSoftware/kryo</b></a><br><sub>Java binary serialization and cloning: fast, efficient, automatic</sub></td>
 <td align="right"><b>6,552</b></td>
-<td align="right">848</td>
+<td align="right">849</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-runtimes"><b>EsotericSoftware/spine-runtimes</b></a><br><sub>2D skeletal animation runtimes for Spine.</sub></td>
-<td align="right"><b>5,384</b></td>
+<td align="right"><b>5,391</b></td>
 <td align="right">3,155</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/sodiray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sodiray/radash"><b>sodiray/radash</b></a><br><sub>Functional utility library - modern, simple, typed, powerful</sub></td>
-<td align="right"><b>4,830</b></td>
+<td align="right"><b>4,828</b></td>
 <td align="right">201</td>
 <td>TypeScript</td>
 </tr>
@@ -343,6 +343,13 @@
 <td align="right">18</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/vermouth1992.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vermouth1992/drl-portfolio-management"><b>vermouth1992/drl-portfolio-management</b></a> <sub>archived</sub><br><sub>CSCI 599 deep learning and its applications final project</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">69</td>
+<td>Jupyter Notebook</td>
+</tr>
 </tbody>
 </table>
 
@@ -351,8 +358,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 169 stars; 46 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 156 stars; 47 attributed candidates are tracked.
+- 75 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

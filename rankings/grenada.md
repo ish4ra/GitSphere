@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 28 Nov 2026 | <a href="../data/GD.json">JSON</a> |
+| 🟡 Provisional | **10** | 29 Nov 2026 | <a href="../data/GD.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/rubenlagus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubenlagus/TelegramBots"><b>rubenlagus/TelegramBots</b></a><br><sub>Java library to create bots using Telegram Bots API</sub></td>
-<td align="right"><b>5,562</b></td>
+<td align="right"><b>5,564</b></td>
 <td align="right">1,368</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/bukosabino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bukosabino/ta"><b>bukosabino/ta</b></a><br><sub>Technical Analysis Library using Pandas and Numpy</sub></td>
-<td align="right"><b>5,263</b></td>
+<td align="right"><b>5,270</b></td>
 <td align="right">1,160</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/rubenlagus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubenlagus/TelegramBotsExample"><b>rubenlagus/TelegramBotsExample</b></a><br><sub>A simple to use library to create Telegram Bots in Java</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">224</td>
 <td>Java</td>
 </tr>
@@ -100,7 +100,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 163 stars; 10 attributed candidates are tracked.
-- 67 multi-repository owners are queued for expansion.
+- 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 15 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

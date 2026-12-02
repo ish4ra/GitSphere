@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 28 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **69** | 29 Nov 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -24,36 +24,36 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a><br><sub>Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all commo…</sub></td>
-<td align="right"><b>17,687</b></td>
-<td align="right">19,718</td>
+<td align="right"><b>17,693</b></td>
+<td align="right">19,724</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/single_file_libs"><b>r-lyeh/single&#95;file&#95;libs</b></a><br><sub>List of single-file C/C++ libraries, with emphasis on clause-less licenses.</sub></td>
-<td align="right"><b>10,041</b></td>
-<td align="right">647</td>
+<td align="right"><b>10,045</b></td>
+<td align="right">649</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite"><b>ublue-os/bazzite</b></a><br><sub>Bazzite makes gaming and everyday use smoother and simpler across desktop PCs, handhelds, tablets, and home theater PCs.</sub></td>
-<td align="right"><b>9,427</b></td>
-<td align="right">1,176</td>
-<td>Shell</td>
+<td align="right"><b>9,439</b></td>
+<td align="right">1,179</td>
+<td>Just</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub><br><sub>&#91;Unmaintained, see README&#93; An ecosystem of Rust libraries for working with large language models</sub></td>
-<td align="right"><b>6,140</b></td>
+<td align="right"><b>6,141</b></td>
 <td align="right">380</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a><br><sub>Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and ot…</sub></td>
-<td align="right"><b>6,004</b></td>
-<td align="right">303</td>
+<td align="right"><b>6,033</b></td>
+<td align="right">308</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/TerraFirmaGreg-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern"><b>TerraFirmaGreg-Team/Modpack-Modern</b></a><br><sub>An innovative modpack that contains GregTech and TerraFirmaCraft on 1.20.x.</sub></td>
-<td align="right"><b>560</b></td>
-<td align="right">265</td>
+<td align="right"><b>563</b></td>
+<td align="right">266</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -497,6 +497,13 @@
 <td align="right">9</td>
 <td>Vim Snippet</td>
 </tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/flate"><b>home-operations/flate</b></a><br><sub>Inflate, validate, and diff Flux resources ⇄</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">24</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -505,7 +512,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 164 stars; 68 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 69 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

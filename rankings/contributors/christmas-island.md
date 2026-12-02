@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 24 Nov 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
+| 🟡 Provisional | **18** | 26 Nov 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
 
 </div>
 
@@ -61,15 +61,6 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/AnyKeyer"><img src="https://avatars.githubusercontent.com/u/26293105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnyKeyer"><b>ANYKEYER</b></a><br><sub>&#64;AnyKeyer · 0 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">36</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/Johnlyq"><img src="https://avatars.githubusercontent.com/u/33657623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johnlyq"><b>QQ强</b></a><br><sub>&#64;Johnlyq · 12 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">4</td>
@@ -78,7 +69,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/Asiando"><img src="https://avatars.githubusercontent.com/u/80435088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asiando"><b>Matthew Asiando</b></a><br><sub>&#64;Asiando · 1 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">10</td>
@@ -87,10 +78,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/Harlock-Space-Pirate"><img src="https://avatars.githubusercontent.com/u/307600468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Harlock-Space-Pirate"><b>Leeks</b></a><br><sub>&#64;Harlock-Space-Pirate · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/AnyKeyer"><img src="https://avatars.githubusercontent.com/u/26293105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnyKeyer"><b>ANYKEYER</b></a><br><sub>&#64;AnyKeyer · 0 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

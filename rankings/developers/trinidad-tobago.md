@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/toniblyx"><img src="https://avatars.githubusercontent.com/u/3985464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toniblyx"><b>Toni de la Fuente</b></a><br><sub>&#64;toniblyx</sub></td>
-<td align="right"><b>856</b></td>
+<td align="right"><b>854</b></td>
 <td align="right">56</td>
 <td><sub>GRX-SFO</sub></td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/trinib"><img src="https://avatars.githubusercontent.com/u/18756975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trinib"><b>☣┌͜∩͜┐͜(͜◣͜&#95;͜◢͜)͜┌͜∩͜┐☣</b></a><br><sub>&#64;trinib</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">37</td>
 <td><sub>❤Trinidad &amp; Tobago❤</sub></td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/premarafael108-jpg"><img src="https://avatars.githubusercontent.com/u/258431781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/premarafael108-jpg"><b>Anahata.Agent</b></a><br><sub>&#64;premarafael108-jpg</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">3</td>
 <td><sub>Trinidad and tobago</sub></td>
 </tr>
@@ -282,16 +282,16 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/godlyranchdressing"><img src="https://avatars.githubusercontent.com/u/27529229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godlyranchdressing"><b>Aaron Papin</b></a><br><sub>&#64;godlyranchdressing</sub></td>
+<td><a href="https://github.com/GerardRagbir"><img src="https://avatars.githubusercontent.com/u/44400451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GerardRagbir"><b>Gerard Ragbir</b></a><br><sub>&#64;GerardRagbir</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">12</td>
+<td align="right">15</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/GerardRagbir"><img src="https://avatars.githubusercontent.com/u/44400451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GerardRagbir"><b>Gerard Ragbir</b></a><br><sub>&#64;GerardRagbir</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">15</td>
+<td><a href="https://github.com/godlyranchdressing"><img src="https://avatars.githubusercontent.com/u/27529229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godlyranchdressing"><b>Aaron Papin</b></a><br><sub>&#64;godlyranchdressing</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">12</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
@@ -338,23 +338,23 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/nisegami"><img src="https://avatars.githubusercontent.com/u/2251723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nisegami"><b>Arshad Hosein</b></a><br><sub>&#64;nisegami</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">24</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/rezziemaven"><img src="https://avatars.githubusercontent.com/u/31511822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rezziemaven"><b>Sherezz Grant</b></a><br><sub>&#64;rezziemaven</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">22</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/aundrae"><img src="https://avatars.githubusercontent.com/u/36115062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aundrae"><b>Justin Ramjattan</b></a><br><sub>&#64;aundrae</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">31</td>
+<td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/nisegami"><img src="https://avatars.githubusercontent.com/u/2251723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nisegami"><b>Arshad Hosein</b></a><br><sub>&#64;nisegami</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">16</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
@@ -401,52 +401,52 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/jefroy"><img src="https://avatars.githubusercontent.com/u/38733594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jefroy"><b>Ajay Sieunarine</b></a><br><sub>&#64;jefroy</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">27</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/s-marcelle"><img src="https://avatars.githubusercontent.com/u/8363454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s-marcelle"><b>Sherwin Marcelle</b></a><br><sub>&#64;s-marcelle</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">25</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/itstargetconfirmed"><img src="https://avatars.githubusercontent.com/u/82006577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itstargetconfirmed"><b>Anderson Singh</b></a><br><sub>&#64;itstargetconfirmed</sub></td>
-<td align="right"><b>15</b></td>
+<td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">56</td>
 <td><a href="https://github.com/SatyaanM"><img src="https://avatars.githubusercontent.com/u/43974317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SatyaanM"><b>Satyaan Daniel Maharaj</b></a><br><sub>&#64;SatyaanM</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">11</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">57</td>
 <td><a href="https://github.com/sarika93"><img src="https://avatars.githubusercontent.com/u/37404567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarika93"><b>Sarika Ramroop</b></a><br><sub>&#64;sarika93</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">58</td>
 <td><a href="https://github.com/uelSmall"><img src="https://avatars.githubusercontent.com/u/600903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uelSmall"><b>U&#39;el Azdrian Small</b></a><br><sub>&#64;uelSmall</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">48</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">59</td>
 <td><a href="https://github.com/andelh"><img src="https://avatars.githubusercontent.com/u/9642862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andelh"><b>Andel Husbands</b></a><br><sub>&#64;andelh</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">34</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/jefroy"><img src="https://avatars.githubusercontent.com/u/38733594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jefroy"><b>Ajay Sieunarine</b></a><br><sub>&#64;jefroy</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">27</td>
+<td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/s-marcelle"><img src="https://avatars.githubusercontent.com/u/8363454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s-marcelle"><b>Sherwin Marcelle</b></a><br><sub>&#64;s-marcelle</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">25</td>
+<td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -457,136 +457,136 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/johnny-kyllah"><img src="https://avatars.githubusercontent.com/u/95767527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnny-kyllah"><b>Marlon</b></a><br><sub>&#64;johnny-kyllah</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">7</td>
+<td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/Battler08"><img src="https://avatars.githubusercontent.com/u/32271719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Battler08"><b>Battler08</b></a><br><sub>&#64;Battler08</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/rezarajan"><img src="https://avatars.githubusercontent.com/u/28660160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rezarajan"><b>Reza Rajan</b></a><br><sub>&#64;rezarajan</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">50</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/A-Hazzard"><img src="https://avatars.githubusercontent.com/u/62683196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-Hazzard"><b>Aaron Hazzard</b></a><br><sub>&#64;A-Hazzard</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">39</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/cjwd"><img src="https://avatars.githubusercontent.com/u/2500771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjwd"><b>Chinara James</b></a><br><sub>&#64;cjwd</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">32</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
+<td><a href="https://github.com/dwayneheadley8"><img src="https://avatars.githubusercontent.com/u/179047713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwayneheadley8"><b>dwayne headley</b></a><br><sub>&#64;dwayneheadley8</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">16</td>
+<td><sub>Trinidad &amp; Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/jasn-armstrng"><img src="https://avatars.githubusercontent.com/u/44088579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasn-armstrng"><b>Jason Armstrong</b></a><br><sub>&#64;jasn-armstrng</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
 <td><sub>San Fernando, Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><a href="https://github.com/johnny-kyllah"><img src="https://avatars.githubusercontent.com/u/95767527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnny-kyllah"><b>Marlon</b></a><br><sub>&#64;johnny-kyllah</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">7</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Brandonbr1"><img src="https://avatars.githubusercontent.com/u/74426342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brandonbr1"><b>Java sauce</b></a><br><sub>&#64;Brandonbr1</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">172</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/JanBCodes"><img src="https://avatars.githubusercontent.com/u/60527939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JanBCodes"><b>Janielle</b></a><br><sub>&#64;JanBCodes</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">30</td>
 <td><sub>Canada &amp;&amp; Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><a href="https://github.com/trinicoder"><img src="https://avatars.githubusercontent.com/u/5761117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trinicoder"><b>Varoon Silochan</b></a><br><sub>&#64;trinicoder</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">29</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
 <td align="right">72</td>
-<td><a href="https://github.com/peteryeungtt"><img src="https://avatars.githubusercontent.com/u/66895564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peteryeungtt"><b>Peter Yeung</b></a><br><sub>&#64;peteryeungtt</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">28</td>
-<td><sub>Trinidad &amp; Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/Zetvue"><img src="https://avatars.githubusercontent.com/u/87939327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zetvue"><b>Zetvue</b></a><br><sub>&#64;Zetvue</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">20</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><a href="https://github.com/dwayneheadley8"><img src="https://avatars.githubusercontent.com/u/179047713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwayneheadley8"><b>dwayne headley</b></a><br><sub>&#64;dwayneheadley8</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">16</td>
-<td><sub>Trinidad &amp; Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Pioneer2BE"><img src="https://avatars.githubusercontent.com/u/6239524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pioneer2BE"><b>Brandon Edgehill</b></a><br><sub>&#64;Pioneer2BE</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
-<td><a href="https://github.com/DarionHernandez"><img src="https://avatars.githubusercontent.com/u/9885005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarionHernandez"><b>Darion A. Hernandez</b></a><br><sub>&#64;DarionHernandez</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">7</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/keada1"><img src="https://avatars.githubusercontent.com/u/4966806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keada1"><b>Petriann Keada Trancoso</b></a><br><sub>&#64;keada1</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">6</td>
-<td><sub>Port of Spain, Trinidad &amp; Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Randy-Ram"><img src="https://avatars.githubusercontent.com/u/5942303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Randy-Ram"><b>Randy Ram</b></a><br><sub>&#64;Randy-Ram</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">71</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">75</td>
 <td><a href="https://github.com/xkevan19"><img src="https://avatars.githubusercontent.com/u/79379336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xkevan19"><b>Kevan</b></a><br><sub>&#64;xkevan19</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">37</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">76</td>
+<td><a href="https://github.com/trinicoder"><img src="https://avatars.githubusercontent.com/u/5761117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trinicoder"><b>Varoon Silochan</b></a><br><sub>&#64;trinicoder</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">29</td>
+<td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/peteryeungtt"><img src="https://avatars.githubusercontent.com/u/66895564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peteryeungtt"><b>Peter Yeung</b></a><br><sub>&#64;peteryeungtt</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">28</td>
+<td><sub>Trinidad &amp; Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/Trasmonaut"><img src="https://avatars.githubusercontent.com/u/123189486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trasmonaut"><b>Trasmonaut</b></a><br><sub>&#64;Trasmonaut</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">23</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">79</td>
 <td><a href="https://github.com/aaanthonyyy"><img src="https://avatars.githubusercontent.com/u/43044255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaanthonyyy"><b>Anthony Jairam</b></a><br><sub>&#64;aaanthonyyy</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">15</td>
 <td><sub>Trinidad &amp; Tobago 🇹🇹</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/DarionHernandez"><img src="https://avatars.githubusercontent.com/u/9885005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarionHernandez"><b>Darion A. Hernandez</b></a><br><sub>&#64;DarionHernandez</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">7</td>
+<td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/keada1"><img src="https://avatars.githubusercontent.com/u/4966806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keada1"><b>Petriann Keada Trancoso</b></a><br><sub>&#64;keada1</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">6</td>
+<td><sub>Port of Spain, Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -604,16 +604,16 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/dquikbrwnfox"><img src="https://avatars.githubusercontent.com/u/123250547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dquikbrwnfox"><b>Akash Ramlogan</b></a><br><sub>&#64;dquikbrwnfox</sub></td>
+<td><a href="https://github.com/raydookie"><img src="https://avatars.githubusercontent.com/u/53474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raydookie"><b>Ray Dookie</b></a><br><sub>&#64;raydookie</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">23</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/raydookie"><img src="https://avatars.githubusercontent.com/u/53474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raydookie"><b>Ray Dookie</b></a><br><sub>&#64;raydookie</sub></td>
+<td><a href="https://github.com/J4m331"><img src="https://avatars.githubusercontent.com/u/80857027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/J4m331"><b>Jameel Ali</b></a><br><sub>&#64;J4m331</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">23</td>
+<td align="right">18</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
@@ -632,9 +632,9 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/J4m331"><img src="https://avatars.githubusercontent.com/u/80857027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/J4m331"><b>Jameel Ali</b></a><br><sub>&#64;J4m331</sub></td>
+<td><a href="https://github.com/dquikbrwnfox"><img src="https://avatars.githubusercontent.com/u/123250547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dquikbrwnfox"><b>Akash Ramlogan</b></a><br><sub>&#64;dquikbrwnfox</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">18</td>
+<td align="right">22</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
@@ -1269,406 +1269,406 @@
 </tr>
 <tr>
 <td align="right">179</td>
-<td><a href="https://github.com/Potatosinghh"><img src="https://avatars.githubusercontent.com/u/182569441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Potatosinghh"><b>Jordon Deonarinesingh</b></a><br><sub>&#64;Potatosinghh</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">180</td>
 <td><a href="https://github.com/Sanctaphrax7"><img src="https://avatars.githubusercontent.com/u/57696013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanctaphrax7"><b>Marc-Andrew Elie</b></a><br><sub>&#64;Sanctaphrax7</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">181</td>
+<td align="right">180</td>
 <td><a href="https://github.com/xenmasters"><img src="https://avatars.githubusercontent.com/u/4357467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xenmasters"><b>Jonte Burke</b></a><br><sub>&#64;xenmasters</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">182</td>
+<td align="right">181</td>
 <td><a href="https://github.com/DeM830"><img src="https://avatars.githubusercontent.com/u/91103860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeM830"><b>DeM830</b></a><br><sub>&#64;DeM830</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
+<td align="right">182</td>
 <td><a href="https://github.com/DiamondAurumFox"><img src="https://avatars.githubusercontent.com/u/206591936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiamondAurumFox"><b>Diamond</b></a><br><sub>&#64;DiamondAurumFox</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">184</td>
+<td align="right">183</td>
 <td><a href="https://github.com/marcusrawl"><img src="https://avatars.githubusercontent.com/u/46666363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcusrawl"><b>Marcus Rawlins</b></a><br><sub>&#64;marcusrawl</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">184</td>
 <td><a href="https://github.com/pchtt"><img src="https://avatars.githubusercontent.com/u/78408092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pchtt"><b>Peter Chai-Hong</b></a><br><sub>&#64;pchtt</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">185</td>
 <td><a href="https://github.com/Radz2399"><img src="https://avatars.githubusercontent.com/u/101842353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Radz2399"><b>Radha Sookan</b></a><br><sub>&#64;Radz2399</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">186</td>
 <td><a href="https://github.com/dmcken"><img src="https://avatars.githubusercontent.com/u/4503053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmcken"><b>David Mc Ken</b></a><br><sub>&#64;dmcken</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">102</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">187</td>
 <td><a href="https://github.com/totalkyos"><img src="https://avatars.githubusercontent.com/u/20483535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/totalkyos"><b>kai</b></a><br><sub>&#64;totalkyos</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">41</td>
 <td><sub>san juan , trinidad&amp;tobago</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
+<td align="right">188</td>
 <td><a href="https://github.com/anascnm"><img src="https://avatars.githubusercontent.com/u/69173106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anascnm"><b>Anastasia Mendoza</b></a><br><sub>&#64;anascnm</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">35</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">190</td>
+<td align="right">189</td>
 <td><a href="https://github.com/rishi-latchmepersad"><img src="https://avatars.githubusercontent.com/u/27012723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rishi-latchmepersad"><b>Rishi Latchmepersad</b></a><br><sub>&#64;rishi-latchmepersad</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">35</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">191</td>
+<td align="right">190</td>
 <td><a href="https://github.com/Saunders868"><img src="https://avatars.githubusercontent.com/u/89227450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saunders868"><b>Daniel Simeon Sedeq Saunders</b></a><br><sub>&#64;Saunders868</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">35</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">192</td>
+<td align="right">191</td>
 <td><a href="https://github.com/Trevy05"><img src="https://avatars.githubusercontent.com/u/75108349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trevy05"><b>Trevon Bevan Bernard</b></a><br><sub>&#64;Trevy05</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">31</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">193</td>
+<td align="right">192</td>
 <td><a href="https://github.com/Zaneeyboy"><img src="https://avatars.githubusercontent.com/u/40801075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zaneeyboy"><b>Zane Mohammed</b></a><br><sub>&#64;Zaneeyboy</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">27</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">194</td>
+<td align="right">193</td>
 <td><a href="https://github.com/Joshva02"><img src="https://avatars.githubusercontent.com/u/109680659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshva02"><b>Joshua Ramkissoon</b></a><br><sub>&#64;Joshva02</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">22</td>
 <td><sub>Trinidad And Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">195</td>
+<td align="right">194</td>
 <td><a href="https://github.com/adrifranCode"><img src="https://avatars.githubusercontent.com/u/28309219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrifranCode"><b>Adrien Francois</b></a><br><sub>&#64;adrifranCode</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">21</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">196</td>
+<td align="right">195</td>
 <td><a href="https://github.com/Jeremiahv8"><img src="https://avatars.githubusercontent.com/u/38777872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeremiahv8"><b>Jeremiah Cruickshank</b></a><br><sub>&#64;Jeremiahv8</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">21</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">197</td>
+<td align="right">196</td>
 <td><a href="https://github.com/natalie0b"><img src="https://avatars.githubusercontent.com/u/4860598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natalie0b"><b>Natalie OBrien</b></a><br><sub>&#64;natalie0b</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">20</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">198</td>
+<td align="right">197</td>
 <td><a href="https://github.com/coderGambit"><img src="https://avatars.githubusercontent.com/u/18357185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderGambit"><b>Rondell</b></a><br><sub>&#64;coderGambit</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">18</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">198</td>
 <td><a href="https://github.com/7german7"><img src="https://avatars.githubusercontent.com/u/60676823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7german7"><b>German Ceballos</b></a><br><sub>&#64;7german7</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">17</td>
 <td><sub>Trinidad y Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">199</td>
 <td><a href="https://github.com/tafittech"><img src="https://avatars.githubusercontent.com/u/92689165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tafittech"><b>Trevor K. Jemmott</b></a><br><sub>&#64;tafittech</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">17</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">200</td>
 <td><a href="https://github.com/NareshSeegobin"><img src="https://avatars.githubusercontent.com/u/33396127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NareshSeegobin"><b>Naresh Seegobin</b></a><br><sub>&#64;NareshSeegobin</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">201</td>
 <td><a href="https://github.com/shastri-singh"><img src="https://avatars.githubusercontent.com/u/47163259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shastri-singh"><b>Shastri Singh</b></a><br><sub>&#64;shastri-singh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">202</td>
 <td><a href="https://github.com/shilishalopez"><img src="https://avatars.githubusercontent.com/u/49790427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shilishalopez"><b>Shilisha Lopez</b></a><br><sub>&#64;shilishalopez</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">203</td>
 <td><a href="https://github.com/JesseETI"><img src="https://avatars.githubusercontent.com/u/13999827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JesseETI"><b>Jesse E.</b></a><br><sub>&#64;JesseETI</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">204</td>
 <td><a href="https://github.com/VirusLauncher"><img src="https://avatars.githubusercontent.com/u/59482589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VirusLauncher"><b>Kris Dookharan</b></a><br><sub>&#64;VirusLauncher</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">205</td>
 <td><a href="https://github.com/Desy23"><img src="https://avatars.githubusercontent.com/u/92610618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Desy23"><b>Destiny Williams</b></a><br><sub>&#64;Desy23</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">207</td>
+<td align="right">206</td>
 <td><a href="https://github.com/justbarran"><img src="https://avatars.githubusercontent.com/u/48329035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justbarran"><b>Christian Barran</b></a><br><sub>&#64;justbarran</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">208</td>
+<td align="right">207</td>
 <td><a href="https://github.com/0xNick404"><img src="https://avatars.githubusercontent.com/u/196350976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xNick404"><b>Nicholas Grimes</b></a><br><sub>&#64;0xNick404</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
+<td align="right">208</td>
 <td><a href="https://github.com/AnnaToussaint"><img src="https://avatars.githubusercontent.com/u/57022302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnnaToussaint"><b>Anna</b></a><br><sub>&#64;AnnaToussaint</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">210</td>
+<td align="right">209</td>
 <td><a href="https://github.com/JaleneA"><img src="https://avatars.githubusercontent.com/u/123189357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaleneA"><b>Jalene Is&#39;raell Armstrong</b></a><br><sub>&#64;JaleneA</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">210</td>
 <td><a href="https://github.com/Yanderei"><img src="https://avatars.githubusercontent.com/u/78420325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yanderei"><b>Raeann David</b></a><br><sub>&#64;Yanderei</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">211</td>
 <td><a href="https://github.com/datahaulic"><img src="https://avatars.githubusercontent.com/u/40499903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datahaulic"><b>datahaulic</b></a><br><sub>&#64;datahaulic</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">212</td>
 <td><a href="https://github.com/RyanChinSang"><img src="https://avatars.githubusercontent.com/u/11742002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanChinSang"><b>Ryan Chin Sang</b></a><br><sub>&#64;RyanChinSang</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">213</td>
 <td><a href="https://github.com/vishweshpattanaik"><img src="https://avatars.githubusercontent.com/u/157913321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vishweshpattanaik"><b>Vishwesh Pattanaik</b></a><br><sub>&#64;vishweshpattanaik</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">214</td>
 <td><a href="https://github.com/ZirconiumProgramme"><img src="https://avatars.githubusercontent.com/u/64219611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZirconiumProgramme"><b>Ryan Bramble</b></a><br><sub>&#64;ZirconiumProgramme</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">215</td>
 <td><a href="https://github.com/jamalnoel23"><img src="https://avatars.githubusercontent.com/u/148969764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamalnoel23"><b>Emmanuel Noel</b></a><br><sub>&#64;jamalnoel23</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>New York City, Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">216</td>
 <td><a href="https://github.com/kshep92"><img src="https://avatars.githubusercontent.com/u/3780572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kshep92"><b>Kevin</b></a><br><sub>&#64;kshep92</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">217</td>
 <td><a href="https://github.com/Nandagopal-cmd"><img src="https://avatars.githubusercontent.com/u/80858403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nandagopal-cmd"><b>Nandagopal</b></a><br><sub>&#64;Nandagopal-cmd</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Trinidad And Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">219</td>
+<td align="right">218</td>
 <td><a href="https://github.com/Primussigma"><img src="https://avatars.githubusercontent.com/u/13082215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Primussigma"><b>Jared Hamid</b></a><br><sub>&#64;Primussigma</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>San Fernando, Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">220</td>
+<td align="right">219</td>
 <td><a href="https://github.com/rantsh"><img src="https://avatars.githubusercontent.com/u/2931879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rantsh"><b>Roderick</b></a><br><sub>&#64;rantsh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">221</td>
+<td align="right">220</td>
 <td><a href="https://github.com/rmlsuperville"><img src="https://avatars.githubusercontent.com/u/57151460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmlsuperville"><b>Raphael Superville</b></a><br><sub>&#64;rmlsuperville</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">221</td>
 <td><a href="https://github.com/EmiWms"><img src="https://avatars.githubusercontent.com/u/43653622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmiWms"><b>Emily Williams</b></a><br><sub>&#64;EmiWms</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">222</td>
 <td><a href="https://github.com/mtalma"><img src="https://avatars.githubusercontent.com/u/1672761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtalma"><b>Matthew Talma</b></a><br><sub>&#64;mtalma</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">223</td>
 <td><a href="https://github.com/Shinu"><img src="https://avatars.githubusercontent.com/u/354131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shinu"><b>Shinu</b></a><br><sub>&#64;Shinu</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">224</td>
 <td><a href="https://github.com/ShivaniBh"><img src="https://avatars.githubusercontent.com/u/9790109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShivaniBh"><b>Shivani Bhagaloo</b></a><br><sub>&#64;ShivaniBh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">226</td>
+<td align="right">225</td>
 <td><a href="https://github.com/Ahzadel"><img src="https://avatars.githubusercontent.com/u/40410623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahzadel"><b>Aaron Bissoondial</b></a><br><sub>&#64;Ahzadel</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">227</td>
+<td align="right">226</td>
 <td><a href="https://github.com/ESBcode"><img src="https://avatars.githubusercontent.com/u/42975991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ESBcode"><b>DBcodezone</b></a><br><sub>&#64;ESBcode</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">228</td>
+<td align="right">227</td>
 <td><a href="https://github.com/SaleemVFX"><img src="https://avatars.githubusercontent.com/u/75439794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaleemVFX"><b>Saleem Ali</b></a><br><sub>&#64;SaleemVFX</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">229</td>
+<td align="right">228</td>
 <td><a href="https://github.com/ShyGuy2345"><img src="https://avatars.githubusercontent.com/u/244068625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShyGuy2345"><b>Shaya Karim</b></a><br><sub>&#64;ShyGuy2345</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">230</td>
+<td align="right">229</td>
 <td><a href="https://github.com/Somi-Project"><img src="https://avatars.githubusercontent.com/u/203526856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Somi-Project"><b>Somi</b></a><br><sub>&#64;Somi-Project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Trinidad And Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">231</td>
+<td align="right">230</td>
 <td><a href="https://github.com/TerrelBriggs"><img src="https://avatars.githubusercontent.com/u/37485244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TerrelBriggs"><b>Terrel</b></a><br><sub>&#64;TerrelBriggs</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">232</td>
+<td align="right">231</td>
 <td><a href="https://github.com/TheMicroMage"><img src="https://avatars.githubusercontent.com/u/5730821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheMicroMage"><b>Louis Samuel</b></a><br><sub>&#64;TheMicroMage</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">233</td>
+<td align="right">232</td>
 <td><a href="https://github.com/dextrrbriggs"><img src="https://avatars.githubusercontent.com/u/224538402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dextrrbriggs"><b>Dexter B Briggs</b></a><br><sub>&#64;dextrrbriggs</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Trinidad&amp;Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">234</td>
+<td align="right">233</td>
 <td><a href="https://github.com/ifusiontt"><img src="https://avatars.githubusercontent.com/u/46969088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ifusiontt"><b>iFusionTT</b></a><br><sub>&#64;ifusiontt</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">235</td>
+<td align="right">234</td>
 <td><a href="https://github.com/KerronPatram"><img src="https://avatars.githubusercontent.com/u/55157558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KerronPatram"><b>Kerron Patram</b></a><br><sub>&#64;KerronPatram</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>St. Augustine, Trinidad and Tobago.</sub></td>
 </tr>
 <tr>
-<td align="right">236</td>
+<td align="right">235</td>
 <td><a href="https://github.com/kitachan"><img src="https://avatars.githubusercontent.com/u/9448028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitachan"><b>Kitami Johnetty</b></a><br><sub>&#64;kitachan</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">236</td>
+<td><a href="https://github.com/Potatosinghh"><img src="https://avatars.githubusercontent.com/u/182569441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Potatosinghh"><b>Jordon Deonarinesingh</b></a><br><sub>&#64;Potatosinghh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Trinidad and Tobago</sub></td>

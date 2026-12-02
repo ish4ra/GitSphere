@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielShadrac"><b>Ouedraogo Fildouindé Ariel Shadrac</b></a><br><sub>&#64;ArielShadrac</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>40</b></td>
 <td align="right">78</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
@@ -352,45 +352,45 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/ao627515"><img src="https://avatars.githubusercontent.com/u/104501708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ao627515"><b>Abdoul Aziz Ouedraogo</b></a><br><sub>&#64;ao627515</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">78</td>
+<td><sub>Ouagadougou, Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/BoukaryDiallo"><img src="https://avatars.githubusercontent.com/u/163854543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoukaryDiallo"><b>Boukary DIALLO</b></a><br><sub>&#64;BoukaryDiallo</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">48</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/adamsoro0321"><img src="https://avatars.githubusercontent.com/u/88541758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamsoro0321"><b>Asbrain</b></a><br><sub>&#64;adamsoro0321</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">44</td>
 <td><sub>BURKINA FASO , Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/c3d-r1c"><img src="https://avatars.githubusercontent.com/u/53544671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c3d-r1c"><b>Wendemi Cedric Tertuis Tapsoba</b></a><br><sub>&#64;c3d-r1c</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">35</td>
 <td><sub>Burkina Faso, Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Demahrix"><img src="https://avatars.githubusercontent.com/u/28694956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Demahrix"><b>Zougouri Ahmed</b></a><br><sub>&#64;Demahrix</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">14</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Kodek-10"><img src="https://avatars.githubusercontent.com/u/212634139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kodek-10"><b>Israel Wa Nzambi NKUNA</b></a><br><sub>&#64;Kodek-10</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">11</td>
 <td><sub>Koudougou, Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/ao627515"><img src="https://avatars.githubusercontent.com/u/104501708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ao627515"><b>Abdoul Aziz Ouedraogo</b></a><br><sub>&#64;ao627515</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">78</td>
-<td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -5007,7 +5007,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 711 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 4 of 115 in round 1.
+- **Location discovery:** term 7 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

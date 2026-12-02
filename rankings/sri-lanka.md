@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/LK.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/LK.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralinojs"><b>neutralinojs/neutralinojs</b></a><br><sub>Portable and lightweight cross-platform desktop application development framework</sub></td>
-<td align="right"><b>8,699</b></td>
-<td align="right">555</td>
+<td align="right"><b>8,703</b></td>
+<td align="right">557</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/InukaAsith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InukaAsith/TwinDesk"><b>InukaAsith/TwinDesk</b></a><br><sub>All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notificat…</sub></td>
-<td align="right"><b>5,005</b></td>
-<td align="right">407</td>
+<td align="right"><b>5,313</b></td>
+<td align="right">437</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/lakinduakash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakinduakash/linux-wifi-hotspot"><b>lakinduakash/linux-wifi-hotspot</b></a><br><sub>Feature-rich wifi hotspot creator for Linux which provides both GUI and command-line interface. It is also able to crea…</sub></td>
-<td align="right"><b>4,465</b></td>
-<td align="right">397</td>
+<td align="right"><b>4,471</b></td>
+<td align="right">398</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -298,7 +298,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/All-Url-Uploader"><b>kalanakt/All-Url-Uploader</b></a><br><sub>A simple telegram Bot, Upload Media File&#124; video To telegram using the direct download link. (youtube, Mediafire, google…</sub></td>
 <td align="right"><b>538</b></td>
-<td align="right">1,092</td>
+<td align="right">1,093</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -669,7 +669,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/hmislk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmislk/hmis"><b>hmislk/hmis</b></a><br><sub>This is an Open Source Java EE based Hospital Information Management System</sub></td>
 <td align="right"><b>245</b></td>
-<td align="right">141</td>
+<td align="right">140</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -696,7 +696,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/januda-ui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/januda-ui/DRAGON-VPS-MANAGER"><b>januda-ui/DRAGON-VPS-MANAGER</b></a><br><sub>🐉 DRAGON VPS MANAGER 🐉</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>235</b></td>
 <td align="right">161</td>
 <td>Shell</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 219 stars; 125 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 219 stars; 132 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

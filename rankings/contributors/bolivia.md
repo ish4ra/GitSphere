@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 22 Nov 2026 | <a href="../../data/contributors/BO.json">JSON</a> |
+| 🟡 Provisional | **69** | 22 Nov 2026 | <a href="../../data/contributors/BO.json">JSON</a> |
 
 </div>
 
@@ -592,6 +592,15 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/Jorge234"><img src="https://avatars.githubusercontent.com/u/5343963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jorge234"><b>Jorge Campos</b></a><br><sub>&#64;Jorge234 · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/alvarosiles11"><img src="https://avatars.githubusercontent.com/u/61075383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarosiles11"><b>Alvaro Siles Estrada</b></a><br><sub>&#64;alvarosiles11 · 120 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -600,7 +609,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/darvein"><img src="https://avatars.githubusercontent.com/u/12852802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darvein"><b>Dennis Ruiz</b></a><br><sub>&#64;darvein · 58 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -609,7 +618,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/alepaco-maton"><img src="https://avatars.githubusercontent.com/u/51516015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alepaco-maton"><b>alepaco.maton</b></a><br><sub>&#64;alepaco-maton · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -618,7 +627,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/AleSalazar14"><img src="https://avatars.githubusercontent.com/u/189943320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleSalazar14"><b>Alexandra Cristal Salazar Gisberth</b></a><br><sub>&#64;AleSalazar14 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -627,7 +636,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/sandorclavijo"><img src="https://avatars.githubusercontent.com/u/11720900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandorclavijo"><b>Jose Sandor Clavijo Aguilar</b></a><br><sub>&#64;sandorclavijo · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -642,7 +651,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 87 of 407 discovered developers (320 awaiting measurement).
+- **Measured:** 90 of 407 discovered developers (317 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 125 in round 1.

@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f"><b>Fatih Kadir Akın</b></a><br><sub>&#64;f</sub></td>
-<td align="right"><b>11,827</b></td>
+<td align="right"><b>11,847</b></td>
 <td align="right">314</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/fatih"><img src="https://avatars.githubusercontent.com/u/438920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatih"><b>Fatih Arslan</b></a><br><sub>&#64;fatih</sub></td>
-<td align="right"><b>9,118</b></td>
+<td align="right"><b>9,121</b></td>
 <td align="right">66</td>
 <td><sub>Ankara, TR</sub></td>
 </tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/hakanyalcinkaya"><img src="https://avatars.githubusercontent.com/u/3310562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hakanyalcinkaya"><b>Hakan Yalcinkaya</b></a><br><sub>&#64;hakanyalcinkaya</sub></td>
-<td align="right"><b>4,841</b></td>
+<td align="right"><b>4,837</b></td>
 <td align="right">12</td>
 <td><sub>Istanbul</sub></td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/VB10"><img src="https://avatars.githubusercontent.com/u/17102578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VB10"><b>Veli Bacik</b></a><br><sub>&#64;VB10</sub></td>
-<td align="right"><b>3,433</b></td>
+<td align="right"><b>3,434</b></td>
 <td align="right">339</td>
 <td><sub>İstanbul</sub></td>
 </tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/AykutSarac"><img src="https://avatars.githubusercontent.com/u/47941171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AykutSarac"><b>Aykut Saraç</b></a><br><sub>&#64;AykutSarac</sub></td>
-<td align="right"><b>1,403</b></td>
+<td align="right"><b>1,401</b></td>
 <td align="right">24</td>
 <td><sub>Turkey</sub></td>
 </tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/yusufipk"><img src="https://avatars.githubusercontent.com/u/69052962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusufipk"><b>Yusuf İpek</b></a><br><sub>&#64;yusufipk</sub></td>
-<td align="right"><b>1,223</b></td>
+<td align="right"><b>1,226</b></td>
 <td align="right">39</td>
 <td><sub>Istanbul</sub></td>
 </tr>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/kgnio"><img src="https://avatars.githubusercontent.com/u/224311877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kgnio"><b>OĞULKAĞAN MAMAK</b></a><br><sub>&#64;kgnio</sub></td>
-<td align="right"><b>1,088</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">25</td>
 <td><sub>Turkey</sub></td>
 </tr>
@@ -766,7 +766,7 @@
 <tr>
 <td align="right">107</td>
 <td><a href="https://github.com/ardatan"><img src="https://avatars.githubusercontent.com/u/20847995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ardatan"><b>Arda TANRIKULU</b></a><br><sub>&#64;ardatan</sub></td>
-<td align="right"><b>790</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">161</td>
 <td><sub>Karşıyaka, İzmir, Türkiye</sub></td>
 </tr>
@@ -870,17 +870,17 @@
 </tr>
 <tr>
 <td align="right">122</td>
-<td><a href="https://github.com/Rapter1990"><img src="https://avatars.githubusercontent.com/u/19342017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rapter1990"><b>Sercan Noyan Germiyanoğlu</b></a><br><sub>&#64;Rapter1990</sub></td>
-<td align="right"><b>711</b></td>
-<td align="right">122</td>
-<td><sub>Ankara, Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
 <td><a href="https://github.com/yusufyilmazfr"><img src="https://avatars.githubusercontent.com/u/43035417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusufyilmazfr"><b>Yusuf Yılmaz</b></a><br><sub>&#64;yusufyilmazfr</sub></td>
 <td align="right"><b>711</b></td>
 <td align="right">41</td>
 <td><sub>Istanbul</sub></td>
+</tr>
+<tr>
+<td align="right">123</td>
+<td><a href="https://github.com/Rapter1990"><img src="https://avatars.githubusercontent.com/u/19342017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rapter1990"><b>Sercan Noyan Germiyanoğlu</b></a><br><sub>&#64;Rapter1990</sub></td>
+<td align="right"><b>710</b></td>
+<td align="right">122</td>
+<td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
 <td align="right">124</td>
@@ -1081,7 +1081,7 @@
 <tr>
 <td align="right">152</td>
 <td><a href="https://github.com/seyhunak"><img src="https://avatars.githubusercontent.com/u/170820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seyhunak"><b>Seyhun Akyürek</b></a><br><sub>&#64;seyhunak</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">75</td>
 <td><sub>Turkiye</sub></td>
 </tr>
@@ -1101,17 +1101,17 @@
 </tr>
 <tr>
 <td align="right">155</td>
-<td><a href="https://github.com/askn"><img src="https://avatars.githubusercontent.com/u/632820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/askn"><b>Aşkın Gedik</b></a><br><sub>&#64;askn</sub></td>
-<td align="right"><b>583</b></td>
-<td align="right">13</td>
-<td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">156</td>
 <td><a href="https://github.com/halitkalayci"><img src="https://avatars.githubusercontent.com/u/59770497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halitkalayci"><b>Halit Enes Kalaycı</b></a><br><sub>&#64;halitkalayci</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">158</td>
 <td><sub>Istanbul</sub></td>
+</tr>
+<tr>
+<td align="right">156</td>
+<td><a href="https://github.com/askn"><img src="https://avatars.githubusercontent.com/u/632820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/askn"><b>Aşkın Gedik</b></a><br><sub>&#64;askn</sub></td>
+<td align="right"><b>582</b></td>
+<td align="right">13</td>
+<td><sub>Turkey</sub></td>
 </tr>
 <tr>
 <td align="right">157</td>
@@ -1311,318 +1311,318 @@
 </tr>
 <tr>
 <td align="right">185</td>
+<td><a href="https://github.com/erkamyaman"><img src="https://avatars.githubusercontent.com/u/88717125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erkamyaman"><b>erKam</b></a><br><sub>&#64;erkamyaman</sub></td>
+<td align="right"><b>509</b></td>
+<td align="right">87</td>
+<td><sub>Istanbul 🇹🇷</sub></td>
+</tr>
+<tr>
+<td align="right">186</td>
 <td><a href="https://github.com/Gadaffi508"><img src="https://avatars.githubusercontent.com/u/121219831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gadaffi508"><b>Yusuf</b></a><br><sub>&#64;Gadaffi508</sub></td>
 <td align="right"><b>508</b></td>
 <td align="right">85</td>
 <td><sub>Türkiye, Samsun</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">187</td>
 <td><a href="https://github.com/zinkxx"><img src="https://avatars.githubusercontent.com/u/129689978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zinkxx"><b>Said Kaya</b></a><br><sub>&#64;zinkxx</sub></td>
 <td align="right"><b>501</b></td>
 <td align="right">28</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">188</td>
 <td><a href="https://github.com/gorkemsandikci"><img src="https://avatars.githubusercontent.com/u/88813223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gorkemsandikci"><b>Gorkem Sandikci</b></a><br><sub>&#64;gorkemsandikci</sub></td>
 <td align="right"><b>500</b></td>
 <td align="right">53</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">189</td>
 <td><a href="https://github.com/AltintoprakBeyza"><img src="https://avatars.githubusercontent.com/u/77847774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AltintoprakBeyza"><b>Beyza Altıntoprak</b></a><br><sub>&#64;AltintoprakBeyza</sub></td>
 <td align="right"><b>498</b></td>
 <td align="right">22</td>
 <td><sub>Kocaeli,Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
+<td align="right">190</td>
 <td><a href="https://github.com/ahmetaa"><img src="https://avatars.githubusercontent.com/u/2437047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmetaa"><b>Ahmet A. Akın</b></a><br><sub>&#64;ahmetaa</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">35</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">190</td>
+<td align="right">191</td>
 <td><a href="https://github.com/pelinhangisi"><img src="https://avatars.githubusercontent.com/u/96151920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pelinhangisi"><b>Pelin Hangişi</b></a><br><sub>&#64;pelinhangisi</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">20</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">191</td>
+<td align="right">192</td>
 <td><a href="https://github.com/monatis"><img src="https://avatars.githubusercontent.com/u/18634956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monatis"><b>M. Yusuf Sarıgöz</b></a><br><sub>&#64;monatis</sub></td>
 <td align="right"><b>496</b></td>
 <td align="right">52</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">192</td>
+<td align="right">193</td>
 <td><a href="https://github.com/melihbodur"><img src="https://avatars.githubusercontent.com/u/75432070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melihbodur"><b>Melih Bodur</b></a><br><sub>&#64;melihbodur</sub></td>
 <td align="right"><b>496</b></td>
 <td align="right">11</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">193</td>
+<td align="right">194</td>
 <td><a href="https://github.com/alerque"><img src="https://avatars.githubusercontent.com/u/173595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alerque"><b>Caleb Maclennan</b></a><br><sub>&#64;alerque</sub></td>
 <td align="right"><b>494</b></td>
 <td align="right">551</td>
 <td><sub>İzmir, Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">194</td>
+<td align="right">195</td>
 <td><a href="https://github.com/ademduran"><img src="https://avatars.githubusercontent.com/u/96865261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ademduran"><b>Adem Duran</b></a><br><sub>&#64;ademduran</sub></td>
 <td align="right"><b>487</b></td>
 <td align="right">7</td>
 <td><sub>Türkiye, Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">195</td>
+<td align="right">196</td>
 <td><a href="https://github.com/SelimEminoglu61"><img src="https://avatars.githubusercontent.com/u/56717476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SelimEminoglu61"><b>Selim Eminoğlu</b></a><br><sub>&#64;SelimEminoglu61</sub></td>
 <td align="right"><b>482</b></td>
 <td align="right">22</td>
 <td><sub>İzmir,Torbalı</sub></td>
 </tr>
 <tr>
-<td align="right">196</td>
+<td align="right">197</td>
 <td><a href="https://github.com/burakberber"><img src="https://avatars.githubusercontent.com/u/25597808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burakberber"><b>Burak Berber</b></a><br><sub>&#64;burakberber</sub></td>
 <td align="right"><b>480</b></td>
 <td align="right">13</td>
 <td><sub>izmir</sub></td>
 </tr>
 <tr>
-<td align="right">197</td>
+<td align="right">198</td>
 <td><a href="https://github.com/mq1n"><img src="https://avatars.githubusercontent.com/u/22681718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mq1n"><b>Koray</b></a><br><sub>&#64;mq1n</sub></td>
 <td align="right"><b>479</b></td>
 <td align="right">55</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">198</td>
+<td align="right">199</td>
 <td><a href="https://github.com/waroi"><img src="https://avatars.githubusercontent.com/u/3173292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waroi"><b>Varol Maksutoğlu</b></a><br><sub>&#64;waroi</sub></td>
 <td align="right"><b>478</b></td>
 <td align="right">89</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">200</td>
 <td><a href="https://github.com/a0m0rajab"><img src="https://avatars.githubusercontent.com/u/18273833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a0m0rajab"><b>Abdurrahman Rajab</b></a><br><sub>&#64;a0m0rajab</sub></td>
 <td align="right"><b>476</b></td>
 <td align="right">191</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">201</td>
+<td><a href="https://github.com/alpkeskin"><img src="https://avatars.githubusercontent.com/u/49457057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alpkeskin"><b>Alp</b></a><br><sub>&#64;alpkeskin</sub></td>
+<td align="right"><b>476</b></td>
+<td align="right">22</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">202</td>
 <td><a href="https://github.com/SELIMCNR"><img src="https://avatars.githubusercontent.com/u/90525336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SELIMCNR"><b>Selim Çınar</b></a><br><sub>&#64;SELIMCNR</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">352</td>
 <td><sub>Kahramanmaraş/Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
-<td><a href="https://github.com/alpkeskin"><img src="https://avatars.githubusercontent.com/u/49457057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alpkeskin"><b>Alp</b></a><br><sub>&#64;alpkeskin</sub></td>
-<td align="right"><b>475</b></td>
-<td align="right">22</td>
-<td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><a href="https://github.com/meyusufdemirci"><img src="https://avatars.githubusercontent.com/u/15861353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meyusufdemirci"><b>Yusuf Demirci</b></a><br><sub>&#64;meyusufdemirci</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">25</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">204</td>
 <td><a href="https://github.com/ramazansancar"><img src="https://avatars.githubusercontent.com/u/8878055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramazansancar"><b>Ramazan Sancar</b></a><br><sub>&#64;ramazansancar</sub></td>
 <td align="right"><b>470</b></td>
 <td align="right">359</td>
 <td><sub>Manisa, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">205</td>
 <td><a href="https://github.com/onuratakan"><img src="https://avatars.githubusercontent.com/u/41792982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onuratakan"><b>Onur ULUSOY</b></a><br><sub>&#64;onuratakan</sub></td>
 <td align="right"><b>469</b></td>
 <td align="right">711</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">206</td>
 <td><a href="https://github.com/3nesdeniz"><img src="https://avatars.githubusercontent.com/u/142517728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3nesdeniz"><b>Enes Deniz</b></a><br><sub>&#64;3nesdeniz</sub></td>
 <td align="right"><b>469</b></td>
 <td align="right">43</td>
 <td><sub>Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">207</td>
 <td><a href="https://github.com/ignis-sec"><img src="https://avatars.githubusercontent.com/u/16636092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignis-sec"><b>Ata Hakçıl</b></a><br><sub>&#64;ignis-sec</sub></td>
 <td align="right"><b>467</b></td>
 <td align="right">58</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">207</td>
+<td align="right">208</td>
 <td><a href="https://github.com/kalismeras61"><img src="https://avatars.githubusercontent.com/u/246747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalismeras61"><b>Yasin ilhan</b></a><br><sub>&#64;kalismeras61</sub></td>
 <td align="right"><b>466</b></td>
 <td align="right">123</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">208</td>
+<td align="right">209</td>
 <td><a href="https://github.com/ugurarici"><img src="https://avatars.githubusercontent.com/u/3079639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugurarici"><b>Uğur Arıcı</b></a><br><sub>&#64;ugurarici</sub></td>
 <td align="right"><b>464</b></td>
 <td align="right">63</td>
 <td><sub>İstanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
+<td align="right">210</td>
 <td><a href="https://github.com/besimaltnok"><img src="https://avatars.githubusercontent.com/u/4296962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/besimaltnok"><b>Besim ALTINOK</b></a><br><sub>&#64;besimaltnok</sub></td>
 <td align="right"><b>463</b></td>
 <td align="right">83</td>
 <td><sub>Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">210</td>
+<td align="right">211</td>
 <td><a href="https://github.com/canbula"><img src="https://avatars.githubusercontent.com/u/5307181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/canbula"><b>Bora Canbula</b></a><br><sub>&#64;canbula</sub></td>
 <td align="right"><b>461</b></td>
 <td align="right">33</td>
 <td><sub>Manisa, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">212</td>
 <td><a href="https://github.com/alikoker"><img src="https://avatars.githubusercontent.com/u/3333453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alikoker"><b>Muhammet Ali Köker</b></a><br><sub>&#64;alikoker</sub></td>
 <td align="right"><b>458</b></td>
 <td align="right">23</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">213</td>
 <td><a href="https://github.com/EnginKARATAS"><img src="https://avatars.githubusercontent.com/u/43602725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnginKARATAS"><b>Engin Karataş</b></a><br><sub>&#64;EnginKARATAS</sub></td>
 <td align="right"><b>455</b></td>
 <td align="right">120</td>
 <td><sub>Gebze, Kocaeli, Turkiye</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">214</td>
 <td><a href="https://github.com/jonhealy1"><img src="https://avatars.githubusercontent.com/u/19381236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonhealy1"><b>Jonathan Healy</b></a><br><sub>&#64;jonhealy1</sub></td>
 <td align="right"><b>455</b></td>
 <td align="right">91</td>
 <td><sub>Antalya</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">215</td>
 <td><a href="https://github.com/mkiziltay"><img src="https://avatars.githubusercontent.com/u/85419797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkiziltay"><b>Mustafa KIZILTAY</b></a><br><sub>&#64;mkiziltay</sub></td>
 <td align="right"><b>454</b></td>
 <td align="right">44</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">216</td>
 <td><a href="https://github.com/enespolat25"><img src="https://avatars.githubusercontent.com/u/37534266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enespolat25"><b>Enes Polat</b></a><br><sub>&#64;enespolat25</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">341</td>
 <td><sub>Erzurum</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">217</td>
 <td><a href="https://github.com/nuranferhan"><img src="https://avatars.githubusercontent.com/u/180338337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nuranferhan"><b>Ferhan</b></a><br><sub>&#64;nuranferhan</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">37</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">218</td>
 <td><a href="https://github.com/utkuali"><img src="https://avatars.githubusercontent.com/u/57073765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utkuali"><b>utkuali</b></a><br><sub>&#64;utkuali</sub></td>
 <td align="right"><b>447</b></td>
 <td align="right">27</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">219</td>
 <td><a href="https://github.com/sinanurun"><img src="https://avatars.githubusercontent.com/u/16632800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinanurun"><b>Sinan URUN</b></a><br><sub>&#64;sinanurun</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">90</td>
 <td><sub>izmir</sub></td>
 </tr>
 <tr>
-<td align="right">219</td>
+<td align="right">220</td>
 <td><a href="https://github.com/Mariam-amhan"><img src="https://avatars.githubusercontent.com/u/198496532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mariam-amhan"><b>Mariam Amhan</b></a><br><sub>&#64;Mariam-amhan</sub></td>
 <td align="right"><b>441</b></td>
 <td align="right">5</td>
 <td><sub>Mersin, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">220</td>
+<td align="right">221</td>
 <td><a href="https://github.com/enesbayyram"><img src="https://avatars.githubusercontent.com/u/81428286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enesbayyram"><b>Enes Bayram</b></a><br><sub>&#64;enesbayyram</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">23</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">221</td>
+<td align="right">222</td>
 <td><a href="https://github.com/okannako"><img src="https://avatars.githubusercontent.com/u/73176377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okannako"><b>NakoTurk</b></a><br><sub>&#64;okannako</sub></td>
 <td align="right"><b>436</b></td>
 <td align="right">135</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">223</td>
 <td><a href="https://github.com/ihsandagci"><img src="https://avatars.githubusercontent.com/u/67709028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihsandagci"><b>İHSAN DAĞCI</b></a><br><sub>&#64;ihsandagci</sub></td>
 <td align="right"><b>436</b></td>
 <td align="right">1</td>
 <td><sub>ÇORUM TURKEY</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">224</td>
 <td><a href="https://github.com/roktas"><img src="https://avatars.githubusercontent.com/u/47842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roktas"><b>Recai Oktaş</b></a><br><sub>&#64;roktas</sub></td>
 <td align="right"><b>431</b></td>
 <td align="right">32</td>
 <td><sub>Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">225</td>
 <td><a href="https://github.com/barissaslan"><img src="https://avatars.githubusercontent.com/u/16521421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barissaslan"><b>Barış Aslan</b></a><br><sub>&#64;barissaslan</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">33</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">226</td>
 <td><a href="https://github.com/hwpplayer1"><img src="https://avatars.githubusercontent.com/u/9614451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hwpplayer1"><b>Mert Gör 🇹🇷🦋☝</b></a><br><sub>&#64;hwpplayer1</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">116</td>
 <td><sub>İstanbul , Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">226</td>
+<td align="right">227</td>
 <td><a href="https://github.com/the-teacher"><img src="https://avatars.githubusercontent.com/u/496713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-teacher"><b>Ilya N. Zykin</b></a><br><sub>&#64;the-teacher</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">48</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">227</td>
+<td align="right">228</td>
 <td><a href="https://github.com/Ardakilic"><img src="https://avatars.githubusercontent.com/u/2063957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ardakilic"><b>Arda Kılıçdağı</b></a><br><sub>&#64;Ardakilic</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">192</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">228</td>
+<td align="right">229</td>
 <td><a href="https://github.com/enestoy"><img src="https://avatars.githubusercontent.com/u/79420918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enestoy"><b>enes</b></a><br><sub>&#64;enestoy</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">76</td>
 <td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">229</td>
-<td><a href="https://github.com/delirehberi"><img src="https://avatars.githubusercontent.com/u/803964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delirehberi"><b>Emre YILMAZ</b></a><br><sub>&#64;delirehberi</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">54</td>
-<td><sub>Izmir, Turkey</sub></td>
 </tr>
 <tr>
 <td align="right">230</td>
@@ -1633,388 +1633,388 @@
 </tr>
 <tr>
 <td align="right">231</td>
+<td><a href="https://github.com/delirehberi"><img src="https://avatars.githubusercontent.com/u/803964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delirehberi"><b>Emre YILMAZ</b></a><br><sub>&#64;delirehberi</sub></td>
+<td align="right"><b>425</b></td>
+<td align="right">54</td>
+<td><sub>Izmir, Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">232</td>
 <td><a href="https://github.com/hootanht"><img src="https://avatars.githubusercontent.com/u/27281206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hootanht"><b>Hootan Hemmati</b></a><br><sub>&#64;hootanht</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">113</td>
 <td><sub>kutahya</sub></td>
 </tr>
 <tr>
-<td align="right">232</td>
+<td align="right">233</td>
 <td><a href="https://github.com/sercaneraslan"><img src="https://avatars.githubusercontent.com/u/330566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sercaneraslan"><b>Sercan Eraslan</b></a><br><sub>&#64;sercaneraslan</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">19</td>
 <td><sub>Istanbul / Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">233</td>
+<td align="right">234</td>
 <td><a href="https://github.com/muratkazma0"><img src="https://avatars.githubusercontent.com/u/154098001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratkazma0"><b>Murat Kazma</b></a><br><sub>&#64;muratkazma0</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">23</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">234</td>
+<td align="right">235</td>
 <td><a href="https://github.com/Adem68"><img src="https://avatars.githubusercontent.com/u/21019611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adem68"><b>Adem Özcan</b></a><br><sub>&#64;Adem68</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">20</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">235</td>
+<td align="right">236</td>
 <td><a href="https://github.com/nisaefendioglu"><img src="https://avatars.githubusercontent.com/u/48391281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nisaefendioglu"><b>Nisa Efendioğlu</b></a><br><sub>&#64;nisaefendioglu</sub></td>
 <td align="right"><b>421</b></td>
 <td align="right">61</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">236</td>
+<td align="right">237</td>
 <td><a href="https://github.com/fuatkina"><img src="https://avatars.githubusercontent.com/u/47318027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fuatkina"><b>M. Fuat Kına</b></a><br><sub>&#64;fuatkina</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">19</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">237</td>
+<td align="right">238</td>
 <td><a href="https://github.com/mesutpiskin"><img src="https://avatars.githubusercontent.com/u/3519662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mesutpiskin"><b>Mesut Pişkin</b></a><br><sub>&#64;mesutpiskin</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">42</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">238</td>
+<td align="right">239</td>
 <td><a href="https://github.com/AlicanAkkus"><img src="https://avatars.githubusercontent.com/u/6232654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlicanAkkus"><b>Alican Akkuş</b></a><br><sub>&#64;AlicanAkkus</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">166</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">239</td>
+<td align="right">240</td>
 <td><a href="https://github.com/furkanevin"><img src="https://avatars.githubusercontent.com/u/109925130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/furkanevin"><b>Furkan Evin</b></a><br><sub>&#64;furkanevin</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">69</td>
 <td><sub>İzmir</sub></td>
 </tr>
 <tr>
-<td align="right">240</td>
+<td align="right">241</td>
 <td><a href="https://github.com/mukk38"><img src="https://avatars.githubusercontent.com/u/13981987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mukk38"><b>Mustafa Karakaya</b></a><br><sub>&#64;mukk38</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">33</td>
 <td><sub>Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">241</td>
+<td align="right">242</td>
 <td><a href="https://github.com/ezgiturali"><img src="https://avatars.githubusercontent.com/u/59027030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezgiturali"><b>Ezgi Turalı</b></a><br><sub>&#64;ezgiturali</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">14</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">242</td>
+<td align="right">243</td>
 <td><a href="https://github.com/cangokceaslan"><img src="https://avatars.githubusercontent.com/u/48398625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cangokceaslan"><b>Can Gökçeaslan</b></a><br><sub>&#64;cangokceaslan</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">59</td>
 <td><sub>Istanbul / Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">244</td>
 <td><a href="https://github.com/stalhakaradayi"><img src="https://avatars.githubusercontent.com/u/77502778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stalhakaradayi"><b>Şükrü Talha Karadayı</b></a><br><sub>&#64;stalhakaradayi</sub></td>
 <td align="right"><b>410</b></td>
 <td align="right">7</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">245</td>
 <td><a href="https://github.com/cagritaskn"><img src="https://avatars.githubusercontent.com/u/98661878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cagritaskn"><b>Çağrı Taşkın</b></a><br><sub>&#64;cagritaskn</sub></td>
 <td align="right"><b>410</b></td>
 <td align="right">4</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">246</td>
 <td><a href="https://github.com/alperhankendi"><img src="https://avatars.githubusercontent.com/u/928845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alperhankendi"><b>Alper Hankendi</b></a><br><sub>&#64;alperhankendi</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">65</td>
 <td><sub>Turkey,Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">247</td>
 <td><a href="https://github.com/alirizaadiyahsi"><img src="https://avatars.githubusercontent.com/u/4375000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alirizaadiyahsi"><b>alirizaadiyahsi</b></a><br><sub>&#64;alirizaadiyahsi</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">76</td>
 <td><sub>İstanbul, TÜRKİYE</sub></td>
 </tr>
 <tr>
-<td align="right">247</td>
+<td align="right">248</td>
 <td><a href="https://github.com/ergenekonyigit"><img src="https://avatars.githubusercontent.com/u/7110136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergenekonyigit"><b>Ergenekon Yiğit</b></a><br><sub>&#64;ergenekonyigit</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">96</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">248</td>
+<td align="right">249</td>
 <td><a href="https://github.com/ahmettekce"><img src="https://avatars.githubusercontent.com/u/57984699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmettekce"><b>Ahmet Tekçe</b></a><br><sub>&#64;ahmettekce</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">10</td>
 <td><sub>Gaziantep</sub></td>
 </tr>
 <tr>
-<td align="right">249</td>
+<td align="right">250</td>
 <td><a href="https://github.com/ardamoustafa1"><img src="https://avatars.githubusercontent.com/u/233561772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ardamoustafa1"><b>Arda</b></a><br><sub>&#64;ardamoustafa1</sub></td>
 <td align="right"><b>403</b></td>
 <td align="right">51</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">251</td>
 <td><a href="https://github.com/alicalimli"><img src="https://avatars.githubusercontent.com/u/79793867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alicalimli"><b>Ali 🎯</b></a><br><sub>&#64;alicalimli</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">36</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">252</td>
 <td><a href="https://github.com/Necoo33"><img src="https://avatars.githubusercontent.com/u/105949709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Necoo33"><b>Necdet Arda Etiman</b></a><br><sub>&#64;Necoo33</sub></td>
 <td align="right"><b>401</b></td>
 <td align="right">35</td>
 <td><sub>Mersin, Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">253</td>
 <td><a href="https://github.com/Acanguven"><img src="https://avatars.githubusercontent.com/u/987174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acanguven"><b>Ahmet Can Güven</b></a><br><sub>&#64;Acanguven</sub></td>
 <td align="right"><b>400</b></td>
 <td align="right">97</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">253</td>
+<td align="right">254</td>
 <td><a href="https://github.com/riza"><img src="https://avatars.githubusercontent.com/u/2565849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riza"><b>Rıza Sabuncu</b></a><br><sub>&#64;riza</sub></td>
 <td align="right"><b>400</b></td>
 <td align="right">58</td>
 <td><sub>İzmir, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">254</td>
+<td align="right">255</td>
 <td><a href="https://github.com/sametcn99"><img src="https://avatars.githubusercontent.com/u/57061347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sametcn99"><b>sametcn99</b></a><br><sub>&#64;sametcn99</sub></td>
 <td align="right"><b>399</b></td>
 <td align="right">86</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">255</td>
+<td align="right">256</td>
 <td><a href="https://github.com/isilkiziltas"><img src="https://avatars.githubusercontent.com/u/122035125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isilkiziltas"><b>ışıl</b></a><br><sub>&#64;isilkiziltas</sub></td>
 <td align="right"><b>399</b></td>
 <td align="right">23</td>
 <td><sub>Denizli/Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">256</td>
+<td align="right">257</td>
 <td><a href="https://github.com/BunyaminYavuz"><img src="https://avatars.githubusercontent.com/u/91992194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BunyaminYavuz"><b>BunyaminYavuz</b></a><br><sub>&#64;BunyaminYavuz</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">31</td>
 <td><sub>Antalya/Turkiye</sub></td>
 </tr>
 <tr>
-<td align="right">257</td>
+<td align="right">258</td>
 <td><a href="https://github.com/fatihhayri"><img src="https://avatars.githubusercontent.com/u/759429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatihhayri"><b>Fatih</b></a><br><sub>&#64;fatihhayri</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">38</td>
 <td><sub>istanbul, turkey</sub></td>
 </tr>
 <tr>
-<td align="right">258</td>
+<td align="right">259</td>
 <td><a href="https://github.com/huseyinozkilic"><img src="https://avatars.githubusercontent.com/u/529384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseyinozkilic"><b>Hakan Huseyin ÖZKILIÇ</b></a><br><sub>&#64;huseyinozkilic</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">222</td>
 <td><sub>Istanbul, Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">260</td>
 <td><a href="https://github.com/keyvanarasteh"><img src="https://avatars.githubusercontent.com/u/16303698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keyvanarasteh"><b>Keyvan Arasteh</b></a><br><sub>&#64;keyvanarasteh</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">129</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">261</td>
 <td><a href="https://github.com/yigitesmen"><img src="https://avatars.githubusercontent.com/u/85165343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yigitesmen"><b>Yigit Esmen</b></a><br><sub>&#64;yigitesmen</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">8</td>
 <td><sub>Izmir / Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">261</td>
+<td align="right">262</td>
 <td><a href="https://github.com/haslan82"><img src="https://avatars.githubusercontent.com/u/159720507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haslan82"><b>Hüseyin ASLAN</b></a><br><sub>&#64;haslan82</sub></td>
 <td align="right"><b>388</b></td>
 <td align="right">60</td>
 <td><sub>Beykoz / İSTANBUL</sub></td>
 </tr>
 <tr>
-<td align="right">262</td>
+<td align="right">263</td>
 <td><a href="https://github.com/damla"><img src="https://avatars.githubusercontent.com/u/24878421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damla"><b>Damla Köksal</b></a><br><sub>&#64;damla</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">74</td>
 <td><sub>İstanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">263</td>
+<td align="right">264</td>
 <td><a href="https://github.com/okandavut"><img src="https://avatars.githubusercontent.com/u/10600157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okandavut"><b>Okan DAVUT</b></a><br><sub>&#64;okandavut</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">40</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">264</td>
+<td align="right">265</td>
 <td><a href="https://github.com/BaranDoganbas"><img src="https://avatars.githubusercontent.com/u/117115257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaranDoganbas"><b>Baran Doğanbaş</b></a><br><sub>&#64;BaranDoganbas</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">16</td>
 <td><sub>Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">265</td>
+<td align="right">266</td>
 <td><a href="https://github.com/0xgirl"><img src="https://avatars.githubusercontent.com/u/9673933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xgirl"><b>girl</b></a><br><sub>&#64;0xgirl</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">252</td>
 <td><sub>izmir</sub></td>
 </tr>
 <tr>
-<td align="right">266</td>
+<td align="right">267</td>
 <td><a href="https://github.com/ruwiss"><img src="https://avatars.githubusercontent.com/u/115001323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruwiss"><b>Ömer</b></a><br><sub>&#64;ruwiss</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">93</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">267</td>
+<td align="right">268</td>
 <td><a href="https://github.com/EbiAraz"><img src="https://avatars.githubusercontent.com/u/189632741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EbiAraz"><b>Ebi Mhmdli</b></a><br><sub>&#64;EbiAraz</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">40</td>
 <td><sub>Istanbul/Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">268</td>
+<td align="right">269</td>
 <td><a href="https://github.com/EngincanV"><img src="https://avatars.githubusercontent.com/u/43685404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngincanV"><b>Engincan VESKE</b></a><br><sub>&#64;EngincanV</sub></td>
 <td align="right"><b>384</b></td>
 <td align="right">67</td>
 <td><sub>Mugla / Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">269</td>
+<td align="right">270</td>
 <td><a href="https://github.com/2800mhz"><img src="https://avatars.githubusercontent.com/u/77337509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2800mhz"><b>2.8Ghz</b></a><br><sub>&#64;2800mhz</sub></td>
 <td align="right"><b>384</b></td>
 <td align="right">14</td>
 <td><sub>İzmir,Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">271</td>
 <td><a href="https://github.com/Blind-Striker"><img src="https://avatars.githubusercontent.com/u/1965259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blind-Striker"><b>Deniz İrgin</b></a><br><sub>&#64;Blind-Striker</sub></td>
 <td align="right"><b>383</b></td>
 <td align="right">55</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">271</td>
+<td align="right">272</td>
 <td><a href="https://github.com/TheLastKhan"><img src="https://avatars.githubusercontent.com/u/114807524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheLastKhan"><b>Hakan Sinal</b></a><br><sub>&#64;TheLastKhan</sub></td>
 <td align="right"><b>383</b></td>
 <td align="right">28</td>
 <td><sub>İzmir</sub></td>
 </tr>
 <tr>
-<td align="right">272</td>
+<td align="right">273</td>
 <td><a href="https://github.com/altudev"><img src="https://avatars.githubusercontent.com/u/58302049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altudev"><b>Alper Tunga</b></a><br><sub>&#64;altudev</sub></td>
 <td align="right"><b>380</b></td>
 <td align="right">45</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">273</td>
+<td align="right">274</td>
 <td><a href="https://github.com/ebicoglu"><img src="https://avatars.githubusercontent.com/u/9526587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebicoglu"><b>Alper Ebiçoğlu</b></a><br><sub>&#64;ebicoglu</sub></td>
 <td align="right"><b>379</b></td>
 <td align="right">49</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">274</td>
+<td align="right">275</td>
 <td><a href="https://github.com/ozcanyarimdunya"><img src="https://avatars.githubusercontent.com/u/12237463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozcanyarimdunya"><b>ÖZCAN YARIMDÜNYA</b></a><br><sub>&#64;ozcanyarimdunya</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">136</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">275</td>
+<td align="right">276</td>
 <td><a href="https://github.com/besimgurpinar"><img src="https://avatars.githubusercontent.com/u/66904611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/besimgurpinar"><b>Besim Gürpınar</b></a><br><sub>&#64;besimgurpinar</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">95</td>
 <td><sub>Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">276</td>
+<td align="right">277</td>
 <td><a href="https://github.com/MehmetBozkir"><img src="https://avatars.githubusercontent.com/u/150898451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MehmetBozkir"><b>Mehmet Salih Bozkır</b></a><br><sub>&#64;MehmetBozkir</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">67</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">277</td>
+<td align="right">278</td>
 <td><a href="https://github.com/izniburak"><img src="https://avatars.githubusercontent.com/u/4693615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izniburak"><b>izni burak demirtaş</b></a><br><sub>&#64;izniburak</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">55</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">278</td>
+<td align="right">279</td>
 <td><a href="https://github.com/muhammedogz"><img src="https://avatars.githubusercontent.com/u/54470681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammedogz"><b>Muhammed Oğuz</b></a><br><sub>&#64;muhammedogz</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">39</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">279</td>
+<td align="right">280</td>
 <td><a href="https://github.com/mr-tron"><img src="https://avatars.githubusercontent.com/u/702560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mr-tron"><b>Denis Subbotin</b></a><br><sub>&#64;mr-tron</sub></td>
 <td align="right"><b>375</b></td>
 <td align="right">75</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">280</td>
+<td align="right">281</td>
 <td><a href="https://github.com/bilgekosee"><img src="https://avatars.githubusercontent.com/u/76417507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilgekosee"><b>Bilge Köşe</b></a><br><sub>&#64;bilgekosee</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">101</td>
 <td><sub>Turkey/Mersin</sub></td>
 </tr>
 <tr>
-<td align="right">281</td>
+<td align="right">282</td>
 <td><a href="https://github.com/canpolatcaner"><img src="https://avatars.githubusercontent.com/u/263134173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/canpolatcaner"><b>Caner Canpolat</b></a><br><sub>&#64;canpolatcaner</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">5</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">282</td>
+<td align="right">283</td>
 <td><a href="https://github.com/iuzn"><img src="https://avatars.githubusercontent.com/u/25708048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iuzn"><b>Ibrahim Uzun</b></a><br><sub>&#64;iuzn</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">214</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">283</td>
+<td align="right">284</td>
 <td><a href="https://github.com/MehmetErtass"><img src="https://avatars.githubusercontent.com/u/82137042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MehmetErtass"><b>Mehmet Ertaş</b></a><br><sub>&#64;MehmetErtass</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">21</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">284</td>
+<td align="right">285</td>
 <td><a href="https://github.com/yusufonderd"><img src="https://avatars.githubusercontent.com/u/13941871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusufonderd"><b>yusufonderd</b></a><br><sub>&#64;yusufonderd</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">12</td>
 <td><sub>Eskisehir/Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">285</td>
-<td><a href="https://github.com/erkamyaman"><img src="https://avatars.githubusercontent.com/u/88717125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erkamyaman"><b>erKam</b></a><br><sub>&#64;erkamyaman</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">87</td>
-<td><sub>Istanbul 🇹🇷</sub></td>
 </tr>
 <tr>
 <td align="right">286</td>
@@ -2564,38 +2564,38 @@
 </tr>
 <tr>
 <td align="right">364</td>
-<td><a href="https://github.com/sarperavci"><img src="https://avatars.githubusercontent.com/u/50243344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarperavci"><b>Sarper AVCI</b></a><br><sub>&#64;sarperavci</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">33</td>
-<td><sub>Ankara, Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">365</td>
 <td><a href="https://github.com/yemreak"><img src="https://avatars.githubusercontent.com/u/49655146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yemreak"><b>Yunus Emre Ak</b></a><br><sub>&#64;yemreak</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">125</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">366</td>
+<td align="right">365</td>
 <td><a href="https://github.com/yagmurerdogan"><img src="https://avatars.githubusercontent.com/u/47380312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yagmurerdogan"><b>Yağmur Erdoğan</b></a><br><sub>&#64;yagmurerdogan</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">61</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">367</td>
+<td align="right">366</td>
 <td><a href="https://github.com/boratanrikulu"><img src="https://avatars.githubusercontent.com/u/20258973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boratanrikulu"><b>Bora</b></a><br><sub>&#64;boratanrikulu</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">49</td>
 <td><sub>Izmir, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">368</td>
+<td align="right">367</td>
 <td><a href="https://github.com/ibidi"><img src="https://avatars.githubusercontent.com/u/39532511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibidi"><b>İhsan Baki Doğan</b></a><br><sub>&#64;ibidi</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">40</td>
 <td><sub>Türkiye</sub></td>
+</tr>
+<tr>
+<td align="right">368</td>
+<td><a href="https://github.com/sarperavci"><img src="https://avatars.githubusercontent.com/u/50243344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarperavci"><b>Sarper AVCI</b></a><br><sub>&#64;sarperavci</sub></td>
+<td align="right"><b>318</b></td>
+<td align="right">33</td>
+<td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
 <td align="right">369</td>
@@ -2662,24 +2662,24 @@
 </tr>
 <tr>
 <td align="right">378</td>
-<td><a href="https://github.com/hasaneyldrm"><img src="https://avatars.githubusercontent.com/u/28005450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasaneyldrm"><b>Hasan Emir Yıldırım</b></a><br><sub>&#64;hasaneyldrm</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">46</td>
-<td><sub>Istanbul</sub></td>
-</tr>
-<tr>
-<td align="right">379</td>
 <td><a href="https://github.com/erenonal"><img src="https://avatars.githubusercontent.com/u/75484033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erenonal"><b>Eren Önal</b></a><br><sub>&#64;erenonal</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">31</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">380</td>
+<td align="right">379</td>
 <td><a href="https://github.com/mehmettas1"><img src="https://avatars.githubusercontent.com/u/101858286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mehmettas1"><b>Mehmet TAS</b></a><br><sub>&#64;mehmettas1</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">88</td>
 <td><sub>İSTANBUL</sub></td>
+</tr>
+<tr>
+<td align="right">380</td>
+<td><a href="https://github.com/hasaneyldrm"><img src="https://avatars.githubusercontent.com/u/28005450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasaneyldrm"><b>Hasan Emir Yıldırım</b></a><br><sub>&#64;hasaneyldrm</sub></td>
+<td align="right"><b>312</b></td>
+<td align="right">46</td>
+<td><sub>Istanbul</sub></td>
 </tr>
 <tr>
 <td align="right">381</td>
@@ -2879,17 +2879,17 @@
 </tr>
 <tr>
 <td align="right">409</td>
-<td><a href="https://github.com/agmmnn"><img src="https://avatars.githubusercontent.com/u/16024979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agmmnn"><b>Gökçe</b></a><br><sub>&#64;agmmnn</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">59</td>
-<td><sub>Ankara</sub></td>
-</tr>
-<tr>
-<td align="right">410</td>
 <td><a href="https://github.com/kurtbogan88"><img src="https://avatars.githubusercontent.com/u/8245508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurtbogan88"><b>Murat Kurtboğan</b></a><br><sub>&#64;kurtbogan88</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">4</td>
 <td><sub>Antalya</sub></td>
+</tr>
+<tr>
+<td align="right">410</td>
+<td><a href="https://github.com/agmmnn"><img src="https://avatars.githubusercontent.com/u/16024979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agmmnn"><b>Gökçe</b></a><br><sub>&#64;agmmnn</sub></td>
+<td align="right"><b>294</b></td>
+<td align="right">59</td>
+<td><sub>Ankara</sub></td>
 </tr>
 <tr>
 <td align="right">411</td>
@@ -4307,17 +4307,17 @@
 </tr>
 <tr>
 <td align="right">613</td>
+<td><a href="https://github.com/atilaahmettaner"><img src="https://avatars.githubusercontent.com/u/67838093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atilaahmettaner"><b>Ahmet Taner Atila</b></a><br><sub>&#64;atilaahmettaner</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">20</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">614</td>
 <td><a href="https://github.com/Vevivo"><img src="https://avatars.githubusercontent.com/u/97314540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vevivo"><b>vevivo</b></a><br><sub>&#64;Vevivo</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">190</td>
 <td><sub>turkey</sub></td>
-</tr>
-<tr>
-<td align="right">614</td>
-<td><a href="https://github.com/atilaahmettaner"><img src="https://avatars.githubusercontent.com/u/67838093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atilaahmettaner"><b>Ahmet Taner Atila</b></a><br><sub>&#64;atilaahmettaner</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">20</td>
-<td><sub>Turkey</sub></td>
 </tr>
 <tr>
 <td align="right">615</td>
@@ -5406,745 +5406,745 @@
 </tr>
 <tr>
 <td align="right">770</td>
-<td><a href="https://github.com/metintnc"><img src="https://avatars.githubusercontent.com/u/202260549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/metintnc"><b>Metin Can Tunç</b></a><br><sub>&#64;metintnc</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">22</td>
-<td><sub>Turkiye</sub></td>
-</tr>
-<tr>
-<td align="right">771</td>
 <td><a href="https://github.com/yunus-temurlenk"><img src="https://avatars.githubusercontent.com/u/62008886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunus-temurlenk"><b>Yunus Temurlenk</b></a><br><sub>&#64;yunus-temurlenk</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">22</td>
 <td><sub>Turkey/Izmir</sub></td>
 </tr>
 <tr>
-<td align="right">772</td>
+<td align="right">771</td>
 <td><a href="https://github.com/doganayyildiz"><img src="https://avatars.githubusercontent.com/u/58119276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doganayyildiz"><b>Doğanay YILDIZ</b></a><br><sub>&#64;doganayyildiz</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">17</td>
 <td><sub>Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">773</td>
+<td align="right">772</td>
 <td><a href="https://github.com/iamazra03"><img src="https://avatars.githubusercontent.com/u/192978061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamazra03"><b>Azra Cengiz</b></a><br><sub>&#64;iamazra03</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">11</td>
 <td><sub>Turkey, Antalya</sub></td>
 </tr>
 <tr>
-<td align="right">774</td>
+<td align="right">773</td>
 <td><a href="https://github.com/kadirmuratbaseren"><img src="https://avatars.githubusercontent.com/u/20677239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadirmuratbaseren"><b>Kadir Murat Başeren</b></a><br><sub>&#64;kadirmuratbaseren</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">0</td>
 <td><sub>istanbul/Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">775</td>
+<td align="right">774</td>
 <td><a href="https://github.com/serafettingunes"><img src="https://avatars.githubusercontent.com/u/54938342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serafettingunes"><b>serafettingunes</b></a><br><sub>&#64;serafettingunes</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">55</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">776</td>
+<td align="right">775</td>
 <td><a href="https://github.com/yasinatesim"><img src="https://avatars.githubusercontent.com/u/32565521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasinatesim"><b>Yasin ATEŞ</b></a><br><sub>&#64;yasinatesim</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">46</td>
 <td><sub>İstanbul / Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">777</td>
+<td align="right">776</td>
 <td><a href="https://github.com/AtalaySezen"><img src="https://avatars.githubusercontent.com/u/88587309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtalaySezen"><b>Atalay Sezen</b></a><br><sub>&#64;AtalaySezen</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">39</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">778</td>
+<td align="right">777</td>
 <td><a href="https://github.com/HamedAkbarzadeh"><img src="https://avatars.githubusercontent.com/u/136755459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamedAkbarzadeh"><b>Hamed Akbarzadeh</b></a><br><sub>&#64;HamedAkbarzadeh</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">26</td>
 <td><sub>istanbul/turkey</sub></td>
 </tr>
 <tr>
-<td align="right">779</td>
+<td align="right">778</td>
 <td><a href="https://github.com/mstfknn"><img src="https://avatars.githubusercontent.com/u/10368687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mstfknn"><b>Mustafa Kaan Demirhan</b></a><br><sub>&#64;mstfknn</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">29</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">780</td>
+<td align="right">779</td>
 <td><a href="https://github.com/mobile46"><img src="https://avatars.githubusercontent.com/u/8193734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mobile46"><b>Mobile46</b></a><br><sub>&#64;mobile46</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">27</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">781</td>
+<td align="right">780</td>
 <td><a href="https://github.com/Ersoy46"><img src="https://avatars.githubusercontent.com/u/111954731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ersoy46"><b>ERTUĞRUL ERSOY</b></a><br><sub>&#64;Ersoy46</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">13</td>
 <td><sub>Ankara/Trukey</sub></td>
 </tr>
 <tr>
-<td align="right">782</td>
+<td align="right">781</td>
 <td><a href="https://github.com/ercankertisci"><img src="https://avatars.githubusercontent.com/u/7697045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ercankertisci"><b>Ercan Kertisci</b></a><br><sub>&#64;ercankertisci</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">8</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">783</td>
+<td align="right">782</td>
 <td><a href="https://github.com/guneyural"><img src="https://avatars.githubusercontent.com/u/34598370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guneyural"><b>Güney Ural</b></a><br><sub>&#64;guneyural</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">46</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">784</td>
-<td><a href="https://github.com/ozgunes91"><img src="https://avatars.githubusercontent.com/u/189333969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozgunes91"><b>OZGE GUNES</b></a><br><sub>&#64;ozgunes91</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">20</td>
-<td><sub>Türkiye</sub></td>
-</tr>
-<tr>
-<td align="right">785</td>
+<td align="right">783</td>
 <td><a href="https://github.com/mehmetrizgic"><img src="https://avatars.githubusercontent.com/u/68514028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mehmetrizgic"><b>Mehmet Rizgic</b></a><br><sub>&#64;mehmetrizgic</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">2</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">786</td>
+<td align="right">784</td>
 <td><a href="https://github.com/previousdeveloper"><img src="https://avatars.githubusercontent.com/u/6371971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/previousdeveloper"><b>gökhan</b></a><br><sub>&#64;previousdeveloper</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">81</td>
 <td><sub>istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">787</td>
+<td align="right">785</td>
 <td><a href="https://github.com/MedetHasanUgurlu"><img src="https://avatars.githubusercontent.com/u/77449083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MedetHasanUgurlu"><b>Medet Hasan Uğurlu</b></a><br><sub>&#64;MedetHasanUgurlu</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">54</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">788</td>
+<td align="right">786</td>
 <td><a href="https://github.com/yigitguler"><img src="https://avatars.githubusercontent.com/u/1478210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yigitguler"><b>Yiğit Güler</b></a><br><sub>&#64;yigitguler</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">16</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">789</td>
+<td align="right">787</td>
 <td><a href="https://github.com/HiX5eT"><img src="https://avatars.githubusercontent.com/u/236184525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HiX5eT"><b>Emre Özabay</b></a><br><sub>&#64;HiX5eT</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">8</td>
 <td><sub>Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">790</td>
-<td><a href="https://github.com/hudayihancerli"><img src="https://avatars.githubusercontent.com/u/72948248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hudayihancerli"><b>Mahmut Hüdayi Hançerli</b></a><br><sub>&#64;hudayihancerli</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">8</td>
-<td><sub>Gaziantep</sub></td>
-</tr>
-<tr>
-<td align="right">791</td>
+<td align="right">788</td>
 <td><a href="https://github.com/Elagoht"><img src="https://avatars.githubusercontent.com/u/48291303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elagoht"><b>Furkan Baytekin</b></a><br><sub>&#64;Elagoht</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">167</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">792</td>
-<td><a href="https://github.com/hasansezertasan"><img src="https://avatars.githubusercontent.com/u/13135006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasansezertasan"><b>Hasan Sezer Taşan</b></a><br><sub>&#64;hasansezertasan</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">117</td>
-<td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">793</td>
+<td align="right">789</td>
 <td><a href="https://github.com/onur"><img src="https://avatars.githubusercontent.com/u/345828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onur"><b>Onur Aslan</b></a><br><sub>&#64;onur</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">49</td>
 <td><sub>Malatya</sub></td>
 </tr>
 <tr>
-<td align="right">794</td>
+<td align="right">790</td>
 <td><a href="https://github.com/ooguzyuksel"><img src="https://avatars.githubusercontent.com/u/56235622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ooguzyuksel"><b>Oguzhan Yuksel</b></a><br><sub>&#64;ooguzyuksel</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">17</td>
 <td><sub>Antalya</sub></td>
 </tr>
 <tr>
-<td align="right">795</td>
-<td><a href="https://github.com/keremkarayaz"><img src="https://avatars.githubusercontent.com/u/167426177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keremkarayaz"><b>Kerem Karayağız</b></a><br><sub>&#64;keremkarayaz</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">14</td>
-<td><sub>Turkey, Istanbul</sub></td>
-</tr>
-<tr>
-<td align="right">796</td>
-<td><a href="https://github.com/VolkanAltintas"><img src="https://avatars.githubusercontent.com/u/9364564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VolkanAltintas"><b>Volkan Altıntaş</b></a><br><sub>&#64;VolkanAltintas</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">13</td>
-<td><sub>Türkiye</sub></td>
-</tr>
-<tr>
-<td align="right">797</td>
+<td align="right">791</td>
 <td><a href="https://github.com/emiryusuftopbas"><img src="https://avatars.githubusercontent.com/u/58172827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emiryusuftopbas"><b>Emir Yusuf TOPBAŞ</b></a><br><sub>&#64;emiryusuftopbas</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">9</td>
 <td><sub>Karaman, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">798</td>
-<td><a href="https://github.com/Hasan-Kilici"><img src="https://avatars.githubusercontent.com/u/105741983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasan-Kilici"><b>Hasan Kılıcı</b></a><br><sub>&#64;Hasan-Kilici</sub></td>
+<td align="right">792</td>
+<td><a href="https://github.com/alicanyucel"><img src="https://avatars.githubusercontent.com/u/32604562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alicanyucel"><b>Ali Can Yücel</b></a><br><sub>&#64;alicanyucel</sub></td>
 <td align="right"><b>193</b></td>
-<td align="right">136</td>
-<td><sub>Turkey</sub></td>
+<td align="right">665</td>
+<td><sub>Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">799</td>
-<td><a href="https://github.com/huseyinerikci"><img src="https://avatars.githubusercontent.com/u/102507139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseyinerikci"><b>Hüseyin ERİKCİ</b></a><br><sub>&#64;huseyinerikci</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">64</td>
-<td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">800</td>
+<td align="right">793</td>
 <td><a href="https://github.com/mehmetbacik"><img src="https://avatars.githubusercontent.com/u/79191341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mehmetbacik"><b>Mehmet BACIK</b></a><br><sub>&#64;mehmetbacik</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">64</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">801</td>
+<td align="right">794</td>
 <td><a href="https://github.com/sevketcakir"><img src="https://avatars.githubusercontent.com/u/5973011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sevketcakir"><b>Şevket Umut ÇAKIR</b></a><br><sub>&#64;sevketcakir</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">48</td>
 <td><sub>Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">802</td>
+<td align="right">795</td>
 <td><a href="https://github.com/turhansel"><img src="https://avatars.githubusercontent.com/u/63788958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turhansel"><b>Turhan</b></a><br><sub>&#64;turhansel</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">43</td>
 <td><sub>Canakkale, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">803</td>
-<td><a href="https://github.com/yigitm"><img src="https://avatars.githubusercontent.com/u/24368914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yigitm"><b>Yigit Mersin</b></a><br><sub>&#64;yigitm</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">33</td>
-<td><sub>Türkiye (Turkey)</sub></td>
-</tr>
-<tr>
-<td align="right">804</td>
-<td><a href="https://github.com/banudik"><img src="https://avatars.githubusercontent.com/u/154605498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banudik"><b>Banu Dik</b></a><br><sub>&#64;banudik</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">17</td>
-<td><sub>Istanbul(Europe)/Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">805</td>
+<td align="right">796</td>
 <td><a href="https://github.com/ahyurttakal"><img src="https://avatars.githubusercontent.com/u/38229970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahyurttakal"><b>Ahmet Haşim Yurttakal</b></a><br><sub>&#64;ahyurttakal</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">13</td>
 <td><sub>Afyonkarahisar</sub></td>
 </tr>
 <tr>
-<td align="right">806</td>
+<td align="right">797</td>
+<td><a href="https://github.com/VolkanAltintas"><img src="https://avatars.githubusercontent.com/u/9364564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VolkanAltintas"><b>Volkan Altıntaş</b></a><br><sub>&#64;VolkanAltintas</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">13</td>
+<td><sub>Türkiye</sub></td>
+</tr>
+<tr>
+<td align="right">798</td>
 <td><a href="https://github.com/nejdetkadir"><img src="https://avatars.githubusercontent.com/u/50639655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nejdetkadir"><b>Nejdet Kadir Bektaş</b></a><br><sub>&#64;nejdetkadir</sub></td>
 <td align="right"><b>192</b></td>
-<td align="right">179</td>
+<td align="right">181</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">807</td>
-<td><a href="https://github.com/leventkantaroglu"><img src="https://avatars.githubusercontent.com/u/63751824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leventkantaroglu"><b>Levent Kantaroğlu</b></a><br><sub>&#64;leventkantaroglu</sub></td>
+<td align="right">799</td>
+<td><a href="https://github.com/Hasan-Kilici"><img src="https://avatars.githubusercontent.com/u/105741983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasan-Kilici"><b>Hasan Kılıcı</b></a><br><sub>&#64;Hasan-Kilici</sub></td>
 <td align="right"><b>192</b></td>
-<td align="right">116</td>
+<td align="right">136</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">808</td>
-<td><a href="https://github.com/OnurBaha"><img src="https://avatars.githubusercontent.com/u/88722996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OnurBaha"><b>Onur Baha Koç</b></a><br><sub>&#64;OnurBaha</sub></td>
+<td align="right">800</td>
+<td><a href="https://github.com/yigitm"><img src="https://avatars.githubusercontent.com/u/24368914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yigitm"><b>Yigit Mersin</b></a><br><sub>&#64;yigitm</sub></td>
 <td align="right"><b>192</b></td>
-<td align="right">32</td>
-<td><sub>İstanbul, Türkiye</sub></td>
+<td align="right">33</td>
+<td><sub>Türkiye (Turkey)</sub></td>
 </tr>
 <tr>
-<td align="right">809</td>
-<td><a href="https://github.com/tksema"><img src="https://avatars.githubusercontent.com/u/111076589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tksema"><b>tksema</b></a><br><sub>&#64;tksema</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">27</td>
-<td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">810</td>
-<td><a href="https://github.com/EmirhanCinci"><img src="https://avatars.githubusercontent.com/u/78696056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmirhanCinci"><b>Emirhan CİNCİ</b></a><br><sub>&#64;EmirhanCinci</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">7</td>
-<td><sub>Çorum / Türkiye</sub></td>
-</tr>
-<tr>
-<td align="right">811</td>
+<td align="right">801</td>
 <td><a href="https://github.com/yunuserbek"><img src="https://avatars.githubusercontent.com/u/88515816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunuserbek"><b>Yunus Erbek</b></a><br><sub>&#64;yunuserbek</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">33</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">812</td>
+<td align="right">802</td>
+<td><a href="https://github.com/banudik"><img src="https://avatars.githubusercontent.com/u/154605498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banudik"><b>Banu Dik</b></a><br><sub>&#64;banudik</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">17</td>
+<td><sub>Istanbul(Europe)/Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">803</td>
+<td><a href="https://github.com/ferhatblnk"><img src="https://avatars.githubusercontent.com/u/59527526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferhatblnk"><b>Ferhat Talha BULANIK</b></a><br><sub>&#64;ferhatblnk</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">16</td>
+<td><sub>Izmir/Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">804</td>
+<td><a href="https://github.com/keremkarayaz"><img src="https://avatars.githubusercontent.com/u/167426177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keremkarayaz"><b>Kerem Karayağız</b></a><br><sub>&#64;keremkarayaz</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">14</td>
+<td><sub>Turkey, Istanbul</sub></td>
+</tr>
+<tr>
+<td align="right">805</td>
+<td><a href="https://github.com/leventkantaroglu"><img src="https://avatars.githubusercontent.com/u/63751824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leventkantaroglu"><b>Levent Kantaroğlu</b></a><br><sub>&#64;leventkantaroglu</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">116</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">806</td>
+<td><a href="https://github.com/tksema"><img src="https://avatars.githubusercontent.com/u/111076589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tksema"><b>tksema</b></a><br><sub>&#64;tksema</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">27</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">807</td>
 <td><a href="https://github.com/zyavuz610"><img src="https://avatars.githubusercontent.com/u/43997998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zyavuz610"><b>Zafer Yavuz</b></a><br><sub>&#64;zyavuz610</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">27</td>
 <td><sub>Trabzon/Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">813</td>
+<td align="right">808</td>
 <td><a href="https://github.com/yasemingurbuz"><img src="https://avatars.githubusercontent.com/u/84576138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasemingurbuz"><b>Yasemin Gürbüz</b></a><br><sub>&#64;yasemingurbuz</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">23</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">814</td>
+<td align="right">809</td>
+<td><a href="https://github.com/ozgunes91"><img src="https://avatars.githubusercontent.com/u/189333969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozgunes91"><b>OZGE GUNES</b></a><br><sub>&#64;ozgunes91</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">20</td>
+<td><sub>Türkiye</sub></td>
+</tr>
+<tr>
+<td align="right">810</td>
 <td><a href="https://github.com/omersungur"><img src="https://avatars.githubusercontent.com/u/70448538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omersungur"><b>Ömer Sungur</b></a><br><sub>&#64;omersungur</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">10</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">815</td>
-<td><a href="https://github.com/alicanyucel"><img src="https://avatars.githubusercontent.com/u/32604562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alicanyucel"><b>Ali Can Yücel</b></a><br><sub>&#64;alicanyucel</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">662</td>
-<td><sub>Ankara</sub></td>
+<td align="right">811</td>
+<td><a href="https://github.com/EmirhanCinci"><img src="https://avatars.githubusercontent.com/u/78696056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmirhanCinci"><b>Emirhan CİNCİ</b></a><br><sub>&#64;EmirhanCinci</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">7</td>
+<td><sub>Çorum / Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">816</td>
+<td align="right">812</td>
 <td><a href="https://github.com/yunusemrejr"><img src="https://avatars.githubusercontent.com/u/64273622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunusemrejr"><b>Yunus Emre Vurgun</b></a><br><sub>&#64;yunusemrejr</sub></td>
 <td align="right"><b>190</b></td>
-<td align="right">186</td>
+<td align="right">197</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">817</td>
+<td align="right">813</td>
+<td><a href="https://github.com/hasansezertasan"><img src="https://avatars.githubusercontent.com/u/13135006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasansezertasan"><b>Hasan Sezer Taşan</b></a><br><sub>&#64;hasansezertasan</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">117</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">814</td>
 <td><a href="https://github.com/ogzhanolguncu"><img src="https://avatars.githubusercontent.com/u/21091016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ogzhanolguncu"><b>Oz</b></a><br><sub>&#64;ogzhanolguncu</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">60</td>
 <td><sub>İstanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">818</td>
+<td align="right">815</td>
 <td><a href="https://github.com/barisesen"><img src="https://avatars.githubusercontent.com/u/15378350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barisesen"><b>Barış Esen</b></a><br><sub>&#64;barisesen</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">52</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">819</td>
-<td><a href="https://github.com/autkucakan"><img src="https://avatars.githubusercontent.com/u/183870186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/autkucakan"><b>Ahmet Utku Çakan</b></a><br><sub>&#64;autkucakan</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">29</td>
-<td><sub>Ankara</sub></td>
-</tr>
-<tr>
-<td align="right">820</td>
+<td align="right">816</td>
 <td><a href="https://github.com/mehmethanayli"><img src="https://avatars.githubusercontent.com/u/8125092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mehmethanayli"><b>Mehmet Can HANAYLI</b></a><br><sub>&#64;mehmethanayli</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">28</td>
 <td><sub>Aydın/Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">821</td>
+<td align="right">817</td>
+<td><a href="https://github.com/metintnc"><img src="https://avatars.githubusercontent.com/u/202260549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/metintnc"><b>Metin Can Tunç</b></a><br><sub>&#64;metintnc</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">22</td>
+<td><sub>Turkiye</sub></td>
+</tr>
+<tr>
+<td align="right">818</td>
 <td><a href="https://github.com/celil"><img src="https://avatars.githubusercontent.com/u/12381020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/celil"><b>Celil Bozkurt</b></a><br><sub>&#64;celil</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">20</td>
 <td><sub>Kadıkoy, Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">822</td>
+<td align="right">819</td>
 <td><a href="https://github.com/selcukcihan"><img src="https://avatars.githubusercontent.com/u/7043904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selcukcihan"><b>Selçuk Cihan</b></a><br><sub>&#64;selcukcihan</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">69</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">823</td>
+<td align="right">820</td>
+<td><a href="https://github.com/Bes-js"><img src="https://avatars.githubusercontent.com/u/89789101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bes-js"><b>Berkant (Beş) Özdemir</b></a><br><sub>&#64;Bes-js</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">57</td>
+<td><sub>İstanbul,Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">821</td>
 <td><a href="https://github.com/mhmtszr"><img src="https://avatars.githubusercontent.com/u/35079195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhmtszr"><b>Mehmet Sezer</b></a><br><sub>&#64;mhmtszr</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">39</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">824</td>
-<td><a href="https://github.com/FatihArslan-cmd"><img src="https://avatars.githubusercontent.com/u/122049858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FatihArslan-cmd"><b>Fatih Arslan</b></a><br><sub>&#64;FatihArslan-cmd</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">29</td>
-<td><sub>Kocaeli/Gebze</sub></td>
-</tr>
-<tr>
-<td align="right">825</td>
-<td><a href="https://github.com/erhangocen"><img src="https://avatars.githubusercontent.com/u/71042486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erhangocen"><b>Erhan Gocen</b></a><br><sub>&#64;erhangocen</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">28</td>
-<td><sub>Istanbul</sub></td>
-</tr>
-<tr>
-<td align="right">826</td>
+<td align="right">822</td>
 <td><a href="https://github.com/mucahidkambur"><img src="https://avatars.githubusercontent.com/u/11808139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mucahidkambur"><b>Mücahid KAMBUR</b></a><br><sub>&#64;mucahidkambur</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">27</td>
 <td><sub>Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">827</td>
-<td><a href="https://github.com/AAyar94"><img src="https://avatars.githubusercontent.com/u/79112917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AAyar94"><b>Adem Ayar</b></a><br><sub>&#64;AAyar94</sub></td>
+<td align="right">823</td>
+<td><a href="https://github.com/celalcan"><img src="https://avatars.githubusercontent.com/u/10493342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/celalcan"><b>celalcan</b></a><br><sub>&#64;celalcan</sub></td>
 <td align="right"><b>189</b></td>
-<td align="right">21</td>
-<td><sub>Turkey</sub></td>
+<td align="right">23</td>
+<td><sub>Trabzon</sub></td>
 </tr>
 <tr>
-<td align="right">828</td>
-<td><a href="https://github.com/Bes-js"><img src="https://avatars.githubusercontent.com/u/89789101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bes-js"><b>Berkant (Beş) Özdemir</b></a><br><sub>&#64;Bes-js</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">56</td>
-<td><sub>İstanbul,Turkey</sub></td>
+<td align="right">824</td>
+<td><a href="https://github.com/berkansasmaz"><img src="https://avatars.githubusercontent.com/u/31216880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkansasmaz"><b>Berkan Sasmaz</b></a><br><sub>&#64;berkansasmaz</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">20</td>
+<td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">829</td>
+<td align="right">825</td>
 <td><a href="https://github.com/alpersarac"><img src="https://avatars.githubusercontent.com/u/50145163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alpersarac"><b>Alper SARAÇ</b></a><br><sub>&#64;alpersarac</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">48</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">830</td>
-<td><a href="https://github.com/hedieh-hj"><img src="https://avatars.githubusercontent.com/u/61234450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hedieh-hj"><b>Hedieh Jamili</b></a><br><sub>&#64;hedieh-hj</sub></td>
+<td align="right">826</td>
+<td><a href="https://github.com/erhangocen"><img src="https://avatars.githubusercontent.com/u/71042486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erhangocen"><b>Erhan Gocen</b></a><br><sub>&#64;erhangocen</sub></td>
 <td align="right"><b>188</b></td>
-<td align="right">43</td>
-<td><sub>Turkey/Istanbul</sub></td>
-</tr>
-<tr>
-<td align="right">831</td>
-<td><a href="https://github.com/0xVortex"><img src="https://avatars.githubusercontent.com/u/5855608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xVortex"><b>0xVortex</b></a><br><sub>&#64;0xVortex</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">30</td>
-<td><sub>Ankara</sub></td>
-</tr>
-<tr>
-<td align="right">832</td>
-<td><a href="https://github.com/SafaElmali"><img src="https://avatars.githubusercontent.com/u/17435062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SafaElmali"><b>T. Safa Elmalı</b></a><br><sub>&#64;SafaElmali</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">24</td>
+<td align="right">28</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">833</td>
-<td><a href="https://github.com/suleymancetinx"><img src="https://avatars.githubusercontent.com/u/96467240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suleymancetinx"><b>Suleyman Cetin</b></a><br><sub>&#64;suleymancetinx</sub></td>
+<td align="right">827</td>
+<td><a href="https://github.com/OnurBaha"><img src="https://avatars.githubusercontent.com/u/88722996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OnurBaha"><b>Onur Baha Koç</b></a><br><sub>&#64;OnurBaha</sub></td>
 <td align="right"><b>188</b></td>
-<td align="right">22</td>
-<td><sub>Turkiye</sub></td>
+<td align="right">27</td>
+<td><sub>İstanbul, Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">834</td>
-<td><a href="https://github.com/berkansasmaz"><img src="https://avatars.githubusercontent.com/u/31216880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkansasmaz"><b>Berkan Sasmaz</b></a><br><sub>&#64;berkansasmaz</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">20</td>
-<td><sub>Istanbul, Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">835</td>
+<td align="right">828</td>
 <td><a href="https://github.com/ismailbaskin"><img src="https://avatars.githubusercontent.com/u/358830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismailbaskin"><b>ismail BASKIN</b></a><br><sub>&#64;ismailbaskin</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">17</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">836</td>
-<td><a href="https://github.com/edayavuz6"><img src="https://avatars.githubusercontent.com/u/249468949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edayavuz6"><b>Eda Yavuz</b></a><br><sub>&#64;edayavuz6</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">16</td>
-<td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">837</td>
+<td align="right">829</td>
 <td><a href="https://github.com/xMillanito"><img src="https://avatars.githubusercontent.com/u/97692751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xMillanito"><b>Millanito</b></a><br><sub>&#64;xMillanito</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">12</td>
 <td><sub>turkey</sub></td>
 </tr>
 <tr>
-<td align="right">838</td>
+<td align="right">830</td>
+<td><a href="https://github.com/hudayihancerli"><img src="https://avatars.githubusercontent.com/u/72948248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hudayihancerli"><b>Mahmut Hüdayi Hançerli</b></a><br><sub>&#64;hudayihancerli</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">8</td>
+<td><sub>Gaziantep</sub></td>
+</tr>
+<tr>
+<td align="right">831</td>
 <td><a href="https://github.com/bgebes"><img src="https://avatars.githubusercontent.com/u/72809874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgebes"><b>Berkay Gebeş</b></a><br><sub>&#64;bgebes</sub></td>
 <td align="right"><b>188</b></td>
-<td align="right">9</td>
+<td align="right">5</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">839</td>
+<td align="right">832</td>
 <td><a href="https://github.com/ademkocamaz"><img src="https://avatars.githubusercontent.com/u/12304649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ademkocamaz"><b>Adem KOCAMAZ</b></a><br><sub>&#64;ademkocamaz</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">530</td>
 <td><sub>Kayseri</sub></td>
 </tr>
 <tr>
-<td align="right">840</td>
-<td><a href="https://github.com/Sermineldek"><img src="https://avatars.githubusercontent.com/u/113600174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sermineldek"><b>Şermin Eldek</b></a><br><sub>&#64;Sermineldek</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">314</td>
-<td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">841</td>
+<td align="right">833</td>
 <td><a href="https://github.com/metehanbolatt"><img src="https://avatars.githubusercontent.com/u/73827610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/metehanbolatt"><b>Metehan BOLAT</b></a><br><sub>&#64;metehanbolatt</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">297</td>
 <td><sub>Izmir/Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">842</td>
-<td><a href="https://github.com/VoltrY"><img src="https://avatars.githubusercontent.com/u/75477566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VoltrY"><b>Demirezen</b></a><br><sub>&#64;VoltrY</sub></td>
+<td align="right">834</td>
+<td><a href="https://github.com/yaman"><img src="https://avatars.githubusercontent.com/u/300833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaman"><b>canavar</b></a><br><sub>&#64;yaman</sub></td>
 <td align="right"><b>187</b></td>
-<td align="right">31</td>
-<td><sub>İstanbul,Ankara</sub></td>
+<td align="right">104</td>
+<td><sub>istanbul/Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">843</td>
-<td><a href="https://github.com/celalcan"><img src="https://avatars.githubusercontent.com/u/10493342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/celalcan"><b>celalcan</b></a><br><sub>&#64;celalcan</sub></td>
+<td align="right">835</td>
+<td><a href="https://github.com/huseyinerikci"><img src="https://avatars.githubusercontent.com/u/102507139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseyinerikci"><b>Hüseyin ERİKCİ</b></a><br><sub>&#64;huseyinerikci</sub></td>
 <td align="right"><b>187</b></td>
-<td align="right">23</td>
-<td><sub>Trabzon</sub></td>
+<td align="right">64</td>
+<td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">844</td>
+<td align="right">836</td>
+<td><a href="https://github.com/sugrado"><img src="https://avatars.githubusercontent.com/u/76165528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sugrado"><b>Gorkem Ridvan Arik</b></a><br><sub>&#64;sugrado</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">54</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">837</td>
+<td><a href="https://github.com/autkucakan"><img src="https://avatars.githubusercontent.com/u/183870186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/autkucakan"><b>Ahmet Utku Çakan</b></a><br><sub>&#64;autkucakan</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">30</td>
+<td><sub>Ankara</sub></td>
+</tr>
+<tr>
+<td align="right">838</td>
+<td><a href="https://github.com/FatihArslan-cmd"><img src="https://avatars.githubusercontent.com/u/122049858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FatihArslan-cmd"><b>Fatih Arslan</b></a><br><sub>&#64;FatihArslan-cmd</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">29</td>
+<td><sub>Kocaeli/Gebze</sub></td>
+</tr>
+<tr>
+<td align="right">839</td>
+<td><a href="https://github.com/SafaElmali"><img src="https://avatars.githubusercontent.com/u/17435062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SafaElmali"><b>T. Safa Elmalı</b></a><br><sub>&#64;SafaElmali</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">24</td>
+<td><sub>Istanbul</sub></td>
+</tr>
+<tr>
+<td align="right">840</td>
 <td><a href="https://github.com/bulentsiyah"><img src="https://avatars.githubusercontent.com/u/22625644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bulentsiyah"><b>Bulent Siyah</b></a><br><sub>&#64;bulentsiyah</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">17</td>
 <td><sub>İstanbul-Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">845</td>
+<td align="right">841</td>
 <td><a href="https://github.com/yasindelibal"><img src="https://avatars.githubusercontent.com/u/63750744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasindelibal"><b>Yasin Delibal</b></a><br><sub>&#64;yasindelibal</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">2</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">846</td>
-<td><a href="https://github.com/yaman"><img src="https://avatars.githubusercontent.com/u/300833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaman"><b>canavar</b></a><br><sub>&#64;yaman</sub></td>
+<td align="right">842</td>
+<td><a href="https://github.com/Sermineldek"><img src="https://avatars.githubusercontent.com/u/113600174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sermineldek"><b>Şermin Eldek</b></a><br><sub>&#64;Sermineldek</sub></td>
 <td align="right"><b>186</b></td>
-<td align="right">103</td>
-<td><sub>istanbul/Turkey</sub></td>
+<td align="right">314</td>
+<td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">847</td>
+<td align="right">843</td>
+<td><a href="https://github.com/RasitEvduzen"><img src="https://avatars.githubusercontent.com/u/16165387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RasitEvduzen"><b>Rasit Evduzen</b></a><br><sub>&#64;RasitEvduzen</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">153</td>
+<td><sub>Ankara / Türkiye</sub></td>
+</tr>
+<tr>
+<td align="right">844</td>
 <td><a href="https://github.com/altanemredemirci"><img src="https://avatars.githubusercontent.com/u/48086119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altanemredemirci"><b>Altan Emre</b></a><br><sub>&#64;altanemredemirci</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">77</td>
 <td><sub>Kadıköy/İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">848</td>
-<td><a href="https://github.com/sugrado"><img src="https://avatars.githubusercontent.com/u/76165528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sugrado"><b>Gorkem Ridvan Arik</b></a><br><sub>&#64;sugrado</sub></td>
+<td align="right">845</td>
+<td><a href="https://github.com/hedieh-hj"><img src="https://avatars.githubusercontent.com/u/61234450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hedieh-hj"><b>Hedieh Jamili</b></a><br><sub>&#64;hedieh-hj</sub></td>
 <td align="right"><b>186</b></td>
-<td align="right">53</td>
-<td><sub>Turkey</sub></td>
+<td align="right">43</td>
+<td><sub>Turkey/Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">849</td>
+<td align="right">846</td>
+<td><a href="https://github.com/VoltrY"><img src="https://avatars.githubusercontent.com/u/75477566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VoltrY"><b>Demirezen</b></a><br><sub>&#64;VoltrY</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">31</td>
+<td><sub>İstanbul,Ankara</sub></td>
+</tr>
+<tr>
+<td align="right">847</td>
+<td><a href="https://github.com/0xVortex"><img src="https://avatars.githubusercontent.com/u/5855608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xVortex"><b>0xVortex</b></a><br><sub>&#64;0xVortex</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">30</td>
+<td><sub>Ankara</sub></td>
+</tr>
+<tr>
+<td align="right">848</td>
 <td><a href="https://github.com/bilgecakar"><img src="https://avatars.githubusercontent.com/u/36795459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilgecakar"><b>Bilge Çakar</b></a><br><sub>&#64;bilgecakar</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">22</td>
 <td><sub>Istanbul / Sarıyer</sub></td>
 </tr>
 <tr>
-<td align="right">850</td>
+<td align="right">849</td>
 <td><a href="https://github.com/tugcekucukoglu"><img src="https://avatars.githubusercontent.com/u/32294991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tugcekucukoglu"><b>Tuğçe Küçükoğlu</b></a><br><sub>&#64;tugcekucukoglu</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">18</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">851</td>
-<td><a href="https://github.com/ozanoakblt"><img src="https://avatars.githubusercontent.com/u/148489650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozanoakblt"><b>Ozan Akbulut</b></a><br><sub>&#64;ozanoakblt</sub></td>
+<td align="right">850</td>
+<td><a href="https://github.com/smtaydemir"><img src="https://avatars.githubusercontent.com/u/4273973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smtaydemir"><b>Samet Aydemir</b></a><br><sub>&#64;smtaydemir</sub></td>
 <td align="right"><b>186</b></td>
-<td align="right">17</td>
-<td><sub>Ankara, Türkiye</sub></td>
-</tr>
-<tr>
-<td align="right">852</td>
-<td><a href="https://github.com/gorbadil"><img src="https://avatars.githubusercontent.com/u/117974059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gorbadil"><b>Ersin Mutlu</b></a><br><sub>&#64;gorbadil</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">3</td>
-<td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">853</td>
-<td><a href="https://github.com/RasitEvduzen"><img src="https://avatars.githubusercontent.com/u/16165387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RasitEvduzen"><b>Rasit Evduzen</b></a><br><sub>&#64;RasitEvduzen</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">153</td>
-<td><sub>Ankara / Türkiye</sub></td>
-</tr>
-<tr>
-<td align="right">854</td>
-<td><a href="https://github.com/ferdiunal"><img src="https://avatars.githubusercontent.com/u/5059851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferdiunal"><b>Ferdi ÜNAL</b></a><br><sub>&#64;ferdiunal</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">98</td>
-<td><sub>Gaziantep, Türkiye</sub></td>
-</tr>
-<tr>
-<td align="right">855</td>
-<td><a href="https://github.com/abdurrahmanbulut"><img src="https://avatars.githubusercontent.com/u/55740554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdurrahmanbulut"><b>Abdurrahman BULUT</b></a><br><sub>&#64;abdurrahmanbulut</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">31</td>
-<td><sub>Elazığ</sub></td>
-</tr>
-<tr>
-<td align="right">856</td>
-<td><a href="https://github.com/fatihkadim"><img src="https://avatars.githubusercontent.com/u/126908741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatihkadim"><b>fatihkadim</b></a><br><sub>&#64;fatihkadim</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">28</td>
+<td align="right">12</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">857</td>
+<td align="right">851</td>
+<td><a href="https://github.com/gokhanozdemir"><img src="https://avatars.githubusercontent.com/u/8511119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokhanozdemir"><b>Gökhan Özdemir</b></a><br><sub>&#64;gokhanozdemir</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">93</td>
+<td><sub>Ankara</sub></td>
+</tr>
+<tr>
+<td align="right">852</td>
 <td><a href="https://github.com/Enes-Kayiklik"><img src="https://avatars.githubusercontent.com/u/48830616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Enes-Kayiklik"><b>Enes Kayıklık</b></a><br><sub>&#64;Enes-Kayiklik</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">26</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">858</td>
-<td><a href="https://github.com/smtaydemir"><img src="https://avatars.githubusercontent.com/u/4273973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smtaydemir"><b>Samet Aydemir</b></a><br><sub>&#64;smtaydemir</sub></td>
+<td align="right">853</td>
+<td><a href="https://github.com/AAyar94"><img src="https://avatars.githubusercontent.com/u/79112917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AAyar94"><b>Adem Ayar</b></a><br><sub>&#64;AAyar94</sub></td>
 <td align="right"><b>185</b></td>
-<td align="right">12</td>
-<td><sub>Istanbul</sub></td>
+<td align="right">21</td>
+<td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">859</td>
+<td align="right">854</td>
+<td><a href="https://github.com/emrelab"><img src="https://avatars.githubusercontent.com/u/176586976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emrelab"><b>Yunus Emre</b></a><br><sub>&#64;emrelab</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">19</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">855</td>
 <td><a href="https://github.com/tugbaa"><img src="https://avatars.githubusercontent.com/u/5566598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tugbaa"><b>Tuğba Cevizci</b></a><br><sub>&#64;tugbaa</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">6</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">860</td>
-<td><a href="https://github.com/emreeren"><img src="https://avatars.githubusercontent.com/u/835381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emreeren"><b>Emre Eren</b></a><br><sub>&#64;emreeren</sub></td>
+<td align="right">856</td>
+<td><a href="https://github.com/gorbadil"><img src="https://avatars.githubusercontent.com/u/117974059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gorbadil"><b>Ersin Mutlu</b></a><br><sub>&#64;gorbadil</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">3</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">861</td>
+<td align="right">857</td>
 <td><a href="https://github.com/dbtek"><img src="https://avatars.githubusercontent.com/u/310612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbtek"><b>Ismail D</b></a><br><sub>&#64;dbtek</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">111</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">862</td>
-<td><a href="https://github.com/gokhanozdemir"><img src="https://avatars.githubusercontent.com/u/8511119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokhanozdemir"><b>Gökhan Özdemir</b></a><br><sub>&#64;gokhanozdemir</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">93</td>
-<td><sub>Ankara</sub></td>
-</tr>
-<tr>
-<td align="right">863</td>
+<td align="right">858</td>
 <td><a href="https://github.com/AegeanWorks"><img src="https://avatars.githubusercontent.com/u/144395350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AegeanWorks"><b>AegeanWorks</b></a><br><sub>&#64;AegeanWorks</sub></td>
 <td align="right"><b>184</b></td>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><sub>Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">864</td>
-<td><a href="https://github.com/enesalagoz1212"><img src="https://avatars.githubusercontent.com/u/118561378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enesalagoz1212"><b>Enes Alagöz</b></a><br><sub>&#64;enesalagoz1212</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">51</td>
-<td><sub>Ankara</sub></td>
-</tr>
-<tr>
-<td align="right">865</td>
+<td align="right">859</td>
 <td><a href="https://github.com/devrimmehmet"><img src="https://avatars.githubusercontent.com/u/29556053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devrimmehmet"><b>Devrim Mehmet Pattabanoğlu</b></a><br><sub>&#64;devrimmehmet</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">39</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">866</td>
+<td align="right">860</td>
 <td><a href="https://github.com/mukireus"><img src="https://avatars.githubusercontent.com/u/33984759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mukireus"><b>Muhammet</b></a><br><sub>&#64;mukireus</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">35</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">867</td>
+<td align="right">861</td>
 <td><a href="https://github.com/Cansualtun"><img src="https://avatars.githubusercontent.com/u/56805734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cansualtun"><b>Cansu</b></a><br><sub>&#64;Cansualtun</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">33</td>
 <td><sub>Istanbul/Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">868</td>
+<td align="right">862</td>
+<td><a href="https://github.com/ozanoakblt"><img src="https://avatars.githubusercontent.com/u/148489650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozanoakblt"><b>Ozan Akbulut</b></a><br><sub>&#64;ozanoakblt</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">17</td>
+<td><sub>Ankara, Türkiye</sub></td>
+</tr>
+<tr>
+<td align="right">863</td>
+<td><a href="https://github.com/emreeren"><img src="https://avatars.githubusercontent.com/u/835381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emreeren"><b>Emre Eren</b></a><br><sub>&#64;emreeren</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">0</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">864</td>
 <td><a href="https://github.com/erayaydin"><img src="https://avatars.githubusercontent.com/u/5854916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erayaydin"><b>Eray AYDIN</b></a><br><sub>&#64;erayaydin</sub></td>
 <td align="right"><b>183</b></td>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><sub>Izmir, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">869</td>
+<td align="right">865</td>
 <td><a href="https://github.com/enginyenice"><img src="https://avatars.githubusercontent.com/u/43140289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enginyenice"><b>Engin Yenice</b></a><br><sub>&#64;enginyenice</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">52</td>
 <td><sub>Kocaeli, Eskişehir / Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">870</td>
+<td align="right">866</td>
 <td><a href="https://github.com/yusufdeepwork"><img src="https://avatars.githubusercontent.com/u/57027351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusufdeepwork"><b>Yusuf Tanrıkulu</b></a><br><sub>&#64;yusufdeepwork</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">35</td>
 <td><sub>Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">871</td>
+<td align="right">867</td>
+<td><a href="https://github.com/abdurrahmanbulut"><img src="https://avatars.githubusercontent.com/u/55740554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdurrahmanbulut"><b>Abdurrahman BULUT</b></a><br><sub>&#64;abdurrahmanbulut</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">31</td>
+<td><sub>Elazığ</sub></td>
+</tr>
+<tr>
+<td align="right">868</td>
 <td><a href="https://github.com/0ffffffffh"><img src="https://avatars.githubusercontent.com/u/437161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0ffffffffh"><b>Oguz Kartal</b></a><br><sub>&#64;0ffffffffh</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">19</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">872</td>
+<td align="right">869</td>
 <td><a href="https://github.com/salihozdemir"><img src="https://avatars.githubusercontent.com/u/41580619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salihozdemir"><b>Salih Özdemir</b></a><br><sub>&#64;salihozdemir</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">3</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">873</td>
+<td align="right">870</td>
 <td><a href="https://github.com/obulat"><img src="https://avatars.githubusercontent.com/u/15233243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obulat"><b>Olga Bulat</b></a><br><sub>&#64;obulat</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">67</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">874</td>
-<td><a href="https://github.com/emrelab"><img src="https://avatars.githubusercontent.com/u/176586976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emrelab"><b>Yunus Emre</b></a><br><sub>&#64;emrelab</sub></td>
+<td align="right">871</td>
+<td><a href="https://github.com/enesalagoz1212"><img src="https://avatars.githubusercontent.com/u/118561378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enesalagoz1212"><b>Enes Alagöz</b></a><br><sub>&#64;enesalagoz1212</sub></td>
 <td align="right"><b>182</b></td>
-<td align="right">19</td>
-<td><sub>Turkey</sub></td>
+<td align="right">51</td>
+<td><sub>Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">875</td>
+<td align="right">872</td>
+<td><a href="https://github.com/miratcan"><img src="https://avatars.githubusercontent.com/u/140968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miratcan"><b>Mirat Can Bayrak</b></a><br><sub>&#64;miratcan</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">40</td>
+<td><sub>Uşak</sub></td>
+</tr>
+<tr>
+<td align="right">873</td>
+<td><a href="https://github.com/muratdemirci"><img src="https://avatars.githubusercontent.com/u/6681137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratdemirci"><b>Murat Demirci</b></a><br><sub>&#64;muratdemirci</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">36</td>
+<td><sub>Istanbul/Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">874</td>
 <td><a href="https://github.com/mfadak"><img src="https://avatars.githubusercontent.com/u/62707529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfadak"><b>M. Fatih ADAK</b></a><br><sub>&#64;mfadak</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">13</td>
 <td><sub>Sakarya</sub></td>
+</tr>
+<tr>
+<td align="right">875</td>
+<td><a href="https://github.com/ferdiunal"><img src="https://avatars.githubusercontent.com/u/5059851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferdiunal"><b>Ferdi ÜNAL</b></a><br><sub>&#64;ferdiunal</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">98</td>
+<td><sub>Gaziantep, Türkiye</sub></td>
 </tr>
 <tr>
 <td align="right">876</td>
@@ -6155,324 +6155,324 @@
 </tr>
 <tr>
 <td align="right">877</td>
-<td><a href="https://github.com/miratcan"><img src="https://avatars.githubusercontent.com/u/140968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miratcan"><b>Mirat Can Bayrak</b></a><br><sub>&#64;miratcan</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">40</td>
-<td><sub>Uşak</sub></td>
-</tr>
-<tr>
-<td align="right">878</td>
-<td><a href="https://github.com/muratdemirci"><img src="https://avatars.githubusercontent.com/u/6681137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratdemirci"><b>Murat Demirci</b></a><br><sub>&#64;muratdemirci</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">36</td>
-<td><sub>Istanbul/Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">879</td>
 <td><a href="https://github.com/aybuke"><img src="https://avatars.githubusercontent.com/u/2466994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aybuke"><b>aybuke ozdemir</b></a><br><sub>&#64;aybuke</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">35</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">880</td>
+<td align="right">878</td>
 <td><a href="https://github.com/Atamany"><img src="https://avatars.githubusercontent.com/u/170826303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atamany"><b>Yiğit ATAMAN</b></a><br><sub>&#64;Atamany</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">34</td>
 <td><sub>İstanbul/Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">881</td>
-<td><a href="https://github.com/firtanaelif"><img src="https://avatars.githubusercontent.com/u/41020517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firtanaelif"><b>Elif Fırtana</b></a><br><sub>&#64;firtanaelif</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">29</td>
-<td><sub>İzmir</sub></td>
-</tr>
-<tr>
-<td align="right">882</td>
-<td><a href="https://github.com/Pars41"><img src="https://avatars.githubusercontent.com/u/118731253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pars41"><b>Yusuf AYDOS</b></a><br><sub>&#64;Pars41</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">20</td>
-<td><sub>Ankara - TURKEY</sub></td>
-</tr>
-<tr>
-<td align="right">883</td>
+<td align="right">879</td>
 <td><a href="https://github.com/berkinyilmaz"><img src="https://avatars.githubusercontent.com/u/62833425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkinyilmaz"><b>Berkin Yılmaz</b></a><br><sub>&#64;berkinyilmaz</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">59</td>
-<td><sub>Ankara,Turkey</sub></td>
+<td><sub>Ankara, Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">884</td>
+<td align="right">880</td>
+<td><a href="https://github.com/kbirand"><img src="https://avatars.githubusercontent.com/u/4016591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbirand"><b>Koray Birand</b></a><br><sub>&#64;kbirand</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">57</td>
+<td><sub>Istanbul / Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">881</td>
 <td><a href="https://github.com/asimodabas"><img src="https://avatars.githubusercontent.com/u/71982171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asimodabas"><b>Asım Odabaş</b></a><br><sub>&#64;asimodabas</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">45</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">885</td>
-<td><a href="https://github.com/hesnacaliskan"><img src="https://avatars.githubusercontent.com/u/56639245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hesnacaliskan"><b>Hatice Hesna ÇALIŞKAN</b></a><br><sub>&#64;hesnacaliskan</sub></td>
+<td align="right">882</td>
+<td><a href="https://github.com/firtanaelif"><img src="https://avatars.githubusercontent.com/u/41020517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firtanaelif"><b>Elif Fırtana</b></a><br><sub>&#64;firtanaelif</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">29</td>
+<td><sub>İzmir</sub></td>
+</tr>
+<tr>
+<td align="right">883</td>
+<td><a href="https://github.com/suleymancetinx"><img src="https://avatars.githubusercontent.com/u/96467240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suleymancetinx"><b>Suleyman Cetin</b></a><br><sub>&#64;suleymancetinx</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">22</td>
+<td><sub>Turkiye</sub></td>
+</tr>
+<tr>
+<td align="right">884</td>
+<td><a href="https://github.com/Pars41"><img src="https://avatars.githubusercontent.com/u/118731253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pars41"><b>Yusuf AYDOS</b></a><br><sub>&#64;Pars41</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">20</td>
+<td><sub>Ankara - TURKEY</sub></td>
+</tr>
+<tr>
+<td align="right">885</td>
+<td><a href="https://github.com/Melihemin"><img src="https://avatars.githubusercontent.com/u/63915850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Melihemin"><b>Melih Emin Kılıçoğlu</b></a><br><sub>&#64;Melihemin</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">19</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
 <td align="right">886</td>
-<td><a href="https://github.com/AutoPyloter"><img src="https://avatars.githubusercontent.com/u/151790206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AutoPyloter"><b>Abdulkadir Özcan</b></a><br><sub>&#64;AutoPyloter</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">10</td>
-<td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">887</td>
-<td><a href="https://github.com/gokhantenim"><img src="https://avatars.githubusercontent.com/u/17339262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokhantenim"><b>Gökhan Tenim</b></a><br><sub>&#64;gokhantenim</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">3</td>
-<td><sub>İzmir, Türkiye</sub></td>
-</tr>
-<tr>
-<td align="right">888</td>
 <td><a href="https://github.com/metehan777"><img src="https://avatars.githubusercontent.com/u/291374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/metehan777"><b>Metehan Yesilyurt</b></a><br><sub>&#64;metehan777</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">66</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">889</td>
+<td align="right">887</td>
 <td><a href="https://github.com/klc-pakize"><img src="https://avatars.githubusercontent.com/u/109420942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klc-pakize"><b>klc-pakize</b></a><br><sub>&#64;klc-pakize</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">58</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">890</td>
-<td><a href="https://github.com/kbirand"><img src="https://avatars.githubusercontent.com/u/4016591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbirand"><b>Koray Birand</b></a><br><sub>&#64;kbirand</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">57</td>
-<td><sub>Istanbul / Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">891</td>
+<td align="right">888</td>
 <td><a href="https://github.com/Balcihatice"><img src="https://avatars.githubusercontent.com/u/110335945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Balcihatice"><b>Hatice BALCI</b></a><br><sub>&#64;Balcihatice</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">43</td>
 <td><sub>Turkiye</sub></td>
 </tr>
 <tr>
-<td align="right">892</td>
+<td align="right">889</td>
 <td><a href="https://github.com/maeyler"><img src="https://avatars.githubusercontent.com/u/14038292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maeyler"><b>M Akif Eyler</b></a><br><sub>&#64;maeyler</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">31</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">893</td>
-<td><a href="https://github.com/busracetinelli"><img src="https://avatars.githubusercontent.com/u/91801191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/busracetinelli"><b>Büşra Çetinelli</b></a><br><sub>&#64;busracetinelli</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">22</td>
-<td><sub>İzmir, Türkiye</sub></td>
-</tr>
-<tr>
-<td align="right">894</td>
-<td><a href="https://github.com/Melihemin"><img src="https://avatars.githubusercontent.com/u/63915850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Melihemin"><b>Melih Emin Kılıçoğlu</b></a><br><sub>&#64;Melihemin</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">19</td>
-<td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">895</td>
+<td align="right">890</td>
 <td><a href="https://github.com/halilkaya19"><img src="https://avatars.githubusercontent.com/u/65225987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halilkaya19"><b>halil ibrahim Kaya</b></a><br><sub>&#64;halilkaya19</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">14</td>
 <td><sub>Turkey &#124; Istanbul - Kadiköy</sub></td>
 </tr>
 <tr>
-<td align="right">896</td>
-<td><a href="https://github.com/murtimur"><img src="https://avatars.githubusercontent.com/u/46280331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/murtimur"><b>Murat YILDIRIM</b></a><br><sub>&#64;murtimur</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">9</td>
-<td><sub>Türkiye</sub></td>
-</tr>
-<tr>
-<td align="right">897</td>
+<td align="right">891</td>
 <td><a href="https://github.com/xcansuxakgul"><img src="https://avatars.githubusercontent.com/u/95279658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcansuxakgul"><b>Emine Cansu Akgül</b></a><br><sub>&#64;xcansuxakgul</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">3</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">898</td>
+<td align="right">892</td>
 <td><a href="https://github.com/idfumg"><img src="https://avatars.githubusercontent.com/u/8448343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idfumg"><b>Artem Pushkin</b></a><br><sub>&#64;idfumg</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">126</td>
 <td><sub>Mersin, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">899</td>
+<td align="right">893</td>
 <td><a href="https://github.com/dknalp"><img src="https://avatars.githubusercontent.com/u/106106051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dknalp"><b>Dogukan</b></a><br><sub>&#64;dknalp</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">86</td>
 <td><sub>Turkey/Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">900</td>
+<td align="right">894</td>
 <td><a href="https://github.com/okanaydin"><img src="https://avatars.githubusercontent.com/u/11614563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okanaydin"><b>Okan AYDIN</b></a><br><sub>&#64;okanaydin</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">40</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">901</td>
+<td align="right">895</td>
 <td><a href="https://github.com/yasinfmd"><img src="https://avatars.githubusercontent.com/u/39165806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasinfmd"><b>Yasin Efem Dalkılıç</b></a><br><sub>&#64;yasinfmd</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">26</td>
 <td><sub>Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">902</td>
+<td align="right">896</td>
+<td><a href="https://github.com/busracetinelli"><img src="https://avatars.githubusercontent.com/u/91801191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/busracetinelli"><b>Büşra Çetinelli</b></a><br><sub>&#64;busracetinelli</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">22</td>
+<td><sub>İzmir, Türkiye</sub></td>
+</tr>
+<tr>
+<td align="right">897</td>
+<td><a href="https://github.com/hesnacaliskan"><img src="https://avatars.githubusercontent.com/u/56639245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hesnacaliskan"><b>Hatice Hesna ÇALIŞKAN</b></a><br><sub>&#64;hesnacaliskan</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">22</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">898</td>
+<td><a href="https://github.com/edayavuz6"><img src="https://avatars.githubusercontent.com/u/249468949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edayavuz6"><b>Eda Yavuz</b></a><br><sub>&#64;edayavuz6</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">16</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">899</td>
 <td><a href="https://github.com/ZeynepNefsi"><img src="https://avatars.githubusercontent.com/u/86792269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeynepNefsi"><b>Zeynep Nefşioğulları</b></a><br><sub>&#64;ZeynepNefsi</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">7</td>
 <td><sub>Hatay</sub></td>
 </tr>
 <tr>
-<td align="right">903</td>
-<td><a href="https://github.com/muratakcs"><img src="https://avatars.githubusercontent.com/u/16435936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratakcs"><b>Murat Ak</b></a><br><sub>&#64;muratakcs</sub></td>
+<td align="right">900</td>
+<td><a href="https://github.com/BilalAlpaslan"><img src="https://avatars.githubusercontent.com/u/47563997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BilalAlpaslan"><b>bilal alpaslan</b></a><br><sub>&#64;BilalAlpaslan</sub></td>
 <td align="right"><b>177</b></td>
-<td align="right">102</td>
-<td><sub>Antalya</sub></td>
+<td align="right">95</td>
+<td><sub>Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">904</td>
+<td align="right">901</td>
 <td><a href="https://github.com/kilic"><img src="https://avatars.githubusercontent.com/u/37699285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kilic"><b>kilic</b></a><br><sub>&#64;kilic</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">76</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">905</td>
+<td align="right">902</td>
 <td><a href="https://github.com/mertcb"><img src="https://avatars.githubusercontent.com/u/36340604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mertcb"><b>Mert Can Bilgiç</b></a><br><sub>&#64;mertcb</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">70</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">906</td>
+<td align="right">903</td>
 <td><a href="https://github.com/rasnesakam"><img src="https://avatars.githubusercontent.com/u/45129228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasnesakam"><b>Ensar Makas</b></a><br><sub>&#64;rasnesakam</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">53</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">907</td>
+<td align="right">904</td>
 <td><a href="https://github.com/olcaytaner"><img src="https://avatars.githubusercontent.com/u/39756553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olcaytaner"><b>Olcay Taner Yıldız</b></a><br><sub>&#64;olcaytaner</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">46</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">908</td>
+<td align="right">905</td>
 <td><a href="https://github.com/cengiz-io"><img src="https://avatars.githubusercontent.com/u/123910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cengiz-io"><b>Cengiz Can</b></a><br><sub>&#64;cengiz-io</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">41</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">909</td>
+<td align="right">906</td>
+<td><a href="https://github.com/fatihkadim"><img src="https://avatars.githubusercontent.com/u/126908741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatihkadim"><b>fatihkadim</b></a><br><sub>&#64;fatihkadim</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">28</td>
+<td><sub>Istanbul</sub></td>
+</tr>
+<tr>
+<td align="right">907</td>
 <td><a href="https://github.com/betulkayasaroglu"><img src="https://avatars.githubusercontent.com/u/96620871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/betulkayasaroglu"><b>Betül</b></a><br><sub>&#64;betulkayasaroglu</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">26</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">910</td>
+<td align="right">908</td>
 <td><a href="https://github.com/damlacim"><img src="https://avatars.githubusercontent.com/u/58213594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damlacim"><b>Damla Çim</b></a><br><sub>&#64;damlacim</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">26</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">911</td>
+<td align="right">909</td>
 <td><a href="https://github.com/ozbirmustafa"><img src="https://avatars.githubusercontent.com/u/117076090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozbirmustafa"><b>Mustafa Özbir</b></a><br><sub>&#64;ozbirmustafa</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">4</td>
 <td><sub>İzmir</sub></td>
 </tr>
 <tr>
-<td align="right">912</td>
-<td><a href="https://github.com/BilalAlpaslan"><img src="https://avatars.githubusercontent.com/u/47563997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BilalAlpaslan"><b>bilal alpaslan</b></a><br><sub>&#64;BilalAlpaslan</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">95</td>
-<td><sub>Türkiye</sub></td>
+<td align="right">910</td>
+<td><a href="https://github.com/gokhantenim"><img src="https://avatars.githubusercontent.com/u/17339262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokhantenim"><b>Gökhan Tenim</b></a><br><sub>&#64;gokhantenim</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">3</td>
+<td><sub>İzmir, Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">913</td>
+<td align="right">911</td>
+<td><a href="https://github.com/muratakcs"><img src="https://avatars.githubusercontent.com/u/16435936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratakcs"><b>Murat Ak</b></a><br><sub>&#64;muratakcs</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">102</td>
+<td><sub>Antalya</sub></td>
+</tr>
+<tr>
+<td align="right">912</td>
 <td><a href="https://github.com/orcunmadran"><img src="https://avatars.githubusercontent.com/u/798523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orcunmadran"><b>Orçun Madran</b></a><br><sub>&#64;orcunmadran</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">84</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">914</td>
+<td align="right">913</td>
 <td><a href="https://github.com/yusufozgul"><img src="https://avatars.githubusercontent.com/u/26109252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusufozgul"><b>Yusuf Özgül</b></a><br><sub>&#64;yusufozgul</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">63</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">915</td>
+<td align="right">914</td>
 <td><a href="https://github.com/codesignist"><img src="https://avatars.githubusercontent.com/u/1472881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codesignist"><b>Yunus EŞ</b></a><br><sub>&#64;codesignist</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">37</td>
 <td><sub>Kırklareli / Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">916</td>
-<td><a href="https://github.com/m1rr0r1ng-qt"><img src="https://avatars.githubusercontent.com/u/123713381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m1rr0r1ng-qt"><b>m1rr0r1ng-qt</b></a><br><sub>&#64;m1rr0r1ng-qt</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">21</td>
-<td><sub>Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">917</td>
+<td align="right">915</td>
 <td><a href="https://github.com/akiffeyzioglu"><img src="https://avatars.githubusercontent.com/u/40912085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akiffeyzioglu"><b>Akif Feyzioğlu</b></a><br><sub>&#64;akiffeyzioglu</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">16</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">918</td>
+<td align="right">916</td>
+<td><a href="https://github.com/murtimur"><img src="https://avatars.githubusercontent.com/u/46280331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/murtimur"><b>Murat YILDIRIM</b></a><br><sub>&#64;murtimur</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">9</td>
+<td><sub>Türkiye</sub></td>
+</tr>
+<tr>
+<td align="right">917</td>
 <td><a href="https://github.com/esencgr"><img src="https://avatars.githubusercontent.com/u/32637622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esencgr"><b>Çağrı Esen</b></a><br><sub>&#64;esencgr</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">68</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">919</td>
+<td align="right">918</td>
 <td><a href="https://github.com/eneskocc"><img src="https://avatars.githubusercontent.com/u/32553624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eneskocc"><b>Enes koç</b></a><br><sub>&#64;eneskocc</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">66</td>
 <td><sub>Bursa</sub></td>
 </tr>
 <tr>
-<td align="right">920</td>
+<td align="right">919</td>
 <td><a href="https://github.com/MustafaBKLZ"><img src="https://avatars.githubusercontent.com/u/22769700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MustafaBKLZ"><b>Mustafa BÜKÜLMEZ</b></a><br><sub>&#64;MustafaBKLZ</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">62</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">921</td>
+<td align="right">920</td>
 <td><a href="https://github.com/OKTAYKIR"><img src="https://avatars.githubusercontent.com/u/8077228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OKTAYKIR"><b>Oktay Kır, PhD</b></a><br><sub>&#64;OKTAYKIR</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">38</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">922</td>
+<td align="right">921</td>
 <td><a href="https://github.com/mdurular"><img src="https://avatars.githubusercontent.com/u/59085194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdurular"><b>Mehmet DURULAR</b></a><br><sub>&#64;mdurular</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">26</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">922</td>
+<td><a href="https://github.com/m1rr0r1ng-qt"><img src="https://avatars.githubusercontent.com/u/123713381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m1rr0r1ng-qt"><b>m1rr0r1ng-qt</b></a><br><sub>&#64;m1rr0r1ng-qt</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">21</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
@@ -6498,528 +6498,528 @@
 </tr>
 <tr>
 <td align="right">926</td>
+<td><a href="https://github.com/AutoPyloter"><img src="https://avatars.githubusercontent.com/u/151790206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AutoPyloter"><b>Abdulkadir Özcan</b></a><br><sub>&#64;AutoPyloter</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">11</td>
+<td><sub>Turkey</sub></td>
+</tr>
+<tr>
+<td align="right">927</td>
 <td><a href="https://github.com/serayuzgur"><img src="https://avatars.githubusercontent.com/u/4561330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serayuzgur"><b>Seray Uzgur</b></a><br><sub>&#64;serayuzgur</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">43</td>
 <td><sub>Istanbul / Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">927</td>
+<td align="right">928</td>
 <td><a href="https://github.com/dorukeray"><img src="https://avatars.githubusercontent.com/u/68155490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorukeray"><b>Doruk Eray</b></a><br><sub>&#64;dorukeray</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">27</td>
 <td><sub>Istanbul, TR</sub></td>
 </tr>
 <tr>
-<td align="right">928</td>
+<td align="right">929</td>
 <td><a href="https://github.com/agitrubard"><img src="https://avatars.githubusercontent.com/u/61833677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agitrubard"><b>Agit Rubar Demir</b></a><br><sub>&#64;agitrubard</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">23</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">929</td>
+<td align="right">930</td>
 <td><a href="https://github.com/aqiray"><img src="https://avatars.githubusercontent.com/u/188721981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aqiray"><b>Giray</b></a><br><sub>&#64;aqiray</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">22</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">930</td>
+<td align="right">931</td>
 <td><a href="https://github.com/EminMuhammed"><img src="https://avatars.githubusercontent.com/u/69586747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EminMuhammed"><b>Muhammed Emin Bal</b></a><br><sub>&#64;EminMuhammed</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">22</td>
 <td><sub>Turkey - Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">931</td>
+<td align="right">932</td>
 <td><a href="https://github.com/alpererdogan8"><img src="https://avatars.githubusercontent.com/u/19363785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alpererdogan8"><b>Alper Erdogan</b></a><br><sub>&#64;alpererdogan8</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">13</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">932</td>
+<td align="right">933</td>
 <td><a href="https://github.com/gunerhuseyin"><img src="https://avatars.githubusercontent.com/u/9021092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gunerhuseyin"><b>Hüseyin Güner</b></a><br><sub>&#64;gunerhuseyin</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">5</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">933</td>
+<td align="right">934</td>
 <td><a href="https://github.com/mohamadmahdifarokhi"><img src="https://avatars.githubusercontent.com/u/108929710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadmahdifarokhi"><b>mti</b></a><br><sub>&#64;mohamadmahdifarokhi</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">32</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">934</td>
+<td align="right">935</td>
 <td><a href="https://github.com/umutramazanegi"><img src="https://avatars.githubusercontent.com/u/78850577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umutramazanegi"><b>Umut Ramazan Eği</b></a><br><sub>&#64;umutramazanegi</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">32</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">935</td>
+<td align="right">936</td>
 <td><a href="https://github.com/mustafayigitt"><img src="https://avatars.githubusercontent.com/u/43048105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafayigitt"><b>Mustafa Yiğit</b></a><br><sub>&#64;mustafayigitt</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">17</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">936</td>
+<td align="right">937</td>
 <td><a href="https://github.com/theartofdevel"><img src="https://avatars.githubusercontent.com/u/80480414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theartofdevel"><b>The Art of Development</b></a><br><sub>&#64;theartofdevel</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">16</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">937</td>
+<td align="right">938</td>
 <td><a href="https://github.com/suhakesikbas"><img src="https://avatars.githubusercontent.com/u/14832001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suhakesikbas"><b>Süha Kesikbaş</b></a><br><sub>&#64;suhakesikbas</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">12</td>
 <td><sub>Turkey / Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">938</td>
+<td align="right">939</td>
 <td><a href="https://github.com/uyar"><img src="https://avatars.githubusercontent.com/u/243278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uyar"><b>H. Turgut Uyar</b></a><br><sub>&#64;uyar</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">9</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">939</td>
+<td align="right">940</td>
 <td><a href="https://github.com/pegah19"><img src="https://avatars.githubusercontent.com/u/95572559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pegah19"><b>p3gah</b></a><br><sub>&#64;pegah19</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">5</td>
 <td><sub>turkey</sub></td>
 </tr>
 <tr>
-<td align="right">940</td>
+<td align="right">941</td>
 <td><a href="https://github.com/osmndotdev"><img src="https://avatars.githubusercontent.com/u/47364433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osmndotdev"><b>Osman Nuri Yıldız</b></a><br><sub>&#64;osmndotdev</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">90</td>
 <td><sub>Ankara, Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">941</td>
+<td align="right">942</td>
 <td><a href="https://github.com/arifcakiroglu"><img src="https://avatars.githubusercontent.com/u/1484664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arifcakiroglu"><b>Arif Çakıroğlu</b></a><br><sub>&#64;arifcakiroglu</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">83</td>
 <td><sub>İzmir</sub></td>
 </tr>
 <tr>
-<td align="right">942</td>
+<td align="right">943</td>
 <td><a href="https://github.com/yvzkahraman"><img src="https://avatars.githubusercontent.com/u/44233634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvzkahraman"><b>Yavuz Selim KAHRAMAN</b></a><br><sub>&#64;yvzkahraman</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">59</td>
 <td><sub>Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">943</td>
+<td align="right">944</td>
 <td><a href="https://github.com/cetincakiroglu"><img src="https://avatars.githubusercontent.com/u/69278826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cetincakiroglu"><b>Çetin</b></a><br><sub>&#64;cetincakiroglu</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">51</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">944</td>
+<td align="right">945</td>
 <td><a href="https://github.com/DrMuratAltun"><img src="https://avatars.githubusercontent.com/u/27929039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrMuratAltun"><b>Dr. Murat ALTUN</b></a><br><sub>&#64;DrMuratAltun</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">45</td>
 <td><sub>Antalya Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">945</td>
+<td align="right">946</td>
 <td><a href="https://github.com/caglartoklu"><img src="https://avatars.githubusercontent.com/u/2071639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caglartoklu"><b>Çağlar Toklu</b></a><br><sub>&#64;caglartoklu</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">42</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">946</td>
+<td align="right">947</td>
 <td><a href="https://github.com/iltekin"><img src="https://avatars.githubusercontent.com/u/27290522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iltekin"><b>Sezer İltekin</b></a><br><sub>&#64;iltekin</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">39</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">947</td>
+<td align="right">948</td>
 <td><a href="https://github.com/kaanberke"><img src="https://avatars.githubusercontent.com/u/31294796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaanberke"><b>Kaan Berke UGURLAR</b></a><br><sub>&#64;kaanberke</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">30</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">948</td>
+<td align="right">949</td>
 <td><a href="https://github.com/saeedghofrani"><img src="https://avatars.githubusercontent.com/u/92137891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saeedghofrani"><b>Saeed Ghofrani Ivari</b></a><br><sub>&#64;saeedghofrani</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">29</td>
 <td><sub>Adana, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">949</td>
+<td align="right">950</td>
 <td><a href="https://github.com/AslihanArslan"><img src="https://avatars.githubusercontent.com/u/8219148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AslihanArslan"><b>Aslıhan Arslan</b></a><br><sub>&#64;AslihanArslan</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">24</td>
 <td><sub>İzmir, Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">950</td>
+<td align="right">951</td>
 <td><a href="https://github.com/onuruslu"><img src="https://avatars.githubusercontent.com/u/5905581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onuruslu"><b>Onur Uslu</b></a><br><sub>&#64;onuruslu</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">9</td>
 <td><sub>Ankara / Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">951</td>
+<td align="right">952</td>
 <td><a href="https://github.com/clgnmmr"><img src="https://avatars.githubusercontent.com/u/101714396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clgnmmr"><b>Kadir Tepecik</b></a><br><sub>&#64;clgnmmr</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">6</td>
 <td><sub>ISTANBUL</sub></td>
 </tr>
 <tr>
-<td align="right">952</td>
+<td align="right">953</td>
 <td><a href="https://github.com/KadirHaktan"><img src="https://avatars.githubusercontent.com/u/38834423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KadirHaktan"><b>Haktan Yucesoy</b></a><br><sub>&#64;KadirHaktan</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">114</td>
 <td><sub>İzmir</sub></td>
 </tr>
 <tr>
-<td align="right">953</td>
+<td align="right">954</td>
 <td><a href="https://github.com/aladagemre"><img src="https://avatars.githubusercontent.com/u/222579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aladagemre"><b>Emre Aladağ</b></a><br><sub>&#64;aladagemre</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">67</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">954</td>
+<td align="right">955</td>
 <td><a href="https://github.com/1zerolog"><img src="https://avatars.githubusercontent.com/u/85100042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1zerolog"><b>zerolog.eth</b></a><br><sub>&#64;1zerolog</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">66</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">955</td>
+<td align="right">956</td>
 <td><a href="https://github.com/destan"><img src="https://avatars.githubusercontent.com/u/442813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/destan"><b>Destan Sarpkaya</b></a><br><sub>&#64;destan</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">47</td>
 <td><sub>İzmir/Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">956</td>
+<td align="right">957</td>
 <td><a href="https://github.com/ouzdev"><img src="https://avatars.githubusercontent.com/u/58696651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouzdev"><b>Oğuz Can Genç</b></a><br><sub>&#64;ouzdev</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">43</td>
 <td><sub>Antalya</sub></td>
 </tr>
 <tr>
-<td align="right">957</td>
+<td align="right">958</td>
 <td><a href="https://github.com/SerapERDEMIR"><img src="https://avatars.githubusercontent.com/u/143954976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SerapERDEMIR"><b>Serap ERDEMİR</b></a><br><sub>&#64;SerapERDEMIR</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">34</td>
 <td><sub>Bandırma</sub></td>
 </tr>
 <tr>
-<td align="right">958</td>
+<td align="right">959</td>
 <td><a href="https://github.com/ellanerz73"><img src="https://avatars.githubusercontent.com/u/55760396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellanerz73"><b>ellanerz73</b></a><br><sub>&#64;ellanerz73</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">32</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">959</td>
+<td align="right">960</td>
 <td><a href="https://github.com/Aksoylu"><img src="https://avatars.githubusercontent.com/u/33660906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aksoylu"><b>Aksoylu</b></a><br><sub>&#64;Aksoylu</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">29</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">960</td>
+<td align="right">961</td>
 <td><a href="https://github.com/iorixxx"><img src="https://avatars.githubusercontent.com/u/870626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iorixxx"><b>Ahmet Arslan</b></a><br><sub>&#64;iorixxx</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">23</td>
 <td><sub>Eskisehir, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">961</td>
+<td align="right">962</td>
 <td><a href="https://github.com/AyselAydin"><img src="https://avatars.githubusercontent.com/u/10837799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AyselAydin"><b>Aysel Aydin</b></a><br><sub>&#64;AyselAydin</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">21</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">962</td>
+<td align="right">963</td>
 <td><a href="https://github.com/kadocolak"><img src="https://avatars.githubusercontent.com/u/29228996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadocolak"><b>Kadir Çolak</b></a><br><sub>&#64;kadocolak</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">20</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">963</td>
+<td align="right">964</td>
 <td><a href="https://github.com/DincerDogan"><img src="https://avatars.githubusercontent.com/u/25222703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DincerDogan"><b>Dincer Dogan</b></a><br><sub>&#64;DincerDogan</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">549</td>
 <td><sub>Mersin Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">964</td>
+<td align="right">965</td>
 <td><a href="https://github.com/badicev"><img src="https://avatars.githubusercontent.com/u/91937187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badicev"><b>Başak Dilara Avcı</b></a><br><sub>&#64;badicev</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">43</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">965</td>
+<td align="right">966</td>
 <td><a href="https://github.com/alialpay"><img src="https://avatars.githubusercontent.com/u/63648362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alialpay"><b>alialpay</b></a><br><sub>&#64;alialpay</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">31</td>
 <td><sub>Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">966</td>
+<td align="right">967</td>
 <td><a href="https://github.com/erdkse"><img src="https://avatars.githubusercontent.com/u/2957624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdkse"><b>Erdi Köse</b></a><br><sub>&#64;erdkse</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">26</td>
 <td><sub>Izmir, Earth</sub></td>
 </tr>
 <tr>
-<td align="right">967</td>
+<td align="right">968</td>
 <td><a href="https://github.com/nurcinozer"><img src="https://avatars.githubusercontent.com/u/20209512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurcinozer"><b>Nurçin</b></a><br><sub>&#64;nurcinozer</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">25</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">968</td>
+<td align="right">969</td>
 <td><a href="https://github.com/ilaydaacosar"><img src="https://avatars.githubusercontent.com/u/224261132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilaydaacosar"><b>İlayda Coşar</b></a><br><sub>&#64;ilaydaacosar</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">6</td>
 <td><sub>İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">969</td>
+<td align="right">970</td>
 <td><a href="https://github.com/gozeloglu"><img src="https://avatars.githubusercontent.com/u/33967642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gozeloglu"><b>Gökhan Özeloğlu</b></a><br><sub>&#64;gozeloglu</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">97</td>
 <td><sub>Ankara, TR</sub></td>
 </tr>
 <tr>
-<td align="right">970</td>
+<td align="right">971</td>
 <td><a href="https://github.com/sinanisler"><img src="https://avatars.githubusercontent.com/u/1686324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinanisler"><b>sinanisler</b></a><br><sub>&#64;sinanisler</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">95</td>
 <td><sub>Antalya</sub></td>
 </tr>
 <tr>
-<td align="right">971</td>
+<td align="right">972</td>
 <td><a href="https://github.com/alisafaya"><img src="https://avatars.githubusercontent.com/u/22398153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alisafaya"><b>Ali Safaya</b></a><br><sub>&#64;alisafaya</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">62</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">972</td>
+<td align="right">973</td>
 <td><a href="https://github.com/gorguluarslan"><img src="https://avatars.githubusercontent.com/u/101900441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gorguluarslan"><b>hilal görgülüarslan</b></a><br><sub>&#64;gorguluarslan</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">46</td>
 <td><sub>Ankara</sub></td>
 </tr>
 <tr>
-<td align="right">973</td>
+<td align="right">974</td>
 <td><a href="https://github.com/eslemakar"><img src="https://avatars.githubusercontent.com/u/159720379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eslemakar"><b>Eslem Akar</b></a><br><sub>&#64;eslemakar</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">44</td>
 <td><sub>turkey</sub></td>
 </tr>
 <tr>
-<td align="right">974</td>
+<td align="right">975</td>
 <td><a href="https://github.com/Ozan-Mohurcu"><img src="https://avatars.githubusercontent.com/u/186324960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ozan-Mohurcu"><b>Ozan</b></a><br><sub>&#64;Ozan-Mohurcu</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">43</td>
 <td><sub>Istanbul/Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">975</td>
+<td align="right">976</td>
 <td><a href="https://github.com/ahmethakanyldrm"><img src="https://avatars.githubusercontent.com/u/65174957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmethakanyldrm"><b>Ahmet Hakan YILDIRIM</b></a><br><sub>&#64;ahmethakanyldrm</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">39</td>
 <td><sub>Elazığ</sub></td>
 </tr>
 <tr>
-<td align="right">976</td>
+<td align="right">977</td>
 <td><a href="https://github.com/nurrturkaslan"><img src="https://avatars.githubusercontent.com/u/63192605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurrturkaslan"><b>Ayşe Nur Türkaslan</b></a><br><sub>&#64;nurrturkaslan</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">14</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">977</td>
+<td align="right">978</td>
 <td><a href="https://github.com/nilgunaydin"><img src="https://avatars.githubusercontent.com/u/94299742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilgunaydin"><b>Nilgun B</b></a><br><sub>&#64;nilgunaydin</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">32</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">978</td>
+<td align="right">979</td>
 <td><a href="https://github.com/gokceuludogan"><img src="https://avatars.githubusercontent.com/u/9639399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokceuludogan"><b>Gökçe Uludoğan</b></a><br><sub>&#64;gokceuludogan</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">31</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">979</td>
+<td align="right">980</td>
 <td><a href="https://github.com/emrekybs"><img src="https://avatars.githubusercontent.com/u/50271518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emrekybs"><b>Emre Koybasi</b></a><br><sub>&#64;emrekybs</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">26</td>
 <td><sub>Turkiye</sub></td>
 </tr>
 <tr>
-<td align="right">980</td>
+<td align="right">981</td>
 <td><a href="https://github.com/ulerdogan"><img src="https://avatars.githubusercontent.com/u/58347304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulerdogan"><b>Ulaş Erdoğan</b></a><br><sub>&#64;ulerdogan</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">23</td>
 <td><sub>Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">981</td>
+<td align="right">982</td>
 <td><a href="https://github.com/damlaehican"><img src="https://avatars.githubusercontent.com/u/35731884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damlaehican"><b>Damla Ehican</b></a><br><sub>&#64;damlaehican</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">13</td>
 <td><sub>Istanbul,Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">982</td>
+<td align="right">983</td>
 <td><a href="https://github.com/rgucluer"><img src="https://avatars.githubusercontent.com/u/35897320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rgucluer"><b>Recep GÜÇLÜER</b></a><br><sub>&#64;rgucluer</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">6</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">983</td>
+<td align="right">984</td>
 <td><a href="https://github.com/susimsek"><img src="https://avatars.githubusercontent.com/u/46258776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/susimsek"><b>Şuayb Şimşek</b></a><br><sub>&#64;susimsek</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">169</td>
 <td><sub>Ankara,Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">984</td>
+<td align="right">985</td>
 <td><a href="https://github.com/umutcanarda"><img src="https://avatars.githubusercontent.com/u/47474804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umutcanarda"><b>Umut Can Arda</b></a><br><sub>&#64;umutcanarda</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">129</td>
 <td><sub>İstanbul/TURKEY</sub></td>
 </tr>
 <tr>
-<td align="right">985</td>
+<td align="right">986</td>
 <td><a href="https://github.com/gizemgizg"><img src="https://avatars.githubusercontent.com/u/64318805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gizemgizg"><b>Gizem Malçok</b></a><br><sub>&#64;gizemgizg</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">83</td>
 <td><sub>İstanbul, Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">986</td>
+<td align="right">987</td>
 <td><a href="https://github.com/tunix"><img src="https://avatars.githubusercontent.com/u/47731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tunix"><b>Alper Kanat</b></a><br><sub>&#64;tunix</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">65</td>
 <td><sub>İzmir, Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">987</td>
+<td align="right">988</td>
 <td><a href="https://github.com/kemalersin"><img src="https://avatars.githubusercontent.com/u/1591411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kemalersin"><b>Kemal Ersin YILMAZ</b></a><br><sub>&#64;kemalersin</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">54</td>
 <td><sub>Adana, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">988</td>
+<td align="right">989</td>
 <td><a href="https://github.com/seymasa"><img src="https://avatars.githubusercontent.com/u/8446004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seymasa"><b>Seyma SARIGİL</b></a><br><sub>&#64;seymasa</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">47</td>
 <td><sub>Hatay</sub></td>
 </tr>
 <tr>
-<td align="right">989</td>
+<td align="right">990</td>
 <td><a href="https://github.com/zikriyeurkmezcengiz"><img src="https://avatars.githubusercontent.com/u/56160571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zikriyeurkmezcengiz"><b>Zikriye Ürkmez</b></a><br><sub>&#64;zikriyeurkmezcengiz</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">34</td>
 <td><sub>Izmir/Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">990</td>
+<td align="right">991</td>
 <td><a href="https://github.com/onurvarol"><img src="https://avatars.githubusercontent.com/u/190446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onurvarol"><b>Onur Varol</b></a><br><sub>&#64;onurvarol</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">26</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">991</td>
+<td align="right">992</td>
 <td><a href="https://github.com/cemrecander"><img src="https://avatars.githubusercontent.com/u/74728390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cemrecander"><b>Cemre Cander</b></a><br><sub>&#64;cemrecander</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">13</td>
 <td><sub>Balikesir, Turkiye</sub></td>
 </tr>
 <tr>
-<td align="right">992</td>
+<td align="right">993</td>
 <td><a href="https://github.com/blackpepper42"><img src="https://avatars.githubusercontent.com/u/134127366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackpepper42"><b>ismail küçüktüver</b></a><br><sub>&#64;blackpepper42</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">10</td>
 <td><sub>turkey</sub></td>
 </tr>
 <tr>
-<td align="right">993</td>
+<td align="right">994</td>
 <td><a href="https://github.com/mcganiz"><img src="https://avatars.githubusercontent.com/u/16899021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcganiz"><b>Murat Can Ganiz</b></a><br><sub>&#64;mcganiz</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">2</td>
 <td><sub>Göztepe, İstanbul</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
+<td align="right">995</td>
 <td><a href="https://github.com/Bo0tstrap"><img src="https://avatars.githubusercontent.com/u/66469237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bo0tstrap"><b>Bootstrap</b></a><br><sub>&#64;Bo0tstrap</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">190</td>
 <td><sub>Türkiye</sub></td>
 </tr>
 <tr>
-<td align="right">995</td>
+<td align="right">996</td>
 <td><a href="https://github.com/newsteps8"><img src="https://avatars.githubusercontent.com/u/37721917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/newsteps8"><b>Büşra Gökmen</b></a><br><sub>&#64;newsteps8</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">55</td>
 <td><sub>Turkey-Istanbul</sub></td>
 </tr>
 <tr>
-<td align="right">996</td>
+<td align="right">997</td>
 <td><a href="https://github.com/MET-DEV"><img src="https://avatars.githubusercontent.com/u/72195347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MET-DEV"><b>Mustafa Enes Tepe</b></a><br><sub>&#64;MET-DEV</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">41</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">997</td>
+<td align="right">998</td>
 <td><a href="https://github.com/atakankizilyuce"><img src="https://avatars.githubusercontent.com/u/99099880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atakankizilyuce"><b>Atakan Kızılyüce</b></a><br><sub>&#64;atakankizilyuce</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">32</td>
 <td><sub>Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">998</td>
+<td align="right">999</td>
 <td><a href="https://github.com/sinanbozkus"><img src="https://avatars.githubusercontent.com/u/10330406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinanbozkus"><b>Sinan BOZKUŞ</b></a><br><sub>&#64;sinanbozkus</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">32</td>
 <td><sub>Ankara, Turkey</sub></td>
 </tr>
 <tr>
-<td align="right">999</td>
+<td align="right">1000</td>
 <td><a href="https://github.com/berkorbay"><img src="https://avatars.githubusercontent.com/u/5690139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkorbay"><b>Berk Orbay</b></a><br><sub>&#64;berkorbay</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">28</td>
 <td><sub>Istanbul, Turkey</sub></td>
-</tr>
-<tr>
-<td align="right">1000</td>
-<td><a href="https://github.com/MasunKapcak"><img src="https://avatars.githubusercontent.com/u/165715587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MasunKapcak"><b>Masun Kapçak</b></a><br><sub>&#64;MasunKapcak</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">25</td>
-<td><sub>Türkiye</sub></td>
 </tr>
 </tbody>
 </table>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,608 attributed developers are tracked; the cutoff is 166 followers.
+- Organizations are excluded. 1,609 attributed developers are tracked; the cutoff is 166 followers.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

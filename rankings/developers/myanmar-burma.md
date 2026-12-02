@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/datalandtechnology"><img src="https://avatars.githubusercontent.com/u/59293572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datalandtechnology"><b>Data Land Technology</b></a><br><sub>&#64;datalandtechnology</sub></td>
 <td align="right"><b>406</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Mandalay</sub></td>
 </tr>
 <tr>

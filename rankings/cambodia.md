@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 28 Nov 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **19** | 29 Nov 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -133,6 +133,27 @@
 <td align="right">36</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/swing-modal-dialog"><b>DJ-Raven/swing-modal-dialog</b></a><br><sub>Java Swing UI library custom with FlatLaf</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">28</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/amvstrm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amvstrm/amvstrm"><b>amvstrm/amvstrm</b></a> <sub>archived</sub><br><sub>Open source anime streaming website</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">64</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/lim-anggun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lim-anggun/FgSegNet_v2"><b>lim-anggun/FgSegNet&#95;v2</b></a><br><sub>FgSegNet&#95;v2: &quot;Learning Multi-scale Features for Foreground Segmentation.” by Long Ang LIM and Hacer YALIM KELES</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">44</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,8 +162,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 170 stars; 16 attributed candidates are tracked.
-- 78 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 154 stars; 19 attributed candidates are tracked.
+- 76 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

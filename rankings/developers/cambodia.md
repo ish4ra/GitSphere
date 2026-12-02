@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/angkosal"><img src="https://avatars.githubusercontent.com/u/15922367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angkosal"><b>Orng Sorl (Kosal)</b></a><br><sub>&#64;angkosal</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">207</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/rohKane"><img src="https://avatars.githubusercontent.com/u/47999933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohKane"><b>Rith Leanghor</b></a><br><sub>&#64;rohKane</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">24</td>
 <td><sub>Cambodia</sub></td>
 </tr>

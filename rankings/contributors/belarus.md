@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,754 followers</sub></td>
+<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,776 followers</sub></td>
 <td align="right"><b>2,342</b></td>
 <td align="right">2,244</td>
 <td align="right">65</td>
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/NexiusTailer"><img src="https://avatars.githubusercontent.com/u/13169094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NexiusTailer"><b>Nexius</b></a><br><sub>&#64;NexiusTailer · 120 followers</sub></td>
+<td><a href="https://github.com/NexiusTailer"><img src="https://avatars.githubusercontent.com/u/13169094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NexiusTailer"><b>Nexius</b></a><br><sub>&#64;NexiusTailer · 121 followers</sub></td>
 <td align="right"><b>527</b></td>
 <td align="right">425</td>
 <td align="right">81</td>
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/YauhenKavalchuk"><img src="https://avatars.githubusercontent.com/u/13219936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YauhenKavalchuk"><b>Yauhen Kavalchuk</b></a><br><sub>&#64;YauhenKavalchuk · 1,931 followers</sub></td>
+<td><a href="https://github.com/YauhenKavalchuk"><img src="https://avatars.githubusercontent.com/u/13219936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YauhenKavalchuk"><b>Yauhen Kavalchuk</b></a><br><sub>&#64;YauhenKavalchuk · 1,930 followers</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">248</td>
 <td align="right">0</td>
@@ -340,7 +340,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/djgreeb"><img src="https://avatars.githubusercontent.com/u/17586315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djgreeb"><b>Andrei</b></a><br><sub>&#64;djgreeb · 155 followers</sub></td>
+<td><a href="https://github.com/djgreeb"><img src="https://avatars.githubusercontent.com/u/17586315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djgreeb"><b>Andrei</b></a><br><sub>&#64;djgreeb · 156 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
 <td align="right">0</td>
@@ -349,7 +349,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/iskaldobro"><img src="https://avatars.githubusercontent.com/u/235743831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iskaldobro"><b>Iskal Dobro</b></a><br><sub>&#64;iskaldobro · 187 followers</sub></td>
+<td><a href="https://github.com/iskaldobro"><img src="https://avatars.githubusercontent.com/u/235743831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iskaldobro"><b>Iskal Dobro</b></a><br><sub>&#64;iskaldobro · 186 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -358,7 +358,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/asaskevich"><img src="https://avatars.githubusercontent.com/u/5049590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asaskevich"><b>Aliaksei (Alex) Saskevich</b></a><br><sub>&#64;asaskevich · 187 followers</sub></td>
+<td><a href="https://github.com/asaskevich"><img src="https://avatars.githubusercontent.com/u/5049590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asaskevich"><b>Aliaksei (Alex) Saskevich</b></a><br><sub>&#64;asaskevich · 188 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
@@ -376,7 +376,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/nillerusr"><img src="https://avatars.githubusercontent.com/u/42746659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nillerusr"><b>nillerusr</b></a><br><sub>&#64;nillerusr · 415 followers</sub></td>
+<td><a href="https://github.com/nillerusr"><img src="https://avatars.githubusercontent.com/u/42746659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nillerusr"><b>nillerusr</b></a><br><sub>&#64;nillerusr · 417 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -480,7 +480,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 90 of 439 discovered developers (349 awaiting measurement).
+- **Measured:** 93 of 443 discovered developers (350 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

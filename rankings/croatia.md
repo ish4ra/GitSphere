@@ -24,43 +24,43 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/maltrail"><b>stamparm/maltrail</b></a><br><sub>Malicious traffic detection system</sub></td>
-<td align="right"><b>8,670</b></td>
-<td align="right">1,276</td>
+<td align="right"><b>8,671</b></td>
+<td align="right">1,275</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_3D_developer_portfolio"><b>adrianhajdin/project&#95;3D&#95;developer&#95;portfolio</b></a><br><sub>The most impressive websites in the world use 3D graphics and animations to bring their content to life. Learn how to b…</sub></td>
-<td align="right"><b>7,134</b></td>
-<td align="right">1,694</td>
+<td align="right"><b>7,136</b></td>
+<td align="right">1,691</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/ivpusic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpusic/react-native-image-crop-picker"><b>ivpusic/react-native-image-crop-picker</b></a><br><sub>iOS/Android image picker with support for camera, video, configurable compression, multiple images and cropping</sub></td>
-<td align="right"><b>6,345</b></td>
-<td align="right">1,609</td>
+<td align="right"><b>6,346</b></td>
+<td align="right">1,608</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_mern_memories"><b>adrianhajdin/project&#95;mern&#95;memories</b></a><br><sub>This is a code repository for the corresponding video tutorial. Using React, Node.js, Express &amp; MongoDB you&#39;ll learn ho…</sub></td>
-<td align="right"><b>5,120</b></td>
-<td align="right">1,875</td>
+<td align="right"><b>5,122</b></td>
+<td align="right">1,876</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/nibzard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibzard/awesome-agentic-patterns"><b>nibzard/awesome-agentic-patterns</b></a><br><sub>A curated catalogue of awesome agentic AI patterns</sub></td>
-<td align="right"><b>5,094</b></td>
-<td align="right">494</td>
+<td align="right"><b>5,099</b></td>
+<td align="right">498</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/judge0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judge0/judge0"><b>judge0/judge0</b></a><br><sub>Robust, fast, scalable, and sandboxed open-source online code execution system for humans and AI.</sub></td>
-<td align="right"><b>4,522</b></td>
-<td align="right">943</td>
+<td align="right"><b>4,525</b></td>
+<td align="right">945</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 28 Nov 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **25** | 29 Nov 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 

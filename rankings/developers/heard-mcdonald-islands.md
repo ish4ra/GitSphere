@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 24 Nov 2026 | <a href="../../data/developers/HM.json">JSON</a> |
+| 🟡 Provisional | **13** | 29 Nov 2026 | <a href="../../data/developers/HM.json">JSON</a> |
 
 </div>
 
@@ -93,17 +93,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/sgorbietto"><img src="https://avatars.githubusercontent.com/u/180861927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgorbietto"><b>sgorbietto</b></a><br><sub>&#64;sgorbietto</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Heard &amp; McDonald Islands</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/k8mh1fve7"><img src="https://avatars.githubusercontent.com/u/321574995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k8mh1fve7"><b>Mitchell Collier</b></a><br><sub>&#64;k8mh1fve7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>South Andrew, Heard Island and McDonald Islands</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/sgorbietto"><img src="https://avatars.githubusercontent.com/u/180861927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgorbietto"><b>sgorbietto</b></a><br><sub>&#64;sgorbietto</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Heard &amp; McDonald Islands</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>

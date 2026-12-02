@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 28 Nov 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **24** | 29 Nov 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/Harden-Windows-Security"><b>HotCakeX/Harden-Windows-Security</b></a><br><sub>Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation &#124; Always up-to-date a…</sub></td>
-<td align="right"><b>4,872</b></td>
-<td align="right">346</td>
+<td align="right"><b>4,876</b></td>
+<td align="right">348</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -168,6 +168,27 @@
 <td align="right">11</td>
 <td>GDScript</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/CodeYourFuture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeYourFuture/syllabus"><b>CodeYourFuture/syllabus</b></a> <sub>archived</sub><br><sub>Old Syllabus Website for CodeYourFuture</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">118</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/CodeYourFuture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeYourFuture/immersive-go-course"><b>CodeYourFuture/immersive-go-course</b></a><br><sub>An immersive, introductory course to backend software engineering using go.</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">106</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/profConradi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/profConradi/Python_Simulations"><b>profConradi/Python&#95;Simulations</b></a><br><sub>Various Python Simulations</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">11</td>
+<td>Jupyter Notebook</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,8 +197,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 164 stars; 21 attributed candidates are tracked.
-- 37 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 155 stars; 24 attributed candidates are tracked.
+- 29 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

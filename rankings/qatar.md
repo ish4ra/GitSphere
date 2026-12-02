@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 28 Nov 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **20** | 29 Nov 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/Abrar74774.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abrar74774/FossFLOW"><b>Abrar74774/FossFLOW</b></a><br><sub>Make beautiful isometric infrastructure diagrams. (A continuation of stan-smith/FossFLOW)</sub></td>
 <td align="right"><b>234</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -147,6 +147,20 @@
 <td align="right">22</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/MedZed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MedZed/Electron-Youtube-to-Mp3-Converter"><b>MedZed/Electron-Youtube-to-Mp3-Converter</b></a><br><sub>Electron Youtube to Mp3 Converter and downloader</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">52</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/quarto-wordcount"><b>andrewheiss/quarto-wordcount</b></a><br><sub>Quarto extension for calculating accurate word counts</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">10</td>
+<td>R</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,8 +169,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 160 stars; 18 attributed candidates are tracked.
-- 57 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 157 stars; 20 attributed candidates are tracked.
+- 51 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

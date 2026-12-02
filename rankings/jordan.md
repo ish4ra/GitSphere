@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **40** | 28 Nov 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **42** | 29 Nov 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -301,6 +301,20 @@
 <td align="right">30</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/OpenSooq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSooq/Gligar"><b>OpenSooq/Gligar</b></a><br><sub>📸Image Picker for Android, Pick an image from Gallery or Capture a new image with Camera.</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">35</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/ahmada3mar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmada3mar/BYD"><b>ahmada3mar/BYD</b></a><br><sub>this repo will contain all Tips and tricks of BYD</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">26</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -309,8 +323,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 164 stars; 40 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 154 stars; 42 attributed candidates are tracked.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

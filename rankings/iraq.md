@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 28 Nov 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **23** | 29 Nov 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/OpenCursor"><b>PawanOsman/OpenCursor</b></a><br><sub>Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), se…</sub></td>
-<td align="right"><b>6,051</b></td>
-<td align="right">1,033</td>
+<td align="right"><b>6,050</b></td>
+<td align="right">1,032</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sa4hnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sa4hnd/YouDash"><b>sa4hnd/YouDash</b></a><br><sub>YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard.…</sub></td>
-<td align="right"><b>609</b></td>
-<td align="right">64</td>
+<td align="right"><b>635</b></td>
+<td align="right">67</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -191,7 +191,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 159 stars; 23 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

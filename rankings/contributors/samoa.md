@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 24 Nov 2026 | <a href="../../data/contributors/WS.json">JSON</a> |
+| 🟡 Provisional | **18** | 26 Nov 2026 | <a href="../../data/contributors/WS.json">JSON</a> |
 
 </div>
 
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Planeshiffhter"><img src="https://avatars.githubusercontent.com/u/202428910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Planeshiffhter"><b>Philipp Burckhardt</b></a><br><sub>&#64;Planeshiffhter · 0 followers</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">82</td>
+<td align="right"><b>120</b></td>
+<td align="right">91</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>

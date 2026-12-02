@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 28 Nov 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **29** | 29 Nov 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/react-native-template-obytes"><b>obytes/react-native-template-obytes</b></a><br><sub>📱 A template for your next React Native project: Expo, PNPM, TypeScript, TailwindCSS, Husky, EAS, GitHub Actions, Env…</sub></td>
-<td align="right"><b>4,385</b></td>
+<td align="right"><b>4,386</b></td>
 <td align="right">684</td>
 <td>TypeScript</td>
 </tr>
@@ -233,7 +233,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 165 stars; 29 attributed candidates are tracked.
-- 71 multi-repository owners are queued for expansion.
+- 64 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

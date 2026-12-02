@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/NawfalMotii79.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NawfalMotii79/PLFM_RADAR"><b>NawfalMotii79/PLFM&#95;RADAR</b></a><br><sub>Open-source, low-cost 10.5 GHz PLFM phased array RADAR system</sub></td>
-<td align="right"><b>27,556</b></td>
+<td align="right"><b>27,581</b></td>
 <td align="right">6,172</td>
 <td>PLSQL</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/benweet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benweet/stackedit"><b>benweet/stackedit</b></a><br><sub>In-browser Markdown editor</sub></td>
-<td align="right"><b>23,109</b></td>
+<td align="right"><b>23,108</b></td>
 <td align="right">2,811</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Abdenasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdenasser/neohtop"><b>Abdenasser/neohtop</b></a><br><sub>💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri &amp; Svelte)</sub></td>
-<td align="right"><b>9,544</b></td>
-<td align="right">320</td>
+<td align="right"><b>9,570</b></td>
+<td align="right">322</td>
 <td>Svelte</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
-<td align="right"><b>563</b></td>
+<td align="right"><b>572</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/itisnajim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itisnajim/SocketIOUnity"><b>itisnajim/SocketIOUnity</b></a><br><sub>A Wrapper for socket.io-client-csharp to work with Unity.</sub></td>
 <td align="right"><b>510</b></td>
-<td align="right">87</td>
+<td align="right">86</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -569,38 +569,38 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/said-ohamouddou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/said-ohamouddou/LIDARLearn"><b>said-ohamouddou/LIDARLearn</b></a><br><sub>LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Repres…</sub></td>
+<td align="right"><b>262</b></td>
+<td align="right">30</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/ai-template"><b>yezz123/ai-template</b></a><br><sub>Multi-tenant SaaS boilerplate built on FastAPI &amp; Authx :sparkles:</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/bougarfaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bougarfaoui/ng-socket-io"><b>bougarfaoui/ng-socket-io</b></a><br><sub>Socket.IO module for Angular</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">55</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/akiyamaSM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akiyamaSM/larapoll"><b>akiyamaSM/larapoll</b></a><br><sub>A Laravel package to manage your polls</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">58</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/0xPwny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xPwny/Apkatshu"><b>0xPwny/Apkatshu</b></a><br><sub>Apkatshu is a Tool for extracting urls , emails , ip address , and interesting data from APK files</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">37</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/said-ohamouddou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/said-ohamouddou/LIDARLearn"><b>said-ohamouddou/LIDARLearn</b></a><br><sub>LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Repres…</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">29</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/devaslanphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaslanphp/help-desk"><b>devaslanphp/help-desk</b></a><br><sub>An open source Help desk based on Laravel</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 208 stars; 138 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 208 stars; 144 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

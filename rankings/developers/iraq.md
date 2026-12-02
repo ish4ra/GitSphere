@@ -521,7 +521,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/sa4hnd"><img src="https://avatars.githubusercontent.com/u/78606291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sa4hnd"><b>Sehind Hemzani</b></a><br><sub>&#64;sa4hnd</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td><sub>Iraq</sub></td>
 </tr>

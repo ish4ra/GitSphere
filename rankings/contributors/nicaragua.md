@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **63** | 22 Nov 2026 | <a href="../../data/contributors/NI.json">JSON</a> |
+| 🟡 Provisional | **64** | 22 Nov 2026 | <a href="../../data/contributors/NI.json">JSON</a> |
 
 </div>
 
@@ -556,6 +556,15 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/mike2c"><img src="https://avatars.githubusercontent.com/u/8660882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mike2c"><b>Miguel Angel Castillo Cornejo</b></a><br><sub>&#64;mike2c · 4 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/ReyAntonio12"><img src="https://avatars.githubusercontent.com/u/110306452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReyAntonio12"><b>Reynaldo Antonio Castano Ruiz</b></a><br><sub>&#64;ReyAntonio12 · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -564,7 +573,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/laacdm"><img src="https://avatars.githubusercontent.com/u/26804329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laacdm"><b>Luis Alberto Alaniz Castillo</b></a><br><sub>&#64;laacdm · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -573,7 +582,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Orrv2904"><img src="https://avatars.githubusercontent.com/u/82064182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orrv2904"><b>Omar Rodríguez</b></a><br><sub>&#64;Orrv2904 · 51 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -582,7 +591,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/BadMastropiero"><img src="https://avatars.githubusercontent.com/u/48738823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BadMastropiero"><b>Noel de Jesús Rodríguez Hernández</b></a><br><sub>&#64;BadMastropiero · 57 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -597,7 +606,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 73 of 410 discovered developers (337 awaiting measurement).
+- **Measured:** 75 of 410 discovered developers (335 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 112 in round 1.

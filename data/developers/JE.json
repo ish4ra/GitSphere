@@ -21,8 +21,8 @@
   {"rank":12,"id":"MDQ6VXNlcjMxMDMzMzQz","login":"jcettina","name":"Joe Cettina","url":"https://github.com/jcettina","avatarUrl":"https://avatars.githubusercontent.com/u/31033343?s=80&v=4","followers":0,"publicRepos":4,"location":"Paramus New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
   {"rank":13,"id":"MDQ6VXNlcjE3NjAwMDYw","login":"ranjithspandana","name":null,"url":"https://github.com/ranjithspandana","avatarUrl":"https://avatars.githubusercontent.com/u/17600060?s=80&v=4","followers":0,"publicRepos":4,"location":"West New York New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
   {"rank":14,"id":"MDQ6VXNlcjM4ODc2ODYw","login":"AManteneri","name":"Tony","url":"https://github.com/AManteneri","avatarUrl":"https://avatars.githubusercontent.com/u/38876860?s=80&v=4","followers":0,"publicRepos":3,"location":"Central New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
-  {"rank":15,"id":"MDQ6VXNlcjUyNzE1ODQ1","login":"Axel1991","name":"Axel","url":"https://github.com/Axel1991","avatarUrl":"https://avatars.githubusercontent.com/u/52715845?s=80&v=4","followers":0,"publicRepos":3,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
-  {"rank":16,"id":"MDQ6VXNlcjIwNTMzMjA5","login":"jerseyfoxcom","name":"Adam O'Neil","url":"https://github.com/jerseyfoxcom","avatarUrl":"https://avatars.githubusercontent.com/u/20533209?s=80&v=4","followers":0,"publicRepos":3,"location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-25"},
+  {"rank":15,"id":"MDQ6VXNlcjUyNzE1ODQ1","login":"Axel1991","name":"Axel","url":"https://github.com/Axel1991","avatarUrl":"https://avatars.githubusercontent.com/u/52715845?s=80&v=4","followers":0,"publicRepos":3,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
+  {"rank":16,"id":"MDQ6VXNlcjIwNTMzMjA5","login":"jerseyfoxcom","name":"Adam O'Neil","url":"https://github.com/jerseyfoxcom","avatarUrl":"https://avatars.githubusercontent.com/u/20533209?s=80&v=4","followers":0,"publicRepos":3,"location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
   {"rank":17,"id":"MDQ6VXNlcjI5MzQ4NTAz","login":"ljacoby27","name":"Lou Jacoby","url":"https://github.com/ljacoby27","avatarUrl":"https://avatars.githubusercontent.com/u/29348503?s=80&v=4","followers":0,"publicRepos":3,"location":"Central New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-26"},
   {"rank":18,"id":"MDQ6VXNlcjU4ODE2MDUz","login":"MattCouthon","name":"Ren Barons","url":"https://github.com/MattCouthon","avatarUrl":"https://avatars.githubusercontent.com/u/58816053?s=80&v=4","followers":0,"publicRepos":3,"location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-26"},
   {"rank":19,"id":"MDQ6VXNlcjI4NjcxMjQ1","login":"Naybiggs","name":"Renee Biggs","url":"https://github.com/Naybiggs","avatarUrl":"https://avatars.githubusercontent.com/u/28671245?s=80&v=4","followers":0,"publicRepos":3,"location":"South Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-26"},
@@ -73,8 +73,8 @@
   {"rank":64,"id":"MDQ6VXNlcjI2MjYwNjQw","login":"smkerstein","name":"Steven Kerstein","url":"https://github.com/smkerstein","avatarUrl":"https://avatars.githubusercontent.com/u/26260640?s=80&v=4","followers":0,"publicRepos":1,"location":"Northern New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
   {"rank":65,"id":"MDQ6VXNlcjI1NDU0MDEx","login":"sropert","name":"Simon Ropert","url":"https://github.com/sropert","avatarUrl":"https://avatars.githubusercontent.com/u/25454011?s=80&v=4","followers":0,"publicRepos":1,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "4ecf86aeeeb358b4",
-"updatedAt": "2026-12-01T19:53:33.993Z",
-"verifiedOn": "2026-11-24",
-"generatedAt": "2026-12-01T19:53:33.993Z"
+"contentHash": "0e32ca12b00f2ae4",
+"updatedAt": "2026-12-02T16:22:57.579Z",
+"verifiedOn": "2026-11-26",
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

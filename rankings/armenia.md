@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/AM.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
 
@@ -25,21 +25,21 @@
 <td align="right">1</td>
 <td><img src="https://github.com/nopSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nopSolutions/nopCommerce"><b>nopSolutions/nopCommerce</b></a><br><sub>ASP.NET Core eCommerce software. nopCommerce is a free and open-source shopping cart.</sub></td>
 <td align="right"><b>10,191</b></td>
-<td align="right">6,053</td>
+<td align="right">6,054</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/monaco-react"><b>suren-atoyan/monaco-react</b></a><br><sub>Monaco Editor for React - use the monaco-editor in any React application without needing to use webpack (or rollup/parc…</sub></td>
-<td align="right"><b>4,761</b></td>
-<td align="right">322</td>
+<td align="right"><b>4,765</b></td>
+<td align="right">336</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/USearch"><b>unum-cloud/USearch</b></a><br><sub>One proximity graph for vector search, sparse products &amp; attention across RAM, VRAM &amp; NVMe, over dense vectors, sequenc…</sub></td>
-<td align="right"><b>4,393</b></td>
-<td align="right">380</td>
+<td align="right"><b>4,399</b></td>
+<td align="right">383</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Forichok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forichok/TelegramOnlineSpy"><b>Forichok/TelegramOnlineSpy</b></a><br><sub>Simple telegram online spy logger bot</sub></td>
-<td align="right"><b>532</b></td>
+<td align="right"><b>531</b></td>
 <td align="right">99</td>
 <td>Python</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/maloyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maloyan/manim-web"><b>maloyan/manim-web</b></a><br><sub>Mathematical animations for the web — Manim in TypeScript</sub></td>
-<td align="right"><b>530</b></td>
+<td align="right"><b>531</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 228 stars; 133 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 228 stars; 136 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

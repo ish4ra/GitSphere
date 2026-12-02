@@ -115,21 +115,21 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/andrejsshell"><img src="https://avatars.githubusercontent.com/u/44305048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrejsshell"><b>Andrej</b></a><br><sub>&#64;andrejsshell</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">34</td>
 <td><sub>Skopje</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/MatejMecka"><img src="https://avatars.githubusercontent.com/u/24255804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MatejMecka"><b>Matej Plavevski</b></a><br><sub>&#64;MatejMecka</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">179</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/visar"><img src="https://avatars.githubusercontent.com/u/188270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visar"><b>Visar Zejnullahu</b></a><br><sub>&#64;visar</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">247</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>

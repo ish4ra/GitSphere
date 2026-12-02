@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/SarwarEbrahimi01"><img src="https://avatars.githubusercontent.com/u/202443636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SarwarEbrahimi01"><b>Sarwar Ebrahimi</b></a><br><sub>&#64;SarwarEbrahimi01</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">33</td>
 <td><sub>Kabul , Afghanistan</sub></td>
 </tr>

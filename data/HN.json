@@ -5,7 +5,7 @@
 "country": {"code":"HN","name":"Honduras","slug":"honduras"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":189,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":111,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":189,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":71,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":111,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOIgA-pQ","name":"rippleui","nameWithOwner":"Siumauricio/rippleui","url":"https://github.com/Siumauricio/rippleui","description":"Clean, modern and beautiful Tailwind CSS components.","stars":1040,"forks":44,"primaryLanguage":"CSS","license":{"spdxId":"MIT"},"createdAt":"2022-11-25T07:44:26Z","pushedAt":"2023-07-30T22:44:49Z","archived":false,"owner":{"login":"Siumauricio","name":"Mauricio Siu","type":"User","url":"https://github.com/Siumauricio","location":"Honduras, San Pedro Sula","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-30"},
   {"rank":2,"id":"R_kgDOIBwLxA","name":"nextui-dashboard-template","nameWithOwner":"Siumauricio/nextui-dashboard-template","url":"https://github.com/Siumauricio/nextui-dashboard-template","description":"Dashboard starter using NextUI V2 and Nextjs.","stars":820,"forks":163,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-09-19T21:48:54Z","pushedAt":"2024-08-05T16:18:13Z","archived":false,"owner":{"login":"Siumauricio","name":"Mauricio Siu","type":"User","url":"https://github.com/Siumauricio","location":"Honduras, San Pedro Sula","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-30"},
@@ -13,8 +13,8 @@
   {"rank":4,"id":"MDEwOlJlcG9zaXRvcnkxMDk3NzA4Mjc=","name":"Mobile.BuildTools","nameWithOwner":"dansiegel/Mobile.BuildTools","url":"https://github.com/dansiegel/Mobile.BuildTools","description":"The Mobile.BuildTools makes it easier to develop code bases in a clean, consistent, secure, and configurable way. Determine at Build which environment your app…","stars":224,"forks":28,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2017-11-07T01:30:07Z","pushedAt":"2026-10-21T13:09:41Z","archived":false,"owner":{"login":"dansiegel","name":"Dan Siegel","type":"User","url":"https://github.com/dansiegel","location":"Roatan, Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-29"},
   {"rank":5,"id":"MDEwOlJlcG9zaXRvcnk2ODk3MjM2NQ==","name":"Prism.Plugin.Popups","nameWithOwner":"dansiegel/Prism.Plugin.Popups","url":"https://github.com/dansiegel/Prism.Plugin.Popups","description":"This provides extensibility for Prism.Forms INavigationService to handle Popup Views","stars":189,"forks":38,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2016-09-23T00:07:55Z","pushedAt":"2023-06-06T13:57:44Z","archived":true,"owner":{"login":"dansiegel","name":"Dan Siegel","type":"User","url":"https://github.com/dansiegel","location":"Roatan, Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "6c153600da7b7ee7",
-"updatedAt": "2026-12-01T19:53:33.993Z",
+"contentHash": "fb8375c4f08b39e5",
+"updatedAt": "2026-12-02T16:22:57.579Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-01T19:53:33.993Z"
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

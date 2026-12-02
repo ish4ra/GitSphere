@@ -107,31 +107,31 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/Shyrka973"><img src="https://avatars.githubusercontent.com/u/5006726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shyrka973"><b>Shyrka973</b></a><br><sub>&#64;Shyrka973</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">12</td>
+<td><sub>Kourou / French Guiana</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/Dunvii"><img src="https://avatars.githubusercontent.com/u/19516497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dunvii"><b>Dunvii</b></a><br><sub>&#64;Dunvii</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">10</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/PaulZer"><img src="https://avatars.githubusercontent.com/u/25075102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulZer"><b>Paul Bouchillou</b></a><br><sub>&#64;PaulZer</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/ArianeMirabel"><img src="https://avatars.githubusercontent.com/u/35772174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArianeMirabel"><b>Ariane Mirabel</b></a><br><sub>&#64;ArianeMirabel</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>French Guiana</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/Shyrka973"><img src="https://avatars.githubusercontent.com/u/5006726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shyrka973"><b>Shyrka973</b></a><br><sub>&#64;Shyrka973</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">12</td>
-<td><sub>Kourou / French Guiana</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>

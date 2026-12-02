@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 25 Nov 2026 | <a href="../../data/developers/YE.json">JSON</a> |
+| 🟡 Provisional | **402** | 26 Nov 2026 | <a href="../../data/developers/YE.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/omaralalwi"><img src="https://avatars.githubusercontent.com/u/25439498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omaralalwi"><b>Omar Alalwi</b></a><br><sub>&#64;omaralalwi</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">37</td>
 <td><sub>sana&#39;a Yemen</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/muath-ye"><img src="https://avatars.githubusercontent.com/u/34031333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muath-ye"><b>Muath Alsowadi</b></a><br><sub>&#64;muath-ye</sub></td>
 <td align="right"><b>180</b></td>
-<td align="right">515</td>
+<td align="right">516</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -310,16 +310,16 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/7s9n"><img src="https://avatars.githubusercontent.com/u/54902350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7s9n"><b>Hussein Sarea</b></a><br><sub>&#64;7s9n</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">26</td>
+<td><a href="https://github.com/Dheia"><img src="https://avatars.githubusercontent.com/u/26283328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dheia"><b>Dheia</b></a><br><sub>&#64;Dheia</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">4,671</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/Dheia"><img src="https://avatars.githubusercontent.com/u/26283328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dheia"><b>Dheia</b></a><br><sub>&#64;Dheia</sub></td>
+<td><a href="https://github.com/7s9n"><img src="https://avatars.githubusercontent.com/u/54902350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7s9n"><b>Hussein Sarea</b></a><br><sub>&#64;7s9n</sub></td>
 <td align="right"><b>70</b></td>
-<td align="right">4,671</td>
+<td align="right">26</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/ebrahim-alazzani"><img src="https://avatars.githubusercontent.com/u/50001109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebrahim-alazzani"><b>Ebrahim Alazny</b></a><br><sub>&#64;ebrahim-alazzani</sub></td>
-<td align="right"><b>5</b></td>
+<td align="right"><b>6</b></td>
 <td align="right">26</td>
 <td><sub>Yemen</sub></td>
 </tr>

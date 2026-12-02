@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 28 Nov 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **39** | 29 Nov 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -53,13 +53,13 @@
 <td align="right">5</td>
 <td><img src="https://github.com/labexp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labexp/osmtracker-android"><b>labexp/osmtracker-android</b></a><br><sub>GPS tracking tool for OpenStreetMap</sub></td>
 <td align="right"><b>563</b></td>
-<td align="right">262</td>
+<td align="right">261</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/cafali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cafali/SnapKey"><b>cafali/SnapKey</b></a><br><sub>SnapKey provides a user-friendly Razer Snap Tap/Wooting SOCD alternative, making it accessible across all keyboards!</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">31</td>
 <td>C++</td>
 </tr>
@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/CRLibre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CRLibre/API_Hacienda"><b>CRLibre/API&#95;Hacienda</b></a><br><sub>API libre para Factura Electrónica en Costa Rica, interfaz para integrar sistemas con el Ministerio de Hacienda para la…</sub></td>
 <td align="right"><b>243</b></td>
-<td align="right">147</td>
+<td align="right">146</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -280,6 +280,20 @@
 <td align="right">30</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/cortiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cortiz/prawn-rails"><b>cortiz/prawn-rails</b></a><br><sub>Prawn Handler for Rails. Handles and registers pdf formats.</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">38</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/JasonS09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JasonS09/comfy_sd_krita_plugin"><b>JasonS09/comfy&#95;sd&#95;krita&#95;plugin</b></a><br><sub>Make AI art between canvas and nodes with Krita.</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">8</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -288,8 +302,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 161 stars; 37 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 156 stars; 39 attributed candidates are tracked.
+- 85 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

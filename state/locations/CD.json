@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:54:09.487Z",
 "terms": {"count":112,"fingerprint":"112:d2dbd9f9"},
-"termIndex": 2,
-"specIndex": 1,
-"active": null,
+"termIndex": 4,
+"specIndex": 0,
+"active": {"term":"Congo-Kinshasa","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-02T15:57:25.060Z","stats":{"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":24,"pages":24,"accounts":1023},
-"updatedAt": "2026-11-29T10:35:18.655Z"
+"stats": {"requests":30,"pages":30,"accounts":1211},
+"updatedAt": "2026-12-02T15:57:25.060Z"
 }

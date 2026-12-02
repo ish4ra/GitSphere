@@ -13,8 +13,8 @@
   {"rank":4,"id":"MDQ6VXNlcjcyNzk0NDk0","login":"nevesade","name":"NEVES ADENASIO","url":"https://github.com/nevesade","avatarUrl":"https://avatars.githubusercontent.com/u/72794494?s=80&v=4","followers":15,"publicRepos":22,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
   {"rank":5,"id":"MDQ6VXNlcjY3NzUyMDcy","login":"JoaoNoel","name":"JoaoNoel","url":"https://github.com/JoaoNoel","avatarUrl":"https://avatars.githubusercontent.com/u/67752072?s=80&v=4","followers":10,"publicRepos":5,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-26"},
   {"rank":6,"id":"MDQ6VXNlcjcxODgyMjg3","login":"joaopontifice","name":"John","url":"https://github.com/joaopontifice","avatarUrl":"https://avatars.githubusercontent.com/u/71882287?s=80&v=4","followers":9,"publicRepos":2,"location":"Água Grande, São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-27"},
-  {"rank":7,"id":"U_kgDOBsI-Fg","login":"henilcioterras","name":"Henilcio Terras","url":"https://github.com/henilcioterras","avatarUrl":"https://avatars.githubusercontent.com/u/113393174?s=80&v=4","followers":3,"publicRepos":10,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
-  {"rank":8,"id":"U_kgDOCPGWWw","login":"josias-gsd","name":"Josias Gentil","url":"https://github.com/josias-gsd","avatarUrl":"https://avatars.githubusercontent.com/u/150050395?s=80&v=4","followers":1,"publicRepos":6,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-25"},
+  {"rank":7,"id":"U_kgDOBsI-Fg","login":"henilcioterras","name":"Henilcio Terras","url":"https://github.com/henilcioterras","avatarUrl":"https://avatars.githubusercontent.com/u/113393174?s=80&v=4","followers":3,"publicRepos":10,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
+  {"rank":8,"id":"U_kgDOCPGWWw","login":"josias-gsd","name":"Josias Gentil","url":"https://github.com/josias-gsd","avatarUrl":"https://avatars.githubusercontent.com/u/150050395?s=80&v=4","followers":1,"publicRepos":9,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
   {"rank":9,"id":"MDQ6VXNlcjcyODgwNTcx","login":"abdulay-cusodio","name":"Abdulay custódio","url":"https://github.com/abdulay-cusodio","avatarUrl":"https://avatars.githubusercontent.com/u/72880571?s=80&v=4","followers":1,"publicRepos":2,"location":"São Tomé and Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"},
   {"rank":10,"id":"U_kgDOCup7_A","login":"kotvnaskefunmaker","name":null,"url":"https://github.com/kotvnaskefunmaker","avatarUrl":"https://avatars.githubusercontent.com/u/183139324?s=80&v=4","followers":0,"publicRepos":6,"location":"São Tomé & Príncipe (ST)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-26"},
   {"rank":11,"id":"U_kgDOCu5LYQ","login":"thebestfragbetman","name":null,"url":"https://github.com/thebestfragbetman","avatarUrl":"https://avatars.githubusercontent.com/u/183389025?s=80&v=4","followers":0,"publicRepos":6,"location":"São Tomé & Príncipe (ST)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-26"},
@@ -29,8 +29,8 @@
   {"rank":20,"id":"U_kgDOBce3sw","login":"EuclidesPn","name":"Euclides Penetra","url":"https://github.com/EuclidesPn","avatarUrl":"https://avatars.githubusercontent.com/u/96974771?s=80&v=4","followers":0,"publicRepos":1,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27"},
   {"rank":21,"id":"U_kgDOEWBZJQ","login":"sousalucio2025-alt","name":"Lúcio Carvalho","url":"https://github.com/sousalucio2025-alt","avatarUrl":"https://avatars.githubusercontent.com/u/291526949?s=80&v=4","followers":0,"publicRepos":0,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27"}
 ],
-"contentHash": "00fd6ef9ef9193ab",
-"updatedAt": "2026-12-01T19:53:33.993Z",
-"verifiedOn": "2026-11-24",
-"generatedAt": "2026-12-01T19:53:33.993Z"
+"contentHash": "6f88e107f98301b9",
+"updatedAt": "2026-12-02T16:22:57.579Z",
+"verifiedOn": "2026-11-26",
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

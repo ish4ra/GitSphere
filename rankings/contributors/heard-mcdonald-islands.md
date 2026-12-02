@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 24 Nov 2026 | <a href="../../data/contributors/HM.json">JSON</a> |
+| 🟡 Provisional | **8** | 29 Nov 2026 | <a href="../../data/contributors/HM.json">JSON</a> |
 
 </div>
 
@@ -52,6 +52,15 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/sgorbietto"><img src="https://avatars.githubusercontent.com/u/180861927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgorbietto"><b>sgorbietto</b></a><br><sub>&#64;sgorbietto · 0 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/CoderRoyale"><img src="https://avatars.githubusercontent.com/u/109058089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoderRoyale"><b>Bernard Chang</b></a><br><sub>&#64;CoderRoyale · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
@@ -60,7 +69,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/zero-width-space"><img src="https://avatars.githubusercontent.com/u/198437315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zero-width-space"><b>zwsp</b></a><br><sub>&#64;zero-width-space · 5 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -69,7 +78,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/cwabbatron"><img src="https://avatars.githubusercontent.com/u/160288202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cwabbatron"><b>cwab</b></a><br><sub>&#64;cwabbatron · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -78,7 +87,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/k8mh1fve7"><img src="https://avatars.githubusercontent.com/u/321574995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k8mh1fve7"><b>Mitchell Collier</b></a><br><sub>&#64;k8mh1fve7 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

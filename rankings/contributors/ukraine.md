@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **61** | 22 Nov 2026 | <a href="../../data/contributors/UA.json">JSON</a> |
+| 🟡 Provisional | **63** | 22 Nov 2026 | <a href="../../data/contributors/UA.json">JSON</a> |
 
 </div>
 
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/serhii-londar"><img src="https://avatars.githubusercontent.com/u/15808174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serhii-londar"><b>Serhii Londar</b></a><br><sub>&#64;serhii-londar · 861 followers</sub></td>
+<td><a href="https://github.com/serhii-londar"><img src="https://avatars.githubusercontent.com/u/15808174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serhii-londar"><b>Serhii Londar</b></a><br><sub>&#64;serhii-londar · 862 followers</sub></td>
 <td align="right"><b>1,079</b></td>
 <td align="right">706</td>
 <td align="right">339</td>
@@ -502,6 +502,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/divan"><img src="https://avatars.githubusercontent.com/u/880202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divan"><b>Ivan Danyliuk</b></a><br><sub>&#64;divan · 1,285 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/dzarezenko"><img src="https://avatars.githubusercontent.com/u/148570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dzarezenko"><b>Dmytro Zarezenko</b></a><br><sub>&#64;dzarezenko · 123 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/sshyran"><img src="https://avatars.githubusercontent.com/u/8601580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sshyran"><b>Serhii Shyran</b></a><br><sub>&#64;sshyran · 111 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
@@ -510,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><a href="https://github.com/xgrommx"><img src="https://avatars.githubusercontent.com/u/1499594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xgrommx"><b>Denis Stoyanov</b></a><br><sub>&#64;xgrommx · 545 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
@@ -519,7 +537,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><a href="https://github.com/vadimdemedes"><img src="https://avatars.githubusercontent.com/u/697676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vadimdemedes"><b>Vadim Demedes</b></a><br><sub>&#64;vadimdemedes · 2,735 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -528,7 +546,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><a href="https://github.com/TheCoderDream"><img src="https://avatars.githubusercontent.com/u/26883843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheCoderDream"><b>Emre Başkan</b></a><br><sub>&#64;TheCoderDream · 175 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
@@ -537,7 +555,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><a href="https://github.com/hzlmn"><img src="https://avatars.githubusercontent.com/u/8246283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hzlmn"><b>Oleh Kuchuk</b></a><br><sub>&#64;hzlmn · 133 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
@@ -546,7 +564,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><a href="https://github.com/OlegDokuka"><img src="https://avatars.githubusercontent.com/u/5380167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlegDokuka"><b>Oleh Dokuka</b></a><br><sub>&#64;OlegDokuka · 772 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -555,7 +573,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><a href="https://github.com/MaksymRudnyi"><img src="https://avatars.githubusercontent.com/u/7869344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaksymRudnyi"><b>Maksym Rudnyi</b></a><br><sub>&#64;MaksymRudnyi · 331 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -564,7 +582,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><a href="https://github.com/mgrinko"><img src="https://avatars.githubusercontent.com/u/3237782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgrinko"><b>Misha Hrynko</b></a><br><sub>&#64;mgrinko · 178 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -579,7 +597,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 66 of 1,130 discovered developers (1,064 awaiting measurement).
+- **Measured:** 68 of 1,141 discovered developers (1,073 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 1.

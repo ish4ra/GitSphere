@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **95** | 28 Nov 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟡 Provisional | **100** | 29 Nov 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -686,6 +686,41 @@
 <td align="right">12</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/akaifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akaifi/MultiObjectTrackingBasedOnColor"><b>akaifi/MultiObjectTrackingBasedOnColor</b></a><br><sub>Track multiple objects based on their color using OpenCV</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">61</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/MohOulabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohOulabi/react-brackets"><b>MohOulabi/react-brackets</b></a><br><sub>Tournament brackets for React and React Native. Single and double elimination, round robin and Swiss: headless on the w…</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">66</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/Dev-Salem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dev-Salem/dribbble_recipe_challenge"><b>Dev-Salem/dribbble&#95;recipe&#95;challenge</b></a><br><sub>A Flutter app that demonstrates Flutter&#39;s ability to create a beautiful UI with complex animations.</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">39</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/SEAbdulbasit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEAbdulbasit/reflective-ui-kmm"><b>SEAbdulbasit/reflective-ui-kmm</b></a><br><sub>This is to create a reflective UI in Compose Multiplatform</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">17</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/awssat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awssat/laravel-arabic-files"><b>awssat/laravel-arabic-files</b></a><br><sub>🇸🇦 Arabic Translations/Config for Laravel 📿</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">76</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -694,7 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 160 stars; 95 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 153 stars; 100 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

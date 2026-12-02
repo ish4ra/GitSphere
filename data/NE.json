@@ -5,13 +5,12 @@
 "country": {"code":"NE","name":"Niger","slug":"niger"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":364,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":123,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":65,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":364,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":123,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":65,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOJSDBLw","name":"mangayomi","nameWithOwner":"kodjodevf/mangayomi","url":"https://github.com/kodjodevf/mangayomi","description":"Free and open source application for reading manga, novels, and watching animes available on Android, iOS, macOS, Linux and Windows","stars":4575,"forks":223,"primaryLanguage":"Dart","license":{"spdxId":"Apache-2.0"},"createdAt":"2023-04-03T09:49:56Z","pushedAt":"2026-11-20T17:23:38Z","archived":false,"owner":{"login":"kodjodevf","name":"Moustapha Kodjo Amadou","type":"User","url":"https://github.com/kodjodevf","location":"Niamey,Niger","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-11-28"},
-  {"rank":2,"id":"R_kgDOJ46_tw","name":"mangayomi-extensions","nameWithOwner":"kodjodevf/mangayomi-extensions","url":"https://github.com/kodjodevf/mangayomi-extensions","description":"Public source extensions (Manga & novels only) for the Mangayomi app.","stars":364,"forks":75,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2023-07-07T20:39:39Z","pushedAt":"2025-10-01T14:28:07Z","archived":true,"owner":{"login":"kodjodevf","name":"Moustapha Kodjo Amadou","type":"User","url":"https://github.com/kodjodevf","location":"Niamey,Niger","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-11-30"}
+  {"rank":1,"id":"R_kgDOJ46_tw","name":"mangayomi-extensions","nameWithOwner":"kodjodevf/mangayomi-extensions","url":"https://github.com/kodjodevf/mangayomi-extensions","description":"Public source extensions (Manga & novels only) for the Mangayomi app.","stars":364,"forks":75,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2023-07-07T20:39:39Z","pushedAt":"2025-10-01T14:28:07Z","archived":true,"owner":{"login":"kodjodevf","name":"Moustapha Kodjo Amadou","type":"User","url":"https://github.com/kodjodevf","location":"Niamey,Niger","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "d6a5532b1037e601",
-"updatedAt": "2026-11-30T12:12:46.740Z",
-"verifiedOn": "2026-11-28",
-"generatedAt": "2026-11-30T12:12:46.740Z"
+"contentHash": "e64e6d609f51e2dc",
+"updatedAt": "2026-12-02T16:22:57.579Z",
+"verifiedOn": "2026-11-30",
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

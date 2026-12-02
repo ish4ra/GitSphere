@@ -44,10 +44,10 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Hanaasagi"><img src="https://avatars.githubusercontent.com/u/9482395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanaasagi"><b>Hanaasagi</b></a><br><sub>&#64;Hanaasagi · 448 followers</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">101</td>
-<td align="right">37</td>
-<td align="right">4</td>
+<td align="right"><b>126</b></td>
+<td align="right">83</td>
+<td align="right">35</td>
+<td align="right">3</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -61,12 +61,12 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Shyrka973"><img src="https://avatars.githubusercontent.com/u/5006726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shyrka973"><b>Shyrka973</b></a><br><sub>&#64;Shyrka973 · 3 followers</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">26</td>
-<td align="right">12</td>
+<td><a href="https://github.com/Shyrka973"><img src="https://avatars.githubusercontent.com/u/5006726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shyrka973"><b>Shyrka973</b></a><br><sub>&#64;Shyrka973 · 4 followers</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">28</td>
+<td align="right">14</td>
 <td align="right">0</td>
-<td align="right">52</td>
+<td align="right">57</td>
 </tr>
 <tr>
 <td align="right">6</td>

@@ -5,7 +5,7 @@
 "country": {"code":"NI","name":"Nicaragua","slug":"nicaragua"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":170,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":65,"candidates":6,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":170,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":58,"candidates":6,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":112,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1MDY3MDU1OA==","name":"FacebookBot","nameWithOwner":"miaru3d/FacebookBot","url":"https://github.com/miaru3d/FacebookBot","description":"A facebook bot to scrap, post, spam and more without the facebook API","stars":413,"forks":122,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2016-01-29T15:20:09Z","pushedAt":"2024-03-19T12:08:36Z","archived":false,"owner":{"login":"miaru3d","name":"Miaru3d","type":"User","url":"https://github.com/miaru3d","location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTA0OTU2MTM=","name":"getaltname","nameWithOwner":"franccesco/getaltname","url":"https://github.com/franccesco/getaltname","description":"Extract subdomains from SSL certificates in HTTPS sites.","stars":391,"forks":71,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2017-11-13T03:28:10Z","pushedAt":"2026-09-01T06:58:34Z","archived":false,"owner":{"login":"franccesco","name":"Franccesco Orozco","type":"User","url":"https://github.com/franccesco","location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
@@ -14,8 +14,8 @@
   {"rank":5,"id":"MDEwOlJlcG9zaXRvcnkxMDQ0MzQ1NzQ=","name":"Deep-Survey-Text-Classification","nameWithOwner":"bicepjai/Deep-Survey-Text-Classification","url":"https://github.com/bicepjai/Deep-Survey-Text-Classification","description":"The project surveys 16+ Natural Language Processing (NLP) research papers that propose novel Deep Neural Network Models for Text Classification, based on Convo…","stars":192,"forks":58,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2017-09-22T05:19:52Z","pushedAt":"2017-11-11T09:45:42Z","archived":false,"owner":{"login":"bicepjai","name":"Jayaram Prabhu Durairaj","type":"User","url":"https://github.com/bicepjai","location":"Sanjose CA","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-11-29"},
   {"rank":6,"id":"MDEwOlJlcG9zaXRvcnkzOTM4NjY0OTM=","name":"nody-greeter","nameWithOwner":"JezerM/nody-greeter","url":"https://github.com/JezerM/nody-greeter","description":"LightDM greeter that allows to create wonderful themes with web technologies. Made in Node.js","stars":170,"forks":15,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-08-08T05:24:47Z","pushedAt":"2024-09-27T01:53:47Z","archived":false,"owner":{"login":"JezerM","name":"Jezer Mejía","type":"User","url":"https://github.com/JezerM","location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-01"}
 ],
-"contentHash": "27c08346d744a16e",
-"updatedAt": "2026-12-01T19:53:33.993Z",
+"contentHash": "6d84676c1c7e9e92",
+"updatedAt": "2026-12-02T16:22:57.579Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-01T19:53:33.993Z"
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **359** | 24 Nov 2026 | <a href="../../data/developers/IM.json">JSON</a> |
+| 🟡 Provisional | **359** | 25 Nov 2026 | <a href="../../data/developers/IM.json">JSON</a> |
 
 </div>
 
@@ -1087,16 +1087,16 @@
 </tr>
 <tr>
 <td align="right">153</td>
-<td><a href="https://github.com/Johno78"><img src="https://avatars.githubusercontent.com/u/305750201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johno78"><b>Gellings</b></a><br><sub>&#64;Johno78</sub></td>
+<td><a href="https://github.com/KSnape34"><img src="https://avatars.githubusercontent.com/u/169951201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KSnape34"><b>Katie Louise Snape</b></a><br><sub>&#64;KSnape34</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">60</td>
+<td align="right">26</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
 <td align="right">154</td>
-<td><a href="https://github.com/KSnape34"><img src="https://avatars.githubusercontent.com/u/169951201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KSnape34"><b>Katie Louise Snape</b></a><br><sub>&#64;KSnape34</sub></td>
+<td><a href="https://github.com/Johno78"><img src="https://avatars.githubusercontent.com/u/305750201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johno78"><b>Gellings</b></a><br><sub>&#64;Johno78</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>

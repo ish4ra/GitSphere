@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 24 Nov 2026 | <a href="../../data/developers/TK.json">JSON</a> |
+| 🟡 Provisional | **13** | 26 Nov 2026 | <a href="../../data/developers/TK.json">JSON</a> |
 
 </div>
 

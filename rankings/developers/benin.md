@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 25 Nov 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
+| 🟡 Provisional | **21** | 27 Nov 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/prince0xdev"><img src="https://avatars.githubusercontent.com/u/180169415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prince0xdev"><b>Ekpinse Prince</b></a><br><sub>&#64;prince0xdev</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">108</td>
 <td><sub>Abomey-Calavi, Atlantique, Bénin</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/underscoDe"><img src="https://avatars.githubusercontent.com/u/65609383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/underscoDe"><b>Arsene Awounou</b></a><br><sub>&#64;underscoDe</sub></td>
 <td align="right"><b>188</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><sub>Benin-Cotonou</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **589** | 24 Nov 2026 | <a href="../../data/developers/BI.json">JSON</a> |
+| 🟡 Provisional | **590** | 24 Nov 2026 | <a href="../../data/developers/BI.json">JSON</a> |
 
 </div>
 
@@ -261,9 +261,9 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Janeirohurley"><img src="https://avatars.githubusercontent.com/u/93239335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Janeirohurley"><b>Janeiro hurley</b></a><br><sub>&#64;Janeirohurley</sub></td>
+<td><a href="https://github.com/Janeirohurley"><img src="https://avatars.githubusercontent.com/u/93239335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Janeirohurley"><b>Janeiro Hurley</b></a><br><sub>&#64;Janeirohurley</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
@@ -816,7 +816,7 @@
 <td align="right">114</td>
 <td><a href="https://github.com/yvartpro"><img src="https://avatars.githubusercontent.com/u/176985172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvartpro"><b>Nshemezimana Yves</b></a><br><sub>&#64;yvartpro</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><sub>Bujumbura,Burundi</sub></td>
 </tr>
 <tr>
@@ -4144,6 +4144,13 @@
 <td align="right">0</td>
 <td><sub>Burundi</sub></td>
 </tr>
+<tr>
+<td align="right">590</td>
+<td><a href="https://github.com/ZEREFsky"><img src="https://avatars.githubusercontent.com/u/103885387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZEREFsky"><b>Mary Sanek</b></a><br><sub>&#64;ZEREFsky</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Bubanza</sub></td>
+</tr>
 </tbody>
 </table>
 
@@ -4152,8 +4159,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 589 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 6 of 33 in round 1.
+- Organizations are excluded. 590 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 9 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

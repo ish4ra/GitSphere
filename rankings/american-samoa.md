@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 28 Nov 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **30** | 29 Nov 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-yaml"><b>neoclide/coc-yaml</b></a><br><sub>Yaml language server extension for coc.nvim</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -241,7 +241,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 173 stars; 30 attributed candidates are tracked.
 - 39 multi-repository owners are queued for expansion.
-- **Location discovery:** term 10 of 34 in round 1.
+- **Location discovery:** term 13 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

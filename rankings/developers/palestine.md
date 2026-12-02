@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/shadeed"><img src="https://avatars.githubusercontent.com/u/8038659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadeed"><b>Ahmad Shadeed</b></a><br><sub>&#64;shadeed</sub></td>
-<td align="right"><b>1,857</b></td>
+<td align="right"><b>1,859</b></td>
 <td align="right">24</td>
 <td><sub>Tulkarm, Palestine</sub></td>
 </tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/hetslop"><img src="https://avatars.githubusercontent.com/u/158423090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hetslop"><b>bob</b></a><br><sub>&#64;hetslop</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">5</td>
 <td><sub>https://arab.org/click-to-help/palestine/</sub></td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/dalia2323"><img src="https://avatars.githubusercontent.com/u/104034156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalia2323"><b>dalia2323</b></a><br><sub>&#64;dalia2323</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">25</td>
 <td><sub>Qalqilya, Palestine</sub></td>
 </tr>

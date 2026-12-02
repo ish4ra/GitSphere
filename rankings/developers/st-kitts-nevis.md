@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **50** | 24 Nov 2026 | <a href="../../data/developers/KN.json">JSON</a> |
+| 🟡 Provisional | **50** | 26 Nov 2026 | <a href="../../data/developers/KN.json">JSON</a> |
 
 </div>
 

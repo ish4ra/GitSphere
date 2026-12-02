@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/EE.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/EE.json">JSON</a> |
 
 </div>
 
@@ -24,70 +24,70 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia"><b>AvaloniaUI/Avalonia</b></a><br><sub>Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI</sub></td>
-<td align="right"><b>31,890</b></td>
-<td align="right">2,916</td>
+<td align="right"><b>31,910</b></td>
+<td align="right">2,919</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/nodemailer"><b>nodemailer/nodemailer</b></a><br><sub>✉️ Send e-mails with Node.JS – easy as cake!</sub></td>
-<td align="right"><b>17,721</b></td>
-<td align="right">1,451</td>
+<td align="right"><b>17,720</b></td>
+<td align="right">1,454</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/organicmaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/organicmaps/organicmaps"><b>organicmaps/organicmaps</b></a><br><sub>🍃 Organic Maps is a free Android &amp; iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. I…</sub></td>
-<td align="right"><b>16,179</b></td>
-<td align="right">1,749</td>
+<td align="right"><b>16,233</b></td>
+<td align="right">1,762</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/bxcodec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bxcodec/go-clean-arch"><b>bxcodec/go-clean-arch</b></a><br><sub>Go (Golang) Clean Architecture based on Reading Uncle Bob&#39;s Clean Architecture</sub></td>
-<td align="right"><b>10,195</b></td>
-<td align="right">1,316</td>
-<td>Go</td>
+<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/phonebox"><b>ersinkoc/phonebox</b></a><br><sub>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widge…</sub></td>
+<td align="right"><b>10,513</b></td>
+<td align="right">1,081</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/phonebox"><b>ersinkoc/phonebox</b></a><br><sub>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widge…</sub></td>
-<td align="right"><b>8,234</b></td>
-<td align="right">911</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/bxcodec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bxcodec/go-clean-arch"><b>bxcodec/go-clean-arch</b></a><br><sub>Go (Golang) Clean Architecture based on Reading Uncle Bob&#39;s Clean Architecture</sub></td>
+<td align="right"><b>10,194</b></td>
+<td align="right">1,314</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/joe-bell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-bell/cva"><b>joe-bell/cva</b></a><br><sub>Class Variance Authority</sub></td>
-<td align="right"><b>6,917</b></td>
-<td align="right">146</td>
+<td align="right"><b>6,920</b></td>
+<td align="right">147</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/iconify"><b>iconify/iconify</b></a><br><sub>Universal icon framework. One syntax for FontAwesome, Material Design Icons, DashIcons, Feather Icons, EmojiOne, Noto E…</sub></td>
-<td align="right"><b>6,424</b></td>
-<td align="right">211</td>
+<td align="right"><b>6,425</b></td>
+<td align="right">212</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Wolg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wolg/awesome-swift"><b>Wolg/awesome-swift</b></a><br><sub>A curated list of awesome Swift frameworks, libraries and software.</sub></td>
-<td align="right"><b>5,908</b></td>
+<td align="right"><b>5,910</b></td>
 <td align="right">537</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/surveyjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/surveyjs/survey-library"><b>surveyjs/survey-library</b></a><br><sub>Open-source JavaScript form library for React, Angular, Vue, and plain JavaScript. Render dynamic JSON-driven forms, mu…</sub></td>
-<td align="right"><b>4,944</b></td>
-<td align="right">929</td>
+<td align="right"><b>4,946</b></td>
+<td align="right">932</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/s4kibs4mi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4kibs4mi/java-developer-roadmap"><b>s4kibs4mi/java-developer-roadmap</b></a><br><sub>Roadmap to becoming a Java developer in 2026</sub></td>
-<td align="right"><b>4,552</b></td>
+<td align="right"><b>4,551</b></td>
 <td align="right">561</td>
 <td>Java</td>
 </tr>
@@ -625,24 +625,24 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
+<td align="right"><b>575</b></td>
+<td align="right">65</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/Zverik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zverik/every_door"><b>Zverik/every&#95;door</b></a><br><sub>A dedicated app for collecting thousands of POI for OpenStreetMap</sub></td>
 <td align="right"><b>569</b></td>
 <td align="right">59</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/postal-mime"><b>postalsys/postal-mime</b></a><br><sub>Email parser for browser and serverless environments</sub></td>
 <td align="right"><b>569</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
-<td align="right"><b>563</b></td>
-<td align="right">60</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -668,14 +668,14 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/cryptee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptee/web-client"><b>cryptee/web-client</b></a><br><sub>Cryptee&#39;s web client source code for all platforms.</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/matterport-dl"><b>rebane2001/matterport-dl</b></a><br><sub>A downloader for matterport virtual tours</sub></td>
-<td align="right"><b>525</b></td>
+<td align="right"><b>528</b></td>
 <td align="right">146</td>
 <td>Python</td>
 </tr>
@@ -683,7 +683,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/LumexUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumexUI/lumexui"><b>LumexUI/lumexui</b></a> <sub>archived</sub><br><sub>🚀 A versatile Blazor UI library built using Tailwind CSS.</sub></td>
 <td align="right"><b>525</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -702,24 +702,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/AvaloniaVS"><b>AvaloniaUI/AvaloniaVS</b></a> <sub>archived</sub><br><sub>Visual Studio Extension for Avalonia</sub></td>
-<td align="right"><b>518</b></td>
-<td align="right">141</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><img src="https://github.com/aleksandr-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleksandr-m/gitflow-maven-plugin"><b>aleksandr-m/gitflow-maven-plugin</b></a><br><sub>The Git-Flow Maven Plugin supports various Git workflows, including GitFlow and GitHub Flow. This plugin runs Git and M…</sub></td>
 <td align="right"><b>506</b></td>
 <td align="right">184</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/dennwc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dennwc/dom"><b>dennwc/dom</b></a><br><sub>DOM library for Go and WASM</sub></td>
 <td align="right"><b>506</b></td>
 <td align="right">59</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/ilyachch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyachch/django-rest-framework-rusdoc"><b>ilyachch/django-rest-framework-rusdoc</b></a><br><sub>Russian Translation of official Django REST Framework documentation / Русский перевод документации Django REST Framework</sub></td>
+<td align="right"><b>488</b></td>
+<td align="right">161</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 506 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 488 stars; 149 attributed candidates are tracked.
 - 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

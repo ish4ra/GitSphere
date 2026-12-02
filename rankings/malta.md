@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **50** | 28 Nov 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **51** | 29 Nov 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/free-for-dev"><b>ripienaar/free-for-dev</b></a><br><sub>A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev</sub></td>
-<td align="right"><b>144,207</b></td>
-<td align="right">15,572</td>
+<td align="right"><b>144,661</b></td>
+<td align="right">15,660</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -58,17 +58,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/cargo-packager"><b>crabnebula-dev/cargo-packager</b></a><br><sub>Rust executable packager, bundler and updater.</sub></td>
+<td align="right"><b>516</b></td>
+<td align="right">53</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/DeepGamingAI_FIFA"><b>ChintanTrivedi/DeepGamingAI&#95;FIFA</b></a><br><sub>A deep learning based AI bot for playing the football simulation game FIFA 18 (Windows platform)</sub></td>
 <td align="right"><b>513</b></td>
 <td align="right">111</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/cargo-packager"><b>crabnebula-dev/cargo-packager</b></a><br><sub>Rust executable packager, bundler and updater.</sub></td>
-<td align="right"><b>512</b></td>
-<td align="right">53</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -371,6 +371,13 @@
 <td align="right">30</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/Stefan-Z-Camilleri-zz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stefan-Z-Camilleri-zz/Windows-Cursor-Hider"><b>Stefan-Z-Camilleri-zz/Windows-Cursor-Hider</b></a><br><sub>A small script written in AutoHotKey that hides the windows mouse cursor when a user starts typing, and shows it again…</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">27</td>
+<td>AutoHotkey</td>
+</tr>
 </tbody>
 </table>
 
@@ -379,8 +386,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 167 stars; 50 attributed candidates are tracked.
-- 25 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 156 stars; 51 attributed candidates are tracked.
+- 10 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

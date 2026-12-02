@@ -25,13 +25,13 @@
 <td align="right">1</td>
 <td><a href="https://github.com/dolotech"><img src="https://avatars.githubusercontent.com/u/1314793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dolotech"><b>photo</b></a><br><sub>&#64;dolotech</sub></td>
 <td align="right"><b>185</b></td>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><sub>photo</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Justin-sketch"><img src="https://avatars.githubusercontent.com/u/64179142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Justin-sketch"><b>Gabriel Kambinda Justinu</b></a><br><sub>&#64;Justin-sketch</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">2</td>
 <td><sub>windhoek,namibia</sub></td>
 </tr>
@@ -653,66 +653,66 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/evertvorster"><img src="https://avatars.githubusercontent.com/u/12045269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evertvorster"><b>Evert Vorster</b></a><br><sub>&#64;evertvorster</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">24</td>
-<td><sub>Walvis Bay, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/Omivah"><img src="https://avatars.githubusercontent.com/u/111068208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Omivah"><b>Omivah</b></a><br><sub>&#64;Omivah</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">8</td>
 <td><sub>WHK, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/BLADE1997"><img src="https://avatars.githubusercontent.com/u/36531898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BLADE1997"><b>Phillipus Nghipangelwa</b></a><br><sub>&#64;BLADE1997</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/kulobone"><img src="https://avatars.githubusercontent.com/u/280950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulobone"><b>N N Kulobone</b></a><br><sub>&#64;kulobone</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/holgarkotze-commits"><img src="https://avatars.githubusercontent.com/u/260594693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holgarkotze-commits"><b>STITCH WORX INC.</b></a><br><sub>&#64;holgarkotze-commits</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td><sub>NAMIBIA</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/b-spangenberg"><img src="https://avatars.githubusercontent.com/u/16708688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-spangenberg"><b>Brandt Spangenberg</b></a><br><sub>&#64;b-spangenberg</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/GeronimoKTT"><img src="https://avatars.githubusercontent.com/u/22383626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeronimoKTT"><b>Dominique</b></a><br><sub>&#64;GeronimoKTT</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">164</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/GerhardKotze"><img src="https://avatars.githubusercontent.com/u/24911815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GerhardKotze"><b>Gerhard Kotze</b></a><br><sub>&#64;GerhardKotze</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">39</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/xdcron"><img src="https://avatars.githubusercontent.com/u/132770466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xdcron"><b>Caleb</b></a><br><sub>&#64;xdcron</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">30</td>
 <td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/evertvorster"><img src="https://avatars.githubusercontent.com/u/12045269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evertvorster"><b>Evert Vorster</b></a><br><sub>&#64;evertvorster</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">24</td>
+<td><sub>Walvis Bay, Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>

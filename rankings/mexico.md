@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/MX.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/MX.json">JSON</a> |
 
 </div>
 
@@ -24,42 +24,42 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/FavioVazquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FavioVazquez/ds-cheatsheets"><b>FavioVazquez/ds-cheatsheets</b></a><br><sub>List of Data Science Cheatsheets to rule the world</sub></td>
-<td align="right"><b>16,388</b></td>
-<td align="right">4,017</td>
+<td align="right"><b>16,390</b></td>
+<td align="right">4,016</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/sstephenson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sstephenson/bats"><b>sstephenson/bats</b></a> <sub>archived</sub><br><sub>Bash Automated Testing System</sub></td>
-<td align="right"><b>7,095</b></td>
+<td align="right"><b>7,094</b></td>
 <td align="right">505</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/JuanCrg90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuanCrg90/Clean-Code-Notes"><b>JuanCrg90/Clean-Code-Notes</b></a><br><sub>My notes of Clean Code book</sub></td>
-<td align="right"><b>6,132</b></td>
+<td align="right"><b>6,133</b></td>
 <td align="right">832</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Live-Charts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Live-Charts/Live-Charts"><b>Live-Charts/Live-Charts</b></a> <sub>archived</sub><br><sub>Simple, flexible, interactive &amp; powerful charts, maps and gauges for .Net</sub></td>
-<td align="right"><b>5,537</b></td>
-<td align="right">1,325</td>
+<td align="right"><b>5,535</b></td>
+<td align="right">1,323</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Live-Charts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Live-Charts/LiveCharts2"><b>Live-Charts/LiveCharts2</b></a><br><sub>Beautiful, interactive charts, maps, and gauges. One API for every .NET UI framework.</sub></td>
-<td align="right"><b>5,510</b></td>
-<td align="right">718</td>
+<td align="right"><b>5,511</b></td>
+<td align="right">716</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gh0stzk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gh0stzk/dotfiles"><b>gh0stzk/dotfiles</b></a><br><sub>BSPWM environment with 18 themes. With a theme selector to change on the fly.</sub></td>
-<td align="right"><b>4,795</b></td>
+<td align="right"><b>4,800</b></td>
 <td align="right">316</td>
 <td>Shell</td>
 </tr>
@@ -514,7 +514,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Juno"><b>EliverLara/Juno</b></a><br><sub>GTK themes inspired by epic vscode themes</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">24</td>
 <td>CSS</td>
 </tr>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/estebanpdl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/estebanpdl/osintgpt"><b>estebanpdl/osintgpt</b></a><br><sub>An open-source intelligence (OSINT) analysis tool leveraging GPT-powered embeddings and vector search engines for effic…</sub></td>
-<td align="right"><b>539</b></td>
+<td align="right"><b>538</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>

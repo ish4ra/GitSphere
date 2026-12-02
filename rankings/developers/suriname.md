@@ -177,24 +177,24 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/Alleyanto"><img src="https://avatars.githubusercontent.com/u/32314397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alleyanto"><b>Alleyanto Arga</b></a><br><sub>&#64;Alleyanto</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">13</td>
+<td><sub>Suriname</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/DustinVII"><img src="https://avatars.githubusercontent.com/u/42839971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DustinVII"><b>DustinVII</b></a><br><sub>&#64;DustinVII</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Beefy-py"><img src="https://avatars.githubusercontent.com/u/52549888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beefy-py"><b>Kenny Hoft</b></a><br><sub>&#64;Beefy-py</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">55</td>
 <td><sub>Commwijne, Suriname</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/Alleyanto"><img src="https://avatars.githubusercontent.com/u/32314397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alleyanto"><b>Alleyanto Arga</b></a><br><sub>&#64;Alleyanto</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">13</td>
-<td><sub>Suriname</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1080,49 +1080,49 @@
 </tr>
 <tr>
 <td align="right">152</td>
+<td><a href="https://github.com/Wishaal"><img src="https://avatars.githubusercontent.com/u/2944927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wishaal"><b>Wishaal Mathoera</b></a><br><sub>&#64;Wishaal</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Suriname</sub></td>
+</tr>
+<tr>
+<td align="right">153</td>
 <td><a href="https://github.com/bambinafatlo"><img src="https://avatars.githubusercontent.com/u/183087107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bambinafatlo"><b>bambinafatlo</b></a><br><sub>&#64;bambinafatlo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Suriname (SR)</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/bosspalladium"><img src="https://avatars.githubusercontent.com/u/183244555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bosspalladium"><b>bosspalladium</b></a><br><sub>&#64;bosspalladium</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Suriname (SR)</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/kafumu"><img src="https://avatars.githubusercontent.com/u/45029666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kafumu"><b>kafumu</b></a><br><sub>&#64;kafumu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Suriname, South america</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><a href="https://github.com/nethermasarukioto"><img src="https://avatars.githubusercontent.com/u/183455309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nethermasarukioto"><b>nethermasarukioto</b></a><br><sub>&#64;nethermasarukioto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Suriname (SR)</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">157</td>
 <td><a href="https://github.com/plauto-rafael"><img src="https://avatars.githubusercontent.com/u/15787835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plauto-rafael"><b>Plauto Rafael De Moura Da Silva</b></a><br><sub>&#64;plauto-rafael</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Paramaribo</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
-<td><a href="https://github.com/Shwek07"><img src="https://avatars.githubusercontent.com/u/89290222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shwek07"><b>Shakeel Ramdhiansing</b></a><br><sub>&#64;Shwek07</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Suriname</sub></td>
-</tr>
-<tr>
 <td align="right">158</td>
-<td><a href="https://github.com/Wishaal"><img src="https://avatars.githubusercontent.com/u/2944927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wishaal"><b>Wishaal Mathoera</b></a><br><sub>&#64;Wishaal</sub></td>
+<td><a href="https://github.com/Shwek07"><img src="https://avatars.githubusercontent.com/u/89290222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shwek07"><b>Shakeel Ramdhiansing</b></a><br><sub>&#64;Shwek07</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Suriname</sub></td>

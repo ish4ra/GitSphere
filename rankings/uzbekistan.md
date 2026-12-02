@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 28 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **45** | 29 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/keylase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keylase/nvidia-patch"><b>keylase/nvidia-patch</b></a><br><sub>This patch removes restriction on maximum number of simultaneous NVENC video encoding sessions imposed by Nvidia to con…</sub></td>
-<td align="right"><b>4,908</b></td>
-<td align="right">391</td>
+<td align="right"><b>4,917</b></td>
+<td align="right">392</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -94,14 +94,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Davronov-Alimardon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davronov-Alimardon/canva-clone"><b>Davronov-Alimardon/canva-clone</b></a><br><sub>A production-ready graphic design SaaS platform with an intuitive drag-and-drop editor, AI-powered features, and comple…</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>547</b></td>
 <td align="right">269</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/agent-second-brain"><b>smixs/agent-second-brain</b></a><br><sub>An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 2…</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">236</td>
 <td>Python</td>
 </tr>
@@ -212,45 +212,45 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/mukhriddin-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mukhriddin-dev/mukhriddin-dev"><b>mukhriddin-dev/mukhriddin-dev</b></a></td>
-<td align="right"><b>234</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><img src="https://github.com/S1lentium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S1lentium/IPTools"><b>S1lentium/IPTools</b></a><br><sub>PHP Library for manipulating network addresses (IPv4 and IPv6)</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">55</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><img src="https://github.com/unix3dgforce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unix3dgforce/lpunpack"><b>unix3dgforce/lpunpack</b></a><br><sub>command-line tool for extracting partition images from super</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Jumabek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jumabek/darknet_scripts"><b>Jumabek/darknet&#95;scripts</b></a><br><sub>Auxilary scripts to work with (YOLO) darknet deep learning famework. AKA -&gt; How to generate YOLO anchors?</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">89</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/humanizer-ru"><b>smixs/humanizer-ru</b></a><br><sub>Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и про…</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/skill-conductor"><b>smixs/skill-conductor</b></a><br><sub>Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, cross-family-calibrated…</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">27</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/mukhriddin-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mukhriddin-dev/mukhriddin-dev"><b>mukhriddin-dev/mukhriddin-dev</b></a></td>
+<td align="right"><b>203</b></td>
+<td align="right">2</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -329,6 +329,13 @@
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/awesome-claude-output-styles"><b>smixs/awesome-claude-output-styles</b></a><br><sub>Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -337,8 +344,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 163 stars; 44 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 155 stars; 45 attributed candidates are tracked.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

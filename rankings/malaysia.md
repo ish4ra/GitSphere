@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/LunaTV"><b>MoonTechLab/LunaTV</b></a><br><sub>本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源</sub></td>
-<td align="right"><b>11,021</b></td>
-<td align="right">9,303</td>
+<td align="right"><b>11,045</b></td>
+<td align="right">9,311</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/huseinzol05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseinzol05/Stock-Prediction-Models"><b>huseinzol05/Stock-Prediction-Models</b></a> <sub>archived</sub><br><sub>Gathers machine learning and deep learning models for Stock forecasting including trading bots and simulations</sub></td>
-<td align="right"><b>9,523</b></td>
+<td align="right"><b>9,524</b></td>
 <td align="right">3,049</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/awarexone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awarexone/Agentic-Bug-Hunter"><b>awarexone/Agentic-Bug-Hunter</b></a><br><sub>AI-powered bug bounty hunting toolkit that works with or without subscription.</sub></td>
-<td align="right"><b>6,103</b></td>
-<td align="right">1,118</td>
+<td align="right"><b>6,139</b></td>
+<td align="right">1,126</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/aree6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aree6/LiftShift"><b>aree6/LiftShift</b></a><br><sub>Your workout logs visualized!</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
@@ -388,15 +388,15 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/kyaroru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyaroru/RNParallax"><b>kyaroru/RNParallax</b></a><br><sub>A react native scroll view component with Parallax header :p</sub></td>
-<td align="right"><b>526</b></td>
+<td align="right"><b>525</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Cat-zaizai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cat-zaizai/ZaiZaiCat-Checkin"><b>Cat-zaizai/ZaiZaiCat-Checkin</b></a><br><sub>每日签到脚本(多账号),青龙脚本,签到脚本,签到列表: 🚚 顺丰速运 &#124; 恩山论坛 &#124; 看雪论坛 &#124; 上海杨浦 &#124; 华润通 &#124; 鸿星尔克 &#124; WPS签到 &#124; 什么值得买</sub></td>
-<td align="right"><b>516</b></td>
-<td align="right">82</td>
+<td align="right"><b>525</b></td>
+<td align="right">83</td>
 <td>Python</td>
 </tr>
 <tr>

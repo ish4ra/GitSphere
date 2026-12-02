@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 28 Nov 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **26** | 29 Nov 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/al1abb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al1abb/invoify"><b>al1abb/invoify</b></a><br><sub>An invoice generator app built using Next.js, Typescript, and Shadcn</sub></td>
-<td align="right"><b>6,393</b></td>
-<td align="right">756</td>
+<td align="right"><b>6,401</b></td>
+<td align="right">757</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -196,6 +196,13 @@
 <td align="right">141</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/aghayeffemin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aghayeffemin/aspnetcore.ntier"><b>aghayeffemin/aspnetcore.ntier</b></a><br><sub>.NET Core N-Tier architecture Web Api sample project.</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">35</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,8 +211,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 164 stars; 25 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 157 stars; 26 attributed candidates are tracked.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

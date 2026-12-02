@@ -5,10 +5,10 @@
 "country": {"code":"CC","name":"Cocos (Keeling) Islands","slug":"cocos-keeling-islands"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":5,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":5,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "e3790881ab2b2683",
-"updatedAt": "2026-12-01T02:37:47.564Z",
+"contentHash": "2bc4ab31382a0b0a",
+"updatedAt": "2026-12-02T16:22:57.579Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-01T02:37:47.564Z"
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

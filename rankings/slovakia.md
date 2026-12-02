@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/SK.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/SK.json">JSON</a> |
 
 </div>
 
@@ -24,21 +24,21 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/haad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haad/proxychains"><b>haad/proxychains</b></a><br><sub>proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or a…</sub></td>
-<td align="right"><b>8,005</b></td>
+<td align="right"><b>8,009</b></td>
 <td align="right">681</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ondrajz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondrajz/go-callvis"><b>ondrajz/go-callvis</b></a><br><sub>Visualize call graph of a Go program using Graphviz</sub></td>
-<td align="right"><b>6,526</b></td>
+<td align="right"><b>6,528</b></td>
 <td align="right">429</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/itsgoingd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsgoingd/clockwork"><b>itsgoingd/clockwork</b></a><br><sub>Clockwork - php dev tools in your browser - server-side component</sub></td>
-<td align="right"><b>5,946</b></td>
+<td align="right"><b>5,945</b></td>
 <td align="right">331</td>
 <td>PHP</td>
 </tr>
@@ -46,13 +46,13 @@
 <td align="right">4</td>
 <td><img src="https://github.com/JakubVojvoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubVojvoda/design-patterns-cpp"><b>JakubVojvoda/design-patterns-cpp</b></a><br><sub>C++ Design Patterns</sub></td>
 <td align="right"><b>4,561</b></td>
-<td align="right">964</td>
+<td align="right">963</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/framework"><b>totaljs/framework</b></a><br><sub>Node.js framework</sub></td>
-<td align="right"><b>4,354</b></td>
+<td align="right"><b>4,353</b></td>
 <td align="right">436</td>
 <td>JavaScript</td>
 </tr>

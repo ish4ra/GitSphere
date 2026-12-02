@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 29 Nov 2026 | <a href="../data/RE.json">JSON</a> |
+| 🟡 Provisional | **4** | 29 Nov 2026 | <a href="../data/RE.json">JSON</a> |
 
 </div>
 
@@ -42,6 +42,13 @@
 <td align="right">13</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/fvsch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fvsch/remarkdown"><b>fvsch/remarkdown</b></a><br><sub>Styling HTML as if it were raw Markdown text.</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">13</td>
+<td>SCSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -50,7 +57,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 209 stars; 3 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 157 stars; 4 attributed candidates are tracked.
 - 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 7 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

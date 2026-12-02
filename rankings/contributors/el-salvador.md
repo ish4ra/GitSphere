@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **75** | 22 Nov 2026 | <a href="../../data/contributors/SV.json">JSON</a> |
+| 🟡 Provisional | **76** | 22 Nov 2026 | <a href="../../data/contributors/SV.json">JSON</a> |
 
 </div>
 
@@ -691,6 +691,15 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/luismarquez96c"><img src="https://avatars.githubusercontent.com/u/48728537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luismarquez96c"><b>Luis Márquez</b></a><br><sub>&#64;luismarquez96c · 54 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/huazhouwang"><img src="https://avatars.githubusercontent.com/u/9532423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huazhouwang"><b>&#95;&#95;huazhou</b></a><br><sub>&#64;huazhouwang · 75 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -705,7 +714,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 84 of 448 discovered developers (364 awaiting measurement).
+- **Measured:** 87 of 448 discovered developers (361 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 71 in round 1.

@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/fallenbagel"><img src="https://avatars.githubusercontent.com/u/98979876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fallenbagel"><b>fallenbagel</b></a><br><sub>&#64;fallenbagel</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">27</td>
 <td><sub>Maldives</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/fauzaanu"><img src="https://avatars.githubusercontent.com/u/86226565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fauzaanu"><b>Fauzaan Gasim</b></a><br><sub>&#64;fauzaanu</sub></td>
 <td align="right"><b>82</b></td>
-<td align="right">244</td>
+<td align="right">247</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/xahiru"><img src="https://avatars.githubusercontent.com/u/766198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xahiru"><b>Ahmed Zahir</b></a><br><sub>&#64;xahiru</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">378</td>
+<td align="right">380</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -1838,7 +1838,7 @@
 <td align="right">260</td>
 <td><a href="https://github.com/MishalAreef"><img src="https://avatars.githubusercontent.com/u/53239920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MishalAreef"><b>Mish</b></a><br><sub>&#64;MishalAreef</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

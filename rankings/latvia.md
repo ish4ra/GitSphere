@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/LV.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/LV.json">JSON</a> |
 
 </div>
 
@@ -24,56 +24,56 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/AdminLTE"><b>ColorlibHQ/AdminLTE</b></a><br><sub>AdminLTE - Free admin dashboard template based on Bootstrap 5</sub></td>
-<td align="right"><b>45,715</b></td>
-<td align="right">18,079</td>
+<td align="right"><b>45,725</b></td>
+<td align="right">18,074</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/gentelella"><b>ColorlibHQ/gentelella</b></a><br><sub>Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery.</sub></td>
-<td align="right"><b>21,577</b></td>
+<td align="right"><b>21,584</b></td>
 <td align="right">6,814</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/healthchecks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/healthchecks/healthchecks"><b>healthchecks/healthchecks</b></a><br><sub>Open-source cron job and background task monitoring service, written in Python &amp; Django</sub></td>
-<td align="right"><b>10,566</b></td>
-<td align="right">1,055</td>
+<td align="right"><b>10,575</b></td>
+<td align="right">1,060</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/wonderwhy-er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP"><b>wonderwhy-er/DesktopCommanderMCP</b></a><br><sub>This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities</sub></td>
-<td align="right"><b>10,455</b></td>
-<td align="right">1,318</td>
+<td align="right"><b>10,505</b></td>
+<td align="right">1,317</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/lauris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lauris/awesome-scala"><b>lauris/awesome-scala</b></a><br><sub>A community driven list of useful Scala libraries, frameworks and software.</sub></td>
-<td align="right"><b>9,270</b></td>
+<td align="right"><b>9,271</b></td>
 <td align="right">1,254</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DocumentServer"><b>ONLYOFFICE/DocumentServer</b></a><br><sub>ONLYOFFICE Docs is a free collaborative online office suite comprising viewers and editors for texts, spreadsheets and…</sub></td>
-<td align="right"><b>7,175</b></td>
-<td align="right">1,344</td>
+<td align="right"><b>7,189</b></td>
+<td align="right">1,341</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DesktopEditors"><b>ONLYOFFICE/DesktopEditors</b></a><br><sub>Open-source office suite pack that comprises all the tools you need to work with documents, spreadsheets, presentations…</sub></td>
-<td align="right"><b>5,831</b></td>
-<td align="right">593</td>
+<td align="right"><b>5,857</b></td>
+<td align="right">594</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/Adminator-admin-dashboard"><b>puikinsh/Adminator-admin-dashboard</b></a><br><sub>Adminator is easy to use and well design admin dashboard template with dark mode for web apps, websites, services and m…</sub></td>
-<td align="right"><b>4,697</b></td>
+<td align="right"><b>4,698</b></td>
 <td align="right">1,754</td>
 <td>HTML</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 253 stars; 135 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 253 stars; 137 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

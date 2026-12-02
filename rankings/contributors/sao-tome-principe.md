@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 27 Nov 2026 | <a href="../../data/contributors/ST.json">JSON</a> |
+| 🟡 Provisional | **7** | 27 Nov 2026 | <a href="../../data/contributors/ST.json">JSON</a> |
 
 </div>
 
@@ -34,6 +34,15 @@
 </tr>
 <tr>
 <td align="right">2</td>
+<td><a href="https://github.com/josias-gsd"><img src="https://avatars.githubusercontent.com/u/150050395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josias-gsd"><b>Josias Gentil</b></a><br><sub>&#64;josias-gsd · 1 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">3</td>
 <td><a href="https://github.com/pretpo"><img src="https://avatars.githubusercontent.com/u/259558818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pretpo"><b>Manuel &quot;pretpo&quot; Santos</b></a><br><sub>&#64;pretpo · 0 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
@@ -42,7 +51,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><a href="https://github.com/benildebonfim"><img src="https://avatars.githubusercontent.com/u/93544583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benildebonfim"><b>Benilde</b></a><br><sub>&#64;benildebonfim · 47 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -51,7 +60,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/alekssanderquintas"><img src="https://avatars.githubusercontent.com/u/253700408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alekssanderquintas"><b>Alekssander Costa</b></a><br><sub>&#64;alekssanderquintas · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -60,7 +69,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/joaopontifice"><img src="https://avatars.githubusercontent.com/u/71882287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaopontifice"><b>John</b></a><br><sub>&#64;joaopontifice · 9 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -69,7 +78,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/sousalucio2025-alt"><img src="https://avatars.githubusercontent.com/u/291526949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sousalucio2025-alt"><b>Lúcio Carvalho</b></a><br><sub>&#64;sousalucio2025-alt · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

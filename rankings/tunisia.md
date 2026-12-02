@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 28 Nov 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **70** | 29 Nov 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/rayenghanmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayenghanmi/RyTuneX"><b>rayenghanmi/RyTuneX</b></a><br><sub>RyTuneX is an advanced system tuning engine built with WinUI 3 and .NET, designed to debloat, optimize, and maximize pe…</sub></td>
-<td align="right"><b>5,659</b></td>
+<td align="right"><b>5,667</b></td>
 <td align="right">187</td>
 <td>C#</td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/compose-dnd"><b>MohamedRejeb/compose-dnd</b></a><br><sub>Compose DND is a library that allows you to easily add drag and drop functionality to your Jetpack Compose or Compose M…</sub></td>
-<td align="right"><b>559</b></td>
+<td align="right"><b>560</b></td>
 <td align="right">24</td>
 <td>Kotlin</td>
 </tr>
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/RiadhAdrani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte"><b>RiadhAdrani/slick-portfolio-svelte</b></a><br><sub>Vercel-like style portfolio template for developers.</sub></td>
 <td align="right"><b>238</b></td>
-<td align="right">116</td>
+<td align="right">115</td>
 <td>Svelte</td>
 </tr>
 <tr>
@@ -497,6 +497,20 @@
 <td align="right">7</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/medyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyas/flutter_qiblah"><b>medyas/flutter&#95;qiblah</b></a><br><sub>Flutter Qiblah is a plugin that allows you to display Qiblah direction in you app with support for both Android and iOS.</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">107</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/how"><b>Ademking/how</b></a><br><sub>Terminal assistant generating accurate shell commands</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -505,8 +519,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 162 stars; 68 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 153 stars; 70 attributed candidates are tracked.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

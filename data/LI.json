@@ -5,7 +5,7 @@
 "country": {"code":"LI","name":"Liechtenstein","slug":"liechtenstein"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":161,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":95,"candidates":12,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":24,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":161,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":12,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":24,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQic9EQ","name":"CVE-2025-55182","nameWithOwner":"msanft/CVE-2025-55182","url":"https://github.com/msanft/CVE-2025-55182","description":"Explanation and full RCE PoC for CVE-2025-55182","stars":1437,"forks":198,"primaryLanguage":"Python","license":null,"createdAt":"2025-12-04T11:49:55Z","pushedAt":"2025-12-08T13:51:04Z","archived":false,"owner":{"login":"msanft","name":"Moritz Sanft","type":"User","url":"https://github.com/msanft","location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk5OTgwMjAzNg==","name":"aeternity","nameWithOwner":"aeternity/aeternity","url":"https://github.com/aeternity/aeternity","description":"æternity blockchain - scalable blockchain for the people - smart contracts, state channels, names, tokens","stars":1087,"forks":241,"primaryLanguage":"Erlang","license":{"spdxId":"ISC"},"createdAt":"2017-08-09T11:44:30Z","pushedAt":"2026-09-15T06:02:55Z","archived":false,"owner":{"login":"aeternity","name":"æternity","type":"Organization","url":"https://github.com/aeternity","location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-30"},
@@ -20,8 +20,8 @@
   {"rank":11,"id":"R_kgDOQRfMWg","name":"api","nameWithOwner":"vodtv/api","url":"https://github.com/vodtv/api","description":"MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！","stars":172,"forks":51,"primaryLanguage":"JavaScript","license":null,"createdAt":"2025-11-08T00:46:02Z","pushedAt":"2026-11-29T22:57:14Z","archived":false,"owner":{"login":"vodtv","name":"vodtv.cn","type":"Organization","url":"https://github.com/vodtv","location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-01"},
   {"rank":12,"id":"MDEwOlJlcG9zaXRvcnkxMjA0MjQ0Nzk=","name":"mnesia_rocksdb","nameWithOwner":"aeternity/mnesia_rocksdb","url":"https://github.com/aeternity/mnesia_rocksdb","description":"A RocksDB backend plugin for mnesia, based on mnesia_eleveldb","stars":161,"forks":46,"primaryLanguage":"Erlang","license":{"spdxId":"Apache-2.0"},"createdAt":"2018-02-06T08:29:44Z","pushedAt":"2025-12-01T08:55:37Z","archived":false,"owner":{"login":"aeternity","name":"æternity","type":"Organization","url":"https://github.com/aeternity","location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-01"}
 ],
-"contentHash": "c1ea5d0ce00238a7",
-"updatedAt": "2026-12-01T19:53:33.993Z",
+"contentHash": "d772275cf906240c",
+"updatedAt": "2026-12-02T16:22:57.579Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-01T19:53:33.993Z"
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

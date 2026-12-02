@@ -408,31 +408,31 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/Jerrycharles44"><img src="https://avatars.githubusercontent.com/u/44773496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerrycharles44"><b>Jerrycharles44</b></a><br><sub>&#64;Jerrycharles44</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">216</td>
+<td><sub>36 Frecyneau Ruelle Thomas Saint-marc, Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/jnermano"><img src="https://avatars.githubusercontent.com/u/6181258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnermano"><b>Ermano Nicolas Joseph</b></a><br><sub>&#64;jnermano</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">71</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/cterogene"><img src="https://avatars.githubusercontent.com/u/37662844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cterogene"><b>Claudio Terogene</b></a><br><sub>&#64;cterogene</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">28</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbob9"><b>Jean Baptiste Berlensky O.</b></a><br><sub>&#64;jbob9</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">19</td>
 <td><sub>Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/Jerrycharles44"><img src="https://avatars.githubusercontent.com/u/44773496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerrycharles44"><b>Jerrycharles44</b></a><br><sub>&#64;Jerrycharles44</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">216</td>
-<td><sub>36 Frecyneau Ruelle Thomas Saint-marc, Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 28 Nov 2026 | <a href="../data/SO.json">JSON</a> |
+| 🟡 Provisional | **8** | 29 Nov 2026 | <a href="../data/SO.json">JSON</a> |
 
 </div>
 
@@ -86,7 +86,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 170 stars; 8 attributed candidates are tracked.
-- 72 multi-repository owners are queued for expansion.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 99 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/PavelDoGreat"><img src="https://avatars.githubusercontent.com/u/24439787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PavelDoGreat"><b>Pavel Dobryakov</b></a><br><sub>&#64;PavelDoGreat</sub></td>
-<td align="right"><b>1,373</b></td>
+<td align="right"><b>1,374</b></td>
 <td align="right">5</td>
 <td><sub>Cosmos</sub></td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/geosynapse"><img src="https://avatars.githubusercontent.com/u/5288943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geosynapse"><b>𒅐</b></a><br><sub>&#64;geosynapse</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">4</td>
 <td><sub>Cosmos</sub></td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Karlheinzniebuhr"><img src="https://avatars.githubusercontent.com/u/5278928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karlheinzniebuhr"><b>Karl</b></a><br><sub>&#64;Karlheinzniebuhr</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">65</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -191,17 +191,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/juancarlosmiranda"><img src="https://avatars.githubusercontent.com/u/43625026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juancarlosmiranda"><b>Juan Carlos Miranda</b></a><br><sub>&#64;juancarlosmiranda</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">24</td>
-<td><sub>Encarnación - Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/3mp8r3"><img src="https://avatars.githubusercontent.com/u/3013114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3mp8r3"><b>3mp8r3</b></a><br><sub>&#64;3mp8r3</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">103</td>
 <td><sub>COSMOS</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/juancarlosmiranda"><img src="https://avatars.githubusercontent.com/u/43625026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juancarlosmiranda"><b>Juan Carlos Miranda</b></a><br><sub>&#64;juancarlosmiranda</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">24</td>
+<td><sub>Encarnación - Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

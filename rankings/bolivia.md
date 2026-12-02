@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 28 Nov 2026 | <a href="../data/BO.json">JSON</a> |
+| 🟡 Provisional | **13** | 29 Nov 2026 | <a href="../data/BO.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vitiko98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitiko98/kinobot"><b>vitiko98/kinobot</b></a><br><sub>World&#39;s sharpest frame generator for cinephiles</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
@@ -105,6 +105,13 @@
 <td align="right">74</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/Pericena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pericena/Droidjack"><b>Pericena/Droidjack</b></a><br><sub>Educational Android RAT - Authorized use only in controlled environments.</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">55</td>
+<td>Smali</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,8 +120,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 211 stars; 12 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 153 stars; 13 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

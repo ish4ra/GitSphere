@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 28 Nov 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟡 Provisional | **100** | 29 Nov 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/diegomura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegomura/react-pdf"><b>diegomura/react-pdf</b></a><br><sub>📄 Create PDF files using React</sub></td>
-<td align="right"><b>16,866</b></td>
-<td align="right">1,359</td>
+<td align="right"><b>16,870</b></td>
+<td align="right">1,361</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/pythonlover02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonlover02/volt-gui"><b>pythonlover02/volt-gui</b></a><br><sub>My AMD Adrenaline / NVIDIA Settings Linux Alternative</sub></td>
-<td align="right"><b>539</b></td>
+<td align="right"><b>541</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/grazianobolla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grazianobolla/godot-monke-net"><b>grazianobolla/godot-monke-net</b></a><br><sub>Client/Server Authoritative Multiplayer Addon for the Godot Engine</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">23</td>
 <td>C#</td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/RodrigoEspinosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RodrigoEspinosa/gitter-cli"><b>RodrigoEspinosa/gitter-cli</b></a><br><sub>An extremely simple Gitter client for your terminal</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
@@ -672,6 +672,55 @@
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/kohesive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kohesive/kovert"><b>kohesive/kovert</b></a><br><sub>The invisible REST and web framework</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">10</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/cyanogilvie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyanogilvie/Tcl.js"><b>cyanogilvie/Tcl.js</b></a><br><sub>Javascript implementation of the Tcl language</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/gerfagerfa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerfagerfa/car_rental"><b>gerfagerfa/car&#95;rental</b></a><br><sub>Car Rental App in Flutter</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">65</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/g3rv4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/g3rv4/Refined"><b>g3rv4/Refined</b></a> <sub>archived</sub><br><sub>An extension to personalize Slack</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">121</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/types_from_serializers"><b>ElMassimo/types&#95;from&#95;serializers</b></a><br><sub>✅ Generate TypeScript interfaces from your JSON serializers</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">17</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/fedekau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fedekau/terraform-with-circleci-example"><b>fedekau/terraform-with-circleci-example</b></a><br><sub>This is an example of automatic deployments of your infrastructure using terraform and CircleCI 2.0 workflows</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">58</td>
+<td>HCL</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/SantiagoGdaR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SantiagoGdaR/vanilla-spa"><b>SantiagoGdaR/vanilla-spa</b></a></td>
+<td align="right"><b>153</b></td>
+<td align="right">66</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -680,7 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 161 stars; 93 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 153 stars; 100 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

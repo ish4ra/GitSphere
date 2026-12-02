@@ -387,17 +387,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/theodevrwanda"><img src="https://avatars.githubusercontent.com/u/225082050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodevrwanda"><b>Theogene Iradukunda</b></a><br><sub>&#64;theodevrwanda</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">10</td>
+<td><sub>Kigali, Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/Mugisha146"><img src="https://avatars.githubusercontent.com/u/84930421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mugisha146"><b>El MUGISHA</b></a><br><sub>&#64;Mugisha146</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">16</td>
 <td><sub>Kigali-Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/theodevrwanda"><img src="https://avatars.githubusercontent.com/u/225082050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodevrwanda"><b>Theogene Iradukunda</b></a><br><sub>&#64;theodevrwanda</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">10</td>
-<td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

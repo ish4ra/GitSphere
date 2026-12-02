@@ -6,9 +6,9 @@
 "terms": {"count":135,"fingerprint":"135:912fe589"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Armenia","kind":"users","queue":[{"metric":[0,24414],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:47:54.011Z","stats":{"splits":12,"leaves":12,"pages":12}},
+"active": {"term":"Armenia","kind":"users","queue":[{"metric":[0,3051],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:47:54.011Z","stats":{"splits":15,"leaves":15,"pages":15}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":24,"pages":12,"accounts":0},
+"stats": {"requests":30,"pages":15,"accounts":0},
 "updatedAt": "2026-11-22T10:47:54.011Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 30 Nov 2026 | <a href="../data/SC.json">JSON</a> |
+| 🟡 Provisional | **2** | 30 Nov 2026 | <a href="../data/SC.json">JSON</a> |
 
 </div>
 
@@ -28,6 +28,13 @@
 <td align="right">773</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/smichalowski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smichalowski/google_inception_v3_for_caffe"><b>smichalowski/google&#95;inception&#95;v3&#95;for&#95;caffe</b></a><br><sub>Google Inception (deepdream) v3 for Caffe</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">108</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -36,7 +43,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 906 stars; 1 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 159 stars; 2 attributed candidates are tracked.
 - 127 multi-repository owners are queued for expansion.
 - **Location discovery:** term 10 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

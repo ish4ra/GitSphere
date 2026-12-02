@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Berrystatic"><img src="https://avatars.githubusercontent.com/u/258425046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berrystatic"><b>𝑧𝑦𝑛 🍓. ❛</b></a><br><sub>&#64;Berrystatic</sub></td>
-<td align="right"><b>174</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">0</td>
 <td><sub>At spawn or with my friends/Bf (灬^&#95;&#95;^灬)</sub></td>
 </tr>

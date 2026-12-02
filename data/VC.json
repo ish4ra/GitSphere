@@ -5,10 +5,10 @@
 "country": {"code":"VC","name":"St. Vincent & Grenadines","slug":"st-vincent-grenadines"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":31,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":30,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":34,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "06dbeb3bd67e3a29",
-"updatedAt": "2026-12-01T19:53:33.993Z",
+"contentHash": "f3e7ff9ebf51b15f",
+"updatedAt": "2026-12-02T16:22:57.579Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-01T19:53:33.993Z"
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 24 Nov 2026 | <a href="../../data/contributors/WF.json">JSON</a> |
+| 🟡 Provisional | **2** | 29 Nov 2026 | <a href="../../data/contributors/WF.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 29 Nov 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **17** | 29 Nov 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -133,6 +133,13 @@
 <td align="right">34</td>
 <td>CSS</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/difelice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/difelice/ejs-loader"><b>difelice/ejs-loader</b></a> <sub>archived</sub><br><sub>EJS (Underscore/LoDash Templates) loader for webpack</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">23</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,7 +148,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 163 stars; 16 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 157 stars; 17 attributed candidates are tracked.
 - 76 multi-repository owners are queued for expansion.
 - **Location discovery:** term 7 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

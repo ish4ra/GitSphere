@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **75** | 28 Nov 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **77** | 29 Nov 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/pyspider"><b>binux/pyspider</b></a> <sub>archived</sub><br><sub>A Powerful Spider(Web Crawler) System in Python.</sub></td>
-<td align="right"><b>16,742</b></td>
-<td align="right">3,604</td>
+<td align="right"><b>16,740</b></td>
+<td align="right">3,603</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/pgweb"><b>sosedoff/pgweb</b></a><br><sub>Cross-platform client for PostgreSQL databases</sub></td>
-<td align="right"><b>9,565</b></td>
-<td align="right">877</td>
+<td align="right"><b>9,567</b></td>
+<td align="right">878</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/PathPlanning"><b>zhm-real/PathPlanning</b></a><br><sub>Common used path planning algorithms with animations.</sub></td>
-<td align="right"><b>9,387</b></td>
-<td align="right">1,768</td>
+<td align="right"><b>9,391</b></td>
+<td align="right">1,767</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/JCarterJohnson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JCarterJohnson/vibecoded-design-tells"><b>JCarterJohnson/vibecoded-design-tells</b></a><br><sub>Reddit-mined data ranking the visual tells of vibe-coded (AI-built) sites: 3.2M posts scanned across 47 subreddits, wit…</sub></td>
-<td align="right"><b>556</b></td>
+<td align="right"><b>558</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/CurvesGenerator"><b>zhm-real/CurvesGenerator</b></a><br><sub>Common used curves for motion planning.</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
@@ -546,6 +546,20 @@
 <td align="right">40</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/saulhdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saulhdev/ZimLX"><b>saulhdev/ZimLX</b></a> <sub>archived</sub><br><sub>Open Source and free launcher for Android</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">26</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/leosuncin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leosuncin/nest-api-example"><b>leosuncin/nest-api-example</b></a><br><sub>Example of an Restful API with Nest.js and TypeORM</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">20</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -554,8 +568,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 164 stars; 75 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 153 stars; 77 attributed candidates are tracked.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

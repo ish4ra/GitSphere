@@ -24,64 +24,64 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardHome"><b>AdguardTeam/AdGuardHome</b></a><br><sub>Network-wide ads &amp; trackers blocking DNS server</sub></td>
-<td align="right"><b>38,914</b></td>
-<td align="right">2,643</td>
+<td align="right"><b>39,012</b></td>
+<td align="right">2,646</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/zloirock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zloirock/core-js"><b>zloirock/core-js</b></a><br><sub>Standard Library</sub></td>
-<td align="right"><b>25,515</b></td>
-<td align="right">1,672</td>
+<td align="right"><b>25,514</b></td>
+<td align="right">1,671</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/cognitive-load"><b>zakirullin/cognitive-load</b></a><br><sub>🧠 Cognitive load is what matters</sub></td>
-<td align="right"><b>12,554</b></td>
+<td align="right"><b>12,561</b></td>
 <td align="right">311</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifugo"><b>centrifugal/centrifugo</b></a><br><sub>Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably, socket…</sub></td>
-<td align="right"><b>11,051</b></td>
-<td align="right">762</td>
+<td align="right"><b>11,063</b></td>
+<td align="right">763</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/pikvm"><b>pikvm/pikvm</b></a><br><sub>Open and inexpensive DIY IP-KVM based on Raspberry Pi</sub></td>
-<td align="right"><b>10,533</b></td>
+<td align="right"><b>10,578</b></td>
 <td align="right">581</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gosom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gosom/google-maps-scraper"><b>gosom/google-maps-scraper</b></a><br><sub>Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or J…</sub></td>
-<td align="right"><b>8,469</b></td>
-<td align="right">1,347</td>
+<td align="right"><b>8,574</b></td>
+<td align="right">1,361</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver"><b>semver/semver</b></a><br><sub>Semantic Versioning Specification</sub></td>
-<td align="right"><b>7,888</b></td>
+<td align="right"><b>7,887</b></td>
 <td align="right">789</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardFilters"><b>AdguardTeam/AdguardFilters</b></a><br><sub>AdGuard Content Blocking Filters</sub></td>
-<td align="right"><b>4,637</b></td>
-<td align="right">834</td>
+<td align="right"><b>4,642</b></td>
+<td align="right">833</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardBrowserExtension"><b>AdguardTeam/AdguardBrowserExtension</b></a><br><sub>AdGuard browser extension</sub></td>
-<td align="right"><b>4,587</b></td>
-<td align="right">462</td>
+<td align="right"><b>4,599</b></td>
+<td align="right">461</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -381,14 +381,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/chromealex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chromealex/ecs"><b>chromealex/ecs</b></a><br><sub>ECS for Unity with full game state automatic rollbacks</sub></td>
-<td align="right"><b>563</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">51</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifuge-js"><b>centrifugal/centrifuge-js</b></a><br><sub>JavaScript client SDK to communicate with Centrifugo and Centrifuge-based server from browser, NodeJS and React Native.…</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">119</td>
 <td>TypeScript</td>
 </tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/rsaryev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rsaryev/talk-codebase"><b>rsaryev/talk-codebase</b></a> <sub>archived</sub><br><sub>Tool for chatting with your codebase and docs using OpenAI, LlamaCpp, and GPT-4-All</sub></td>
-<td align="right"><b>508</b></td>
+<td align="right"><b>509</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>

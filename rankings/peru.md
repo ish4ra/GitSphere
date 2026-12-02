@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **85** | 28 Nov 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟡 Provisional | **88** | 29 Nov 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -25,21 +25,21 @@
 <td align="right">1</td>
 <td><img src="https://github.com/hpneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hpneo/gmaps"><b>hpneo/gmaps</b></a> <sub>archived</sub><br><sub>the easiest way to use Google Maps</sub></td>
 <td align="right"><b>6,963</b></td>
-<td align="right">1,234</td>
+<td align="right">1,233</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/planify"><b>alainm23/planify</b></a><br><sub>Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME</sub></td>
-<td align="right"><b>5,823</b></td>
-<td align="right">353</td>
+<td align="right"><b>5,833</b></td>
+<td align="right">354</td>
 <td>Vala</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dcajasn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcajasn/Riskfolio-Lib"><b>dcajasn/Riskfolio-Lib</b></a><br><sub>Portfolio Optimization in Python</sub></td>
-<td align="right"><b>4,626</b></td>
-<td align="right">743</td>
+<td align="right"><b>4,635</b></td>
+<td align="right">746</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
-<td align="right"><b>554</b></td>
+<td align="right"><b>557</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
@@ -616,6 +616,27 @@
 <td align="right">22</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/cruzdiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cruzdiego/HorizontalFloatingHeaderLayout"><b>cruzdiego/HorizontalFloatingHeaderLayout</b></a><br><sub>Floating headers with horizontal scrolling layout for UICollectionView, inspired by iOS native Emoji Keyboard layout</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">21</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/Benjacho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benjacho/belongs-to-many-field-nova"><b>Benjacho/belongs-to-many-field-nova</b></a><br><sub>Belongs To Many field Laravel nova to represent many to many relationship in field.</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">87</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/DeepSecurity-Pe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeepSecurity-Pe/GoGhost"><b>DeepSecurity-Pe/GoGhost</b></a><br><sub>High Performance, lightweight, portable Open Source tool for mass SMBGhost Scan</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">28</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -624,8 +645,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 160 stars; 85 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 154 stars; 88 attributed candidates are tracked.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

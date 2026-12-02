@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 24 Nov 2026 | <a href="../../data/developers/BL.json">JSON</a> |
+| 🟢 Published | **15** | 24 Nov 2026 | <a href="../../data/developers/BL.json">JSON</a> |
 
 </div>
 
@@ -86,17 +86,45 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/FALYf"><img src="https://avatars.githubusercontent.com/u/193646462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FALYf"><b>FALY</b></a><br><sub>&#64;FALYf</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>圣巴泰勒米</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/fly-0419-fly"><img src="https://avatars.githubusercontent.com/u/250333794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fly-0419-fly"><b>fly-0419-fly</b></a><br><sub>&#64;fly-0419-fly</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>圣巴泰勒米</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/Manu-SBH"><img src="https://avatars.githubusercontent.com/u/104235032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manu-SBH"><b>Manu-SBH</b></a><br><sub>&#64;Manu-SBH</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint-Barthélemy ( BL )</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><a href="https://github.com/MMagras"><img src="https://avatars.githubusercontent.com/u/36029923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MMagras"><b>Michael MAGRAS</b></a><br><sub>&#64;MMagras</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>St-Barthélemy</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/Morrian144"><img src="https://avatars.githubusercontent.com/u/200026279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morrian144"><b>Morrian</b></a><br><sub>&#64;Morrian144</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>圣巴泰勒米</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/stbarthvilla"><img src="https://avatars.githubusercontent.com/u/349344691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stbarthvilla"><b>St Barth Villa</b></a><br><sub>&#64;stbarthvilla</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Gustavia, Saint-Barthélemy</sub></td>
 </tr>
 </tbody>
 </table>
@@ -104,10 +132,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
-- Organizations are excluded. 11 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 12 of 14 in round 1.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
+- Organizations are excluded. 15 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** round completed 02 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

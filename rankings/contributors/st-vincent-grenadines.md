@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 24 Nov 2026 | <a href="../../data/contributors/VC.json">JSON</a> |
+| 🟡 Provisional | **15** | 26 Nov 2026 | <a href="../../data/contributors/VC.json">JSON</a> |
 
 </div>
 
@@ -133,15 +133,6 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Richardson-Rayshorn"><img src="https://avatars.githubusercontent.com/u/24501388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richardson-Rayshorn"><b>Rayshorn Richardson</b></a><br><sub>&#64;Richardson-Rayshorn · 6 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/3rdeye784"><img src="https://avatars.githubusercontent.com/u/59089577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3rdeye784"><b>3rdEye784</b></a><br><sub>&#64;3rdeye784 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -150,7 +141,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/FCILLC"><img src="https://avatars.githubusercontent.com/u/247166325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FCILLC"><b>Libertex</b></a><br><sub>&#64;FCILLC · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -159,7 +150,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/m5os1owemt2e"><img src="https://avatars.githubusercontent.com/u/321617006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m5os1owemt2e"><b>Eric Lopez</b></a><br><sub>&#64;m5os1owemt2e · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

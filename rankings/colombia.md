@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/CO.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/CO.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/distributions"><b>nodesource/distributions</b></a><br><sub>NodeSource Node.js Binary Distributions</sub></td>
-<td align="right"><b>13,863</b></td>
-<td align="right">3,091</td>
+<td align="right"><b>13,862</b></td>
+<td align="right">3,090</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/MauricioRobayo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MauricioRobayo/nextjs-google-analytics"><b>MauricioRobayo/nextjs-google-analytics</b></a> <sub>archived</sub><br><sub>Google Analytics for Next.js</sub></td>
 <td align="right"><b>545</b></td>
-<td align="right">43</td>
+<td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/bancolombia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bancolombia/scaffold-clean-architecture"><b>bancolombia/scaffold-clean-architecture</b></a><br><sub>Gradle plugin to create a clean application in Java that already works, It follows our best practices!</sub></td>
 <td align="right"><b>532</b></td>
-<td align="right">196</td>
+<td align="right">197</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/botero-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botero-dev/bl_datasmith"><b>botero-dev/bl&#95;datasmith</b></a><br><sub>UE Datasmith importer/exporter for Blender</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>

@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/BechirAhmed"><img src="https://avatars.githubusercontent.com/u/18298101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BechirAhmed"><b>Bechir Ahmed</b></a><br><sub>&#64;BechirAhmed</sub></td>
-<td align="right"><b>25</b></td>
+<td align="right"><b>24</b></td>
 <td align="right">173</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
@@ -436,52 +436,52 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/muhamedoufi"><img src="https://avatars.githubusercontent.com/u/59662683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhamedoufi"><b>Muhamedou Fi</b></a><br><sub>&#64;muhamedoufi</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">98</td>
+<td><sub>Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/brahimjid"><img src="https://avatars.githubusercontent.com/u/51297701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brahimjid"><b>brahim</b></a><br><sub>&#64;brahimjid</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">27</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/acymchs"><img src="https://avatars.githubusercontent.com/u/44748387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acymchs"><b>Ahmed Cheikh Sidiya</b></a><br><sub>&#64;acymchs</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">24</td>
 <td><sub>Nouakchott-Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Shoutshi03"><img src="https://avatars.githubusercontent.com/u/179297057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shoutshi03"><b>Elbou Sidina</b></a><br><sub>&#64;Shoutshi03</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">23</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Th3-attacker"><img src="https://avatars.githubusercontent.com/u/47328817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Th3-attacker"><b>Elhadj Malick Ndiaye</b></a><br><sub>&#64;Th3-attacker</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">19</td>
 <td><sub>Nouakchott-Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/medghilly"><img src="https://avatars.githubusercontent.com/u/202573523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medghilly"><b>Mohamed Ghelli</b></a><br><sub>&#64;medghilly</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">11</td>
 <td><sub>Noukchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/osidenna"><img src="https://avatars.githubusercontent.com/u/110124031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osidenna"><b>Oumoukelthoum Sidenna</b></a><br><sub>&#64;osidenna</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/muhamedoufi"><img src="https://avatars.githubusercontent.com/u/59662683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhamedoufi"><b>Muhamedou Fi</b></a><br><sub>&#64;muhamedoufi</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">98</td>
-<td><sub>Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>

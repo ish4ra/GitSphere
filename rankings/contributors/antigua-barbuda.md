@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 24 Nov 2026 | <a href="../../data/contributors/AG.json">JSON</a> |
+| 🟡 Provisional | **23** | 25 Nov 2026 | <a href="../../data/contributors/AG.json">JSON</a> |
 
 </div>
 
@@ -53,9 +53,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/AkeemGit"><img src="https://avatars.githubusercontent.com/u/181169312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkeemGit"><b>Akeem Richards</b></a><br><sub>&#64;AkeemGit · 0 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">35</td>
-<td align="right">21</td>
+<td align="right"><b>52</b></td>
+<td align="right">33</td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -240,7 +240,7 @@
 - **Measured:** 60 of 60 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 11 of 34 in round 1.
+- **Location discovery:** term 14 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

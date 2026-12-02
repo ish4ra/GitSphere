@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **54** | 28 Nov 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **55** | 29 Nov 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/adnanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanh/webhook"><b>adnanh/webhook</b></a><br><sub>webhook is a lightweight incoming webhook server to run shell commands</sub></td>
-<td align="right"><b>12,241</b></td>
-<td align="right">884</td>
+<td align="right"><b>12,245</b></td>
+<td align="right">886</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-linux"><b>inputsh/awesome-linux</b></a> <sub>archived</sub><br><sub>:penguin: A list of awesome projects and resources that make Linux even more awesome. :penguin:</sub></td>
-<td align="right"><b>5,217</b></td>
+<td align="right"><b>5,219</b></td>
 <td align="right">426</td>
 <td>—</td>
 </tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/remix-client-cache"><b>code-forge-io/remix-client-cache</b></a><br><sub>Utility library to cache your client data in Remix.run</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
@@ -399,6 +399,13 @@
 <td align="right">27</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/a-crash-course-on-serverless-auth"><b>adnanrahic/a-crash-course-on-serverless-auth</b></a><br><sub>A short and easy boilerplate showcasing JWT auth with Nodejs, the Serverless framework, MongoDB and AWS Lambda.</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">38</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -407,7 +414,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 160 stars; 54 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 159 stars; 55 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

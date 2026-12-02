@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/hopelessr0mantic"><img src="https://avatars.githubusercontent.com/u/260848249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hopelessr0mantic"><b>ɪɴꜱᴏᴍɴɪᴀ ッ</b></a><br><sub>&#64;hopelessr0mantic</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">0</td>
 <td><sub>𓏵┊ 𝒻𝒶𝓃𝒹𝑜𝓂 ~ 𝓈𝒾𝓉𝓉𝒾𝓃𝑔 𝓌/ 𝒻𝓇𝒾𝑒�…</sub></td>
 </tr>
@@ -228,14 +228,14 @@
 <td align="right">30</td>
 <td><a href="https://github.com/deonthomasgy"><img src="https://avatars.githubusercontent.com/u/150036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deonthomasgy"><b>Deon Thomas</b></a><br><sub>&#64;deonthomasgy</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><sub>SA, Guyana, E.C.D, Atlantic Gardens</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/ClintonYounge"><img src="https://avatars.githubusercontent.com/u/118696200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClintonYounge"><b>Clinton Younge</b></a><br><sub>&#64;ClintonYounge</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/HU.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/HU.json">JSON</a> |
 
 </div>
 
@@ -24,43 +24,43 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/HelloZeroNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HelloZeroNet/ZeroNet"><b>HelloZeroNet/ZeroNet</b></a><br><sub>ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network</sub></td>
-<td align="right"><b>18,779</b></td>
-<td align="right">2,282</td>
+<td align="right"><b>18,776</b></td>
+<td align="right">2,283</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/wuzz"><b>asciimoo/wuzz</b></a><br><sub>Interactive cli tool for HTTP inspection</sub></td>
-<td align="right"><b>10,745</b></td>
+<td align="right"><b>10,761</b></td>
 <td align="right">409</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/pqoqubbw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pqoqubbw/icons"><b>pqoqubbw/icons</b></a><br><sub>beautifully crafted animated icons</sub></td>
-<td align="right"><b>8,319</b></td>
-<td align="right">298</td>
+<td align="right"><b>8,333</b></td>
+<td align="right">299</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/milanvarady.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanvarady/Applite"><b>milanvarady/Applite</b></a><br><sub>A native macOS app store for software that isn&#39;t on the App Store, backed by Homebrew Cask</sub></td>
-<td align="right"><b>7,182</b></td>
-<td align="right">189</td>
+<td align="right"><b>7,185</b></td>
+<td align="right">190</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/nogon"><b>asciimoo/nogon</b></a><br><sub>Your own search engine</sub></td>
-<td align="right"><b>6,409</b></td>
-<td align="right">294</td>
+<td align="right"><b>6,420</b></td>
+<td align="right">295</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AppPear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AppPear/ChartView"><b>AppPear/ChartView</b></a><br><sub>ChartView made in SwiftUI</sub></td>
 <td align="right"><b>5,648</b></td>
-<td align="right">632</td>
+<td align="right">631</td>
 <td>Swift</td>
 </tr>
 <tr>

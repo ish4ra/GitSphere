@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 25 Nov 2026 | <a href="../../data/developers/BO.json">JSON</a> |
+| 🟡 Provisional | **407** | 26 Nov 2026 | <a href="../../data/developers/BO.json">JSON</a> |
 
 </div>
 
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/vitiko98"><img src="https://avatars.githubusercontent.com/u/59455966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitiko98"><b>Vitiko</b></a><br><sub>&#64;vitiko98</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>154</b></td>
 <td align="right">10</td>
 <td><sub>Bolivia</sub></td>
 </tr>

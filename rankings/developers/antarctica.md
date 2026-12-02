@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/r-lyeh"><img src="https://avatars.githubusercontent.com/u/35402248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r-lyeh"><b>r-lyeh</b></a><br><sub>&#64;r-lyeh</sub></td>
-<td align="right"><b>462</b></td>
+<td align="right"><b>461</b></td>
 <td align="right">28</td>
 <td><sub>Vostok, Antarctica</sub></td>
 </tr>
@@ -739,7 +739,7 @@
 <td align="right">103</td>
 <td><a href="https://github.com/sentiensilencx"><img src="https://avatars.githubusercontent.com/u/136909709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sentiensilencx"><b>hazel</b></a><br><sub>&#64;sentiensilencx</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">30</td>
+<td align="right">33</td>
 <td><sub>Earth, Antarctica</sub></td>
 </tr>
 <tr>

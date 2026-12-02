@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 28 Nov 2026 | <a href="../data/IM.json">JSON</a> |
+| 🟡 Provisional | **7** | 29 Nov 2026 | <a href="../data/IM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/braydie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/braydie/HowToBeAProgrammer"><b>braydie/HowToBeAProgrammer</b></a><br><sub>A guide on how to be a Programmer - originally published by Robert L Read</sub></td>
-<td align="right"><b>16,323</b></td>
+<td align="right"><b>16,321</b></td>
 <td align="right">1,348</td>
 <td>—</td>
 </tr>
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/jackmoore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackmoore/colorbox"><b>jackmoore/colorbox</b></a> <sub>archived</sub><br><sub>A light-weight, customizable lightbox plugin for jQuery</sub></td>
-<td align="right"><b>4,714</b></td>
-<td align="right">1,104</td>
+<td align="right"><b>4,713</b></td>
+<td align="right">1,103</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -79,7 +79,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 160 stars; 7 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 6 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

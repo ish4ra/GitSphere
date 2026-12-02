@@ -5,7 +5,7 @@
 "country": {"code":"VA","name":"Vatican City","slug":"vatican-city"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":97,"measuredAccounts":66,"measurementBacklog":31,"window":{"from":"2025-11-26T08:00:00Z","to":"2026-11-26T08:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":17,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":97,"measuredAccounts":68,"measurementBacklog":29,"window":{"from":"2025-11-26T08:00:00Z","to":"2026-11-26T08:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":17,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOBdOFCw","login":"mateitheking","name":"Ami","url":"https://github.com/mateitheking","avatarUrl":"https://avatars.githubusercontent.com/u/97748235?s=80&v=4","followers":0,"publicRepos":6,"location":"Vatican (The Holy See)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-26","contributions":{"public":646,"commits":632,"pullRequests":7,"reviews":0,"issues":1,"repositories":6,"windowFrom":"2025-11-26T08:00:00Z","windowTo":"2026-11-26T08:00:00Z","measuredOn":"2026-11-26"}},
   {"rank":2,"id":"MDQ6VXNlcjU1NTQxMDcw","login":"halavah","name":"halavah","url":"https://github.com/halavah","avatarUrl":"https://avatars.githubusercontent.com/u/55541070?s=80&v=4","followers":35,"publicRepos":57,"location":"Vatican","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24","contributions":{"public":602,"commits":553,"pullRequests":0,"reviews":0,"issues":0,"repositories":49,"windowFrom":"2025-11-24T11:00:00Z","windowTo":"2026-11-24T11:00:00Z","measuredOn":"2026-11-24"}},
@@ -44,8 +44,8 @@
   {"rank":35,"id":"U_kgDOEc8buQ","login":"antonebsc","name":"Antone J.","url":"https://github.com/antonebsc","avatarUrl":"https://avatars.githubusercontent.com/u/298785721?s=80&v=4","followers":0,"publicRepos":0,"location":"Via di Monserrato,Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-01T19:00:00Z","windowTo":"2026-12-01T19:00:00Z","measuredOn":"2026-12-01"}},
   {"rank":36,"id":"U_kgDOBj0xAQ","login":"Darkw3ll","name":"Darkwell","url":"https://github.com/Darkw3ll","avatarUrl":"https://avatars.githubusercontent.com/u/104673537?s=80&v=4","followers":0,"publicRepos":3,"location":"Vatican City, Vatican","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-28","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-11-28T03:00:00Z","windowTo":"2026-11-28T03:00:00Z","measuredOn":"2026-11-28"}}
 ],
-"contentHash": "98d7a8da2b9ff72b",
-"updatedAt": "2026-12-01T19:53:33.993Z",
+"contentHash": "3980baed5e235eec",
+"updatedAt": "2026-12-02T16:22:57.579Z",
 "verifiedOn": "2026-11-22",
-"generatedAt": "2026-12-01T19:53:33.993Z"
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

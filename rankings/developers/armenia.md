@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/MohammedRashad"><img src="https://avatars.githubusercontent.com/u/13450068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedRashad"><b>Rashad</b></a><br><sub>&#64;MohammedRashad</sub></td>
-<td align="right"><b>653</b></td>
+<td align="right"><b>660</b></td>
 <td align="right">54</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/suren-atoyan"><img src="https://avatars.githubusercontent.com/u/13118722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suren-atoyan"><b>Suren Atoyan</b></a><br><sub>&#64;suren-atoyan</sub></td>
-<td align="right"><b>340</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">79</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
@@ -702,17 +702,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/bhovhannes"><img src="https://avatars.githubusercontent.com/u/7450378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bhovhannes"><b>Hovhannes Babayan</b></a><br><sub>&#64;bhovhannes</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">0</td>
+<td><sub>Yerevan, Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/khanamiryan"><img src="https://avatars.githubusercontent.com/u/6542341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khanamiryan"><b>Ashot Khanamiryan</b></a><br><sub>&#64;khanamiryan</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Yerevan</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/bhovhannes"><img src="https://avatars.githubusercontent.com/u/7450378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bhovhannes"><b>Hovhannes Babayan</b></a><br><sub>&#64;bhovhannes</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">0</td>
-<td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>

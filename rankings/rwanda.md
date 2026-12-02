@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 28 Nov 2026 | <a href="../data/RW.json">JSON</a> |
+| 🟡 Provisional | **10** | 29 Nov 2026 | <a href="../data/RW.json">JSON</a> |
 
 </div>
 

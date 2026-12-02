@@ -5,7 +5,7 @@
 "country": {"code":"KG","name":"Kyrgyzstan","slug":"kyrgyzstan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":165,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":63,"candidates":17,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":89,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":165,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":57,"candidates":17,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":89,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDcwMzA2NTk=","name":"PhotonCamera","nameWithOwner":"eszdman/PhotonCamera","url":"https://github.com/eszdman/PhotonCamera","description":"Android Camera that uses Enhanced image processing","stars":1129,"forks":111,"primaryLanguage":"Java","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-09-07T22:03:02Z","pushedAt":"2026-11-23T21:18:22Z","archived":false,"owner":{"login":"eszdman","name":null,"type":"User","url":"https://github.com/eszdman","location":"Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNjA2OTkyMA==","name":"vim-javacomplete2","nameWithOwner":"artur-shaik/vim-javacomplete2","url":"https://github.com/artur-shaik/vim-javacomplete2","description":"DEPRECATED in favor of jc.nvim","stars":962,"forks":79,"primaryLanguage":"Vim Script","license":{"spdxId":"Vim"},"createdAt":"2015-05-22T11:57:45Z","pushedAt":"2023-04-25T11:09:16Z","archived":false,"owner":{"login":"artur-shaik","name":"Artur Shaik","type":"User","url":"https://github.com/artur-shaik","location":"Bishkek, KG","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-11-30"},
@@ -25,8 +25,8 @@
   {"rank":16,"id":"R_kgDOGZdi3w","name":"caninclude-v2","nameWithOwner":"CyberLight/caninclude-v2","url":"https://github.com/CyberLight/caninclude-v2","description":"(v2) CAN I INCLUDE one TAG to ANOTHER? WHAT IS A QUESTION! Yorik (c) :)","stars":168,"forks":2,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2021-11-18T08:27:46Z","pushedAt":"2022-01-23T07:50:35Z","archived":false,"owner":{"login":"CyberLight","name":"Aleksandr Vishniakov","type":"User","url":"https://github.com/CyberLight","location":"Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-01"},
   {"rank":17,"id":"MDEwOlJlcG9zaXRvcnkxMzc3NTQ5Mg==","name":"APPaginalTableView","nameWithOwner":"Antol/APPaginalTableView","url":"https://github.com/Antol/APPaginalTableView","description":"This is implementation of view allowing navigation between views like in iOS 7 Weather App.","stars":165,"forks":21,"primaryLanguage":"Objective-C","license":{"spdxId":"MIT"},"createdAt":"2013-10-22T14:15:52Z","pushedAt":"2017-04-17T02:29:08Z","archived":false,"owner":{"login":"Antol","name":"Antol","type":"User","url":"https://github.com/Antol","location":"Bishkek","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-01"}
 ],
-"contentHash": "f4cee3493aa18469",
-"updatedAt": "2026-12-01T19:53:33.993Z",
+"contentHash": "d4c19d2d24aa8b97",
+"updatedAt": "2026-12-02T16:22:57.579Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-01T19:53:33.993Z"
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

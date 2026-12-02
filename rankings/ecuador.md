@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **48** | 28 Nov 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **51** | 29 Nov 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/eythaann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eythaann/Seelen-UI"><b>eythaann/Seelen-UI</b></a><br><sub>The Fully Customizable Desktop Environment for Windows 10/11.</sub></td>
-<td align="right"><b>18,727</b></td>
-<td align="right">698</td>
+<td align="right"><b>18,767</b></td>
+<td align="right">703</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -136,14 +136,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/DevCoreXOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCoreXOfficial/core-termux"><b>DevCoreXOfficial/core-termux</b></a><br><sub>Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation,…</sub></td>
-<td align="right"><b>536</b></td>
-<td align="right">74</td>
+<td align="right"><b>537</b></td>
+<td align="right">73</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/r1vs3c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r1vs3c/auto-bspwm"><b>r1vs3c/auto-bspwm</b></a><br><sub>Bash script that automates the setup of a professional hacking environment for Kali Linux using the tiled window manage…</sub></td>
-<td align="right"><b>528</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">78</td>
 <td>Shell</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/sssnake"><b>AngelJumbo/sssnake</b></a><br><sub>cli snake game that plays itself</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">17</td>
 <td>C</td>
 </tr>
@@ -357,6 +357,27 @@
 <td align="right">22</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/mrluc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrluc/mex"><b>mrluc/mex</b></a><br><sub>Readable, side-by-side macro-expansion display for Elixir&#39;s interactive shell.</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">1</td>
+<td>Elixir</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/JErazo7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JErazo7/flutter-crypto-wallet"><b>JErazo7/flutter-crypto-wallet</b></a><br><sub>A multiplatform (Android, iOS, Web and macOS) crypto-wallet example created with Flutter and CoinGecko API.</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">58</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/AngeloBarzolaVillamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloBarzolaVillamar/open-api-facturacion-sri"><b>AngeloBarzolaVillamar/open-api-facturacion-sri</b></a><br><sub>API REST open source NestJS para facturacion electronica Ecuador SRI. Facturas, NC, ND, Retenciones, Guias de Remision.…</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">77</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -365,8 +386,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 167 stars; 48 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 156 stars; 51 attributed candidates are tracked.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

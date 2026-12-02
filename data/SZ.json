@@ -5,10 +5,10 @@
 "country": {"code":"SZ","name":"Eswatini","slug":"eswatini"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":136,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":133,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "d03b670d14e2c108",
-"updatedAt": "2026-12-01T19:53:33.993Z",
+"contentHash": "4831dac9a09e3c2c",
+"updatedAt": "2026-12-02T16:22:57.579Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-01T19:53:33.993Z"
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }

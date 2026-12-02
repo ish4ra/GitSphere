@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 28 Nov 2026 | <a href="../data/BH.json">JSON</a> |
+| 🟡 Provisional | **10** | 29 Nov 2026 | <a href="../data/BH.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/walidshaari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator"><b>walidshaari/Kubernetes-Certified-Administrator</b></a><br><sub>Online resources that will help you prepare for taking the CNCF CKA 2020 &quot;Kubernetes Certified Administrator&quot; Certifica…</sub></td>
 <td align="right"><b>4,455</b></td>
-<td align="right">1,603</td>
+<td align="right">1,601</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -84,6 +84,13 @@
 <td align="right">39</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/walidshaari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walidshaari/Kubernetes-and-Cloud-Native-Associate"><b>walidshaari/Kubernetes-and-Cloud-Native-Associate</b></a><br><sub>Kubernetes and Cloud Native Associate KCNA</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">60</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -92,8 +99,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 170 stars; 9 attributed candidates are tracked.
-- 47 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 158 stars; 10 attributed candidates are tracked.
+- 40 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 18 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

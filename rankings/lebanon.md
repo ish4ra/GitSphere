@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 28 Nov 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **19** | 29 Nov 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/anasty17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasty17/mirror-leech-telegram-bot"><b>anasty17/mirror-leech-telegram-bot</b></a><br><sub>Official Repository: Telegram bot which can download direct links, torrents, nzb, google drive, telegram document, any…</sub></td>
-<td align="right"><b>4,374</b></td>
-<td align="right">5,129</td>
+<td align="right"><b>4,379</b></td>
+<td align="right">5,135</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -140,6 +140,20 @@
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/andyabih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andyabih/laravel-to-uml"><b>andyabih/laravel-to-uml</b></a><br><sub>Automagically generate UML diagrams of your Laravel code.</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">17</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/1homsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1homsi/thehumanbox"><b>1homsi/thehumanbox</b></a><br><sub>Civilization sandbox in your browser. Tribes invent their own languages, cultures and wars, from the stone age to compu…</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">15</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +162,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 173 stars; 17 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 153 stars; 19 attributed candidates are tracked.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

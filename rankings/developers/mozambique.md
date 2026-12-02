@@ -79,17 +79,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/JefferMarcelino"><img src="https://avatars.githubusercontent.com/u/77571208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JefferMarcelino"><b>Jeffer Marcelino</b></a><br><sub>&#64;JefferMarcelino</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">99</td>
-<td><sub>Mozambique, Maputo</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">52</td>
 <td><sub>Quelimane, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/JefferMarcelino"><img src="https://avatars.githubusercontent.com/u/77571208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JefferMarcelino"><b>Jeffer Marcelino</b></a><br><sub>&#64;JefferMarcelino</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">99</td>
+<td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -464,24 +464,24 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/mundinho340"><img src="https://avatars.githubusercontent.com/u/72931424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mundinho340"><b>Raimundo Chigarisso</b></a><br><sub>&#64;mundinho340</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">47</td>
-<td><sub>maputo, mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/Diucla"><img src="https://avatars.githubusercontent.com/u/11987675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diucla"><b>Cláudio Sumburane</b></a><br><sub>&#64;Diucla</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">36</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Edsonjorgef1"><img src="https://avatars.githubusercontent.com/u/22245869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edsonjorgef1"><b>Edson Jorge Francisco</b></a><br><sub>&#64;Edsonjorgef1</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">201</td>
 <td><sub>Mozambique, Sofala, Beira</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/mundinho340"><img src="https://avatars.githubusercontent.com/u/72931424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mundinho340"><b>Raimundo Chigarisso</b></a><br><sub>&#64;mundinho340</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">47</td>
+<td><sub>maputo, mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>

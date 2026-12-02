@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 28 Nov 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **48** | 29 Nov 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/bun"><b>uptrace/bun</b></a><br><sub>SQL-first Golang ORM</sub></td>
-<td align="right"><b>5,005</b></td>
-<td align="right">325</td>
+<td align="right"><b>5,010</b></td>
+<td align="right">324</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -336,6 +336,27 @@
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/abereghici.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abereghici/remix-themes"><b>abereghici/remix-themes</b></a><br><sub>An abstraction for themes in your Remix app.</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">22</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/nickmessing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickmessing/babel-plugin-jsx-v-model"><b>nickmessing/babel-plugin-jsx-v-model</b></a><br><sub>JSX Syntactic Sugar Plugin for v-model</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">8</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/term-keys"><b>CyberShadow/term-keys</b></a><br><sub>Lossless keyboard input for Emacs</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">11</td>
+<td>Emacs Lisp</td>
+</tr>
 </tbody>
 </table>
 
@@ -344,8 +365,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 162 stars; 45 attributed candidates are tracked.
-- 40 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 153 stars; 48 attributed candidates are tracked.
+- 27 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 24 Nov 2026 | <a href="../../data/developers/ST.json">JSON</a> |
+| 🟡 Provisional | **21** | 26 Nov 2026 | <a href="../../data/developers/ST.json">JSON</a> |
 
 </div>
 
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/josias-gsd"><img src="https://avatars.githubusercontent.com/u/150050395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josias-gsd"><b>Josias Gentil</b></a><br><sub>&#64;josias-gsd</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">6</td>
+<td align="right">9</td>
 <td><sub>São Tomé e Príncipe</sub></td>
 </tr>
 <tr>

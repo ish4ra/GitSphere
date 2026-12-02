@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 28 Nov 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **24** | 29 Nov 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/ecs"><b>spiritLHLS/ecs</b></a><br><sub>VPS 融合怪服务器测评脚本 —— 更推荐使用无环境依赖的 Go 版本：https://github.com/oneclickvirt/ecs VPS Fusion Monster Server Test Script — we now…</sub></td>
-<td align="right"><b>7,348</b></td>
-<td align="right">558</td>
+<td align="right"><b>7,363</b></td>
+<td align="right">559</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/clinplayer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clinplayer/Point2Skeleton"><b>clinplayer/Point2Skeleton</b></a><br><sub>Point2Skeleton: Learning Skeletal Representations from Point Clouds (CVPR2021)</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>

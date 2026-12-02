@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 28 Nov 2026 | <a href="../data/UG.json">JSON</a> |
+| 🟡 Provisional | **12** | 29 Nov 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plotnine"><b>has2k1/plotnine</b></a><br><sub>A Grammar of Graphics for Python</sub></td>
-<td align="right"><b>4,784</b></td>
-<td align="right">269</td>
+<td align="right"><b>4,785</b></td>
+<td align="right">270</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -98,6 +98,13 @@
 <td align="right">65</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/Appsource-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Appsource-Technologies/Appsource-School-Management-System"><b>Appsource-Technologies/Appsource-School-Management-System</b></a><br><sub>The Ultimate school management software. For the free Schoolskipper School system go to: https://schoolskipper.org</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">108</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -106,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 161 stars; 11 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 157 stars; 12 attributed candidates are tracked.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

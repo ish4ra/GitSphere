@@ -5,7 +5,7 @@
 "country": {"code":"AG","name":"Antigua & Barbuda","slug":"antigua-barbuda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":60,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":60,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":34,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODPOtQw","login":"iluvvamps","name":", ᥣ𝐢𝘻 🍷","url":"https://github.com/iluvvamps","avatarUrl":"https://avatars.githubusercontent.com/u/217296195?s=80&v=4","followers":142,"publicRepos":0,"location":"anywhere , SIGN / READ THESE PRETTY PLEASE!!!!! ↓↓↓ ( making a new rentry and strawpagesoon )","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-11-28"},
   {"rank":2,"id":"MDQ6VXNlcjIwNzM2MDcw","login":"peyssoa","name":"Christiane Celeste","url":"https://github.com/peyssoa","avatarUrl":"https://avatars.githubusercontent.com/u/20736070?s=80&v=4","followers":24,"publicRepos":29,"location":"Antigua & Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
@@ -34,9 +34,9 @@
   {"rank":25,"id":"MDQ6VXNlcjE1MDM1NDgz","login":"lam61","name":"Luther Mills","url":"https://github.com/lam61","avatarUrl":"https://avatars.githubusercontent.com/u/15035483?s=80&v=4","followers":0,"publicRepos":12,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
   {"rank":26,"id":"MDQ6VXNlcjc3NDE5NjI0","login":"Javonte268","name":"Javonte J. ANTHONY","url":"https://github.com/Javonte268","avatarUrl":"https://avatars.githubusercontent.com/u/77419624?s=80&v=4","followers":0,"publicRepos":9,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
   {"rank":27,"id":"MDQ6VXNlcjY3NDI3MDYz","login":"Rickysue","name":"Rickysue","url":"https://github.com/Rickysue","avatarUrl":"https://avatars.githubusercontent.com/u/67427063?s=80&v=4","followers":0,"publicRepos":9,"location":"19267 ,MacGyver Key ,North Jamalbury ,Massachusetts ,Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
-  {"rank":28,"id":"MDQ6VXNlcjY0MzM1MzM=","login":"mgilkes","name":"Michael Gilkes","url":"https://github.com/mgilkes","avatarUrl":"https://avatars.githubusercontent.com/u/6433533?s=80&v=4","followers":0,"publicRepos":7,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
-  {"rank":29,"id":"MDQ6VXNlcjc5MzU4OTc=","login":"sixEightSeven","name":null,"url":"https://github.com/sixEightSeven","avatarUrl":"https://avatars.githubusercontent.com/u/7935897?s=80&v=4","followers":0,"publicRepos":7,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-24"},
-  {"rank":30,"id":"U_kgDOCsxsoA","login":"AkeemGit","name":"Akeem Richards","url":"https://github.com/AkeemGit","avatarUrl":"https://avatars.githubusercontent.com/u/181169312?s=80&v=4","followers":0,"publicRepos":6,"location":"Antigua & Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-25"},
+  {"rank":28,"id":"MDQ6VXNlcjY0MzM1MzM=","login":"mgilkes","name":"Michael Gilkes","url":"https://github.com/mgilkes","avatarUrl":"https://avatars.githubusercontent.com/u/6433533?s=80&v=4","followers":0,"publicRepos":7,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
+  {"rank":29,"id":"MDQ6VXNlcjc5MzU4OTc=","login":"sixEightSeven","name":null,"url":"https://github.com/sixEightSeven","avatarUrl":"https://avatars.githubusercontent.com/u/7935897?s=80&v=4","followers":0,"publicRepos":7,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
+  {"rank":30,"id":"U_kgDOCsxsoA","login":"AkeemGit","name":"Akeem Richards","url":"https://github.com/AkeemGit","avatarUrl":"https://avatars.githubusercontent.com/u/181169312?s=80&v=4","followers":0,"publicRepos":6,"location":"Antigua & Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
   {"rank":31,"id":"U_kgDOCCsksQ","login":"FaraPatton","name":"Citizen_97","url":"https://github.com/FaraPatton","avatarUrl":"https://avatars.githubusercontent.com/u/137045169?s=80&v=4","followers":0,"publicRepos":6,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-26"},
   {"rank":32,"id":"U_kgDOCuN2AA","login":"berkeidoiwant","name":null,"url":"https://github.com/berkeidoiwant","avatarUrl":"https://avatars.githubusercontent.com/u/182679040?s=80&v=4","followers":0,"publicRepos":4,"location":"Antigua en Barbuda (AG)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-26"},
   {"rank":33,"id":"U_kgDOCuqCAw","login":"bridgbenladen","name":null,"url":"https://github.com/bridgbenladen","avatarUrl":"https://avatars.githubusercontent.com/u/183140867?s=80&v=4","followers":0,"publicRepos":4,"location":"Antigua en Barbuda (AG)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-26"},
@@ -68,8 +68,8 @@
   {"rank":59,"id":"U_kgDODqngwA","login":"priva1217","name":"Julie Watsica","url":"https://github.com/priva1217","avatarUrl":"https://avatars.githubusercontent.com/u/246014144?s=80&v=4","followers":0,"publicRepos":0,"location":"East Virgie, Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"},
   {"rank":60,"id":"U_kgDOB9dUGw","login":"raibenz1","name":"Raibenz1","url":"https://github.com/raibenz1","avatarUrl":"https://avatars.githubusercontent.com/u/131552283?s=80&v=4","followers":0,"publicRepos":0,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"}
 ],
-"contentHash": "583f39ff914c7fb9",
-"updatedAt": "2026-12-01T19:53:33.993Z",
-"verifiedOn": "2026-11-24",
-"generatedAt": "2026-12-01T19:53:33.993Z"
+"contentHash": "b93c81095946fa08",
+"updatedAt": "2026-12-02T16:22:57.579Z",
+"verifiedOn": "2026-11-25",
+"generatedAt": "2026-12-02T16:22:57.579Z"
 }
