@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **385** | 24 Nov 2026 | <a href="../../data/developers/MC.json">JSON</a> |
+| 🟡 Provisional | **385** | 25 Nov 2026 | <a href="../../data/developers/MC.json">JSON</a> |
 
 </div>
 
@@ -198,23 +198,23 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/tatianamc"><img src="https://avatars.githubusercontent.com/u/22743182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatianamc"><b>Tatiana</b></a><br><sub>&#64;tatianamc</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">78</td>
-<td><sub>Monaco</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/ferfunes"><img src="https://avatars.githubusercontent.com/u/49736675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferfunes"><b>Fernando Funez</b></a><br><sub>&#64;ferfunes</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">53</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/RouquinBlanc"><img src="https://avatars.githubusercontent.com/u/12514040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RouquinBlanc"><b>Jonathan Martin</b></a><br><sub>&#64;RouquinBlanc</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">23</td>
+<td><sub>Monaco</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/tatianamc"><img src="https://avatars.githubusercontent.com/u/22743182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatianamc"><b>Tatiana</b></a><br><sub>&#64;tatianamc</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">78</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>

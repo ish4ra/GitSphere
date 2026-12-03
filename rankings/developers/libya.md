@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/absholi7ly"><img src="https://avatars.githubusercontent.com/u/72062217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/absholi7ly"><b>Abdualhadi khalifa</b></a><br><sub>&#64;absholi7ly</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">41</td>
 <td><sub>Libya</sub></td>
 </tr>

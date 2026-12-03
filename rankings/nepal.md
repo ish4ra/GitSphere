@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/waydroid_script"><b>casualsnek/waydroid&#95;script</b></a><br><sub>Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !</sub></td>
-<td align="right"><b>3,915</b></td>
+<td align="right"><b>3,927</b></td>
 <td align="right">288</td>
 <td>Python</td>
 </tr>
@@ -45,29 +45,29 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/codse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codse/animata"><b>codse/animata</b></a><br><sub>Bring your site to life with easy to use animation &amp; interaction code. Copy. Paste. Animate.</sub></td>
-<td align="right"><b>3,028</b></td>
-<td align="right">247</td>
+<td align="right"><b>3,031</b></td>
+<td align="right">249</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/erluxman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erluxman/awesomefluttertips"><b>erluxman/awesomefluttertips</b></a><br><sub>❤️ Awesome Flutter Tips and Tricks ❤️</sub></td>
-<td align="right"><b>2,931</b></td>
+<td align="right"><b>2,930</b></td>
 <td align="right">247</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/xandemon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xandemon/developer-icons"><b>xandemon/developer-icons</b></a><br><sub>A collection of well-optimized SVG tech logos for developers and designers—customizable, scalable, and free.</sub></td>
-<td align="right"><b>2,693</b></td>
-<td align="right">214</td>
+<td align="right"><b>2,694</b></td>
+<td align="right">213</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/prajwalch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prajwalch/TorrentSearch"><b>prajwalch/TorrentSearch</b></a><br><sub>An Android app for searching torrents across multiple providers with fast search speed, detailed results, and packed wi…</sub></td>
-<td align="right"><b>2,266</b></td>
-<td align="right">80</td>
+<td align="right"><b>2,277</b></td>
+<td align="right">79</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/vijaythapa333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaythapa333/django-student-management-system"><b>vijaythapa333/django-student-management-system</b></a><br><sub>This is a Simple Student Management System Developed for Educational Purpose using Python (Django).</sub></td>
 <td align="right"><b>443</b></td>
-<td align="right">276</td>
+<td align="right">278</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -207,27 +207,27 @@
 <td align="right">27</td>
 <td><img src="https://github.com/rubiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubiin/ultimate-nest"><b>rubiin/ultimate-nest</b></a><br><sub>Starter template with blog clone as project</sub></td>
 <td align="right"><b>434</b></td>
-<td align="right">56</td>
+<td align="right">55</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/mesaugat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesaugat/tech-companies-in-nepal"><b>mesaugat/tech-companies-in-nepal</b></a><br><sub>List of tech companies based or working in Nepal. 🇳🇵</sub></td>
+<td align="right"><b>433</b></td>
+<td align="right">292</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/friendofsvelte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/friendofsvelte/tipex"><b>friendofsvelte/tipex</b></a><br><sub>A goto styled text editor for SvelteKit; based on TipTap; tipex</sub></td>
 <td align="right"><b>433</b></td>
 <td align="right">14</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><img src="https://github.com/mesaugat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesaugat/tech-companies-in-nepal"><b>mesaugat/tech-companies-in-nepal</b></a><br><sub>List of tech companies based or working in Nepal. 🇳🇵</sub></td>
-<td align="right"><b>432</b></td>
-<td align="right">292</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">30</td>
 <td><img src="https://github.com/shishir0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shishir0x/GoogleUnlimited"><b>shishir0x/GoogleUnlimited</b></a><br><sub>Unlimited Google Photos auto-sync on Windows with Pixel original quality spoofing,native, portable, and zero-quota.</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">71</td>
 <td>PowerShell</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/gtiwari333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example"><b>gtiwari333/spring-boot-real-world-web-application-example</b></a><br><sub>Real World Spring Boot Web Application Example with tons of ready to use features</sub></td>
-<td align="right"><b>428</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">147</td>
 <td>Java</td>
 </tr>
@@ -478,38 +478,38 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/neplextech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplextech/vectorizer"><b>neplextech/vectorizer</b></a><br><sub>Fast JavaScript library to convert and optimize raster images to svg using vtracer</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">13</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/iamtekson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamtekson/Leaflet-from-basic-to-advance"><b>iamtekson/Leaflet-from-basic-to-advance</b></a><br><sub>This contains basic codes on leaflet programming. It includes important plugins of leaflet &amp; some other different techn…</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">180</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/neplextech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplextech/vectorizer"><b>neplextech/vectorizer</b></a><br><sub>Fast JavaScript library to convert and optimize raster images to svg using vtracer</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">13</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">68</td>
-<td><img src="https://github.com/milanaryal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanaryal/web-development-resources"><b>milanaryal/web-development-resources</b></a><br><sub>A list of open source front-end tools and resources for web designers and developers.</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">66</td>
-<td>—</td>
+<td><img src="https://github.com/rajendra7169.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajendra7169/blazify"><b>rajendra7169/blazify</b></a><br><sub>Blazify. A free, open-source music player and YouTube Music client for Android: millions of songs, offline downloads, w…</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">12</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/milanaryal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanaryal/web-development-resources"><b>milanaryal/web-development-resources</b></a><br><sub>A list of open source front-end tools and resources for web designers and developers.</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">67</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/roopaish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roopaish/CSS-RoadMap"><b>roopaish/CSS-RoadMap</b></a><br><sub>Covering all the CSS aspects through the RoadMap. Buttons, Hover Effects, Animations, Emoji, Tooltips, Landing Page, Yo…</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">36</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/rajendra7169.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajendra7169/blazify"><b>rajendra7169/blazify</b></a><br><sub>Blazify. A free, open-source music player and YouTube Music client for Android: millions of songs, offline downloads, w…</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">11</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -520,17 +520,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/prajwalch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prajwalch/yazap"><b>prajwalch/yazap</b></a><br><sub>🔧 The ultimate Zig library for seamless command line argument parsing.</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">25</td>
-<td>Zig</td>
+<td><img src="https://github.com/dhakalnirajan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhakalnirajan/Books-Collection"><b>dhakalnirajan/Books-Collection</b></a><br><sub>These are the collection of my books I read and my suggestions to others.</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">30</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/dhakalnirajan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhakalnirajan/Books-Collection"><b>dhakalnirajan/Books-Collection</b></a><br><sub>These are the collection of my books I read and my suggestions to others.</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">30</td>
-<td>—</td>
+<td><img src="https://github.com/prajwalch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prajwalch/yazap"><b>prajwalch/yazap</b></a><br><sub>🔧 The ultimate Zig library for seamless command line argument parsing.</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">25</td>
+<td>Zig</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 155 stars; 105 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 155 stars; 111 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

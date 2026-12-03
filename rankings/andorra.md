@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 29 Nov 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **22** | 29 Nov 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/orbital"><b>AlexAltea/orbital</b></a><br><sub>Experimental PlayStation 4 emulator</sub></td>
 <td align="right"><b>3,649</b></td>
-<td align="right">272</td>
+<td align="right">273</td>
 <td>C</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sergiorodenas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiorodenas/stream-parser"><b>sergiorodenas/stream-parser</b></a><br><sub>⚡ PHP7 / Laravel Multi-format Streaming Parser</sub></td>
-<td align="right"><b>440</b></td>
+<td align="right"><b>441</b></td>
 <td align="right">47</td>
 <td>PHP</td>
 </tr>
@@ -168,6 +168,13 @@
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/viewstools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viewstools/yarn-workspaces-cra-crna"><b>viewstools/yarn-workspaces-cra-crna</b></a><br><sub>How to use yarn workspaces with Create React App and Create React Native App (Expo) to share common code across</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">21</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,8 +183,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 191 stars; 21 attributed candidates are tracked.
-- 54 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 150 stars; 22 attributed candidates are tracked.
+- 50 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

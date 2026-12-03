@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 26 Nov 2026 | <a href="../../data/contributors/YT.json">JSON</a> |
+| 🟡 Provisional | **18** | 27 Nov 2026 | <a href="../../data/contributors/YT.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>03 Dec 2025</b> to <b>03 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/beeraw"><img src="https://avatars.githubusercontent.com/u/3447138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeraw"><b>Jean-Luc Petit</b></a><br><sub>&#64;beeraw · 34 followers</sub></td>
-<td align="right"><b>631</b></td>
-<td align="right">613</td>
+<td align="right"><b>632</b></td>
+<td align="right">614</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -25,13 +25,13 @@
 <td align="right">1</td>
 <td><a href="https://github.com/alanhamlett"><img src="https://avatars.githubusercontent.com/u/522344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanhamlett"><b>Alan Hamlett</b></a><br><sub>&#64;alanhamlett</sub></td>
 <td align="right"><b>5,138</b></td>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/gavilanch"><img src="https://avatars.githubusercontent.com/u/2516407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavilanch"><b>Felipe Gavilán</b></a><br><sub>&#64;gavilanch</sub></td>
-<td align="right"><b>1,280</b></td>
+<td align="right"><b>1,278</b></td>
 <td align="right">168</td>
 <td><sub>República Dominicana</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/juliourena"><img src="https://avatars.githubusercontent.com/u/29603107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliourena"><b>Julio Ureña</b></a><br><sub>&#64;juliourena</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">51</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>

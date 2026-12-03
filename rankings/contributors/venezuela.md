@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/libredesarrollo"><img src="https://avatars.githubusercontent.com/u/5392983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/libredesarrollo"><b>Andrés Cruz Yoris</b></a><br><sub>&#64;libredesarrollo · 163 followers</sub></td>
+<td><a href="https://github.com/libredesarrollo"><img src="https://avatars.githubusercontent.com/u/5392983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/libredesarrollo"><b>Andrés Cruz Yoris</b></a><br><sub>&#64;libredesarrollo · 162 followers</sub></td>
 <td align="right"><b>583</b></td>
 <td align="right">559</td>
 <td align="right">0</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/KellbisJ"><img src="https://avatars.githubusercontent.com/u/106561967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KellbisJ"><b>Kellbis Salazar</b></a><br><sub>&#64;KellbisJ · 172 followers</sub></td>
+<td><a href="https://github.com/KellbisJ"><img src="https://avatars.githubusercontent.com/u/106561967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KellbisJ"><b>Kellbis Salazar</b></a><br><sub>&#64;KellbisJ · 171 followers</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">176</td>
 <td align="right">0</td>
@@ -516,7 +516,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 68 of 424 discovered developers (356 awaiting measurement).
+- **Measured:** 71 of 424 discovered developers (353 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 127 in round 1.

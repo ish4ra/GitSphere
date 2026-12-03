@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/seanghay"><img src="https://avatars.githubusercontent.com/u/15277233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seanghay"><b>Seanghay Yath</b></a><br><sub>&#64;seanghay</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">51</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -395,8 +395,8 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/shiliaiwei"><img src="https://avatars.githubusercontent.com/u/70220432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiliaiwei"><b>史力爱卫</b></a><br><sub>&#64;shiliaiwei</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">23</td>
+<td align="right"><b>55</b></td>
+<td align="right">24</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>

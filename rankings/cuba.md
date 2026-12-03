@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 29 Nov 2026 | <a href="../data/CU.json">JSON</a> |
+| 🟡 Provisional | **5** | 01 Dec 2026 | <a href="../data/CU.json">JSON</a> |
 
 </div>
 

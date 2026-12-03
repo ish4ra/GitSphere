@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/inputsh"><img src="https://avatars.githubusercontent.com/u/4890548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inputsh"><b>Aleksandar Todorović</b></a><br><sub>&#64;inputsh</sub></td>
-<td align="right"><b>743</b></td>
+<td align="right"><b>744</b></td>
 <td align="right">100</td>
 <td><sub>Sarajevo, Bosnia &amp; Herzegovina</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/vladimir-cicovic"><img src="https://avatars.githubusercontent.com/u/10092723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimir-cicovic"><b>Vladimir Cicovic</b></a><br><sub>&#64;vladimir-cicovic</sub></td>
 <td align="right"><b>174</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>&#64;Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
@@ -338,16 +338,16 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/TajibSmajlovic"><img src="https://avatars.githubusercontent.com/u/34982684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TajibSmajlovic"><b>Tajib Smajlović</b></a><br><sub>&#64;TajibSmajlovic</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">84</td>
+<td><a href="https://github.com/beganovich"><img src="https://avatars.githubusercontent.com/u/13711415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beganovich"><b>Benjamin Beganović</b></a><br><sub>&#64;beganovich</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">29</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/beganovich"><img src="https://avatars.githubusercontent.com/u/13711415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beganovich"><b>Benjamin Beganović</b></a><br><sub>&#64;beganovich</sub></td>
+<td><a href="https://github.com/TajibSmajlovic"><img src="https://avatars.githubusercontent.com/u/34982684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TajibSmajlovic"><b>Tajib Smajlović</b></a><br><sub>&#64;TajibSmajlovic</sub></td>
 <td align="right"><b>47</b></td>
-<td align="right">29</td>
+<td align="right">84</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>

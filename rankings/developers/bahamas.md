@@ -149,31 +149,31 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/aulbytj"><img src="https://avatars.githubusercontent.com/u/15934054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aulbytj"><b>Aulbourn Knowles</b></a><br><sub>&#64;aulbytj</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">45</td>
-<td><sub>Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/mroker242"><img src="https://avatars.githubusercontent.com/u/7065886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mroker242"><b>Michael Roker</b></a><br><sub>&#64;mroker242</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">22</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/emajeru"><img src="https://avatars.githubusercontent.com/u/6952679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emajeru"><b>Edison Hanchell</b></a><br><sub>&#64;emajeru</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">18</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/TRL242"><img src="https://avatars.githubusercontent.com/u/63066638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRL242"><b>Roy Lockhart</b></a><br><sub>&#64;TRL242</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">68</td>
 <td><sub>Victoria, BC and Freeport, Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/aulbytj"><img src="https://avatars.githubusercontent.com/u/15934054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aulbytj"><b>Aulbourn Knowles</b></a><br><sub>&#64;aulbytj</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">45</td>
+<td><sub>Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>

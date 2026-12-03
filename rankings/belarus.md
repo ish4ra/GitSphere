@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/BEPb"><b>BEPb/BEPb</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>3,255</b></td>
+<td align="right"><b>3,260</b></td>
 <td align="right">930</td>
 <td>Shell</td>
 </tr>
@@ -66,28 +66,28 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/source-engine"><b>nillerusr/source-engine</b></a><br><sub>Modified source engine (2017) developed by valve and leaked in 2020. Not for commercial purporses</sub></td>
-<td align="right"><b>2,340</b></td>
-<td align="right">453</td>
+<td align="right"><b>2,344</b></td>
+<td align="right">455</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/ermig1979.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermig1979/Simd"><b>ermig1979/Simd</b></a><br><sub>C++ image processing and machine learning library with using of SIMD: SSE, AVX, AVX-512, AMX for x86/x64, NEON, SVE for…</sub></td>
-<td align="right"><b>2,279</b></td>
-<td align="right">457</td>
+<td align="right"><b>2,280</b></td>
+<td align="right">458</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/staniel359.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staniel359/muffon"><b>staniel359/muffon</b></a><br><sub>Advanced multi-source music streaming + discovery client for desktop. Free, clean, no login, no ads.</sub></td>
-<td align="right"><b>2,275</b></td>
+<td align="right"><b>2,277</b></td>
 <td align="right">87</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/DockStation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DockStation/dockstation"><b>DockStation/dockstation</b></a> <sub>archived</sub><br><sub>DockStation is developer-centric application to managing projects based on Docker. Instead of lots of CLI commands you…</sub></td>
-<td align="right"><b>2,152</b></td>
+<td align="right"><b>2,151</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
@@ -95,21 +95,21 @@
 <td align="right">11</td>
 <td><img src="https://github.com/asaskevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asaskevich/EventBus"><b>asaskevich/EventBus</b></a><br><sub>&#91;Go&#93; Lightweight eventbus with async compatibility for Go</sub></td>
 <td align="right"><b>1,984</b></td>
-<td align="right">242</td>
+<td align="right">243</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Mixaill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mixaill/awesome-gog-galaxy"><b>Mixaill/awesome-gog-galaxy</b></a><br><sub>A list of GOG Galaxy 2.0 integrations and upcoming features</sub></td>
-<td align="right"><b>1,896</b></td>
+<td align="right"><b>1,895</b></td>
 <td align="right">86</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ermig1979.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermig1979/AntiDupl"><b>ermig1979/AntiDupl</b></a><br><sub>A program to search similar and defect pictures on the disk</sub></td>
-<td align="right"><b>1,705</b></td>
-<td align="right">118</td>
+<td align="right"><b>1,708</b></td>
+<td align="right">119</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/compose-cupertino"><b>alexzhirkevich/compose-cupertino</b></a><br><sub>Compose Multiplatform UI components for iOS (Cupertino Widgets)</sub></td>
-<td align="right"><b>1,666</b></td>
+<td align="right"><b>1,669</b></td>
 <td align="right">65</td>
 <td>Kotlin</td>
 </tr>
@@ -255,8 +255,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitTemplates"><b>Nice3point/RevitTemplates</b></a><br><sub>Project templates for Revit add-ins</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">68</td>
+<td align="right"><b>468</b></td>
+<td align="right">67</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -283,8 +283,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/reVCDOS"><b>Lolendor/reVCDOS</b></a><br><sub>Web-based port of GTA: Vice City running in browser via WebAssembly.</sub></td>
-<td align="right"><b>430</b></td>
-<td align="right">193</td>
+<td align="right"><b>431</b></td>
+<td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -451,14 +451,14 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Derfirm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Derfirm/pornhub-api"><b>Derfirm/pornhub-api</b></a><br><sub>pornhub Unofficial api</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">38</td>
+<td align="right"><b>232</b></td>
+<td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/basiliscos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/basiliscos/syncspirit"><b>basiliscos/syncspirit</b></a><br><sub>continuous file synchronization program (BEP protocol implementation)</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">12</td>
 <td>C++</td>
 </tr>
@@ -472,8 +472,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/Sinomor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sinomor/delta-shell"><b>Sinomor/delta-shell</b></a><br><sub>A shell for for niri and hyprland</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">20</td>
+<td align="right"><b>219</b></td>
+<td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -493,14 +493,14 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/SecondThundeR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SecondThundeR/DokiDoki-RenPy"><b>SecondThundeR/DokiDoki-RenPy</b></a><br><sub>Decompiled and formatted code of old DDLC for RenPy Launcher (Only for modding and internal use)</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">41</td>
 <td>Ren&#39;Py</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/barbushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbushin/javascript-errors-notifier"><b>barbushin/javascript-errors-notifier</b></a><br><sub>Google Chrome and Firefox extension that notifies about JavaScritp errors by icon in address bar &amp; popups</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">56</td>
 <td>JavaScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 100 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 103 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

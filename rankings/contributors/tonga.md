@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 22 Nov 2026 | <a href="../../data/contributors/TO.json">JSON</a> |
+| 🟡 Provisional | **29** | 22 Nov 2026 | <a href="../../data/contributors/TO.json">JSON</a> |
 
 </div>
 
@@ -250,6 +250,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/Goga1970"><img src="https://avatars.githubusercontent.com/u/145080125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goga1970"><b>Douglas Gomes Filho</b></a><br><sub>&#64;Goga1970 · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/moss12x88"><img src="https://avatars.githubusercontent.com/u/328814282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moss12x88"><b>Riri Taufa</b></a><br><sub>&#64;moss12x88 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -258,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Guii28"><img src="https://avatars.githubusercontent.com/u/223334731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Guii28"><b>Gui28</b></a><br><sub>&#64;Guii28 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -267,7 +276,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Lucas-Raymondi"><img src="https://avatars.githubusercontent.com/u/162911188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lucas-Raymondi"><b>Lucas Raymondi</b></a><br><sub>&#64;Lucas-Raymondi · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -282,7 +291,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 70 of 117 discovered developers (47 awaiting measurement).
+- **Measured:** 73 of 117 discovered developers (44 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 10 of 29 in round 1.

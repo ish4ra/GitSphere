@@ -45,15 +45,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ivbeg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivbeg/awesome-status-pages"><b>ivbeg/awesome-status-pages</b></a><br><sub>Awesome list of status page open source software, services and public status pages of major internet companies</sub></td>
-<td align="right"><b>3,856</b></td>
-<td align="right">311</td>
+<td align="right"><b>3,859</b></td>
+<td align="right">317</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/screeps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/screeps/screeps"><b>screeps/screeps</b></a><br><sub>A standalone server for programming game Screeps</sub></td>
-<td align="right"><b>3,362</b></td>
-<td align="right">237</td>
+<td align="right"><b>3,363</b></td>
+<td align="right">236</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -73,21 +73,21 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/NarHakobyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarHakobyan/awesome-nest-boilerplate"><b>NarHakobyan/awesome-nest-boilerplate</b></a><br><sub>Awesome NestJS Boilerplate 😍, Typescript 💪, Postgres 🎉, TypeORM 🥳</sub></td>
-<td align="right"><b>2,826</b></td>
-<td align="right">520</td>
+<td align="right"><b>2,825</b></td>
+<td align="right">521</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/Kandinsky-2"><b>ai-forever/Kandinsky-2</b></a><br><sub>Kandinsky 2 — multilingual text2image latent diffusion model</sub></td>
 <td align="right"><b>2,813</b></td>
-<td align="right">319</td>
+<td align="right">318</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vtereshkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtereshkov/umka-lang"><b>vtereshkov/umka-lang</b></a><br><sub>Umka: a statically typed embeddable scripting language</sub></td>
-<td align="right"><b>2,144</b></td>
+<td align="right"><b>2,147</b></td>
 <td align="right">83</td>
 <td>C</td>
 </tr>
@@ -95,14 +95,14 @@
 <td align="right">11</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/ru-gpts"><b>ai-forever/ru-gpts</b></a><br><sub>Russian GPT3 models.</sub></td>
 <td align="right"><b>2,093</b></td>
-<td align="right">431</td>
+<td align="right">430</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/armcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/armcha/Space-Navigation-View"><b>armcha/Space-Navigation-View</b></a><br><sub>Space Navigation is a library allowing easily integrate fully customizable Google Spaces like navigation to your app.</sub></td>
 <td align="right"><b>1,972</b></td>
-<td align="right">377</td>
+<td align="right">379</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/ghost"><b>ai-forever/ghost</b></a><br><sub>A new one shot face swap approach for image and video domains</sub></td>
 <td align="right"><b>1,606</b></td>
-<td align="right">307</td>
+<td align="right">308</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -325,8 +325,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/donbarbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donbarbos/telegram-bot-template"><b>donbarbos/telegram-bot-template</b></a><br><sub>🤖 Template for telegram bot using postgres, pgbouncer, redis, docker, amplitude, prometheus, grafana, CI with admin pa…</sub></td>
-<td align="right"><b>479</b></td>
-<td align="right">82</td>
+<td align="right"><b>480</b></td>
+<td align="right">83</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/karpetrosyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karpetrosyan/hishel"><b>karpetrosyan/hishel</b></a><br><sub>Elegant HTTP Caching for Python</sub></td>
 <td align="right"><b>423</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 228 stars; 136 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 228 stars; 139 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

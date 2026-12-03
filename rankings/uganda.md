@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/fastapi-beyond-CRUD"><b>jod35/fastapi-beyond-CRUD</b></a><br><sub>This is source code for my FastAPI Beyond CRUD course. A free course I intend on updating very often.</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">185</td>
 <td>Python</td>
 </tr>

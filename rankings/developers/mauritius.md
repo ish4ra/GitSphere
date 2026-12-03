@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/thatstraw"><img src="https://avatars.githubusercontent.com/u/61482810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thatstraw"><b>Traw</b></a><br><sub>&#64;thatstraw</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">87</td>
 <td><sub>Mauritius</sub></td>
 </tr>

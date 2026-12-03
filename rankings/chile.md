@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/chaskiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chaskiq/chaskiq"><b>chaskiq/chaskiq</b></a><br><sub>A full featured Live Chat, Support &amp; Marketing platform, alternative to Intercom, Drift, Crisp.</sub></td>
-<td align="right"><b>3,583</b></td>
+<td align="right"><b>3,584</b></td>
 <td align="right">511</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
-<td align="right"><b>2,838</b></td>
-<td align="right">194</td>
+<td align="right"><b>2,840</b></td>
+<td align="right">197</td>
 <td>—</td>
 </tr>
 <tr>
@@ -46,20 +46,20 @@
 <td align="right">4</td>
 <td><img src="https://github.com/nicolaslopezj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicolaslopezj/searchable"><b>nicolaslopezj/searchable</b></a><br><sub>A php trait to search laravel models</sub></td>
 <td align="right"><b>1,990</b></td>
-<td align="right">291</td>
+<td align="right">290</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ignaciocastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciocastro/a-dove-is-dumb"><b>ignaciocastro/a-dove-is-dumb</b></a><br><sub>Easily block Adobe telemetry checking domains. Continuously Updated. Useful for HostsMan / SwitchHosts / Pi-hole users ✨</sub></td>
-<td align="right"><b>1,922</b></td>
-<td align="right">73</td>
+<td align="right"><b>1,938</b></td>
+<td align="right">74</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Lord-Kamina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lord-Kamina/SwiftDefaultApps"><b>Lord-Kamina/SwiftDefaultApps</b></a><br><sub>Replacement for RCDefaultApps, written in Swift.</sub></td>
-<td align="right"><b>1,765</b></td>
+<td align="right"><b>1,766</b></td>
 <td align="right">70</td>
 <td>Swift</td>
 </tr>
@@ -352,17 +352,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/DashAISoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashAISoftware/dashAI"><b>DashAISoftware/dashAI</b></a><br><sub>dashAI: an interactive platform for training, evaluating and deploying AI models</sub></td>
+<td align="right"><b>512</b></td>
+<td align="right">65</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/dccuchile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dccuchile/beto"><b>dccuchile/beto</b></a><br><sub>BETO - Spanish version of the BERT model</sub></td>
 <td align="right"><b>509</b></td>
 <td align="right">62</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/DashAISoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashAISoftware/dashAI"><b>DashAISoftware/dashAI</b></a><br><sub>dashAI: an interactive platform for training, evaluating and deploying AI models</sub></td>
-<td align="right"><b>495</b></td>
-<td align="right">65</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -382,7 +382,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/CleoMenezesJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CleoMenezesJr/MosaicWM"><b>CleoMenezesJr/MosaicWM</b></a><br><sub>Rethinking window management for GNOME Shell</sub></td>
 <td align="right"><b>459</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -402,30 +402,30 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/slara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slara/generator-reveal"><b>slara/generator-reveal</b></a><br><sub>Yeoman generator for Reveal.js</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">49</td>
 <td>CoffeeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/rhobuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhobuild/runpool"><b>rhobuild/runpool</b></a><br><sub>Docker-native control plane for autoscaling ephemeral CI runners on a single host—without Kubernetes.</sub></td>
-<td align="right"><b>416</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/juribeparada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juribeparada/MMDVM_HS"><b>juribeparada/MMDVM&#95;HS</b></a><br><sub>MMDVM HotSpot: firmware for ZUMspot or MMDVM&#95;HS based boards (D-Star, DMR, YSF, P25, NXDN and POCSAG)</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">181</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/marcelog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcelog/PAMI"><b>marcelog/PAMI</b></a><br><sub>PHP Asterisk Manager Interface ( AMI ) supports synchronous command ( action )/ responses and asynchronous events using…</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">295</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/rhobuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhobuild/runpool"><b>rhobuild/runpool</b></a><br><sub>Docker-native control plane for autoscaling ephemeral CI runners on a single host—without Kubernetes.</sub></td>
+<td align="right"><b>412</b></td>
+<td align="right">0</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 259 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 259 stars; 150 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

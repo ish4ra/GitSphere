@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 29 Nov 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **26** | 29 Nov 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/olcrtc"><b>openlibrecommunity/olcrtc</b></a> <sub>archived</sub><br><sub>using meet services to access web</sub></td>
-<td align="right"><b>2,010</b></td>
+<td align="right"><b>2,004</b></td>
 <td align="right">182</td>
 <td>Go</td>
 </tr>
@@ -60,14 +60,14 @@
 <td align="right">6</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Login-Page-UI"><b>afgprogrammer/Flutter-Login-Page-UI</b></a><br><sub>Flutter Beautiful Login Page design and Animation - day 12</sub></td>
 <td align="right"><b>444</b></td>
-<td align="right">247</td>
+<td align="right">246</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/olcng"><b>openlibrecommunity/olcng</b></a><br><sub>olcng - fast, simple VPN</sub></td>
-<td align="right"><b>412</b></td>
-<td align="right">21</td>
+<td align="right"><b>414</b></td>
+<td align="right">22</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -196,6 +196,13 @@
 <td align="right">33</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API"><b>afgprogrammer/PHP-MVC-REST-API</b></a><br><sub>A simple PHP MVC REST API framework with PHP 7.2 With routes and some tools to develop your API.</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">41</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,7 +211,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 164 stars; 25 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 148 stars; 26 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 29 Nov 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/orangci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangci/walls-catppuccin-mocha"><b>orangci/walls-catppuccin-mocha</b></a><br><sub>orangc&#39;s catppuccin wallpaper repository.</sub></td>
-<td align="right"><b>2,991</b></td>
-<td align="right">121</td>
+<td align="right"><b>3,002</b></td>
+<td align="right">122</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTwitter"><b>BandarHL/BHTwitter</b></a><br><sub>Awesome tweak for Twitter</sub></td>
-<td align="right"><b>2,606</b></td>
-<td align="right">850</td>
+<td align="right"><b>2,607</b></td>
+<td align="right">848</td>
 <td>C</td>
 </tr>
 <tr>
@@ -179,22 +179,22 @@
 <td align="right">23</td>
 <td><img src="https://github.com/KAUST-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KAUST-Academy/Artificial-Intelligence-Courses"><b>KAUST-Academy/Artificial-Intelligence-Courses</b></a></td>
 <td align="right"><b>491</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/orangci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangci/walls"><b>orangci/walls</b></a><br><sub>orangc&#39;s wallpaper repository.</sub></td>
-<td align="right"><b>465</b></td>
-<td align="right">29</td>
-<td>Shell</td>
+<td><img src="https://github.com/az7rb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/az7rb/crt.sh"><b>az7rb/crt.sh</b></a><br><sub>A fast, parallel subdomain enumeration tool that queries 4 Certificate Transparency log sources simultaneously.</sub></td>
+<td align="right"><b>471</b></td>
+<td align="right">54</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/az7rb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/az7rb/crt.sh"><b>az7rb/crt.sh</b></a><br><sub>A fast, parallel subdomain enumeration tool that queries 4 Certificate Transparency log sources simultaneously.</sub></td>
-<td align="right"><b>459</b></td>
-<td align="right">53</td>
-<td>Go</td>
+<td><img src="https://github.com/orangci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangci/walls"><b>orangci/walls</b></a><br><sub>orangc&#39;s wallpaper repository.</sub></td>
+<td align="right"><b>468</b></td>
+<td align="right">29</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/WadhahEssam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WadhahEssam/react-native-theme-switch-animation"><b>WadhahEssam/react-native-theme-switch-animation</b></a><br><sub>A Plug &amp; Play Animations for Switching (Dark/Light) Themes. 🌖</sub></td>
-<td align="right"><b>421</b></td>
+<td align="right"><b>422</b></td>
 <td align="right">30</td>
 <td>Objective-C++</td>
 </tr>
@@ -458,8 +458,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/Dream1Works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Dream1Works/Re-TeleVIP</b></a><br><sub>Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">4</td>
+<td align="right"><b>231</b></td>
+<td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
@@ -535,7 +535,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/mohamedsabil83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedsabil83/filament-forms-tinyeditor"><b>mohamedsabil83/filament-forms-tinyeditor</b></a> <sub>archived</sub><br><sub>A TinyMce Editor component for filament</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">50</td>
 <td>PHP</td>
 </tr>
@@ -727,9 +727,9 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 100 attributed candidates are tracked.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 153 stars; 104 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

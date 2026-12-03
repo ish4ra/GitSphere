@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling"><b>FullAgent/fulling</b></a><br><sub>Fulling is an AI-powered Full-stack Engineer Agent. Built with Next.js, Claude, shadcn/ui, and PostgreSQL. Use kubernet…</sub></td>
 <td align="right"><b>2,445</b></td>
-<td align="right">234</td>
+<td align="right">233</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-java"><b>neoclide/coc-java</b></a><br><sub>Java extension for coc.nvim</sub></td>
-<td align="right"><b>470</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 29 Nov 2026 | <a href="../data/MN.json">JSON</a> |
+| 🟡 Provisional | **11** | 01 Dec 2026 | <a href="../data/MN.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/intelligo-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intelligo-dev/intelligo"><b>intelligo-dev/intelligo</b></a><br><sub>The application framework for vertical AI SaaS &#124; auth, workspaces, billing, credits, execution boundary, page registry.…</sub></td>
 <td align="right"><b>433</b></td>
-<td align="right">74</td>
+<td align="right">73</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -91,6 +91,13 @@
 <td align="right">32</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/ByamB4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByamB4/Common-CTF-Challenges"><b>ByamB4/Common-CTF-Challenges</b></a><br><sub>Common CTF Challenges is a collection of tools and resources to help individuals improve their Capture the Flag (CTF) s…</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">20</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +106,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 205 stars; 10 attributed candidates are tracked.
-- 89 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 150 stars; 11 attributed candidates are tracked.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

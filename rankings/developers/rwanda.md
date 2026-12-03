@@ -289,17 +289,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/ndizeyedavid"><img src="https://avatars.githubusercontent.com/u/126089767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndizeyedavid"><b>David Ndizeye</b></a><br><sub>&#64;ndizeyedavid</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">125</td>
+<td><sub>Kigali, Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CREDO23"><b>Thierry CH.</b></a><br><sub>&#64;CREDO23</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">86</td>
 <td><sub>Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/ndizeyedavid"><img src="https://avatars.githubusercontent.com/u/126089767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndizeyedavid"><b>David Ndizeye</b></a><br><sub>&#64;ndizeyedavid</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">125</td>
-<td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>

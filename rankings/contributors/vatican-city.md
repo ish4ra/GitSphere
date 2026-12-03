@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 22 Nov 2026 | <a href="../../data/contributors/VA.json">JSON</a> |
+| 🟡 Provisional | **37** | 22 Nov 2026 | <a href="../../data/contributors/VA.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah · 35 followers</sub></td>
+<td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah · 36 followers</sub></td>
 <td align="right"><b>602</b></td>
 <td align="right">553</td>
 <td align="right">0</td>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/NOPR9D"><img src="https://avatars.githubusercontent.com/u/75882457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NOPR9D"><b>NOPR9D ☄️</b></a><br><sub>&#64;NOPR9D · 16 followers</sub></td>
+<td><a href="https://github.com/NOPR9D"><img src="https://avatars.githubusercontent.com/u/75882457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NOPR9D"><b>NOPR9D ☄️</b></a><br><sub>&#64;NOPR9D · 15 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
 <td align="right">0</td>
@@ -340,6 +340,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/Cikada3302"><img src="https://avatars.githubusercontent.com/u/337228295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cikada3302"><b>CIKADA 3302</b></a><br><sub>&#64;Cikada3302 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/Darkw3ll"><img src="https://avatars.githubusercontent.com/u/104673537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darkw3ll"><b>Darkwell</b></a><br><sub>&#64;Darkw3ll · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -354,7 +363,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 68 of 97 discovered developers (29 awaiting measurement).
+- **Measured:** 71 of 97 discovered developers (26 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 10 of 17 in round 1.

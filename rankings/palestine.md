@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 29 Nov 2026 | <a href="../data/PS.json">JSON</a> |
+| 🟡 Provisional | **13** | 30 Nov 2026 | <a href="../data/PS.json">JSON</a> |
 
 </div>
 
@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/blshaer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blshaer/python-by-example"><b>blshaer/python-by-example</b></a><br><sub>A complete, folder-based guide to the Python language, from basics to advanced concepts, explained through clear, runna…</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>214</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/izadoesdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/izadoesdev/keypal"><b>izadoesdev/keypal</b></a><br><sub>A TypeScript library for secure API key management with cryptographic hashing, expiration, scopes, and pluggable storage</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
@@ -67,13 +67,13 @@
 <td align="right">7</td>
 <td><img src="https://github.com/ahmedasmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedasmar/devops-claude-skills"><b>ahmedasmar/devops-claude-skills</b></a><br><sub>A Claude Code Skills Marketplace for DevOps workflows</sub></td>
 <td align="right"><b>207</b></td>
-<td align="right">40</td>
+<td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/obadakhalili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obadakhalili/tinygrad-tensor-puzzles"><b>obadakhalili/tinygrad-tensor-puzzles</b></a><br><sub>Solve puzzles to improve your tinygrad skills!</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">32</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -105,6 +105,13 @@
 <td align="right">27</td>
 <td>Ruby</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/fayez-nazzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fayez-nazzal/TestGPT"><b>fayez-nazzal/TestGPT</b></a><br><sub>Your AI testing companion that writes tests on your behalf, automated to get you to build and ship faster without sacri…</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,8 +120,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 160 stars; 12 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 147 stars; 13 attributed candidates are tracked.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

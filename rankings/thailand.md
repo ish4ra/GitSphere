@@ -73,36 +73,36 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/claraverse-space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/claraverse-space/ClaraVerse"><b>claraverse-space/ClaraVerse</b></a><br><sub>Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm,…</sub></td>
-<td align="right"><b>3,897</b></td>
-<td align="right">437</td>
+<td align="right"><b>3,901</b></td>
+<td align="right">438</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/parnurzeal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/parnurzeal/gorequest"><b>parnurzeal/gorequest</b></a><br><sub>GoRequest -- Simplified HTTP client ( inspired by nodejs SuperAgent )</sub></td>
 <td align="right"><b>3,507</b></td>
-<td align="right">418</td>
+<td align="right">417</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/waf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waf/CSharpRepl"><b>waf/CSharpRepl</b></a><br><sub>A command line C# REPL with syntax highlighting – explore the language, libraries and nuget packages interactively.</sub></td>
-<td align="right"><b>3,368</b></td>
-<td align="right">124</td>
+<td align="right"><b>3,369</b></td>
+<td align="right">125</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/plugin87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plugin87/ux-ui-agent-skills"><b>plugin87/ux-ui-agent-skills</b></a><br><sub>Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 des…</sub></td>
-<td align="right"><b>3,247</b></td>
-<td align="right">316</td>
+<td align="right"><b>3,272</b></td>
+<td align="right">319</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/signintech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/signintech/gopdf"><b>signintech/gopdf</b></a><br><sub>A simple library for generating PDF written in Go lang</sub></td>
-<td align="right"><b>2,944</b></td>
-<td align="right">311</td>
+<td align="right"><b>2,945</b></td>
+<td align="right">310</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -115,15 +115,15 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/blutter"><b>worawit/blutter</b></a><br><sub>Flutter Mobile Application Reverse Engineering Tool</sub></td>
-<td align="right"><b>2,846</b></td>
-<td align="right">406</td>
+<td align="right"><b>2,852</b></td>
+<td align="right">408</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unity3d"><b>insthync/awesome-unity3d</b></a><br><sub>A categorized collection of awesome opensource unity3d repos</sub></td>
 <td align="right"><b>2,755</b></td>
-<td align="right">292</td>
+<td align="right">294</td>
 <td>—</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/IlyaRice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IlyaRice/RAG-Challenge-2"><b>IlyaRice/RAG-Challenge-2</b></a><br><sub>Implementation of my RAG system that won all categories in Enterprise RAG Challenge 2</sub></td>
-<td align="right"><b>2,473</b></td>
+<td align="right"><b>2,476</b></td>
 <td align="right">497</td>
 <td>Python</td>
 </tr>
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/siriwatknp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siriwatknp/mui-treasury"><b>siriwatknp/mui-treasury</b></a><br><sub>A collection of ready-to-use components based on Material-UI</sub></td>
 <td align="right"><b>2,442</b></td>
-<td align="right">149</td>
+<td align="right">148</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/zsh-nvm"><b>lukechilds/zsh-nvm</b></a><br><sub>Zsh plugin for installing, updating and loading nvm</sub></td>
-<td align="right"><b>2,417</b></td>
+<td align="right"><b>2,416</b></td>
 <td align="right">122</td>
 <td>Shell</td>
 </tr>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/MS17-010"><b>worawit/MS17-010</b></a><br><sub>MS17-010</sub></td>
-<td align="right"><b>2,262</b></td>
-<td align="right">1,070</td>
+<td align="right"><b>2,264</b></td>
+<td align="right">1,069</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -185,21 +185,21 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/reverse-shell"><b>lukechilds/reverse-shell</b></a><br><sub>Reverse Shell as a Service</sub></td>
-<td align="right"><b>2,078</b></td>
+<td align="right"><b>2,077</b></td>
 <td align="right">248</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/dockerpi"><b>lukechilds/dockerpi</b></a><br><sub>A Virtualised Raspberry Pi inside a Docker image</sub></td>
-<td align="right"><b>2,045</b></td>
+<td align="right"><b>2,046</b></td>
 <td align="right">217</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/JustFly1984.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JustFly1984/react-google-maps-api"><b>JustFly1984/react-google-maps-api</b></a><br><sub>React Google Maps API</sub></td>
-<td align="right"><b>1,979</b></td>
+<td align="right"><b>1,978</b></td>
 <td align="right">444</td>
 <td>TypeScript</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/merge-images"><b>lukechilds/merge-images</b></a><br><sub>Easily compose images together without messing around with canvas</sub></td>
-<td align="right"><b>1,709</b></td>
+<td align="right"><b>1,708</b></td>
 <td align="right">163</td>
 <td>JavaScript</td>
 </tr>
@@ -228,7 +228,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/BluetoothSPPLibrary"><b>akexorcist/BluetoothSPPLibrary</b></a> <sub>archived</sub><br><sub>&#91;UNMAINTAINED&#93;&#91;Android&#93; Bluetooth Serial Port Profile which comfortable to developer application to communication with…</sub></td>
 <td align="right"><b>1,700</b></td>
-<td align="right">562</td>
+<td align="right">561</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -241,35 +241,35 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/dtinth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dtinth/superwhite"><b>dtinth/superwhite</b></a><br><sub>display a very bright white color on HDR-enabled displays</sub></td>
-<td align="right"><b>1,647</b></td>
+<td align="right"><b>1,648</b></td>
 <td align="right">32</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unreal"><b>insthync/awesome-unreal</b></a><br><sub>A categorized collection of awesome opensource Unreal Engine 4 and 5 repos</sub></td>
-<td align="right"><b>1,640</b></td>
-<td align="right">140</td>
+<td align="right"><b>1,642</b></td>
+<td align="right">141</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/Gramformer"><b>PrithivirajDamodaran/Gramformer</b></a><br><sub>A framework for detecting, highlighting and correcting grammatical errors on natural language text. Created by Prithivi…</sub></td>
-<td align="right"><b>1,582</b></td>
-<td align="right">171</td>
+<td align="right"><b>1,581</b></td>
+<td align="right">172</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/NotPrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NotPrab/.NET-Deobfuscator"><b>NotPrab/.NET-Deobfuscator</b></a><br><sub>Lists of .NET Deobfuscator and Unpacker (Open Source)</sub></td>
-<td align="right"><b>1,532</b></td>
-<td align="right">296</td>
+<td align="right"><b>1,533</b></td>
+<td align="right">297</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/NotPrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NotPrab/.NET-Obfuscator"><b>NotPrab/.NET-Obfuscator</b></a><br><sub>Lists of .NET Obfuscator (Free, Freemium, Paid and Open Source )</sub></td>
-<td align="right"><b>1,502</b></td>
+<td align="right"><b>1,503</b></td>
 <td align="right">221</td>
 <td>Python</td>
 </tr>

@@ -5,10 +5,10 @@
 "country": {"code":"BT","name":"Bhutan","slug":"bhutan"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":114,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":38,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":113,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":38,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "32daa34a8a0cc5b6",
-"updatedAt": "2026-12-02T16:22:57.579Z",
+"contentHash": "e8601c3a934e2725",
+"updatedAt": "2026-12-03T18:50:46.597Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-02T16:22:57.579Z"
+"generatedAt": "2026-12-03T18:50:46.597Z"
 }

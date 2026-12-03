@@ -331,17 +331,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/abdullahi4444"><img src="https://avatars.githubusercontent.com/u/173564581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullahi4444"><b>Abdullahi Abdiweli Adam</b></a><br><sub>&#64;abdullahi4444</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">44</td>
-<td><sub>Mogadishu - Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/baaslaawe"><img src="https://avatars.githubusercontent.com/u/13794466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baaslaawe"><b>Abdalla Hassan Awale</b></a><br><sub>&#64;baaslaawe</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">415</td>
 <td><sub>somalia</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/abdullahi4444"><img src="https://avatars.githubusercontent.com/u/173564581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullahi4444"><b>Abdullahi Abdiweli Adam</b></a><br><sub>&#64;abdullahi4444</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">44</td>
+<td><sub>Mogadishu - Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -557,7 +557,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/Faysal-Maxamed"><img src="https://avatars.githubusercontent.com/u/173177973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faysal-Maxamed"><b>Faysal-Maxamed</b></a><br><sub>&#64;Faysal-Maxamed</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Mogadishu,somalia</sub></td>
 </tr>
 <tr>

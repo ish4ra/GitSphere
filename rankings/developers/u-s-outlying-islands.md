@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 24 Nov 2026 | <a href="../../data/developers/UM.json">JSON</a> |
+| 🟡 Provisional | **15** | 29 Nov 2026 | <a href="../../data/developers/UM.json">JSON</a> |
 
 </div>
 

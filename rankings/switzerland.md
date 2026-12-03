@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/CH.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/CH.json">JSON</a> |
 
 </div>
 
@@ -471,80 +471,80 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/ProtonVPN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ProtonVPN/android-app"><b>ProtonVPN/android-app</b></a><br><sub>Official ProtonVPN Android app</sub></td>
+<td align="right"><b>4,385</b></td>
+<td align="right">551</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/IDSIA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDSIA/sacred"><b>IDSIA/sacred</b></a><br><sub>Sacred is a tool to help you configure, organize, log and reproduce experiments developed at IDSIA.</sub></td>
 <td align="right"><b>4,381</b></td>
 <td align="right">409</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><img src="https://github.com/ProtonVPN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ProtonVPN/android-app"><b>ProtonVPN/android-app</b></a><br><sub>Official ProtonVPN Android app</sub></td>
-<td align="right"><b>4,365</b></td>
-<td align="right">548</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">67</td>
 <td><img src="https://github.com/FujiwaraChoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FujiwaraChoki/supoclip"><b>FujiwaraChoki/supoclip</b></a><br><sub>An open-source OpusClip alternative</sub></td>
-<td align="right"><b>4,305</b></td>
-<td align="right">1,016</td>
+<td align="right"><b>4,376</b></td>
+<td align="right">1,042</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/SysCV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SysCV/sam-hq"><b>SysCV/sam-hq</b></a><br><sub>Segment Anything in High Quality &#91;NeurIPS 2023&#93;</sub></td>
-<td align="right"><b>4,268</b></td>
+<td align="right"><b>4,269</b></td>
 <td align="right">260</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/eth-sri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eth-sri/lmql"><b>eth-sri/lmql</b></a><br><sub>A language for constraint-guided and efficient LLM programming.</sub></td>
-<td align="right"><b>4,228</b></td>
+<td align="right"><b>4,230</b></td>
 <td align="right">223</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/root-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/root-project/cling"><b>root-project/cling</b></a><br><sub>The cling C++ interpreter</sub></td>
+<td align="right"><b>4,216</b></td>
+<td align="right">317</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/riok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riok/mapperly"><b>riok/mapperly</b></a><br><sub>A .NET source generator for generating object mappings. No runtime reflection.</sub></td>
-<td align="right"><b>4,214</b></td>
+<td align="right"><b>4,213</b></td>
 <td align="right">235</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/root-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/root-project/cling"><b>root-project/cling</b></a><br><sub>The cling C++ interpreter</sub></td>
-<td align="right"><b>4,209</b></td>
-<td align="right">316</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">72</td>
 <td><img src="https://github.com/apankrat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apankrat/nullboard"><b>apankrat/nullboard</b></a><br><sub>Nullboard is a minimalist kanban board, focused on compactness and readability.</sub></td>
-<td align="right"><b>4,144</b></td>
+<td align="right"><b>4,142</b></td>
 <td align="right">286</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/thomasnordquist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasnordquist/MQTT-Explorer"><b>thomasnordquist/MQTT-Explorer</b></a><br><sub>An all-round MQTT client that provides a structured topic overview</sub></td>
-<td align="right"><b>4,102</b></td>
-<td align="right">427</td>
+<td align="right"><b>4,107</b></td>
+<td align="right">423</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/plexinc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plexinc/pms-docker"><b>plexinc/pms-docker</b></a><br><sub>Plex Media Server Docker repo, for all your PMS docker needs.</sub></td>
-<td align="right"><b>4,054</b></td>
-<td align="right">591</td>
-<td>Shell</td>
+<td><img src="https://github.com/MrNeRF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrNeRF/LichtFeld-Studio"><b>MrNeRF/LichtFeld-Studio</b></a><br><sub>Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.</sub></td>
+<td align="right"><b>4,078</b></td>
+<td align="right">537</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/MrNeRF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrNeRF/LichtFeld-Studio"><b>MrNeRF/LichtFeld-Studio</b></a><br><sub>Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.</sub></td>
-<td align="right"><b>4,047</b></td>
-<td align="right">530</td>
-<td>C++</td>
+<td><img src="https://github.com/plexinc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plexinc/pms-docker"><b>plexinc/pms-docker</b></a><br><sub>Plex Media Server Docker repo, for all your PMS docker needs.</sub></td>
+<td align="right"><b>4,058</b></td>
+<td align="right">592</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -556,37 +556,37 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/yarrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarrick/pingfs"><b>yarrick/pingfs</b></a><br><sub>Stores your data in ICMP ping packets</sub></td>
-<td align="right"><b>3,950</b></td>
+<td align="right"><b>3,953</b></td>
 <td align="right">146</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/lightly-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lightly-ai/lightly"><b>lightly-ai/lightly</b></a><br><sub>A python library for self-supervised learning and latent world models on images.</sub></td>
-<td align="right"><b>3,836</b></td>
-<td align="right">381</td>
+<td align="right"><b>3,840</b></td>
+<td align="right">383</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/wjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wjakob/nanobind"><b>wjakob/nanobind</b></a><br><sub>nanobind: tiny and efficient C++/Python bindings</sub></td>
-<td align="right"><b>3,808</b></td>
+<td align="right"><b>3,815</b></td>
 <td align="right">341</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/bknd-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bknd-io/bknd"><b>bknd-io/bknd</b></a><br><sub>Lightweight Firebase/Supabase alternative built to run anywhere — incl. Next.js, React Router, Astro, Cloudflare, Bun,…</sub></td>
-<td align="right"><b>3,802</b></td>
-<td align="right">154</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/scipag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scipag/vulscan"><b>scipag/vulscan</b></a><br><sub>Advanced vulnerability scanning with Nmap NSE</sub></td>
+<td align="right"><b>3,803</b></td>
+<td align="right">685</td>
+<td>Lua</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/scipag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scipag/vulscan"><b>scipag/vulscan</b></a><br><sub>Advanced vulnerability scanning with Nmap NSE</sub></td>
-<td align="right"><b>3,801</b></td>
-<td align="right">685</td>
-<td>Lua</td>
+<td><img src="https://github.com/bknd-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bknd-io/bknd"><b>bknd-io/bknd</b></a><br><sub>Lightweight Firebase/Supabase alternative built to run anywhere — incl. Next.js, React Router, Astro, Cloudflare, Bun,…</sub></td>
+<td align="right"><b>3,802</b></td>
+<td align="right">153</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -598,28 +598,28 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/olivia-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olivia-ai/olivia"><b>olivia-ai/olivia</b></a> <sub>archived</sub><br><sub>💁♀️Your new best friend powered by an artificial neural network</sub></td>
-<td align="right"><b>3,715</b></td>
+<td align="right"><b>3,713</b></td>
 <td align="right">342</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/vernemq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vernemq/vernemq"><b>vernemq/vernemq</b></a><br><sub>A distributed MQTT message broker based on Erlang/OTP. Built for high quality &amp; Industrial use cases. The VerneMQ missi…</sub></td>
+<td align="right"><b>3,664</b></td>
+<td align="right">439</td>
+<td>Erlang</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/nst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nst/RuntimeBrowser"><b>nst/RuntimeBrowser</b></a><br><sub>Objective-C Runtime Browser, for Mac OS X and iOS</sub></td>
 <td align="right"><b>3,662</b></td>
 <td align="right">521</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/vernemq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vernemq/vernemq"><b>vernemq/vernemq</b></a><br><sub>A distributed MQTT message broker based on Erlang/OTP. Built for high quality &amp; Industrial use cases. The VerneMQ missi…</sub></td>
-<td align="right"><b>3,662</b></td>
-<td align="right">438</td>
-<td>Erlang</td>
-</tr>
-<tr>
 <td align="right">86</td>
 <td><img src="https://github.com/antonmedv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonmedv/walk"><b>antonmedv/walk</b></a><br><sub>Terminal file manager</sub></td>
-<td align="right"><b>3,650</b></td>
+<td align="right"><b>3,652</b></td>
 <td align="right">113</td>
 <td>Go</td>
 </tr>
@@ -633,7 +633,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/cloudhead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudhead/rx"><b>cloudhead/rx</b></a><br><sub>👾 Modern and minimalist pixel editor</sub></td>
-<td align="right"><b>3,504</b></td>
+<td align="right"><b>3,507</b></td>
 <td align="right">110</td>
 <td>Rust</td>
 </tr>
@@ -648,69 +648,69 @@
 <td align="right">90</td>
 <td><img src="https://github.com/SimpleHomelab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleHomelab/Docker-Traefik"><b>SimpleHomelab/Docker-Traefik</b></a><br><sub>Docker media and home server stack with Docker Compose, Traefik, CrowdSec, Google OAuth2/Authelia, and LetsEncrypt. Bui…</sub></td>
 <td align="right"><b>3,448</b></td>
-<td align="right">628</td>
+<td align="right">629</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/xlwings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xlwings/xlwings"><b>xlwings/xlwings</b></a><br><sub>xlwings is a Python library that makes it easy to call Python from Excel and vice versa. It works with Excel on Windows…</sub></td>
-<td align="right"><b>3,437</b></td>
+<td align="right"><b>3,436</b></td>
 <td align="right">536</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/zcreativelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zcreativelabs/react-simple-maps"><b>zcreativelabs/react-simple-maps</b></a><br><sub>Composable SVG map charts for data visualization in React</sub></td>
-<td align="right"><b>3,392</b></td>
+<td align="right"><b>3,393</b></td>
 <td align="right">461</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/root-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/root-project/root"><b>root-project/root</b></a><br><sub>The official repository for ROOT: analyzing, storing and visualizing big data, scientifically</sub></td>
-<td align="right"><b>3,360</b></td>
-<td align="right">1,617</td>
+<td align="right"><b>3,368</b></td>
+<td align="right">1,624</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/riscv-software-src.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riscv-software-src/riscv-isa-sim"><b>riscv-software-src/riscv-isa-sim</b></a><br><sub>Spike, a RISC-V ISA Simulator</sub></td>
-<td align="right"><b>3,284</b></td>
-<td align="right">1,148</td>
+<td align="right"><b>3,291</b></td>
+<td align="right">1,152</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/prs-eth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prs-eth/Marigold"><b>prs-eth/Marigold</b></a><br><sub>&#91;CVPR 2024 - Oral, Best Paper Award Candidate&#93; Marigold: Repurposing Diffusion-Based Image Generators for Monocular Dep…</sub></td>
-<td align="right"><b>3,263</b></td>
+<td align="right"><b>3,268</b></td>
 <td align="right">214</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/qos-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qos-ch/logback"><b>qos-ch/logback</b></a><br><sub>The reliable, generic, fast and flexible logging framework for Java.</sub></td>
-<td align="right"><b>3,244</b></td>
-<td align="right">1,378</td>
+<td align="right"><b>3,243</b></td>
+<td align="right">1,377</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/sustrik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sustrik/libmill"><b>sustrik/libmill</b></a><br><sub>Go-style concurrency in C</sub></td>
-<td align="right"><b>3,186</b></td>
-<td align="right">221</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><img src="https://github.com/mrcjkb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrcjkb/rustaceanvim"><b>mrcjkb/rustaceanvim</b></a><br><sub>🦀 Supercharge your Rust experience in Neovim! A heavily modified fork of rust-tools.nvim</sub></td>
-<td align="right"><b>3,182</b></td>
+<td align="right"><b>3,189</b></td>
 <td align="right">137</td>
 <td>Lua</td>
 </tr>
 <tr>
+<td align="right">98</td>
+<td><img src="https://github.com/sustrik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sustrik/libmill"><b>sustrik/libmill</b></a><br><sub>Go-style concurrency in C</sub></td>
+<td align="right"><b>3,187</b></td>
+<td align="right">221</td>
+<td>C</td>
+</tr>
+<tr>
 <td align="right">99</td>
 <td><img src="https://github.com/klaudiosinani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klaudiosinani/tusk"><b>klaudiosinani/tusk</b></a><br><sub>Refined Evernote desktop app</sub></td>
-<td align="right"><b>3,152</b></td>
+<td align="right"><b>3,153</b></td>
 <td align="right">241</td>
 <td>JavaScript</td>
 </tr>

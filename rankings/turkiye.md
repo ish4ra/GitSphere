@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/TR.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/TR.json">JSON</a> |
 
 </div>
 
@@ -205,30 +205,30 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/textream"><b>f/textream</b></a><br><sub>Textream is a free macOS and iOS teleprompter app for streamers, interviewers, and presenters. It highlights your scrip…</sub></td>
+<td align="right"><b>4,498</b></td>
+<td align="right">325</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/seyhunak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seyhunak/twitter-bootstrap-rails"><b>seyhunak/twitter-bootstrap-rails</b></a><br><sub>Twitter Bootstrap for Rails 8</sub></td>
 <td align="right"><b>4,458</b></td>
 <td align="right">968</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/textream"><b>f/textream</b></a><br><sub>Textream is a free macOS and iOS teleprompter app for streamers, interviewers, and presenters. It highlights your scrip…</sub></td>
-<td align="right"><b>4,434</b></td>
-<td align="right">320</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">29</td>
 <td><img src="https://github.com/frknkrc44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frknkrc44/HMA-OSS"><b>frknkrc44/HMA-OSS</b></a><br><sub>A Zygisk module to hide your app list, settings, package installers and more. It is a fork of Hide My Applist project,…</sub></td>
-<td align="right"><b>4,329</b></td>
-<td align="right">272</td>
+<td align="right"><b>4,405</b></td>
+<td align="right">273</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/peak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peak/s5cmd"><b>peak/s5cmd</b></a><br><sub>Parallel S3 and local filesystem execution tool.</sub></td>
-<td align="right"><b>4,241</b></td>
-<td align="right">351</td>
+<td align="right"><b>4,247</b></td>
+<td align="right">350</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -241,22 +241,22 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/fatih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fatih/structs"><b>fatih/structs</b></a> <sub>archived</sub><br><sub>Utilities for Go structs</sub></td>
-<td align="right"><b>3,916</b></td>
+<td align="right"><b>3,915</b></td>
 <td align="right">691</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenTubeCobalt"><b>reisxd/TizenTubeCobalt</b></a><br><sub>Experience TizenTube on other devices that are not Tizen.</sub></td>
-<td align="right"><b>3,676</b></td>
-<td align="right">218</td>
+<td align="right"><b>3,721</b></td>
+<td align="right">223</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ardatan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardatan/graphql-mesh"><b>ardatan/graphql-mesh</b></a><br><sub>🕸️ GraphQL Federation Framework for any API services such as REST, OpenAPI, Swagger, SOAP, gRPC and more...</sub></td>
 <td align="right"><b>3,515</b></td>
-<td align="right">360</td>
+<td align="right">359</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -270,69 +270,69 @@
 <td align="right">36</td>
 <td><img src="https://github.com/mbrn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbrn/material-table"><b>mbrn/material-table</b></a><br><sub>Datatable for React based on material-ui&#39;s table with additional features</sub></td>
 <td align="right"><b>3,476</b></td>
-<td align="right">985</td>
+<td align="right">984</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/sarpstar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarpstar/cinecode"><b>sarpstar/cinecode</b></a><br><sub>Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the…</sub></td>
+<td align="right"><b>3,346</b></td>
+<td align="right">550</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/yusufyilmazfr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yusufyilmazfr/tasarim-desenleri-turkce-kaynak"><b>yusufyilmazfr/tasarim-desenleri-turkce-kaynak</b></a><br><sub>Türkçe kaynağa destek olması amacıyla oluşturulmuş bir kaynaktır. Konu anlatımının yanı sıra C#, Java, Go, Python, Kotl…</sub></td>
-<td align="right"><b>3,326</b></td>
+<td align="right"><b>3,324</b></td>
 <td align="right">446</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/ignis-sec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignis-sec/Pwdb-Public"><b>ignis-sec/Pwdb-Public</b></a><br><sub>A collection of all the data i could extract from 1 billion leaked credentials from internet.</sub></td>
-<td align="right"><b>3,311</b></td>
+<td align="right"><b>3,314</b></td>
 <td align="right">417</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/athasdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/athasdev/athas"><b>athasdev/athas</b></a><br><sub>A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents,…</sub></td>
-<td align="right"><b>3,293</b></td>
-<td align="right">271</td>
+<td align="right"><b>3,308</b></td>
+<td align="right">274</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/iammert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iammert/ScalingLayout"><b>iammert/ScalingLayout</b></a><br><sub>With Scaling Layout scale your layout on user interaction.</sub></td>
-<td align="right"><b>3,292</b></td>
+<td align="right"><b>3,293</b></td>
 <td align="right">313</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><img src="https://github.com/aspnetrun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aspnetrun/run-aspnetcore-microservices"><b>aspnetrun/run-aspnetcore-microservices</b></a><br><sub>Microservices on .NET platforms used ASP.NET Web API, Docker, RabbitMQ, MassTransit, Grpc, Yarp API Gateway, PostgreSQL…</sub></td>
-<td align="right"><b>3,280</b></td>
-<td align="right">1,736</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">42</td>
 <td><img src="https://github.com/KhazP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhazP/vibe-coding-prompt-template"><b>KhazP/vibe-coding-prompt-template</b></a><br><sub>Templates and workflow for generating PRDs, Tech Designs, and MVP and more using LLMs for AI IDEs</sub></td>
-<td align="right"><b>3,275</b></td>
-<td align="right">393</td>
+<td align="right"><b>3,286</b></td>
+<td align="right">391</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/sarpstar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarpstar/cinecode"><b>sarpstar/cinecode</b></a><br><sub>Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the…</sub></td>
-<td align="right"><b>3,208</b></td>
-<td align="right">530</td>
-<td>Python</td>
+<td><img src="https://github.com/aspnetrun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aspnetrun/run-aspnetcore-microservices"><b>aspnetrun/run-aspnetcore-microservices</b></a><br><sub>Microservices on .NET platforms used ASP.NET Web API, Docker, RabbitMQ, MassTransit, Grpc, Yarp API Gateway, PostgreSQL…</sub></td>
+<td align="right"><b>3,279</b></td>
+<td align="right">1,735</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/korcankaraokcu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/korcankaraokcu/PINCE"><b>korcankaraokcu/PINCE</b></a><br><sub>Reverse engineering tool for Linux</sub></td>
-<td align="right"><b>3,159</b></td>
-<td align="right">193</td>
+<td align="right"><b>3,164</b></td>
+<td align="right">194</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/halilb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/halilb/react-native-textinput-effects"><b>halilb/react-native-textinput-effects</b></a><br><sub>Text inputs with custom label and icon animations for iOS and android. Built with react native and inspired by Codrops.</sub></td>
-<td align="right"><b>2,973</b></td>
+<td align="right"><b>2,972</b></td>
 <td align="right">286</td>
 <td>JavaScript</td>
 </tr>
@@ -346,14 +346,14 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/hsnaydd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hsnaydd/moveTo"><b>hsnaydd/moveTo</b></a><br><sub>A lightweight scroll animation javascript library without any dependency</sub></td>
-<td align="right"><b>2,850</b></td>
+<td align="right"><b>2,849</b></td>
 <td align="right">92</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/FurkanGozukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FurkanGozukara/Stable-Diffusion"><b>FurkanGozukara/Stable-Diffusion</b></a><br><sub>FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFa…</sub></td>
-<td align="right"><b>2,787</b></td>
+<td align="right"><b>2,790</b></td>
 <td align="right">375</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -361,21 +361,21 @@
 <td align="right">49</td>
 <td><img src="https://github.com/gurayyarar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gurayyarar/AdminBSBMaterialDesign"><b>gurayyarar/AdminBSBMaterialDesign</b></a><br><sub>AdminBSB - Free admin panel that is based on Bootstrap 3.x with Material Design</sub></td>
 <td align="right"><b>2,730</b></td>
-<td align="right">1,500</td>
+<td align="right">1,499</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/sarperavci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarperavci/CloudflareBypassForScraping"><b>sarperavci/CloudflareBypassForScraping</b></a><br><sub>A cloudflare verification bypass script for webscraping</sub></td>
-<td align="right"><b>2,657</b></td>
-<td align="right">387</td>
+<td align="right"><b>2,660</b></td>
+<td align="right">386</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenTube"><b>reisxd/TizenTube</b></a><br><sub>A TizenBrew module to remove ads and add support for SponsorBlock for your Tizen TV.</sub></td>
-<td align="right"><b>2,610</b></td>
-<td align="right">270</td>
+<td align="right"><b>2,633</b></td>
+<td align="right">283</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -388,8 +388,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/tezc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tezc/sc"><b>tezc/sc</b></a><br><sub>Common libraries and data structures for C.</sub></td>
-<td align="right"><b>2,579</b></td>
-<td align="right">299</td>
+<td align="right"><b>2,581</b></td>
+<td align="right">300</td>
 <td>C</td>
 </tr>
 <tr>
@@ -402,36 +402,36 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/gkngkc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gkngkc/UnityStandaloneFileBrowser"><b>gkngkc/UnityStandaloneFileBrowser</b></a><br><sub>A native file browser for unity standalone platforms</sub></td>
-<td align="right"><b>2,459</b></td>
+<td align="right"><b>2,458</b></td>
 <td align="right">365</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/Taiizor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taiizor/ReaLTaiizor"><b>Taiizor/ReaLTaiizor</b></a><br><sub>ReaLTaiizor is a .NET WinForms control library that offers a wide range of components and is user-friendly and design-f…</sub></td>
-<td align="right"><b>2,441</b></td>
+<td align="right"><b>2,443</b></td>
 <td align="right">359</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/ademilter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ademilter/bricklayer"><b>ademilter/bricklayer</b></a><br><sub>Lightweight and independent Pinterest-like cascading grid layout library</sub></td>
-<td align="right"><b>2,436</b></td>
-<td align="right">116</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/deeplearningturkiye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deeplearningturkiye/turkce-yapay-zeka-kaynaklari"><b>deeplearningturkiye/turkce-yapay-zeka-kaynaklari</b></a><br><sub>Türkiye&#39;de yapılan derin öğrenme (deep learning) ve makine öğrenmesi (machine learning) çalışmalarının derlendiği sayfa.</sub></td>
+<td align="right"><b>2,434</b></td>
+<td align="right">439</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/deeplearningturkiye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deeplearningturkiye/turkce-yapay-zeka-kaynaklari"><b>deeplearningturkiye/turkce-yapay-zeka-kaynaklari</b></a><br><sub>Türkiye&#39;de yapılan derin öğrenme (deep learning) ve makine öğrenmesi (machine learning) çalışmalarının derlendiği sayfa.</sub></td>
-<td align="right"><b>2,431</b></td>
-<td align="right">439</td>
-<td>—</td>
+<td><img src="https://github.com/ademilter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ademilter/bricklayer"><b>ademilter/bricklayer</b></a><br><sub>Lightweight and independent Pinterest-like cascading grid layout library</sub></td>
+<td align="right"><b>2,434</b></td>
+<td align="right">116</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/iammert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iammert/MaterialIntroView"><b>iammert/MaterialIntroView</b></a><br><sub>Material Intro View is a showcase android library.</sub></td>
 <td align="right"><b>2,416</b></td>
-<td align="right">357</td>
+<td align="right">356</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -444,29 +444,29 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/agmmnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agmmnn/tauri-ui"><b>agmmnn/tauri-ui</b></a><br><sub>🦀 Tauri + shadcn/ui desktop app scaffolder with desktop-ready defaults and optional batteries. Supports: Vite, Next.js…</sub></td>
-<td align="right"><b>2,352</b></td>
+<td align="right"><b>2,357</b></td>
 <td align="right">137</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/Tasshack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tasshack/dreame-vacuum"><b>Tasshack/dreame-vacuum</b></a><br><sub>Home Assistant integration for Dreame robot vacuums with map support</sub></td>
+<td align="right"><b>2,335</b></td>
+<td align="right">336</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/onury.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onury/accesscontrol"><b>onury/accesscontrol</b></a><br><sub>Role and Attribute based Access Control for Node.js</sub></td>
-<td align="right"><b>2,328</b></td>
+<td align="right"><b>2,329</b></td>
 <td align="right">182</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
-<td><img src="https://github.com/Tasshack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tasshack/dreame-vacuum"><b>Tasshack/dreame-vacuum</b></a><br><sub>Home Assistant integration for Dreame robot vacuums with map support</sub></td>
-<td align="right"><b>2,324</b></td>
-<td align="right">335</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">64</td>
 <td><img src="https://github.com/huseyinbabal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseyinbabal/taws"><b>huseyinbabal/taws</b></a><br><sub>Terminal UI for AWS (taws) - A terminal-based AWS resource viewer and manager</sub></td>
-<td align="right"><b>2,268</b></td>
-<td align="right">71</td>
+<td align="right"><b>2,269</b></td>
+<td align="right">72</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -479,14 +479,14 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/graphql.js"><b>f/graphql.js</b></a><br><sub>A Simple and Isomorphic GraphQL Client for JavaScript</sub></td>
-<td align="right"><b>2,258</b></td>
-<td align="right">87</td>
+<td align="right"><b>2,257</b></td>
+<td align="right">86</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/ozgrozer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozgrozer/ai-renamer"><b>ozgrozer/ai-renamer</b></a><br><sub>A Node.js CLI that uses Ollama and LM Studio models (Llava, Gemma, Llama etc.) to intelligently rename files by their c…</sub></td>
-<td align="right"><b>2,133</b></td>
+<td align="right"><b>2,137</b></td>
 <td align="right">147</td>
 <td>JavaScript</td>
 </tr>
@@ -507,22 +507,22 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/asciidocfx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciidocfx/AsciidocFX"><b>asciidocfx/AsciidocFX</b></a><br><sub>Asciidoc Editor and Toolchain written with JavaFX 21 (Build PDF, Epub, Mobi and HTML books, documents and slides)</sub></td>
-<td align="right"><b>2,057</b></td>
-<td align="right">301</td>
+<td align="right"><b>2,058</b></td>
+<td align="right">324</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/helallao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helallao/perplexity-ai"><b>helallao/perplexity-ai</b></a><br><sub>Unofficial API Wrapper for Perplexity.ai + Account Generator with Web Interface</sub></td>
-<td align="right"><b>2,021</b></td>
+<td align="right"><b>2,024</b></td>
 <td align="right">350</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Kopuz-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kopuz-org/kopuz"><b>Kopuz-org/kopuz</b></a><br><sub>Your next music player</sub></td>
-<td align="right"><b>2,015</b></td>
-<td align="right">120</td>
+<td align="right"><b>2,017</b></td>
+<td align="right">134</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -535,21 +535,21 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/mustafamuratcoskun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mustafamuratcoskun/Sifirdan-Ileri-Seviyeye-Python-Programlama"><b>mustafamuratcoskun/Sifirdan-Ileri-Seviyeye-Python-Programlama</b></a><br><sub>Udemy üzerindeki Python kurslarında kullanılan materyaller</sub></td>
-<td align="right"><b>1,989</b></td>
-<td align="right">753</td>
+<td align="right"><b>1,988</b></td>
+<td align="right">752</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/mewebstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mewebstudio/Purifier"><b>mewebstudio/Purifier</b></a><br><sub>HTMLPurifier for Laravel 5+</sub></td>
 <td align="right"><b>1,976</b></td>
-<td align="right">240</td>
+<td align="right">239</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/xdan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xdan/jodit"><b>xdan/jodit</b></a><br><sub>Jodit - Best WYSIWYG Editor for You</sub></td>
-<td align="right"><b>1,972</b></td>
+<td align="right"><b>1,975</b></td>
 <td align="right">385</td>
 <td>JavaScript</td>
 </tr>
@@ -563,21 +563,21 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/onokumus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onokumus/metismenu"><b>onokumus/metismenu</b></a><br><sub>A collapsible jQuery menu plugin</sub></td>
-<td align="right"><b>1,949</b></td>
-<td align="right">473</td>
+<td align="right"><b>1,948</b></td>
+<td align="right">472</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/primefaces.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/primefaces/primefaces"><b>primefaces/primefaces</b></a><br><sub>Ultimate Component Suite for Jakarta Faces</sub></td>
-<td align="right"><b>1,946</b></td>
+<td align="right"><b>1,947</b></td>
 <td align="right">803</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/kadirnar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kadirnar/whisper-plus"><b>kadirnar/whisper-plus</b></a><br><sub>WhisperPlus: Faster, Smarter, and More Capable 🚀</sub></td>
-<td align="right"><b>1,943</b></td>
+<td align="right"><b>1,945</b></td>
 <td align="right">145</td>
 <td>Python</td>
 </tr>
@@ -585,13 +585,13 @@
 <td align="right">81</td>
 <td><img src="https://github.com/sarperavci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarperavci/GoogleRecaptchaBypass"><b>sarperavci/GoogleRecaptchaBypass</b></a><br><sub>Solve Google reCAPTCHA in less than 5 seconds! 🚀</sub></td>
 <td align="right"><b>1,910</b></td>
-<td align="right">290</td>
+<td align="right">291</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/ycd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ycd/manage-fastapi"><b>ycd/manage-fastapi</b></a><br><sub>:rocket: CLI tool for FastAPI. Generating new FastAPI projects &amp; boilerplates made easy.</sub></td>
-<td align="right"><b>1,904</b></td>
+<td align="right"><b>1,905</b></td>
 <td align="right">102</td>
 <td>Python</td>
 </tr>
@@ -605,15 +605,15 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/cyweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyweb/hammer"><b>cyweb/hammer</b></a><br><sub>Hammer DDos Script - Python 3</sub></td>
-<td align="right"><b>1,865</b></td>
+<td align="right"><b>1,867</b></td>
 <td align="right">1,319</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/revanced-builder"><b>reisxd/revanced-builder</b></a> <sub>archived</sub><br><sub>A NodeJS ReVanced builder</sub></td>
-<td align="right"><b>1,840</b></td>
-<td align="right">177</td>
+<td align="right"><b>1,838</b></td>
+<td align="right">176</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -626,21 +626,21 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenBrew"><b>reisxd/TizenBrew</b></a><br><sub>A way to experience modded websites and you can install newer apps without fighting with Tizen Studio</sub></td>
-<td align="right"><b>1,765</b></td>
+<td align="right"><b>1,776</b></td>
 <td align="right">123</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/Milad-Akarie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Milad-Akarie/auto_route_library"><b>Milad-Akarie/auto&#95;route&#95;library</b></a><br><sub>Flutter route generator</sub></td>
-<td align="right"><b>1,760</b></td>
-<td align="right">475</td>
+<td align="right"><b>1,761</b></td>
+<td align="right">474</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/sumerc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sumerc/yappi"><b>sumerc/yappi</b></a><br><sub>Yet Another Python Profiler, but this time multithreading, asyncio and gevent aware.</sub></td>
-<td align="right"><b>1,731</b></td>
+<td align="right"><b>1,732</b></td>
 <td align="right">83</td>
 <td>Python</td>
 </tr>
@@ -668,36 +668,36 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/ZFC-Digital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZFC-Digital/puppeteer-real-browser"><b>ZFC-Digital/puppeteer-real-browser</b></a><br><sub>This package is designed to bypass puppeteer&#39;s bot-detecting captchas such as Cloudflare. It acts like a real browser a…</sub></td>
-<td align="right"><b>1,644</b></td>
-<td align="right">208</td>
+<td align="right"><b>1,646</b></td>
+<td align="right">207</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Xetera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xetera/ghost-cursor"><b>Xetera/ghost-cursor</b></a><br><sub>🖱️ Generate human-like mouse movements with puppeteer or on any 2D plane</sub></td>
-<td align="right"><b>1,640</b></td>
+<td align="right"><b>1,645</b></td>
 <td align="right">172</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/mcptools"><b>f/mcptools</b></a><br><sub>A command-line interface for interacting with MCP (Model Context Protocol) servers using both stdio and HTTP transport.</sub></td>
-<td align="right"><b>1,633</b></td>
-<td align="right">134</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><img src="https://github.com/Taiizor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taiizor/Sucrose"><b>Taiizor/Sucrose</b></a><br><sub>Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers.</sub></td>
-<td align="right"><b>1,631</b></td>
+<td align="right"><b>1,641</b></td>
 <td align="right">78</td>
 <td>C#</td>
 </tr>
 <tr>
+<td align="right">96</td>
+<td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/mcptools"><b>f/mcptools</b></a><br><sub>A command-line interface for interacting with MCP (Model Context Protocol) servers using both stdio and HTTP transport.</sub></td>
+<td align="right"><b>1,634</b></td>
+<td align="right">134</td>
+<td>Go</td>
+</tr>
+<tr>
 <td align="right">97</td>
 <td><img src="https://github.com/flyngmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flyngmt/Nookery"><b>flyngmt/Nookery</b></a><br><sub>Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube</sub></td>
-<td align="right"><b>1,612</b></td>
-<td align="right">149</td>
+<td align="right"><b>1,623</b></td>
+<td align="right">150</td>
 <td>C</td>
 </tr>
 <tr>

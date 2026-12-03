@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/kurogai"><img src="https://avatars.githubusercontent.com/u/46345585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurogai"><b>Héber Júlio</b></a><br><sub>&#64;kurogai</sub></td>
-<td align="right"><b>474</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">84</td>
 <td><sub>Luanda / Angola</sub></td>
 </tr>
@@ -128,17 +128,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/manuelernesto"><img src="https://avatars.githubusercontent.com/u/8449402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuelernesto"><b>Manuel Ernesto</b></a><br><sub>&#64;manuelernesto</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">109</td>
+<td><sub>Angola</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/cirilocanganjo"><img src="https://avatars.githubusercontent.com/u/135255100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cirilocanganjo"><b>Cirilo Cussaca Canganjo</b></a><br><sub>&#64;cirilocanganjo</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">47</td>
 <td><sub>Luanda, Amgola</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/manuelernesto"><img src="https://avatars.githubusercontent.com/u/8449402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuelernesto"><b>Manuel Ernesto</b></a><br><sub>&#64;manuelernesto</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">109</td>
-<td><sub>Angola</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

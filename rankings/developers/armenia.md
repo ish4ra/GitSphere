@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/AlekSi"><img src="https://avatars.githubusercontent.com/u/11512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlekSi"><b>Alexey Palazhchenko</b></a><br><sub>&#64;AlekSi</sub></td>
-<td align="right"><b>802</b></td>
+<td align="right"><b>801</b></td>
 <td align="right">451</td>
 <td><sub>Armenia</sub></td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ivbeg"><img src="https://avatars.githubusercontent.com/u/203209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivbeg"><b>Ivan Begtin</b></a><br><sub>&#64;ivbeg</sub></td>
-<td align="right"><b>335</b></td>
+<td align="right"><b>336</b></td>
 <td align="right">75</td>
 <td><sub>Armenia</sub></td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/0xF6"><img src="https://avatars.githubusercontent.com/u/13326808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xF6"><b>Yuuki Wesp</b></a><br><sub>&#64;0xF6</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">108</td>
 <td><sub>Yerevan</sub></td>
 </tr>
@@ -605,7 +605,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/surenkov"><img src="https://avatars.githubusercontent.com/u/942909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/surenkov"><b>Savva Surenkov</b></a><br><sub>&#64;surenkov</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">0</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>

@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/darkoperator"><img src="https://avatars.githubusercontent.com/u/521246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkoperator"><b>Carlos Perez</b></a><br><sub>&#64;darkoperator</sub></td>
-<td align="right"><b>2,202</b></td>
+<td align="right"><b>2,203</b></td>
 <td align="right">97</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/josean-dev"><img src="https://avatars.githubusercontent.com/u/114825290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josean-dev"><b>Josean Martinez</b></a><br><sub>&#64;josean-dev</sub></td>
-<td align="right"><b>1,392</b></td>
+<td align="right"><b>1,393</b></td>
 <td align="right">8</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
@@ -366,16 +366,16 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/drosadocastro-bit"><img src="https://avatars.githubusercontent.com/u/249345879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drosadocastro-bit"><b>Danny Rosado Castro (Drakus)</b></a><br><sub>&#64;drosadocastro-bit</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">22</td>
+<td><a href="https://github.com/oliuz"><img src="https://avatars.githubusercontent.com/u/5214293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oliuz"><b>Jose Rosado</b></a><br><sub>&#64;oliuz</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">187</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/oliuz"><img src="https://avatars.githubusercontent.com/u/5214293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oliuz"><b>Jose Rosado</b></a><br><sub>&#64;oliuz</sub></td>
+<td><a href="https://github.com/drosadocastro-bit"><img src="https://avatars.githubusercontent.com/u/249345879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drosadocastro-bit"><b>Danny Rosado Castro (Drakus)</b></a><br><sub>&#64;drosadocastro-bit</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">187</td>
+<td align="right">21</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
@@ -429,14 +429,14 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/clawdbrunner"><img src="https://avatars.githubusercontent.com/u/257530389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clawdbrunner"><b>Clawd Brunner</b></a><br><sub>&#64;clawdbrunner</sub></td>
-<td align="right"><b>18</b></td>
+<td><a href="https://github.com/arivera12"><img src="https://avatars.githubusercontent.com/u/5600102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arivera12"><b>Anthony G. Rivera Cosme</b></a><br><sub>&#64;arivera12</sub></td>
+<td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/arivera12"><img src="https://avatars.githubusercontent.com/u/5600102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arivera12"><b>Anthony G. Rivera Cosme</b></a><br><sub>&#64;arivera12</sub></td>
+<td><a href="https://github.com/clawdbrunner"><img src="https://avatars.githubusercontent.com/u/257530389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clawdbrunner"><b>Clawd Brunner</b></a><br><sub>&#64;clawdbrunner</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Puerto Rico</sub></td>

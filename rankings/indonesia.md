@@ -123,13 +123,13 @@
 <td align="right">15</td>
 <td><img src="https://github.com/ericc-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericc-ch/copilot-api"><b>ericc-ch/copilot-api</b></a><br><sub>Turn GitHub Copilot into OpenAI/Anthropic API compatible server. Usable with Claude Code!</sub></td>
 <td align="right"><b>4,156</b></td>
-<td align="right">674</td>
+<td align="right">670</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/stisla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stisla/stisla"><b>stisla/stisla</b></a><br><sub>Component library built on constraint.</sub></td>
-<td align="right"><b>3,762</b></td>
+<td align="right"><b>3,763</b></td>
 <td align="right">889</td>
 <td>CSS</td>
 </tr>
@@ -143,56 +143,56 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/raexera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raexera/yoru"><b>raexera/yoru</b></a> <sub>archived</sub><br><sub>A custom Linux environment built on AwesomeWM</sub></td>
-<td align="right"><b>3,571</b></td>
+<td align="right"><b>3,568</b></td>
 <td align="right">200</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/bangtutorial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangtutorial/bang-motion"><b>bangtutorial/bang-motion</b></a><br><sub>Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that…</sub></td>
+<td align="right"><b>3,460</b></td>
+<td align="right">420</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/fians.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fians/Waves"><b>fians/Waves</b></a><br><sub>Click effect inspired by Google&#39;s Material Design</sub></td>
 <td align="right"><b>3,454</b></td>
 <td align="right">483</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/tegal1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tegal1337/CiLocks"><b>tegal1337/CiLocks</b></a><br><sub>Crack Interface lockscreen, Metasploit and More Android/IOS Hacking</sub></td>
-<td align="right"><b>3,417</b></td>
+<td align="right"><b>3,430</b></td>
 <td align="right">627</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/theodorusclarence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theodorusclarence/ts-nextjs-tailwind-starter"><b>theodorusclarence/ts-nextjs-tailwind-starter</b></a><br><sub>🔋 Next.js + Tailwind CSS + TypeScript starter and boilerplate packed with useful development features</sub></td>
-<td align="right"><b>3,400</b></td>
-<td align="right">607</td>
+<td align="right"><b>3,399</b></td>
+<td align="right">608</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/awesome-oneliner-bugbounty"><b>dwisiswant0/awesome-oneliner-bugbounty</b></a><br><sub>A collection of awesome one-liner scripts especially for bug bounty tips.</sub></td>
-<td align="right"><b>3,217</b></td>
+<td align="right"><b>3,219</b></td>
 <td align="right">629</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/soheilpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soheilpro/mailwind"><b>soheilpro/mailwind</b></a><br><sub>Use Tailwind CSS to design HTML emails.</sub></td>
-<td align="right"><b>3,182</b></td>
+<td align="right"><b>3,180</b></td>
 <td align="right">70</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
-<td><img src="https://github.com/bangtutorial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangtutorial/bang-motion"><b>bangtutorial/bang-motion</b></a><br><sub>Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that…</sub></td>
-<td align="right"><b>3,172</b></td>
-<td align="right">384</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">25</td>
 <td><img src="https://github.com/zuramai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuramai/mazer"><b>zuramai/mazer</b></a><br><sub>Free and Open-source Bootstrap 5 Admin Dashboard Template and Landing Page</sub></td>
-<td align="right"><b>3,108</b></td>
+<td align="right"><b>3,109</b></td>
 <td align="right">922</td>
 <td>HTML</td>
 </tr>
@@ -200,56 +200,56 @@
 <td align="right">26</td>
 <td><img src="https://github.com/teler-sh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teler-sh/teler"><b>teler-sh/teler</b></a> <sub>archived</sub><br><sub>Real-time HTTP Intrusion Detection</sub></td>
 <td align="right"><b>3,081</b></td>
-<td align="right">250</td>
+<td align="right">249</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/deep-eye"><b>zakirkun/deep-eye</b></a><br><sub>Deep Eye orchestrates multiple AI providers (OpenAI, Claude, Grok, Gemini, OLLAMA, Groq, Mistral, OpenRouter, LiteLLM,…</sub></td>
+<td align="right"><b>2,856</b></td>
+<td align="right">541</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/mubeng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mubeng/mubeng"><b>mubeng/mubeng</b></a><br><sub>An incredibly fast proxy checker &amp; IP rotator with ease.</sub></td>
-<td align="right"><b>2,811</b></td>
+<td align="right"><b>2,814</b></td>
 <td align="right">282</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/deep-eye"><b>zakirkun/deep-eye</b></a><br><sub>Deep Eye orchestrates multiple AI providers (OpenAI, Claude, Grok, Gemini, OLLAMA, Groq, Mistral, OpenRouter, LiteLLM,…</sub></td>
-<td align="right"><b>2,771</b></td>
-<td align="right">521</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">29</td>
 <td><img src="https://github.com/novalagung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/novalagung/dasarpemrogramangolang"><b>novalagung/dasarpemrogramangolang</b></a><br><sub>📖 Source Code Website/Ebook Dasar Pemrograman Golang</sub></td>
-<td align="right"><b>2,656</b></td>
+<td align="right"><b>2,658</b></td>
 <td align="right">420</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/subosito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subosito/flutter-action"><b>subosito/flutter-action</b></a><br><sub>Flutter environment for use in GitHub Actions. It works on Linux, Windows, and macOS.</sub></td>
-<td align="right"><b>2,623</b></td>
+<td align="right"><b>2,624</b></td>
 <td align="right">275</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/antigravity-skills"><b>rmyndharis/antigravity-skills</b></a><br><sub>A curated collection of Agent Skills for Google Antigravity</sub></td>
-<td align="right"><b>2,140</b></td>
-<td align="right">305</td>
+<td align="right"><b>2,201</b></td>
+<td align="right">309</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mgilangjanuar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgilangjanuar/teledrive"><b>mgilangjanuar/teledrive</b></a> <sub>archived</sub><br><sub>The Google Drive/OneDrive/etc alternative using Telegram API</sub></td>
-<td align="right"><b>2,034</b></td>
-<td align="right">898</td>
+<td align="right"><b>2,033</b></td>
+<td align="right">897</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Ranginang67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ranginang67/DarkFly-Tool"><b>Ranginang67/DarkFly-Tool</b></a><br><sub>DarkFly tool V.4.0</sub></td>
-<td align="right"><b>2,019</b></td>
-<td align="right">413</td>
+<td align="right"><b>2,022</b></td>
+<td align="right">414</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -262,8 +262,8 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/hilmanski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilmanski/freeStuffDev"><b>hilmanski/freeStuffDev</b></a><br><sub>Complete list of free stuff for developer</sub></td>
-<td align="right"><b>1,981</b></td>
-<td align="right">1,339</td>
+<td align="right"><b>1,980</b></td>
+<td align="right">1,353</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -283,42 +283,42 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/guardian-cli"><b>zakirkun/guardian-cli</b></a><br><sub>Guardian is a production-ready AI-powered penetration testing automation CLI tool that leverages Google Gemini and Lang…</sub></td>
-<td align="right"><b>1,954</b></td>
+<td align="right"><b>1,953</b></td>
 <td align="right">378</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/null2264.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/null2264/yokai"><b>null2264/yokai</b></a><br><sub>Free and open source manga reader for Android</sub></td>
-<td align="right"><b>1,923</b></td>
-<td align="right">143</td>
+<td align="right"><b>1,925</b></td>
+<td align="right">144</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
+<td align="right"><b>1,920</b></td>
+<td align="right">199</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/Linaqruf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Linaqruf/kohya-trainer"><b>Linaqruf/kohya-trainer</b></a><br><sub>Train LoRAs on Google Colab in one click: Illustrious/NoobAI, Anima and MOSS-Image, over kohya-ss/sd-scripts.</sub></td>
 <td align="right"><b>1,904</b></td>
 <td align="right">329</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/kevinhermawan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevinhermawan/Ollamac"><b>kevinhermawan/Ollamac</b></a><br><sub>Mac app for Ollama</sub></td>
-<td align="right"><b>1,903</b></td>
+<td align="right"><b>1,901</b></td>
 <td align="right">99</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
-<td align="right"><b>1,900</b></td>
-<td align="right">197</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">43</td>
 <td><img src="https://github.com/gloeyisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gloeyisk/universal-gms-doze"><b>gloeyisk/universal-gms-doze</b></a><br><sub>Patches Google Play services app and certain processes/services to be able to use battery optimization</sub></td>
-<td align="right"><b>1,888</b></td>
+<td align="right"><b>1,890</b></td>
 <td align="right">43</td>
 <td>Shell</td>
 </tr>
@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/ruslo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruslo/hunter"><b>ruslo/hunter</b></a> <sub>archived</sub></td>
 <td align="right"><b>1,879</b></td>
-<td align="right">651</td>
+<td align="right">650</td>
 <td>CMake</td>
 </tr>
 <tr>
@@ -339,14 +339,14 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/crocodic-studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crocodic-studio/crudbooster"><b>crocodic-studio/crudbooster</b></a> <sub>archived</sub><br><sub>Laravel CRUD Generator, Make an Advanced Web Application Quickly</sub></td>
-<td align="right"><b>1,756</b></td>
-<td align="right">816</td>
+<td align="right"><b>1,757</b></td>
+<td align="right">815</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/KiKaraage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KiKaraage/ArcWTF"><b>KiKaraage/ArcWTF</b></a><br><sub>A userChrome.css theme to bring Arc Browser look on Windows to Firefox. Work with Windows, Linux and macOS ✨</sub></td>
-<td align="right"><b>1,716</b></td>
+<td align="right"><b>1,717</b></td>
 <td align="right">26</td>
 <td>CSS</td>
 </tr>
@@ -367,23 +367,23 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/harsxv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harsxv/tinystatus"><b>harsxv/tinystatus</b></a><br><sub>Tiny status page generated by a Python script</sub></td>
-<td align="right"><b>1,588</b></td>
+<td align="right"><b>1,589</b></td>
 <td align="right">95</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/zidansec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zidansec/CloudPeler"><b>zidansec/CloudPeler</b></a> <sub>archived</sub><br><sub>CrimeFlare is a useful tool for bypassing websites protected by CloudFlare WAF, with this tool you can easily see the r…</sub></td>
-<td align="right"><b>1,576</b></td>
-<td align="right">192</td>
-<td>PHP</td>
+<td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/crlfuzz"><b>dwisiswant0/crlfuzz</b></a><br><sub>A fast tool to scan CRLF vulnerability written in Go</sub></td>
+<td align="right"><b>1,579</b></td>
+<td align="right">146</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/crlfuzz"><b>dwisiswant0/crlfuzz</b></a><br><sub>A fast tool to scan CRLF vulnerability written in Go</sub></td>
-<td align="right"><b>1,576</b></td>
-<td align="right">146</td>
-<td>Go</td>
+<td><img src="https://github.com/zidansec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zidansec/CloudPeler"><b>zidansec/CloudPeler</b></a> <sub>archived</sub><br><sub>CrimeFlare is a useful tool for bypassing websites protected by CloudFlare WAF, with this tool you can easily see the r…</sub></td>
+<td align="right"><b>1,577</b></td>
+<td align="right">192</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/stegripe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stegripe/rawon"><b>stegripe/rawon</b></a><br><sub>A simple powerful Discord music (multi-)bot built to fulfill your production desires. Easy to use, with no coding requi…</sub></td>
-<td align="right"><b>1,532</b></td>
+<td align="right"><b>1,533</b></td>
 <td align="right">1,622</td>
 <td>TypeScript</td>
 </tr>
@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/hendisantika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hendisantika/List-All-Programming-Telegram-Group"><b>hendisantika/List-All-Programming-Telegram-Group</b></a><br><sub>List of All Programming Telegram Group</sub></td>
 <td align="right"><b>1,496</b></td>
-<td align="right">361</td>
+<td align="right">362</td>
 <td>Crystal</td>
 </tr>
 <tr>

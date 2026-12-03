@@ -27,7 +27,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>9,088 repositories ranked · 189 countries with results</sub>
+<sub>9,166 repositories ranked · 190 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/developers/README.md">
@@ -39,7 +39,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/developers/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>111,765 developers ranked · 250 countries with results</sub>
+<sub>111,890 developers ranked · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/contributors/README.md">
@@ -51,14 +51,14 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>13,137 contributors ranked · 250 countries with results</sub>
+<sub>13,683 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
 
 <div align="center">
 
-<sub>Last successful refresh <b>02 Dec 2026</b> · 250 countries and territories · Star scan verified to <b>154★</b> · Follower scan verified to <b>100</b></sub>
+<sub>Last successful refresh <b>03 Dec 2026</b> · 250 countries and territories · Star scan verified to <b>148★</b> · Follower scan verified to <b>100</b></sub>
 
 </div>
 
@@ -66,9 +66,9 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 | Ranking | 🟢 Published | 🟡 Provisional | 🔵 Building | 🟠 Stale | ⚪ No attributable results | 🔴 Blocked | Total |
 | :-- | --: | --: | --: | --: | --: | --: | --: |
-| Top Repositories | 71 | 118 | 58 | 0 | 3 | 0 | 250 |
+| Top Repositories | 73 | 117 | 57 | 0 | 3 | 0 | 250 |
 | Top Developers | 19 | 231 | 0 | 0 | 0 | 0 | 250 |
-| Top Contributors | 2 | 248 | 0 | 0 | 0 | 0 | 250 |
+| Top Contributors | 3 | 247 | 0 | 0 | 0 | 0 | 250 |
 
 Every country has exactly one status per ranking. **Published** means coverage was established by the scans; **Provisional** rankings are verified results while deeper discovery continues. Nothing is presented as complete unless the scan establishes it.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 29 Nov 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **33** | 29 Nov 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -186,14 +186,14 @@
 <td align="right">24</td>
 <td><img src="https://github.com/gavilanch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gavilanch/CursoRESTfulAPIsASPNETCore"><b>gavilanch/CursoRESTfulAPIsASPNETCore</b></a><br><sub>Repositorio del curso de construcción de WebAPIs con ASP.NET Core</sub></td>
 <td align="right"><b>221</b></td>
-<td align="right">179</td>
+<td align="right">180</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/PushNotificationPlugin"><b>CrossGeeks/PushNotificationPlugin</b></a><br><sub>Push Notification Plugin for Xamarin iOS and Android</sub></td>
 <td align="right"><b>214</b></td>
-<td align="right">95</td>
+<td align="right">94</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -245,6 +245,13 @@
 <td align="right">58</td>
 <td>Objective-C</td>
 </tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/juliourena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juliourena/CursoIntroHacking"><b>juliourena/CursoIntroHacking</b></a><br><sub>Curso de Introducción al Hacking</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">36</td>
+<td>Batchfile</td>
+</tr>
 </tbody>
 </table>
 
@@ -253,8 +260,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 162 stars; 32 attributed candidates are tracked.
-- 46 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 149 stars; 33 attributed candidates are tracked.
+- 39 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -38,29 +38,29 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/epic-spinners"><b>epicmaxco/epic-spinners</b></a><br><sub>Easy to use css spinners collection with Vue.js integration</sub></td>
-<td align="right"><b>3,910</b></td>
+<td align="right"><b>3,911</b></td>
 <td align="right">350</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-ui"><b>epicmaxco/vuestic-ui</b></a><br><sub>Vuestic UI is an open-source Vue 3 component library designed for rapid development, easy maintenance, and high accessi…</sub></td>
-<td align="right"><b>3,746</b></td>
+<td align="right"><b>3,744</b></td>
 <td align="right">352</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/viliusle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viliusle/miniPaint"><b>viliusle/miniPaint</b></a><br><sub>online image editor</sub></td>
-<td align="right"><b>3,507</b></td>
-<td align="right">820</td>
+<td align="right"><b>3,508</b></td>
+<td align="right">821</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/UnityGaussianSplatting"><b>aras-p/UnityGaussianSplatting</b></a><br><sub>Gaussian Splatting visualization for Unity</sub></td>
-<td align="right"><b>3,478</b></td>
-<td align="right">488</td>
+<td align="right"><b>3,481</b></td>
+<td align="right">487</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -73,15 +73,15 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/DarkaOnLine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarkaOnLine/L5-Swagger"><b>DarkaOnLine/L5-Swagger</b></a><br><sub>OpenApi or Swagger integration to Laravel</sub></td>
-<td align="right"><b>2,932</b></td>
+<td align="right"><b>2,933</b></td>
 <td align="right">410</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ArnasDon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArnasDon/wacrm"><b>ArnasDon/wacrm</b></a><br><sub>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations.…</sub></td>
-<td align="right"><b>2,849</b></td>
-<td align="right">7,089</td>
+<td align="right"><b>2,883</b></td>
+<td align="right">7,150</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -108,30 +108,30 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/glsl-optimizer"><b>aras-p/glsl-optimizer</b></a><br><sub>GLSL optimizer based on Mesa&#39;s GLSL compiler. Originally developed for Unity purposes.</sub></td>
-<td align="right"><b>1,806</b></td>
-<td align="right">433</td>
+<td align="right"><b>1,807</b></td>
+<td align="right">432</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/nosurf"><b>justinas/nosurf</b></a><br><sub>CSRF protection middleware for Go.</sub></td>
 <td align="right"><b>1,759</b></td>
-<td align="right">132</td>
+<td align="right">133</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/rkkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rkkr/simple-keyboard"><b>rkkr/simple-keyboard</b></a></td>
-<td align="right"><b>1,621</b></td>
-<td align="right">366</td>
-<td>Java</td>
+<td><img src="https://github.com/piratuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piratuks/invoice-builder"><b>piratuks/invoice-builder</b></a><br><sub>Invoice and quotation builder desktop app with PDF export, designed for small businesses and freelancers. Create, manag…</sub></td>
+<td align="right"><b>1,692</b></td>
+<td align="right">260</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/piratuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piratuks/invoice-builder"><b>piratuks/invoice-builder</b></a><br><sub>Invoice and quotation builder desktop app with PDF export, designed for small businesses and freelancers. Create, manag…</sub></td>
-<td align="right"><b>1,602</b></td>
-<td align="right">250</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/rkkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rkkr/simple-keyboard"><b>rkkr/simple-keyboard</b></a></td>
+<td align="right"><b>1,624</b></td>
+<td align="right">369</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/norkunas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norkunas/youtube-dl-php"><b>norkunas/youtube-dl-php</b></a><br><sub>A PHP wrapper for youtube-dl or yt-dlp.</sub></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>508</b></td>
 <td align="right">154</td>
 <td>PHP</td>
 </tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/nicegram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicegram/Nicegram-Android"><b>nicegram/Nicegram-Android</b></a><br><sub>Nicegram for Android — an independent Telegram client with Nicegram-specific integrations.</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>443</b></td>
 <td align="right">96</td>
 <td>Java</td>
 </tr>

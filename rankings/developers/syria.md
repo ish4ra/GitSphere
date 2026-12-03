@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/hassansaker"><img src="https://avatars.githubusercontent.com/u/156579985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassansaker"><b>hassansaker</b></a><br><sub>&#64;hassansaker</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">27</td>
 <td><sub>Damascus</sub></td>
 </tr>
@@ -227,8 +227,8 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Abdulrahman-Ottman"><img src="https://avatars.githubusercontent.com/u/183271989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulrahman-Ottman"><b>Abdulrahman Othman</b></a><br><sub>&#64;Abdulrahman-Ottman</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">20</td>
+<td align="right"><b>86</b></td>
+<td align="right">22</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>
@@ -695,17 +695,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/asadeisa"><img src="https://avatars.githubusercontent.com/u/67237114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asadeisa"><b>asadeisa</b></a><br><sub>&#64;asadeisa</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">22</td>
+<td><sub>syria</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/ENGHussein23"><img src="https://avatars.githubusercontent.com/u/117627309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENGHussein23"><b>Eng. Hussein Al-Haj Ali</b></a><br><sub>&#64;ENGHussein23</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Homs, Syria</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/asadeisa"><img src="https://avatars.githubusercontent.com/u/67237114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asadeisa"><b>asadeisa</b></a><br><sub>&#64;asadeisa</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">21</td>
-<td><sub>syria</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>

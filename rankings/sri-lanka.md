@@ -45,56 +45,56 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/essentials"><b>sameerasw/essentials</b></a><br><sub>Essential tools and mods for Android nerds</sub></td>
-<td align="right"><b>4,054</b></td>
-<td align="right">115</td>
+<td align="right"><b>4,109</b></td>
+<td align="right">120</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/chanakaudaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chanakaudaya/solution-architecture-patterns"><b>chanakaudaya/solution-architecture-patterns</b></a><br><sub>Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise</sub></td>
-<td align="right"><b>3,481</b></td>
+<td align="right"><b>3,482</b></td>
 <td align="right">673</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Worklenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Worklenz/worklenz"><b>Worklenz/worklenz</b></a><br><sub>All in one project management tool for efficient teams</sub></td>
-<td align="right"><b>3,318</b></td>
-<td align="right">402</td>
+<td align="right"><b>3,320</b></td>
+<td align="right">405</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
-<td align="right"><b>2,645</b></td>
-<td align="right">270</td>
+<td align="right"><b>2,801</b></td>
+<td align="right">298</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/xCuri0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xCuri0/ReBarUEFI"><b>xCuri0/ReBarUEFI</b></a><br><sub>Resizable BAR for (almost) any UEFI system</sub></td>
-<td align="right"><b>2,603</b></td>
-<td align="right">128</td>
+<td align="right"><b>2,610</b></td>
+<td align="right">130</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/CutWire-Studios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CutWire-Studios/Drift"><b>CutWire-Studios/Drift</b></a><br><sub>Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.</sub></td>
-<td align="right"><b>2,528</b></td>
-<td align="right">225</td>
+<td align="right"><b>2,558</b></td>
+<td align="right">230</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/arunoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arunoda/meteor-up-legacy"><b>arunoda/meteor-up-legacy</b></a><br><sub>Production Quality Meteor Deployments</sub></td>
 <td align="right"><b>2,232</b></td>
-<td align="right">381</td>
+<td align="right">380</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/shakee93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shakee93/vue-toasted"><b>shakee93/vue-toasted</b></a><br><sub>🖖 Responsive Touch Compatible Toast plugin for VueJS 2+</sub></td>
-<td align="right"><b>2,193</b></td>
+<td align="right"><b>2,192</b></td>
 <td align="right">183</td>
 <td>JavaScript</td>
 </tr>
@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/mmz-001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmz-001/knowledge_gpt"><b>mmz-001/knowledge&#95;gpt</b></a> <sub>archived</sub><br><sub>Accurate answers and instant citations for your documents.</sub></td>
 <td align="right"><b>1,625</b></td>
-<td align="right">774</td>
+<td align="right">773</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -326,14 +326,14 @@
 <td align="right">44</td>
 <td><img src="https://github.com/truethari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truethari/reactfolio"><b>truethari/reactfolio</b></a><br><sub>Reactfolio is a sleek and responsive personal portfolio template built using React, perfect for showcasing your work an…</sub></td>
 <td align="right"><b>488</b></td>
-<td align="right">315</td>
+<td align="right">314</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/Suvink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suvink/cut-it-out"><b>Suvink/cut-it-out</b></a><br><sub>A browser based background removal tool for images.</sub></td>
 <td align="right"><b>487</b></td>
-<td align="right">63</td>
+<td align="right">62</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Optane002.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Optane002/ZPhisher"><b>Optane002/ZPhisher</b></a><br><sub>Automated Phishing Tool.🐱💻🧷</sub></td>
-<td align="right"><b>454</b></td>
+<td align="right"><b>455</b></td>
 <td align="right">112</td>
 <td>HTML</td>
 </tr>
@@ -381,14 +381,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/dropcreations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dropcreations/Manzana-Apple-Music-Downloader"><b>dropcreations/Manzana-Apple-Music-Downloader</b></a><br><sub>A python program to download albums and songs with AAC codec in .m4a container format and music-videos up to 4K in AVC…</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>422</b></td>
 <td align="right">51</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/wdevon99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wdevon99/Next-js-starter"><b>wdevon99/Next-js-starter</b></a><br><sub>Full-stack starter template 2024</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">123</td>
 <td>TypeScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 219 stars; 132 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 219 stars; 137 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template"><b>wassim249/fastapi-langgraph-agent-production-ready-template</b></a><br><sub>A production-ready FastAPI template for building AI agent applications with LangGraph integration. This template provid…</sub></td>
-<td align="right"><b>2,755</b></td>
-<td align="right">649</td>
+<td align="right"><b>2,760</b></td>
+<td align="right">650</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/yassinebenaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinebenaid/bunster"><b>yassinebenaid/bunster</b></a><br><sub>Compile shell scripts to static binaries.</sub></td>
-<td align="right"><b>2,678</b></td>
+<td align="right"><b>2,680</b></td>
 <td align="right">71</td>
 <td>Go</td>
 </tr>
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/android-about-page"><b>medyo/android-about-page</b></a><br><sub>Create an awesome About Page for your Android App in 2 minutes</sub></td>
 <td align="right"><b>2,024</b></td>
-<td align="right">282</td>
+<td align="right">281</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -255,8 +255,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/AmineSoukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmineSoukara/amazon-music"><b>AmineSoukara/amazon-music</b></a><br><sub>Amazon Music API, offering metadata, playback, search, and lookups for tracks, albums, artists, playlists, and podcasts…</sub></td>
-<td align="right"><b>497</b></td>
-<td align="right">39</td>
+<td align="right"><b>499</b></td>
+<td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -268,17 +268,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/ayoub0x1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoub0x1/C-Piscine-exam"><b>ayoub0x1/C-Piscine-exam</b></a><br><sub>Get ready for your 1337/42 exams</sub></td>
+<td align="right"><b>465</b></td>
+<td align="right">47</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/SoIG"><b>yezz123/SoIG</b></a><br><sub>OSINT Tool gets a range of information from an Instagram account 🛠</sub></td>
 <td align="right"><b>465</b></td>
 <td align="right">44</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/ayoub0x1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoub0x1/C-Piscine-exam"><b>ayoub0x1/C-Piscine-exam</b></a><br><sub>Get ready for your 1337/42 exams</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">47</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -303,17 +303,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/mouadessalim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouadessalim/CookedGrabber"><b>mouadessalim/CookedGrabber</b></a> <sub>archived</sub><br><sub>Discord, Twitter, Instagram, Netflix cookies, token grabber and also password grabber. Grabbing from all web browsers !</sub></td>
+<td align="right"><b>443</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/Shellcode-Hide"><b>SaadAhla/Shellcode-Hide</b></a><br><sub>This repo contains : simple shellcode Loader , Encoders (base64 - custom - UUID - IPv4 - MAC), Encryptors (AES), Filele…</sub></td>
 <td align="right"><b>442</b></td>
 <td align="right">109</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/mouadessalim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouadessalim/CookedGrabber"><b>mouadessalim/CookedGrabber</b></a> <sub>archived</sub><br><sub>Discord, Twitter, Instagram, Netflix cookies, token grabber and also password grabber. Grabbing from all web browsers !</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -660,17 +660,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/anyantudre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anyantudre/florence-2-cookbook"><b>anyantudre/florence-2-cookbook</b></a><br><sub>Unofficial notebooks and resources for Microsoft&#39;s Florence-2 vision-language model: inference, auto-labelling and fine…</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">21</td>
-<td>Jupyter Notebook</td>
+<td><img src="https://github.com/ael-bekk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ael-bekk/Cub3d-Advanced-Raycasting"><b>ael-bekk/Cub3d-Advanced-Raycasting</b></a><br><sub>#Cub3D: This project is a 3D game created from scratch written in C using an old graphic library mini-libx, presented w…</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">11</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/ael-bekk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ael-bekk/Cub3d-Advanced-Raycasting"><b>ael-bekk/Cub3d-Advanced-Raycasting</b></a><br><sub>#Cub3D: This project is a 3D game created from scratch written in C using an old graphic library mini-libx, presented w…</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">11</td>
-<td>C</td>
+<td><img src="https://github.com/anyantudre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anyantudre/florence-2-cookbook"><b>anyantudre/florence-2-cookbook</b></a><br><sub>Unofficial notebooks and resources for Microsoft&#39;s Florence-2 vision-language model: inference, auto-labelling and fine…</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">21</td>
+<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -688,17 +688,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/AnasAito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnasAito/SkillNER"><b>AnasAito/SkillNER</b></a><br><sub>A (smart) rule based NLP module to extract job skills from text</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">66</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/salahhusa9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salahhusa9/laravel-updater"><b>salahhusa9/laravel-updater</b></a><br><sub>Laravel Updater is a simple yet powerful package for updater your Laravel applications. It makes it easy to upgrade you…</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">19</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/AnasAito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnasAito/SkillNER"><b>AnasAito/SkillNER</b></a><br><sub>A (smart) rule based NLP module to extract job skills from text</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">67</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -710,15 +710,15 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/abdoxfox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoxfox/HTTP-CUSTOM-HEADERS-VPN"><b>abdoxfox/HTTP-CUSTOM-HEADERS-VPN</b></a><br><sub>http ssl ssh tunneling vpn for android and linux devices</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">117</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/khaouitiabdelhakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaouitiabdelhakim/Microsoft-Office-With-Activation-For-Lifetime"><b>khaouitiabdelhakim/Microsoft-Office-With-Activation-For-Lifetime</b></a><br><sub>Microsoft Office Installation and Activation</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">44</td>
+<td align="right"><b>209</b></td>
+<td align="right">45</td>
 <td>—</td>
 </tr>
 </tbody>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 208 stars; 144 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 209 stars; 148 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

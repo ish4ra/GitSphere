@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Aaron-bukasa"><img src="https://avatars.githubusercontent.com/u/150507692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aaron-bukasa"><b>Aaron bukasa</b></a><br><sub>&#64;Aaron-bukasa</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">14</td>
 <td><sub>RD. Congo / Lubumbashi</sub></td>
 </tr>

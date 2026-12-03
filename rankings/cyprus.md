@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/CY.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/CY.json">JSON</a> |
 
 </div>
 
@@ -87,56 +87,56 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/files.md"><b>zakirullin/files.md</b></a><br><sub>🌱 Private, quiet space for thinking. Simple app for .md files.</sub></td>
-<td align="right"><b>4,194</b></td>
+<td align="right"><b>4,198</b></td>
 <td align="right">220</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TrustTunnel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TrustTunnel/TrustTunnel"><b>TrustTunnel/TrustTunnel</b></a><br><sub>Modern, fast and obfuscated VPN protocol</sub></td>
-<td align="right"><b>3,636</b></td>
-<td align="right">256</td>
+<td align="right"><b>3,647</b></td>
+<td align="right">257</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/dnsproxy"><b>AdguardTeam/dnsproxy</b></a><br><sub>Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support</sub></td>
-<td align="right"><b>3,420</b></td>
-<td align="right">351</td>
+<td align="right"><b>3,426</b></td>
+<td align="right">350</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/ustreamer"><b>pikvm/ustreamer</b></a><br><sub>µStreamer - Lightweight and fast MJPEG-HTTP streamer</sub></td>
-<td align="right"><b>2,046</b></td>
+<td align="right"><b>2,049</b></td>
 <td align="right">289</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForAndroid"><b>AdguardTeam/AdguardForAndroid</b></a><br><sub>Open bug tracker for Android version of AdGuard.</sub></td>
-<td align="right"><b>1,979</b></td>
+<td align="right"><b>1,984</b></td>
 <td align="right">121</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/GreenmaskIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GreenmaskIO/greenmask"><b>GreenmaskIO/greenmask</b></a><br><sub>Database anonymization and test data management</sub></td>
-<td align="right"><b>1,814</b></td>
-<td align="right">87</td>
+<td align="right"><b>1,819</b></td>
+<td align="right">89</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForiOS"><b>AdguardTeam/AdguardForiOS</b></a><br><sub>The most advanced ad blocker for iOS</sub></td>
-<td align="right"><b>1,730</b></td>
+<td align="right"><b>1,733</b></td>
 <td align="right">249</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/goaop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goaop/framework"><b>goaop/framework</b></a><br><sub>:gem: Go! AOP PHP - modern declarative behaviour framework for the new level of software development</sub></td>
-<td align="right"><b>1,676</b></td>
+<td align="right"><b>1,677</b></td>
 <td align="right">166</td>
 <td>PHP</td>
 </tr>
@@ -150,8 +150,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifuge"><b>centrifugal/centrifuge</b></a><br><sub>Real-time messaging library for Go. The simplest way to add feature-rich and scalable WebSocket support to your applica…</sub></td>
-<td align="right"><b>1,504</b></td>
-<td align="right">125</td>
+<td align="right"><b>1,505</b></td>
+<td align="right">126</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -423,14 +423,14 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/5andr0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5andr0/PogoLocationFeeder"><b>5andr0/PogoLocationFeeder</b></a><br><sub>Json feed of pokemon location data</sub></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>479</b></td>
 <td align="right">158</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/PopupBlocker"><b>AdguardTeam/PopupBlocker</b></a><br><sub>Popup blocking userscript</sub></td>
-<td align="right"><b>473</b></td>
+<td align="right"><b>476</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -444,37 +444,37 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/v4rl-ucy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/v4rl-ucy/covins"><b>v4rl-ucy/covins</b></a><br><sub>COVINS-(G) -- A (Generic) Framework for Collaborative Visual-Inertial SLAM and Multi-Agent 3D Mapping</sub></td>
-<td align="right"><b>465</b></td>
-<td align="right">72</td>
+<td align="right"><b>466</b></td>
+<td align="right">73</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/alexanderskulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts"><b>alexanderskulikov/discrete-math-python-scripts</b></a><br><sub>Python code snippets from Discrete Mathematics for Computer Science specialization at Coursera</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">175</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/DDoSlayer"><b>blackhatethicalhacking/DDoSlayer</b></a><br><sub>An Advanced Layer 7 DDoS tool, Able to bypass CF and offers various DoS Techniques</sub></td>
+<td align="right"><b>463</b></td>
+<td align="right">102</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/lisachenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lisachenko/z-engine"><b>lisachenko/z-engine</b></a><br><sub>:zap: PHP Engine Direct API</sub></td>
 <td align="right"><b>463</b></td>
 <td align="right">24</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/alekseylovchikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alekseylovchikov/ch-download"><b>alekseylovchikov/ch-download</b></a><br><sub>Download videos (course) from coursehunter.net</sub></td>
 <td align="right"><b>461</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/DDoSlayer"><b>blackhatethicalhacking/DDoSlayer</b></a><br><sub>An Advanced Layer 7 DDoS tool, Able to bypass CF and offers various DoS Techniques</sub></td>
-<td align="right"><b>461</b></td>
-<td align="right">101</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -500,22 +500,22 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/cname-trackers"><b>AdguardTeam/cname-trackers</b></a><br><sub>This repository contains a list of popular CNAME trackers</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/adguardcert"><b>AdguardTeam/adguardcert</b></a><br><sub>Magisk module that allows using AdGuard&#39;s HTTPS filtering for all apps</sub></td>
-<td align="right"><b>430</b></td>
-<td align="right">35</td>
+<td align="right"><b>431</b></td>
+<td align="right">36</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/HostlistsRegistry"><b>AdguardTeam/HostlistsRegistry</b></a><br><sub>Known hosts blocklists that are made available to the users of AdGuard products</sub></td>
 <td align="right"><b>423</b></td>
-<td align="right">116</td>
+<td align="right">115</td>
 <td>JavaScript</td>
 </tr>
 <tr>

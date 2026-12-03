@@ -73,29 +73,29 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/Online3DViewer"><b>kovacsv/Online3DViewer</b></a><br><sub>A solution to visualize and explore 3D models in your browser.</sub></td>
-<td align="right"><b>3,779</b></td>
-<td align="right">790</td>
+<td align="right"><b>3,783</b></td>
+<td align="right">791</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/garmin-grafana"><b>arpanghosh8453/garmin-grafana</b></a><br><sub>A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long…</sub></td>
-<td align="right"><b>3,568</b></td>
-<td align="right">243</td>
+<td align="right"><b>3,569</b></td>
+<td align="right">245</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/guildxyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guildxyz/guild.xyz"><b>guildxyz/guild.xyz</b></a><br><sub>Guild.xyz interface (earlier version). Token-gate Discord and Telegram, run points and quests, and manage a community f…</sub></td>
-<td align="right"><b>3,480</b></td>
-<td align="right">481</td>
+<td align="right"><b>3,478</b></td>
+<td align="right">479</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nxrighthere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nxrighthere/UnrealCLR"><b>nxrighthere/UnrealCLR</b></a><br><sub>Unreal Engine .NET 6 integration</sub></td>
-<td align="right"><b>3,303</b></td>
-<td align="right">250</td>
+<td align="right"><b>3,304</b></td>
+<td align="right">249</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -108,71 +108,71 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/ags"><b>Aylur/ags</b></a><br><sub>Scaffolding CLI for Astal+Gnim</sub></td>
-<td align="right"><b>3,118</b></td>
+<td align="right"><b>3,120</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/dotfiles"><b>Aylur/dotfiles</b></a><br><sub>My personal config files</sub></td>
-<td align="right"><b>3,099</b></td>
-<td align="right">137</td>
+<td align="right"><b>3,098</b></td>
+<td align="right">138</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/relatedcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/relatedcode/ProgressHUD"><b>relatedcode/ProgressHUD</b></a><br><sub>ProgressHUD is a lightweight and easy-to-use HUD for iOS. Over 5000+ animations.</sub></td>
-<td align="right"><b>2,966</b></td>
+<td align="right"><b>2,968</b></td>
 <td align="right">506</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/icebob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icebob/vue-express-mongo-boilerplate"><b>icebob/vue-express-mongo-boilerplate</b></a> <sub>archived</sub><br><sub>:star: MEVN Full stack JS web app boilerplate with NodeJS, Express, Mongo and VueJS</sub></td>
-<td align="right"><b>2,819</b></td>
-<td align="right">722</td>
+<td align="right"><b>2,818</b></td>
+<td align="right">719</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Sun-Valley-ttk-theme"><b>rdbende/Sun-Valley-ttk-theme</b></a><br><sub>A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨</sub></td>
-<td align="right"><b>2,583</b></td>
+<td align="right"><b>2,584</b></td>
 <td align="right">128</td>
 <td>Tcl</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/team-supercharge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/team-supercharge/ShimmerLayout"><b>team-supercharge/ShimmerLayout</b></a><br><sub>DEPRECATED - Memory efficient shimmering effect for Android applications by Supercharge.</sub></td>
-<td align="right"><b>2,505</b></td>
-<td align="right">279</td>
+<td align="right"><b>2,504</b></td>
+<td align="right">278</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/syslog-ng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syslog-ng/syslog-ng"><b>syslog-ng/syslog-ng</b></a><br><sub>syslog-ng is an enhanced log daemon, supporting a wide range of input and output methods: syslog, unstructured text, qu…</sub></td>
-<td align="right"><b>2,387</b></td>
-<td align="right">512</td>
+<td align="right"><b>2,388</b></td>
+<td align="right">511</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/patrikx3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrikx3/onenote"><b>patrikx3/onenote</b></a><br><sub>📚 Linux Electron Onenote - A Linux compatible version of OneNote</sub></td>
-<td align="right"><b>2,081</b></td>
+<td align="right"><b>2,082</b></td>
 <td align="right">114</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/vizzuhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vizzuhq/vizzu-lib"><b>vizzuhq/vizzu-lib</b></a><br><sub>Library for animated data visualizations and data stories.</sub></td>
-<td align="right"><b>2,051</b></td>
+<td align="right"><b>2,053</b></td>
 <td align="right">88</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mmatyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmatyas/pegasus-frontend"><b>mmatyas/pegasus-frontend</b></a><br><sub>A cross platform, customizable graphical frontend for launching emulators and managing your game collection.</sub></td>
-<td align="right"><b>1,944</b></td>
-<td align="right">182</td>
+<td align="right"><b>1,945</b></td>
+<td align="right">183</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -206,28 +206,28 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/molnarg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/molnarg/node-http2"><b>molnarg/node-http2</b></a><br><sub>An HTTP/2 client and server implementation for node.js</sub></td>
-<td align="right"><b>1,786</b></td>
-<td align="right">184</td>
+<td align="right"><b>1,785</b></td>
+<td align="right">183</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Hiflylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiflylabs/awesome-dbt"><b>Hiflylabs/awesome-dbt</b></a><br><sub>A curated list of awesome dbt resources</sub></td>
-<td align="right"><b>1,758</b></td>
-<td align="right">199</td>
+<td align="right"><b>1,759</b></td>
+<td align="right">200</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/gs00s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gs00s/awesome-vue-3"><b>gs00s/awesome-vue-3</b></a><br><sub>A curated list of awesome things related to Vue 3</sub></td>
 <td align="right"><b>1,646</b></td>
-<td align="right">195</td>
+<td align="right">194</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/open-dronelog"><b>arpanghosh8453/open-dronelog</b></a><br><sub>Drone Log analyzer: A high-performance universal dashboard application for organizing and analyzing DJI/Litchi flight l…</sub></td>
-<td align="right"><b>1,608</b></td>
+<td align="right"><b>1,609</b></td>
 <td align="right">225</td>
 <td>TypeScript</td>
 </tr>
@@ -249,13 +249,13 @@
 <td align="right">33</td>
 <td><img src="https://github.com/Gargaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gargaj/Bonzomatic"><b>Gargaj/Bonzomatic</b></a><br><sub>Live shader coding tool and Shader Showdown workhorse</sub></td>
 <td align="right"><b>1,509</b></td>
-<td align="right">123</td>
+<td align="right">121</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/banzaicloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banzaicloud/pipeline"><b>banzaicloud/pipeline</b></a><br><sub>Banzai Cloud Pipeline is a solution-oriented application platform which allows enterprises to develop, deploy and secur…</sub></td>
-<td align="right"><b>1,498</b></td>
+<td align="right"><b>1,499</b></td>
 <td align="right">163</td>
 <td>Go</td>
 </tr>

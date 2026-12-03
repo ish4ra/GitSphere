@@ -163,24 +163,24 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/KellbisJ"><img src="https://avatars.githubusercontent.com/u/106561967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KellbisJ"><b>Kellbis Salazar</b></a><br><sub>&#64;KellbisJ</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">15</td>
-<td><sub>Venezuela / Remote</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mardous"><b>Christian</b></a><br><sub>&#64;mardous</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">4</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/martinberlin"><img src="https://avatars.githubusercontent.com/u/2692928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinberlin"><b>Martin Fasani</b></a><br><sub>&#64;martinberlin</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">85</td>
 <td><sub>Berlin &#124; Barcelona</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/KellbisJ"><img src="https://avatars.githubusercontent.com/u/106561967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KellbisJ"><b>Kellbis Salazar</b></a><br><sub>&#64;KellbisJ</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">15</td>
+<td><sub>Venezuela / Remote</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -192,8 +192,8 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/libredesarrollo"><img src="https://avatars.githubusercontent.com/u/5392983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/libredesarrollo"><b>Andrés Cruz Yoris</b></a><br><sub>&#64;libredesarrollo</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">173</td>
+<td align="right"><b>162</b></td>
+<td align="right">174</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/DIEGO-OFC"><img src="https://avatars.githubusercontent.com/u/107585310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DIEGO-OFC"><b>DIEGO-OFC</b></a><br><sub>&#64;DIEGO-OFC</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">15</td>
 <td><sub>Venezuela</sub></td>
 </tr>

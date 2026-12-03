@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **70** | 29 Nov 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **74** | 29 Nov 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -31,29 +31,29 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Adembc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adembc/lazyssh"><b>Adembc/lazyssh</b></a><br><sub>A terminal-based SSH manager inspired by lazydocker and k9s - Written in go</sub></td>
-<td align="right"><b>4,028</b></td>
-<td align="right">160</td>
+<td align="right"><b>4,029</b></td>
+<td align="right">162</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/carthage-software.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carthage-software/mago"><b>carthage-software/mago</b></a><br><sub>Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.</sub></td>
-<td align="right"><b>3,590</b></td>
-<td align="right">226</td>
+<td align="right"><b>3,595</b></td>
+<td align="right">229</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/anouarbensaad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anouarbensaad/vulnx"><b>anouarbensaad/vulnx</b></a><br><sub>vulnx 🕷️ an intelligent Bot, Shell can achieve automatic injection, and help researchers detect security vulnerabiliti…</sub></td>
-<td align="right"><b>2,172</b></td>
+<td align="right"><b>2,173</b></td>
 <td align="right">365</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/SocialBox"><b>Cyb0r9/SocialBox</b></a><br><sub>SocialBox is a Bruteforce Attack Framework &#91; Facebook , Gmail , Instagram ,Twitter &#93; , Coded By Belahsan Ouerghi</sub></td>
-<td align="right"><b>2,107</b></td>
-<td align="right">545</td>
+<td align="right"><b>2,108</b></td>
+<td align="right">544</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/compose-rich-editor"><b>MohamedRejeb/compose-rich-editor</b></a><br><sub>A Rich text editor library for both Jetpack Compose and Compose Multiplatform, fully customizable, supports HTML and Ma…</sub></td>
-<td align="right"><b>1,874</b></td>
+<td align="right"><b>1,871</b></td>
 <td align="right">161</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Calf"><b>MohamedRejeb/Calf</b></a><br><sub>Calf is a library that allows you to easily create adaptive UIs and access platform specific APIs with Compose Multipla…</sub></td>
-<td align="right"><b>1,760</b></td>
+<td align="right"><b>1,759</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>
@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/medyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyas/flutter_zoom_drawer"><b>medyas/flutter&#95;zoom&#95;drawer</b></a><br><sub>A Flutter package with custom implementation of Drawer</sub></td>
 <td align="right"><b>471</b></td>
-<td align="right">106</td>
+<td align="right">105</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -199,8 +199,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/StreamLabsTikTokStreamKeyGenerator"><b>Loukious/StreamLabsTikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio using Streamlabs API</sub></td>
-<td align="right"><b>453</b></td>
-<td align="right">90</td>
+<td align="right"><b>454</b></td>
+<td align="right">91</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -395,14 +395,14 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Kirazul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirazul/Verome-API"><b>Kirazul/Verome-API</b></a><br><sub>A music API built with Deno for searching, streaming, and exploring music data from YouTube Music, YouTube, and Last.fm.</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/InstaPoster"><b>Ademking/InstaPoster</b></a><br><sub>🖼 Instagram Auto-Posting BOT - Post Automatically to instagram</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">74</td>
 <td>PHP</td>
 </tr>
@@ -511,6 +511,34 @@
 <td align="right">25</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/youssefbrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbrr/self-hosted-runner"><b>youssefbrr/self-hosted-runner</b></a><br><sub>Dockerized solution for setting up a self-hosted GitHub Actions runner. Easily deploy and scale your runners using Dock…</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">52</td>
+<td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/abdennour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdennour/certified-kubernetes-security-specialist"><b>abdennour/certified-kubernetes-security-specialist</b></a><br><sub>References for CKS Exam Objectives - Certified Kubernetes Security Specialist</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">61</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/scheje"><b>turbopape/scheje</b></a><br><sub>A little scheme implementation on top of Clojure</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">11</td>
+<td>Clojure</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/flutter_overlay_window"><b>X-SLAYER/flutter&#95;overlay&#95;window</b></a><br><sub>Flutter plugin for displaying flutter app over other apps on the screen</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">200</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -519,8 +547,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 70 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 147 stars; 74 attributed candidates are tracked.
+- 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

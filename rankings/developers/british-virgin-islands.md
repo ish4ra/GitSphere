@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 24 Nov 2026 | <a href="../../data/developers/VG.json">JSON</a> |
+| 🟡 Provisional | **86** | 26 Nov 2026 | <a href="../../data/developers/VG.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/justmoon"><img src="https://avatars.githubusercontent.com/u/53233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justmoon"><b>Stefan Thomas</b></a><br><sub>&#64;justmoon</sub></td>
-<td align="right"><b>554</b></td>
+<td align="right"><b>553</b></td>
 <td align="right">156</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 29 Nov 2026 | <a href="../data/MK.json">JSON</a> |
+| 🟡 Provisional | **21** | 29 Nov 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/eritislami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eritislami/evobot"><b>eritislami/evobot</b></a><br><sub>🤖 EvoBot is a Discord Music Bot built with TypeScript + Discord.js, includes Docker builds &amp; localization in 20+ langu…</sub></td>
-<td align="right"><b>1,863</b></td>
-<td align="right">1,953</td>
+<td align="right"><b>1,861</b></td>
+<td align="right">1,951</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/losisin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/losisin/helm-values-schema-json"><b>losisin/helm-values-schema-json</b></a><br><sub>Helm plugin for generating values.schema.json from multiple values files</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">31</td>
+<td align="right"><b>225</b></td>
+<td align="right">32</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -161,6 +161,13 @@
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/ViksaaSkool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViksaaSkool/AutoFitEditText"><b>ViksaaSkool/AutoFitEditText</b></a><br><sub>auto resizable EditText</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">30</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,8 +176,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 160 stars; 20 attributed candidates are tracked.
-- 74 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 148 stars; 21 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

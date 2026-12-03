@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/gdgmanagua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdgmanagua/jekyll-mdl"><b>gdgmanagua/jekyll-mdl</b></a><br><sub>A Jekyll theme based in Google Material Design Lite library.</sub></td>
 <td align="right"><b>227</b></td>
-<td align="right">152</td>
+<td align="right">151</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -72,7 +72,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 170 stars; 6 attributed candidates are tracked.
-- 58 multi-repository owners are queued for expansion.
+- 48 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

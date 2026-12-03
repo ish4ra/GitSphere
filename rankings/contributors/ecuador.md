@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 22 Nov 2026 | <a href="../../data/contributors/EC.json">JSON</a> |
+| 🟡 Provisional | **52** | 22 Nov 2026 | <a href="../../data/contributors/EC.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/jxlarrea"><img src="https://avatars.githubusercontent.com/u/309902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxlarrea"><b>Xavier Larrea</b></a><br><sub>&#64;jxlarrea · 182 followers</sub></td>
+<td><a href="https://github.com/jxlarrea"><img src="https://avatars.githubusercontent.com/u/309902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxlarrea"><b>Xavier Larrea</b></a><br><sub>&#64;jxlarrea · 184 followers</sub></td>
 <td align="right"><b>4,920</b></td>
 <td align="right">4,795</td>
 <td align="right">8</td>
@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/mikehardy"><img src="https://avatars.githubusercontent.com/u/782704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikehardy"><b>Mike Hardy</b></a><br><sub>&#64;mikehardy · 1,278 followers</sub></td>
+<td><a href="https://github.com/mikehardy"><img src="https://avatars.githubusercontent.com/u/782704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikehardy"><b>Mike Hardy</b></a><br><sub>&#64;mikehardy · 1,277 followers</sub></td>
 <td align="right"><b>2,676</b></td>
 <td align="right">1,370</td>
 <td align="right">307</td>
@@ -466,6 +466,15 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/avivanco"><img src="https://avatars.githubusercontent.com/u/5519886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avivanco"><b>Alexis Vivanco V.</b></a><br><sub>&#64;avivanco · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/Alcatraz2033"><img src="https://avatars.githubusercontent.com/u/74221996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alcatraz2033"><b>AlcatrazTH</b></a><br><sub>&#64;Alcatraz2033 · 92 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -474,7 +483,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/andres88nj"><img src="https://avatars.githubusercontent.com/u/8386843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andres88nj"><b>Andres Navarrete</b></a><br><sub>&#64;andres88nj · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -489,7 +498,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 89 of 416 discovered developers (327 awaiting measurement).
+- **Measured:** 93 of 418 discovered developers (325 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 117 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -52,21 +52,21 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/svgbob"><b>ivanceras/svgbob</b></a><br><sub>Convert your ascii diagram scribbles into happy little SVG</sub></td>
-<td align="right"><b>4,237</b></td>
-<td align="right">129</td>
+<td align="right"><b>4,238</b></td>
+<td align="right">130</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/JefMari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JefMari/awesome-wysiwyg-editors"><b>JefMari/awesome-wysiwyg-editors</b></a><br><sub>A curated list of awesome WYSIWYG Editors.</sub></td>
 <td align="right"><b>4,006</b></td>
-<td align="right">263</td>
+<td align="right">265</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Kooha"><b>SeaDve/Kooha</b></a><br><sub>Elegantly record your screen</sub></td>
-<td align="right"><b>3,570</b></td>
+<td align="right"><b>3,573</b></td>
 <td align="right">108</td>
 <td>Rust</td>
 </tr>
@@ -80,49 +80,49 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/junedomingo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junedomingo/react-native-rename"><b>junedomingo/react-native-rename</b></a><br><sub>Rename react-native app with just one command</sub></td>
-<td align="right"><b>2,772</b></td>
+<td align="right"><b>2,774</b></td>
 <td align="right">266</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/eromatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eromatiya/the-glorious-dotfiles"><b>eromatiya/the-glorious-dotfiles</b></a><br><sub>A glorified personal dot files</sub></td>
-<td align="right"><b>2,690</b></td>
+<td align="right"><b>2,693</b></td>
 <td align="right">144</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/jamesflorentino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamesflorentino/nanoScrollerJS"><b>jamesflorentino/nanoScrollerJS</b></a><br><sub>A jQuery plugin that offers a simplistic way of implementing Lion OS scrollbars.</sub></td>
-<td align="right"><b>2,673</b></td>
+<td align="right"><b>2,672</b></td>
 <td align="right">488</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/tyron12233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyron12233/CodeAssist"><b>tyron12233/CodeAssist</b></a><br><sub>An IDE for building Android applicatons on Android.</sub></td>
-<td align="right"><b>2,237</b></td>
-<td align="right">445</td>
+<td align="right"><b>2,261</b></td>
+<td align="right">456</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benborla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benborla/mcp-server-mysql"><b>benborla/mcp-server-mysql</b></a><br><sub>A Model Context Protocol server that provides read-only access to MySQL databases. This server enables LLMs to inspect…</sub></td>
-<td align="right"><b>2,229</b></td>
-<td align="right">272</td>
+<td align="right"><b>2,233</b></td>
+<td align="right">273</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/lodev09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lodev09/react-native-true-sheet"><b>lodev09/react-native-true-sheet</b></a><br><sub>The true native bottom sheet experience 💩</sub></td>
-<td align="right"><b>2,114</b></td>
-<td align="right">136</td>
+<td align="right"><b>2,118</b></td>
+<td align="right">139</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/sauron"><b>ivanceras/sauron</b></a><br><sub>A versatile web framework and library for building client-side and server-side web applications</sub></td>
-<td align="right"><b>2,064</b></td>
+<td align="right"><b>2,065</b></td>
 <td align="right">61</td>
 <td>Rust</td>
 </tr>
@@ -130,7 +130,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/junedomingo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junedomingo/movieapp"><b>junedomingo/movieapp</b></a><br><sub>Discover Movies and TV shows - React Native</sub></td>
 <td align="right"><b>1,830</b></td>
-<td align="right">452</td>
+<td align="right">453</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -522,27 +522,27 @@
 <td align="right">72</td>
 <td><img src="https://github.com/AngeloJacobo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloJacobo/UberDDR3"><b>AngeloJacobo/UberDDR3</b></a><br><sub>Opensource DDR3 Controller</sub></td>
 <td align="right"><b>498</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td>Verilog</td>
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/rustaccato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustaccato/road-to-being-master-rustacean"><b>rustaccato/road-to-being-master-rustacean</b></a></td>
+<td align="right"><b>493</b></td>
+<td align="right">126</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/arviedelgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arviedelgado/roro"><b>arviedelgado/roro</b></a> <sub>archived</sub><br><sub>roro is a free, open-source robotic process automation software</sub></td>
 <td align="right"><b>491</b></td>
 <td align="right">208</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><img src="https://github.com/rustaccato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustaccato/road-to-being-master-rustacean"><b>rustaccato/road-to-being-master-rustacean</b></a></td>
-<td align="right"><b>490</b></td>
-<td align="right">125</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">75</td>
 <td><img src="https://github.com/WisdomSky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WisdomSky/Cloudflared-web"><b>WisdomSky/Cloudflared-web</b></a><br><sub>Cloudflared-web is a docker image that packages both cloudflared cli and a simple Web UI to easily start or stop remote…</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">53</td>
 <td>Vue</td>
 </tr>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/AccountGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AccountGo/accountgo"><b>AccountGo/accountgo</b></a><br><sub>Modern multi-tenant cloud ERP and accounting suite built with .NET 10, React 19, and Tailwind CSS v4 on Cloudflare Work…</sub></td>
 <td align="right"><b>450</b></td>
-<td align="right">319</td>
+<td align="right">320</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -605,7 +605,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
-<td align="right"><b>421</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">218</td>
 <td>—</td>
 </tr>

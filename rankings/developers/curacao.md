@@ -184,31 +184,31 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/sjaanii"><img src="https://avatars.githubusercontent.com/u/53375474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjaanii"><b>Sjaan</b></a><br><sub>&#64;sjaanii</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">7</td>
-<td><sub>Amsterdam / Curaçao</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/anibalojeda"><img src="https://avatars.githubusercontent.com/u/19951027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anibalojeda"><b>Anibal Ojeda</b></a><br><sub>&#64;anibalojeda</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/ChayMartis"><img src="https://avatars.githubusercontent.com/u/11291564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChayMartis"><b>Chay</b></a><br><sub>&#64;ChayMartis</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Marjez94"><img src="https://avatars.githubusercontent.com/u/156266841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marjez94"><b>Mov01159.Avi</b></a><br><sub>&#64;Marjez94</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/sjaanii"><img src="https://avatars.githubusercontent.com/u/53375474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjaanii"><b>Sjaan</b></a><br><sub>&#64;sjaanii</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">7</td>
+<td><sub>Amsterdam / Curaçao</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -611,7 +611,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 83 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 11 of 16 in round 1.
+- **Location discovery:** term 14 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

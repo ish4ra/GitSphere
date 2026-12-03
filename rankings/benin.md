@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 29 Nov 2026 | <a href="../data/BJ.json">JSON</a> |
+| 🟡 Provisional | **18** | 29 Nov 2026 | <a href="../data/BJ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterEbookApp"><b>JideGuru/FlutterEbookApp</b></a><br><sub>A simple Flutter app to Read and Download eBooks.</sub></td>
-<td align="right"><b>3,331</b></td>
+<td align="right"><b>3,332</b></td>
 <td align="right">918</td>
 <td>Dart</td>
 </tr>
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterFoodybite"><b>JideGuru/FlutterFoodybite</b></a><br><sub>Flutter representation of a Restaurant app UI.</sub></td>
 <td align="right"><b>1,716</b></td>
-<td align="right">476</td>
+<td align="right">475</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -126,6 +126,27 @@
 <td align="right">9</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/LoginPage"><b>JideGuru/LoginPage</b></a><br><sub>A Simple Login page made with flutter web</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">48</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/BOCOVO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BOCOVO/db-schema-visualizer"><b>BOCOVO/db-schema-visualizer</b></a><br><sub>A Visual Studio Code extension to visualize database schemas as Entity Relationship Diagrams (ERD) from DBML or Prisma…</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">27</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/epub_viewer"><b>JideGuru/epub&#95;viewer</b></a> <sub>archived</sub><br><sub>An epub reader for Flutter. Wrapped around Folioreader.(WIP)</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">78</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -134,7 +155,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 15 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 150 stars; 18 attributed candidates are tracked.
 - **Location discovery:** term 0 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

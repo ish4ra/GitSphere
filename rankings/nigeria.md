@@ -66,21 +66,21 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/AIEraDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AIEraDev/Clypra"><b>AIEraDev/Clypra</b></a><br><sub>A hardware-accelerated video editor built on Rust, Tauri v2, and React 19. Sub-10ms frame decoding, GPU-native renderin…</sub></td>
-<td align="right"><b>3,389</b></td>
-<td align="right">346</td>
+<td align="right"><b>3,414</b></td>
+<td align="right">351</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/calistus-igwilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calistus-igwilo/nitda-blockchain-scholarship"><b>calistus-igwilo/nitda-blockchain-scholarship</b></a><br><sub>Course materials for the NITDA Blockchain Scholarship</sub></td>
 <td align="right"><b>3,085</b></td>
-<td align="right">2,766</td>
+<td align="right">2,765</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ayoisaiah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoisaiah/f2"><b>ayoisaiah/f2</b></a><br><sub>F2 is a cross-platform command-line tool for batch renaming files and directories quickly and safely. Written in Go!</sub></td>
-<td align="right"><b>2,460</b></td>
+<td align="right"><b>2,459</b></td>
 <td align="right">68</td>
 <td>Go</td>
 </tr>
@@ -94,42 +94,42 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/ishell"><b>abiosoft/ishell</b></a><br><sub>Library for creating interactive cli applications.</sub></td>
-<td align="right"><b>1,756</b></td>
+<td align="right"><b>1,757</b></td>
 <td align="right">213</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/classroomio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/classroomio/classroomio"><b>classroomio/classroomio</b></a><br><sub>ClassroomIO is an Intelligent Customer Training Platform that helps SaaS companies use education to grow their business.</sub></td>
-<td align="right"><b>1,751</b></td>
-<td align="right">414</td>
+<td><img src="https://github.com/classroomio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/classroomio/classroomio"><b>classroomio/classroomio</b></a><br><sub>ClassroomIO is an Intelligent Customer Training Platform that helps companies use education to scale their business.</sub></td>
+<td align="right"><b>1,753</b></td>
+<td align="right">417</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/panshak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panshak/accountill"><b>panshak/accountill</b></a><br><sub>Fullstack open source Invoicing application made with MongoDB, Express, React &amp; Nodejs (MERN)</sub></td>
-<td align="right"><b>1,694</b></td>
+<td align="right"><b>1,692</b></td>
 <td align="right">502</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/JayWebtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JayWebtech/autoshorts"><b>JayWebtech/autoshorts</b></a><br><sub>AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impact, verti…</sub></td>
-<td align="right"><b>1,603</b></td>
+<td align="right"><b>1,607</b></td>
 <td align="right">285</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/avnac"><b>xt42io/avnac</b></a><br><sub>Free browser-based design software.</sub></td>
-<td align="right"><b>1,602</b></td>
-<td align="right">200</td>
+<td align="right"><b>1,601</b></td>
+<td align="right">199</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-wasm-runtimes"><b>appcypher/awesome-wasm-runtimes</b></a><br><sub>A list of webassemby runtimes</sub></td>
-<td align="right"><b>1,562</b></td>
+<td align="right"><b>1,564</b></td>
 <td align="right">91</td>
 <td>—</td>
 </tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/CodeWithKyrian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeWithKyrian/whisper.php"><b>CodeWithKyrian/whisper.php</b></a><br><sub>Local Speech to Text in PHP made easy thanks to Whisper.cpp and OpenAI</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/BrightDaniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrightDaniel/alx-low_level_programming"><b>BrightDaniel/alx-low&#95;level&#95;programming</b></a></td>
 <td align="right"><b>218</b></td>
-<td align="right">319</td>
+<td align="right">318</td>
 <td>C</td>
 </tr>
 <tr>
@@ -627,7 +627,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/caddy-git"><b>abiosoft/caddy-git</b></a><br><sub>git middleware for Caddy</sub></td>
 <td align="right"><b>207</b></td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 174 stars; 111 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 174 stars; 118 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

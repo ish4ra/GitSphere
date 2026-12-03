@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 29 Nov 2026 | <a href="../data/BF.json">JSON</a> |
+| 🟡 Provisional | **4** | 01 Dec 2026 | <a href="../data/BF.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/30log"><b>Yonaba/30log</b></a><br><sub>30 lines library for object orientation in Lua</sub></td>
-<td align="right"><b>485</b></td>
-<td align="right">51</td>
+<td align="right"><b>484</b></td>
+<td align="right">50</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -58,7 +58,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 424 stars; 4 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 7 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

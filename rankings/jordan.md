@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 29 Nov 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **44** | 29 Nov 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/AspNetIdentity.WebApi"><b>tjoudeh/AspNetIdentity.WebApi</b></a><br><sub>Tutorial for Building Simple Membership System using ASP.NET Identity 2.1, ASP.NET Web API, and AngularJS</sub></td>
-<td align="right"><b>444</b></td>
-<td align="right">269</td>
+<td align="right"><b>445</b></td>
+<td align="right">270</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/TRoboto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TRoboto/datacamp-downloader"><b>TRoboto/datacamp-downloader</b></a><br><sub>Download your completed courses on Datacamp easily!</sub></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/Adel-Nasim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adel-Nasim/Data-Structures"><b>Adel-Nasim/Data-Structures</b></a><br><sub>data structure code files</sub></td>
 <td align="right"><b>212</b></td>
-<td align="right">119</td>
+<td align="right">118</td>
 <td>—</td>
 </tr>
 <tr>
@@ -214,20 +214,20 @@
 <td align="right">28</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/eLearning.WebAPI"><b>tjoudeh/eLearning.WebAPI</b></a><br><sub>Tutorial for building eLearning Management RESTFul Service using ASP.Net Web API</sub></td>
 <td align="right"><b>198</b></td>
-<td align="right">181</td>
+<td align="right">182</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/WebApiHMACAuthentication"><b>tjoudeh/WebApiHMACAuthentication</b></a><br><sub>Project shows how to implement HMAC Authentication is ASP.NET Web API 2</sub></td>
 <td align="right"><b>196</b></td>
-<td align="right">108</td>
+<td align="right">109</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/m-adawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-adawi/swarm-cd"><b>m-adawi/swarm-cd</b></a><br><sub>SwarmCD: Declarative GitOps and Continuous Deployment tool for Docker Swarm.</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">26</td>
 <td>Go</td>
 </tr>
@@ -315,6 +315,20 @@
 <td align="right">26</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/ahmedAlmasri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedAlmasri/SnackBar.swift"><b>ahmedAlmasri/SnackBar.swift</b></a><br><sub>SnackBar provide brief feedback about an operation through a message at the bottom of the screen.</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">40</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/Ti-03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ti-03/remainders"><b>Ti-03/remainders</b></a><br><sub>Memento Mori. Remember you must die. Your daily reminder to live intentionally.</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">34</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -323,8 +337,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 42 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 151 stars; 44 attributed candidates are tracked.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

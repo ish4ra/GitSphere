@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>SOIRFANE Abdallah Houmad</b></a><br><sub>&#64;soirfaneabdallah · 0 followers</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">185</td>
+<td align="right"><b>216</b></td>
+<td align="right">196</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

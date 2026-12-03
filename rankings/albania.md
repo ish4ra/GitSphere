@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 29 Nov 2026 | <a href="../data/AL.json">JSON</a> |
+| 🟡 Provisional | **27** | 29 Nov 2026 | <a href="../data/AL.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/4lbH4cker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4lbH4cker/ALHacking"><b>4lbH4cker/ALHacking</b></a><br><sub>Albanian Hacking Tool!! Tools to help you with ethical hacking, Social media hack, phone info, Gmail attack, phone numb…</sub></td>
-<td align="right"><b>1,704</b></td>
-<td align="right">366</td>
+<td align="right"><b>1,709</b></td>
+<td align="right">369</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/james-see.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/james-see/ltx-video-mac"><b>james-see/ltx-video-mac</b></a><br><sub>Native macOS app for local AI video on Apple Silicon — LTX-2, LTX-2.3, LTX-2.5, and MiniMax H3</sub></td>
-<td align="right"><b>465</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">60</td>
 <td>Swift</td>
 </tr>
@@ -157,21 +157,21 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Baitinq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Baitinq/nixos-config"><b>Baitinq/nixos-config</b></a><br><sub>My Personal Nix/NixOS Configuration.</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">9</td>
 <td>Nix</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/theringsofsaturn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theringsofsaturn/3D-art-gallery-threejs"><b>theringsofsaturn/3D-art-gallery-threejs</b></a><br><sub>This is an interactive 3D art gallery made with Three.js, perfect for artists or designers to exhibit their portfolio o…</sub></td>
-<td align="right"><b>223</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">68</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/BesianSherifaj-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BesianSherifaj-AI/PromptCraft"><b>BesianSherifaj-AI/PromptCraft</b></a><br><sub>An AI image gen prompt manager !</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
@@ -203,6 +203,13 @@
 <td align="right">43</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/eneajaho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eneajaho/ngx-isr"><b>eneajaho/ngx-isr</b></a> <sub>archived</sub><br><sub>Incremental Static Regeneration for Angular</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,8 +218,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 170 stars; 26 attributed candidates are tracked.
-- 30 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 149 stars; 27 attributed candidates are tracked.
+- 25 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

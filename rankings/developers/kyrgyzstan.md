@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/NuraiymMamatova"><img src="https://avatars.githubusercontent.com/u/110243235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NuraiymMamatova"><b>Nuraiym</b></a><br><sub>&#64;NuraiymMamatova</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">31</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>

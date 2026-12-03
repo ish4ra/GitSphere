@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **56** | 22 Nov 2026 | <a href="../../data/contributors/GT.json">JSON</a> |
+| 🟡 Provisional | **57** | 22 Nov 2026 | <a href="../../data/contributors/GT.json">JSON</a> |
 
 </div>
 
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/GlendyT"><img src="https://avatars.githubusercontent.com/u/130596452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GlendyT"><b>Glendy Tuyuc</b></a><br><sub>&#64;GlendyT · 77 followers</sub></td>
+<td><a href="https://github.com/GlendyT"><img src="https://avatars.githubusercontent.com/u/130596452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GlendyT"><b>Glendy Tuyuc</b></a><br><sub>&#64;GlendyT · 76 followers</sub></td>
 <td align="right"><b>928</b></td>
 <td align="right">649</td>
 <td align="right">255</td>
@@ -493,6 +493,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/CristianArchila"><img src="https://avatars.githubusercontent.com/u/61813171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CristianArchila"><b>Cristian Archila</b></a><br><sub>&#64;CristianArchila · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/andreemontenegro-3d"><img src="https://avatars.githubusercontent.com/u/75907755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreemontenegro-3d"><b>Andree Montenegro</b></a><br><sub>&#64;andreemontenegro-3d · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -501,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/aochoap3umg"><img src="https://avatars.githubusercontent.com/u/164678733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aochoap3umg"><b>Alejandro8a</b></a><br><sub>&#64;aochoap3umg · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -510,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/BAIOLUX"><img src="https://avatars.githubusercontent.com/u/13206269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BAIOLUX"><b>Jacobo Castañeda Paz</b></a><br><sub>&#64;BAIOLUX · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -519,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/cespadilla2"><img src="https://avatars.githubusercontent.com/u/62613155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cespadilla2"><b>César Padilla</b></a><br><sub>&#64;cespadilla2 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -534,7 +543,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 82 of 410 discovered developers (328 awaiting measurement).
+- **Measured:** 86 of 410 discovered developers (324 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 115 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 29 Nov 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **52** | 29 Nov 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/mbj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbj/mutant"><b>mbj/mutant</b></a><br><sub>Mutation testing for Ruby. AI writes your code. AI writes your tests. But who tests the tests?</sub></td>
-<td align="right"><b>2,214</b></td>
+<td align="right"><b>2,216</b></td>
 <td align="right">163</td>
 <td>Ruby</td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/nathan-abela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nathan-abela/HackerRank-Solutions"><b>nathan-abela/HackerRank-Solutions</b></a><br><sub>Solutions to HackerRank practice, tutorials and interview preparation problems with Python, SQL, C# and JavaScript.</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">184</td>
 <td>Python</td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/marian2js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marian2js/opengoat"><b>marian2js/opengoat</b></a><br><sub>Build organizations of OpenClaw agents that coordinate work across Codex, Claude Code, Cursor, OpenCode, and more 🐐 🐐…</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">52</td>
 <td>TypeScript</td>
 </tr>
@@ -378,6 +378,13 @@
 <td align="right">27</td>
 <td>AutoHotkey</td>
 </tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/katbinaris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/katbinaris/nanofoc_devkit"><b>katbinaris/nanofoc&#95;devkit</b></a><br><sub>Compact All-In-One BLDC Controler featuiring ESP32-S3, TMC6300 and Magalpha sensors. Small 35x35mm footprint.</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">18</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,8 +393,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 156 stars; 51 attributed candidates are tracked.
-- 10 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 148 stars; 52 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

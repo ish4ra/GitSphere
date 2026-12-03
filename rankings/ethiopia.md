@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/sql-studio"><b>frectonz/sql-studio</b></a><br><sub>SQL Database Explorer &#91;SQLite, libSQL, PostgreSQL, MySQL/MariaDB, ClickHouse, DuckDB, Microsoft SQL Server&#93;</sub></td>
 <td align="right"><b>3,701</b></td>
-<td align="right">132</td>
+<td align="right">134</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -191,7 +191,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 155 stars; 23 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

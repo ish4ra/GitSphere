@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/raggi"><img src="https://avatars.githubusercontent.com/u/348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raggi"><b>James Tucker</b></a><br><sub>&#64;raggi</sub></td>
-<td align="right"><b>909</b></td>
+<td align="right"><b>908</b></td>
 <td align="right">206</td>
 <td><sub>California or Bermuda</sub></td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/DesktopECHO"><img src="https://avatars.githubusercontent.com/u/33142753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DesktopECHO"><b>DesktopECHO</b></a><br><sub>&#64;DesktopECHO</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">45</td>
 <td><sub>Hamilton, Bermuda</sub></td>
 </tr>
@@ -737,17 +737,17 @@
 </tr>
 <tr>
 <td align="right">103</td>
+<td><a href="https://github.com/poopydesu"><img src="https://avatars.githubusercontent.com/u/157400336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poopydesu"><b>Megan Warren</b></a><br><sub>&#64;poopydesu</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">6</td>
+<td><sub>Bermuda Triangle</sub></td>
+</tr>
+<tr>
+<td align="right">104</td>
 <td><a href="https://github.com/ethanl5bda"><img src="https://avatars.githubusercontent.com/u/51023328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethanl5bda"><b>Ethan L</b></a><br><sub>&#64;ethanl5bda</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Bermuda</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/poopydesu"><img src="https://avatars.githubusercontent.com/u/157400336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poopydesu"><b>Megan Warren</b></a><br><sub>&#64;poopydesu</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
 <td align="right">105</td>

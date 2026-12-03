@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 29 Nov 2026 | <a href="../data/XK.json">JSON</a> |
+| 🟡 Provisional | **11** | 30 Nov 2026 | <a href="../data/XK.json">JSON</a> |
 
 </div>
 
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/Eltion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass"><b>Eltion/Facebook-SSL-Pinning-Bypass</b></a><br><sub>Bypass Facebook SSL pinning on Android devices.</sub></td>
 <td align="right"><b>233</b></td>
-<td align="right">97</td>
+<td align="right">96</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -91,6 +91,13 @@
 <td align="right">30</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/kujtimiihoxha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kujtimiihoxha/gk"><b>kujtimiihoxha/gk</b></a><br><sub>Go-Kit Genetator</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">26</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +106,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 162 stars; 10 attributed candidates are tracked.
-- 18 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 152 stars; 11 attributed candidates are tracked.
+- 14 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 54 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

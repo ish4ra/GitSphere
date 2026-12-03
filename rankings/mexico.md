@@ -80,28 +80,28 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Nordic"><b>EliverLara/Nordic</b></a><br><sub>:snowflake: Dark Gtk3.20+ theme created using the awesome Nord color pallete.</sub></td>
-<td align="right"><b>2,750</b></td>
+<td align="right"><b>2,753</b></td>
 <td align="right">132</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/thepirat000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thepirat000/Audit.NET"><b>thepirat000/Audit.NET</b></a><br><sub>An extensible framework to audit executing operations in .NET</sub></td>
-<td align="right"><b>2,665</b></td>
-<td align="right">327</td>
+<td align="right"><b>2,664</b></td>
+<td align="right">337</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nanochess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nanochess/bootOS"><b>nanochess/bootOS</b></a><br><sub>bootOS is a monolithic operating system in 512 bytes of x86 machine code.</sub></td>
-<td align="right"><b>2,165</b></td>
+<td align="right"><b>2,168</b></td>
 <td align="right">121</td>
 <td>Assembly</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/alfonsobries.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alfonsobries/vue-tailwind"><b>alfonsobries/vue-tailwind</b></a><br><sub>Vue UI components with configurable classes ready for TailwindCSS</sub></td>
-<td align="right"><b>2,154</b></td>
+<td align="right"><b>2,153</b></td>
 <td align="right">131</td>
 <td>TypeScript</td>
 </tr>
@@ -115,28 +115,28 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Sweet"><b>EliverLara/Sweet</b></a><br><sub>A beautiful theme with neon vibes for GNOME</sub></td>
-<td align="right"><b>1,715</b></td>
+<td align="right"><b>1,717</b></td>
 <td align="right">102</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/sstephenson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sstephenson/eco"><b>sstephenson/eco</b></a> <sub>archived</sub><br><sub>Embedded CoffeeScript templates</sub></td>
-<td align="right"><b>1,693</b></td>
+<td align="right"><b>1,692</b></td>
 <td align="right">68</td>
 <td>CoffeeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/unosquare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unosquare/embedio"><b>unosquare/embedio</b></a> <sub>archived</sub><br><sub>A tiny, cross-platform, module based web server for .NET</sub></td>
-<td align="right"><b>1,573</b></td>
+<td align="right"><b>1,571</b></td>
 <td align="right">190</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Nitrux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nitrux/maui-shell"><b>Nitrux/maui-shell</b></a><br><sub>Maui Shell is a convergent shell for desktops, tablets, and phones.</sub></td>
-<td align="right"><b>1,533</b></td>
+<td align="right"><b>1,534</b></td>
 <td align="right">52</td>
 <td>C++</td>
 </tr>
@@ -605,7 +605,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/dgox16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgox16/oldworld.nvim"><b>dgox16/oldworld.nvim</b></a><br><sub>Dark theme with relaxing and no-saturated colors</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">31</td>
 <td>Lua</td>
 </tr>
@@ -618,43 +618,43 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/termux-packages"><b>ivam3/termux-packages</b></a><br><sub>Set of open source tools adapted to the Android OS packaged in a .deb extension for exclusive use in Termux.</sub></td>
+<td align="right"><b>475</b></td>
+<td align="right">74</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/ElectronicCats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicCats/mpu6050"><b>ElectronicCats/mpu6050</b></a><br><sub>MPU6050 Arduino Library</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">157</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/josejesusguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejesusguzman/acordeon-az900-innovaccion"><b>josejesusguzman/acordeon-az900-innovaccion</b></a><br><sub>Aquí podrás encontrar recursos clave y adicionales para tu paso por la certificación Microsoft Azure Fundamentals AZ-900</sub></td>
-<td align="right"><b>471</b></td>
-<td align="right">276</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">88</td>
-<td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/termux-packages"><b>ivam3/termux-packages</b></a><br><sub>Set of open source tools adapted to the Android OS packaged in a .deb extension for exclusive use in Termux.</sub></td>
-<td align="right"><b>471</b></td>
-<td align="right">75</td>
+<td><img src="https://github.com/josejesusguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejesusguzman/acordeon-az900-innovaccion"><b>josejesusguzman/acordeon-az900-innovaccion</b></a><br><sub>Aquí podrás encontrar recursos clave y adicionales para tu paso por la certificación Microsoft Azure Fundamentals AZ-900</sub></td>
+<td align="right"><b>470</b></td>
+<td align="right">276</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/gb-recompiled"><b>arcanite24/gb-recompiled</b></a><br><sub>Static recompiler for Game Boy and Game Boy Color ROMs that emits portable C projects with an SDL2 runtime.</sub></td>
-<td align="right"><b>467</b></td>
-<td align="right">39</td>
+<td align="right"><b>469</b></td>
+<td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Andromeda"><b>EliverLara/Andromeda</b></a><br><sub>:rocket: Dark theme for vscode</sub></td>
 <td align="right"><b>447</b></td>
-<td align="right">48</td>
+<td align="right">47</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-audio-visualizer"><b>luisbocanegra/plasma-audio-visualizer</b></a><br><sub>Audio visualizer widget powered by CAVA for the KDE Plasma Desktop</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>438</b></td>
 <td align="right">23</td>
 <td>QML</td>
 </tr>

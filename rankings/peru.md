@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **88** | 29 Nov 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟡 Provisional | **93** | 29 Nov 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -45,22 +45,22 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/firefox-gnome-theme"><b>rafaelmardojai/firefox-gnome-theme</b></a><br><sub>A GNOME👣 theme for Firefox🔥</sub></td>
-<td align="right"><b>3,930</b></td>
-<td align="right">176</td>
+<td align="right"><b>3,931</b></td>
+<td align="right">177</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Ender3V2S1"><b>mriscoc/Ender3V2S1</b></a><br><sub>This is optimized firmware for Ender3 V2/S1 3D printers.</sub></td>
-<td align="right"><b>3,205</b></td>
-<td align="right">444</td>
+<td align="right"><b>3,204</b></td>
+<td align="right">445</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openvid"><b>CristianOlivera1/openvid</b></a><br><sub>Create professional demos and 3D mockups in seconds, directly in your browser</sub></td>
-<td align="right"><b>3,043</b></td>
-<td align="right">434</td>
+<td align="right"><b>3,057</b></td>
+<td align="right">433</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -73,35 +73,35 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-utils"><b>sergiodxa/remix-utils</b></a><br><sub>A set of utility functions and types to use with Remix.run</sub></td>
-<td align="right"><b>2,361</b></td>
+<td align="right"><b>2,360</b></td>
 <td align="right">144</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/blanket"><b>rafaelmardojai/blanket</b></a><br><sub>Listen to different sounds</sub></td>
-<td align="right"><b>2,254</b></td>
-<td align="right">136</td>
+<td align="right"><b>2,255</b></td>
+<td align="right">137</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-auth"><b>sergiodxa/remix-auth</b></a><br><sub>Simple Authentication for Remix</sub></td>
-<td align="right"><b>2,199</b></td>
-<td align="right">109</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/SearchPhone"><b>HackUnderway/SearchPhone</b></a><br><sub>Phone number OSINT toolkit with multi-API search (Google, GitHub, Numverify, Reddit, DuckDuckGo), Hudson Rock infosteal…</sub></td>
+<td align="right"><b>2,205</b></td>
+<td align="right">290</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/SearchPhone"><b>HackUnderway/SearchPhone</b></a><br><sub>Phone number OSINT toolkit with multi-API search (Google, GitHub, Numverify, Reddit, DuckDuckGo), Hudson Rock infosteal…</sub></td>
-<td align="right"><b>2,193</b></td>
-<td align="right">289</td>
-<td>Python</td>
+<td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-auth"><b>sergiodxa/remix-auth</b></a><br><sub>Simple Authentication for Remix</sub></td>
+<td align="right"><b>2,199</b></td>
+<td align="right">110</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/joelibaceta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelibaceta/video-to-ascii"><b>joelibaceta/video-to-ascii</b></a><br><sub>It is a simple python package to play videos in the terminal using characters as pixels</sub></td>
-<td align="right"><b>1,873</b></td>
+<td align="right"><b>1,875</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/Lightning.NET"><b>CoreyKaylor/Lightning.NET</b></a><br><sub>.NET library for LMDB key-value store</sub></td>
-<td align="right"><b>462</b></td>
+<td align="right"><b>461</b></td>
 <td align="right">93</td>
 <td>C</td>
 </tr>
@@ -241,8 +241,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/desdelinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desdelinux/awesome-odoo"><b>desdelinux/awesome-odoo</b></a><br><sub>A curated list of awesome Odoo resources</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">121</td>
+<td align="right"><b>436</b></td>
+<td align="right">122</td>
 <td>—</td>
 </tr>
 <tr>
@@ -261,17 +261,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/thunderbird-gnome-theme"><b>rafaelmardojai/thunderbird-gnome-theme</b></a><br><sub>A GNOME👣 theme for Thunderbird📨</sub></td>
-<td align="right"><b>424</b></td>
-<td align="right">19</td>
-<td>CSS</td>
+<td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openhero"><b>CristianOlivera1/openhero</b></a><br><sub>The free, open collection of cinematic video hero sections Browse, preview, copy &amp; download production-ready background…</sub></td>
+<td align="right"><b>425</b></td>
+<td align="right">39</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openhero"><b>CristianOlivera1/openhero</b></a><br><sub>The free, open collection of cinematic video hero sections Browse, preview, copy &amp; download production-ready background…</sub></td>
-<td align="right"><b>422</b></td>
-<td align="right">39</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/thunderbird-gnome-theme"><b>rafaelmardojai/thunderbird-gnome-theme</b></a><br><sub>A GNOME👣 theme for Thunderbird📨</sub></td>
+<td align="right"><b>425</b></td>
+<td align="right">19</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -485,22 +485,22 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/bitmakerla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitmakerla/estela"><b>bitmakerla/estela</b></a><br><sub>estela, an elastic web scraping cluster 🕸</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/heygonzalocaira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heygonzalocaira/Machine-Learning-Deep-Learning-Resources"><b>heygonzalocaira/Machine-Learning-Deep-Learning-Resources</b></a><br><sub>Completely free access list of resources to learn machine learning and deep learning👨🏻💻🚀</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">56</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/bitmakerla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitmakerla/estela"><b>bitmakerla/estela</b></a><br><sub>estela, an elastic web scraping cluster 🕸</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">17</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">69</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-auth-oauth2"><b>sergiodxa/remix-auth-oauth2</b></a><br><sub>A OAuth2Strategy for Remix Auth</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">63</td>
 <td>TypeScript</td>
 </tr>
@@ -637,6 +637,41 @@
 <td align="right">28</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/ernestorivero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernestorivero/Ubigeo-Peru"><b>ernestorivero/Ubigeo-Peru</b></a><br><sub>Base de datos de departamentos, provincias y distritos del Perú (UBIGEO) actualizada al 2019 (El INEI ha actualizado ha…</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">137</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/yova03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yova03/kui-lang"><b>yova03/kui-lang</b></a><br><sub>KUI academic Markdown compiler with native PDF rendering.</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">14</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/hadez8877.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadez8877/awesome-opensource"><b>hadez8877/awesome-opensource</b></a><br><sub>Looking for an open-source alternative? Read me.</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">9</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/jpsca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpsca/sqla-wrapper"><b>jpsca/sqla-wrapper</b></a> <sub>archived</sub><br><sub>A friendly wrapper for modern SQLAlchemy and Alembic</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">30</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/next-nprogress"><b>sergiodxa/next-nprogress</b></a> <sub>archived</sub><br><sub>Next.js HOC to integrate NProgress inside your app</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">12</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -645,7 +680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 88 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 148 stars; 93 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

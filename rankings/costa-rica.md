@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/glittercowboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glittercowboy/taches-cc-resources"><b>glittercowboy/taches-cc-resources</b></a><br><sub>A collection of my favorite custom Claude Code resources to make life easier.</sub></td>
-<td align="right"><b>1,987</b></td>
+<td align="right"><b>1,986</b></td>
 <td align="right">394</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Alpaca"><b>Jeffser/Alpaca</b></a><br><sub>🦙 Local and online AI hub</sub></td>
-<td align="right"><b>1,671</b></td>
+<td align="right"><b>1,670</b></td>
 <td align="right">153</td>
 <td>Python</td>
 </tr>
@@ -74,21 +74,21 @@
 <td align="right">8</td>
 <td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/2048"><b>tito/2048</b></a> <sub>archived</sub><br><sub>2048 Game with Kivy</sub></td>
 <td align="right"><b>473</b></td>
-<td align="right">199</td>
+<td align="right">198</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Nocturne"><b>Jeffser/Nocturne</b></a><br><sub>🌙 The home for your music</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
-<td align="right"><b>439</b></td>
-<td align="right">44</td>
+<td align="right"><b>447</b></td>
+<td align="right">46</td>
 <td>—</td>
 </tr>
 <tr>
@@ -101,15 +101,15 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/simplyhexagonal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simplyhexagonal/short-unique-id"><b>simplyhexagonal/short-unique-id</b></a><br><sub>Short Unique ID (UUID) generation library. Available in NPM.</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/fernando-skills"><b>Klerith/fernando-skills</b></a><br><sub>Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernando Herrera.</sub></td>
-<td align="right"><b>422</b></td>
-<td align="right">67</td>
+<td align="right"><b>431</b></td>
+<td align="right">68</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -212,16 +212,16 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/tigera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tigera/operator"><b>tigera/operator</b></a><br><sub>Kubernetes operator for installing Calico and Calico Enterprise</sub></td>
-<td align="right"><b>217</b></td>
-<td align="right">160</td>
+<td><img src="https://github.com/ctreminiom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctreminiom/go-atlassian"><b>ctreminiom/go-atlassian</b></a><br><sub>✨ Golang Client Library for Atlassian Cloud.</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">46</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/ctreminiom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctreminiom/go-atlassian"><b>ctreminiom/go-atlassian</b></a><br><sub>✨ Golang Client Library for Atlassian Cloud.</sub></td>
+<td><img src="https://github.com/tigera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tigera/operator"><b>tigera/operator</b></a><br><sub>Kubernetes operator for installing Calico and Calico Enterprise</sub></td>
 <td align="right"><b>217</b></td>
-<td align="right">46</td>
+<td align="right">160</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -303,7 +303,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 156 stars; 39 attributed candidates are tracked.
-- 85 multi-repository owners are queued for expansion.
+- 80 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

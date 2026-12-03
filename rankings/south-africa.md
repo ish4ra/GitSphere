@@ -73,22 +73,22 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Profiles4limbo"><b>limbopro/Profiles4limbo</b></a><br><sub>毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。</sub></td>
-<td align="right"><b>3,569</b></td>
-<td align="right">242</td>
+<td align="right"><b>3,575</b></td>
+<td align="right">243</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-patch"><b>Trixarian/NetherSX2-patch</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 4248</sub></td>
-<td align="right"><b>2,823</b></td>
-<td align="right">105</td>
+<td align="right"><b>2,838</b></td>
+<td align="right">108</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/sannies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannies/mp4parser"><b>sannies/mp4parser</b></a><br><sub>A Java API to read, write and create MP4 files</sub></td>
 <td align="right"><b>2,794</b></td>
-<td align="right">571</td>
+<td align="right">570</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/TCNOco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TCNOco/TcNo-Acc-Switcher"><b>TCNOco/TcNo-Acc-Switcher</b></a><br><sub>A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others!</sub></td>
-<td align="right"><b>2,408</b></td>
-<td align="right">166</td>
+<td align="right"><b>2,413</b></td>
+<td align="right">165</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -122,22 +122,22 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/birdseye"><b>alexmojaki/birdseye</b></a><br><sub>Graphical Python debugger which lets you easily view the values of all evaluated expressions</sub></td>
-<td align="right"><b>1,774</b></td>
+<td align="right"><b>1,773</b></td>
 <td align="right">79</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/rossmacarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rossmacarthur/sheldon"><b>rossmacarthur/sheldon</b></a><br><sub>:bowtie: Fast, configurable, shell plugin manager</sub></td>
-<td align="right"><b>1,606</b></td>
+<td align="right"><b>1,607</b></td>
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/futurecoder"><b>alexmojaki/futurecoder</b></a><br><sub>100% free and interactive Python course for beginners</sub></td>
-<td align="right"><b>1,562</b></td>
-<td align="right">191</td>
+<td align="right"><b>1,564</b></td>
+<td align="right">192</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -486,36 +486,36 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/nsh"><b>fluffypony/nsh</b></a><br><sub>your terminal, but it talks back</sub></td>
-<td align="right"><b>499</b></td>
-<td align="right">186</td>
+<td align="right"><b>498</b></td>
+<td align="right">187</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/EtherealSX2"><b>Trixarian/EtherealSX2</b></a><br><sub>Port of PCSX2 for mobile platforms</sub></td>
-<td align="right"><b>498</b></td>
-<td align="right">4</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><img src="https://github.com/czue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/czue/celery-progress"><b>czue/celery-progress</b></a><br><sub>Drop in, configurable, dependency-free progress bars for your Django/Celery applications.</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">93</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">69</td>
+<td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/EtherealSX2"><b>Trixarian/EtherealSX2</b></a><br><sub>Port of PCSX2 for mobile platforms</sub></td>
+<td align="right"><b>497</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">70</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/expression-ui"><b>FilledStacks/expression-ui</b></a><br><sub>A framework that allows you to build UI&#39;s using animation software</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>466</b></td>
 <td align="right">23</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/leonvanzyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonvanzyl/agentic-coding-starter-kit"><b>leonvanzyl/agentic-coding-starter-kit</b></a></td>
-<td align="right"><b>455</b></td>
-<td align="right">198</td>
+<td align="right"><b>454</b></td>
+<td align="right">197</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -555,17 +555,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/leonjza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonjza/awesome-nmap-grep"><b>leonjza/awesome-nmap-grep</b></a><br><sub>Awesome Nmap Grep</sub></td>
+<td align="right"><b>427</b></td>
+<td align="right">58</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/gregzaal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gregzaal/Gaffer"><b>gregzaal/Gaffer</b></a><br><sub>A light-manager add-on for Blender</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">32</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/leonjza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonjza/awesome-nmap-grep"><b>leonjza/awesome-nmap-grep</b></a><br><sub>Awesome Nmap Grep</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">58</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/boxtout"><b>FilledStacks/boxtout</b></a><br><sub>An open source food delivery product and service that will be developed on the FilledStacks YouTube channel</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>410</b></td>
 <td align="right">153</td>
 <td>Dart</td>
 </tr>

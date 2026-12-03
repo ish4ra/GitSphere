@@ -5,13 +5,13 @@
 "country": {"code":"TG","name":"Togo","slug":"togo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":186,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":25,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":186,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":11,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjM1MTk0MjI=","name":"is-Engine","nameWithOwner":"Is-Daouda/is-Engine","url":"https://github.com/Is-Daouda/is-Engine","description":"C++, SDL 2 and SFML game engine that allows to create games on Nintendo Switch, Web (HTML 5), Mobile and PC.","stars":236,"forks":22,"primaryLanguage":"C","license":{"spdxId":"Zlib"},"createdAt":"2018-12-29T15:01:27Z","pushedAt":"2026-09-14T16:48:45Z","archived":false,"owner":{"login":"Is-Daouda","name":"Is Daouda","type":"User","url":"https://github.com/Is-Daouda","location":"Lomé","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOJORo8w","name":"godot-third-person-camera","nameWithOwner":"JeanKouss/godot-third-person-camera","url":"https://github.com/JeanKouss/godot-third-person-camera","description":"A Third Person Camera for Godot Engine","stars":186,"forks":10,"primaryLanguage":"GDScript","license":{"spdxId":"MIT"},"createdAt":"2023-03-25T20:15:51Z","pushedAt":"2025-12-15T22:17:27Z","archived":false,"owner":{"login":"JeanKouss","name":"Ekoé Jean","type":"User","url":"https://github.com/JeanKouss","location":"Lomé,Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "f0202cd37a00a48d",
-"updatedAt": "2026-12-02T16:22:57.579Z",
+"contentHash": "01dc879981f70965",
+"updatedAt": "2026-12-03T18:50:46.597Z",
 "verifiedOn": "2026-11-30",
-"generatedAt": "2026-12-02T16:22:57.579Z"
+"generatedAt": "2026-12-03T18:50:46.597Z"
 }

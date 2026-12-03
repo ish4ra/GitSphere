@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **395** | 24 Nov 2026 | <a href="../../data/developers/ME.json">JSON</a> |
+| 🟡 Provisional | **395** | 25 Nov 2026 | <a href="../../data/developers/ME.json">JSON</a> |
 
 </div>
 
@@ -431,7 +431,7 @@
 <td align="right">59</td>
 <td><a href="https://github.com/vzhn"><img src="https://avatars.githubusercontent.com/u/38166552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vzhn"><b>Vladimir Zhilin</b></a><br><sub>&#64;vzhn</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">36</td>
+<td align="right">42</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
@@ -471,17 +471,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/sozidatel"><img src="https://avatars.githubusercontent.com/u/1482409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sozidatel"><b>Soz</b></a><br><sub>&#64;sozidatel</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">20</td>
+<td><sub>Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/krstopro"><img src="https://avatars.githubusercontent.com/u/7234787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krstopro"><b>Krsto Proroković</b></a><br><sub>&#64;krstopro</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">16</td>
 <td><sub>Kotor, Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/sozidatel"><img src="https://avatars.githubusercontent.com/u/1482409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sozidatel"><b>Soz</b></a><br><sub>&#64;sozidatel</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">14</td>
-<td><sub>Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -576,24 +576,24 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/stas6626"><img src="https://avatars.githubusercontent.com/u/22225957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stas6626"><b>Stanislav</b></a><br><sub>&#64;stas6626</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">24</td>
+<td><sub>Herceg-Novi. Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/ibrahimibrahimli"><img src="https://avatars.githubusercontent.com/u/89877445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimibrahimli"><b>İbrahim İbrahimli</b></a><br><sub>&#64;ibrahimibrahimli</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">12</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/MasterMargo"><img src="https://avatars.githubusercontent.com/u/203562080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MasterMargo"><b>Master Margo</b></a><br><sub>&#64;MasterMargo</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td><sub>Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/stas6626"><img src="https://avatars.githubusercontent.com/u/22225957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stas6626"><b>Stanislav</b></a><br><sub>&#64;stas6626</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">24</td>
-<td><sub>Herceg-Novi. Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -662,7 +662,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/snizovtsev"><img src="https://avatars.githubusercontent.com/u/207892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snizovtsev"><b>Sergei Nizovtsev</b></a><br><sub>&#64;snizovtsev</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
@@ -695,66 +695,66 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/Skyggedans"><img src="https://avatars.githubusercontent.com/u/210072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skyggedans"><b>Skyggedans</b></a><br><sub>&#64;Skyggedans</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">37</td>
+<td><sub>Kotor Bay, Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/urosognjenovic"><img src="https://avatars.githubusercontent.com/u/104977001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urosognjenovic"><b>Uroš Ognjenović</b></a><br><sub>&#64;urosognjenovic</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">29</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/vesko-vujovic"><img src="https://avatars.githubusercontent.com/u/8927345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vesko-vujovic"><b>Vesko Vujovic</b></a><br><sub>&#64;vesko-vujovic</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">21</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/Fooftilly"><img src="https://avatars.githubusercontent.com/u/46610174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fooftilly"><b>Nikola Perović</b></a><br><sub>&#64;Fooftilly</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">18</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/ivkosh"><img src="https://avatars.githubusercontent.com/u/483899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivkosh"><b>Ivan Koshkin</b></a><br><sub>&#64;ivkosh</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">18</td>
 <td><sub>Budva, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/max-buranbaev"><img src="https://avatars.githubusercontent.com/u/7540660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max-buranbaev"><b>Max Buranbaev</b></a><br><sub>&#64;max-buranbaev</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">17</td>
 <td><sub>Budva, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/princeparadoxes"><img src="https://avatars.githubusercontent.com/u/7792947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princeparadoxes"><b>Danil Perevalov</b></a><br><sub>&#64;princeparadoxes</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">16</td>
 <td><sub>Montenegro, Podgorica</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/LiGoldragon"><img src="https://avatars.githubusercontent.com/u/106389965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiGoldragon"><b>Li Goldragon</b></a><br><sub>&#64;LiGoldragon</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">349</td>
 <td><sub>Tivat, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/UncleAndy"><img src="https://avatars.githubusercontent.com/u/726954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UncleAndy"><b>Andrey Velikoredchanin</b></a><br><sub>&#64;UncleAndy</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">186</td>
 <td><sub>Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/Skyggedans"><img src="https://avatars.githubusercontent.com/u/210072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skyggedans"><b>Skyggedans</b></a><br><sub>&#64;Skyggedans</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">36</td>
-<td><sub>Kotor Bay, Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">106</td>
@@ -814,73 +814,73 @@
 </tr>
 <tr>
 <td align="right">114</td>
+<td><a href="https://github.com/sekulicd"><img src="https://avatars.githubusercontent.com/u/1805417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sekulicd"><b>Dusan Sekulic</b></a><br><sub>&#64;sekulicd</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">36</td>
+<td><sub>Montenegro/Podgorica</sub></td>
+</tr>
+<tr>
+<td align="right">115</td>
 <td><a href="https://github.com/feratovic"><img src="https://avatars.githubusercontent.com/u/56610937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feratovic"><b>Elmaz Feratovic</b></a><br><sub>&#64;feratovic</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">26</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/pokidov"><img src="https://avatars.githubusercontent.com/u/16723286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pokidov"><b>Kirill Pokidov</b></a><br><sub>&#64;pokidov</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">20</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><a href="https://github.com/plasticlife-art"><img src="https://avatars.githubusercontent.com/u/12414578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plasticlife-art"><b>Leonid Cheremshantsev</b></a><br><sub>&#64;plasticlife-art</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">18</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/anovik"><img src="https://avatars.githubusercontent.com/u/8667411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anovik"><b>Anna Novikova</b></a><br><sub>&#64;anovik</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">16</td>
 <td><sub>Budva, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><a href="https://github.com/Maks417"><img src="https://avatars.githubusercontent.com/u/10028262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maks417"><b>Max Davydov</b></a><br><sub>&#64;Maks417</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">14</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/GoranBrkuljan"><img src="https://avatars.githubusercontent.com/u/24526297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GoranBrkuljan"><b>Goran</b></a><br><sub>&#64;GoranBrkuljan</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><a href="https://github.com/bozvul993"><img src="https://avatars.githubusercontent.com/u/54818947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bozvul993"><b>Bozidar Vulicevic</b></a><br><sub>&#64;bozvul993</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/infnetdanpro"><img src="https://avatars.githubusercontent.com/u/33713163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infnetdanpro"><b>infnetdanpro</b></a><br><sub>&#64;infnetdanpro</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">63</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/glebson1988"><img src="https://avatars.githubusercontent.com/u/18693912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glebson1988"><b>Gleb</b></a><br><sub>&#64;glebson1988</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">49</td>
 <td><sub>Bar, Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/sekulicd"><img src="https://avatars.githubusercontent.com/u/1805417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sekulicd"><b>Dusan Sekulic</b></a><br><sub>&#64;sekulicd</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">36</td>
-<td><sub>Montenegro/Podgorica</sub></td>
 </tr>
 <tr>
 <td align="right">124</td>
@@ -1514,17 +1514,17 @@
 </tr>
 <tr>
 <td align="right">214</td>
+<td><a href="https://github.com/shtnpd"><img src="https://avatars.githubusercontent.com/u/108152784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shtnpd"><b>Polina</b></a><br><sub>&#64;shtnpd</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">11</td>
+<td><sub>Budva, Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">215</td>
 <td><a href="https://github.com/leshkasmirnov"><img src="https://avatars.githubusercontent.com/u/11949101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leshkasmirnov"><b>Alexey Smirnov</b></a><br><sub>&#64;leshkasmirnov</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">215</td>
-<td><a href="https://github.com/shtnpd"><img src="https://avatars.githubusercontent.com/u/108152784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shtnpd"><b>Polina</b></a><br><sub>&#64;shtnpd</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">10</td>
-<td><sub>Budva, Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">216</td>
@@ -1682,171 +1682,171 @@
 </tr>
 <tr>
 <td align="right">238</td>
+<td><a href="https://github.com/yyeusiyevich"><img src="https://avatars.githubusercontent.com/u/88186229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yyeusiyevich"><b>Yuliya Yeusiyevich</b></a><br><sub>&#64;yyeusiyevich</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">10</td>
+<td><sub>Podgorica, Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">239</td>
 <td><a href="https://github.com/AlexeyJersey"><img src="https://avatars.githubusercontent.com/u/18406085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexeyJersey"><b>Alexey Makarov</b></a><br><sub>&#64;AlexeyJersey</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td><sub>Tivat, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">239</td>
+<td align="right">240</td>
 <td><a href="https://github.com/BorisBeast"><img src="https://avatars.githubusercontent.com/u/17678423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BorisBeast"><b>Boris Jovanović</b></a><br><sub>&#64;BorisBeast</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">240</td>
+<td align="right">241</td>
 <td><a href="https://github.com/dmitriikapustin"><img src="https://avatars.githubusercontent.com/u/47233529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmitriikapustin"><b>Dmitrii Kapustin</b></a><br><sub>&#64;dmitriikapustin</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">241</td>
+<td align="right">242</td>
 <td><a href="https://github.com/arthur78"><img src="https://avatars.githubusercontent.com/u/156231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthur78"><b>Artur Khakimau</b></a><br><sub>&#64;arthur78</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Budva, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">242</td>
+<td align="right">243</td>
 <td><a href="https://github.com/BozinovicNikola"><img src="https://avatars.githubusercontent.com/u/60609951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BozinovicNikola"><b>Nikola Bozinovic</b></a><br><sub>&#64;BozinovicNikola</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">244</td>
 <td><a href="https://github.com/dejtor"><img src="https://avatars.githubusercontent.com/u/41760666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dejtor"><b>Dejan Todorović</b></a><br><sub>&#64;dejtor</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">245</td>
 <td><a href="https://github.com/MilenaKiseleva"><img src="https://avatars.githubusercontent.com/u/17489931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MilenaKiseleva"><b>Milena Kiseleva</b></a><br><sub>&#64;MilenaKiseleva</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Herceg Novi, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">246</td>
 <td><a href="https://github.com/conveyor-zz"><img src="https://avatars.githubusercontent.com/u/612864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conveyor-zz"><b>Eugene Potapenko</b></a><br><sub>&#64;conveyor-zz</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">247</td>
 <td><a href="https://github.com/lacodda"><img src="https://avatars.githubusercontent.com/u/5345329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lacodda"><b>Kirill Lakhtachev</b></a><br><sub>&#64;lacodda</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">76</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">247</td>
+<td align="right">248</td>
 <td><a href="https://github.com/leokotman"><img src="https://avatars.githubusercontent.com/u/71670937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leokotman"><b>Leo K</b></a><br><sub>&#64;leokotman</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">69</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">248</td>
+<td align="right">249</td>
 <td><a href="https://github.com/dminustin"><img src="https://avatars.githubusercontent.com/u/4050111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dminustin"><b>Danila Minustin</b></a><br><sub>&#64;dminustin</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">60</td>
 <td><sub>Montenegro, Tivat</sub></td>
 </tr>
 <tr>
-<td align="right">249</td>
+<td align="right">250</td>
 <td><a href="https://github.com/npetyaeva"><img src="https://avatars.githubusercontent.com/u/36761623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/npetyaeva"><b>npetyaeva</b></a><br><sub>&#64;npetyaeva</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">56</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">251</td>
 <td><a href="https://github.com/t1p"><img src="https://avatars.githubusercontent.com/u/3396449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t1p"><b>Igor</b></a><br><sub>&#64;t1p</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">54</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">252</td>
 <td><a href="https://github.com/siarheikryutsou"><img src="https://avatars.githubusercontent.com/u/2047646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siarheikryutsou"><b>Sergey Krivtsov</b></a><br><sub>&#64;siarheikryutsou</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">39</td>
 <td><sub>Montenegro, Budva</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">253</td>
 <td><a href="https://github.com/elenadanchenkomn"><img src="https://avatars.githubusercontent.com/u/106665871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elenadanchenkomn"><b>Elena</b></a><br><sub>&#64;elenadanchenkomn</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">35</td>
 <td><sub>Montenegro , Bar</sub></td>
 </tr>
 <tr>
-<td align="right">253</td>
+<td align="right">254</td>
 <td><a href="https://github.com/jasminluka"><img src="https://avatars.githubusercontent.com/u/44578054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasminluka"><b>Jasmin Luka</b></a><br><sub>&#64;jasminluka</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">34</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">254</td>
+<td align="right">255</td>
 <td><a href="https://github.com/NDRBAX"><img src="https://avatars.githubusercontent.com/u/96124311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NDRBAX"><b>André Bax</b></a><br><sub>&#64;NDRBAX</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">34</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">255</td>
+<td align="right">256</td>
 <td><a href="https://github.com/ivcp"><img src="https://avatars.githubusercontent.com/u/38633663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivcp"><b>Ivan Perovic</b></a><br><sub>&#64;ivcp</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">32</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">256</td>
+<td align="right">257</td>
 <td><a href="https://github.com/jairdomingues"><img src="https://avatars.githubusercontent.com/u/677194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jairdomingues"><b>Jair Domingues</b></a><br><sub>&#64;jairdomingues</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">23</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">257</td>
+<td align="right">258</td>
 <td><a href="https://github.com/moklidia"><img src="https://avatars.githubusercontent.com/u/42300552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moklidia"><b>Lidia Mokevnina</b></a><br><sub>&#64;moklidia</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">20</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">258</td>
+<td align="right">259</td>
 <td><a href="https://github.com/sulejmanhoxha"><img src="https://avatars.githubusercontent.com/u/99233924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sulejmanhoxha"><b>Sulejman Hoxha</b></a><br><sub>&#64;sulejmanhoxha</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">20</td>
 <td><sub>Ulcinj, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">260</td>
 <td><a href="https://github.com/doktormacak"><img src="https://avatars.githubusercontent.com/u/76612905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doktormacak"><b>Andrija Oreskovic</b></a><br><sub>&#64;doktormacak</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">19</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">261</td>
 <td><a href="https://github.com/seapp88"><img src="https://avatars.githubusercontent.com/u/37223663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seapp88"><b>Evgenii Shpilka</b></a><br><sub>&#64;seapp88</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">10</td>
 <td><sub>Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">261</td>
-<td><a href="https://github.com/yyeusiyevich"><img src="https://avatars.githubusercontent.com/u/88186229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yyeusiyevich"><b>Yuliya Yeusiyevich</b></a><br><sub>&#64;yyeusiyevich</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">10</td>
-<td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">262</td>
@@ -2151,17 +2151,17 @@
 </tr>
 <tr>
 <td align="right">305</td>
+<td><a href="https://github.com/snusmuric"><img src="https://avatars.githubusercontent.com/u/1889180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snusmuric"><b>Sergey Boykov</b></a><br><sub>&#64;snusmuric</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">24</td>
+<td><sub>Podgorica, Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">306</td>
 <td><a href="https://github.com/ipoluianov"><img src="https://avatars.githubusercontent.com/u/5181684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ipoluianov"><b>Ivan Poluianov</b></a><br><sub>&#64;ipoluianov</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">23</td>
 <td><sub>Bar, Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">306</td>
-<td><a href="https://github.com/snusmuric"><img src="https://avatars.githubusercontent.com/u/1889180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snusmuric"><b>Sergey Boykov</b></a><br><sub>&#64;snusmuric</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">23</td>
-<td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">307</td>

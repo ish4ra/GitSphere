@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 24 Nov 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
+| 🟡 Provisional | **28** | 26 Nov 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
 
 </div>
 
@@ -71,8 +71,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bearavax"><img src="https://avatars.githubusercontent.com/u/79617465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bearavax"><b>bear</b></a><br><sub>&#64;bearavax · 10 followers</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">134</td>
+<td align="right"><b>132</b></td>
+<td align="right">107</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">7</td>
@@ -107,8 +107,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/PeterBetlem"><img src="https://avatars.githubusercontent.com/u/28719452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterBetlem"><b>Peter</b></a><br><sub>&#64;PeterBetlem · 12 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">41</td>
+<td align="right"><b>45</b></td>
+<td align="right">43</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>

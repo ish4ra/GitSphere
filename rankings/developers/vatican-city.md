@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">57</td>
+<td align="right"><b>36</b></td>
+<td align="right">63</td>
 <td><sub>Vatican</sub></td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/NOPR9D"><img src="https://avatars.githubusercontent.com/u/75882457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NOPR9D"><b>NOPR9D ☄️</b></a><br><sub>&#64;NOPR9D</sub></td>
-<td align="right"><b>16</b></td>
+<td align="right"><b>15</b></td>
 <td align="right">28</td>
 <td><sub>Vatican City State (Holy See)</sub></td>
 </tr>

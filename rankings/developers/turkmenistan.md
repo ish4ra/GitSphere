@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/vbauerster"><img src="https://avatars.githubusercontent.com/u/2206533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vbauerster"><b>Vladimir Bauer</b></a><br><sub>&#64;vbauerster</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">143</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/tachgurbanov"><img src="https://avatars.githubusercontent.com/u/67876841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tachgurbanov"><b>Kerim T.</b></a><br><sub>&#64;tachgurbanov</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">109</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>

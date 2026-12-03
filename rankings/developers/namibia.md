@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 24 Nov 2026 | <a href="../../data/developers/NA.json">JSON</a> |
+| 🟡 Provisional | **401** | 26 Nov 2026 | <a href="../../data/developers/NA.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/sekhubede"><img src="https://avatars.githubusercontent.com/u/43635891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sekhubede"><b>Michael Sekhubede</b></a><br><sub>&#64;sekhubede</sub></td>
-<td align="right"><b>88</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">14</td>
 <td><sub>Namibia</sub></td>
 </tr>
@@ -122,22 +122,22 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/KuberKode"><img src="https://avatars.githubusercontent.com/u/1797936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KuberKode"><b>Johan Strydom</b></a><br><sub>&#64;KuberKode</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">9</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Hilya02"><img src="https://avatars.githubusercontent.com/u/113698301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hilya02"><b>Hilya Ntinda Tuyakula</b></a><br><sub>&#64;Hilya02</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">69</td>
+<td><a href="https://github.com/Bettinalisah"><img src="https://avatars.githubusercontent.com/u/98906543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bettinalisah"><b>Bettinalisah</b></a><br><sub>&#64;Bettinalisah</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">7</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Bettinalisah"><img src="https://avatars.githubusercontent.com/u/98906543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bettinalisah"><b>Bettinalisah</b></a><br><sub>&#64;Bettinalisah</sub></td>
+<td><a href="https://github.com/Hilya02"><img src="https://avatars.githubusercontent.com/u/113698301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hilya02"><b>Hilya Ntinda Tuyakula</b></a><br><sub>&#64;Hilya02</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">7</td>
+<td align="right">69</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
@@ -172,13 +172,13 @@
 <td align="right">22</td>
 <td><a href="https://github.com/linusmanuel"><img src="https://avatars.githubusercontent.com/u/79695824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linusmanuel"><b>Joao Lino</b></a><br><sub>&#64;linusmanuel</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/FOXHOUND27"><img src="https://avatars.githubusercontent.com/u/72417453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FOXHOUND27"><b>Dalglish Lisulo</b></a><br><sub>&#64;FOXHOUND27</sub></td>
-<td align="right"><b>25</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td><sub>NAMIBIA</sub></td>
 </tr>
@@ -275,23 +275,23 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/FrancoisOKennedy"><img src="https://avatars.githubusercontent.com/u/165289985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancoisOKennedy"><b>Francois O&#39;Kennedy</b></a><br><sub>&#64;FrancoisOKennedy</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">2</td>
+<td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/axelmukwena"><img src="https://avatars.githubusercontent.com/u/20848898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axelmukwena"><b>Axel Mukwena</b></a><br><sub>&#64;axelmukwena</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">41</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/yaasoniii"><img src="https://avatars.githubusercontent.com/u/168900873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaasoniii"><b>Jason</b></a><br><sub>&#64;yaasoniii</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">11</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/FrancoisOKennedy"><img src="https://avatars.githubusercontent.com/u/165289985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancoisOKennedy"><b>Francois O&#39;Kennedy</b></a><br><sub>&#64;FrancoisOKennedy</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">2</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
@@ -387,10 +387,10 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/asenmwa"><img src="https://avatars.githubusercontent.com/u/20928020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asenmwa"><b>Asen Mwandemele</b></a><br><sub>&#64;asenmwa</sub></td>
+<td><a href="https://github.com/AKChumba"><img src="https://avatars.githubusercontent.com/u/152489710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AKChumba"><b>alvan</b></a><br><sub>&#64;AKChumba</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">17</td>
-<td><sub>Windhoek, Namibia</sub></td>
+<td align="right">22</td>
+<td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -415,10 +415,10 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/AKChumba"><img src="https://avatars.githubusercontent.com/u/152489710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AKChumba"><b>alvan</b></a><br><sub>&#64;AKChumba</sub></td>
+<td><a href="https://github.com/asenmwa"><img src="https://avatars.githubusercontent.com/u/20928020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asenmwa"><b>Asen Mwandemele</b></a><br><sub>&#64;asenmwa</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">22</td>
-<td><sub>Namibia</sub></td>
+<td align="right">17</td>
+<td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -527,66 +527,66 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/DeclanRiedel"><img src="https://avatars.githubusercontent.com/u/169495204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanRiedel"><b>Declan</b></a><br><sub>&#64;DeclanRiedel</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">24</td>
+<td><sub>Walvis Bay, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/black-tc"><img src="https://avatars.githubusercontent.com/u/44340576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/black-tc"><b>Tinashe Chifamba</b></a><br><sub>&#64;black-tc</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">14</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/pea94"><img src="https://avatars.githubusercontent.com/u/11080709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pea94"><b>Pea Ngesheya</b></a><br><sub>&#64;pea94</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td><sub>Namibia, Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/wiesnerbernard"><img src="https://avatars.githubusercontent.com/u/38321866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiesnerbernard"><b>Bernard Wiesner</b></a><br><sub>&#64;wiesnerbernard</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Ngatatue"><img src="https://avatars.githubusercontent.com/u/10843796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ngatatue"><b>Mate</b></a><br><sub>&#64;Ngatatue</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/hafeni212"><img src="https://avatars.githubusercontent.com/u/26458836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hafeni212"><b>hafeni212</b></a><br><sub>&#64;hafeni212</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Jason-Mendes"><img src="https://avatars.githubusercontent.com/u/67435959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jason-Mendes"><b>Jason-Mendes</b></a><br><sub>&#64;Jason-Mendes</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">24</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><a href="https://github.com/DeclanRiedel"><img src="https://avatars.githubusercontent.com/u/169495204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanRiedel"><b>Declan</b></a><br><sub>&#64;DeclanRiedel</sub></td>
+<td align="right">80</td>
+<td><a href="https://github.com/frans-nekongo"><img src="https://avatars.githubusercontent.com/u/83214738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frans-nekongo"><b>frans nekongo</b></a><br><sub>&#64;frans-nekongo</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">23</td>
-<td><sub>Walvis Bay, Namibia</sub></td>
+<td><sub>namibia,Africa</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/BlokXtech"><img src="https://avatars.githubusercontent.com/u/222630294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlokXtech"><b>khaikonda</b></a><br><sub>&#64;BlokXtech</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Namibia, Windhoek</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/frans-nekongo"><img src="https://avatars.githubusercontent.com/u/83214738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frans-nekongo"><b>frans nekongo</b></a><br><sub>&#64;frans-nekongo</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">22</td>
-<td><sub>namibia,Africa</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -730,121 +730,121 @@
 </tr>
 <tr>
 <td align="right">102</td>
+<td><a href="https://github.com/dumbld0re"><img src="https://avatars.githubusercontent.com/u/127593709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dumbld0re"><b>danny-miguel</b></a><br><sub>&#64;dumbld0re</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">8</td>
+<td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">103</td>
 <td><a href="https://github.com/DukeKempel"><img src="https://avatars.githubusercontent.com/u/14172094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DukeKempel"><b>DukeKempel</b></a><br><sub>&#64;DukeKempel</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/Patritious"><img src="https://avatars.githubusercontent.com/u/131716775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patritious"><b>Patrick Absai</b></a><br><sub>&#64;Patritious</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
+<td><a href="https://github.com/HafenaajeA"><img src="https://avatars.githubusercontent.com/u/54067423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HafenaajeA"><b>Almando</b></a><br><sub>&#64;HafenaajeA</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">2</td>
+<td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">106</td>
 <td><a href="https://github.com/freeman-ipumbu"><img src="https://avatars.githubusercontent.com/u/314159354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freeman-ipumbu"><b>Freeman Ipumbu</b></a><br><sub>&#64;freeman-ipumbu</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">40</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">107</td>
 <td><a href="https://github.com/wilwad"><img src="https://avatars.githubusercontent.com/u/685767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilwad"><b>William Sengdara</b></a><br><sub>&#64;wilwad</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">32</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">108</td>
 <td><a href="https://github.com/RobertBinneman"><img src="https://avatars.githubusercontent.com/u/957167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobertBinneman"><b>Robert Binneman</b></a><br><sub>&#64;RobertBinneman</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">19</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">109</td>
 <td><a href="https://github.com/sezare"><img src="https://avatars.githubusercontent.com/u/62470304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sezare"><b>Sezare Miguel</b></a><br><sub>&#64;sezare</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">16</td>
 <td><sub>Windhoek,Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">110</td>
 <td><a href="https://github.com/AnneryNdaundonya"><img src="https://avatars.githubusercontent.com/u/121715056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnneryNdaundonya"><b>Annery Ndaundonya</b></a><br><sub>&#64;AnneryNdaundonya</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">13</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">111</td>
 <td><a href="https://github.com/dmdmaasz6"><img src="https://avatars.githubusercontent.com/u/18368914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmdmaasz6"><b>Donovan Maasz</b></a><br><sub>&#64;dmdmaasz6</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">11</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">112</td>
 <td><a href="https://github.com/LukeCloete"><img src="https://avatars.githubusercontent.com/u/114778021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LukeCloete"><b>Luke Cloete</b></a><br><sub>&#64;LukeCloete</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">9</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
-<td><a href="https://github.com/dumbld0re"><img src="https://avatars.githubusercontent.com/u/127593709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dumbld0re"><b>danny-miguel</b></a><br><sub>&#64;dumbld0re</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">7</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/raminhossaini"><img src="https://avatars.githubusercontent.com/u/249256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raminhossaini"><b>Ramin Hossaini</b></a><br><sub>&#64;raminhossaini</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/Hilta-dev"><img src="https://avatars.githubusercontent.com/u/274907237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hilta-dev"><b>Hilta</b></a><br><sub>&#64;Hilta-dev</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><a href="https://github.com/AlexanderNdeumane"><img src="https://avatars.githubusercontent.com/u/52912402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexanderNdeumane"><b>Alexander</b></a><br><sub>&#64;AlexanderNdeumane</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/DavidMutenda"><img src="https://avatars.githubusercontent.com/u/33783401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidMutenda"><b>Mutenda Mutenda</b></a><br><sub>&#64;DavidMutenda</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Windhoek,Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><a href="https://github.com/Adam-Noa-Sivhute94"><img src="https://avatars.githubusercontent.com/u/103038669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adam-Noa-Sivhute94"><b>Adam Noa</b></a><br><sub>&#64;Adam-Noa-Sivhute94</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Windhoek,Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/FriedahFly"><img src="https://avatars.githubusercontent.com/u/47815092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FriedahFly"><b>Friedah Frans</b></a><br><sub>&#64;FriedahFly</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/HafenaajeA"><img src="https://avatars.githubusercontent.com/u/54067423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HafenaajeA"><b>Almando</b></a><br><sub>&#64;HafenaajeA</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
@@ -933,164 +933,164 @@
 </tr>
 <tr>
 <td align="right">131</td>
-<td><a href="https://github.com/andreaskudumo"><img src="https://avatars.githubusercontent.com/u/100163052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreaskudumo"><b>Andreas Kudumo</b></a><br><sub>&#64;andreaskudumo</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">4</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
 <td><a href="https://github.com/flory"><img src="https://avatars.githubusercontent.com/u/278536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flory"><b>flory</b></a><br><sub>&#64;flory</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">132</td>
 <td><a href="https://github.com/by-emberline"><img src="https://avatars.githubusercontent.com/u/246875575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/by-emberline"><b>Ester Shatipamba</b></a><br><sub>&#64;by-emberline</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">133</td>
 <td><a href="https://github.com/GabsM529"><img src="https://avatars.githubusercontent.com/u/36526692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GabsM529"><b>Gabriel Muteca</b></a><br><sub>&#64;GabsM529</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">134</td>
 <td><a href="https://github.com/kuchbestylin"><img src="https://avatars.githubusercontent.com/u/68732346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuchbestylin"><b>TAKUDZWA BRANDON KUCHERERA</b></a><br><sub>&#64;kuchbestylin</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">44</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">135</td>
 <td><a href="https://github.com/Schultzlm"><img src="https://avatars.githubusercontent.com/u/112007021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Schultzlm"><b>Schultz RL</b></a><br><sub>&#64;Schultzlm</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">33</td>
 <td><sub>Katima Mulilo, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">137</td>
+<td align="right">136</td>
 <td><a href="https://github.com/shadowasahel42"><img src="https://avatars.githubusercontent.com/u/202749955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadowasahel42"><b>Asahel Mutai</b></a><br><sub>&#64;shadowasahel42</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">30</td>
 <td><sub>WINDHOEK-NAMIBIA</sub></td>
 </tr>
 <tr>
-<td align="right">138</td>
+<td align="right">137</td>
 <td><a href="https://github.com/HKayumba"><img src="https://avatars.githubusercontent.com/u/84237371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HKayumba"><b>Honore Kayumba</b></a><br><sub>&#64;HKayumba</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">27</td>
 <td><sub>Windhoek/ Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">139</td>
-<td><a href="https://github.com/anselmo-martins"><img src="https://avatars.githubusercontent.com/u/73437905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anselmo-martins"><b>Anselmo Martins</b></a><br><sub>&#64;anselmo-martins</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">24</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">140</td>
+<td align="right">138</td>
 <td><a href="https://github.com/Jonaslk-97y"><img src="https://avatars.githubusercontent.com/u/91123777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jonaslk-97y"><b>Jonas Nghidengwa</b></a><br><sub>&#64;Jonaslk-97y</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">24</td>
 <td><sub>Windhoek Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">141</td>
+<td align="right">139</td>
+<td><a href="https://github.com/anselmo-martins"><img src="https://avatars.githubusercontent.com/u/73437905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anselmo-martins"><b>Anselmo Martins</b></a><br><sub>&#64;anselmo-martins</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">22</td>
+<td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">140</td>
 <td><a href="https://github.com/joe-sef"><img src="https://avatars.githubusercontent.com/u/28350860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joe-sef"><b>Josef Ipinge</b></a><br><sub>&#64;joe-sef</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">142</td>
+<td align="right">141</td>
 <td><a href="https://github.com/alisonKYoung"><img src="https://avatars.githubusercontent.com/u/75290000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alisonKYoung"><b>alisonKYoung</b></a><br><sub>&#64;alisonKYoung</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">143</td>
+<td align="right">142</td>
 <td><a href="https://github.com/GeoffreyTheDev"><img src="https://avatars.githubusercontent.com/u/182380618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeoffreyTheDev"><b>Geoffrey</b></a><br><sub>&#64;GeoffreyTheDev</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">144</td>
+<td align="right">143</td>
 <td><a href="https://github.com/mikemost"><img src="https://avatars.githubusercontent.com/u/5286151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikemost"><b>Michael Mutale</b></a><br><sub>&#64;mikemost</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">144</td>
 <td><a href="https://github.com/Aloys05"><img src="https://avatars.githubusercontent.com/u/221607326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aloys05"><b>Aloys05</b></a><br><sub>&#64;Aloys05</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>WIndhoek Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">145</td>
 <td><a href="https://github.com/Emanue13"><img src="https://avatars.githubusercontent.com/u/110607621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emanue13"><b>Emanuel Junior</b></a><br><sub>&#64;Emanue13</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">147</td>
+<td align="right">146</td>
 <td><a href="https://github.com/FideriaJT98"><img src="https://avatars.githubusercontent.com/u/44370424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FideriaJT98"><b>Fideria</b></a><br><sub>&#64;FideriaJT98</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Namibia, Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">148</td>
+<td align="right">147</td>
 <td><a href="https://github.com/ICON-XB"><img src="https://avatars.githubusercontent.com/u/181166121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ICON-XB"><b>Deon Kayele</b></a><br><sub>&#64;ICON-XB</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Windhoek Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">149</td>
+<td align="right">148</td>
 <td><a href="https://github.com/Descande"><img src="https://avatars.githubusercontent.com/u/40422566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Descande"><b>Diego HP Descande</b></a><br><sub>&#64;Descande</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Windhoek ,Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">149</td>
 <td><a href="https://github.com/amajuris-cpu"><img src="https://avatars.githubusercontent.com/u/230639955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amajuris-cpu"><b>Ama Uris</b></a><br><sub>&#64;amajuris-cpu</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">150</td>
 <td><a href="https://github.com/Donny-28"><img src="https://avatars.githubusercontent.com/u/72644408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donny-28"><b>Donnell Ngoma</b></a><br><sub>&#64;Donny-28</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">151</td>
 <td><a href="https://github.com/tangeniio"><img src="https://avatars.githubusercontent.com/u/66385331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tangeniio"><b>Leonardo Petrus</b></a><br><sub>&#64;tangeniio</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">152</td>
 <td><a href="https://github.com/xavyuno"><img src="https://avatars.githubusercontent.com/u/89986612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xavyuno"><b>xavier</b></a><br><sub>&#64;xavyuno</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">153</td>
+<td><a href="https://github.com/andreaskudumo"><img src="https://avatars.githubusercontent.com/u/100163052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreaskudumo"><b>Andreas Kudumo</b></a><br><sub>&#64;andreaskudumo</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">4</td>
+<td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">154</td>
@@ -1122,17 +1122,17 @@
 </tr>
 <tr>
 <td align="right">158</td>
+<td><a href="https://github.com/josephamwaalwa"><img src="https://avatars.githubusercontent.com/u/270463122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josephamwaalwa"><b>Joseph Amwaalwa</b></a><br><sub>&#64;josephamwaalwa</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">3</td>
+<td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">159</td>
 <td><a href="https://github.com/dmostert-gresham"><img src="https://avatars.githubusercontent.com/u/914502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmostert-gresham"><b>Divan Mostert</b></a><br><sub>&#64;dmostert-gresham</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">159</td>
-<td><a href="https://github.com/josephamwaalwa"><img src="https://avatars.githubusercontent.com/u/270463122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josephamwaalwa"><b>Joseph Amwaalwa</b></a><br><sub>&#64;josephamwaalwa</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">160</td>
@@ -1241,87 +1241,87 @@
 </tr>
 <tr>
 <td align="right">175</td>
-<td><a href="https://github.com/ImmanuelTenga95"><img src="https://avatars.githubusercontent.com/u/65827561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ImmanuelTenga95"><b>Immanuel Tenga Ntjamba</b></a><br><sub>&#64;ImmanuelTenga95</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">20</td>
-<td><sub>Eenhana, Ohangwena, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">176</td>
 <td><a href="https://github.com/TinoDCodes"><img src="https://avatars.githubusercontent.com/u/148287175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TinoDCodes"><b>Tinotenda Panashe Dauti</b></a><br><sub>&#64;TinoDCodes</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">20</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">177</td>
+<td align="right">176</td>
 <td><a href="https://github.com/imfromnam"><img src="https://avatars.githubusercontent.com/u/218005164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imfromnam"><b>Geraldo Dieterle</b></a><br><sub>&#64;imfromnam</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">19</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
+<td align="right">177</td>
+<td><a href="https://github.com/ImmanuelTenga95"><img src="https://avatars.githubusercontent.com/u/65827561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ImmanuelTenga95"><b>Immanuel Tenga Ntjamba</b></a><br><sub>&#64;ImmanuelTenga95</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">19</td>
+<td><sub>Eenhana, Ohangwena, Namibia</sub></td>
+</tr>
+<tr>
 <td align="right">178</td>
+<td><a href="https://github.com/MJNinja"><img src="https://avatars.githubusercontent.com/u/35722976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MJNinja"><b>Michael Jacobsen</b></a><br><sub>&#64;MJNinja</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">18</td>
+<td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">179</td>
 <td><a href="https://github.com/barletteM"><img src="https://avatars.githubusercontent.com/u/82427303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barletteM"><b>Barlette Makuwe</b></a><br><sub>&#64;barletteM</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">179</td>
-<td><a href="https://github.com/MJNinja"><img src="https://avatars.githubusercontent.com/u/35722976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MJNinja"><b>Michael Jacobsen</b></a><br><sub>&#64;MJNinja</sub></td>
+<td align="right">180</td>
+<td><a href="https://github.com/NelsonMandela-04"><img src="https://avatars.githubusercontent.com/u/179701603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NelsonMandela-04"><b>Okorie Tukwasichukwuobi Nelson</b></a><br><sub>&#64;NelsonMandela-04</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">180</td>
+<td align="right">181</td>
 <td><a href="https://github.com/dikuwa"><img src="https://avatars.githubusercontent.com/u/36168725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dikuwa"><b>Martin Mukoya</b></a><br><sub>&#64;dikuwa</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">15</td>
 <td><sub>swakopmund, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">181</td>
+<td align="right">182</td>
 <td><a href="https://github.com/Edna-Silva"><img src="https://avatars.githubusercontent.com/u/140239954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edna-Silva"><b>Edna Alexandre</b></a><br><sub>&#64;Edna-Silva</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">15</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">182</td>
+<td align="right">183</td>
 <td><a href="https://github.com/andriesdaniellouw"><img src="https://avatars.githubusercontent.com/u/180530096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andriesdaniellouw"><b>Daniël</b></a><br><sub>&#64;andriesdaniellouw</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
+<td align="right">184</td>
 <td><a href="https://github.com/baptista007"><img src="https://avatars.githubusercontent.com/u/29193964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baptista007"><b>Baptista Joao</b></a><br><sub>&#64;baptista007</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">184</td>
-<td><a href="https://github.com/NelsonMandela-04"><img src="https://avatars.githubusercontent.com/u/179701603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NelsonMandela-04"><b>Okorie Tukwasichukwuobi Nelson</b></a><br><sub>&#64;NelsonMandela-04</sub></td>
+<td align="right">185</td>
+<td><a href="https://github.com/dukejohannesA"><img src="https://avatars.githubusercontent.com/u/199587781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dukejohannesA"><b>Johannes Alfred</b></a><br><sub>&#64;dukejohannesA</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">186</td>
 <td><a href="https://github.com/venture-media"><img src="https://avatars.githubusercontent.com/u/232609951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/venture-media"><b>Venture Media</b></a><br><sub>&#64;venture-media</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">186</td>
-<td><a href="https://github.com/dukejohannesA"><img src="https://avatars.githubusercontent.com/u/199587781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dukejohannesA"><b>Johannes Alfred</b></a><br><sub>&#64;dukejohannesA</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">13</td>
-<td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">187</td>
@@ -1423,52 +1423,52 @@
 </tr>
 <tr>
 <td align="right">201</td>
+<td><a href="https://github.com/Herbertbuilds"><img src="https://avatars.githubusercontent.com/u/178770569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Herbertbuilds"><b>Herbert Jantjies</b></a><br><sub>&#64;Herbertbuilds</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">7</td>
+<td><sub>Namibia,Windhoek</sub></td>
+</tr>
+<tr>
+<td align="right">202</td>
 <td><a href="https://github.com/CotaBuzzuma"><img src="https://avatars.githubusercontent.com/u/22975794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CotaBuzzuma"><b>Nangolo Benson</b></a><br><sub>&#64;CotaBuzzuma</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
-<td><a href="https://github.com/Herbertbuilds"><img src="https://avatars.githubusercontent.com/u/178770569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Herbertbuilds"><b>Herbert Jantjies</b></a><br><sub>&#64;Herbertbuilds</sub></td>
+<td align="right">203</td>
+<td><a href="https://github.com/HuntressShivolo"><img src="https://avatars.githubusercontent.com/u/244774087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HuntressShivolo"><b>Laina Shivolo</b></a><br><sub>&#64;HuntressShivolo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
-<td><sub>Namibia,Windhoek</sub></td>
+<td><sub>Windhoek , Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">204</td>
 <td><a href="https://github.com/Leon2332"><img src="https://avatars.githubusercontent.com/u/150437885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leon2332"><b>Leon</b></a><br><sub>&#64;Leon2332</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">205</td>
 <td><a href="https://github.com/behrixzon"><img src="https://avatars.githubusercontent.com/u/111094045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/behrixzon"><b>Beh-Rixzon R. Anton</b></a><br><sub>&#64;behrixzon</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">206</td>
 <td><a href="https://github.com/cjb220971"><img src="https://avatars.githubusercontent.com/u/71228891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjb220971"><b>Clemens Josef Berndt</b></a><br><sub>&#64;cjb220971</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Namibia, Keetmanshoop</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">207</td>
 <td><a href="https://github.com/Dgen030"><img src="https://avatars.githubusercontent.com/u/184828622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dgen030"><b>Marius Nghinyengwa</b></a><br><sub>&#64;Dgen030</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">207</td>
-<td><a href="https://github.com/HuntressShivolo"><img src="https://avatars.githubusercontent.com/u/244774087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HuntressShivolo"><b>Laina Shivolo</b></a><br><sub>&#64;HuntressShivolo</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Windhoek , Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">208</td>
@@ -1766,17 +1766,17 @@
 </tr>
 <tr>
 <td align="right">250</td>
+<td><a href="https://github.com/dankies262-gif"><img src="https://avatars.githubusercontent.com/u/277351890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dankies262-gif"><b>dankies262-gif</b></a><br><sub>&#64;dankies262-gif</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">11</td>
+<td><sub>Windhoek-Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">251</td>
 <td><a href="https://github.com/erastus909"><img src="https://avatars.githubusercontent.com/u/35610114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erastus909"><b>erastusiilonga</b></a><br><sub>&#64;erastus909</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">251</td>
-<td><a href="https://github.com/dankies262-gif"><img src="https://avatars.githubusercontent.com/u/277351890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dankies262-gif"><b>dankies262-gif</b></a><br><sub>&#64;dankies262-gif</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Windhoek-Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">252</td>
@@ -1997,77 +1997,77 @@
 </tr>
 <tr>
 <td align="right">283</td>
-<td><a href="https://github.com/Fredyman100"><img src="https://avatars.githubusercontent.com/u/113782573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fredyman100"><b>Fredyman100</b></a><br><sub>&#64;Fredyman100</sub></td>
+<td><a href="https://github.com/Felicia-44"><img src="https://avatars.githubusercontent.com/u/202154268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Felicia-44"><b>Felisia Hafenanye</b></a><br><sub>&#64;Felicia-44</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">284</td>
-<td><a href="https://github.com/FritzNanab"><img src="https://avatars.githubusercontent.com/u/35369626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FritzNanab"><b>Fritz Nanab</b></a><br><sub>&#64;FritzNanab</sub></td>
+<td><a href="https://github.com/Fredyman100"><img src="https://avatars.githubusercontent.com/u/113782573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fredyman100"><b>Fredyman100</b></a><br><sub>&#64;Fredyman100</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">285</td>
+<td><a href="https://github.com/FritzNanab"><img src="https://avatars.githubusercontent.com/u/35369626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FritzNanab"><b>Fritz Nanab</b></a><br><sub>&#64;FritzNanab</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">286</td>
 <td><a href="https://github.com/leonardjkindongo"><img src="https://avatars.githubusercontent.com/u/134510463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonardjkindongo"><b>Jordan Indongo</b></a><br><sub>&#64;leonardjkindongo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">286</td>
+<td align="right">287</td>
 <td><a href="https://github.com/mulatiwa"><img src="https://avatars.githubusercontent.com/u/54354732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mulatiwa"><b>Mulatiwa Mwambwa</b></a><br><sub>&#64;mulatiwa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Africa/Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">287</td>
+<td align="right">288</td>
 <td><a href="https://github.com/tambak7"><img src="https://avatars.githubusercontent.com/u/237510350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tambak7"><b>Tambak7</b></a><br><sub>&#64;tambak7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">288</td>
+<td align="right">289</td>
 <td><a href="https://github.com/01alicia03"><img src="https://avatars.githubusercontent.com/u/126119740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/01alicia03"><b>Tjeripo Alicia Rukoro</b></a><br><sub>&#64;01alicia03</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">289</td>
+<td align="right">290</td>
 <td><a href="https://github.com/Arrrosec"><img src="https://avatars.githubusercontent.com/u/121930428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arrrosec"><b>Liandro</b></a><br><sub>&#64;Arrrosec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Windheok,Khomas,Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">290</td>
+<td align="right">291</td>
 <td><a href="https://github.com/clone0100"><img src="https://avatars.githubusercontent.com/u/207158430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clone0100"><b>Hacker&#95;03</b></a><br><sub>&#64;clone0100</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">291</td>
+<td align="right">292</td>
 <td><a href="https://github.com/dylanDA23"><img src="https://avatars.githubusercontent.com/u/83214778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dylanDA23"><b>Dylan Diergaardt</b></a><br><sub>&#64;dylanDA23</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">292</td>
-<td><a href="https://github.com/Echo-Erastusvoidx"><img src="https://avatars.githubusercontent.com/u/176236815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Echo-Erastusvoidx"><b>Erastus</b></a><br><sub>&#64;Echo-Erastusvoidx</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Namibia</sub></td>
-</tr>
-<tr>
 <td align="right">293</td>
-<td><a href="https://github.com/Felicia-44"><img src="https://avatars.githubusercontent.com/u/202154268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Felicia-44"><b>Felisia Hafenanye</b></a><br><sub>&#64;Felicia-44</sub></td>
+<td><a href="https://github.com/Echo-Erastusvoidx"><img src="https://avatars.githubusercontent.com/u/176236815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Echo-Erastusvoidx"><b>Erastus</b></a><br><sub>&#64;Echo-Erastusvoidx</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Namibia</sub></td>
@@ -2459,360 +2459,360 @@
 </tr>
 <tr>
 <td align="right">349</td>
+<td><a href="https://github.com/mvd2390"><img src="https://avatars.githubusercontent.com/u/51529450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvd2390"><b>Mark</b></a><br><sub>&#64;mvd2390</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">350</td>
 <td><a href="https://github.com/ReganPret"><img src="https://avatars.githubusercontent.com/u/217767025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReganPret"><b>Regan Pretorius</b></a><br><sub>&#64;ReganPret</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Windhoek Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">350</td>
+<td align="right">351</td>
 <td><a href="https://github.com/ShowBizz95"><img src="https://avatars.githubusercontent.com/u/252143496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShowBizz95"><b>Rabbitman</b></a><br><sub>&#64;ShowBizz95</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Namibia, Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">351</td>
+<td align="right">352</td>
 <td><a href="https://github.com/081Vernon"><img src="https://avatars.githubusercontent.com/u/219795001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/081Vernon"><b>Sal3000</b></a><br><sub>&#64;081Vernon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">352</td>
+<td align="right">353</td>
 <td><a href="https://github.com/218124112"><img src="https://avatars.githubusercontent.com/u/115626177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/218124112"><b>Alastair Ellitson</b></a><br><sub>&#64;218124112</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">353</td>
+<td align="right">354</td>
 <td><a href="https://github.com/224086960-Antonio"><img src="https://avatars.githubusercontent.com/u/310567494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/224086960-Antonio"><b>2240860960&#64;nust.na</b></a><br><sub>&#64;224086960-Antonio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia, windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">354</td>
+<td align="right">355</td>
 <td><a href="https://github.com/224086960Antonio"><img src="https://avatars.githubusercontent.com/u/336530965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/224086960Antonio"><b>Mimoso.M.Antonio</b></a><br><sub>&#64;224086960Antonio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia, Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">355</td>
+<td align="right">356</td>
 <td><a href="https://github.com/225043629-Hamutumbangela"><img src="https://avatars.githubusercontent.com/u/323935243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/225043629-Hamutumbangela"><b>Hero</b></a><br><sub>&#64;225043629-Hamutumbangela</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">356</td>
+<td align="right">357</td>
 <td><a href="https://github.com/225183056-Tashiya"><img src="https://avatars.githubusercontent.com/u/309037304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/225183056-Tashiya"><b>Beatrice Tashiya</b></a><br><sub>&#64;225183056-Tashiya</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">357</td>
+<td align="right">358</td>
 <td><a href="https://github.com/226031934mengela-willem"><img src="https://avatars.githubusercontent.com/u/296638400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/226031934mengela-willem"><b>Mengela L.N.willem</b></a><br><sub>&#64;226031934mengela-willem</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">358</td>
+<td align="right">359</td>
 <td><a href="https://github.com/260143456"><img src="https://avatars.githubusercontent.com/u/314645895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/260143456"><b>JOEL N. ABNEL</b></a><br><sub>&#64;260143456</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">359</td>
+<td align="right">360</td>
 <td><a href="https://github.com/ACRYLIC8292"><img src="https://avatars.githubusercontent.com/u/82940702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACRYLIC8292"><b>Festus Daniel</b></a><br><sub>&#64;ACRYLIC8292</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">360</td>
+<td align="right">361</td>
 <td><a href="https://github.com/Alexandria-dev444"><img src="https://avatars.githubusercontent.com/u/233050818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexandria-dev444"><b>Hilma Negodhi</b></a><br><sub>&#64;Alexandria-dev444</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">361</td>
+<td align="right">362</td>
 <td><a href="https://github.com/Alu-crl"><img src="https://avatars.githubusercontent.com/u/221389372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alu-crl"><b>aluminus bronze</b></a><br><sub>&#64;Alu-crl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>namibia</sub></td>
 </tr>
 <tr>
-<td align="right">362</td>
+<td align="right">363</td>
 <td><a href="https://github.com/asapblackyn"><img src="https://avatars.githubusercontent.com/u/67923186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asapblackyn"><b>Asap Black</b></a><br><sub>&#64;asapblackyn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">363</td>
+<td align="right">364</td>
 <td><a href="https://github.com/beatha"><img src="https://avatars.githubusercontent.com/u/22813437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beatha"><b>Beatha Shilongo</b></a><br><sub>&#64;beatha</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">364</td>
+<td align="right">365</td>
 <td><a href="https://github.com/beaven91"><img src="https://avatars.githubusercontent.com/u/26754730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beaven91"><b>Beaven</b></a><br><sub>&#64;beaven91</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">365</td>
+<td align="right">366</td>
 <td><a href="https://github.com/BlakeNghishekwa"><img src="https://avatars.githubusercontent.com/u/181101020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlakeNghishekwa"><b>Blake Nghishekwa</b></a><br><sub>&#64;BlakeNghishekwa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">366</td>
+<td align="right">367</td>
 <td><a href="https://github.com/boeran"><img src="https://avatars.githubusercontent.com/u/4706704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boeran"><b>Sneeu Storm</b></a><br><sub>&#64;boeran</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">367</td>
+<td align="right">368</td>
 <td><a href="https://github.com/BrainyMonkeyTuts"><img src="https://avatars.githubusercontent.com/u/12934124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrainyMonkeyTuts"><b>BrainyMonkey</b></a><br><sub>&#64;BrainyMonkeyTuts</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">368</td>
+<td align="right">369</td>
 <td><a href="https://github.com/BraViza"><img src="https://avatars.githubusercontent.com/u/114870113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BraViza"><b>Urvine Landsberg</b></a><br><sub>&#64;BraViza</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">369</td>
+<td align="right">370</td>
 <td><a href="https://github.com/ceciliauusiku"><img src="https://avatars.githubusercontent.com/u/185852467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceciliauusiku"><b>Cecilia12</b></a><br><sub>&#64;ceciliauusiku</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">370</td>
+<td align="right">371</td>
 <td><a href="https://github.com/Cornkamwi"><img src="https://avatars.githubusercontent.com/u/218515492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cornkamwi"><b>Cornkamwi Paragon Technologies cc</b></a><br><sub>&#64;Cornkamwi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">371</td>
+<td align="right">372</td>
 <td><a href="https://github.com/Cryptorianx"><img src="https://avatars.githubusercontent.com/u/67413080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cryptorianx"><b>Takumi</b></a><br><sub>&#64;Cryptorianx</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">372</td>
+<td align="right">373</td>
 <td><a href="https://github.com/CuriosityCornerCC"><img src="https://avatars.githubusercontent.com/u/309044386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CuriosityCornerCC"><b>Curiosity Corner</b></a><br><sub>&#64;CuriosityCornerCC</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">373</td>
+<td align="right">374</td>
 <td><a href="https://github.com/cyberninjablack"><img src="https://avatars.githubusercontent.com/u/80858200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberninjablack"><b>Sammy &quot;CyberNinja&quot; Senzii</b></a><br><sub>&#64;cyberninjablack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Walvis Bay, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">374</td>
+<td align="right">375</td>
 <td><a href="https://github.com/DaanLikkewaan"><img src="https://avatars.githubusercontent.com/u/145390365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaanLikkewaan"><b>Daan&#95;Likkewaan</b></a><br><sub>&#64;DaanLikkewaan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">375</td>
+<td align="right">376</td>
 <td><a href="https://github.com/dawidkellerman-zz"><img src="https://avatars.githubusercontent.com/u/14790842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawidkellerman-zz"><b>Dawid Kellerman</b></a><br><sub>&#64;dawidkellerman-zz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">376</td>
+<td align="right">377</td>
 <td><a href="https://github.com/DaylitePayPal"><img src="https://avatars.githubusercontent.com/u/337126992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaylitePayPal"><b>Daylite Digital PayPal AI Hackathon</b></a><br><sub>&#64;DaylitePayPal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">377</td>
+<td align="right">378</td>
 <td><a href="https://github.com/deMoivre8"><img src="https://avatars.githubusercontent.com/u/93686882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deMoivre8"><b>Barnabas Amakali</b></a><br><sub>&#64;deMoivre8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Ongwediva, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">378</td>
+<td align="right">379</td>
 <td><a href="https://github.com/Deusecsmachina"><img src="https://avatars.githubusercontent.com/u/103079173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deusecsmachina"><b>Deusecsmachina</b></a><br><sub>&#64;Deusecsmachina</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>ongwediva, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">379</td>
+<td align="right">380</td>
 <td><a href="https://github.com/DJ-Khama"><img src="https://avatars.githubusercontent.com/u/74600024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DJ-Khama"><b>DJ-Khama</b></a><br><sub>&#64;DJ-Khama</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">380</td>
+<td align="right">381</td>
 <td><a href="https://github.com/dougnation"><img src="https://avatars.githubusercontent.com/u/25329109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dougnation"><b>dougnation</b></a><br><sub>&#64;dougnation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>namibia,windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">381</td>
+<td align="right">382</td>
 <td><a href="https://github.com/DRMDV"><img src="https://avatars.githubusercontent.com/u/30113867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DRMDV"><b>Michael D Venter</b></a><br><sub>&#64;DRMDV</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">382</td>
+<td align="right">383</td>
 <td><a href="https://github.com/dunbloodor"><img src="https://avatars.githubusercontent.com/u/106762510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunbloodor"><b>Flaviano José</b></a><br><sub>&#64;dunbloodor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek-Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">383</td>
+<td align="right">384</td>
 <td><a href="https://github.com/enzofx327"><img src="https://avatars.githubusercontent.com/u/142810317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enzofx327"><b>OMWENE PSYCHE DAMIAN NEKUNYA</b></a><br><sub>&#64;enzofx327</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">384</td>
+<td align="right">385</td>
 <td><a href="https://github.com/esnkuoh"><img src="https://avatars.githubusercontent.com/u/113297881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esnkuoh"><b>Emmanuel Simon Nkuoh</b></a><br><sub>&#64;esnkuoh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">385</td>
+<td align="right">386</td>
 <td><a href="https://github.com/EsterNdeshi"><img src="https://avatars.githubusercontent.com/u/49958787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EsterNdeshi"><b>ndeshi&#95;the&#95;agent</b></a><br><sub>&#64;EsterNdeshi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">386</td>
+<td align="right">387</td>
 <td><a href="https://github.com/etoombari06-ship-it"><img src="https://avatars.githubusercontent.com/u/251796486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/etoombari06-ship-it"><b>Etoo Mbari</b></a><br><sub>&#64;etoombari06-ship-it</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia, Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">387</td>
+<td align="right">388</td>
 <td><a href="https://github.com/fkornelius"><img src="https://avatars.githubusercontent.com/u/203039036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fkornelius"><b>Fillemon Kornelius</b></a><br><sub>&#64;fkornelius</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek,Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">388</td>
+<td align="right">389</td>
 <td><a href="https://github.com/Gitbotta"><img src="https://avatars.githubusercontent.com/u/99561314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gitbotta"><b>Jean-Pierre Bottazzoli</b></a><br><sub>&#64;Gitbotta</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">389</td>
+<td align="right">390</td>
 <td><a href="https://github.com/GShithub"><img src="https://avatars.githubusercontent.com/u/116274006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GShithub"><b>Gabes</b></a><br><sub>&#64;GShithub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">390</td>
+<td align="right">391</td>
 <td><a href="https://github.com/Haikali678"><img src="https://avatars.githubusercontent.com/u/226993323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Haikali678"><b>Joseph Nantuluka Haikali</b></a><br><sub>&#64;Haikali678</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">391</td>
+<td align="right">392</td>
 <td><a href="https://github.com/hermannkuschke"><img src="https://avatars.githubusercontent.com/u/13273739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hermannkuschke"><b>Hermann Kuschke</b></a><br><sub>&#64;hermannkuschke</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">392</td>
+<td align="right">393</td>
 <td><a href="https://github.com/holoogdeveloper"><img src="https://avatars.githubusercontent.com/u/14124599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holoogdeveloper"><b>Holoog</b></a><br><sub>&#64;holoogdeveloper</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">393</td>
+<td align="right">394</td>
 <td><a href="https://github.com/iamjackypop"><img src="https://avatars.githubusercontent.com/u/40228249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamjackypop"><b>Jacky Pop</b></a><br><sub>&#64;iamjackypop</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">394</td>
+<td align="right">395</td>
 <td><a href="https://github.com/IconicStarboy"><img src="https://avatars.githubusercontent.com/u/84661714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IconicStarboy"><b>Elijah Jones</b></a><br><sub>&#64;IconicStarboy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">395</td>
+<td align="right">396</td>
 <td><a href="https://github.com/iivilho"><img src="https://avatars.githubusercontent.com/u/7572230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iivilho"><b>iivilho</b></a><br><sub>&#64;iivilho</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">396</td>
+<td align="right">397</td>
 <td><a href="https://github.com/iographics51"><img src="https://avatars.githubusercontent.com/u/289162462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iographics51"><b>IOGRAPHICS</b></a><br><sub>&#64;iographics51</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>NAMIBIA</sub></td>
 </tr>
 <tr>
-<td align="right">397</td>
+<td align="right">398</td>
 <td><a href="https://github.com/k-bozzaz"><img src="https://avatars.githubusercontent.com/u/12243389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-bozzaz"><b>k-bozzaz</b></a><br><sub>&#64;k-bozzaz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>namibia</sub></td>
 </tr>
 <tr>
-<td align="right">398</td>
+<td align="right">399</td>
 <td><a href="https://github.com/monika442"><img src="https://avatars.githubusercontent.com/u/224785961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monika442"><b>MONIKA N DAVID</b></a><br><sub>&#64;monika442</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">399</td>
-<td><a href="https://github.com/mvd2390"><img src="https://avatars.githubusercontent.com/u/51529450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvd2390"><b>Mark</b></a><br><sub>&#64;mvd2390</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">400</td>

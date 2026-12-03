@@ -71,8 +71,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/RichardVBoi"><img src="https://avatars.githubusercontent.com/u/192209989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardVBoi"><b>Richard Panama Vaalotu</b></a><br><sub>&#64;RichardVBoi · 1 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">70</td>
+<td align="right"><b>89</b></td>
+<td align="right">69</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

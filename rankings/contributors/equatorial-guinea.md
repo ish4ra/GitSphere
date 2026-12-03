@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>23 Nov 2025</b> to <b>23 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>03 Dec 2025</b> to <b>03 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -44,18 +44,18 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/barsie"><img src="https://avatars.githubusercontent.com/u/62159229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barsie"><b>Sirineo Barila</b></a><br><sub>&#64;barsie · 0 followers</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">79</td>
-<td align="right">11</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">24</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/cdoaweb"><img src="https://avatars.githubusercontent.com/u/78503384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdoaweb"><b>Carlos Daniel Ondo Angue</b></a><br><sub>&#64;cdoaweb · 2 followers</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">80</td>
-<td align="right">3</td>
+<td align="right"><b>82</b></td>
+<td align="right">78</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

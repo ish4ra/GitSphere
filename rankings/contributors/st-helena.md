@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 26 Nov 2026 | <a href="../../data/contributors/SH.json">JSON</a> |
+| 🟡 Provisional | **10** | 26 Nov 2026 | <a href="../../data/contributors/SH.json">JSON</a> |
 
 </div>
 
@@ -107,15 +107,6 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/HaiderSultan4Aptech"><img src="https://avatars.githubusercontent.com/u/182908019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaiderSultan4Aptech"><b>Haider</b></a><br><sub>&#64;HaiderSultan4Aptech · 1 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/selenegough"><img src="https://avatars.githubusercontent.com/u/94616675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selenegough"><b>Selene Gough</b></a><br><sub>&#64;selenegough · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

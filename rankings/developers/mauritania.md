@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/drBenanyMM"><img src="https://avatars.githubusercontent.com/u/9400070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drBenanyMM"><b>Dr. EL BENANY Mohamed Mahmoud</b></a><br><sub>&#64;drBenanyMM</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><sub>Noukchott, Mauritania</sub></td>
 </tr>
 <tr>

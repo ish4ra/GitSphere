@@ -39,14 +39,14 @@
 <td align="right">3</td>
 <td><img src="https://github.com/alcaeus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alcaeus/mongo-php-adapter"><b>alcaeus/mongo-php-adapter</b></a><br><sub>:link: &#91;Deprecated&#93; Adapter to provide ext-mongo interface on top of mongo-php-library</sub></td>
 <td align="right"><b>464</b></td>
-<td align="right">129</td>
+<td align="right">128</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/SiZapPaaiGwat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io"><b>SiZapPaaiGwat/inhuman-cpc.github.io</b></a><br><sub>我的博客</sub></td>
-<td align="right"><b>430</b></td>
-<td align="right">91</td>
+<td align="right"><b>429</b></td>
+<td align="right">90</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab"><b>yuvraj108c/4k-video-upscaler-colab</b></a><br><sub>Upscale your videos up to 4k on free google colab using Real-ESRGAN</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">28</td>
 <td>Jupyter Notebook</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **287** | 24 Nov 2026 | <a href="../../data/developers/MM.json">JSON</a> |
+| 🟡 Provisional | **287** | 25 Nov 2026 | <a href="../../data/developers/MM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg</sub></td>
-<td align="right"><b>4,388</b></td>
+<td align="right"><b>4,394</b></td>
 <td align="right">107</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -212,22 +212,22 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Zai-52"><img src="https://avatars.githubusercontent.com/u/77395208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zai-52"><b>Zaw Ye Htet</b></a><br><sub>&#64;Zai-52</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">10</td>
-<td><sub>Yangon</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/stevenay"><img src="https://avatars.githubusercontent.com/u/6089226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevenay"><b>Nay Lin Aung</b></a><br><sub>&#64;stevenay</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">51</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>
+<td align="right">29</td>
+<td><a href="https://github.com/Zai-52"><img src="https://avatars.githubusercontent.com/u/77395208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zai-52"><b>Zaw Ye Htet</b></a><br><sub>&#64;Zai-52</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">10</td>
+<td><sub>Yangon</sub></td>
+</tr>
+<tr>
 <td align="right">30</td>
 <td><a href="https://github.com/ko-htut"><img src="https://avatars.githubusercontent.com/u/27004428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ko-htut"><b>Ko Htut</b></a><br><sub>&#64;ko-htut</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">652</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/MrZXN777"><img src="https://avatars.githubusercontent.com/u/182260354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrZXN777"><b>zxn</b></a><br><sub>&#64;MrZXN777</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td><sub>myanmar</sub></td>
 </tr>

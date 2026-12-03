@@ -268,31 +268,31 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/pinheiroanifa5"><img src="https://avatars.githubusercontent.com/u/63198620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinheiroanifa5"><b>Anifa Pinheiro</b></a><br><sub>&#64;pinheiroanifa5</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">66</td>
-<td><sub>cabo verde</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/marovski"><img src="https://avatars.githubusercontent.com/u/26163837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marovski"><b>Marovski</b></a><br><sub>&#64;marovski</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">38</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/isecmar-paulo"><img src="https://avatars.githubusercontent.com/u/76059240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isecmar-paulo"><b>Paulo Ads Silva</b></a><br><sub>&#64;isecmar-paulo</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">32</td>
 <td><sub>Mindelo, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Mell-B2"><img src="https://avatars.githubusercontent.com/u/304657841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mell-B2"><b>Melissa Baptista</b></a><br><sub>&#64;Mell-B2</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">5</td>
 <td><sub>Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/pinheiroanifa5"><img src="https://avatars.githubusercontent.com/u/63198620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinheiroanifa5"><b>Anifa Pinheiro</b></a><br><sub>&#64;pinheiroanifa5</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">66</td>
+<td><sub>cabo verde</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -956,7 +956,7 @@
 <td align="right">134</td>
 <td><a href="https://github.com/DJNBats"><img src="https://avatars.githubusercontent.com/u/114605070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DJNBats"><b>Dalton</b></a><br><sub>&#64;DJNBats</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Cabo Verde, São Vicente</sub></td>
 </tr>
 <tr>
@@ -3047,7 +3047,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 431 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 8 of 120 in round 1.
+- **Location discovery:** term 11 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

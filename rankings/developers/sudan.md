@@ -1117,7 +1117,7 @@
 <td align="right">157</td>
 <td><a href="https://github.com/John-Tongun"><img src="https://avatars.githubusercontent.com/u/99638425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/John-Tongun"><b>John Tongun Wani</b></a><br><sub>&#64;John-Tongun</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><sub>Juba South Sudan</sub></td>
 </tr>
 <tr>

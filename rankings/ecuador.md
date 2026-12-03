@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 29 Nov 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **55** | 29 Nov 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -31,21 +31,21 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite"><b>jxlarrea/kiosk-satellite</b></a><br><sub>Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the gro…</sub></td>
-<td align="right"><b>3,088</b></td>
-<td align="right">104</td>
+<td align="right"><b>3,179</b></td>
+<td align="right">106</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Carlos487.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carlos487/awesome-wpf"><b>Carlos487/awesome-wpf</b></a><br><sub>A collection of awesome WPF resources, libraries and UI controls.</sub></td>
-<td align="right"><b>2,177</b></td>
-<td align="right">209</td>
+<td align="right"><b>2,176</b></td>
+<td align="right">210</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/bayasdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayasdev/envycontrol"><b>bayasdev/envycontrol</b></a> <sub>archived</sub><br><sub>Easy GPU switching for Nvidia Optimus laptops under Linux</sub></td>
-<td align="right"><b>1,876</b></td>
+<td align="right"><b>1,875</b></td>
 <td align="right">119</td>
 <td>Python</td>
 </tr>
@@ -254,38 +254,38 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/darwin-morocho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwin-morocho/flutter-facebook-auth"><b>darwin-morocho/flutter-facebook-auth</b></a><br><sub>A flutter plugin to add login with facebook in your flutter app</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">219</td>
-<td>Objective-C</td>
+<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/fzf-checkout.vim"><b>stsewd/fzf-checkout.vim</b></a><br><sub>Manage branches and tags with fzf</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">17</td>
+<td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/darwin-morocho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwin-morocho/flutter-facebook-auth"><b>darwin-morocho/flutter-facebook-auth</b></a><br><sub>A flutter plugin to add login with facebook in your flutter app</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">218</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/olabini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olabini/paipr"><b>olabini/paipr</b></a><br><sub>Paradigms of Artificial Intelligence Programming (in Ruby)</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">19</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/fzf-checkout.vim"><b>stsewd/fzf-checkout.vim</b></a><br><sub>Manage branches and tags with fzf</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">17</td>
-<td>Vim Script</td>
-</tr>
-<tr>
 <td align="right">37</td>
-<td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/react-native-update-apk"><b>mikehardy/react-native-update-apk</b></a><br><sub>Update apk from non-play store servers, and update ios from app store in React Native.</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">58</td>
-<td>Java</td>
+<td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">8</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">6</td>
-<td>Rust</td>
+<td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/react-native-update-apk"><b>mikehardy/react-native-update-apk</b></a><br><sub>Update apk from non-play store servers, and update ios from app store in React Native.</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">61</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -378,6 +378,34 @@
 <td align="right">77</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/Yomalex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yomalex/MuEmu"><b>Yomalex/MuEmu</b></a><br><sub>C# MuOnline Server Implementation for support multiple client version now aims to Season 16 Kor</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">83</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/DoxWeb"><b>Darkmux/DoxWeb</b></a><br><sub>Herramienta de Doxing que utiliza varios sitios web.</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">24</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/duzhi5368.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duzhi5368/AwesomeAllInOne"><b>duzhi5368/AwesomeAllInOne</b></a><br><sub>Sort.</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">49</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/johnbalvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnbalvin/pyairbnb"><b>johnbalvin/pyairbnb</b></a><br><sub>Airbnb scraper made in Python</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">48</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,7 +414,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 156 stars; 51 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 150 stars; 55 attributed candidates are tracked.
 - 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

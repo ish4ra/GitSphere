@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 30 Nov 2026 | <a href="../../data/contributors/BL.json">JSON</a> |
+| 🟢 Published | **7** | 30 Nov 2026 | <a href="../../data/contributors/BL.json">JSON</a> |
 
 </div>
 
@@ -68,14 +68,32 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/Morrian144"><img src="https://avatars.githubusercontent.com/u/200026279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morrian144"><b>Morrian</b></a><br><sub>&#64;Morrian144 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/stbarthvilla"><img src="https://avatars.githubusercontent.com/u/349344691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stbarthvilla"><b>St Barth Villa</b></a><br><sub>&#64;stbarthvilla · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 13 of 15 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 15 of 15 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 02 Dec 2026.

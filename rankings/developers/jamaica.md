@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/trevoirwilliams"><img src="https://avatars.githubusercontent.com/u/4762283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevoirwilliams"><b>Trevoir Williams</b></a><br><sub>&#64;trevoirwilliams</sub></td>
-<td align="right"><b>1,478</b></td>
+<td align="right"><b>1,477</b></td>
 <td align="right">96</td>
 <td><sub>Jamaica</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntfargo"><img src="https://avatars.githubusercontent.com/u/32229490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntfargo"><b>Nathan Fargo</b></a><br><sub>&#64;ntfargo</sub></td>
-<td align="right"><b>454</b></td>
+<td align="right"><b>455</b></td>
 <td align="right">9</td>
 <td><sub>Silent Hill</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/Frulko"><img src="https://avatars.githubusercontent.com/u/1645157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frulko"><b>Guillaume Dumoulin</b></a><br><sub>&#64;Frulko</sub></td>
 <td align="right"><b>175</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><sub>In the Alps</sub></td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/JamarTG"><img src="https://avatars.githubusercontent.com/u/71823011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamarTG"><b>The Biscuit</b></a><br><sub>&#64;JamarTG</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>

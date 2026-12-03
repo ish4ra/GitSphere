@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 28 Nov 2026 | <a href="../data/TT.json">JSON</a> |
+| 🟡 Provisional | **28** | 29 Nov 2026 | <a href="../data/TT.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/Linux-Bash-Commands"><b>trinib/Linux-Bash-Commands</b></a><br><sub>:godmode: Ultimate list of Linux bash commands, cheatsheets and resources</sub></td>
-<td align="right"><b>4,186</b></td>
-<td align="right">318</td>
+<td align="right"><b>4,185</b></td>
+<td align="right">317</td>
 <td>—</td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/nagwww.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nagwww/s3-leaks"><b>nagwww/s3-leaks</b></a><br><sub>List of S3 Hacks</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>466</b></td>
 <td align="right">51</td>
 <td>Python</td>
 </tr>
@@ -226,7 +226,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 159 stars; 28 attributed candidates are tracked.
-- 67 multi-repository owners are queued for expansion.
+- 65 multi-repository owners are queued for expansion.
 - **Location discovery:** term 3 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

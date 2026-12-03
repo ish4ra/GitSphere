@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 24 Nov 2026 | <a href="../../data/developers/GT.json">JSON</a> |
+| 🟡 Provisional | **410** | 25 Nov 2026 | <a href="../../data/developers/GT.json">JSON</a> |
 
 </div>
 
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/GlendyT"><img src="https://avatars.githubusercontent.com/u/130596452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GlendyT"><b>Glendy Tuyuc</b></a><br><sub>&#64;GlendyT</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">113</td>
 <td><sub>Guatemala</sub></td>
 </tr>

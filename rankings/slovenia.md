@@ -66,28 +66,28 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/tomaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomaz/appledoc"><b>tomaz/appledoc</b></a><br><sub>Objective-c code Apple style documentation set generator.</sub></td>
-<td align="right"><b>4,176</b></td>
+<td align="right"><b>4,178</b></td>
 <td align="right">643</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/graphql-shield"><b>maticzav/graphql-shield</b></a><br><sub>🛡 A GraphQL tool to ease the creation of permission layer.</sub></td>
-<td align="right"><b>3,575</b></td>
+<td align="right"><b>3,574</b></td>
 <td align="right">188</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/filips123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filips123/PWAsForFirefox"><b>filips123/PWAsForFirefox</b></a><br><sub>A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox</sub></td>
-<td align="right"><b>3,167</b></td>
+<td align="right"><b>3,172</b></td>
 <td align="right">77</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/matejlatin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matejlatin/Gutenberg"><b>matejlatin/Gutenberg</b></a><br><sub>A meaningful web typography starter kit.</sub></td>
-<td align="right"><b>2,841</b></td>
+<td align="right"><b>2,840</b></td>
 <td align="right">147</td>
 <td>SCSS</td>
 </tr>
@@ -101,28 +101,28 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/CANopenNode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CANopenNode/CANopenNode"><b>CANopenNode/CANopenNode</b></a><br><sub>CANopen protocol stack</sub></td>
-<td align="right"><b>2,059</b></td>
-<td align="right">825</td>
+<td align="right"><b>2,065</b></td>
+<td align="right">826</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/gatsby-starter-decap-cms"><b>decaporg/gatsby-starter-decap-cms</b></a><br><sub>Example Gatsby + Decap CMS project</sub></td>
 <td align="right"><b>2,041</b></td>
-<td align="right">936</td>
+<td align="right">935</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/luksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luksa/kubernetes-in-action"><b>luksa/kubernetes-in-action</b></a><br><sub>Code from the Kubernetes in Action book</sub></td>
-<td align="right"><b>1,985</b></td>
+<td align="right"><b>1,984</b></td>
 <td align="right">1,484</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ambrop72.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ambrop72/badvpn"><b>ambrop72/badvpn</b></a> <sub>archived</sub><br><sub>NCD scripting language, tun2socks proxifier, P2P VPN</sub></td>
-<td align="right"><b>1,925</b></td>
+<td align="right"><b>1,924</b></td>
 <td align="right">650</td>
 <td>C</td>
 </tr>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/pavlin-policar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pavlin-policar/openTSNE"><b>pavlin-policar/openTSNE</b></a><br><sub>Extensible, parallel implementations of t-SNE</sub></td>
 <td align="right"><b>1,626</b></td>
-<td align="right">183</td>
+<td align="right">185</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -662,7 +662,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/biasvariancelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biasvariancelabs/aitlas"><b>biasvariancelabs/aitlas</b></a><br><sub>AiTLAS implements state-of-the-art AI methods for exploratory and predictive analysis of satellite images.</sub></td>
 <td align="right"><b>232</b></td>
-<td align="right">43</td>
+<td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -688,37 +688,37 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/blazsolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazsolar/HorizontalPicker"><b>blazsolar/HorizontalPicker</b></a><br><sub>Android widget allowing user to select one item from set of them by swiping left and right.</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">79</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><img src="https://github.com/zbejas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zbejas/portarius"><b>zbejas/portarius</b></a> <sub>archived</sub><br><sub>Portarius is a free, open-source, cross-platform mobile app that allows you to manage your Portainer sessions.</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">22</td>
 <td>Dart</td>
 </tr>
 <tr>
+<td align="right">97</td>
+<td><img src="https://github.com/blazsolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazsolar/HorizontalPicker"><b>blazsolar/HorizontalPicker</b></a><br><sub>Android widget allowing user to select one item from set of them by swiping left and right.</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">79</td>
+<td>Java</td>
+</tr>
+<tr>
 <td align="right">98</td>
+<td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/ink-table"><b>maticzav/ink-table</b></a><br><sub>📐A table component for Ink.</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">36</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/sbelak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sbelak/huri"><b>sbelak/huri</b></a><br><sub>Tools for the lazy data scientist</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">16</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/timkmecl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timkmecl/codegpt"><b>timkmecl/codegpt</b></a><br><sub>VSCode extension that allows you to use GPT3 inside the IDE</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">68</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/ink-table"><b>maticzav/ink-table</b></a><br><sub>📐A table component for Ink.</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">36</td>
+<td><img src="https://github.com/timkmecl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timkmecl/codegpt"><b>timkmecl/codegpt</b></a><br><sub>VSCode extension that allows you to use GPT3 inside the IDE</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">68</td>
 <td>TypeScript</td>
 </tr>
 </tbody>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 226 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 224 stars; 150 attributed candidates are tracked.
 - 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

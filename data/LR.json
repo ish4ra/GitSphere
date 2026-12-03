@@ -5,13 +5,13 @@
 "country": {"code":"LR","name":"Liberia","slug":"liberia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":865,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":135,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":3,"terms":42,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":865,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":134,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":3,"terms":42,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk3MjU2MDY1","name":"livingstyleguide","nameWithOwner":"livingstyleguide/livingstyleguide","url":"https://github.com/livingstyleguide/livingstyleguide","description":"Easily create front-end style guides with Markdown and Sass/SCSS.","stars":866,"forks":81,"primaryLanguage":"Ruby","license":{"spdxId":"NOASSERTION"},"createdAt":"2012-12-20T10:38:38Z","pushedAt":"2019-10-24T16:57:44Z","archived":false,"owner":{"login":"livingstyleguide","name":"LivingStyleGuide","type":"Organization","url":"https://github.com/livingstyleguide","location":"Sasstown","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-30"},
   {"rank":2,"id":"R_kgDOGLA3vg","name":"biliDownloader_GUI","nameWithOwner":"JimmyLiang-lzm/biliDownloader_GUI","url":"https://github.com/JimmyLiang-lzm/biliDownloader_GUI","description":"B站视频下载程序，BiliBili视频下载器，支持下载B站视频、交互\\互动视频，支持下载区域限制视频资源。Bili Downloader GUI Program for Stable.😊","stars":865,"forks":73,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-10-06T12:24:40Z","pushedAt":"2023-04-07T00:34:09Z","archived":false,"owner":{"login":"JimmyLiang-lzm","name":"Jimmy Liang","type":"User","url":"https://github.com/JimmyLiang-lzm","location":"BUAA","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "04bb58f567cffbee",
-"updatedAt": "2026-12-02T16:22:57.579Z",
+"contentHash": "79a6b71962cacf3a",
+"updatedAt": "2026-12-03T18:50:46.597Z",
 "verifiedOn": "2026-11-30",
-"generatedAt": "2026-12-02T16:22:57.579Z"
+"generatedAt": "2026-12-03T18:50:46.597Z"
 }

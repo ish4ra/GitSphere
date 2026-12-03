@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/php-developer-roadmap"><b>thecodeholic/php-developer-roadmap</b></a><br><sub>This is PHP Developer Roadmap</sub></td>
 <td align="right"><b>3,644</b></td>
-<td align="right">749</td>
+<td align="right">748</td>
 <td>—</td>
 </tr>
 <tr>
@@ -58,17 +58,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/Stichoza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stichoza/google-translate-php"><b>Stichoza/google-translate-php</b></a><br><sub>🔤 Free Google Translate API PHP Package. Translates totally free of charge.</sub></td>
-<td align="right"><b>1,942</b></td>
-<td align="right">384</td>
-<td>PHP</td>
+<td><img src="https://github.com/malbiruk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malbiruk/driftwm"><b>malbiruk/driftwm</b></a><br><sub>A trackpad-first infinite canvas Wayland compositor.</sub></td>
+<td align="right"><b>1,956</b></td>
+<td align="right">86</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/malbiruk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malbiruk/driftwm"><b>malbiruk/driftwm</b></a><br><sub>A trackpad-first infinite canvas Wayland compositor.</sub></td>
-<td align="right"><b>1,941</b></td>
-<td align="right">85</td>
-<td>Rust</td>
+<td><img src="https://github.com/Stichoza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stichoza/google-translate-php"><b>Stichoza/google-translate-php</b></a><br><sub>🔤 Free Google Translate API PHP Package. Translates totally free of charge.</sub></td>
+<td align="right"><b>1,942</b></td>
+<td align="right">383</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ViktorUJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViktorUJ/cks"><b>ViktorUJ/cks</b></a><br><sub>Open-source Platform for learning kubernetes and aws eks and preparation for for Certified Kubernetes exams (CKA ,CKS ,…</sub></td>
-<td align="right"><b>1,703</b></td>
+<td align="right"><b>1,708</b></td>
 <td align="right">343</td>
 <td>Shell</td>
 </tr>
@@ -283,14 +283,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/DZakh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DZakh/sury"><b>DZakh/sury</b></a><br><sub>🧬 Schema for everything - faster than hand-written code.</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>495</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Babunashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Babunashvili/Books-To-Read-Before-You-Die"><b>Babunashvili/Books-To-Read-Before-You-Die</b></a></td>
-<td align="right"><b>476</b></td>
+<td align="right"><b>477</b></td>
 <td align="right">182</td>
 <td>—</td>
 </tr>
@@ -304,14 +304,14 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/H2xDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/H2xDev/GodotVMF"><b>H2xDev/GodotVMF</b></a><br><sub>Run Valve Hammer (VMF) maps in Godot Engine</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">17</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/asmyshlyaev177.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmyshlyaev177/state-in-url"><b>asmyshlyaev177/state-in-url</b></a><br><sub>Store any user state in query parameters; imagine JSON in a browser URL, while keeping types and structure of data, e.g…</sub></td>
-<td align="right"><b>419</b></td>
+<td align="right"><b>420</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
@@ -598,7 +598,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. Devil Music: a full player for the YouTube Music catalog and your own files, with…</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
@@ -611,17 +611,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/evansvl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evansvl/vless-shopbot"><b>evansvl/vless-shopbot</b></a><br><sub>Telegram бот для автоматической продажи VLESS VPN из панели 3x-ui</sub></td>
-<td align="right"><b>222</b></td>
+<td><img src="https://github.com/Max-Starling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Max-Starling/Notes"><b>Max-Starling/Notes</b></a><br><sub>My notes about programming and everything related</sub></td>
+<td align="right"><b>223</b></td>
 <td align="right">49</td>
-<td>Python</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/Max-Starling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Max-Starling/Notes"><b>Max-Starling/Notes</b></a><br><sub>My notes about programming and everything related</sub></td>
+<td><img src="https://github.com/evansvl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evansvl/vless-shopbot"><b>evansvl/vless-shopbot</b></a><br><sub>Telegram бот для автоматической продажи VLESS VPN из панели 3x-ui</sub></td>
 <td align="right"><b>222</b></td>
-<td align="right">49</td>
-<td>—</td>
+<td align="right">48</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -641,13 +641,13 @@
 <td align="right">89</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/fest"><b>DimiMikadze/fest</b></a><br><sub>SaaS boilerplate built with Node.js &amp; React.</sub></td>
 <td align="right"><b>208</b></td>
-<td align="right">22</td>
+<td align="right">20</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/GiLight2D"><b>NullTale/GiLight2D</b></a><br><sub>⚪ Experimental ✨ 2D Raytracing for Unity Urp</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
@@ -729,9 +729,9 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 188 stars; 117 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 188 stars; 120 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 167 in round 1.
+- **Location discovery:** term 15 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

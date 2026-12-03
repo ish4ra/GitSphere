@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 29 Nov 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **30** | 29 Nov 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 
@@ -123,13 +123,13 @@
 <td align="right">15</td>
 <td><img src="https://github.com/mcofie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcofie/Tik-Tok-App-Clone-Flutter"><b>mcofie/Tik-Tok-App-Clone-Flutter</b></a><br><sub>A clone of the TikTok App using Flutter.</sub></td>
 <td align="right"><b>220</b></td>
-<td align="right">103</td>
+<td align="right">102</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/urdadx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urdadx/librelinks"><b>urdadx/librelinks</b></a><br><sub>an opensource link in bio platform for everyone 🪄</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">66</td>
 <td>JavaScript</td>
 </tr>
@@ -210,6 +210,27 @@
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/KenBroTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KenBroTech/Django-Inventory-Management-System"><b>KenBroTech/Django-Inventory-Management-System</b></a><br><sub>This is a Django Inventory Management System Web Application. This course contains the basics of Django to intermediary…</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">106</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/okamototk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okamototk/jqm-mobile-bookmark-bubble"><b>okamototk/jqm-mobile-bookmark-bubble</b></a><br><sub>Bookmark Bubble to suggest clink webpage to home screen (Support jQuery Mobile)</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">61</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner"><b>heyOnuoha/golang-boilerplate-beginner</b></a><br><sub>A production-ready boilerplate demonstrating clean architecture with layered design (handlers, services, repositories),…</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">34</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -218,7 +239,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 27 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 150 stars; 30 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

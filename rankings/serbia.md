@@ -52,28 +52,28 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/oblac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oblac/jodd"><b>oblac/jodd</b></a><br><sub>Jodd! Lightweight. Java. Zero dependencies. Use what you like.</sub></td>
-<td align="right"><b>4,036</b></td>
+<td align="right"><b>4,033</b></td>
 <td align="right">711</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DotNet-Developer-Roadmap"><b>milanm/DotNet-Developer-Roadmap</b></a><br><sub>The comprehensive .NET Developer Roadmap for 2026 by seniority level.</sub></td>
-<td align="right"><b>3,772</b></td>
-<td align="right">439</td>
+<td align="right"><b>3,775</b></td>
+<td align="right">440</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/pamburus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamburus/hl"><b>pamburus/hl</b></a><br><sub>A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format.</sub></td>
-<td align="right"><b>3,342</b></td>
-<td align="right">71</td>
+<td align="right"><b>3,345</b></td>
+<td align="right">86</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/slevithan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevithan/xregexp"><b>slevithan/xregexp</b></a><br><sub>Extended JavaScript regular expressions</sub></td>
-<td align="right"><b>3,325</b></td>
+<td align="right"><b>3,326</b></td>
 <td align="right">275</td>
 <td>JavaScript</td>
 </tr>
@@ -81,14 +81,14 @@
 <td align="right">9</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/hakchi2"><b>ClusterM/hakchi2</b></a> <sub>archived</sub><br><sub>Tool that allows you to add more games to your NES/SNES Classic Mini. WARNING: hakchi2 is no longer supported. Please u…</sub></td>
 <td align="right"><b>2,925</b></td>
-<td align="right">481</td>
+<td align="right">482</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/orangehill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangehill/iseed"><b>orangehill/iseed</b></a><br><sub>Laravel Inverse Seed Generator</sub></td>
-<td align="right"><b>2,894</b></td>
-<td align="right">385</td>
+<td align="right"><b>2,893</b></td>
+<td align="right">384</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/raylib-go"><b>gen2brain/raylib-go</b></a><br><sub>Go bindings for raylib, a simple and easy-to-use library to enjoy videogames programming.</sub></td>
-<td align="right"><b>2,580</b></td>
+<td align="right"><b>2,585</b></td>
 <td align="right">211</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/dreikanter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreikanter/ruby-bookmarks"><b>dreikanter/ruby-bookmarks</b></a><br><sub>Ruby and Ruby on Rails bookmarks collection</sub></td>
-<td align="right"><b>2,306</b></td>
+<td align="right"><b>2,305</b></td>
 <td align="right">340</td>
 <td>—</td>
 </tr>
@@ -123,43 +123,43 @@
 <td align="right">15</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-ui"><b>kristijanhusak/vim-dadbod-ui</b></a><br><sub>Simple UI for https://github.com/tpope/vim-dadbod</sub></td>
 <td align="right"><b>2,060</b></td>
-<td align="right">139</td>
+<td align="right">140</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nklmilojevic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nklmilojevic/sofka"><b>nklmilojevic/sofka</b></a><br><sub>A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.</sub></td>
-<td align="right"><b>1,930</b></td>
-<td align="right">86</td>
+<td align="right"><b>1,946</b></td>
+<td align="right">89</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/toorshia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toorshia/justgage"><b>toorshia/justgage</b></a><br><sub>JustGage is a handy JavaScript plugin for generating and animating nice &amp; clean dashboard gauges. It is based on Raphaë…</sub></td>
 <td align="right"><b>1,891</b></td>
-<td align="right">452</td>
+<td align="right">451</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Arturus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arturus/kaggle-web-traffic"><b>Arturus/kaggle-web-traffic</b></a><br><sub>1st place solution</sub></td>
-<td align="right"><b>1,849</b></td>
+<td align="right"><b>1,850</b></td>
 <td align="right">654</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox-contrib"><b>morhetz/gruvbox-contrib</b></a><br><sub>Ports of the gruvbox colorscheme</sub></td>
+<td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/beeep"><b>gen2brain/beeep</b></a><br><sub>Go cross-platform library for sending desktop notifications, alerts and beeps</sub></td>
 <td align="right"><b>1,779</b></td>
-<td align="right">348</td>
-<td>SCSS</td>
+<td align="right">104</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/beeep"><b>gen2brain/beeep</b></a><br><sub>Go cross-platform library for sending desktop notifications, alerts and beeps</sub></td>
+<td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox-contrib"><b>morhetz/gruvbox-contrib</b></a><br><sub>Ports of the gruvbox colorscheme</sub></td>
 <td align="right"><b>1,778</b></td>
-<td align="right">104</td>
-<td>Go</td>
+<td align="right">349</td>
+<td>SCSS</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/proxifyre"><b>wiresock/proxifyre</b></a><br><sub>ProxiFyre: A Windows SOCKS5 proxifier leveraging NDISAPI to transparently route TCP and UDP traffic on a per-app basis.</sub></td>
-<td align="right"><b>1,686</b></td>
-<td align="right">133</td>
+<td align="right"><b>1,700</b></td>
+<td align="right">134</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/vydd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vydd/sketch"><b>vydd/sketch</b></a><br><sub>A Common Lisp framework for the creation of electronic art, visual design, game prototyping, game making, computer grap…</sub></td>
-<td align="right"><b>1,503</b></td>
+<td align="right"><b>1,504</b></td>
 <td align="right">67</td>
 <td>Common Lisp</td>
 </tr>
@@ -676,7 +676,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/mudroljub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mudroljub/programming-quotes-api"><b>mudroljub/programming-quotes-api</b></a><br><sub>Programming Quotes API for open source projects.</sub></td>
 <td align="right"><b>506</b></td>
-<td align="right">71</td>
+<td align="right">70</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/mrven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrven/Blender-Texel-Density-Checker"><b>mrven/Blender-Texel-Density-Checker</b></a><br><sub>Blender Addon: Texel Density Checker</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 464 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 465 stars; 150 attributed candidates are tracked.
 - 1 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

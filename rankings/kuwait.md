@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 29 Nov 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **30** | 29 Nov 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp"><b>NYAN-x-CAT/AsyncRAT-C-Sharp</b></a><br><sub>Open-Source Remote Administration Tool For Windows C# (RAT)</sub></td>
-<td align="right"><b>3,096</b></td>
-<td align="right">863</td>
+<td align="right"><b>3,100</b></td>
+<td align="right">862</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/arabcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabcoders/watchstate"><b>arabcoders/watchstate</b></a><br><sub>Self-hosted service to sync your plex, jellyfin and emby play state. without relying on 3rd-party external services.</sub></td>
-<td align="right"><b>1,622</b></td>
+<td align="right"><b>1,623</b></td>
 <td align="right">31</td>
 <td>PHP</td>
 </tr>
@@ -224,6 +224,13 @@
 <td align="right">16</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/selmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selmux/Alhasawi-ICS-OT-Security-projetcs"><b>selmux/Alhasawi-ICS-OT-Security-projetcs</b></a><br><sub>ICS security resources</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">31</td>
+<td>Lua</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,8 +239,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 165 stars; 29 attributed candidates are tracked.
-- 64 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 153 stars; 30 attributed candidates are tracked.
+- 59 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

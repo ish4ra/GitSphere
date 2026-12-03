@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/google-play-scraper"><b>facundoolano/google-play-scraper</b></a><br><sub>Node.js scraper to get data from Google Play</sub></td>
-<td align="right"><b>3,012</b></td>
+<td align="right"><b>3,014</b></td>
 <td align="right">725</td>
 <td>JavaScript</td>
 </tr>
@@ -164,15 +164,15 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/fuzzysearch"><b>bevacqua/fuzzysearch</b></a><br><sub>:crystal&#95;ball: Tiny and blazing-fast fuzzy search in JavaScript</sub></td>
-<td align="right"><b>2,737</b></td>
+<td align="right"><b>2,736</b></td>
 <td align="right">84</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/gmoral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmoral/Books"><b>gmoral/Books</b></a></td>
-<td align="right"><b>2,232</b></td>
-<td align="right">630</td>
+<td align="right"><b>2,236</b></td>
+<td align="right">631</td>
 <td>—</td>
 </tr>
 <tr>
@@ -192,15 +192,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/snowarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowarch/iNiR"><b>snowarch/iNiR</b></a><br><sub>// A Shell // now with less bloat and more stuff!</sub></td>
-<td align="right"><b>2,000</b></td>
-<td align="right">116</td>
+<td align="right"><b>2,014</b></td>
+<td align="right">119</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ambxst"><b>Axenide/Ambxst</b></a><br><sub>An Axtremely customizable shell.</sub></td>
-<td align="right"><b>1,903</b></td>
-<td align="right">129</td>
+<td align="right"><b>1,915</b></td>
+<td align="right">130</td>
 <td>QML</td>
 </tr>
 <tr>
@@ -213,36 +213,36 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/deepch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deepch/RTSPtoWebRTC"><b>deepch/RTSPtoWebRTC</b></a><br><sub>RTSP to WebRTC use Pion WebRTC</sub></td>
-<td align="right"><b>1,788</b></td>
-<td align="right">447</td>
+<td align="right"><b>1,789</b></td>
+<td align="right">446</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/cosme12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cosme12/SimpleCoin"><b>cosme12/SimpleCoin</b></a><br><sub>Just a really simple, insecure and incomplete implementation of a blockchain for a cryptocurrency made in Python as edu…</sub></td>
-<td align="right"><b>1,780</b></td>
+<td align="right"><b>1,781</b></td>
 <td align="right">388</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/goncy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goncy/interview-challenges"><b>goncy/interview-challenges</b></a><br><sub>A set of interview challenges excercises</sub></td>
-<td align="right"><b>1,760</b></td>
+<td align="right"><b>1,761</b></td>
 <td align="right">451</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/ecode"><b>SpartanJ/ecode</b></a><br><sub>Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance.</sub></td>
-<td align="right"><b>1,709</b></td>
-<td align="right">32</td>
+<td align="right"><b>1,710</b></td>
+<td align="right">33</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/deepch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deepch/RTSPtoWeb"><b>deepch/RTSPtoWeb</b></a><br><sub>RTSP Stream to WebBrowser</sub></td>
 <td align="right"><b>1,702</b></td>
-<td align="right">394</td>
+<td align="right">393</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/fbht"><b>chinoogawa/fbht</b></a><br><sub>Facebook Hacking Tool</sub></td>
-<td align="right"><b>1,639</b></td>
+<td align="right"><b>1,641</b></td>
 <td align="right">496</td>
 <td>Python</td>
 </tr>
@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/neitanod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neitanod/forceutf8"><b>neitanod/forceutf8</b></a><br><sub>PHP Class Encoding featuring popular Encoding::toUTF8() function --formerly known as forceUTF8()-- that fixes mixed enc…</sub></td>
 <td align="right"><b>1,627</b></td>
-<td align="right">352</td>
+<td align="right">351</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -284,13 +284,13 @@
 <td align="right">38</td>
 <td><img src="https://github.com/jknack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jknack/handlebars.java"><b>jknack/handlebars.java</b></a><br><sub>Logic-less and semantic Mustache templates with Java</sub></td>
 <td align="right"><b>1,564</b></td>
-<td align="right">403</td>
+<td align="right">405</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ax-Shell"><b>Axenide/Ax-Shell</b></a> <sub>archived</sub><br><sub>A hackable shell for Hyprland, powered by Fabric.</sub></td>
-<td align="right"><b>1,561</b></td>
+<td align="right"><b>1,560</b></td>
 <td align="right">128</td>
 <td>Python</td>
 </tr>

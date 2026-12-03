@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/shahednasser"><img src="https://avatars.githubusercontent.com/u/27354907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahednasser"><b>Shahed Nasser</b></a><br><sub>&#64;shahednasser</sub></td>
-<td align="right"><b>2,908</b></td>
+<td align="right"><b>2,906</b></td>
 <td align="right">146</td>
 <td><sub>Aaramoun, Lebanon</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 29 Nov 2026 | <a href="../data/SS.json">JSON</a> |
+| 🟡 Provisional | **9** | 29 Nov 2026 | <a href="../data/SS.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/in0finite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/in0finite/SanAndreasUnity"><b>in0finite/SanAndreasUnity</b></a><br><sub>Open source reimplementation of GTA San Andreas game engine in Unity</sub></td>
-<td align="right"><b>2,720</b></td>
-<td align="right">483</td>
+<td align="right"><b>2,725</b></td>
+<td align="right">489</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -77,6 +77,13 @@
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/TamilanBotsZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro"><b>TamilanBotsZ/AwesomeFilterPro</b></a><br><sub>💌 AutoFilter Bot With Url Shortner Repo 🤑 Not Like Other Repo&#39;s 🤪 This Is Different 😇 Atleast Use One Time This Rep…</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">327</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -85,8 +92,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 156 stars; 8 attributed candidates are tracked.
-- 141 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 149 stars; 9 attributed candidates are tracked.
+- 139 multi-repository owners are queued for expansion.
 - **Location discovery:** term 8 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

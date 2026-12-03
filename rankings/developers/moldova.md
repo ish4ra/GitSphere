@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/face-hh"><img src="https://avatars.githubusercontent.com/u/69168154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/face-hh"><b>Face</b></a><br><sub>&#64;face-hh</sub></td>
-<td align="right"><b>2,301</b></td>
+<td align="right"><b>2,302</b></td>
 <td align="right">40</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/vmihailenco"><img src="https://avatars.githubusercontent.com/u/290976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmihailenco"><b>Vladimir Mihailenco</b></a><br><sub>&#64;vmihailenco</sub></td>
-<td align="right"><b>1,381</b></td>
+<td align="right"><b>1,379</b></td>
 <td align="right">74</td>
 <td><sub>Moldova</sub></td>
 </tr>
@@ -303,17 +303,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/evisoft"><img src="https://avatars.githubusercontent.com/u/664064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evisoft"><b>Vitalie Esanu</b></a><br><sub>&#64;evisoft</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">135</td>
+<td><sub>Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/uoxiu"><img src="https://avatars.githubusercontent.com/u/4772240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uoxiu"><b>Nicolae Godina</b></a><br><sub>&#64;uoxiu</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">13</td>
 <td><sub>Moldova, Chișinău</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/evisoft"><img src="https://avatars.githubusercontent.com/u/664064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evisoft"><b>Vitalie Esanu</b></a><br><sub>&#64;evisoft</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">135</td>
-<td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

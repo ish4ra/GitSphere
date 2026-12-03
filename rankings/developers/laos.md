@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/TheBrown"><img src="https://avatars.githubusercontent.com/u/16058602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheBrown"><b>Saleumsack Keoboualay</b></a><br><sub>&#64;TheBrown</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>46</b></td>
 <td align="right">144</td>
 <td><sub>Vientiane,Laos</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 29 Nov 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **35** | 29 Nov 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuesax-next"><b>lusaxweb/vuesax-next</b></a><br><sub>Vuesax v4: framework components for Vuejs</sub></td>
-<td align="right"><b>1,849</b></td>
+<td align="right"><b>1,846</b></td>
 <td align="right">188</td>
 <td>Vue</td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/fine-cmdline.nvim"><b>VonHeikemen/fine-cmdline.nvim</b></a><br><sub>Enter ex-commands in a nice floating input.</sub></td>
-<td align="right"><b>491</b></td>
+<td align="right"><b>492</b></td>
 <td align="right">6</td>
 <td>Lua</td>
 </tr>
@@ -252,6 +252,20 @@
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/ingeniasoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ingeniasoftware/luthier-ci"><b>ingeniasoftware/luthier-ci</b></a><br><sub>Improved routing, middleware support, authentication tools and more for CodeIgniter 3 framework</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">36</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/DIEGO-OFC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DIEGO-OFC/ShadowBot-MD"><b>DIEGO-OFC/ShadowBot-MD</b></a><br><sub>&#91;👋🏻&#93; 𝙱𝙸𝙴𝙽𝚅𝙴𝙽𝙸𝙳𝙾 𝙰𝙻 𝚁𝙴𝙿𝙾𝚂𝙸𝚃𝙾𝚁𝙸𝙾 𝙾𝙵𝙸𝙲𝙸𝙰𝙻 𝙳𝙴 Shadow-Bot-MD, 𝙰𝙿𝙾𝚈𝙰𝙼𝙴.𝙳𝙴𝙹𝙰𝙽𝙳�…</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">196</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,7 +274,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 160 stars; 33 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 149 stars; 35 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

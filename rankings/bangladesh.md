@@ -66,78 +66,78 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/arikchakma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikchakma/maily.to"><b>arikchakma/maily.to</b></a><br><sub>Craft beautiful emails effortlessly with Maily, the powerful email editor that ensures impeccable communication across…</sub></td>
-<td align="right"><b>4,014</b></td>
-<td align="right">251</td>
+<td align="right"><b>4,022</b></td>
+<td align="right">260</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/nexphisher"><b>htr-tech/nexphisher</b></a> <sub>archived</sub><br><sub>Advanced Phishing tool</sub></td>
-<td align="right"><b>3,978</b></td>
-<td align="right">652</td>
+<td align="right"><b>3,989</b></td>
+<td align="right">656</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/Iconify"><b>Mahmud0808/Iconify</b></a><br><sub>Iconify lets you customize your Android 12+ device easily. Change icons, colors, shapes, and even the notification pane…</sub></td>
-<td align="right"><b>3,286</b></td>
-<td align="right">156</td>
+<td align="right"><b>3,299</b></td>
+<td align="right">157</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/darkprinx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkprinx/break-the-ice-with-python"><b>darkprinx/break-the-ice-with-python</b></a><br><sub>100+ Python exercises for beginners in 24 days, with hints and solutions explained in different ways</sub></td>
-<td align="right"><b>3,163</b></td>
-<td align="right">1,499</td>
+<td align="right"><b>3,166</b></td>
+<td align="right">1,498</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/palahsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palahsu/DDoS-Ripper"><b>palahsu/DDoS-Ripper</b></a><br><sub>DDos Ripper a Distributable Denied-of-Service (DDOS) attack server that cuts off targets or surrounding infrastructure…</sub></td>
-<td align="right"><b>3,044</b></td>
-<td align="right">700</td>
+<td align="right"><b>3,049</b></td>
+<td align="right">701</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/changeweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/changeweb/Unifiedtransform"><b>changeweb/Unifiedtransform</b></a><br><sub>A school management Software</sub></td>
-<td align="right"><b>3,006</b></td>
+<td align="right"><b>3,009</b></td>
 <td align="right">1,289</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/robi56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robi56/Deep-Learning-for-Recommendation-Systems"><b>robi56/Deep-Learning-for-Recommendation-Systems</b></a><br><sub>This repository contains Deep Learning based articles , paper and repositories for Recommender Systems</sub></td>
-<td align="right"><b>2,892</b></td>
+<td align="right"><b>2,893</b></td>
 <td align="right">691</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/ColorBlendr"><b>Mahmud0808/ColorBlendr</b></a><br><sub>An Android app for customizing Material You colors on devices with Android 12+. It lets you tweak accent colors, backgr…</sub></td>
-<td align="right"><b>2,658</b></td>
+<td align="right"><b>2,670</b></td>
 <td align="right">66</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/arifszn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arifszn/gitprofile"><b>arifszn/gitprofile</b></a><br><sub>🚀 Create and publish a GitHub-synced portfolio by just providing your GitHub username.</sub></td>
-<td align="right"><b>2,328</b></td>
-<td align="right">2,155</td>
+<td align="right"><b>2,331</b></td>
+<td align="right">2,153</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/neurobin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neurobin/shc"><b>neurobin/shc</b></a><br><sub>Shell script compiler</sub></td>
-<td align="right"><b>2,260</b></td>
+<td align="right"><b>2,262</b></td>
 <td align="right">373</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Hasnayeen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hasnayeen/invobook"><b>Hasnayeen/invobook</b></a><br><sub>Self-hosted app for Time Tracking, Invoice Generation, Project &amp; Client Management, built with Laravel &amp; Filament.</sub></td>
-<td align="right"><b>2,233</b></td>
-<td align="right">606</td>
+<td align="right"><b>2,234</b></td>
+<td align="right">607</td>
 <td>Blade</td>
 </tr>
 <tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/MunifTanjim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MunifTanjim/nui.nvim"><b>MunifTanjim/nui.nvim</b></a><br><sub>UI Component Library for Neovim.</sub></td>
-<td align="right"><b>2,134</b></td>
+<td align="right"><b>2,135</b></td>
 <td align="right">85</td>
 <td>Lua</td>
 </tr>
@@ -163,30 +163,30 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/ZhFahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhFahim/anchor"><b>ZhFahim/anchor</b></a><br><sub>Offline first, self hostable note taking application</sub></td>
+<td align="right"><b>1,859</b></td>
+<td align="right">79</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/thesabbir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thesabbir/simple-line-icons"><b>thesabbir/simple-line-icons</b></a><br><sub>Simple and Minimal Line Icons</sub></td>
-<td align="right"><b>1,857</b></td>
+<td align="right"><b>1,856</b></td>
 <td align="right">811</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/eendroroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eendroroy/alacritty-theme"><b>eendroroy/alacritty-theme</b></a> <sub>archived</sub><br><sub>Collection of Alacritty color schemes</sub></td>
 <td align="right"><b>1,848</b></td>
 <td align="right">215</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
-<td><img src="https://github.com/ZhFahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhFahim/anchor"><b>ZhFahim/anchor</b></a><br><sub>Offline first, self hostable note taking application</sub></td>
-<td align="right"><b>1,841</b></td>
-<td align="right">79</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">24</td>
 <td><img src="https://github.com/MShawon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MShawon/YouTube-Viewer"><b>MShawon/YouTube-Viewer</b></a><br><sub>A multithreaded view bot for YouTube</sub></td>
-<td align="right"><b>1,680</b></td>
-<td align="right">795</td>
+<td align="right"><b>1,685</b></td>
+<td align="right">794</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/anon-ecommerce-website"><b>codewithsadee/anon-ecommerce-website</b></a><br><sub>Fully responsive ecommerce website, built using HTML CSS and JavaScript.</sub></td>
 <td align="right"><b>1,638</b></td>
-<td align="right">1,103</td>
+<td align="right">1,105</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/faahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faahim/happy-birthday"><b>faahim/happy-birthday</b></a><br><sub>Wish your friend/loved-ones happy birthday in a nerdy way.</sub></td>
 <td align="right"><b>1,561</b></td>
-<td align="right">2,430</td>
+<td align="right">2,429</td>
 <td>JavaScript</td>
 </tr>
 <tr>

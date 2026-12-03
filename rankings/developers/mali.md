@@ -312,7 +312,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/amaduasko"><img src="https://avatars.githubusercontent.com/u/29061622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amaduasko"><b>Amadu Askofare</b></a><br><sub>&#64;amaduasko</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><sub>Mali, Bamako</sub></td>
 </tr>
 <tr>

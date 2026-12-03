@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/rijkerd"><img src="https://avatars.githubusercontent.com/u/18520338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rijkerd"><b>Ricardo Rushatsi</b></a><br><sub>&#64;rijkerd</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">29</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>

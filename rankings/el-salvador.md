@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **77** | 29 Nov 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **83** | 29 Nov 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/qiandao"><b>binux/qiandao</b></a><br><sub>签到</sub></td>
-<td align="right"><b>3,414</b></td>
+<td align="right"><b>3,412</b></td>
 <td align="right">671</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/anthonyshort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthonyshort/deku"><b>anthonyshort/deku</b></a><br><sub>Render interfaces using pure functions and virtual DOM</sub></td>
-<td align="right"><b>3,384</b></td>
+<td align="right"><b>3,385</b></td>
 <td align="right">129</td>
 <td>JavaScript</td>
 </tr>
@@ -60,48 +60,48 @@
 <td align="right">6</td>
 <td><img src="https://github.com/mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mars/create-react-app-buildpack"><b>mars/create-react-app-buildpack</b></a> <sub>archived</sub><br><sub>⚛️ Heroku Buildpack for create-react-app: static hosting for React.js web apps</sub></td>
 <td align="right"><b>3,231</b></td>
-<td align="right">626</td>
+<td align="right">625</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/Xpatch"><b>WindySha/Xpatch</b></a><br><sub>This is a tool to repackage apk file, then the apk can load any xposed modules installed in the device. It is another w…</sub></td>
-<td align="right"><b>3,068</b></td>
+<td align="right"><b>3,067</b></td>
 <td align="right">427</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvp/uhubctl"><b>mvp/uhubctl</b></a><br><sub>uhubctl - USB hub per-port power control</sub></td>
-<td align="right"><b>2,879</b></td>
-<td align="right">265</td>
+<td align="right"><b>2,897</b></td>
+<td align="right">267</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/MotionPlanning"><b>zhm-real/MotionPlanning</b></a><br><sub>Motion planning algorithms commonly used on autonomous vehicles. (path planning + path tracking)</sub></td>
-<td align="right"><b>2,766</b></td>
-<td align="right">639</td>
+<td align="right"><b>2,768</b></td>
+<td align="right">638</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/yaaw"><b>binux/yaaw</b></a><br><sub>Yet Another Aria2 Webui in pure HTML/CSS/Javascirpt</sub></td>
-<td align="right"><b>2,354</b></td>
+<td align="right"><b>2,353</b></td>
 <td align="right">398</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/deviantfero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deviantfero/wpgtk"><b>deviantfero/wpgtk</b></a><br><sub>:flower&#95;playing&#95;cards: a colorscheme, wallpaper and template manager for &#42;nix</sub></td>
-<td align="right"><b>2,195</b></td>
+<td align="right"><b>2,194</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/gokceneraslan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokceneraslan/awesome-deepbio"><b>gokceneraslan/awesome-deepbio</b></a><br><sub>A curated list of awesome deep learning applications in the field of computational biology</sub></td>
-<td align="right"><b>1,995</b></td>
+<td align="right"><b>1,996</b></td>
 <td align="right">310</td>
 <td>—</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-backup"><b>Androz2091/discord-backup</b></a><br><sub>📦 Complete framework to facilitate server backup using discord.js v13</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">86</td>
 <td>TypeScript</td>
 </tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/antongulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antongulin/opencode-skill-creator"><b>antongulin/opencode-skill-creator</b></a><br><sub>Create, test, and optimize OpenCode skills. Supports OpenCode V2 and V1 ≥ 1.18.29. Adapted from Anthropic&#39;s skill-creat…</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/kapoorlakshya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kapoorlakshya/screen-recorder"><b>kapoorlakshya/screen-recorder</b></a><br><sub>A Ruby gem to video record and take screenshots of your desktop or specific application window. Works on Windows, Linux…</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">16</td>
 <td>Ruby</td>
 </tr>
@@ -555,10 +555,52 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/elastic-docker"><b>xeraa/elastic-docker</b></a><br><sub>Development setups for Elasticsearch and Kibana with docker-compose</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">70</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/leosuncin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leosuncin/nest-api-example"><b>leosuncin/nest-api-example</b></a><br><sub>Example of an Restful API with Nest.js and TypeORM</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/hherzl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hherzl/EntityFrameworkCoreForTheEnterprise"><b>hherzl/EntityFrameworkCoreForTheEnterprise</b></a><br><sub>Entity Framework Core 2 for the Enterprise</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">89</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/bitgetwallet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitgetwallet/download"><b>bitgetwallet/download</b></a><br><sub>Bitget Wallet Logos</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">65</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/webtorrent-share"><b>binux/webtorrent-share</b></a><br><sub>share files via webtorrent</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">14</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/NewWorldComingSoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NewWorldComingSoon/llvm-msvc-build"><b>NewWorldComingSoon/llvm-msvc-build</b></a><br><sub>This project migrated to https://github.com/backengineering/llvm-msvc</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">24</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/TKanX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKanX/WPA-Dictionary"><b>TKanX/WPA-Dictionary</b></a> <sub>archived</sub><br><sub>Used to crack Wifi passwords (Current size: 3.1GB / Total number of passwords: 276 million)</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">15</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -568,7 +610,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 77 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 148 stars; 83 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

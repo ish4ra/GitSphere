@@ -38,57 +38,57 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX"><b>Dark-Xploit/CypherX</b></a><br><sub>𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔.</sub></td>
-<td align="right"><b>2,979</b></td>
+<td align="right"><b>2,980</b></td>
 <td align="right">7,840</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition"><b>st3v3nmw/obsidian-spaced-repetition</b></a><br><sub>Fight the forgetting curve by reviewing flashcards &amp; entire notes on Obsidian</sub></td>
-<td align="right"><b>2,629</b></td>
-<td align="right">323</td>
+<td align="right"><b>2,631</b></td>
+<td align="right">325</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/larymak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larymak/Python-project-Scripts"><b>larymak/Python-project-Scripts</b></a><br><sub>This repositories contains a list of python scripts projects from beginner level advancing slowly. More code snippets t…</sub></td>
-<td align="right"><b>2,545</b></td>
+<td align="right"><b>2,548</b></td>
 <td align="right">1,160</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Njengah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njengah/claude-code-cheat-sheet"><b>Njengah/claude-code-cheat-sheet</b></a><br><sub>Ultimate collection of Claude Code tips, tricks, hacks, and workflows that you can use to master Claude Code in minutes</sub></td>
-<td align="right"><b>2,001</b></td>
+<td align="right"><b>2,002</b></td>
 <td align="right">279</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/JohnTroony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnTroony/php-webshells"><b>JohnTroony/php-webshells</b></a><br><sub>Common PHP webshells you might need for your Penetration Testing assignments or CTF challenges. Do not host the file(s)…</sub></td>
-<td align="right"><b>1,962</b></td>
-<td align="right">751</td>
+<td align="right"><b>1,965</b></td>
+<td align="right">750</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/franceking1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franceking1/Flash-Md-V3"><b>franceking1/Flash-Md-V3</b></a><br><sub>Feel Free To Use FLASH-MD, Remember To STAR🌟 The Repo before Forking</sub></td>
 <td align="right"><b>1,788</b></td>
-<td align="right">6,405</td>
+<td align="right">6,406</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Benexl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benexl/yt-x"><b>Benexl/yt-x</b></a> <sub>archived</sub><br><sub>Posix script to browse youtube plus other yt-dlp supported sites from your terminal (fzf) or app launcher (rofi) with o…</sub></td>
-<td align="right"><b>1,695</b></td>
-<td align="right">82</td>
+<td align="right"><b>1,697</b></td>
+<td align="right">83</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ranjian0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranjian0/building_tools"><b>ranjian0/building&#95;tools</b></a><br><sub>Building generation addon for blender</sub></td>
-<td align="right"><b>1,545</b></td>
-<td align="right">150</td>
+<td align="right"><b>1,548</b></td>
+<td align="right">152</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/akurgat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akurgat/automating-technical-analysis"><b>akurgat/automating-technical-analysis</b></a><br><sub>Using data analytics alongside popular trading strategies and indicators, to identify best trading actions based solely…</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">95</td>
 <td>Python</td>
 </tr>
@@ -227,14 +227,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SilvaTechB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SilvaTechB/silva-md-bot"><b>SilvaTechB/silva-md-bot</b></a><br><sub>Silva MD Bot is a smart tool that enhances your WhatsApp experience by automating interactions and offering useful feat…</sub></td>
-<td align="right"><b>424</b></td>
-<td align="right">1,919</td>
+<td align="right"><b>430</b></td>
+<td align="right">1,920</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/pluspeople.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pluspeople/pesaPi"><b>pluspeople/pesaPi</b></a><br><sub>PesaPI is an API for mobile money systems across Africa. Using PesaPI you can save considerable time and effort when in…</sub></td>
-<td align="right"><b>418</b></td>
+<td align="right"><b>419</b></td>
 <td align="right">241</td>
 <td>PHP</td>
 </tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/maxwellito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwellito/minimator"><b>maxwellito/minimator</b></a><br><sub>Minimalist graphical editor</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>
@@ -535,7 +535,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/s4ntrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4ntrx/Cybersecurity-Threats-Guide"><b>s4ntrx/Cybersecurity-Threats-Guide</b></a><br><sub>Cybersecurity Threats &amp; Vulnerabilities Guide is a comprehensive educational resource that provides detailed documentat…</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/officialpkdriller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/officialpkdriller/PK-XMD"><b>officialpkdriller/PK-XMD</b></a><br><sub>𝙋𝙆-𝙓𝙈𝘿 𝘽𝙊𝙏 ♻️🫶 𝙔𝙊𝙐𝙍 𝙊𝙉𝙀 𝙎𝙏𝙊𝙋 𝙎𝙊𝙇𝙐𝙏𝙄𝙊𝙉 𝙁𝙊𝙍 𝙁𝙐𝙉, 𝙐𝙏𝙄𝙇𝙄𝙏𝙔,𝘼𝙉𝘿 𝙈𝙊𝙍𝙀 𝙄𝙉 𝙒…</sub></td>
 <td align="right"><b>220</b></td>
-<td align="right">510</td>
+<td align="right">509</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/LTS-tech-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LTS-tech-community/data-science-resources"><b>LTS-tech-community/data-science-resources</b></a><br><sub>Data science, machine learning books and resources</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">68</td>
 <td>—</td>
 </tr>
@@ -578,7 +578,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/jumaallan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jumaallan/android-mpesa-api"><b>jumaallan/android-mpesa-api</b></a> <sub>archived</sub><br><sub>Android MPESA SDK Library to provide smooth MPESA Experience in Android - Dubbed Daraja</sub></td>
 <td align="right"><b>215</b></td>
-<td align="right">191</td>
+<td align="right">190</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -612,7 +612,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/kelvinndmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelvinndmo/ke-accountability"><b>kelvinndmo/ke-accountability</b></a><br><sub>Public tallying system, by developers for the people</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">57</td>
 <td>CSS</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 182 stars; 113 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 182 stars; 119 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

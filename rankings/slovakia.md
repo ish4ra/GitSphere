@@ -59,42 +59,42 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Gallery"><b>SimpleMobileTools/Simple-Gallery</b></a><br><sub>A premium app for managing and editing your photos, videos, GIFs without ads</sub></td>
-<td align="right"><b>4,033</b></td>
-<td align="right">807</td>
+<td align="right"><b>4,036</b></td>
+<td align="right">808</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nem0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nem0/LumixEngine"><b>nem0/LumixEngine</b></a><br><sub>3D C++ Game Engine - yet another open source game engine</sub></td>
-<td align="right"><b>3,916</b></td>
-<td align="right">448</td>
+<td align="right"><b>3,920</b></td>
+<td align="right">449</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Calendar"><b>SimpleMobileTools/Simple-Calendar</b></a><br><sub>A simple calendar with events, tasks, customizable colors, widgets and no ads.</sub></td>
-<td align="right"><b>3,652</b></td>
+<td align="right"><b>3,651</b></td>
 <td align="right">1,158</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/tomasklaen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasklaen/uosc"><b>tomasklaen/uosc</b></a><br><sub>Feature-rich minimalist proximity-based UI for MPV player.</sub></td>
-<td align="right"><b>3,537</b></td>
+<td align="right"><b>3,547</b></td>
 <td align="right">121</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/paths-filter"><b>dorny/paths-filter</b></a><br><sub>Conditionally run actions based on files modified by PR, feature branch or pushed commits</sub></td>
-<td align="right"><b>3,410</b></td>
-<td align="right">394</td>
+<td align="right"><b>3,414</b></td>
+<td align="right">397</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/darsain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darsain/sly"><b>darsain/sly</b></a><br><sub>JavaScript library for one-directional scrolling with item based navigation support.</sub></td>
-<td align="right"><b>2,830</b></td>
+<td align="right"><b>2,829</b></td>
 <td align="right">477</td>
 <td>JavaScript</td>
 </tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/HomeAssistant-Tapo-Control"><b>JurajNyiri/HomeAssistant-Tapo-Control</b></a><br><sub>Control for Tapo cameras as a Home Assistant component</sub></td>
-<td align="right"><b>2,077</b></td>
+<td align="right"><b>2,085</b></td>
 <td align="right">173</td>
 <td>Python</td>
 </tr>
@@ -130,13 +130,13 @@
 <td align="right">16</td>
 <td><img src="https://github.com/adrianmihalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver"><b>adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver</b></a><br><sub>CH340G CH34G CH34X Mac OS X driver</sub></td>
 <td align="right"><b>1,644</b></td>
-<td align="right">226</td>
+<td align="right">225</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-File-Manager"><b>SimpleMobileTools/Simple-File-Manager</b></a><br><sub>Easy app for managing your files without ads, respecting your privacy &amp; security</sub></td>
-<td align="right"><b>1,584</b></td>
+<td align="right"><b>1,582</b></td>
 <td align="right">389</td>
 <td>Kotlin</td>
 </tr>
@@ -450,23 +450,23 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
+<td align="right"><b>502</b></td>
+<td align="right">108</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/go-project-blueprint"><b>MartinHeinz/go-project-blueprint</b></a><br><sub>Blueprint/Boilerplate For Golang Projects</sub></td>
 <td align="right"><b>501</b></td>
 <td align="right">103</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">63</td>
-<td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
-<td align="right"><b>499</b></td>
-<td align="right">106</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">64</td>
 <td><img src="https://github.com/skiselkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skiselkov/BetterPushbackC"><b>skiselkov/BetterPushbackC</b></a> <sub>archived</sub><br><sub>This is the BetterPushback plugin for X-Plane 11 and X-Plane 12</sub></td>
 <td align="right"><b>497</b></td>
-<td align="right">142</td>
+<td align="right">141</td>
 <td>C</td>
 </tr>
 <tr>
@@ -493,36 +493,36 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">44</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/sneakyevil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sneakyevil/IL2CPP_Resolver"><b>sneakyevil/IL2CPP&#95;Resolver</b></a><br><sub>A run-time API resolver for IL2CPP Unity.</sub></td>
-<td align="right"><b>479</b></td>
-<td align="right">90</td>
+<td align="right"><b>481</b></td>
+<td align="right">89</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/z00m128.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z00m128/sjasmplus"><b>z00m128/sjasmplus</b></a><br><sub>Command-line cross-compiler of assembly language for Z80 CPU.</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">71</td>
+<td align="right"><b>473</b></td>
+<td align="right">72</td>
 <td>Assembly</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/responsive-html-email-templates"><b>ckissi/responsive-html-email-templates</b></a><br><sub>Collection of Free responsive HTML templates for Startups</sub></td>
-<td align="right"><b>459</b></td>
-<td align="right">108</td>
+<td align="right"><b>461</b></td>
+<td align="right">107</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/michalkvasnicak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michalkvasnicak/aws-lambda-graphql"><b>michalkvasnicak/aws-lambda-graphql</b></a><br><sub>Use AWS Lambda + AWS API Gateway v2 for GraphQL subscriptions over WebSocket and AWS API Gateway v1 for HTTP</sub></td>
 <td align="right"><b>459</b></td>
-<td align="right">93</td>
+<td align="right">92</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -542,23 +542,23 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/RobiNN1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobiNN1/phpCacheAdmin"><b>RobiNN1/phpCacheAdmin</b></a><br><sub>Web GUI for managing Redis, Memcached, APCu, OPCache and Realpath with data management.</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>452</b></td>
 <td align="right">20</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/AndraxDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndraxDev/speak-gpt"><b>AndraxDev/speak-gpt</b></a><br><sub>Your personal voice assistant based on OpenAI ChatGPT.</sub></td>
+<td align="right"><b>449</b></td>
+<td align="right">81</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/examples"><b>totaljs/examples</b></a><br><sub>Total.js examples</sub></td>
 <td align="right"><b>448</b></td>
 <td align="right">290</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/AndraxDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndraxDev/speak-gpt"><b>AndraxDev/speak-gpt</b></a><br><sub>Your personal voice assistant based on OpenAI ChatGPT.</sub></td>
-<td align="right"><b>448</b></td>
-<td align="right">81</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/MartinHeinz"><b>MartinHeinz/MartinHeinz</b></a><br><sub>My GitHub Profile README. Don&#39;t just fork, star it, so others can find it too! 👀</sub></td>
 <td align="right"><b>444</b></td>
-<td align="right">989</td>
+<td align="right">988</td>
 <td>—</td>
 </tr>
 <tr>
@@ -591,8 +591,8 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/yanokusnir-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanokusnir-ai/one-node-flux-2-klein"><b>yanokusnir-ai/one-node-flux-2-klein</b></a><br><sub>ComfyUI custom node for Flux 2 Klein: image generation, image editing, inpainting, outpainting, faceswap and more. All…</sub></td>
-<td align="right"><b>420</b></td>
-<td align="right">31</td>
+<td align="right"><b>422</b></td>
+<td align="right">32</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -51,24 +51,24 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/xcctsu"><img src="https://avatars.githubusercontent.com/u/98788201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcctsu"><b>Artem</b></a><br><sub>&#64;xcctsu</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">3</td>
+<td><sub>London, Kiribati</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/jinxing150"><img src="https://avatars.githubusercontent.com/u/76561240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jinxing150"><b>sky</b></a><br><sub>&#64;jinxing150</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Kiribati</sub></td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/Landgraft"><img src="https://avatars.githubusercontent.com/u/6457528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Landgraft"><b>Landgraft</b></a><br><sub>&#64;Landgraft</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Kiribati</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/xcctsu"><img src="https://avatars.githubusercontent.com/u/98788201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcctsu"><b>Artem</b></a><br><sub>&#64;xcctsu</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>London, Kiribati</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/oricci27184"><img src="https://avatars.githubusercontent.com/u/330816456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oricci27184"><b>Amelia</b></a><br><sub>&#64;oricci27184</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><sub>Nueva Kiribati</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 29 Nov 2026 | <a href="../data/KP.json">JSON</a> |
+| 🟡 Provisional | **10** | 30 Nov 2026 | <a href="../data/KP.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/witnessai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection"><b>witnessai/Awesome-Open-Vocabulary-Object-Detection</b></a><br><sub>A curated list of papers, datasets and resources pertaining to open vocabulary object detection.</sub></td>
 <td align="right"><b>424</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td>—</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/Blind-Motion-Deblurring-Survey"><b>VisionVerse/Blind-Motion-Deblurring-Survey</b></a><br><sub>Deep learning in motion deblurring: current status, benchmarks and future prospects&#91;J&#93;, The Visual Computer, 2024.</sub></td>
-<td align="right"><b>223</b></td>
+<td align="right"><b>222</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
@@ -100,7 +100,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 157 stars; 10 attributed candidates are tracked.
-- 119 multi-repository owners are queued for expansion.
+- 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 6 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

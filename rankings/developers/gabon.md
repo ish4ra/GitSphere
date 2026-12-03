@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bonachylauriel"><img src="https://avatars.githubusercontent.com/u/48802867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonachylauriel"><b>Leyoussi Bonachi Lauriel</b></a><br><sub>&#64;bonachylauriel</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">12</td>
 <td><sub>Gabon</sub></td>
 </tr>
@@ -219,17 +219,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/eversDevMbini280"><img src="https://avatars.githubusercontent.com/u/173162292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversDevMbini280"><b>Evers D MBINI</b></a><br><sub>&#64;eversDevMbini280</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">30</td>
-<td><sub>Gabon/Estuaire/Libreville</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/b1jimawax"><img src="https://avatars.githubusercontent.com/u/91673919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b1jimawax"><b>Benji&#95;Mawax</b></a><br><sub>&#64;b1jimawax</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">51</td>
 <td><sub>Libreville -GABON</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/eversDevMbini280"><img src="https://avatars.githubusercontent.com/u/173162292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversDevMbini280"><b>Evers D MBINI</b></a><br><sub>&#64;eversDevMbini280</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">30</td>
+<td><sub>Gabon/Estuaire/Libreville</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -2550,7 +2550,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 360 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 8 of 45 in round 1.
+- **Location discovery:** term 11 of 45 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

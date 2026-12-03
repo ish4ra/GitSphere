@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/venomous0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/venomous0x/WhatsAPI"><b>venomous0x/WhatsAPI</b></a><br><sub>Interface to WhatsApp Messenger</sub></td>
-<td align="right"><b>2,616</b></td>
+<td align="right"><b>2,617</b></td>
 <td align="right">2,078</td>
 <td>—</td>
 </tr>
@@ -100,7 +100,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 158 stars; 10 attributed candidates are tracked.
-- 40 multi-repository owners are queued for expansion.
+- 30 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 18 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56</sub></td>
-<td align="right"><b>2,038</b></td>
+<td align="right"><b>2,054</b></td>
 <td align="right">129</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -325,29 +325,29 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/ibrahimov13"><img src="https://avatars.githubusercontent.com/u/69716805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimov13"><b>Sayyad Ibrahimov</b></a><br><sub>&#64;ibrahimov13</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">21</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/fazilmemmedzade"><img src="https://avatars.githubusercontent.com/u/193615185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazilmemmedzade"><b>Fazil Məmmədzadə</b></a><br><sub>&#64;fazilmemmedzade</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">20</td>
-<td><sub>Baku, Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/Ulvi9"><img src="https://avatars.githubusercontent.com/u/64775437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ulvi9"><b>Ulvi9</b></a><br><sub>&#64;Ulvi9</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">61</td>
 <td><sub>Baku</sub></td>
 </tr>
 <tr>
+<td align="right">46</td>
+<td><a href="https://github.com/fazilmemmedzade"><img src="https://avatars.githubusercontent.com/u/193615185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazilmemmedzade"><b>Fazil Məmmədzadə</b></a><br><sub>&#64;fazilmemmedzade</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">20</td>
+<td><sub>Baku, Azerbaijan</sub></td>
+</tr>
+<tr>
 <td align="right">47</td>
 <td><a href="https://github.com/orkhan-huseyn"><img src="https://avatars.githubusercontent.com/u/21221412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orkhan-huseyn"><b>Orkhan Huseynli</b></a><br><sub>&#64;orkhan-huseyn</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">130</td>
+<td align="right"><b>165</b></td>
+<td align="right">134</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>

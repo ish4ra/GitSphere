@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 29 Nov 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **29** | 29 Nov 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/Relapse-Exploit"><b>ntfargo/Relapse-Exploit</b></a> <sub>archived</sub><br><sub>Exploit chain for PS5 7.00 - 13.60</sub></td>
 <td align="right"><b>2,758</b></td>
-<td align="right">650</td>
+<td align="right">655</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -189,6 +189,41 @@
 <td align="right">11</td>
 <td>Jupyter Notebook</td>
 </tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/new-eden-social.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/new-eden-social/new-eden-social"><b>new-eden-social/new-eden-social</b></a> <sub>archived</sub><br><sub>🌌 New Eden Social 🚀</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">23</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/HR.LeaveManagement.Clean"><b>trevoirwilliams/HR.LeaveManagement.Clean</b></a><br><sub>Educational .NET Core Leave Management System built using Clean Architecture</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">103</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/0xNslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xNslabs/CanaryTokenScanner"><b>0xNslabs/CanaryTokenScanner</b></a><br><sub>Detects CanaryTokens in Office docs and PDFs (docx, xlsx, pptx, pdf) without triggering alerts</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">17</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/absurdprofit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absurdprofit/react-motion-router"><b>absurdprofit/react-motion-router</b></a><br><sub>Declarative client-side routing library for React ⚛ with page transitions and animations out of the box. Under Developm…</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/erskingardner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erskingardner/nostr-how"><b>erskingardner/nostr-how</b></a></td>
+<td align="right"><b>149</b></td>
+<td align="right">59</td>
+<td>Svelte</td>
+</tr>
 </tbody>
 </table>
 
@@ -197,8 +232,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 155 stars; 24 attributed candidates are tracked.
-- 29 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 149 stars; 29 attributed candidates are tracked.
+- 12 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

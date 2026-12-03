@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 29 Nov 2026 | <a href="../data/TD.json">JSON</a> |
+| 🟡 Provisional | **5** | 30 Nov 2026 | <a href="../data/TD.json">JSON</a> |
 
 </div>
 
@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Trusted-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trusted-AI/AIF360"><b>Trusted-AI/AIF360</b></a><br><sub>A comprehensive set of fairness metrics for datasets and machine learning models, explanations for these metrics, and a…</sub></td>
-<td align="right"><b>2,886</b></td>
-<td align="right">931</td>
+<td align="right"><b>2,888</b></td>
+<td align="right">932</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Trusted-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trusted-AI/AIX360"><b>Trusted-AI/AIX360</b></a><br><sub>Interpretability and explainability of data and machine learning models</sub></td>
-<td align="right"><b>1,810</b></td>
+<td align="right"><b>1,811</b></td>
 <td align="right">329</td>
 <td>Python</td>
 </tr>
@@ -65,7 +65,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 5 attributed candidates are tracked.
-- 124 multi-repository owners are queued for expansion.
+- 123 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

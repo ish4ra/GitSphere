@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 29 Nov 2026 | <a href="../data/GT.json">JSON</a> |
+| 🟡 Provisional | **21** | 29 Nov 2026 | <a href="../data/GT.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/robertodevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertodevs/flutter_ecommerce_template"><b>robertodevs/flutter&#95;ecommerce&#95;template</b></a><br><sub>This is an eCommerce minimalist template with a clean and beautiful design for Flutter.</sub></td>
 <td align="right"><b>1,589</b></td>
-<td align="right">713</td>
+<td align="right">712</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -94,15 +94,15 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/andrescv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrescv/jupiter"><b>andrescv/jupiter</b></a><br><sub>RISC-V Assembler and Runtime Simulator</sub></td>
-<td align="right"><b>451</b></td>
+<td align="right"><b>452</b></td>
 <td align="right">40</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/jcardama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcardama/LeopardWM"><b>jcardama/LeopardWM</b></a><br><sub>A tiling window manager for Windows</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">20</td>
+<td align="right"><b>451</b></td>
+<td align="right">21</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -161,6 +161,13 @@
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/RandolphVI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RandolphVI/EsotericEbb_Chinese"><b>RandolphVI/EsotericEbb&#95;Chinese</b></a><br><sub>Simplified Chinese localization for Esoteric Ebb &#124; 奥秘消退简体中文汉化补丁</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,8 +176,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 158 stars; 20 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 148 stars; 21 attributed candidates are tracked.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

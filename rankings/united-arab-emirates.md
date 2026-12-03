@@ -129,14 +129,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/dnmp"><b>garylab/dnmp</b></a><br><sub>Docker LNMP (Nginx, PHP7/PHP5, MySQL, Redis)</sub></td>
-<td align="right"><b>4,080</b></td>
-<td align="right">1,399</td>
+<td align="right"><b>4,077</b></td>
+<td align="right">1,400</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/TarrySingh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials"><b>TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials</b></a><br><sub>Synapsa Commons: free, hands-on AI courses that run anywhere (Colab, Kaggle, Binder, Codespaces, Jupyter). EU AI Act co…</sub></td>
-<td align="right"><b>4,030</b></td>
+<td align="right"><b>4,037</b></td>
 <td align="right">1,616</td>
 <td>Python</td>
 </tr>
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/anmol098.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anmol098/waka-readme-stats"><b>anmol098/waka-readme-stats</b></a><br><sub>This GitHub action helps to add cool dev metrics to your github profile Readme</sub></td>
 <td align="right"><b>4,010</b></td>
-<td align="right">654</td>
+<td align="right">655</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -164,8 +164,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/morethanwords.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morethanwords/tweb"><b>morethanwords/tweb</b></a><br><sub>Telegram Web K, GPL v3</sub></td>
-<td align="right"><b>2,745</b></td>
-<td align="right">1,049</td>
+<td align="right"><b>2,754</b></td>
+<td align="right">1,059</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -185,28 +185,28 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Dive-into-Claude-Code"><b>VILA-Lab/Dive-into-Claude-Code</b></a><br><sub>A Systematic Analysis and Discussion of Claude Code for Designing Today&#39;s and Future AI Agent Systems</sub></td>
-<td align="right"><b>2,263</b></td>
-<td align="right">335</td>
+<td align="right"><b>2,272</b></td>
+<td align="right">338</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/fityanos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fityanos/awesome-quality-assurance-roadmap"><b>fityanos/awesome-quality-assurance-roadmap</b></a><br><sub>:books: The starting point of your career as a Software Quality Assurance Engineer &#124; Quality Automation Engineer :books:</sub></td>
-<td align="right"><b>2,213</b></td>
-<td align="right">363</td>
+<td align="right"><b>2,216</b></td>
+<td align="right">364</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/themsaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themsaid/ibis"><b>themsaid/ibis</b></a><br><sub>A PHP tool that helps you write eBooks in markdown and convert to PDF.</sub></td>
-<td align="right"><b>2,007</b></td>
+<td align="right"><b>2,006</b></td>
 <td align="right">159</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/mpatacchiola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpatacchiola/deepgaze"><b>mpatacchiola/deepgaze</b></a><br><sub>Computer Vision library for human-computer interaction. It implements Head Pose and Gaze Direction Estimation Using Con…</sub></td>
-<td align="right"><b>1,890</b></td>
+<td align="right"><b>1,891</b></td>
 <td align="right">479</td>
 <td>Python</td>
 </tr>
@@ -220,29 +220,29 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/kumailht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumailht/flakes"><b>kumailht/flakes</b></a><br><sub>Flakes is an Admin Template Framework. A combination of CSS Libraries, JavaScript Libraries and Design files that help…</sub></td>
-<td align="right"><b>1,805</b></td>
+<td align="right"><b>1,806</b></td>
 <td align="right">79</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
+<td align="right"><b>1,801</b></td>
+<td align="right">145</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/namshi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namshi/jose"><b>namshi/jose</b></a><br><sub>JSON Object Signing and Encryption library for PHP.</sub></td>
 <td align="right"><b>1,801</b></td>
 <td align="right">130</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
-<td align="right"><b>1,773</b></td>
-<td align="right">146</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">32</td>
 <td><img src="https://github.com/miromannino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miromannino/Justified-Gallery"><b>miromannino/Justified-Gallery</b></a><br><sub>Javascript library to help creating high quality justified galleries of images. Used by thousands of websites as well a…</sub></td>
 <td align="right"><b>1,746</b></td>
-<td align="right">291</td>
+<td align="right">290</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/onsails.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onsails/lspkind.nvim"><b>onsails/lspkind.nvim</b></a><br><sub>VS Code–style pictograms for Neovim completion items</sub></td>
-<td align="right"><b>1,694</b></td>
+<td align="right"><b>1,695</b></td>
 <td align="right">42</td>
 <td>Lua</td>
 </tr>

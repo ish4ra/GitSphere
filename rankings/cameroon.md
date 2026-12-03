@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 29 Nov 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **23** | 29 Nov 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -168,6 +168,20 @@
 <td align="right">181</td>
 <td>HCL</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/xSavitar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xSavitar/programming-books-and-resources"><b>xSavitar/programming-books-and-resources</b></a><br><sub>:book: Collection of programming related books &amp; their frameworks.</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">77</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/nkanven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections"><b>nkanven/MT4-MT5-Trading-EA-Collections</b></a><br><sub>This repository is about some of my various MT4/MT5 EA you everyone can use for free. I implemented various strategies…</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">66</td>
+<td>MQL5</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,8 +190,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 160 stars; 21 attributed candidates are tracked.
-- 82 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 148 stars; 23 attributed candidates are tracked.
+- 78 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

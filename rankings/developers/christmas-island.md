@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Keron-Dev"><img src="https://avatars.githubusercontent.com/u/100066496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keron-Dev"><b>Keron Lewis</b></a><br><sub>&#64;Keron-Dev</sub></td>
-<td align="right"><b>25</b></td>
+<td align="right"><b>24</b></td>
 <td align="right">3</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
@@ -485,7 +485,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 65 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 11 of 21 in round 1.
+- **Location discovery:** term 14 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

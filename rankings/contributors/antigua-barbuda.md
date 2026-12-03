@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 25 Nov 2026 | <a href="../../data/contributors/AG.json">JSON</a> |
+| 🟡 Provisional | **23** | 27 Nov 2026 | <a href="../../data/contributors/AG.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>03 Dec 2025</b> to <b>03 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/jeantkg"><img src="https://avatars.githubusercontent.com/u/102908437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeantkg"><b>Jean</b></a><br><sub>&#64;jeantkg · 11 followers</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">222</td>
+<td align="right"><b>262</b></td>
+<td align="right">247</td>
 <td align="right">8</td>
 <td align="right">2</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 29 Nov 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **20** | 30 Nov 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp"><b>FouadRaheb/Watusi-for-WhatsApp</b></a><br><sub>Your all-in-one tweak for WhatsApp Messenger!</sub></td>
-<td align="right"><b>2,031</b></td>
+<td align="right"><b>2,037</b></td>
 <td align="right">189</td>
 <td>—</td>
 </tr>
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/awesome-resources"><b>shahednasser/awesome-resources</b></a><br><sub>:sunglasses: List of helpful resources added by the community for the community!</sub></td>
 <td align="right"><b>1,975</b></td>
-<td align="right">619</td>
+<td align="right">617</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/Regram-for-Instagram"><b>FouadRaheb/Regram-for-Instagram</b></a><br><sub>The all-in-one tweak for Instagram</sub></td>
 <td align="right"><b>417</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td>—</td>
 </tr>
 <tr>
@@ -149,6 +149,13 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/netvariant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netvariant/workflow-designer"><b>netvariant/workflow-designer</b></a><br><sub>Standalone Moqui workflow builder application based on Vue.js</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">57</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/1homsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1homsi/thehumanbox"><b>1homsi/thehumanbox</b></a><br><sub>Civilization sandbox in your browser. Tribes invent their own languages, cultures and wars, from the stone age to compu…</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">15</td>
@@ -162,7 +169,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 19 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 153 stars; 20 attributed candidates are tracked.
 - 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

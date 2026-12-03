@@ -5,12 +5,12 @@
 "country": {"code":"NC","name":"New Caledonia","slug":"new-caledonia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1054,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":65,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1054,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":65,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2NjgyMTYzOA==","name":"yaac-another-awesome-cv","nameWithOwner":"darwiin/yaac-another-awesome-cv","url":"https://github.com/darwiin/yaac-another-awesome-cv","description":"YAAC: Another Awesome CV is a template using Font Awesome and Adobe Source Font.","stars":1054,"forks":286,"primaryLanguage":"TeX","license":{"spdxId":"LPPL-1.3c"},"createdAt":"2016-08-29T07:29:23Z","pushedAt":"2022-11-14T22:46:27Z","archived":false,"owner":{"login":"darwiin","name":"Christophe ROGER","type":"User","url":"https://github.com/darwiin","location":"New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "9cb7677896fe923e",
-"updatedAt": "2026-12-02T16:22:57.579Z",
+"contentHash": "7176e0291d0e5828",
+"updatedAt": "2026-12-03T18:50:46.597Z",
 "verifiedOn": "2026-11-30",
-"generatedAt": "2026-12-02T16:22:57.579Z"
+"generatedAt": "2026-12-03T18:50:46.597Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **4** | 26 Nov 2026 | <a href="../../data/contributors/MS.json">JSON</a> |
+| 🟢 Published | **4** | 30 Nov 2026 | <a href="../../data/contributors/MS.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 28 Nov 2026 | <a href="../data/BG.json">JSON</a> |
+| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/BG.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/projectile"><b>bbatsov/projectile</b></a><br><sub>Project Interaction Library for Emacs</sub></td>
-<td align="right"><b>4,254</b></td>
+<td align="right"><b>4,255</b></td>
 <td align="right">591</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/shanalikhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanalikhan/code-settings-sync"><b>shanalikhan/code-settings-sync</b></a><br><sub>🌴💪 Synchronize your Visual Studio Code Settings Across Multiple Machines using GitHub GIST 💪🌴</sub></td>
 <td align="right"><b>4,096</b></td>
-<td align="right">432</td>
+<td align="right">433</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -136,22 +136,22 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/ESPAsyncWebServer"><b>me-no-dev/ESPAsyncWebServer</b></a> <sub>archived</sub><br><sub>Async Web Server for ESP8266 and ESP32</sub></td>
-<td align="right"><b>4,044</b></td>
+<td align="right"><b>4,045</b></td>
 <td align="right">1,391</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/sebaxakerhtc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebaxakerhtc/rdpwrap.ini"><b>sebaxakerhtc/rdpwrap.ini</b></a><br><sub>RDPWrap.ini for RDP Wrapper Library by Stas&#39;M</sub></td>
-<td align="right"><b>3,970</b></td>
+<td align="right"><b>3,983</b></td>
 <td align="right">869</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nakov/Practical-Cryptography-for-Developers-Book"><b>nakov/Practical-Cryptography-for-Developers-Book</b></a><br><sub>Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key…</sub></td>
-<td align="right"><b>3,846</b></td>
-<td align="right">472</td>
+<td align="right"><b>3,850</b></td>
+<td align="right">471</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -164,29 +164,29 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/microweber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/microweber/microweber"><b>microweber/microweber</b></a><br><sub>Drag and Drop Website Builder and CMS with E-commerce</sub></td>
-<td align="right"><b>3,442</b></td>
-<td align="right">936</td>
+<td align="right"><b>3,441</b></td>
+<td align="right">934</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/deepsyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deepsyx/home-automation"><b>deepsyx/home-automation</b></a><br><sub>Raspberry Pi 3 based home automation with NodeJS and React Native.</sub></td>
-<td align="right"><b>3,376</b></td>
-<td align="right">241</td>
+<td align="right"><b>3,375</b></td>
+<td align="right">242</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Ivy-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivy-Apps/ivy-wallet"><b>Ivy-Apps/ivy-wallet</b></a> <sub>archived</sub><br><sub>Ivy Wallet is an open-source money manager app for Android, no longer maintained. You can fork the code or download the…</sub></td>
 <td align="right"><b>3,183</b></td>
-<td align="right">1,048</td>
+<td align="right">1,051</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/presmihaylov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presmihaylov/booknotes"><b>presmihaylov/booknotes</b></a><br><sub>A collection of my book notes on various subjects, mainly computer science</sub></td>
 <td align="right"><b>3,102</b></td>
-<td align="right">818</td>
+<td align="right">820</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -199,21 +199,21 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/navigo"><b>krasimir/navigo</b></a><br><sub>A simple vanilla JavaScript router.</sub></td>
-<td align="right"><b>2,827</b></td>
-<td align="right">240</td>
+<td align="right"><b>2,828</b></td>
+<td align="right">239</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/telerik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telerik/kendo-ui-core"><b>telerik/kendo-ui-core</b></a><br><sub>An HTML5, jQuery-based widget library for building modern web apps.</sub></td>
-<td align="right"><b>2,581</b></td>
-<td align="right">1,870</td>
+<td align="right"><b>2,582</b></td>
+<td align="right">1,869</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/Getting-Things-Done-with-Pytorch"><b>curiousily/Getting-Things-Done-with-Pytorch</b></a><br><sub>Jupyter Notebook tutorials on solving real-world problems with Machine Learning &amp; Deep Learning using PyTorch. Topics:…</sub></td>
-<td align="right"><b>2,515</b></td>
+<td align="right"><b>2,514</b></td>
 <td align="right">638</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -221,13 +221,13 @@
 <td align="right">29</td>
 <td><img src="https://github.com/i6mi6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/i6mi6/react-native-parallax-scroll-view"><b>i6mi6/react-native-parallax-scroll-view</b></a><br><sub>A ScrollView-like component with parallax and sticky header support.</sub></td>
 <td align="right"><b>2,329</b></td>
-<td align="right">365</td>
+<td align="right">364</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/wave-share"><b>ggerganov/wave-share</b></a><br><sub>Serverless, peer-to-peer, local file sharing through sound</sub></td>
-<td align="right"><b>2,314</b></td>
+<td align="right"><b>2,313</b></td>
 <td align="right">147</td>
 <td>C++</td>
 </tr>
@@ -242,20 +242,20 @@
 <td align="right">32</td>
 <td><img src="https://github.com/radi-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radi-cho/awesome-gpt4"><b>radi-cho/awesome-gpt4</b></a><br><sub>A curated list of prompts, tools, and resources regarding the GPT-4 language model.</sub></td>
 <td align="right"><b>2,233</b></td>
-<td align="right">138</td>
+<td align="right">137</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Tavris1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tavris1/ComfyUI-Easy-Install"><b>Tavris1/ComfyUI-Easy-Install</b></a><br><sub>One-click Portable ComfyUI with EZi Desktop - install, manage and customize ComfyUI in one place. 🔹 Nvidia GPU support…</sub></td>
-<td align="right"><b>2,140</b></td>
+<td align="right"><b>2,151</b></td>
 <td align="right">193</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/dev-labs-bg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dev-labs-bg/transitioner"><b>dev-labs-bg/transitioner</b></a><br><sub>A library for dynamic view-to-view transitions</sub></td>
-<td align="right"><b>2,043</b></td>
+<td align="right"><b>2,042</b></td>
 <td align="right">141</td>
 <td>Kotlin</td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/gsamokovarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamokovarov/jump"><b>gsamokovarov/jump</b></a><br><sub>Jump helps you navigate faster by learning your habits. ✌️</sub></td>
-<td align="right"><b>1,949</b></td>
+<td align="right"><b>1,950</b></td>
 <td align="right">65</td>
 <td>Go</td>
 </tr>
@@ -277,7 +277,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/bobeff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobeff/programming-math-science"><b>bobeff/programming-math-science</b></a><br><sub>This is a list of links to different freely available learning resources about computer programming, math, and science.</sub></td>
 <td align="right"><b>1,929</b></td>
-<td align="right">145</td>
+<td align="right">146</td>
 <td>—</td>
 </tr>
 <tr>
@@ -290,14 +290,14 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/ivaylokenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivaylokenov/MyTested.AspNetCore.Mvc"><b>ivaylokenov/MyTested.AspNetCore.Mvc</b></a><br><sub>Fluent testing library for ASP.NET Core MVC.</sub></td>
-<td align="right"><b>1,708</b></td>
+<td align="right"><b>1,709</b></td>
 <td align="right">173</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/asteasolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asteasolutions/zod-to-openapi"><b>asteasolutions/zod-to-openapi</b></a><br><sub>A library that generates OpenAPI (Swagger) docs from Zod schemas</sub></td>
-<td align="right"><b>1,634</b></td>
+<td align="right"><b>1,635</b></td>
 <td align="right">109</td>
 <td>TypeScript</td>
 </tr>
@@ -311,15 +311,15 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/htmlburger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htmlburger/carbon-fields"><b>htmlburger/carbon-fields</b></a><br><sub>WordPress Custom Fields Library ✨</sub></td>
-<td align="right"><b>1,542</b></td>
+<td align="right"><b>1,541</b></td>
 <td align="right">257</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/OLIMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OLIMEX/OLINUXINO"><b>OLIMEX/OLINUXINO</b></a><br><sub>OLINUXINO is Open Source / Open Hardware, low cost from EUR 24 Linux Industrial grade Single Board Computer capable to…</sub></td>
-<td align="right"><b>1,506</b></td>
-<td align="right">767</td>
+<td align="right"><b>1,508</b></td>
+<td align="right">768</td>
 <td>C</td>
 </tr>
 <tr>

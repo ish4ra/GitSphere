@@ -317,38 +317,38 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/swangchu"><img src="https://avatars.githubusercontent.com/u/11675368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swangchu"><b>Sonam Wangchu</b></a><br><sub>&#64;swangchu</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">55</td>
-<td><sub>Thimphu, Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/CoderKinley"><img src="https://avatars.githubusercontent.com/u/87054251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoderKinley"><b>Kinley Penjor</b></a><br><sub>&#64;CoderKinley</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">42</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/tenztshering"><img src="https://avatars.githubusercontent.com/u/89956683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tenztshering"><b>Tenzin Tshering</b></a><br><sub>&#64;tenztshering</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">32</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/PemaRekdenDorjee"><img src="https://avatars.githubusercontent.com/u/26476471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PemaRekdenDorjee"><b>Pema Dorji Sherpa</b></a><br><sub>&#64;PemaRekdenDorjee</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">16</td>
 <td><sub>Thimphu Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/grey300"><img src="https://avatars.githubusercontent.com/u/198583783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grey300"><b>Tshering Gyeltshen</b></a><br><sub>&#64;grey300</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td><sub>Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/swangchu"><img src="https://avatars.githubusercontent.com/u/11675368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swangchu"><b>Sonam Wangchu</b></a><br><sub>&#64;swangchu</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">55</td>
+<td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

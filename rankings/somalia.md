@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 29 Nov 2026 | <a href="../data/SO.json">JSON</a> |
+| 🟡 Provisional | **8** | 30 Nov 2026 | <a href="../data/SO.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Abdinajibahmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link"><b>Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link</b></a><br><sub>What is MadCam? MadCam is an image grabber tool that will allow you to capture images from the victim&#39;s phone and save…</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
@@ -86,7 +86,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 170 stars; 8 attributed candidates are tracked.
-- 69 multi-repository owners are queued for expansion.
+- 64 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 99 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

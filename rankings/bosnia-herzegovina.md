@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **55** | 29 Nov 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **56** | 29 Nov 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -39,20 +39,20 @@
 <td align="right">3</td>
 <td><img src="https://github.com/borisdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisdj/EFCore.BulkExtensions"><b>borisdj/EFCore.BulkExtensions</b></a><br><sub>Entity Framework EF Core efcore Bulk Batch Extensions with BulkCopy in .Net for Insert Update Delete Read (CRUD), Trunc…</sub></td>
 <td align="right"><b>3,998</b></td>
-<td align="right">634</td>
+<td align="right">635</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/elvirbrk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elvirbrk/NoteHighlight2016"><b>elvirbrk/NoteHighlight2016</b></a><br><sub>Source code syntax highlighting for OneNote 2016 and OneNote for O365 . NoteHighlight 2013 port for OneNote 2016 (32-bi…</sub></td>
-<td align="right"><b>3,927</b></td>
-<td align="right">391</td>
+<td align="right"><b>3,928</b></td>
+<td align="right">390</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-c"><b>inputsh/awesome-c</b></a> <sub>archived</sub><br><sub>Continuing the development of awesome-c list on GitHub</sub></td>
-<td align="right"><b>3,864</b></td>
+<td align="right"><b>3,863</b></td>
 <td align="right">365</td>
 <td>—</td>
 </tr>
@@ -60,13 +60,13 @@
 <td align="right">6</td>
 <td><img src="https://github.com/enisdenjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enisdenjo/graphql-ws"><b>enisdenjo/graphql-ws</b></a><br><sub>Coherent, zero-dependency, lazy, simple, GraphQL over WebSocket Protocol compliant server and client.</sub></td>
 <td align="right"><b>1,874</b></td>
-<td align="right">189</td>
+<td align="right">188</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Kodiqa-Solutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kodiqa-Solutions/VaultS3"><b>Kodiqa-Solutions/VaultS3</b></a><br><sub>Lightweight, S3-compatible object storage server with built-in web dashboard. Single binary, low memory, encryption at…</sub></td>
-<td align="right"><b>1,745</b></td>
+<td align="right"><b>1,747</b></td>
 <td align="right">104</td>
 <td>Go</td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Toni-d-e-v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toni-d-e-v/Aurora-Icloud-bypass"><b>Toni-d-e-v/Aurora-Icloud-bypass</b></a><br><sub>Free set of tools and scripts for unlocking older IOS devices using checkra1n and python</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">141</td>
 <td>PHP</td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/remix-hook-form"><b>code-forge-io/remix-hook-form</b></a><br><sub>Open source wrapper for react-hook-form aimed at Remix.run</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/vladimir-cicovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimir-cicovic/wifi_pass"><b>vladimir-cicovic/wifi&#95;pass</b></a><br><sub>Collection of passwords from torrents/dumps/others - uniq, sorted, removed length bellow 8 for wifi cracking</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">57</td>
 <td>Shell</td>
 </tr>
@@ -406,6 +406,13 @@
 <td align="right">38</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/komljen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komljen/helm-charts"><b>komljen/helm-charts</b></a><br><sub>Helm charts - Apps for Kubernetes</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">97</td>
+<td>Smarty</td>
+</tr>
 </tbody>
 </table>
 
@@ -414,7 +421,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 159 stars; 55 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 151 stars; 56 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

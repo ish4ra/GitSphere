@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 26 Nov 2026 | <a href="../../data/developers/FK.json">JSON</a> |
+| 🟡 Provisional | **18** | 29 Nov 2026 | <a href="../../data/developers/FK.json">JSON</a> |
 
 </div>
 
@@ -156,7 +156,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 18 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 12 of 20 in round 1.
+- **Location discovery:** term 15 of 20 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
