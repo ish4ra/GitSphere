@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/LT.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/LT.json">JSON</a> |
 
 </div>
 
@@ -150,14 +150,14 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Decodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Decodo/Decodo"><b>Decodo/Decodo</b></a><br><sub>HTTP(S)/SOCKS5 rotating residential proxies - code examples &amp; general information.</sub></td>
-<td align="right"><b>1,271</b></td>
+<td align="right"><b>1,274</b></td>
 <td align="right">59</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/ClangBuildAnalyzer"><b>aras-p/ClangBuildAnalyzer</b></a><br><sub>Clang build analysis tool using -ftime-trace</sub></td>
-<td align="right"><b>1,265</b></td>
+<td align="right"><b>1,266</b></td>
 <td align="right">78</td>
 <td>C++</td>
 </tr>
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/palaima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palaima/DebugDrawer"><b>palaima/DebugDrawer</b></a><br><sub>Android Debug Drawer for faster development</sub></td>
 <td align="right"><b>1,192</b></td>
-<td align="right">122</td>
+<td align="right">121</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -178,14 +178,14 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/bring-shrubbery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bring-shrubbery/SVG-to-SwiftUI"><b>bring-shrubbery/SVG-to-SwiftUI</b></a><br><sub>SVG to SwiftUI Compiler</sub></td>
-<td align="right"><b>1,123</b></td>
+<td align="right"><b>1,124</b></td>
 <td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/ToyPathTracer"><b>aras-p/ToyPathTracer</b></a><br><sub>Toy path tracer for my own learning purposes (CPU/GPU, C++/C#, Win/Mac/Wasm, DX11/Metal, also Unity)</sub></td>
-<td align="right"><b>1,117</b></td>
+<td align="right"><b>1,118</b></td>
 <td align="right">113</td>
 <td>C++</td>
 </tr>
@@ -206,29 +206,29 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/razzmatazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razzmatazz/csharp-language-server"><b>razzmatazz/csharp-language-server</b></a><br><sub>Roslyn-based LSP server for C#</sub></td>
-<td align="right"><b>1,013</b></td>
-<td align="right">74</td>
+<td align="right"><b>1,021</b></td>
+<td align="right">75</td>
 <td>F#</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/mgedmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgedmin/objgraph"><b>mgedmin/objgraph</b></a><br><sub>Visually explore Python object graphs</sub></td>
-<td align="right"><b>840</b></td>
+<td align="right"><b>839</b></td>
 <td align="right">74</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/boxbilling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boxbilling/boxbilling"><b>boxbilling/boxbilling</b></a> <sub>archived</sub><br><sub>BoxBilling - Open source billing and client management software</sub></td>
-<td align="right"><b>834</b></td>
-<td align="right">368</td>
+<td align="right"><b>833</b></td>
+<td align="right">367</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/vkuznecovas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vkuznecovas/mouthful"><b>vkuznecovas/mouthful</b></a><br><sub>Mouthful is a self-hosted alternative to Disqus</sub></td>
 <td align="right"><b>777</b></td>
-<td align="right">41</td>
+<td align="right">43</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/kasteckis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasteckis/TempFastMail"><b>kasteckis/TempFastMail</b></a><br><sub>Self Hosted Temporary Fast Email Box</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">49</td>
 <td>PHP</td>
 </tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/it-incubator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/it-incubator/musicfun-react-all-stacks"><b>it-incubator/musicfun-react-all-stacks</b></a><br><sub>Musicfun - state management showcase</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
@@ -514,14 +514,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/zmedelis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zmedelis/bosquet"><b>zmedelis/bosquet</b></a><br><sub>Tooling to build LLM applications: prompt templating and composition, agents, LLM memory, and other instruments for bui…</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">28</td>
 <td>Clojure</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/quassum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quassum/SwiftUI-Tooltip"><b>quassum/SwiftUI-Tooltip</b></a><br><sub>Easy Tooltip for your SwiftUI Project</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>374</b></td>
 <td align="right">47</td>
 <td>Swift</td>
 </tr>
@@ -536,14 +536,14 @@
 <td align="right">74</td>
 <td><img src="https://github.com/kedder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kedder/ofxstatement"><b>kedder/ofxstatement</b></a><br><sub>Tool to convert proprietary bank statement to OFX format, suitable for importing to GnuCash or other personal finance a…</sub></td>
 <td align="right"><b>367</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/smol-v"><b>aras-p/smol-v</b></a><br><sub>SMOL-V: like Vulkan/Khronos SPIR-V, but smaller.</sub></td>
 <td align="right"><b>367</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/deniz-blue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniz-blue/mcman"><b>deniz-blue/mcman</b></a><br><sub>Powerful Minecraft Server Manager CLI. Easily install jars (server, plugins &amp; mods) and write config files. Docker and…</sub></td>
-<td align="right"><b>335</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">28</td>
 <td>Rust</td>
 </tr>
@@ -606,7 +606,7 @@
 <td align="right">84</td>
 <td><img src="https://github.com/rokups.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokups/hello-vue-django"><b>rokups/hello-vue-django</b></a> <sub>archived</sub><br><sub>vuejs and Django integration with hot code reload. Dont use this, use https://github.com/NdagiStanley/vue-django or htt…</sub></td>
 <td align="right"><b>329</b></td>
-<td align="right">90</td>
+<td align="right">91</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -639,17 +639,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/MrR0807.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrR0807/SpringCertification5.0"><b>MrR0807/SpringCertification5.0</b></a><br><sub>My notes for preparing for Spring Professional Certification</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">186</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><img src="https://github.com/lemonlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lemonlabs/ExpandableButtonMenu"><b>lemonlabs/ExpandableButtonMenu</b></a><br><sub>&#91;DEPRECATED&#93; An Android library for an expandable button menu</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">114</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/MrR0807.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrR0807/SpringCertification5.0"><b>MrR0807/SpringCertification5.0</b></a><br><sub>My notes for preparing for Spring Professional Certification</sub></td>
+<td align="right"><b>318</b></td>
+<td align="right">186</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -108,21 +108,21 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/python273.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python273/vk_api"><b>python273/vk&#95;api</b></a><br><sub>Модуль для создания скриптов для ВКонтакте &#124; vk.com API wrapper</sub></td>
-<td align="right"><b>1,366</b></td>
+<td align="right"><b>1,370</b></td>
 <td align="right">317</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/orca"><b>DimiMikadze/orca</b></a><br><sub>AI agent for deep LinkedIn profile analysis.</sub></td>
-<td align="right"><b>1,325</b></td>
+<td align="right"><b>1,327</b></td>
 <td align="right">300</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/bumbeishvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bumbeishvili/org-chart"><b>bumbeishvili/org-chart</b></a><br><sub>Highly customizable org chart. Integrations available for Angular, React, Vue</sub></td>
-<td align="right"><b>1,225</b></td>
+<td align="right"><b>1,226</b></td>
 <td align="right">385</td>
 <td>HTML</td>
 </tr>
@@ -143,14 +143,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/lukakldiashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukakldiashvili/Unified-Universal-Blur"><b>lukakldiashvili/Unified-Universal-Blur</b></a><br><sub>UI blur (translucent) effect for Unity.</sub></td>
-<td align="right"><b>993</b></td>
-<td align="right">88</td>
+<td align="right"><b>995</b></td>
+<td align="right">89</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/thecmdguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecmdguy/Ducky"><b>thecmdguy/Ducky</b></a><br><sub>Ducky is a powerful, open-source, all-in-one desktop application built with Python and PySide6. It is designed to be th…</sub></td>
-<td align="right"><b>927</b></td>
+<td align="right"><b>926</b></td>
 <td align="right">85</td>
 <td>Python</td>
 </tr>
@@ -303,30 +303,30 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/LutLight2D"><b>NullTale/LutLight2D</b></a><br><sub>⚪ Stylized 🌈 Pixel Art Lighting</sub></td>
+<td align="right"><b>447</b></td>
+<td align="right">26</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/H2xDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/H2xDev/GodotVMF"><b>H2xDev/GodotVMF</b></a><br><sub>Run Valve Hammer (VMF) maps in Godot Engine</sub></td>
 <td align="right"><b>421</b></td>
 <td align="right">17</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/asmyshlyaev177.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmyshlyaev177/state-in-url"><b>asmyshlyaev177/state-in-url</b></a><br><sub>Store any user state in query parameters; imagine JSON in a browser URL, while keeping types and structure of data, e.g…</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/LINQPad.QueryPlanVisualizer"><b>Giorgi/LINQPad.QueryPlanVisualizer</b></a><br><sub>SQL Server and PostgreSQL query execution plan visualizer for LINQPad</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">31</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/LutLight2D"><b>NullTale/LutLight2D</b></a><br><sub>⚪ Stylized 🌈 Pixel Art Lighting</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">26</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-android"><b>h-mdm/hmdm-android</b></a><br><sub>Mobile Device Management (MDM) System for Android (mobile agent - launcher). Used for silent app installation and sendi…</sub></td>
 <td align="right"><b>380</b></td>
-<td align="right">213</td>
+<td align="right">214</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/georgegognadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/georgegognadze/awesome-resources"><b>georgegognadze/awesome-resources</b></a><br><sub>:zap: Awesome coding resources for all stages and ages</sub></td>
 <td align="right"><b>370</b></td>
-<td align="right">99</td>
+<td align="right">100</td>
 <td>—</td>
 </tr>
 <tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/sepivip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sepivip/SeekerClaw"><b>sepivip/SeekerClaw</b></a><br><sub>Turn your Solana Seeker (or any Android phone) into a 24/7 personal AI agent</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>323</b></td>
 <td align="right">81</td>
 <td>JavaScript</td>
 </tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/zmievsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zmievsa/cadwyn"><b>zmievsa/cadwyn</b></a><br><sub>Stripe-like API versioning in FastAPI</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">57</td>
 <td>Python</td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/VolFx"><b>NullTale/VolFx</b></a><br><sub>⚪ VFX Core ☄ Selective Post Processing and FX System</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>
@@ -703,8 +703,8 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/yii2-ecommerce-website"><b>thecodeholic/yii2-ecommerce-website</b></a><br><sub>E-commerce website with admin panel build on Yii2 framework</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">54</td>
+<td align="right"><b>193</b></td>
+<td align="right">55</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 188 stars; 120 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 188 stars; 123 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

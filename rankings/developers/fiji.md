@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 24 Nov 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
+| 🟡 Provisional | **400** | 25 Nov 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/rudrprasad05"><img src="https://avatars.githubusercontent.com/u/84302015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rudrprasad05"><b>Rudr Prasad</b></a><br><sub>&#64;rudrprasad05</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">98</td>
 <td><sub>Fiji</sub></td>
 </tr>

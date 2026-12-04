@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/ZA.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
 
 </div>
 
@@ -150,14 +150,14 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-classic"><b>Trixarian/NetherSX2-classic</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 3668</sub></td>
-<td align="right"><b>1,254</b></td>
-<td align="right">41</td>
+<td align="right"><b>1,262</b></td>
+<td align="right">42</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/AlexvZyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexvZyl/nordic.nvim"><b>AlexvZyl/nordic.nvim</b></a><br><sub>🌒 Nord for Neovim, but warmer and darker. Supports a variety of plugins and other platforms.</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,085</b></td>
 <td align="right">70</td>
 <td>Lua</td>
 </tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Stacked-Org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stacked-Org/stacked"><b>Stacked-Org/stacked</b></a><br><sub>A Flutter application architecture created from real world scenarios</sub></td>
-<td align="right"><b>1,037</b></td>
+<td align="right"><b>1,035</b></td>
 <td align="right">247</td>
 <td>Dart</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/apache-ultimate-bad-bot-blocker"><b>mitchellkrogza/apache-ultimate-bad-bot-blocker</b></a><br><sub>Apache Block Bad Bots, (Referer) Spam Referrer Blocker, Vulnerability Scanners, Malware, Adware, Ransomware, Malicious…</sub></td>
-<td align="right"><b>995</b></td>
+<td align="right"><b>994</b></td>
 <td align="right">198</td>
 <td>C</td>
 </tr>
@@ -198,15 +198,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/JichangTuijian"><b>limbopro/JichangTuijian</b></a><br><sub>毒奶博主的自用机场推荐——150GB/14元/月起，Vless/AnyTLS协议支持，透传，IEPL专线加持，稳定低延迟，ChatGPT 等AI工具支持，Netflix等主流流媒体区域限制解锁；</sub></td>
-<td align="right"><b>960</b></td>
-<td align="right">15</td>
+<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/JichangTuijian"><b>limbopro/JichangTuijian</b></a><br><sub>毒奶博主的自用机场推荐 —— 150GB / 14元/月起，VLESS、AnyTLS 协议。Google、油管、Ins、X、电报日常流畅使用；ChatGPT 等 AI 工具尽力支持；Netflix 等主流媒体视节点情况支持区域解锁（会员需…</sub></td>
+<td align="right"><b>969</b></td>
+<td align="right">16</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/dothething"><b>fluffypony/dothething</b></a><br><sub>an autonomous AI agent: you describe the thing, it does the thing.</sub></td>
-<td align="right"><b>871</b></td>
+<td align="right"><b>872</b></td>
 <td align="right">140</td>
 <td>Shell</td>
 </tr>
@@ -234,14 +234,14 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/ubikron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ubikron/Awesome-AI-OSINT"><b>ubikron/Awesome-AI-OSINT</b></a><br><sub>A list of articles, videos, and tools related to the use of AI for OSINT.</sub></td>
-<td align="right"><b>817</b></td>
-<td align="right">125</td>
+<td align="right"><b>818</b></td>
+<td align="right">127</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/micah5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micah5/PSone.css"><b>micah5/PSone.css</b></a><br><sub>🎮 PS1 style CSS Framework, inspired by NES.css</sub></td>
-<td align="right"><b>804</b></td>
+<td align="right"><b>806</b></td>
 <td align="right">35</td>
 <td>CSS</td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/laurenwaller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laurenwaller/cssco"><b>laurenwaller/cssco</b></a><br><sub>Photographic filters made with CSS, inspired by VSCO and CSSgram</sub></td>
-<td align="right"><b>763</b></td>
+<td align="right"><b>762</b></td>
 <td align="right">29</td>
 <td>CSS</td>
 </tr>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/executing"><b>alexmojaki/executing</b></a><br><sub>Get information about what a Python frame is currently doing, particularly the AST node being executed</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>405</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>
@@ -592,7 +592,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/faucamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faucamp/python-gsmmodem"><b>faucamp/python-gsmmodem</b></a><br><sub>Python module to control a GSM modem attached to the system: send/receive SMS messages, handle calls, etc</sub></td>
 <td align="right"><b>396</b></td>
-<td align="right">315</td>
+<td align="right">316</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -605,8 +605,8 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Razor12911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Razor12911/xtool"><b>Razor12911/xtool</b></a> <sub>archived</sub><br><sub>Just some tool repackers like to use...</sub></td>
-<td align="right"><b>371</b></td>
-<td align="right">42</td>
+<td align="right"><b>372</b></td>
+<td align="right">43</td>
 <td>Pascal</td>
 </tr>
 <tr>
@@ -632,64 +632,64 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/arriemeijer-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arriemeijer-creator/AeroJAX"><b>arriemeijer-creator/AeroJAX</b></a><br><sub>AeroJAX: A differentiable, structure-preserving framework for real-time flow simulation, control, and inverse design. A…</sub></td>
+<td align="right"><b>357</b></td>
+<td align="right">37</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/tiaanduplessis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiaanduplessis/awesome-react-native-talks"><b>tiaanduplessis/awesome-react-native-talks</b></a><br><sub>:sunglasses: A curated list of talks about React Native or topics related to React Native</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/David-vz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/David-vz/MonsterHunterPortable3rdHDRemake"><b>David-vz/MonsterHunterPortable3rdHDRemake</b></a><br><sub>Repo for a texture upscaling project for PSP&#39;s Monster Hunter Portable 3rd HD</sub></td>
 <td align="right"><b>354</b></td>
-<td align="right">288</td>
+<td align="right">287</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/kloon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kloon/WooCommerce-REST-API-Client-Library"><b>kloon/WooCommerce-REST-API-Client-Library</b></a><br><sub>A PHP wrapper for the WooCommerce REST API</sub></td>
 <td align="right"><b>352</b></td>
-<td align="right">164</td>
+<td align="right">163</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/nqcm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nqcm/learning-blockchain"><b>nqcm/learning-blockchain</b></a><br><sub>Path to become a blockchain developer through self-education.</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">55</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/mchall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mchall/HiddenWatermark"><b>mchall/HiddenWatermark</b></a><br><sub>Embeds a hidden watermark in an image using a blind DWT-DCT approach</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">57</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/akserg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akserg/ng2-slim-loading-bar"><b>akserg/ng2-slim-loading-bar</b></a><br><sub>Angular 2 component shows slim loading bar at the top of the page.</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">88</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/arriemeijer-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arriemeijer-creator/AeroJAX"><b>arriemeijer-creator/AeroJAX</b></a><br><sub>AeroJAX: A differentiable, structure-preserving framework for real-time flow simulation, control, and inverse design. A…</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">36</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">95</td>
 <td><img src="https://github.com/kellerza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kellerza/sunsynk"><b>kellerza/sunsynk</b></a><br><sub>Deye/Sunsynk Inverter Python library and Home Assistant OS Addon</sub></td>
-<td align="right"><b>343</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">164</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/schalkburger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schalkburger/ExplorerF11Fix"><b>schalkburger/ExplorerF11Fix</b></a><br><sub>An AutoHotkey script that opens File Explorer and switches in and out of fullscreen mode (F11)</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">7</td>
 <td>AutoHotkey</td>
 </tr>
@@ -702,17 +702,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/LukeRenton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeRenton/explore-claude-code"><b>LukeRenton/explore-claude-code</b></a><br><sub>Learn Claude Code by exploring it as it was designed - interactive IDE-style docs for commands, MCP, skills, CLAUDE.md…</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">36</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/iftheshoefritz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iftheshoefritz/solargraph-rails"><b>iftheshoefritz/solargraph-rails</b></a><br><sub>Solargraph plugin to add awareness of Rails-specific code</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">33</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/LukeRenton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeRenton/explore-claude-code"><b>LukeRenton/explore-claude-code</b></a><br><sub>Learn Claude Code by exploring it as it was designed - interactive IDE-style docs for commands, MCP, skills, CLAUDE.md…</sub></td>
-<td align="right"><b>337</b></td>
-<td align="right">36</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">100</td>

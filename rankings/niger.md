@@ -14,30 +14,19 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 30 Nov 2026 | <a href="../data/NE.json">JSON</a> |
+| 🔵 Building | **0** | — | <a href="../data/NE.json">JSON</a> |
 
 </div>
 
-<table>
-<thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
-<tbody>
-<tr>
-<td align="right">1</td>
-<td><img src="https://github.com/kodjodevf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kodjodevf/mangayomi-extensions"><b>kodjodevf/mangayomi-extensions</b></a> <sub>archived</sub><br><sub>Public source extensions (Manga &amp; novels only) for the Mangayomi app.</sub></td>
-<td align="right"><b>364</b></td>
-<td align="right">75</td>
-<td>JavaScript</td>
-</tr>
-</tbody>
-</table>
+> Discovery for this country is still running. Results appear here automatically as soon as attributable entries are found and verified.
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Status:** Building. 
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 364 stars; 1 attributed candidates are tracked.
-- 120 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has — stars; 0 attributed candidates are tracked.
+- 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 4 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

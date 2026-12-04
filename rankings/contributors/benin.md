@@ -18,17 +18,17 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>04 Dec 2025</b> to <b>04 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/Tednoob17"><img src="https://avatars.githubusercontent.com/u/93818186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tednoob17"><b>Tedsig42</b></a><br><sub>&#64;Tednoob17 · 135 followers</sub></td>
-<td align="right"><b>3,064</b></td>
-<td align="right">2,950</td>
-<td align="right">45</td>
+<td><a href="https://github.com/Tednoob17"><img src="https://avatars.githubusercontent.com/u/93818186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tednoob17"><b>Tedsig42</b></a><br><sub>&#64;Tednoob17 · 136 followers</sub></td>
+<td align="right"><b>2,573</b></td>
+<td align="right">2,461</td>
+<td align="right">43</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -53,9 +53,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/COCOUVI"><img src="https://avatars.githubusercontent.com/u/175757352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COCOUVI"><b>Alexandro Cocouvi</b></a><br><sub>&#64;COCOUVI · 131 followers</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">339</td>
-<td align="right">88</td>
+<td align="right"><b>445</b></td>
+<td align="right">314</td>
+<td align="right">87</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>

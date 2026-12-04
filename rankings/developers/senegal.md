@@ -129,23 +129,23 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/paydunyadev"><img src="https://avatars.githubusercontent.com/u/52003771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paydunyadev"><b>PayDunya</b></a><br><sub>&#64;paydunyadev</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">22</td>
 <td><sub>Sénégal - Dakar (Ouest Foire)</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/kasali"><img src="https://avatars.githubusercontent.com/u/37219446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasali"><b>kasali</b></a><br><sub>&#64;kasali</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">45</td>
-<td><sub>Dakar Sénégal</sub></td>
+<td><a href="https://github.com/patheGobel"><img src="https://avatars.githubusercontent.com/u/81058174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patheGobel"><b>Pathé BA</b></a><br><sub>&#64;patheGobel</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">35</td>
+<td><sub>Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/patheGobel"><img src="https://avatars.githubusercontent.com/u/81058174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patheGobel"><b>Pathé BA</b></a><br><sub>&#64;patheGobel</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">35</td>
-<td><sub>Senegal</sub></td>
+<td><a href="https://github.com/kasali"><img src="https://avatars.githubusercontent.com/u/37219446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasali"><b>kasali</b></a><br><sub>&#64;kasali</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">45</td>
+<td><sub>Dakar Sénégal</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/syibrahima31"><img src="https://avatars.githubusercontent.com/u/57324028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syibrahima31"><b>Ibrahima SY</b></a><br><sub>&#64;syibrahima31</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">64</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
@@ -310,17 +310,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/aimerou"><img src="https://avatars.githubusercontent.com/u/56626060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimerou"><b>Aïmérou Ndiaye</b></a><br><sub>&#64;aimerou</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">10</td>
-<td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/Kepsondiaz"><img src="https://avatars.githubusercontent.com/u/67605105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kepsondiaz"><b>Kepson Diaz</b></a><br><sub>&#64;Kepsondiaz</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">122</td>
 <td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/aimerou"><img src="https://avatars.githubusercontent.com/u/56626060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimerou"><b>Aïmérou Ndiaye</b></a><br><sub>&#64;aimerou</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">10</td>
+<td><sub>Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1544,7 +1544,7 @@
 <td align="right">218</td>
 <td><a href="https://github.com/traorecheikh"><img src="https://avatars.githubusercontent.com/u/63582071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traorecheikh"><b>Cheikh Tidiane TRAORÉ</b></a><br><sub>&#64;traorecheikh</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><sub>dakar, senegal</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **267** | 24 Nov 2026 | <a href="../../data/developers/GP.json">JSON</a> |
+| 🟡 Provisional | **267** | 25 Nov 2026 | <a href="../../data/developers/GP.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/iamcryptoki"><img src="https://avatars.githubusercontent.com/u/22425397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamcryptoki"><b>Gael Gentil</b></a><br><sub>&#64;iamcryptoki</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">23</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/macojaune"><img src="https://avatars.githubusercontent.com/u/5950142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macojaune"><b>macojaune</b></a><br><sub>&#64;macojaune</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
@@ -1899,7 +1899,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 267 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 8 of 25 in round 1.
+- **Location discovery:** term 11 of 25 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

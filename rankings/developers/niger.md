@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 24 Nov 2026 | <a href="../../data/developers/NE.json">JSON</a> |
+| 🟡 Provisional | **405** | 25 Nov 2026 | <a href="../../data/developers/NE.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Mahamadou-Nouridine"><img src="https://avatars.githubusercontent.com/u/98597449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahamadou-Nouridine"><b>Mahamadou Nouridine</b></a><br><sub>&#64;Mahamadou-Nouridine</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">112</td>
 <td><sub>Niger</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/MY.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/MY.json">JSON</a> |
 
 </div>
 
@@ -136,50 +136,50 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rocketscream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rocketscream/Low-Power"><b>rocketscream/Low-Power</b></a><br><sub>Low Power Library for Arduino</sub></td>
-<td align="right"><b>1,316</b></td>
+<td align="right"><b>1,315</b></td>
 <td align="right">336</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/asyraffff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asyraffff/Open-Source-Ruby-and-Rails-Apps"><b>asyraffff/Open-Source-Ruby-and-Rails-Apps</b></a><br><sub>Awesome Ruby and Rails Open Source applications 🌈</sub></td>
-<td align="right"><b>1,261</b></td>
+<td align="right"><b>1,260</b></td>
 <td align="right">155</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/lamarios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lamarios/clipious"><b>lamarios/clipious</b></a> <sub>archived</sub><br><sub>Invidious client for android</sub></td>
-<td align="right"><b>1,259</b></td>
+<td align="right"><b>1,260</b></td>
 <td align="right">60</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/Anlinux-Resources"><b>EXALAB/Anlinux-Resources</b></a><br><sub>Scripts, Rootfs and other content for AnLinux</sub></td>
-<td align="right"><b>1,216</b></td>
-<td align="right">789</td>
+<td align="right"><b>1,217</b></td>
+<td align="right">788</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/RamadhanAmizudin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RamadhanAmizudin/malware"><b>RamadhanAmizudin/malware</b></a><br><sub>Malware Samples. Uploaded to GitHub for those want to analyse the code. Code mostly from: http://www.malwaretech.com</sub></td>
-<td align="right"><b>1,206</b></td>
-<td align="right">776</td>
+<td align="right"><b>1,207</b></td>
+<td align="right">777</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Zeyad-Azima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zeyad-Azima/Offensive-Resources"><b>Zeyad-Azima/Offensive-Resources</b></a><br><sub>A Huge Learning Resources with Labs For Offensive Security Players</sub></td>
-<td align="right"><b>1,188</b></td>
+<td align="right"><b>1,189</b></td>
 <td align="right">248</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene-TV"><b>MoonTechLab/Selene-TV</b></a><br><sub>以 MoonTV v100 版本 / Helios 为后端的 Android TV 客户端，针对遥控器设备优化</sub></td>
-<td align="right"><b>1,176</b></td>
-<td align="right">158</td>
+<td align="right"><b>1,188</b></td>
+<td align="right">159</td>
 <td>—</td>
 </tr>
 <tr>
@@ -192,14 +192,14 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/RavinRau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavinRau/Ebooks"><b>RavinRau/Ebooks</b></a><br><sub>A carefully curated collection of life-changing books focused on web technologies, cloud computing, business growth, an…</sub></td>
-<td align="right"><b>1,062</b></td>
-<td align="right">368</td>
+<td align="right"><b>1,078</b></td>
+<td align="right">371</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/learn-github"><b>drshahizan/learn-github</b></a><br><sub>A step-by-step guide to getting started with Git and GitHub for beginners.</sub></td>
-<td align="right"><b>1,052</b></td>
+<td align="right"><b>1,051</b></td>
 <td align="right">693</td>
 <td>—</td>
 </tr>
@@ -247,17 +247,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/mkhairi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkhairi/materialize-sass"><b>mkhairi/materialize-sass</b></a><br><sub>Materializecss rubygem for Rails Asset Pipeline / Sprockets</sub></td>
+<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS4PKGTool"><b>pearlxcore/PS4PKGTool</b></a><br><sub>Manage and perform various operations on PS4 PKG.</sub></td>
 <td align="right"><b>800</b></td>
-<td align="right">239</td>
-<td>Ruby</td>
+<td align="right">69</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS4PKGTool"><b>pearlxcore/PS4PKGTool</b></a><br><sub>Manage and perform various operations on PS4 PKG.</sub></td>
-<td align="right"><b>796</b></td>
-<td align="right">68</td>
-<td>C#</td>
+<td><img src="https://github.com/mkhairi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkhairi/materialize-sass"><b>mkhairi/materialize-sass</b></a><br><sub>Materializecss rubygem for Rails Asset Pipeline / Sprockets</sub></td>
+<td align="right"><b>799</b></td>
+<td align="right">239</td>
+<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -528,14 +528,14 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/Kiyoraka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kiyoraka/Project-AI-MemoryCore"><b>Kiyoraka/Project-AI-MemoryCore</b></a></td>
-<td align="right"><b>386</b></td>
-<td align="right">118</td>
+<td align="right"><b>388</b></td>
+<td align="right">120</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/arinltte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arinltte/latte"><b>arinltte/latte</b></a><br><sub>Just Download Anything.</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">25</td>
 <td>Swift</td>
 </tr>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/rc-chuah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rc-chuah/Kali-Nethunter-In-Termux"><b>rc-chuah/Kali-Nethunter-In-Termux</b></a> <sub>archived</sub><br><sub>This is a script by which you can install Kali Nethunter (Kali Linux) in your termux application without rooted phone.</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">50</td>
 <td>Shell</td>
 </tr>

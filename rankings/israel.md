@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/IL.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/IL.json">JSON</a> |
 
 </div>
 
@@ -681,24 +681,24 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
+<td align="right"><b>1,483</b></td>
+<td align="right">240</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/ealush.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ealush/emoji-picker-react"><b>ealush/emoji-picker-react</b></a><br><sub>The most popular emoji picker for React — plug and play out of the box, or bring your own style system (Tailwind, shadc…</sub></td>
-<td align="right"><b>1,478</b></td>
+<td align="right"><b>1,479</b></td>
 <td align="right">214</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/liady.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liady/ChatGPT-pdf"><b>liady/ChatGPT-pdf</b></a><br><sub>A Chrome extension for downloading your ChatGPT history to PNG, PDF or a sharable link</sub></td>
-<td align="right"><b>1,476</b></td>
+<td align="right"><b>1,475</b></td>
 <td align="right">155</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
-<td align="right"><b>1,467</b></td>
-<td align="right">235</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">98</td>

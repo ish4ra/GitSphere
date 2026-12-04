@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 29 Nov 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **31** | 01 Dec 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -60,14 +60,14 @@
 <td align="right">6</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-RAT"><b>NYAN-x-CAT/Lime-RAT</b></a> <sub>archived</sub><br><sub>LimeRAT &#124; Simple, yet powerful remote administration tool for Windows (RAT)</sub></td>
 <td align="right"><b>1,135</b></td>
-<td align="right">408</td>
+<td align="right">409</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/arabcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabcoders/ytptube"><b>arabcoders/ytptube</b></a><br><sub>Media downloader, automation, and library manager for yt-dlp.</sub></td>
-<td align="right"><b>1,074</b></td>
-<td align="right">40</td>
+<td align="right"><b>1,075</b></td>
+<td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -94,8 +94,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Mass-RAT"><b>NYAN-x-CAT/Mass-RAT</b></a><br><sub>Basic Multiplatform Remote Administration Tool - Xamarin</sub></td>
-<td align="right"><b>391</b></td>
-<td align="right">125</td>
+<td align="right"><b>392</b></td>
+<td align="right">127</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Miner"><b>NYAN-x-CAT/Lime-Miner</b></a> <sub>archived</sub><br><sub>a simple hidden silent XMR miner.</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">83</td>
 <td>Visual Basic</td>
 </tr>
@@ -231,6 +231,13 @@
 <td align="right">31</td>
 <td>Lua</td>
 </tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/hassanyousufx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hassanyousufx/Simple-Server-and-Chat-Program"><b>hassanyousufx/Simple-Server-and-Chat-Program</b></a><br><sub>A simple socket programming which creates a connection between two terminals on linux.</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">80</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -239,7 +246,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 30 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 147 stars; 31 attributed candidates are tracked.
 - 59 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

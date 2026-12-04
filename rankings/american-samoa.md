@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 29 Nov 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **30** | 01 Dec 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/metaforge"><b>devlive-community/metaforge</b></a><br><sub>MetaForge is integrated software for data transformation, integration, and visualization. Support a variety of data sou…</sub></td>
 <td align="right"><b>1,069</b></td>
-<td align="right">142</td>
+<td align="right">143</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gowvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gowvp/owl"><b>gowvp/owl</b></a><br><sub>GB28181 - 2022 NVR &#124; ONVIF/RTMP/RTSP &#124; ZLMediaKit &#124; 本地 YOLO 检测 &#124; 私有部署</sub></td>
-<td align="right"><b>824</b></td>
+<td align="right"><b>826</b></td>
 <td align="right">170</td>
 <td>Go</td>
 </tr>
@@ -130,7 +130,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-pairs"><b>neoclide/coc-pairs</b></a><br><sub>Basic auto pairs extension of coc.nvim</sub></td>
 <td align="right"><b>299</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -240,7 +240,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 173 stars; 30 attributed candidates are tracked.
-- 39 multi-repository owners are queued for expansion.
+- 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **636** | 24 Nov 2026 | <a href="../../data/developers/ML.json">JSON</a> |
+| 🟡 Provisional | **636** | 25 Nov 2026 | <a href="../../data/developers/ML.json">JSON</a> |
 
 </div>
 

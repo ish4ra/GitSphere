@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 29 Nov 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **34** | 01 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -23,17 +23,17 @@
 <tbody>
 <tr>
 <td align="right">1</td>
+<td><img src="https://github.com/KevRojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevRojo/Dulus"><b>KevRojo/Dulus</b></a><br><sub>Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Rou…</sub></td>
+<td align="right"><b>2,399</b></td>
+<td align="right">17</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">2</td>
 <td><img src="https://github.com/adonismendozaperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonismendozaperez/33-js-conceptos"><b>adonismendozaperez/33-js-conceptos</b></a><br><sub>📜 33 Conceptos que todo desarrollador de JavaScript debería saber.</sub></td>
 <td align="right"><b>1,449</b></td>
 <td align="right">347</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">2</td>
-<td><img src="https://github.com/KevRojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevRojo/Dulus"><b>KevRojo/Dulus</b></a><br><sub>Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Rou…</sub></td>
-<td align="right"><b>1,213</b></td>
-<td align="right">14</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/FirebasePushNotificationPlugin"><b>CrossGeeks/FirebasePushNotificationPlugin</b></a><br><sub>Firebase Push Notification Plugin for Xamarin iOS and Android</sub></td>
 <td align="right"><b>385</b></td>
-<td align="right">171</td>
+<td align="right">170</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/wilmerterrero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wilmerterrero/Avatartion"><b>wilmerterrero/Avatartion</b></a><br><sub>Notion-style avatar generator</sub></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/dualra1n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dualra1n/dualra1n"><b>dualra1n/dualra1n</b></a> <sub>archived</sub><br><sub>Dualboot ios 15 and 14 iDevices to 15-13.6</sub></td>
 <td align="right"><b>299</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/piXelicidio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piXelicidio/locas-ants"><b>piXelicidio/locas-ants</b></a><br><sub>A modern Lua+Löve2D remake of my Ant Colony Simulation</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">25</td>
 <td>Lua</td>
 </tr>
@@ -252,6 +252,13 @@
 <td align="right">36</td>
 <td>Batchfile</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/gavilanch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gavilanch/BlazorMovies"><b>gavilanch/BlazorMovies</b></a></td>
+<td align="right"><b>142</b></td>
+<td align="right">117</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,8 +267,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 149 stars; 33 attributed candidates are tracked.
-- 39 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 142 stars; 34 attributed candidates are tracked.
+- 34 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

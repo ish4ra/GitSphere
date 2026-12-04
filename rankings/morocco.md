@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -87,14 +87,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/chaqchase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chaqchase/lla"><b>chaqchase/lla</b></a><br><sub>blazing fast &#96;ls&#96; replacement with superpowers</sub></td>
-<td align="right"><b>1,236</b></td>
+<td align="right"><b>1,237</b></td>
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/authx"><b>yezz123/authx</b></a><br><sub>Ready-to-use and customizable Authentications and Oauth2 management for FastAPI ✨</sub></td>
-<td align="right"><b>1,202</b></td>
+<td align="right"><b>1,201</b></td>
 <td align="right">64</td>
 <td>Python</td>
 </tr>
@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/bellaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bellaj/Blockchain"><b>bellaj/Blockchain</b></a><br><sub>Compilation of useful documents and scientific papers about Blockchain &amp; cryptocurrencies.</sub></td>
 <td align="right"><b>1,198</b></td>
-<td align="right">442</td>
+<td align="right">441</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/devaslanphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaslanphp/project-management"><b>devaslanphp/project-management</b></a><br><sub>An open source Project management tool based on Laravel and Filament</sub></td>
-<td align="right"><b>1,096</b></td>
+<td align="right"><b>1,095</b></td>
 <td align="right">334</td>
 <td>PHP</td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/amranidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amranidev/scaffold-interface"><b>amranidev/scaffold-interface</b></a><br><sub>:rocket: A Smart CRUD Generator For Laravel</sub></td>
-<td align="right"><b>910</b></td>
+<td align="right"><b>909</b></td>
 <td align="right">130</td>
 <td>PHP</td>
 </tr>
@@ -165,14 +165,14 @@
 <td align="right">21</td>
 <td><img src="https://github.com/chadi0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chadi0x/TheBigBrother"><b>chadi0x/TheBigBrother</b></a><br><sub>The Big Brother is a weaponized OSINT platform featuring username enumeration (473+ platforms), quad-vector visual inte…</sub></td>
 <td align="right"><b>796</b></td>
-<td align="right">115</td>
+<td align="right">117</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/hackertab.dev"><b>medyo/hackertab.dev</b></a><br><sub>A Chrome 🌐 &amp; Firefox 🦊 extension to discover the latest developer news and tools in one tab!</sub></td>
 <td align="right"><b>780</b></td>
-<td align="right">92</td>
+<td align="right">91</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -373,24 +373,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/xM0kht4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xM0kht4r/VEN0m-Ransomware"><b>xM0kht4r/VEN0m-Ransomware</b></a><br><sub>Fully undetectable and evasive ransomware written in Rust, leveraging a BYOVD technique to disable AV/EDR solutions on…</sub></td>
+<td align="right"><b>375</b></td>
+<td align="right">94</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/Santofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Santofer/Remindian"><b>Santofer/Remindian</b></a><br><sub>Sync Obsidian Tasks or TaskNotes with Apple Reminders or Things 3 — two-way sync, surgical edits, tag mapping, menu-bar…</sub></td>
+<td align="right"><b>375</b></td>
+<td align="right">26</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/StateViews"><b>medyo/StateViews</b></a><br><sub>Create &amp; Show progress, data or error views, the easy way!</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">36</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/xM0kht4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xM0kht4r/VEN0m-Ransomware"><b>xM0kht4r/VEN0m-Ransomware</b></a><br><sub>Fully undetectable and evasive ransomware written in Rust, leveraging a BYOVD technique to disable AV/EDR solutions on…</sub></td>
-<td align="right"><b>372</b></td>
-<td align="right">92</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/Santofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Santofer/Remindian"><b>Santofer/Remindian</b></a><br><sub>Sync Obsidian Tasks or TaskNotes with Apple Reminders or Things 3 — two-way sync, surgical edits, tag mapping, menu-bar…</sub></td>
-<td align="right"><b>371</b></td>
-<td align="right">24</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -430,30 +430,30 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ZOUHAIRFGRA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers"><b>ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers</b></a><br><sub>Welcome to the &quot;100 Project Ideas for Full Stack Developers&quot; repository. This project was created with the aim of provi…</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">37</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/mirleft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirleft/ocaml-tls"><b>mirleft/ocaml-tls</b></a><br><sub>TLS in pure OCaml</sub></td>
+<td align="right"><b>322</b></td>
+<td align="right">72</td>
+<td>OCaml</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/D1rkLdr"><b>SaadAhla/D1rkLdr</b></a><br><sub>Shellcode Loader with Indirect Dynamic syscall Implementation , shellcode in MAC format, API resolving from PEB, Syscal…</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">66</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/MaherAzzouzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaherAzzouzi/CVE-2022-37706-LPE-exploit"><b>MaherAzzouzi/CVE-2022-37706-LPE-exploit</b></a><br><sub>A reliable exploit + write-up to elevate privileges to root. (Tested on Ubuntu 22.04)</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">41</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/mirleft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirleft/ocaml-tls"><b>mirleft/ocaml-tls</b></a><br><sub>TLS in pure OCaml</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">71</td>
-<td>OCaml</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -480,7 +480,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/netdur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netdur/llama_cpp_dart"><b>netdur/llama&#95;cpp&#95;dart</b></a><br><sub>dart binding for llama.cpp</sub></td>
 <td align="right"><b>307</b></td>
-<td align="right">74</td>
+<td align="right">73</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -514,7 +514,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/ImadSaddik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImadSaddik/Train_Your_Language_Model_Course"><b>ImadSaddik/Train&#95;Your&#95;Language&#95;Model&#95;Course</b></a><br><sub>Train a language model to chat like you using your personal conversations from WhatsApp, Telegram, Signal, or other pla…</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">161</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 209 stars; 148 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 209 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

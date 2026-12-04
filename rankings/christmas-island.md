@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 29 Nov 2026 | <a href="../data/CX.json">JSON</a> |
+| 🟡 Provisional | **3** | 02 Dec 2026 | <a href="../data/CX.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/MateriiApps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MateriiApps/OpenCord"><b>MateriiApps/OpenCord</b></a> <sub>archived</sub><br><sub>An open-source Material You implementation of the Discord Android app</sub></td>
 <td align="right"><b>1,303</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -51,7 +51,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 245 stars; 3 attributed candidates are tracked.
-- 63 multi-repository owners are queued for expansion.
+- 60 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

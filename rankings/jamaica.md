@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 29 Nov 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **30** | 01 Dec 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Gr1mmie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gr1mmie/sumrecon"><b>Gr1mmie/sumrecon</b></a><br><sub>Web recon script. No need to fear, sumrecon is here!</sub></td>
-<td align="right"><b>400</b></td>
-<td align="right">90</td>
+<td align="right"><b>401</b></td>
+<td align="right">91</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/stefanocudini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanocudini/leaflet-panel-layers"><b>stefanocudini/leaflet-panel-layers</b></a><br><sub>Leaflet Control Layers extended with support groups and icons</sub></td>
 <td align="right"><b>298</b></td>
-<td align="right">92</td>
+<td align="right">93</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -224,6 +224,13 @@
 <td align="right">59</td>
 <td>Svelte</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/lab11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab11/polypoint"><b>lab11/polypoint</b></a><br><sub>Indoor localization based on the DecaWave DW1000.</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">54</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,8 +239,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 149 stars; 29 attributed candidates are tracked.
-- 12 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 143 stars; 30 attributed candidates are tracked.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

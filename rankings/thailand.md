@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/TH.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/TH.json">JSON</a> |
 
 </div>
 
@@ -276,29 +276,29 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/megahertz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/megahertz/electron-log"><b>megahertz/electron-log</b></a><br><sub>Simple logging module Electron/Node.js/NW.js application. No dependencies. No complicated configuration.</sub></td>
-<td align="right"><b>1,477</b></td>
-<td align="right">135</td>
+<td align="right"><b>1,478</b></td>
+<td align="right">136</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Ttanasart-pt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ttanasart-pt/Pixel-Composer"><b>Ttanasart-pt/Pixel-Composer</b></a><br><sub>Node base VFX editor for pixel art.</sub></td>
-<td align="right"><b>1,463</b></td>
+<td align="right"><b>1,466</b></td>
 <td align="right">99</td>
 <td>Game Maker Language</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/sahilm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sahilm/fuzzy"><b>sahilm/fuzzy</b></a><br><sub>Go library that provides fuzzy string matching optimized for filenames and code symbols in the style of Sublime Text, V…</sub></td>
-<td align="right"><b>1,454</b></td>
-<td align="right">69</td>
+<td align="right"><b>1,455</b></td>
+<td align="right">70</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/gohugo-ananke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gohugo-ananke/ananke"><b>gohugo-ananke/ananke</b></a><br><sub>Ananke: A theme for Hugo Sites</sub></td>
-<td align="right"><b>1,399</b></td>
-<td align="right">1,225</td>
+<td align="right"><b>1,398</b></td>
+<td align="right">1,224</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -312,14 +312,14 @@
 <td align="right">42</td>
 <td><img src="https://github.com/riverrun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riverrun/comeonin"><b>riverrun/comeonin</b></a><br><sub>Password hashing specification for the Elixir programming language</sub></td>
 <td align="right"><b>1,317</b></td>
-<td align="right">62</td>
+<td align="right">79</td>
 <td>Elixir</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/thClaws.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thClaws/thClaws"><b>thClaws/thClaws</b></a><br><sub>Open-source AI agent harness in native Rust — GUI, CLI, headless, and webapp from one binary. Multi-provider, MCP, skil…</sub></td>
-<td align="right"><b>1,271</b></td>
-<td align="right">190</td>
+<td align="right"><b>1,276</b></td>
+<td align="right">191</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -332,14 +332,14 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/syabro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syabro/neat-annotations"><b>syabro/neat-annotations</b></a><br><sub>Hand-drawn CSS annotations for inline content</sub></td>
-<td align="right"><b>1,197</b></td>
+<td align="right"><b>1,198</b></td>
 <td align="right">29</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/vivchar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vivchar/RendererRecyclerViewAdapter"><b>vivchar/RendererRecyclerViewAdapter</b></a><br><sub>A single adapter with multiple view types for the whole project</sub></td>
-<td align="right"><b>1,196</b></td>
+<td align="right"><b>1,195</b></td>
 <td align="right">180</td>
 <td>Java</td>
 </tr>
@@ -367,8 +367,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/SubConverter-Extended"><b>Aethersailor/SubConverter-Extended</b></a><br><sub>A subconverter-based subscription conversion backend for multiple proxy clients, with support for Mihomo Proxy Provider…</sub></td>
-<td align="right"><b>1,103</b></td>
-<td align="right">134</td>
+<td align="right"><b>1,105</b></td>
+<td align="right">136</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -395,14 +395,14 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/FlashRank"><b>PrithivirajDamodaran/FlashRank</b></a><br><sub>Lite &amp; Super-fast re-ranking for your search &amp; retrieval pipelines. Supports SoTA Listwise and Pairwise reranking based…</sub></td>
-<td align="right"><b>1,015</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/xan105.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xan105/Achievement-Watcher"><b>xan105/Achievement-Watcher</b></a> <sub>archived</sub><br><sub>A sexy achievement file parser with real-time notification, automatic screenshot and playtime tracking. View every achi…</sub></td>
-<td align="right"><b>992</b></td>
+<td align="right"><b>991</b></td>
 <td align="right">98</td>
 <td>JavaScript</td>
 </tr>
@@ -410,20 +410,20 @@
 <td align="right">56</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/Localization"><b>akexorcist/Localization</b></a> <sub>archived</sub><br><sub>&#91;Android&#93; In-app language changing library</sub></td>
 <td align="right"><b>979</b></td>
-<td align="right">155</td>
+<td align="right">156</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/katopz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/katopz/best-practices"><b>katopz/best-practices</b></a><br><sub>Random best practice from internet belong here.</sub></td>
 <td align="right"><b>945</b></td>
-<td align="right">193</td>
+<td align="right">192</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/Parrot_Paraphraser"><b>PrithivirajDamodaran/Parrot&#95;Paraphraser</b></a><br><sub>A practical and feature-rich paraphrasing framework to augment human intents in text form to build robust NLU models fo…</sub></td>
-<td align="right"><b>920</b></td>
+<td align="right"><b>921</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>
@@ -436,22 +436,22 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/markusmoenig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markusmoenig/Eldiron"><b>markusmoenig/Eldiron</b></a><br><sub>Create cross-platform classic RPGs in 2D and 3D with powerful built-in world editing tools.</sub></td>
-<td align="right"><b>857</b></td>
-<td align="right">43</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><img src="https://github.com/Saramagrean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saramagrean/CWCheat-Database-Plus-"><b>Saramagrean/CWCheat-Database-Plus-</b></a><br><sub>Cheat Database for PPSSPP/PSP</sub></td>
-<td align="right"><b>856</b></td>
+<td align="right"><b>861</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">61</td>
+<td><img src="https://github.com/markusmoenig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markusmoenig/Eldiron"><b>markusmoenig/Eldiron</b></a><br><sub>Create cross-platform classic RPGs in 2D and 3D with powerful built-in world editing tools.</sub></td>
+<td align="right"><b>858</b></td>
+<td align="right">44</td>
+<td>Rust</td>
+</tr>
+<tr>
 <td align="right">62</td>
 <td><img src="https://github.com/shahriarsajeeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahriarsajeeb/Eshop-tutorial"><b>shahriarsajeeb/Eshop-tutorial</b></a></td>
-<td align="right"><b>852</b></td>
+<td align="right"><b>853</b></td>
 <td align="right">298</td>
 <td>JavaScript</td>
 </tr>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/myugan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myugan/awesome-cicd-security"><b>myugan/awesome-cicd-security</b></a><br><sub>:books: A curated list of awesome CI CD security resources</sub></td>
 <td align="right"><b>851</b></td>
-<td align="right">113</td>
+<td align="right">116</td>
 <td>—</td>
 </tr>
 <tr>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/terminal-portfolio"><b>satnaing/terminal-portfolio</b></a><br><sub>Terminal style portfolio website built with React, TypeScript and Styled-Components.</sub></td>
-<td align="right"><b>832</b></td>
-<td align="right">163</td>
+<td align="right"><b>831</b></td>
+<td align="right">162</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -507,14 +507,14 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/npwitk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npwitk/Macintosh-Skeletal-Filled"><b>npwitk/Macintosh-Skeletal-Filled</b></a><br><sub>helllllllllloooo font! Turns out it&#39;s called Macintosh Skeletal</sub></td>
-<td align="right"><b>796</b></td>
+<td align="right"><b>798</b></td>
 <td align="right">74</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/ThibaultJanBeyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThibaultJanBeyer/DragSelect"><b>ThibaultJanBeyer/DragSelect</b></a><br><sub>An easy JavaScript library for selecting and moving elements. With no dependencies. Drag-Select &amp; Drag-And-Drop. – Exam…</sub></td>
-<td align="right"><b>766</b></td>
+<td align="right"><b>767</b></td>
 <td align="right">81</td>
 <td>HTML</td>
 </tr>

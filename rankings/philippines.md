@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -143,14 +143,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/bryllim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryllim/workout-guide"><b>bryllim/workout-guide</b></a><br><sub>302 open exercise illustrations and a framework-neutral npm package by Bryl Lim</sub></td>
-<td align="right"><b>1,454</b></td>
-<td align="right">203</td>
+<td align="right"><b>1,456</b></td>
+<td align="right">204</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/mugnavo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mugnavo/cove"><b>mugnavo/cove</b></a><br><sub>The Cove Stack: 🏝️ minimal TanStack Start template with Vite+, Better Auth, Drizzle ORM, shadcn/ui</sub></td>
-<td align="right"><b>1,408</b></td>
+<td align="right"><b>1,410</b></td>
 <td align="right">89</td>
 <td>TypeScript</td>
 </tr>
@@ -158,27 +158,27 @@
 <td align="right">20</td>
 <td><img src="https://github.com/darryldecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darryldecode/laravelshoppingcart"><b>darryldecode/laravelshoppingcart</b></a><br><sub>Shopping Cart Implementation for Laravel Framework</sub></td>
 <td align="right"><b>1,400</b></td>
-<td align="right">492</td>
+<td align="right">493</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/nextacular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextacular/nextacular"><b>nextacular/nextacular</b></a><br><sub>An open-source starter kit that will help you build full-stack multi-tenant SaaS platforms efficiently and help you foc…</sub></td>
-<td align="right"><b>1,397</b></td>
-<td align="right">243</td>
+<td align="right"><b>1,396</b></td>
+<td align="right">244</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/jgudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgudo/ecommerce-react"><b>jgudo/ecommerce-react</b></a><br><sub>eCommerce web application using React, Redux, Redux-Saga, Firebase and SASS.</sub></td>
 <td align="right"><b>1,343</b></td>
-<td align="right">713</td>
+<td align="right">714</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/kleo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kleo/evilportals"><b>kleo/evilportals</b></a><br><sub>A collection of captive portals for phishing using a WiFi Pineapple</sub></td>
-<td align="right"><b>1,307</b></td>
+<td align="right"><b>1,309</b></td>
 <td align="right">220</td>
 <td>CSS</td>
 </tr>
@@ -192,30 +192,30 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/roatienza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roatienza/Deep-Learning-Experiments"><b>roatienza/Deep-Learning-Experiments</b></a><br><sub>Videos, notes and experiments to understand deep learning</sub></td>
-<td align="right"><b>1,209</b></td>
+<td align="right"><b>1,210</b></td>
 <td align="right">764</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Lameguy64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lameguy64/PSn00bSDK"><b>Lameguy64/PSn00bSDK</b></a><br><sub>The most powerful open source SDK for the PS1 (as far as open source PS1 SDKs go). Not recommended for beginner use.</sub></td>
-<td align="right"><b>1,157</b></td>
-<td align="right">86</td>
+<td align="right"><b>1,158</b></td>
+<td align="right">87</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/vue-stripe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vue-stripe/vue-stripe"><b>vue-stripe/vue-stripe</b></a><br><sub>Stripe Elements and Checkout as Vue components</sub></td>
-<td align="right"><b>1,125</b></td>
-<td align="right">141</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32"><b>smoochiee/Bluetooth-jammer-esp32</b></a> <sub>archived</sub><br><sub>Bluetooth jamming esp32 with nrf24l01</sub></td>
+<td align="right"><b>1,126</b></td>
+<td align="right">237</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32"><b>smoochiee/Bluetooth-jammer-esp32</b></a> <sub>archived</sub><br><sub>Bluetooth jamming esp32 with nrf24l01</sub></td>
-<td align="right"><b>1,119</b></td>
-<td align="right">238</td>
-<td>C++</td>
+<td><img src="https://github.com/vue-stripe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vue-stripe/vue-stripe"><b>vue-stripe/vue-stripe</b></a><br><sub>Stripe Elements and Checkout as Vue components</sub></td>
+<td align="right"><b>1,126</b></td>
+<td align="right">142</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -227,8 +227,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/markterence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markterence/discord-quest-completer"><b>markterence/discord-quest-completer</b></a><br><sub>A Windows desktop application to complete quests on Discord without installing the full actual games.</sub></td>
-<td align="right"><b>1,020</b></td>
-<td align="right">101</td>
+<td align="right"><b>1,025</b></td>
+<td align="right">99</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/sejjy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sejjy/mechabar"><b>sejjy/mechabar</b></a><br><sub>A mecha-themed Waybar configuration</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>890</b></td>
 <td align="right">77</td>
 <td>CSS</td>
 </tr>
@@ -263,7 +263,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/yajra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yajra/laravel-oci8"><b>yajra/laravel-oci8</b></a><br><sub>Oracle DB driver for Laravel via OCI8</sub></td>
 <td align="right"><b>872</b></td>
-<td align="right">245</td>
+<td align="right">246</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -276,8 +276,8 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Noisy-boy-esp32-Bluetooth-jammer"><b>smoochiee/Noisy-boy-esp32-Bluetooth-jammer</b></a><br><sub>Bluetooth jammer using esp32 with webserver</sub></td>
-<td align="right"><b>844</b></td>
-<td align="right">93</td>
+<td align="right"><b>847</b></td>
+<td align="right">94</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/qxb3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qxb3/conf"><b>qxb3/conf</b></a><br><sub>My hyprland configurations</sub></td>
-<td align="right"><b>800</b></td>
+<td align="right"><b>799</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
@@ -576,17 +576,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
+<td align="right"><b>448</b></td>
+<td align="right">77</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/dlarroder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlarroder/dalelarroder"><b>dlarroder/dalelarroder</b></a><br><sub>⚡️ My website built with Next.js, TypeScript, Tailwind, MDX</sub></td>
 <td align="right"><b>442</b></td>
 <td align="right">68</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">69</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -626,7 +626,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/AlizerUncaged.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlizerUncaged/desktop-waifu"><b>AlizerUncaged/desktop-waifu</b></a><br><sub>Desktop Waifu!</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">57</td>
 <td>JavaScript</td>
 </tr>
@@ -660,43 +660,43 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/warengonzaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warengonzaga/css-text-portrait-builder"><b>warengonzaga/css-text-portrait-builder</b></a><br><sub>A popular pure CSS text portrait builder for your loved ones. 🥰</sub></td>
+<td align="right"><b>374</b></td>
+<td align="right">80</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/goldcoders-corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldcoders-corp/vuetified"><b>goldcoders-corp/vuetified</b></a><br><sub>Laravel Starter App Using Vue ,Vuetify, and InertiaJS.</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">80</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/warengonzaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warengonzaga/css-text-portrait-builder"><b>warengonzaga/css-text-portrait-builder</b></a><br><sub>A popular pure CSS text portrait builder for your loved ones. 🥰</sub></td>
-<td align="right"><b>373</b></td>
-<td align="right">80</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">94</td>
 <td><img src="https://github.com/gambitph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gambitph/Titan-Framework"><b>gambitph/Titan-Framework</b></a><br><sub>The easiest to use WordPress option framework.</sub></td>
 <td align="right"><b>372</b></td>
-<td align="right">128</td>
+<td align="right">127</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/mamertofabian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamertofabian/mcp-everything-search"><b>mamertofabian/mcp-everything-search</b></a></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/macalinao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macalinao/ghfollowers"><b>macalinao/ghfollowers</b></a><br><sub>:octocat: Get GitHub followers.</sub></td>
-<td align="right"><b>369</b></td>
+<td align="right"><b>370</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/dash2dock-lite"><b>icedman/dash2dock-lite</b></a><br><sub>A minimal and animated implementation of dash to dock</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>368</b></td>
 <td align="right">76</td>
 <td>JavaScript</td>
 </tr>

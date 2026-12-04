@@ -3,12 +3,14 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"IO","name":"British Indian Ocean Territory","slug":"british-indian-ocean-territory"},
-"status": "building",
+"status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":15,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":21,"unresolved":0},"exhaustive":false},
-"repositories": [],
-"contentHash": "9cb2fffa50380652",
-"updatedAt": "2026-11-30T02:35:32.408Z",
-"verifiedOn": null,
-"generatedAt": "2026-11-30T02:35:32.408Z"
+"coverage": {"basis":"partial","cutoffStars":147,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":13,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":21,"unresolved":0},"exhaustive":false},
+"repositories": [
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNDM2NzQ4NDI=","name":"tedis","nameWithOwner":"silkjs/tedis","url":"https://github.com/silkjs/tedis","description":"redis client with typescript and esnext for nodejs","stars":147,"forks":19,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2018-08-06T04:05:17Z","pushedAt":"2023-12-04T06:29:51Z","archived":false,"owner":{"login":"silkjs","name":"silkjs","type":"Organization","url":"https://github.com/silkjs","location":"IO","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-04"}
+],
+"contentHash": "8a474f07190895c6",
+"updatedAt": "2026-12-04T10:21:13.127Z",
+"verifiedOn": "2026-12-04",
+"generatedAt": "2026-12-04T10:21:13.127Z"
 }

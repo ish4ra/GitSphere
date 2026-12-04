@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 24 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
+| 🟡 Provisional | **401** | 25 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
 
 </div>
 
@@ -100,23 +100,23 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/estevaosimao"><img src="https://avatars.githubusercontent.com/u/196484571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estevaosimao"><b>Estevão Simão</b></a><br><sub>&#64;estevaosimao</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">18</td>
-<td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/albrtinoaugusto"><img src="https://avatars.githubusercontent.com/u/55478805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albrtinoaugusto"><b>Albertino Augusto</b></a><br><sub>&#64;albrtinoaugusto</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">76</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/americo"><img src="https://avatars.githubusercontent.com/u/62674418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/americo"><b>Américo Júnior</b></a><br><sub>&#64;americo</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">61</td>
+<td><sub>Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/estevaosimao"><img src="https://avatars.githubusercontent.com/u/196484571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estevaosimao"><b>Estevão Simão</b></a><br><sub>&#64;estevaosimao</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">18</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
@@ -527,31 +527,31 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">84</td>
+<td><sub>Beira, Sofala, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/ReneMuala"><img src="https://avatars.githubusercontent.com/u/64354602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReneMuala"><b>René Descartes Muala</b></a><br><sub>&#64;ReneMuala</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">72</td>
 <td><sub>Africa / Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/alfredosebastiao"><img src="https://avatars.githubusercontent.com/u/23740856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfredosebastiao"><b>Alfredo Sebastiao</b></a><br><sub>&#64;alfredosebastiao</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">25</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/denilson-dxt"><img src="https://avatars.githubusercontent.com/u/67790866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denilson-dxt"><b>Denilson Tivane</b></a><br><sub>&#64;denilson-dxt</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">22</td>
 <td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">84</td>
-<td><sub>Beira, Sofala, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>

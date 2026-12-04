@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 01 Dec 2026 | <a href="../data/GQ.json">JSON</a> |
+| 🟡 Provisional | **2** | 02 Dec 2026 | <a href="../data/GQ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ntu-aris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntu-aris/MMAUD"><b>ntu-aris/MMAUD</b></a><br><sub>&#91;ICRA-2024&#93; MMAUD: A comprehensive multi-modal anti-UAV dataset for modern miniature drone threats</sub></td>
-<td align="right"><b>296</b></td>
-<td align="right">28</td>
+<td align="right"><b>298</b></td>
+<td align="right">29</td>
 <td>SCSS</td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 239 stars; 2 attributed candidates are tracked.
 - 64 multi-repository owners are queued for expansion.
-- **Location discovery:** term 11 of 47 in round 1.
+- **Location discovery:** term 14 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

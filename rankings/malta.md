@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **52** | 29 Nov 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **54** | 01 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -86,29 +86,29 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
+<td align="right"><b>440</b></td>
+<td align="right">92</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/devtools"><b>crabnebula-dev/devtools</b></a><br><sub>Inspect and Debug your Tauri applications in style 💃</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/marian2js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marian2js/opengoat"><b>marian2js/opengoat</b></a><br><sub>Build organizations of OpenClaw agents that coordinate work across Codex, Claude Code, Cursor, OpenCode, and more 🐐 🐐…</sub></td>
 <td align="right"><b>431</b></td>
 <td align="right">52</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
-<td align="right"><b>417</b></td>
-<td align="right">89</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">13</td>
 <td><img src="https://github.com/waynebonc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public"><b>waynebonc/iDeviceLogAnalyzer-public</b></a><br><sub>A quick and easy panic log extraction and analysis tool for iDevices.</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">110</td>
 <td>—</td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/MarkCiliaVincenti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock"><b>MarkCiliaVincenti/AsyncKeyedLock</b></a><br><sub>An asynchronous .NET library that allows you to lock based on a key (keyed semaphores), limiting concurrent threads sha…</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">19</td>
 <td>C#</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/CarlBugeja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CarlBugeja/PCB-Motor-v4"><b>CarlBugeja/PCB-Motor-v4</b></a></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">47</td>
 <td>C</td>
 </tr>
@@ -367,8 +367,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/scalytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scalytics/kafSIEM"><b>scalytics/kafSIEM</b></a><br><sub>Entity graph platform for air-gapped defense and critical infrastructure. Kafka-native OSINT, OT fusion, and immutable…</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">30</td>
+<td align="right"><b>168</b></td>
+<td align="right">31</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -385,6 +385,20 @@
 <td align="right">18</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/cloudmark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudmark/cats-actors"><b>cloudmark/cats-actors</b></a><br><sub>Cats Actors framework for building apps which are reactive. Cats actors uses a conceptual actor model as a higher level…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">18</td>
+<td>Scala</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/andrewbrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewbrg/codepad-chrome-app"><b>andrewbrg/codepad-chrome-app</b></a><br><sub>An awesome multi-language IDE written in JavaScript, crafted for ChromeOS and released under the GNU general public lic…</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">87</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -393,7 +407,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 148 stars; 52 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 145 stars; 54 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

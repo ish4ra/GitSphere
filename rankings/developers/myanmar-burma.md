@@ -256,7 +256,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/ROM-robotics"><img src="https://avatars.githubusercontent.com/u/26279204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ROM-robotics"><b>ROM Robotics</b></a><br><sub>&#64;ROM-robotics</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">438</td>
+<td align="right">442</td>
 <td><sub>Yangon , Myanmar</sub></td>
 </tr>
 <tr>
@@ -269,28 +269,28 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/mixin27"><img src="https://avatars.githubusercontent.com/u/12999232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mixin27"><b>Kyaw Zayar Tun</b></a><br><sub>&#64;mixin27</sub></td>
-<td align="right"><b>153</b></td>
+<td align="right"><b>151</b></td>
 <td align="right">162</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/mango-ai-lab"><img src="https://avatars.githubusercontent.com/u/48912393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mango-ai-lab"><b>MANGO AI</b></a><br><sub>&#64;mango-ai-lab</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">10</td>
-<td><sub>Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/ShoonLeiNaing"><img src="https://avatars.githubusercontent.com/u/63739542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShoonLeiNaing"><b>Shoon</b></a><br><sub>&#64;ShoonLeiNaing</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">33</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 <tr>
+<td align="right">38</td>
+<td><a href="https://github.com/mango-ai-lab"><img src="https://avatars.githubusercontent.com/u/48912393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mango-ai-lab"><b>MANGO AI</b></a><br><sub>&#64;mango-ai-lab</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">10</td>
+<td><sub>Myanmar</sub></td>
+</tr>
+<tr>
 <td align="right">39</td>
 <td><a href="https://github.com/KhitMinnyo"><img src="https://avatars.githubusercontent.com/u/31130776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhitMinnyo"><b>KhitMinnyo</b></a><br><sub>&#64;KhitMinnyo</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">46</td>
 <td><sub>Myanmar</sub></td>
 </tr>

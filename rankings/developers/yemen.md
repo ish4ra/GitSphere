@@ -149,24 +149,24 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/MohammedAwadah"><img src="https://avatars.githubusercontent.com/u/291549371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedAwadah"><b>MohammedAwadah</b></a><br><sub>&#64;MohammedAwadah</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">1</td>
-<td><sub>Sana&#39;a, Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/0-d3y"><img src="https://avatars.githubusercontent.com/u/103077384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-d3y"><b>S4Tech</b></a><br><sub>&#64;0-d3y</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">54</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/hetari"><img src="https://avatars.githubusercontent.com/u/108173819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hetari"><b>Ebraheem Alhetari</b></a><br><sub>&#64;hetari</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">34</td>
 <td><sub>Yemen</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/MohammedAwadah"><img src="https://avatars.githubusercontent.com/u/291549371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedAwadah"><b>MohammedAwadah</b></a><br><sub>&#64;MohammedAwadah</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">1</td>
+<td><sub>Sana&#39;a, Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -1180,7 +1180,7 @@
 <td align="right">166</td>
 <td><a href="https://github.com/MaxAndroid33"><img src="https://avatars.githubusercontent.com/u/53229935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaxAndroid33"><b>maxandroid33</b></a><br><sub>&#64;MaxAndroid33</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><sub>yemen</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 26 Nov 2026 | <a href="../../data/contributors/BQ.json">JSON</a> |
+| 🟡 Provisional | **11** | 27 Nov 2026 | <a href="../../data/contributors/BQ.json">JSON</a> |
 
 </div>
 
@@ -44,8 +44,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/RaGii93"><img src="https://avatars.githubusercontent.com/u/26581579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaGii93"><b>Rademier Streden</b></a><br><sub>&#64;RaGii93 · 0 followers</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">149</td>
+<td align="right"><b>152</b></td>
+<td align="right">150</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

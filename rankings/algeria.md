@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **78** | 29 Nov 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟡 Provisional | **81** | 01 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -58,22 +58,22 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/abdallahmehiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahmehiz/mpvKt"><b>abdallahmehiz/mpvKt</b></a><br><sub>A media player for android, based on mpv-android and built with Jetpack Compose.</sub></td>
+<td align="right"><b>1,331</b></td>
+<td align="right">92</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/BelkacemYerfa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BelkacemYerfa/shadcn-extension"><b>BelkacemYerfa/shadcn-extension</b></a><br><sub>An open source component collection , that extends your ui library , built using shadcn component</sub></td>
 <td align="right"><b>1,330</b></td>
 <td align="right">59</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">7</td>
-<td><img src="https://github.com/abdallahmehiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahmehiz/mpvKt"><b>abdallahmehiz/mpvKt</b></a><br><sub>A media player for android, based on mpv-android and built with Jetpack Compose.</sub></td>
-<td align="right"><b>1,327</b></td>
-<td align="right">92</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">8</td>
 <td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/Leaked-Credentials"><b>h4x0r-dz/Leaked-Credentials</b></a><br><sub>how to look for Leaked Credentials !</sub></td>
-<td align="right"><b>1,172</b></td>
+<td align="right"><b>1,171</b></td>
 <td align="right">153</td>
 <td>—</td>
 </tr>
@@ -94,14 +94,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/pro-sidebar-template"><b>azouaoui-med/pro-sidebar-template</b></a><br><sub>Responsive layout with advanced sidebar menu built with SCSS and vanilla Javascript</sub></td>
-<td align="right"><b>1,010</b></td>
+<td align="right"><b>1,011</b></td>
 <td align="right">439</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/BYTEDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BYTEDz/PCLink"><b>BYTEDz/PCLink</b></a><br><sub>Cross-platform desktop app for secure remote PC control and management, featuring a lightweight built-in WebUI and API…</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>950</b></td>
 <td align="right">61</td>
 <td>Python</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/edaywalid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edaywalid/undo"><b>edaywalid/undo</b></a><br><sub>Undo what the last shell command did to the filesystem</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">14</td>
 <td>Go</td>
 </tr>
@@ -436,17 +436,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/Python-Scripts"><b>bing0o/Python-Scripts</b></a><br><sub>Collection of Python Scripts</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">73</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/bash_scripting"><b>bing0o/bash&#95;scripting</b></a><br><sub>bash scripting thing!</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">65</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/Python-Scripts"><b>bing0o/Python-Scripts</b></a><br><sub>Collection of Python Scripts</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">73</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/personal-ai-assistant"><b>kaymen99/personal-ai-assistant</b></a><br><sub>Your personal AI assistant powered by multiple AI agents. Connects to WhatsApp, Slack, or Telegram to manage your email…</sub></td>
 <td align="right"><b>187</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -478,17 +478,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">41</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/YasserNull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserNull/setbox"><b>YasserNull/setbox</b></a> <sub>archived</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">10</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">41</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -567,6 +567,27 @@
 <td align="right">47</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/bkader.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bkader/Skada-WoTLK"><b>bkader/Skada-WoTLK</b></a><br><sub>Skada for WoTLK, Revisited. If you have issues, suggestions or ideas, feel free to use GitHub issues or to report them…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">27</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/lightning-admin-angular"><b>azouaoui-med/lightning-admin-angular</b></a><br><sub>A mobile first design of a responsive admin template built with angular and bootstrap</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">86</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/local-rag-researcher-deepseek"><b>kaymen99/local-rag-researcher-deepseek</b></a><br><sub>Local RAG researcher agent built using Langgraph, DeepSeek R1 and Ollama</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">17</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -575,8 +596,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 147 stars; 78 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 143 stars; 81 attributed candidates are tracked.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

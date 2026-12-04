@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 24 Nov 2026 | <a href="../../data/developers/AO.json">JSON</a> |
+| 🟡 Provisional | **402** | 26 Nov 2026 | <a href="../../data/developers/AO.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/MarcioQuimbundo"><img src="https://avatars.githubusercontent.com/u/29952508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcioQuimbundo"><b>Márcio Quimbundo</b></a><br><sub>&#64;MarcioQuimbundo</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">168</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -149,17 +149,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/Jovanysfive"><img src="https://avatars.githubusercontent.com/u/115149298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jovanysfive"><b>Job Bento</b></a><br><sub>&#64;Jovanysfive</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">11</td>
+<td><sub>Angola/Luanda</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/bacarPereira"><img src="https://avatars.githubusercontent.com/u/43761389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bacarPereira"><b>Abú-Bakr Pereira K</b></a><br><sub>&#64;bacarPereira</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">7</td>
 <td><sub>Luanda,Angola</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Jovanysfive"><img src="https://avatars.githubusercontent.com/u/115149298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jovanysfive"><b>Job Bento</b></a><br><sub>&#64;Jovanysfive</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">11</td>
-<td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>

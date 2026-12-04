@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 22 Nov 2026 | <a href="../../data/contributors/GL.json">JSON</a> |
+| 🟡 Provisional | **38** | 22 Nov 2026 | <a href="../../data/contributors/GL.json">JSON</a> |
 
 </div>
 
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Naxela"><img src="https://avatars.githubusercontent.com/u/5429817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naxela"><b>Alexander Kleemann</b></a><br><sub>&#64;Naxela · 59 followers</sub></td>
+<td><a href="https://github.com/Naxela"><img src="https://avatars.githubusercontent.com/u/5429817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naxela"><b>Alexander Kleemann</b></a><br><sub>&#64;Naxela · 58 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">57</td>
 <td align="right">0</td>
@@ -250,7 +250,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/Jiiks"><img src="https://avatars.githubusercontent.com/u/1470024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jiiks"><b>Alexei Stukov</b></a><br><sub>&#64;Jiiks · 294 followers</sub></td>
+<td><a href="https://github.com/Jiiks"><img src="https://avatars.githubusercontent.com/u/1470024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jiiks"><b>Alexei Stukov</b></a><br><sub>&#64;Jiiks · 295 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td align="right">4</td>
@@ -313,6 +313,24 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/agroprojekt-ilua"><img src="https://avatars.githubusercontent.com/u/273944872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agroprojekt-ilua"><b>Agroprojekt Ilua</b></a><br><sub>&#64;agroprojekt-ilua · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/codex-yml2"><img src="https://avatars.githubusercontent.com/u/311823223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codex-yml2"><b>sam-ai</b></a><br><sub>&#64;codex-yml2 · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/zeleski"><img src="https://avatars.githubusercontent.com/u/3497536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeleski"><b>Delmar Zeleski</b></a><br><sub>&#64;zeleski · 4 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -321,7 +339,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Ian-Stidsen"><img src="https://avatars.githubusercontent.com/u/109527578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ian-Stidsen"><b>ianls</b></a><br><sub>&#64;Ian-Stidsen · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -330,7 +348,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">37</td>
 <td><a href="https://github.com/ASGDLO"><img src="https://avatars.githubusercontent.com/u/32297705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASGDLO"><b>ASGDLO</b></a><br><sub>&#64;ASGDLO · 150 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -339,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">38</td>
 <td><a href="https://github.com/polarstoat"><img src="https://avatars.githubusercontent.com/u/20626621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polarstoat"><b>Polar stoat</b></a><br><sub>&#64;polarstoat · 6 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -354,7 +372,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 87 of 163 discovered developers (76 awaiting measurement).
+- **Measured:** 94 of 163 discovered developers (69 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 13 of 36 in round 1.

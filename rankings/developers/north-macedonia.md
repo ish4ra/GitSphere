@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/ZoranPandovski"><img src="https://avatars.githubusercontent.com/u/7192539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZoranPandovski"><b>Zoran Pandovski</b></a><br><sub>&#64;ZoranPandovski</sub></td>
-<td align="right"><b>605</b></td>
+<td align="right"><b>606</b></td>
 <td align="right">47</td>
 <td><sub>Bitola, North Macedonia</sub></td>
 </tr>
@@ -157,8 +157,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tino097"><b>Konstantin Sivakov</b></a><br><sub>&#64;tino097</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">87</td>
+<td align="right"><b>161</b></td>
+<td align="right">89</td>
 <td><sub>Bitola, North Macedonia</sub></td>
 </tr>
 <tr>
@@ -592,7 +592,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/halim-azizi"><img src="https://avatars.githubusercontent.com/u/59180817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halim-azizi"><b>Halim Azizi</b></a><br><sub>&#64;halim-azizi</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">26</td>
+<td align="right">31</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>

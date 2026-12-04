@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/omar-dulaimi"><img src="https://avatars.githubusercontent.com/u/11743389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omar-dulaimi"><b>Omar Dulaimi</b></a><br><sub>&#64;omar-dulaimi</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">173</td>
 <td><sub>Jordan</sub></td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/rakanalh"><img src="https://avatars.githubusercontent.com/u/195829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakanalh"><b>Rakan Al-Huneiti</b></a><br><sub>&#64;rakanalh</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">25</td>
 <td><sub>Jordan</sub></td>
 </tr>
@@ -373,17 +373,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/Revxrsal"><img src="https://avatars.githubusercontent.com/u/26172484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Revxrsal"><b>Ali Al-Kasasbeh</b></a><br><sub>&#64;Revxrsal</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">0</td>
-<td><sub>Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/DefinetlyNotAI"><img src="https://avatars.githubusercontent.com/u/150605201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DefinetlyNotAI"><b>Shahm Najeeb</b></a><br><sub>&#64;DefinetlyNotAI</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">0</td>
 <td><sub>Jordan, Amman</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/Revxrsal"><img src="https://avatars.githubusercontent.com/u/26172484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Revxrsal"><b>Ali Al-Kasasbeh</b></a><br><sub>&#64;Revxrsal</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">0</td>
+<td><sub>Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/saleh2001k"><img src="https://avatars.githubusercontent.com/u/92924350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saleh2001k"><b>Saleh Al-Mashni</b></a><br><sub>&#64;saleh2001k</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Amman-Jordan</sub></td>
 </tr>

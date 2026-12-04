@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/abdinasir-Tman"><img src="https://avatars.githubusercontent.com/u/115280340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdinasir-Tman"><b>Abdinasir Mursal</b></a><br><sub>&#64;abdinasir-Tman</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>154</b></td>
 <td align="right">37</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/mohamedturaab"><img src="https://avatars.githubusercontent.com/u/96884980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedturaab"><b>Mohamed Turaab</b></a><br><sub>&#64;mohamedturaab</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>92</b></td>
 <td align="right">41</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>

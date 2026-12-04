@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/CO.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/CO.json">JSON</a> |
 
 </div>
 
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-unity"><b>proyecto26/awesome-unity</b></a><br><sub>A curated list of awesome Unity games! 🎮</sub></td>
-<td align="right"><b>1,466</b></td>
-<td align="right">128</td>
+<td align="right"><b>1,465</b></td>
+<td align="right">129</td>
 <td>—</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/RestClient"><b>proyecto26/RestClient</b></a><br><sub>🦄 A Promise based REST and HTTP client for Unity 🎮</sub></td>
-<td align="right"><b>1,315</b></td>
+<td align="right"><b>1,314</b></td>
 <td align="right">173</td>
 <td>C#</td>
 </tr>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-jsgames"><b>proyecto26/awesome-jsgames</b></a><br><sub>A curated list of awesome JavaScript Games 🎮</sub></td>
-<td align="right"><b>997</b></td>
-<td align="right">133</td>
+<td align="right"><b>998</b></td>
+<td align="right">136</td>
 <td>—</td>
 </tr>
 <tr>
@@ -122,35 +122,35 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/Blueprint"><b>jahirfiquitiva/Blueprint</b></a><br><sub>Free, feature-rich, easily customizable Android dashboard for icon packs</sub></td>
-<td align="right"><b>950</b></td>
+<td align="right"><b>953</b></td>
 <td align="right">180</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold-3"><b>aqlaboratory/openfold-3</b></a><br><sub>A fully open source biomolecular structure prediction model based on AlphaFold3</sub></td>
-<td align="right"><b>937</b></td>
-<td align="right">193</td>
+<td align="right"><b>942</b></td>
+<td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rohaquinlop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohaquinlop/complexipy"><b>rohaquinlop/complexipy</b></a><br><sub>Blazingly fast cognitive complexity analysis for Python, written in Rust.</sub></td>
-<td align="right"><b>931</b></td>
+<td align="right"><b>932</b></td>
 <td align="right">30</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/proteinnet"><b>aqlaboratory/proteinnet</b></a><br><sub>Standardized data set for machine learning of protein structure</sub></td>
-<td align="right"><b>922</b></td>
+<td align="right"><b>921</b></td>
 <td align="right">137</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/scastillo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scastillo/not-youtube-dl"><b>scastillo/not-youtube-dl</b></a><br><sub>This is not youtube-dl</sub></td>
-<td align="right"><b>877</b></td>
+<td align="right"><b>876</b></td>
 <td align="right">321</td>
 <td>Python</td>
 </tr>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/elpapi42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elpapi42/pi-observational-memory"><b>elpapi42/pi-observational-memory</b></a><br><sub>Make Pi sessions feel endless</sub></td>
-<td align="right"><b>765</b></td>
-<td align="right">108</td>
+<td align="right"><b>773</b></td>
+<td align="right">109</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -416,8 +416,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/Glazzes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Glazzes/react-native-zoom-toolkit"><b>Glazzes/react-native-zoom-toolkit</b></a><br><sub>Zoom anything you want! Most complete pinch to zoom utilities for React Native</sub></td>
-<td align="right"><b>404</b></td>
-<td align="right">38</td>
+<td align="right"><b>405</b></td>
+<td align="right">39</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -471,17 +471,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/Alorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alorse/pinescript-strategies"><b>Alorse/pinescript-strategies</b></a><br><sub>A collection of custom Pinescript files for TradingView. Includes indicators, multi-alert scripts, and over 50 custom t…</sub></td>
+<td align="right"><b>377</b></td>
+<td align="right">106</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/MakinGiants.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MakinGiants/awesome-android-learner"><b>MakinGiants/awesome-android-learner</b></a> <sub>archived</sub><br><sub>Awesome for mobile dev learning</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">38</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/Alorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alorse/pinescript-strategies"><b>Alorse/pinescript-strategies</b></a><br><sub>A collection of custom Pinescript files for TradingView. Includes indicators, multi-alert scripts, and over 50 custom t…</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">105</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -528,23 +528,23 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/mpratt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpratt/Embera"><b>mpratt/Embera</b></a><br><sub>A Oembed consumer library, that gives you information about urls. It helps you replace urls to youtube or vimeo for exa…</sub></td>
-<td align="right"><b>353</b></td>
-<td align="right">60</td>
+<td align="right"><b>354</b></td>
+<td align="right">59</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/francot514.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francot514/FreeSims"><b>francot514/FreeSims</b></a><br><sub>Open source engine used for The Sims</sub></td>
+<td align="right"><b>347</b></td>
+<td align="right">38</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/wawandco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wawandco/fako"><b>wawandco/fako</b></a><br><sub>Struct Faker for Go</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">12</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/francot514.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francot514/FreeSims"><b>francot514/FreeSims</b></a><br><sub>Open source engine used for The Sims</sub></td>
-<td align="right"><b>342</b></td>
-<td align="right">37</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -597,24 +597,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/srcolinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srcolinas/roadmap-to-AI"><b>srcolinas/roadmap-to-AI</b></a></td>
-<td align="right"><b>312</b></td>
-<td align="right">72</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><img src="https://github.com/jamesmullenbach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamesmullenbach/caml-mimic"><b>jamesmullenbach/caml-mimic</b></a><br><sub>multilabel classification of EHR notes</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">127</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/juan-csv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juan-csv/face_liveness_detection-Anti-spoofing"><b>juan-csv/face&#95;liveness&#95;detection-Anti-spoofing</b></a><br><sub>face liveness detection activate, the script asks the person to generate an action, for example one of the actions they…</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">81</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/srcolinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srcolinas/roadmap-to-AI"><b>srcolinas/roadmap-to-AI</b></a></td>
+<td align="right"><b>308</b></td>
+<td align="right">72</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -655,7 +655,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/juanbeniteza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbeniteza/django-rest-framework-crud"><b>juanbeniteza/django-rest-framework-crud</b></a><br><sub>Simple CRUD REST API with Python Django Rest Framework</sub></td>
 <td align="right"><b>293</b></td>
-<td align="right">188</td>
+<td align="right">187</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 265 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 265 stars; 150 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

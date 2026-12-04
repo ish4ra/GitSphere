@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 22 Nov 2026 | <a href="../../data/contributors/PF.json">JSON</a> |
+| 🟡 Provisional | **43** | 22 Nov 2026 | <a href="../../data/contributors/PF.json">JSON</a> |
 
 </div>
 
@@ -340,6 +340,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/Aurel-box"><img src="https://avatars.githubusercontent.com/u/267134044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aurel-box"><b>AurelMedia</b></a><br><sub>&#64;Aurel-box · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/Heinux"><img src="https://avatars.githubusercontent.com/u/10948412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heinux"><b>Heinux</b></a><br><sub>&#64;Heinux · 5 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -348,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/rputoa"><img src="https://avatars.githubusercontent.com/u/9744516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rputoa"><b>Rowan PUTOA</b></a><br><sub>&#64;rputoa · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -357,7 +366,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/phardouin"><img src="https://avatars.githubusercontent.com/u/4731135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phardouin"><b>Bionet</b></a><br><sub>&#64;phardouin · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -366,7 +375,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/sysnux"><img src="https://avatars.githubusercontent.com/u/6288570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sysnux"><b>Jean-Denis Girard</b></a><br><sub>&#64;sysnux · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -375,7 +384,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/teuna"><img src="https://avatars.githubusercontent.com/u/312506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teuna"><b>Teuna Ferrand</b></a><br><sub>&#64;teuna · 9 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -384,7 +393,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/jade-md"><img src="https://avatars.githubusercontent.com/u/61438952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jade-md"><b>Jade MS Delevaux</b></a><br><sub>&#64;jade-md · 4 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -393,7 +402,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/ffolituu"><img src="https://avatars.githubusercontent.com/u/63270361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ffolituu"><b>ffolituu</b></a><br><sub>&#64;ffolituu · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -408,7 +417,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 88 of 144 discovered developers (56 awaiting measurement).
+- **Measured:** 95 of 144 discovered developers (49 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 11 of 55 in round 1.

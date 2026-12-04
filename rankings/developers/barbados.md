@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **367** | 24 Nov 2026 | <a href="../../data/developers/BB.json">JSON</a> |
+| 🟡 Provisional | **367** | 25 Nov 2026 | <a href="../../data/developers/BB.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/AnalystLiv"><img src="https://avatars.githubusercontent.com/u/167321035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnalystLiv"><b>Liv 📊</b></a><br><sub>&#64;AnalystLiv</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">1</td>
 <td><sub>Barbados 🇧🇧</sub></td>
 </tr>

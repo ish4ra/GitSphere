@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 30 Nov 2026 | <a href="../data/LR.json">JSON</a> |
+| 🟡 Provisional | **2** | 04 Dec 2026 | <a href="../data/LR.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/JimmyLiang-lzm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JimmyLiang-lzm/biliDownloader_GUI"><b>JimmyLiang-lzm/biliDownloader&#95;GUI</b></a><br><sub>B站视频下载程序，BiliBili视频下载器，支持下载B站视频、交互\互动视频，支持下载区域限制视频资源。Bili Downloader GUI Program for Stable.😊</sub></td>
-<td align="right"><b>865</b></td>
+<td align="right"><b>866</b></td>
 <td align="right">73</td>
 <td>Python</td>
 </tr>
@@ -43,8 +43,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 865 stars; 2 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 866 stars; 2 attributed candidates are tracked.
+- 133 multi-repository owners are queued for expansion.
 - **Location discovery:** term 3 of 42 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

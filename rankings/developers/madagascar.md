@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 24 Nov 2026 | <a href="../../data/developers/MG.json">JSON</a> |
+| 🟡 Provisional | **405** | 26 Nov 2026 | <a href="../../data/developers/MG.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/dario208"><img src="https://avatars.githubusercontent.com/u/124611899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dario208"><b>TSIAHOUA Feno Dario Dasylva</b></a><br><sub>&#64;dario208</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">74</td>
 <td><sub>Antananarivo - Madagascar</sub></td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Ryuka25"><img src="https://avatars.githubusercontent.com/u/38151310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ryuka25"><b>Lovanirina</b></a><br><sub>&#64;Ryuka25</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">29</td>
 <td><sub>Madagascar, Antananarivo</sub></td>
 </tr>
@@ -359,38 +359,38 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/tonymushah"><img src="https://avatars.githubusercontent.com/u/95529016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonymushah"><b>Dirk Tony</b></a><br><sub>&#64;tonymushah</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">120</td>
+<td><sub>Anosy Avaratra - Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GasyCoder"><b>BEZARA Florent</b></a><br><sub>&#64;GasyCoder</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">169</td>
 <td><sub>Mahajanga Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Artiana01"><img src="https://avatars.githubusercontent.com/u/127603221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artiana01"><b>Rojo Tiana Andriamitsara</b></a><br><sub>&#64;Artiana01</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">47</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/RivoLink"><img src="https://avatars.githubusercontent.com/u/18447177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RivoLink"><b>Rivo Link</b></a><br><sub>&#64;RivoLink</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">0</td>
 <td><sub>Antananarivo - Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/rasolofonirina"><img src="https://avatars.githubusercontent.com/u/19967809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasolofonirina"><b>Rasolofonirina</b></a><br><sub>&#64;rasolofonirina</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">63</td>
 <td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/tonymushah"><img src="https://avatars.githubusercontent.com/u/95529016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonymushah"><b>Dirk Tony</b></a><br><sub>&#64;tonymushah</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">120</td>
-<td><sub>Anosy Avaratra - Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1222,7 +1222,7 @@
 <td align="right">172</td>
 <td><a href="https://github.com/Fotsykely"><img src="https://avatars.githubusercontent.com/u/145751401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fotsykely"><b>Fotsykely</b></a><br><sub>&#64;Fotsykely</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>

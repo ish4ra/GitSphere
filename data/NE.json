@@ -3,14 +3,12 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"NE","name":"Niger","slug":"niger"},
-"status": "provisional",
+"status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":364,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":120,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":65,"unresolved":0},"exhaustive":false},
-"repositories": [
-  {"rank":1,"id":"R_kgDOJ46_tw","name":"mangayomi-extensions","nameWithOwner":"kodjodevf/mangayomi-extensions","url":"https://github.com/kodjodevf/mangayomi-extensions","description":"Public source extensions (Manga & novels only) for the Mangayomi app.","stars":364,"forks":75,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2023-07-07T20:39:39Z","pushedAt":"2025-10-01T14:28:07Z","archived":true,"owner":{"login":"kodjodevf","name":"Moustapha Kodjo Amadou","type":"User","url":"https://github.com/kodjodevf","location":"Niamey,Niger","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-11-30"}
-],
-"contentHash": "869a1e39d92031b4",
-"updatedAt": "2026-12-03T18:50:46.597Z",
-"verifiedOn": "2026-11-30",
-"generatedAt": "2026-12-03T18:50:46.597Z"
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":65,"unresolved":0},"exhaustive":false},
+"repositories": [],
+"contentHash": "3974a3dc0d4d7e04",
+"updatedAt": "2026-12-04T10:21:13.127Z",
+"verifiedOn": null,
+"generatedAt": "2026-12-04T10:21:13.127Z"
 }

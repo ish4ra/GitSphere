@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">877</td>
+<td align="right"><b>157</b></td>
+<td align="right">885</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>

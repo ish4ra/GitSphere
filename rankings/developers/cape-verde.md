@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **431** | 24 Nov 2026 | <a href="../../data/developers/CV.json">JSON</a> |
+| 🟡 Provisional | **431** | 25 Nov 2026 | <a href="../../data/developers/CV.json">JSON</a> |
 
 </div>
 
@@ -177,17 +177,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/cliffcrosland"><img src="https://avatars.githubusercontent.com/u/581562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliffcrosland"><b>Cliff Crosland</b></a><br><sub>&#64;cliffcrosland</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">0</td>
+<td><sub>SF, CA</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/FredSoares"><img src="https://avatars.githubusercontent.com/u/29602236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FredSoares"><b>Frederico Soares</b></a><br><sub>&#64;FredSoares</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">55</td>
 <td><sub>Cape Verde</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/cliffcrosland"><img src="https://avatars.githubusercontent.com/u/581562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliffcrosland"><b>Cliff Crosland</b></a><br><sub>&#64;cliffcrosland</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">0</td>
-<td><sub>SF, CA</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>

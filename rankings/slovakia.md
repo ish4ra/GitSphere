@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/SK.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/SK.json">JSON</a> |
 
 </div>
 
@@ -143,14 +143,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/acoustid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acoustid/chromaprint"><b>acoustid/chromaprint</b></a><br><sub>C library for generating audio fingerprints used by AcoustID</sub></td>
-<td align="right"><b>1,435</b></td>
-<td align="right">180</td>
+<td align="right"><b>1,440</b></td>
+<td align="right">179</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Music-Player"><b>SimpleMobileTools/Simple-Music-Player</b></a><br><sub>A clean music player with a customizable widget, stylish interface and no ads.</sub></td>
-<td align="right"><b>1,407</b></td>
+<td align="right"><b>1,408</b></td>
 <td align="right">426</td>
 <td>Kotlin</td>
 </tr>
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/mauron85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauron85/react-native-background-geolocation"><b>mauron85/react-native-background-geolocation</b></a><br><sub>Background and foreground geolocation plugin for React Native. Tracks user when app is running in background.</sub></td>
 <td align="right"><b>1,351</b></td>
-<td align="right">556</td>
+<td align="right">555</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -178,42 +178,42 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/test-reporter"><b>dorny/test-reporter</b></a><br><sub>Displays test results from popular testing frameworks directly in GitHub</sub></td>
-<td align="right"><b>1,187</b></td>
-<td align="right">317</td>
+<td align="right"><b>1,188</b></td>
+<td align="right">319</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/mkottman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkottman/AndroLua"><b>mkottman/AndroLua</b></a><br><sub>Lua and LuaJava ported to Android</sub></td>
 <td align="right"><b>1,115</b></td>
-<td align="right">303</td>
+<td align="right">302</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Kin69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kin69/EasyNotes"><b>Kin69/EasyNotes</b></a><br><sub>EasyNotes: Jetpack Compose MVVM for seamless note-taking. Effortless creation, editing, and organization.</sub></td>
-<td align="right"><b>1,108</b></td>
+<td align="right"><b>1,110</b></td>
 <td align="right">76</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/wessamlauf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wessamlauf/homeassistant-frosted-glass-themes"><b>wessamlauf/homeassistant-frosted-glass-themes</b></a><br><sub>✨ Beautiful and modern Theme for Home Assistant</sub></td>
-<td align="right"><b>1,083</b></td>
-<td align="right">29</td>
+<td align="right"><b>1,085</b></td>
+<td align="right">28</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/AlephNullSK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlephNullSK/dnsgen"><b>AlephNullSK/dnsgen</b></a><br><sub>DNSGen is a powerful and flexible DNS name permutation tool designed for security researchers and penetration testers.…</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,084</b></td>
 <td align="right">131</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/python-project-blueprint"><b>MartinHeinz/python-project-blueprint</b></a><br><sub>Blueprint/Boilerplate For Python Projects</sub></td>
-<td align="right"><b>973</b></td>
+<td align="right"><b>972</b></td>
 <td align="right">227</td>
 <td>Makefile</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/slatinsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slatinsky/DiscordChatExporter-frontend"><b>slatinsky/DiscordChatExporter-frontend</b></a><br><sub>Browse json files exported by Tyrrrz/DiscordChatExporter in familiar discord like user interface</sub></td>
-<td align="right"><b>843</b></td>
+<td align="right"><b>844</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
@@ -618,17 +618,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
+<td align="right"><b>398</b></td>
+<td align="right">61</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/peterpaulis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterpaulis/StaticDataTableViewController"><b>peterpaulis/StaticDataTableViewController</b></a><br><sub>Enables animated hide/show of static cells and sections</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">44</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
-<td align="right"><b>392</b></td>
-<td align="right">58</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -661,14 +661,14 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Flashlight"><b>SimpleMobileTools/Simple-Flashlight</b></a><br><sub>A simple modern flashlight with SOS, stroboscope &amp; bright display, has no ads.</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">177</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/dderevjanik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dderevjanik/github-vscode-icons"><b>dderevjanik/github-vscode-icons</b></a><br><sub>📦 vscode-icons for github, nearly 1000 file/folder icons</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">28</td>
 <td>TypeScript</td>
 </tr>
@@ -690,7 +690,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Keyboard"><b>SimpleMobileTools/Simple-Keyboard</b></a><br><sub>Easy keyboard for inserting all kinds of texts, special characters and numbers.</sub></td>
 <td align="right"><b>357</b></td>
-<td align="right">122</td>
+<td align="right">123</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/silverqx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silverqx/TinyORM"><b>silverqx/TinyORM</b></a><br><sub>Modern C++ ORM library</sub></td>
 <td align="right"><b>353</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td>C++</td>
 </tr>
 <tr>

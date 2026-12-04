@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 26 Nov 2026 | <a href="../../data/contributors/AI.json">JSON</a> |
+| 🟡 Provisional | **10** | 29 Nov 2026 | <a href="../../data/contributors/AI.json">JSON</a> |
 
 </div>
 

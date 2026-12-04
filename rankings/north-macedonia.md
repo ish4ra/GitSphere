@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 29 Nov 2026 | <a href="../data/MK.json">JSON</a> |
+| 🟡 Provisional | **24** | 01 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/sAleksovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sAleksovski/react-native-android-widget"><b>sAleksovski/react-native-android-widget</b></a><br><sub>Build Android Widgets with React Native</sub></td>
-<td align="right"><b>900</b></td>
+<td align="right"><b>899</b></td>
 <td align="right">41</td>
 <td>Java</td>
 </tr>
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ZoranPandovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranPandovski/awesome-testing-tools"><b>ZoranPandovski/awesome-testing-tools</b></a><br><sub>A curated collection of the best software testing tools for QA, automation, accessibility, performance, API, security,…</sub></td>
-<td align="right"><b>387</b></td>
-<td align="right">229</td>
+<td align="right"><b>388</b></td>
+<td align="right">238</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -168,6 +168,27 @@
 <td align="right">30</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/gdarko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdarko/laravel-vue-starter"><b>gdarko/laravel-vue-starter</b></a><br><sub>AI-native Laravel/Vue boilerplate. Tailwind + DaisyUI, Sanctum, Fortify, Pinia. Built-in agent skills for Claude Code,…</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">61</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/henryruhs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henryruhs/chroma-feedback"><b>henryruhs/chroma-feedback</b></a><br><sub>Turn your RGB powered hardware into a status indicator for continuous integration, continuous deployment and infrastruc…</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/bor0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bor0/evm-esp32"><b>bor0/evm-esp32</b></a><br><sub>A virtual machine for ESP32, allowing dynamic program updates.</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">7</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,8 +197,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 148 stars; 21 attributed candidates are tracked.
-- 69 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 144 stars; 24 attributed candidates are tracked.
+- 63 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

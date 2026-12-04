@@ -9,10 +9,10 @@
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNTM5MDE5NDM=","name":"vue-element-ui-admin","nameWithOwner":"xusenlin/vue-element-ui-admin","url":"https://github.com/xusenlin/vue-element-ui-admin","description":":maple_leaf: 一个基于Vue 3(ScriptSetup) + TS + Vite + ElementPlus + Pinia + VueRouter + Axios的后台模板，做了目录结构的整理和常用方法的封装，开箱即用 :)","stars":475,"forks":114,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2018-10-20T12:11:16Z","pushedAt":"2023-11-11T13:10:44Z","archived":false,"owner":{"login":"xusenlin","name":"Selwyn","type":"User","url":"https://github.com/xusenlin","location":"HS","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMTE2MzkyNDg=","name":"marewood","nameWithOwner":"xusenlin/marewood","url":"https://github.com/xusenlin/marewood","description":"🌻marewood is an open source automatic packaging deployment tool for front-end","stars":228,"forks":31,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2019-09-29T09:35:45Z","pushedAt":"2026-04-10T05:50:24Z","archived":false,"owner":{"login":"xusenlin","name":"Selwyn","type":"User","url":"https://github.com/xusenlin","location":"HS","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-03"},
-  {"rank":3,"id":"MDEwOlJlcG9zaXRvcnkyMzAwMjI0NQ==","name":"ansible-postfix","nameWithOwner":"Oefenweb/ansible-postfix","url":"https://github.com/Oefenweb/ansible-postfix","description":"Ansible role to set up postfix in Debian-like systems","stars":185,"forks":91,"primaryLanguage":"Jinja","license":{"spdxId":"MIT"},"createdAt":"2014-08-15T20:36:31Z","pushedAt":"2026-08-21T10:30:53Z","archived":false,"owner":{"login":"Oefenweb","name":"Oefenweb.nl","type":"Organization","url":"https://github.com/Oefenweb","location":"Rapenburgerstraat 109-hs, 1011 VL Amsterdam","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-30"}
+  {"rank":3,"id":"MDEwOlJlcG9zaXRvcnkyMzAwMjI0NQ==","name":"ansible-postfix","nameWithOwner":"Oefenweb/ansible-postfix","url":"https://github.com/Oefenweb/ansible-postfix","description":"Ansible role to set up postfix in Debian-like systems","stars":185,"forks":91,"primaryLanguage":"Jinja","license":{"spdxId":"MIT"},"createdAt":"2014-08-15T20:36:31Z","pushedAt":"2026-08-21T10:30:53Z","archived":false,"owner":{"login":"Oefenweb","name":"Oefenweb.nl","type":"Organization","url":"https://github.com/Oefenweb","location":"Rapenburgerstraat 109-hs, 1011 VL Amsterdam","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "89b1c7917582cd7b",
-"updatedAt": "2026-12-03T18:50:46.597Z",
-"verifiedOn": "2026-11-30",
-"generatedAt": "2026-12-03T18:50:46.597Z"
+"contentHash": "aa8cd5176c3fddf5",
+"updatedAt": "2026-12-04T10:21:13.127Z",
+"verifiedOn": "2026-12-03",
+"generatedAt": "2026-12-04T10:21:13.127Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **74** | 29 Nov 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **78** | 01 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -87,21 +87,21 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/OussamaMater.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaMater/Laravel-Tips"><b>OussamaMater/Laravel-Tips</b></a><br><sub>Daily Laravel and PHP tips.</sub></td>
-<td align="right"><b>1,313</b></td>
+<td align="right"><b>1,311</b></td>
 <td align="right">100</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive"><b>Zephkek/Asus-ROG-Aml-Deep-Dive</b></a><br><sub>A deep dive into the ACPI.sys DPC latency problems on Asus ROG laptops</sub></td>
-<td align="right"><b>997</b></td>
+<td align="right"><b>999</b></td>
 <td align="right">21</td>
 <td>ASL</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Pokedex"><b>MohamedRejeb/Pokedex</b></a><br><sub>Pokedex - a Kotlin Multiplatform app, built with Compose multiplatform, Coroutines, Flow, Koin, Ktor, SqlDelight, Decom…</sub></td>
-<td align="right"><b>854</b></td>
+<td align="right"><b>855</b></td>
 <td align="right">75</td>
 <td>Kotlin</td>
 </tr>
@@ -206,14 +206,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/TFAGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TFAGaming/DiscordJS-V14-Bot-Template"><b>TFAGaming/DiscordJS-V14-Bot-Template</b></a> <sub>archived</sub><br><sub>A Discord bot with commands, components and events handler based on the latest discord.js v14 and fully written in Java…</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">201</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/miled.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miled/wordpress-social-login"><b>miled/wordpress-social-login</b></a><br><sub>WordPress Social Login</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">219</td>
 <td>PHP</td>
 </tr>
@@ -234,29 +234,29 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/HassenPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HassenPy/django-pdb"><b>HassenPy/django-pdb</b></a><br><sub>Gives you &#96;manage.py runserver --pdb&#96; and &#96;manage.py test --pdb&#96;</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/kiraaziz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiraaziz/Neoflow"><b>kiraaziz/Neoflow</b></a><br><sub>Neoflow is an open-source whiteboard application designed for seamless collaboration and creativity. It combines simpli…</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/chniter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chniter/bstreeview"><b>chniter/bstreeview</b></a><br><sub>Bootstrap Treeview, A very simple plugin to build a basic and elegant Treeview with bootstrap 4. See the demo:</sub></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">51</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/Website-Cloner"><b>X-SLAYER/Website-Cloner</b></a><br><sub>It allows you to download a website from the Internet to a local directory, building recursively all directories, getti…</sub></td>
-<td align="right"><b>368</b></td>
-<td align="right">101</td>
+<td align="right"><b>369</b></td>
+<td align="right">100</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
@@ -268,17 +268,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
+<td align="right"><b>351</b></td>
+<td align="right">86</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/Safouene1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Safouene1/support-palestine-banner"><b>Safouene1/support-palestine-banner</b></a><br><sub>Simply setup banner for websites to show support for Palestinians.</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">63</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">86</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/XStoreUnlocker"><b>Zephkek/XStoreUnlocker</b></a><br><sub>DLC unlocker for Microsoft Store and Xbox PC games.</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">25</td>
 <td>C++</td>
 </tr>
@@ -415,17 +415,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/becem-gharbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/becem-gharbi/nuxt-naiveui"><b>becem-gharbi/nuxt-naiveui</b></a><br><sub>Unofficial Naive UI module for Nuxt</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">20</td>
-<td>Vue</td>
+<td><img src="https://github.com/grtcdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grtcdr/startpages"><b>grtcdr/startpages</b></a> <sub>archived</sub><br><sub>A collection of startpages for your favorite browser.</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">26</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/grtcdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grtcdr/startpages"><b>grtcdr/startpages</b></a> <sub>archived</sub><br><sub>A collection of startpages for your favorite browser.</sub></td>
+<td><img src="https://github.com/becem-gharbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/becem-gharbi/nuxt-naiveui"><b>becem-gharbi/nuxt-naiveui</b></a><br><sub>Unofficial Naive UI module for Nuxt</sub></td>
 <td align="right"><b>186</b></td>
-<td align="right">27</td>
-<td>JavaScript</td>
+<td align="right">20</td>
+<td>Vue</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -527,17 +527,45 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/scheje"><b>turbopape/scheje</b></a><br><sub>A little scheme implementation on top of Clojure</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">11</td>
-<td>Clojure</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/flutter_overlay_window"><b>X-SLAYER/flutter&#95;overlay&#95;window</b></a><br><sub>Flutter plugin for displaying flutter app over other apps on the screen</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">200</td>
 <td>Dart</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/scheje"><b>turbopape/scheje</b></a><br><sub>A little scheme implementation on top of Clojure</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">11</td>
+<td>Clojure</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/mal1k-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mal1k-me/bunny-cdn-drm-video-dl"><b>mal1k-me/bunny-cdn-drm-video-dl</b></a> <sub>archived</sub><br><sub>A Python tool to download Bunny CDN&#39;s &quot;DRM&quot; videos using yt-dlp</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">42</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/blaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blaiti/Wallety"><b>blaiti/Wallety</b></a><br><sub>Wallety is a budget tracker for personal finance and budget planning.</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">29</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/mohamedHassanKa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedHassanKa/ProductAppCourse"><b>mohamedHassanKa/ProductAppCourse</b></a><br><sub>Flutter — Firebase FireStore CRUD Operations Using Provider</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">49</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/medahmedkrichen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medahmedkrichen/ViDubb"><b>medahmedkrichen/ViDubb</b></a><br><sub>AI Video dubbing / dubber / Video dubbing / AI dubbing AI 視訊配音</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">38</td>
+<td>Jupyter Notebook</td>
 </tr>
 </tbody>
 </table>
@@ -547,7 +575,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 147 stars; 74 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 142 stars; 78 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

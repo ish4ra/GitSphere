@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/kalumwe"><img src="https://avatars.githubusercontent.com/u/113726686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalumwe"><b>Kalumba Mweshi</b></a><br><sub>&#64;kalumwe</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">14</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
@@ -241,8 +241,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/Nightfall35"><img src="https://avatars.githubusercontent.com/u/162961287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nightfall35"><b>Ishmael D. Tembo</b></a><br><sub>&#64;Nightfall35</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">29</td>
+<td align="right"><b>80</b></td>
+<td align="right">28</td>
 <td><sub>zambia</sub></td>
 </tr>
 <tr>
@@ -1745,17 +1745,17 @@
 </tr>
 <tr>
 <td align="right">247</td>
+<td><a href="https://github.com/KernelBornie"><img src="https://avatars.githubusercontent.com/u/210830036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KernelBornie"><b>bornface Kangombe</b></a><br><sub>&#64;KernelBornie</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">33</td>
+<td><sub>Lusaka, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">248</td>
 <td><a href="https://github.com/Basezambia"><img src="https://avatars.githubusercontent.com/u/187172505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Basezambia"><b>Base Zambia</b></a><br><sub>&#64;Basezambia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">30</td>
 <td><sub>zambia</sub></td>
-</tr>
-<tr>
-<td align="right">248</td>
-<td><a href="https://github.com/KernelBornie"><img src="https://avatars.githubusercontent.com/u/210830036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KernelBornie"><b>bornface Kangombe</b></a><br><sub>&#64;KernelBornie</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">30</td>
-<td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">249</td>

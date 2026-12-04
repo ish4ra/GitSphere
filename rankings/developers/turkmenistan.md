@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **615** | 24 Nov 2026 | <a href="../../data/developers/TM.json">JSON</a> |
+| 🟡 Provisional | **615** | 25 Nov 2026 | <a href="../../data/developers/TM.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/evgeniy-dammer"><img src="https://avatars.githubusercontent.com/u/57175456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evgeniy-dammer"><b>Evgeniy Dammer</b></a><br><sub>&#64;evgeniy-dammer</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">46</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
@@ -205,17 +205,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/northernwolf00"><img src="https://avatars.githubusercontent.com/u/95754874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/northernwolf00"><b>Googa Dev</b></a><br><sub>&#64;northernwolf00</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">105</td>
+<td><sub>Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/tajimyradov"><img src="https://avatars.githubusercontent.com/u/75291398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tajimyradov"><b>Nurmuhammet</b></a><br><sub>&#64;tajimyradov</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">8</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/northernwolf00"><img src="https://avatars.githubusercontent.com/u/95754874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/northernwolf00"><b>Googa Dev</b></a><br><sub>&#64;northernwolf00</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">105</td>
-<td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 29 Nov 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **19** | 01 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/code_fund_ads"><b>gitcoinco/code&#95;fund&#95;ads</b></a> <sub>archived</sub><br><sub>CodeFund is an open source platform that helps fund maintainers, bloggers, and builders through non-tracking ethical ads</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">101</td>
 <td>Ruby</td>
 </tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/beacon-kit"><b>berachain/beacon-kit</b></a><br><sub>A modular framework for building EVM consensus clients ⛵️✨</sub></td>
 <td align="right"><b>325</b></td>
-<td align="right">286</td>
+<td align="right">285</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -147,6 +147,13 @@
 <td align="right">123</td>
 <td>Solidity</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/etherfi-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etherfi-protocol/smart-contracts"><b>etherfi-protocol/smart-contracts</b></a><br><sub>ether.fi protocol smart contracts</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">66</td>
+<td>Solidity</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,9 +162,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 150 stars; 18 attributed candidates are tracked.
-- 74 multi-repository owners are queued for expansion.
-- **Location discovery:** term 7 of 67 in round 1.
+- **Cutoff:** the last listed repository has 147 stars; 19 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
+- **Location discovery:** term 10 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

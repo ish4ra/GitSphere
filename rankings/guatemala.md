@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 29 Nov 2026 | <a href="../data/GT.json">JSON</a> |
+| 🟡 Provisional | **22** | 01 Dec 2026 | <a href="../data/GT.json">JSON</a> |
 
 </div>
 
@@ -31,21 +31,21 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/docky"><b>josejuanqm/docky</b></a><br><sub>Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quiet…</sub></td>
-<td align="right"><b>1,443</b></td>
+<td align="right"><b>1,447</b></td>
 <td align="right">87</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/JPaulMora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JPaulMora/Pyrit"><b>JPaulMora/Pyrit</b></a><br><sub>The famous WPA precomputed cracker, Migrated from Google.</sub></td>
-<td align="right"><b>1,136</b></td>
+<td align="right"><b>1,137</b></td>
 <td align="right">270</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/pywal16"><b>eylles/pywal16</b></a><br><sub>16 colors fork of pywal</sub></td>
-<td align="right"><b>832</b></td>
+<td align="right"><b>835</b></td>
 <td align="right">54</td>
 <td>Python</td>
 </tr>
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/RandolphVI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RandolphVI/Hierarchical-Multi-Label-Text-Classification"><b>RandolphVI/Hierarchical-Multi-Label-Text-Classification</b></a><br><sub>The code of CIKM&#39;19 paper《Hierarchical Multi-label Text Classification: An Attention-based Recurrent Network Approach》</sub></td>
 <td align="right"><b>328</b></td>
-<td align="right">71</td>
+<td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -168,6 +168,13 @@
 <td align="right">4</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/dxnst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dxnst/nord-wallpapers"><b>dxnst/nord-wallpapers</b></a><br><sub>moved to https://github.com/dxnst/nord-backgrounds</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">7</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,8 +183,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 148 stars; 21 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 144 stars; 22 attributed candidates are tracked.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

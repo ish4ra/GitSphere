@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 26 Nov 2026 | <a href="../../data/contributors/WS.json">JSON</a> |
+| 🟡 Provisional | **18** | 27 Nov 2026 | <a href="../../data/contributors/WS.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>04 Dec 2025</b> to <b>04 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Hamobcdev"><img src="https://avatars.githubusercontent.com/u/122075996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamobcdev"><b>Anthony George Williams</b></a><br><sub>&#64;Hamobcdev · 2 followers</sub></td>
-<td align="right"><b>1,184</b></td>
-<td align="right">929</td>
+<td align="right"><b>1,183</b></td>
+<td align="right">928</td>
 <td align="right">247</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -44,8 +44,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/genebarker"><img src="https://avatars.githubusercontent.com/u/2686687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/genebarker"><b>Eugene F. Barker</b></a><br><sub>&#64;genebarker · 9 followers</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">269</td>
+<td align="right"><b>274</b></td>
+<td align="right">268</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">3</td>

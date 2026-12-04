@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/KZ.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/KZ.json">JSON</a> |
 
 </div>
 
@@ -122,15 +122,15 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-resources"><b>icerockdev/moko-resources</b></a><br><sub>Resources access for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
-<td align="right"><b>1,353</b></td>
+<td align="right"><b>1,354</b></td>
 <td align="right">137</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Marker284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marker284/yandex-station-extended"><b>Marker284/yandex-station-extended</b></a></td>
-<td align="right"><b>1,176</b></td>
-<td align="right">166</td>
+<td align="right"><b>1,206</b></td>
+<td align="right">167</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -143,44 +143,44 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-mvvm"><b>icerockdev/moko-mvvm</b></a><br><sub>Model-View-ViewModel architecture components for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
-<td align="right"><b>1,093</b></td>
+<td align="right"><b>1,092</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/chrlauncher"><b>henrypp/chrlauncher</b></a><br><sub>Small and very fast portable launcher and updater for Chromium.</sub></td>
-<td align="right"><b>1,062</b></td>
+<td align="right"><b>1,061</b></td>
 <td align="right">89</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/aitemr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aitemr/awesome-git-hooks"><b>aitemr/awesome-git-hooks</b></a><br><sub>😎 A collection of awesome Git Hooks</sub></td>
-<td align="right"><b>988</b></td>
-<td align="right">70</td>
-<td>Shell</td>
+<td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
+<td align="right"><b>991</b></td>
+<td align="right">35</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/QymIs-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QymIs-Tech/QymCAD"><b>QymIs-Tech/QymCAD</b></a><br><sub>Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)</sub></td>
-<td align="right"><b>951</b></td>
-<td align="right">74</td>
-<td>Rust</td>
+<td><img src="https://github.com/aitemr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aitemr/awesome-git-hooks"><b>aitemr/awesome-git-hooks</b></a><br><sub>😎 A collection of awesome Git Hooks</sub></td>
+<td align="right"><b>987</b></td>
+<td align="right">72</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/QymIs-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QymIs-Tech/QymCAD"><b>QymIs-Tech/QymCAD</b></a><br><sub>Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)</sub></td>
+<td align="right"><b>963</b></td>
+<td align="right">75</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/kmmbvnr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmmbvnr/django-jenkins"><b>kmmbvnr/django-jenkins</b></a><br><sub>Plug and play continuous integration with django and jenkins</sub></td>
 <td align="right"><b>935</b></td>
 <td align="right">273</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
-<td align="right"><b>926</b></td>
-<td align="right">33</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/uWidgets"><b>creewick/uWidgets</b></a><br><sub>Standalone .NET application with a variety of customizable widgets</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">33</td>
 <td>C#</td>
 </tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-widgets"><b>icerockdev/moko-widgets</b></a> <sub>archived</sub><br><sub>Multiplatform UI DSL with screen management in common code for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">31</td>
 <td>Kotlin</td>
 </tr>
@@ -415,38 +415,38 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/ncanode-kz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncanode-kz/NCANode"><b>ncanode-kz/NCANode</b></a><br><sub>⭐ Приложение-сервер для работы с Электронно Цифровой Подписью (ЭЦП) РК</sub></td>
-<td align="right"><b>328</b></td>
-<td align="right">106</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><img src="https://github.com/ninsent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninsent/Ore-UI-theme-pack"><b>ninsent/Ore-UI-theme-pack</b></a><br><sub>Minecraft Bedrock inspired Ore UI theme for Prism Launcher.</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
+<td align="right">58</td>
+<td><img src="https://github.com/ncanode-kz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncanode-kz/NCANode"><b>ncanode-kz/NCANode</b></a><br><sub>⭐ Приложение-сервер для работы с Электронно Цифровой Подписью (ЭЦП) РК</sub></td>
+<td align="right"><b>328</b></td>
+<td align="right">107</td>
+<td>Java</td>
+</tr>
+<tr>
 <td align="right">59</td>
+<td><img src="https://github.com/kolesa-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolesa-team/go-webp"><b>kolesa-team/go-webp</b></a><br><sub>Native Go WebP encoder and decoder: pure Go, no cgo, no libwebp. Lossy, lossless and alpha, with SIMD on amd64 and arm6…</sub></td>
+<td align="right"><b>321</b></td>
+<td align="right">37</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/sidigi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidigi/bitrix-info"><b>sidigi/bitrix-info</b></a> <sub>archived</sub><br><sub>Информация о системе</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">88</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/errorlookup"><b>henrypp/errorlookup</b></a><br><sub>Simple tool for retrieving information about Windows errors codes.</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">54</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/kolesa-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolesa-team/go-webp"><b>kolesa-team/go-webp</b></a><br><sub>Native Go WebP encoder and decoder: pure Go, no cgo, no libwebp. Lossy, lossless and alpha, with SIMD on amd64 and arm6…</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">37</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 184 stars; 121 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 184 stars; 127 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

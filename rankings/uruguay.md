@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/SongTube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SongTube/SongTube-App"><b>SongTube/SongTube-App</b></a><br><sub>Simple &amp; Beautiful App (Tool) made in Flutter to Download Media from YouTube</sub></td>
-<td align="right"><b>1,412</b></td>
+<td align="right"><b>1,414</b></td>
 <td align="right">162</td>
 <td>Dart</td>
 </tr>
@@ -122,14 +122,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/gmonce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmonce/scikit-learn-book"><b>gmonce/scikit-learn-book</b></a><br><sub>Source code for the &quot;Learning scikit-learn: Machine Learning in Python&quot;</sub></td>
-<td align="right"><b>1,014</b></td>
-<td align="right">345</td>
+<td align="right"><b>1,016</b></td>
+<td align="right">342</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/hernansartorio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hernansartorio/jquery-nice-select"><b>hernansartorio/jquery-nice-select</b></a><br><sub>A lightweight jQuery plugin that replaces native select elements with customizable dropdowns.</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>950</b></td>
 <td align="right">271</td>
 <td>JavaScript</td>
 </tr>
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/mathiasuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathiasuy/Soluciones-Klenberg"><b>mathiasuy/Soluciones-Klenberg</b></a><br><sub>Algorithm Design (Kleinberg Tardos 2005) - Solutions</sub></td>
 <td align="right"><b>784</b></td>
-<td align="right">176</td>
+<td align="right">177</td>
 <td>—</td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/next-transition-router"><b>ismamz/next-transition-router</b></a><br><sub>Easily add animated transitions between pages using Next.js App Router and your favorite animation library.</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
@@ -310,17 +310,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/linus-torvalds-skills"><b>leopiney/linus-torvalds-skills</b></a><br><sub>A single CLAUDE.md file to improve Claude Code behavior, derived from Linus Torvalds&#39; observations on coding pitfalls.</sub></td>
+<td align="right"><b>303</b></td>
+<td align="right">12</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/maurocarrero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurocarrero/sinon-jest-cheatsheet"><b>maurocarrero/sinon-jest-cheatsheet</b></a><br><sub>Some examples on how to achieve the same goal with either of both libraries: sinon and jest. Also some of those goals a…</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/linus-torvalds-skills"><b>leopiney/linus-torvalds-skills</b></a><br><sub>A single CLAUDE.md file to improve Claude Code behavior, derived from Linus Torvalds&#39; observations on coding pitfalls.</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">12</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 103 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 153 stars; 108 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

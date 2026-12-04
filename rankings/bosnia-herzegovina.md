@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **56** | 29 Nov 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **56** | 01 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -81,20 +81,20 @@
 <td align="right">9</td>
 <td><img src="https://github.com/berbicanes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berbicanes/apiark"><b>berbicanes/apiark</b></a><br><sub>Privacy-first API platform built with Tauri v2. No login, no cloud, ~60 MB RAM. A lightweight Postman alternative.</sub></td>
 <td align="right"><b>1,304</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/marko-cerovac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marko-cerovac/material.nvim"><b>marko-cerovac/material.nvim</b></a><br><sub>:trident: Material colorscheme for NeoVim written in Lua with built-in support for native LSP, TreeSitter and many more…</sub></td>
-<td align="right"><b>1,094</b></td>
+<td align="right"><b>1,095</b></td>
 <td align="right">137</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/react-router-devtools"><b>code-forge-io/react-router-devtools</b></a><br><sub>Debug your apps, find hydration errors, trace your network and more in your react-router app with these devtools</sub></td>
-<td align="right"><b>975</b></td>
+<td align="right"><b>974</b></td>
 <td align="right">55</td>
 <td>TypeScript</td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/vatri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vatri/spring-rest-ecommerce"><b>vatri/spring-rest-ecommerce</b></a><br><sub>Java Spring Boot - Ecommerce REST API</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">177</td>
 <td>Java</td>
 </tr>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/ribice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ribice/kiss"><b>ribice/kiss</b></a><br><sub>Stupidly simple Hugo blogging theme</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">119</td>
 <td>CSS</td>
 </tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/AleksaMCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer"><b>AleksaMCode/Preferred-Network-List-Sniffer</b></a><br><sub>A reconnaissance tool for capturing and displaying SSIDs from device&#39;s Preferred Network List.</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>184</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>

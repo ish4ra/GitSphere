@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **284** | 24 Nov 2026 | <a href="../../data/developers/TD.json">JSON</a> |
+| 🟡 Provisional | **284** | 25 Nov 2026 | <a href="../../data/developers/TD.json">JSON</a> |
 
 </div>
 
@@ -79,24 +79,24 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/mahamat-ali"><img src="https://avatars.githubusercontent.com/u/17354297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahamat-ali"><b>Mahamat Ali Youssouf</b></a><br><sub>&#64;mahamat-ali</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">72</td>
-<td><sub>Ndjamena, Chad</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/balesco"><img src="https://avatars.githubusercontent.com/u/59670453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balesco"><b>Bale Hormo</b></a><br><sub>&#64;balesco</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">15</td>
 <td><sub>N&#39;Djamena, Tchad</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/zepekenhio"><img src="https://avatars.githubusercontent.com/u/22952258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zepekenhio"><b>Moukhtar Ben Ali</b></a><br><sub>&#64;zepekenhio</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">89</td>
 <td><sub>N&#39;Djamena Tchad</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/mahamat-ali"><img src="https://avatars.githubusercontent.com/u/17354297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahamat-ali"><b>Mahamat Ali Youssouf</b></a><br><sub>&#64;mahamat-ali</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">72</td>
+<td><sub>Ndjamena, Chad</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>

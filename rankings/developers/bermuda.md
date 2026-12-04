@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **274** | 24 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
+| 🟡 Provisional | **274** | 25 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
 
 </div>
 
@@ -114,17 +114,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/Dauriel"><img src="https://avatars.githubusercontent.com/u/16428925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dauriel"><b>Dauriel</b></a><br><sub>&#64;Dauriel</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">42</td>
+<td><sub>Bermuda Triangle</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/damionw"><img src="https://avatars.githubusercontent.com/u/2169748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damionw"><b>Damion Wilson</b></a><br><sub>&#64;damionw</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">40</td>
 <td><sub>Bermuda</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/Dauriel"><img src="https://avatars.githubusercontent.com/u/16428925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dauriel"><b>Dauriel</b></a><br><sub>&#64;Dauriel</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">41</td>
-<td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

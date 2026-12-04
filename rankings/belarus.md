@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -137,28 +137,28 @@
 <td align="right">17</td>
 <td><img src="https://github.com/barbushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbushin/php-console"><b>barbushin/php-console</b></a><br><sub>Handle PHP errors, dump variables, execute PHP code remotely in Google Chrome</sub></td>
 <td align="right"><b>1,328</b></td>
-<td align="right">280</td>
+<td align="right">279</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Stiffstream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiffstream/restinio"><b>Stiffstream/restinio</b></a><br><sub>Cross-platform, efficient, customizable, and robust asynchronous HTTP(S)/WebSocket server C++ library with the right ba…</sub></td>
-<td align="right"><b>1,313</b></td>
-<td align="right">118</td>
+<td align="right"><b>1,316</b></td>
+<td align="right">117</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/ptrofimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ptrofimov/beanstalk_console"><b>ptrofimov/beanstalk&#95;console</b></a><br><sub>Admin console for Beanstalk queue server</sub></td>
 <td align="right"><b>1,267</b></td>
-<td align="right">213</td>
+<td align="right">212</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Duff89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duff89/parser_avito"><b>Duff89/parser&#95;avito</b></a><br><sub>Avito Parser —бесплатный парсер для автоматического мониторинга новых объявлений Avito и\или выгрузки объявлений в файл</sub></td>
-<td align="right"><b>838</b></td>
-<td align="right">210</td>
+<td align="right"><b>843</b></td>
+<td align="right">212</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -304,21 +304,21 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyBox"><b>boykopovar/AnyBox</b></a> <sub>archived</sub><br><sub>Compatibility layer for Xbox Series apps on Windows</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">17</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/eugen0329.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eugen0329/vim-esearch"><b>eugen0329/vim-esearch</b></a><br><sub>Perform search in files easily</sub></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">12</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Briclyaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Briclyaz/NLSound"><b>Briclyaz/NLSound</b></a><br><sub>System-level Android audio enhancement module for Magisk, KernelSU &amp; APatch. Removes DSP limiters, unlocks 4Hz sub-bass…</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>351</b></td>
 <td align="right">10</td>
 <td>Shell</td>
 </tr>
@@ -339,8 +339,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/cyneprepou4uk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly"><b>cyneprepou4uk/NES-Games-Disassembly</b></a><br><sub>Source code of some NES games</sub></td>
-<td align="right"><b>316</b></td>
-<td align="right">48</td>
+<td align="right"><b>317</b></td>
+<td align="right">47</td>
 <td>Assembly</td>
 </tr>
 <tr>
@@ -541,17 +541,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/ableton-patcher"><b>unspok3n/ableton-patcher</b></a><br><sub>Customizable license key patcher &amp; keygen for Ableton Live with an auto installation search</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">24</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/indiesoftby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/indiesoftby/defold-scene3d"><b>indiesoftby/defold-scene3d</b></a><br><sub>Scene3D is a collection of scripts, materials and tools to help you develop 3D games with the Defold game engine.</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">12</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/ableton-patcher"><b>unspok3n/ableton-patcher</b></a><br><sub>Customizable license key patcher &amp; keygen for Ableton Live with an auto installation search</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">22</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/yzh44yzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yzh44yzh/elixir_course"><b>yzh44yzh/elixir&#95;course</b></a><br><sub>Elixir language training course, part 1</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">41</td>
 <td>TeX</td>
 </tr>
@@ -585,7 +585,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitExtensions"><b>Nice3point/RevitExtensions</b></a><br><sub>Extensions for Revit plugin development</sub></td>
 <td align="right"><b>173</b></td>
-<td align="right">47</td>
+<td align="right">46</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -625,17 +625,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/k1ngmang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k1ngmang/lazurite"><b>k1ngmang/lazurite</b></a><br><sub>simple functional programming language</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">14</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/WiNE-iNEFF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WiNE-iNEFF/Simple_Prompt_Generator"><b>WiNE-iNEFF/Simple&#95;Prompt&#95;Generator</b></a><br><sub>A user-friendly tool for generating high-quality text prompts for AI image generation models like Midjourney, DALL-E, S…</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">21</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/k1ngmang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k1ngmang/lazurite"><b>k1ngmang/lazurite</b></a><br><sub>simple functional programming language</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">14</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 103 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 107 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

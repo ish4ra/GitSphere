@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/BD.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/BD.json">JSON</a> |
 
 </div>
 
@@ -220,21 +220,21 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/diptomondal007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diptomondal007/GoLangBooks"><b>diptomondal007/GoLangBooks</b></a><br><sub>A Curated Collection of Go Programming Books</sub></td>
-<td align="right"><b>1,470</b></td>
+<td align="right"><b>1,469</b></td>
 <td align="right">54</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/rng70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rng70/TryHackMe-Roadmap"><b>rng70/TryHackMe-Roadmap</b></a><br><sub>a list of 350+ Free TryHackMe rooms to start learning cybersecurity with THM</sub></td>
-<td align="right"><b>1,445</b></td>
+<td align="right"><b>1,448</b></td>
 <td align="right">548</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/StaticMania.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StaticMania/keep-react"><b>StaticMania/keep-react</b></a><br><sub>Keep React is an open-source component library built on Tailwind CSS and React.js. It provides a versatile set of pre-d…</sub></td>
-<td align="right"><b>1,431</b></td>
+<td align="right"><b>1,432</b></td>
 <td align="right">114</td>
 <td>TypeScript</td>
 </tr>
@@ -248,8 +248,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/nasirkhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasirkhan/laravel-starter"><b>nasirkhan/laravel-starter</b></a><br><sub>A CMS like modular starter application project built with Laravel 13.x. and Livewire</sub></td>
-<td align="right"><b>1,400</b></td>
-<td align="right">462</td>
+<td align="right"><b>1,401</b></td>
+<td align="right">463</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/tmdh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tmdh/laravel-kit"><b>tmdh/laravel-kit</b></a><br><sub>A desktop Laravel admin panel app</sub></td>
-<td align="right"><b>1,312</b></td>
+<td align="right"><b>1,311</b></td>
 <td align="right">132</td>
 <td>TypeScript</td>
 </tr>
@@ -296,58 +296,58 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/hugo-themes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo-themes/toha"><b>hugo-themes/toha</b></a><br><sub>A Hugo theme for personal portfolio</sub></td>
-<td align="right"><b>1,250</b></td>
-<td align="right">718</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><img src="https://github.com/modded-ubuntu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modded-ubuntu/modded-ubuntu"><b>modded-ubuntu/modded-ubuntu</b></a><br><sub>Run Ubuntu GUI on your termux with much features.</sub></td>
-<td align="right"><b>1,249</b></td>
-<td align="right">175</td>
+<td align="right"><b>1,252</b></td>
+<td align="right">176</td>
 <td>Shell</td>
 </tr>
 <tr>
+<td align="right">41</td>
+<td><img src="https://github.com/hugo-themes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo-themes/toha"><b>hugo-themes/toha</b></a><br><sub>A Hugo theme for personal portfolio</sub></td>
+<td align="right"><b>1,249</b></td>
+<td align="right">717</td>
+<td>HTML</td>
+</tr>
+<tr>
 <td align="right">42</td>
-<td><img src="https://github.com/sjsakib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sjsakib/cfviz"><b>sjsakib/cfviz</b></a><br><sub>Visualizes user data from codeforces.com using the official API</sub></td>
-<td align="right"><b>1,187</b></td>
-<td align="right">67</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
+<td align="right"><b>1,203</b></td>
+<td align="right">80</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
-<td align="right"><b>1,164</b></td>
-<td align="right">76</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/sjsakib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sjsakib/cfviz"><b>sjsakib/cfviz</b></a><br><sub>Visualizes user data from codeforces.com using the official API</sub></td>
+<td align="right"><b>1,188</b></td>
+<td align="right">67</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/hrshadhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrshadhin/school-management-system"><b>hrshadhin/school-management-system</b></a><br><sub>Another School Management System</sub></td>
 <td align="right"><b>1,158</b></td>
-<td align="right">998</td>
+<td align="right">997</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/abubakarsiddik31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abubakarsiddik31/claude-skills-collection"><b>abubakarsiddik31/claude-skills-collection</b></a><br><sub>A curated collection of official and community-built Claude Skills – extend Anthropic&#39;s Claude with powerful, modular c…</sub></td>
-<td align="right"><b>1,143</b></td>
-<td align="right">225</td>
+<td align="right"><b>1,146</b></td>
+<td align="right">227</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/LordAmit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LordAmit/Brightness"><b>LordAmit/Brightness</b></a><br><sub>Using Brightness Controller, you can control brightness of both primary and external displays in Linux. Check it out!</sub></td>
-<td align="right"><b>1,139</b></td>
+<td align="right"><b>1,140</b></td>
 <td align="right">90</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/Tarikul-Islam-Anik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis"><b>Tarikul-Islam-Anik/Animated-Fluent-Emojis</b></a><br><sub>All the Microsoft animated fluent emojis are available in one place and ready to use in your next project or README fil…</sub></td>
-<td align="right"><b>1,108</b></td>
-<td align="right">121</td>
+<td align="right"><b>1,106</b></td>
+<td align="right">120</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -388,14 +388,14 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/cracker911181.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cracker911181/Cracker-Tool"><b>cracker911181/Cracker-Tool</b></a><br><sub>All in One CRACKER911181&#39;s Tool. This Tool For Hacking and Pentesting. 🎭</sub></td>
-<td align="right"><b>977</b></td>
+<td align="right"><b>979</b></td>
 <td align="right">129</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Agontuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agontuk/vue-cropperjs"><b>Agontuk/vue-cropperjs</b></a><br><sub>A Vue wrapper component for cropperjs https://github.com/fengyuanchen/cropperjs</sub></td>
-<td align="right"><b>971</b></td>
+<td align="right"><b>970</b></td>
 <td align="right">222</td>
 <td>JavaScript</td>
 </tr>
@@ -416,29 +416,29 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/themefisher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themefisher/sleek-bootstrap"><b>themefisher/sleek-bootstrap</b></a><br><sub>Sleek Dashboard - Free Bootstrap Admin Template and UI Kit</sub></td>
-<td align="right"><b>902</b></td>
+<td align="right"><b>901</b></td>
 <td align="right">178</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/shovoalways.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shovoalways/CSS-Course"><b>shovoalways/CSS-Course</b></a><br><sub>এই Modern CSS3 Tutorial Bangla প্লেলিস্ট ফলো করলে আমি আশা করি আপনার আর কোথাও থেকে CSS শিখতে হবে না। আমি এই একটা প্লে-লি…</sub></td>
-<td align="right"><b>886</b></td>
+<td align="right"><b>885</b></td>
 <td align="right">40</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/FahimAnzamDip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FahimAnzamDip/triangle-pos"><b>FahimAnzamDip/triangle-pos</b></a><br><sub>Triangle POS is an open source Inventory Management with POS System. Developed with Laravel 10, Bootstrap 4 &amp; Livewire…</sub></td>
-<td align="right"><b>878</b></td>
-<td align="right">296</td>
+<td align="right"><b>880</b></td>
+<td align="right">295</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/fhsinchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fhsinchy/the-docker-handbook"><b>fhsinchy/the-docker-handbook</b></a><br><sub>An open-source full-length book on Docker</sub></td>
 <td align="right"><b>874</b></td>
-<td align="right">128</td>
+<td align="right">129</td>
 <td>—</td>
 </tr>
 <tr>
@@ -451,8 +451,8 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/shahedbd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahedbd/awesome-project-management"><b>shahedbd/awesome-project-management</b></a><br><sub>Awesome lists about Project Management interesting and useful topics.</sub></td>
-<td align="right"><b>823</b></td>
-<td align="right">150</td>
+<td align="right"><b>824</b></td>
+<td align="right">154</td>
 <td>—</td>
 </tr>
 <tr>
@@ -472,8 +472,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/iamismile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamismile/web-dev-resources"><b>iamismile/web-dev-resources</b></a><br><sub>The complete web development resources you ever need. More than 150+ resources for your web development.</sub></td>
-<td align="right"><b>790</b></td>
-<td align="right">194</td>
+<td align="right"><b>791</b></td>
+<td align="right">197</td>
 <td>—</td>
 </tr>
 <tr>

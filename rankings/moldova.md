@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 29 Nov 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **51** | 01 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/taskq"><b>vmihailenco/taskq</b></a><br><sub>Golang asynchronous task/job queue with Redis, SQS, IronMQ, and in-memory backends</sub></td>
-<td align="right"><b>1,341</b></td>
+<td align="right"><b>1,342</b></td>
 <td align="right">108</td>
 <td>Go</td>
 </tr>
@@ -87,14 +87,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/AddictedCS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AddictedCS/soundfingerprinting"><b>AddictedCS/soundfingerprinting</b></a><br><sub>Open source audio fingerprinting in .NET. An efficient algorithm for acoustic fingerprinting written purely in C#.</sub></td>
-<td align="right"><b>1,046</b></td>
+<td align="right"><b>1,047</b></td>
 <td align="right">203</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/rurre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rurre/PumkinsAvatarTools"><b>rurre/PumkinsAvatarTools</b></a><br><sub>A toolbox for easily setting up VRChat avatars in Unity. Adds functionality to the editor and automates some of the ted…</sub></td>
-<td align="right"><b>827</b></td>
+<td align="right"><b>828</b></td>
 <td align="right">51</td>
 <td>C#</td>
 </tr>
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/opentelemetry-go-extra"><b>uptrace/opentelemetry-go-extra</b></a><br><sub>OpenTelemetry instrumentations for Go</sub></td>
 <td align="right"><b>362</b></td>
-<td align="right">77</td>
+<td align="right">78</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -305,13 +305,13 @@
 <td align="right">41</td>
 <td><img src="https://github.com/madorin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madorin/fibplus"><b>madorin/fibplus</b></a><br><sub>FIBPlus Library for Delphi and C++Builder. Data access components for Firebird &amp; Interbase.</sub></td>
 <td align="right"><b>188</b></td>
-<td align="right">62</td>
+<td align="right">63</td>
 <td>Pascal</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/ae"><b>CyberShadow/ae</b></a><br><sub>An auxiliary general-purpose D library</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">41</td>
 <td>D</td>
 </tr>
@@ -364,6 +364,20 @@
 <td align="right">198</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/eblan"><b>face-hh/eblan</b></a><br><sub>A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/andrei-zgirvaci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrei-zgirvaci/Twitch-Farmer"><b>andrei-zgirvaci/Twitch-Farmer</b></a> <sub>archived</sub><br><sub>A bot that helps you to get more followers on Twitch</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">35</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -372,8 +386,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 150 stars; 49 attributed candidates are tracked.
-- 17 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 142 stars; 51 attributed candidates are tracked.
+- 13 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **483** | 24 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
+| 🟡 Provisional | **483** | 25 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/amolood"><img src="https://avatars.githubusercontent.com/u/8304924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amolood"><b>ABDALRAHMAN MOLOOD</b></a><br><sub>&#64;amolood</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>151</b></td>
 <td align="right">202</td>
 <td><sub>Khartoum,Sudan</sub></td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/saeedo201"><img src="https://avatars.githubusercontent.com/u/44009760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saeedo201"><b>Saeed Ahmeed</b></a><br><sub>&#64;saeedo201</sub></td>
-<td align="right"><b>78</b></td>
+<td align="right"><b>79</b></td>
 <td align="right">27</td>
 <td><sub>sudan</sub></td>
 </tr>
@@ -240,24 +240,24 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/mortada1199"><img src="https://avatars.githubusercontent.com/u/96249895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortada1199"><b>murtada abd algalil</b></a><br><sub>&#64;mortada1199</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">28</td>
-<td><sub>Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/daemon-bixia"><img src="https://avatars.githubusercontent.com/u/42561778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daemon-bixia"><b>Muhammad Salah</b></a><br><sub>&#64;daemon-bixia</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/mustafa-online"><img src="https://avatars.githubusercontent.com/u/5323832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafa-online"><b>Mustafa Online</b></a><br><sub>&#64;mustafa-online</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">30</td>
 <td><sub>Khartoum, Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/mortada1199"><img src="https://avatars.githubusercontent.com/u/96249895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortada1199"><b>murtada abd algalil</b></a><br><sub>&#64;mortada1199</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">28</td>
+<td><sub>Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -956,7 +956,7 @@
 <td align="right">134</td>
 <td><a href="https://github.com/almhdy24"><img src="https://avatars.githubusercontent.com/u/67668895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almhdy24"><b>Elmahdi Abdallh</b></a><br><sub>&#64;almhdy24</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>

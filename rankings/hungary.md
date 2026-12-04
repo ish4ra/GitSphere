@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/HU.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/HU.json">JSON</a> |
 
 </div>
 
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/szenergy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szenergy/awesome-lidar"><b>szenergy/awesome-lidar</b></a><br><sub>😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud…</sub></td>
-<td align="right"><b>1,378</b></td>
-<td align="right">142</td>
+<td align="right"><b>1,382</b></td>
+<td align="right">145</td>
 <td>—</td>
 </tr>
 <tr>
@@ -283,14 +283,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/csutorasa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csutorasa/XOutput"><b>csutorasa/XOutput</b></a> <sub>archived</sub><br><sub>DirectInput to XInput wrapper</sub></td>
-<td align="right"><b>1,346</b></td>
-<td align="right">118</td>
+<td align="right"><b>1,347</b></td>
+<td align="right">120</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NagyD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NagyD/SDLPoP"><b>NagyD/SDLPoP</b></a><br><sub>An open-source port of Prince of Persia, based on the disassembly of the DOS version.</sub></td>
-<td align="right"><b>1,324</b></td>
+<td align="right"><b>1,327</b></td>
 <td align="right">183</td>
 <td>C</td>
 </tr>
@@ -319,13 +319,13 @@
 <td align="right">43</td>
 <td><img src="https://github.com/sequenceiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sequenceiq/hadoop-docker"><b>sequenceiq/hadoop-docker</b></a> <sub>archived</sub><br><sub>Hadoop docker image</sub></td>
 <td align="right"><b>1,196</b></td>
-<td align="right">543</td>
+<td align="right">544</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/foxssake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxssake/netfox"><b>foxssake/netfox</b></a><br><sub>Addons for building multiplayer games with Godot</sub></td>
-<td align="right"><b>1,142</b></td>
+<td align="right"><b>1,143</b></td>
 <td align="right">98</td>
 <td>GDScript</td>
 </tr>
@@ -353,15 +353,15 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/l7mp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l7mp/stunner"><b>l7mp/stunner</b></a><br><sub>A Kubernetes media gateway for WebRTC. Contact: info&#64;l7mp.io</sub></td>
-<td align="right"><b>1,073</b></td>
+<td align="right"><b>1,074</b></td>
 <td align="right">99</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
-<td align="right"><b>1,052</b></td>
-<td align="right">146</td>
+<td align="right"><b>1,072</b></td>
+<td align="right">148</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/astal"><b>Aylur/astal</b></a><br><sub>Building blocks for creating custom desktop shells</sub></td>
-<td align="right"><b>1,008</b></td>
+<td align="right"><b>1,011</b></td>
 <td align="right">108</td>
 <td>Vala</td>
 </tr>
@@ -409,15 +409,15 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/janosmiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janosmiko/lfk"><b>janosmiko/lfk</b></a><br><sub>⚡ LFK is a lightning-fast, keyboard-focused, yazi-inspired terminal user interface for navigating and managing Kubernet…</sub></td>
-<td align="right"><b>946</b></td>
-<td align="right">41</td>
+<td align="right"><b>947</b></td>
+<td align="right">42</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/fitbit-grafana"><b>arpanghosh8453/fitbit-grafana</b></a><br><sub>A script to fetch data from Fitbit servers using their API and store the data in a local influxdb database and visualiz…</sub></td>
 <td align="right"><b>931</b></td>
-<td align="right">85</td>
+<td align="right">84</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/gulyasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gulyasm/jsonui"><b>gulyasm/jsonui</b></a> <sub>archived</sub><br><sub>jsonui is an interactive JSON explorer on your command line</sub></td>
 <td align="right"><b>805</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -535,7 +535,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/omnetpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnetpp/omnetpp"><b>omnetpp/omnetpp</b></a><br><sub>OMNeT++ Discrete Event Simulator</sub></td>
-<td align="right"><b>771</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">179</td>
 <td>C</td>
 </tr>

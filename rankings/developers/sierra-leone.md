@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **816** | 24 Nov 2026 | <a href="../../data/developers/SL.json">JSON</a> |
+| 🟡 Provisional | **816** | 25 Nov 2026 | <a href="../../data/developers/SL.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Johnblesson"><img src="https://avatars.githubusercontent.com/u/106766947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johnblesson"><b>John Blesson-Rowe</b></a><br><sub>&#64;Johnblesson</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>41</b></td>
 <td align="right">125</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>

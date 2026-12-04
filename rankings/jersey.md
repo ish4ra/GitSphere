@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 29 Nov 2026 | <a href="../data/JE.json">JSON</a> |
+| 🟡 Provisional | **9** | 01 Dec 2026 | <a href="../data/JE.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/java"><b>structurizr/java</b></a> <sub>archived</sub><br><sub>Structurizr for Java</sub></td>
 <td align="right"><b>1,135</b></td>
-<td align="right">320</td>
+<td align="right">319</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/lite"><b>structurizr/lite</b></a> <sub>archived</sub><br><sub>Structurizr Lite</sub></td>
-<td align="right"><b>383</b></td>
+<td align="right"><b>384</b></td>
 <td align="right">61</td>
 <td>Java</td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/elhajahmadj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhajahmadj/offline-emergency-library"><b>elhajahmadj/offline-emergency-library</b></a><br><sub>One command downloads a complete offline, no-internet emergency library: local AI (CPU/GPU), document Q&amp;A, full Wikiped…</sub></td>
-<td align="right"><b>185</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">22</td>
 <td>HTML</td>
 </tr>
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/markjfine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markjfine/nrsc5-dui"><b>markjfine/nrsc5-dui</b></a><br><sub>An enhanced, user-friendly version of nrsc5-gui that is not heavily dependent upon Python processing for audio generati…</sub></td>
 <td align="right"><b>174</b></td>
-<td align="right">14</td>
+<td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>

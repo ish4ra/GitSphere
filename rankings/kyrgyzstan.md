@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 30 Nov 2026 | <a href="../data/KG.json">JSON</a> |
+| 🟡 Provisional | **18** | 01 Dec 2026 | <a href="../data/KG.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/eszdman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eszdman/PhotonCamera"><b>eszdman/PhotonCamera</b></a><br><sub>Android Camera that uses Enhanced image processing</sub></td>
-<td align="right"><b>1,129</b></td>
-<td align="right">111</td>
+<td align="right"><b>1,130</b></td>
+<td align="right">112</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/teimurjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teimurjan/blazediff"><b>teimurjan/blazediff</b></a><br><sub>Blazing-fast image diffing for JS, Rust and Python</sub></td>
 <td align="right"><b>360</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/alexanderlukanin13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderlukanin13/coolname"><b>alexanderlukanin13/coolname</b></a><br><sub>Random Name and Slug Generator</sub></td>
 <td align="right"><b>187</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -140,6 +140,13 @@
 <td align="right">21</td>
 <td>Objective-C</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-easy-maps"><b>bashu/django-easy-maps</b></a><br><sub>🗺 Google Maps with ease!</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">50</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +155,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 165 stars; 17 attributed candidates are tracked.
-- 52 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 144 stars; 18 attributed candidates are tracked.
+- 40 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

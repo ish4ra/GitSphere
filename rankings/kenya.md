@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -94,14 +94,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/alvin-tosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvin-tosh/Malware-Exhibit"><b>alvin-tosh/Malware-Exhibit</b></a><br><sub>🚀🚀 This is a 🎇🔥 REAL WORLD🔥 🎇 Malware Collection I have Compiled &amp; analysed by researchers🔥 to understand more a…</sub></td>
-<td align="right"><b>1,204</b></td>
+<td align="right"><b>1,207</b></td>
 <td align="right">197</td>
 <td>Assembly</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/xtiankisutsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtiankisutsa/awesome-mobile-CTF"><b>xtiankisutsa/awesome-mobile-CTF</b></a><br><sub>This is a curated list of mobile based CTFs, write-ups and vulnerable apps. Most of them are android based due to the p…</sub></td>
-<td align="right"><b>1,168</b></td>
+<td align="right"><b>1,169</b></td>
 <td align="right">225</td>
 <td>—</td>
 </tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/SPACE-MD"><b>Dark-Xploit/SPACE-MD</b></a> <sub>archived</sub></td>
 <td align="right"><b>1,100</b></td>
-<td align="right">2,454</td>
+<td align="right">2,453</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Bananz0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bananz0/GalaxyBookEnabler"><b>Bananz0/GalaxyBookEnabler</b></a><br><sub>Enable Samsung Galaxy Book features (Quick Share, Multi Control, Samsung Notes, Galaxy Buds) on any Windows PC. Intelli…</sub></td>
-<td align="right"><b>778</b></td>
+<td align="right"><b>779</b></td>
 <td align="right">54</td>
 <td>PowerShell</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ObaraEmmanuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObaraEmmanuel/Formation"><b>ObaraEmmanuel/Formation</b></a><br><sub>Tools for building gorgeous graphical user interfaces in tkinter</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
@@ -263,7 +263,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/design-sparx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/design-sparx/mantine-analytics-dashboard"><b>design-sparx/mantine-analytics-dashboard</b></a><br><sub>A free, open source, Next 16, React 18 admin dashboard template created using Mantine 8</sub></td>
 <td align="right"><b>387</b></td>
-<td align="right">83</td>
+<td align="right">82</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/vet-management-system"><b>JohnMwendwa/vet-management-system</b></a><br><sub>This is an admin dashboard built for managing hospital/vet services</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>368</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/tunapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tunapanda/h5p-standalone"><b>tunapanda/h5p-standalone</b></a><br><sub>Display H5P content without the need for an H5P server</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>345</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>
@@ -318,8 +318,8 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/free-ai-resources"><b>JohnMwendwa/free-ai-resources</b></a><br><sub>A curated collection of free, high-quality resources for learning about AI, including ML, deep learning, generative AI,…</sub></td>
-<td align="right"><b>328</b></td>
-<td align="right">22</td>
+<td align="right"><b>327</b></td>
+<td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/JohnMwendwa"><b>JohnMwendwa/JohnMwendwa</b></a><br><sub>A self-updating github profile</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">65</td>
 <td>—</td>
 </tr>
@@ -654,7 +654,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/OpenInstitute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenInstitute/OpenDuka"><b>OpenInstitute/OpenDuka</b></a><br><sub>Open Duka is a project designed by the Open Institute that will provide a freely accessible database of information on…</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">41</td>
 <td>PHP</td>
 </tr>
@@ -697,13 +697,13 @@
 <td align="right">97</td>
 <td><img src="https://github.com/alvin-tosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvin-tosh/Infosec-and-Hacking-Scripts"><b>alvin-tosh/Infosec-and-Hacking-Scripts</b></a><br><sub>🚀 This is a collection of hacking🔥 and pentesting 🧐 scripts to help with enumeration, OSINT, exploitation and post e…</sub></td>
 <td align="right"><b>190</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/chronos-esp32"><b>fbiego/chronos-esp32</b></a><br><sub>A library for ESP32 to interface with Chronos app over BLE</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">41</td>
 <td>C++</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 182 stars; 119 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 182 stars; 125 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **398** | 24 Nov 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
+| 🟡 Provisional | **398** | 25 Nov 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/RahimovAbdurahmon"><img src="https://avatars.githubusercontent.com/u/142809002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahimovAbdurahmon"><b>RahimovAbdurahmon</b></a><br><sub>&#64;RahimovAbdurahmon</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">31</td>
+<td align="right"><b>267</b></td>
+<td align="right">30</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Jacobamv"><img src="https://avatars.githubusercontent.com/u/56736396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jacobamv"><b>Jacob Akhmedov</b></a><br><sub>&#64;Jacobamv</sub></td>
-<td align="right"><b>56</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">28</td>
 <td><sub>Dushanbe/Tajikistan</sub></td>
 </tr>

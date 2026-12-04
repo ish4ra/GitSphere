@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 24 Nov 2026 | <a href="../../data/developers/TG.json">JSON</a> |
+| 🟡 Provisional | **399** | 25 Nov 2026 | <a href="../../data/developers/TG.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/kpidiba"><img src="https://avatars.githubusercontent.com/u/61798569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpidiba"><b>KaizenCoder</b></a><br><sub>&#64;kpidiba</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">55</td>
 <td><sub>Lomé-Togo</sub></td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/ibraum"><img src="https://avatars.githubusercontent.com/u/141491421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibraum"><b>KONDO Ibrahim</b></a><br><sub>&#64;ibraum</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">56</td>
 <td><sub>Lomé, TOGO</sub></td>
 </tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/joekakone"><img src="https://avatars.githubusercontent.com/u/39957376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joekakone"><b>Joseph Konka</b></a><br><sub>&#64;joekakone</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">57</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/kkepiphane"><img src="https://avatars.githubusercontent.com/u/84680736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kkepiphane"><b>KOUTSAVA Epiphane</b></a><br><sub>&#64;kkepiphane</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">55</td>
+<td align="right">53</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>

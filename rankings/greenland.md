@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 29 Nov 2026 | <a href="../data/GL.json">JSON</a> |
+| 🟡 Provisional | **3** | 04 Dec 2026 | <a href="../data/GL.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/Jiiks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jiiks/BetterDiscordApp"><b>Jiiks/BetterDiscordApp</b></a> <sub>archived</sub><br><sub>Better Discord App enhances Discord desktop app with new features.</sub></td>
 <td align="right"><b>1,266</b></td>
-<td align="right">698</td>
+<td align="right">699</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/MicroPythonOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MicroPythonOS/MicroPythonOS"><b>MicroPythonOS/MicroPythonOS</b></a><br><sub>A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.</sub></td>
-<td align="right"><b>790</b></td>
-<td align="right">102</td>
+<td align="right"><b>791</b></td>
+<td align="right">101</td>
 <td>C</td>
 </tr>
 </tbody>
@@ -50,8 +50,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 790 stars; 3 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 791 stars; 3 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

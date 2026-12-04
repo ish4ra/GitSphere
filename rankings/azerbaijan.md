@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 29 Nov 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **26** | 01 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -32,27 +32,27 @@
 <td align="right">2</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/ScrewFast"><b>mearashadowfax/ScrewFast</b></a><br><sub>Open-source Astro website template with sleek, customizable TailwindCSS components</sub></td>
 <td align="right"><b>1,447</b></td>
-<td align="right">393</td>
+<td align="right">394</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/sabuhish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabuhish/fastapi-mail"><b>sabuhish/fastapi-mail</b></a><br><sub>Fastapi mail system sending mails(individual, bulk) attachments(individual, bulk)</sub></td>
-<td align="right"><b>1,018</b></td>
-<td align="right">110</td>
+<td align="right"><b>1,017</b></td>
+<td align="right">112</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Theyka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Theyka/Turnstile-Solver"><b>Theyka/Turnstile-Solver</b></a><br><sub>Python-based turnstile solver using the patchright library, featuring multi-threaded execution, API integration, and su…</sub></td>
 <td align="right"><b>991</b></td>
-<td align="right">234</td>
+<td align="right">235</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/slash"><b>theahmadov/slash</b></a><br><sub>The Slash OSINT Tool</sub></td>
-<td align="right"><b>765</b></td>
+<td align="right"><b>766</b></td>
 <td align="right">120</td>
 <td>Python</td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/azerioid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azerioid/azerioid-stack-manager"><b>azerioid/azerioid-stack-manager</b></a></td>
-<td align="right"><b>389</b></td>
+<td align="right"><b>388</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
@@ -101,21 +101,21 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/TuralSuleymani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture"><b>TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture</b></a><br><sub>A real-world example of a shopping basket API built with C#, showcasing Domain-Driven Design (DDD), Clean Architecture,…</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">59</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/bunpod"><b>kamranbekirovyz/bunpod</b></a><br><sub>🎙️ Podcast player with Material 3 Expressive &amp; Flutter</sub></td>
-<td align="right"><b>317</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">34</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/tomipiriyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomipiriyev/Loko"><b>tomipiriyev/Loko</b></a><br><sub>Tiny GPS tracker with LoraWAN</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">50</td>
 <td>HTML</td>
 </tr>
@@ -212,7 +212,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 157 stars; 26 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

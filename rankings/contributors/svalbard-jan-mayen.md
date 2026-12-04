@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 26 Nov 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
+| 🟡 Provisional | **28** | 27 Nov 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
 
 </div>
 
@@ -89,8 +89,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/coolboygamer4597"><img src="https://avatars.githubusercontent.com/u/165211396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coolboygamer4597"><b>kingkingkingkingkingkingkingkingkingking</b></a><br><sub>&#64;coolboygamer4597 · 1 followers</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">47</td>
+<td align="right"><b>53</b></td>
+<td align="right">51</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

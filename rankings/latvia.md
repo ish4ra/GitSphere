@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/LV.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/LV.json">JSON</a> |
 
 </div>
 
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/martinsbalodis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinsbalodis/web-scraper-chrome-extension"><b>martinsbalodis/web-scraper-chrome-extension</b></a><br><sub>Web data extraction tool implemented as chrome extension</sub></td>
-<td align="right"><b>1,362</b></td>
+<td align="right"><b>1,363</b></td>
 <td align="right">433</td>
 <td>JavaScript</td>
 </tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/email-templates"><b>ColorlibHQ/email-templates</b></a><br><sub>Free HTML email templates for Mailchimp and other emails services</sub></td>
 <td align="right"><b>1,251</b></td>
-<td align="right">2,681</td>
+<td align="right">2,679</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/CVE-2021-4034"><b>arthepsy/CVE-2021-4034</b></a><br><sub>PoC for PwnKit: Local Privilege Escalation Vulnerability in polkit’s pkexec (CVE-2021-4034)</sub></td>
-<td align="right"><b>1,177</b></td>
-<td align="right">314</td>
+<td align="right"><b>1,178</b></td>
+<td align="right">313</td>
 <td>C</td>
 </tr>
 <tr>
@@ -185,14 +185,14 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/stanislav-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stanislav-web/OpenDoor"><b>stanislav-web/OpenDoor</b></a><br><sub>OWASP Web Recon &amp; Directory Discovery Platform</sub></td>
-<td align="right"><b>1,015</b></td>
+<td align="right"><b>1,016</b></td>
 <td align="right">185</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Knagis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Knagis/CommonMark.NET"><b>Knagis/CommonMark.NET</b></a><br><sub>Implementation of CommonMark specification in C# for converting Markdown documents to HTML. Optimized for maximum perfo…</sub></td>
-<td align="right"><b>1,013</b></td>
+<td align="right"><b>1,012</b></td>
 <td align="right">142</td>
 <td>C#</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arturssmirnovs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturssmirnovs/github-profile-readme-generator"><b>arturssmirnovs/github-profile-readme-generator</b></a><br><sub>GitHub profile readme generator allows you to create nice and simple GitHub profile readme files that will be included…</sub></td>
-<td align="right"><b>903</b></td>
+<td align="right"><b>902</b></td>
 <td align="right">88</td>
 <td>JavaScript</td>
 </tr>
@@ -248,8 +248,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/wp-update-server"><b>YahnisElsts/wp-update-server</b></a><br><sub>A custom update API for WordPress plugins and themes. Intended to be used in conjunction with my plugin-update-checker…</sub></td>
-<td align="right"><b>880</b></td>
-<td align="right">180</td>
+<td align="right"><b>881</b></td>
+<td align="right">178</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -262,8 +262,8 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice-nextcloud"><b>ONLYOFFICE/onlyoffice-nextcloud</b></a><br><sub>The app which enables the users to edit office documents from Nextcloud using ONLYOFFICE Document Server, allows multip…</sub></td>
-<td align="right"><b>765</b></td>
-<td align="right">207</td>
+<td align="right"><b>764</b></td>
+<td align="right">206</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -458,8 +458,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/web-apps"><b>ONLYOFFICE/web-apps</b></a><br><sub>The frontend for ONLYOFFICE Document Server which builds the program interface</sub></td>
-<td align="right"><b>388</b></td>
-<td align="right">438</td>
+<td align="right"><b>389</b></td>
+<td align="right">440</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/sdkjs"><b>ONLYOFFICE/sdkjs</b></a><br><sub>JavaScript SDK which is a part of ONLYOFFICE Document Server and ONLYOFFICE Desktop Editors</sub></td>
 <td align="right"><b>352</b></td>
-<td align="right">329</td>
+<td align="right">333</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -521,8 +521,8 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/kiaalap"><b>puikinsh/kiaalap</b></a><br><sub>Free admin dashboard template focused on education, online course and school management. Build using Bootstrap 5 and Vi…</sub></td>
-<td align="right"><b>328</b></td>
-<td align="right">241</td>
+<td align="right"><b>329</b></td>
+<td align="right">240</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/emoRaivis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emoRaivis/MacMorpheus"><b>emoRaivis/MacMorpheus</b></a><br><sub>3D 180/360 video player for macOS and PSVR</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">54</td>
 <td>Objective-C</td>
 </tr>
@@ -578,7 +578,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/desktop-apps"><b>ONLYOFFICE/desktop-apps</b></a><br><sub>The frontend for ONLYOFFICE Desktop Editors which builds the program interface</sub></td>
 <td align="right"><b>296</b></td>
-<td align="right">105</td>
+<td align="right">106</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 253 stars; 142 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 253 stars; 149 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/RS.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/RS.json">JSON</a> |
 
 </div>
 
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/valignatev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valignatev/ddd-dynamic"><b>valignatev/ddd-dynamic</b></a><br><sub>Domain Driven Design in Python, Ruby and other dynamic languages resources</sub></td>
-<td align="right"><b>1,399</b></td>
+<td align="right"><b>1,400</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
@@ -220,8 +220,8 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,325</b></td>
-<td align="right">207</td>
+<td align="right"><b>1,327</b></td>
+<td align="right">205</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -234,23 +234,23 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/cam2ip"><b>gen2brain/cam2ip</b></a><br><sub>Turn any webcam into an IP camera</sub></td>
-<td align="right"><b>1,182</b></td>
+<td align="right"><b>1,183</b></td>
 <td align="right">120</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/wg-obfuscator"><b>ClusterM/wg-obfuscator</b></a><br><sub>WireGuard Obfuscator - simple obfuscator for WireGuard. Useful if your ISP/government blocks WireGuard traffic.</sub></td>
-<td align="right"><b>1,090</b></td>
-<td align="right">70</td>
-<td>C</td>
+<td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/claude-motion"><b>whaleyxbt/claude-motion</b></a><br><sub>A motion design toolkit for coding agents.</sub></td>
+<td align="right"><b>1,104</b></td>
+<td align="right">143</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/claude-motion"><b>whaleyxbt/claude-motion</b></a><br><sub>A motion design toolkit for coding agents.</sub></td>
-<td align="right"><b>1,084</b></td>
-<td align="right">140</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/wg-obfuscator"><b>ClusterM/wg-obfuscator</b></a><br><sub>WireGuard Obfuscator - simple obfuscator for WireGuard. Useful if your ISP/government blocks WireGuard traffic.</sub></td>
+<td align="right"><b>1,090</b></td>
+<td align="right">71</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -262,28 +262,28 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/nikolalsvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nikolalsvk/render_async"><b>nikolalsvk/render&#95;async</b></a><br><sub>render&#95;async lets you include pages asynchronously with AJAX</sub></td>
-<td align="right"><b>1,068</b></td>
+<td align="right"><b>1,067</b></td>
 <td align="right">70</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/tadija.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadija/AEXML"><b>tadija/AEXML</b></a><br><sub>Swift minion for simple and lightweight XML parsing</sub></td>
-<td align="right"><b>1,037</b></td>
-<td align="right">201</td>
+<td align="right"><b>1,038</b></td>
+<td align="right">202</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/filiparag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filiparag/wikiman"><b>filiparag/wikiman</b></a><br><sub>Wikiman is a universal offline documentation search engine for manual pages, tldr-pages, ArchWiki, Gentoo Wiki, DevDocs…</sub></td>
-<td align="right"><b>1,036</b></td>
+<td align="right"><b>1,038</b></td>
 <td align="right">27</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/DNedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DNedic/lockfree"><b>DNedic/lockfree</b></a><br><sub>A collection of lock-free data structures written in standard C++11</sub></td>
-<td align="right"><b>990</b></td>
+<td align="right"><b>992</b></td>
 <td align="right">61</td>
 <td>C++</td>
 </tr>
@@ -318,28 +318,28 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/kutovoys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutovoys/xray-checker"><b>kutovoys/xray-checker</b></a><br><sub>Xray Checker: A Prometheus exporter for monitoring Xray proxies</sub></td>
-<td align="right"><b>951</b></td>
-<td align="right">100</td>
+<td align="right"><b>952</b></td>
+<td align="right">101</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/jocicmarko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jocicmarko/ultrasound-nerve-segmentation"><b>jocicmarko/ultrasound-nerve-segmentation</b></a><br><sub>Deep Learning Tutorial for Kaggle Ultrasound Nerve Segmentation competition, using Keras</sub></td>
 <td align="right"><b>946</b></td>
-<td align="right">326</td>
+<td align="right">325</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/Cloud-Product-Mapping"><b>milanm/Cloud-Product-Mapping</b></a><br><sub>All major services between AWS, Azure, and GCP are mapped with links pointing to product home pages.</sub></td>
-<td align="right"><b>934</b></td>
+<td align="right"><b>935</b></td>
 <td align="right">175</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/namishh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namishh/crystal"><b>namishh/crystal</b></a><br><sub>nix dotfiles for chilly people</sub></td>
-<td align="right"><b>890</b></td>
+<td align="right"><b>891</b></td>
 <td align="right">21</td>
 <td>Nix</td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/YuriSizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriSizov/boscaceoil-blue"><b>YuriSizov/boscaceoil-blue</b></a><br><sub>A beginner-friendly music making app.</sub></td>
-<td align="right"><b>845</b></td>
+<td align="right"><b>846</b></td>
 <td align="right">43</td>
 <td>GDScript</td>
 </tr>
@@ -388,36 +388,36 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-completion"><b>kristijanhusak/vim-dadbod-completion</b></a><br><sub>Database autocompletion powered by https://github.com/tpope/vim-dadbod</sub></td>
-<td align="right"><b>802</b></td>
+<td align="right"><b>804</b></td>
 <td align="right">43</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/stefanpejcic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanpejcic/OpenPanel"><b>stefanpejcic/OpenPanel</b></a><br><sub>Open source web hosting control panel built around containers ✌️</sub></td>
+<td align="right"><b>788</b></td>
+<td align="right">118</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/radianttap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radianttap/CardPresentationController"><b>radianttap/CardPresentationController</b></a> <sub>archived</sub><br><sub>Custom UIPresentationController which mimics the behavior of Apple Music UI</sub></td>
 <td align="right"><b>788</b></td>
 <td align="right">40</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><img src="https://github.com/stefanpejcic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanpejcic/OpenPanel"><b>stefanpejcic/OpenPanel</b></a><br><sub>Open source web hosting control panel built around containers ✌️</sub></td>
-<td align="right"><b>784</b></td>
-<td align="right">118</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">56</td>
 <td><img src="https://github.com/mr-fatalyst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-fatalyst/oxyde"><b>mr-fatalyst/oxyde</b></a><br><sub>Oxyde ORM is a type-safe, Pydantic-centric asynchronous ORM with a high-performance Rust core designed for clarity, spe…</sub></td>
-<td align="right"><b>782</b></td>
-<td align="right">16</td>
+<td align="right"><b>783</b></td>
+<td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/nemanja-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nemanja-m/gaps"><b>nemanja-m/gaps</b></a><br><sub>A Genetic Algorithm-Based Solver for Jigsaw Puzzles :cyclone:</sub></td>
-<td align="right"><b>770</b></td>
-<td align="right">111</td>
+<td align="right"><b>769</b></td>
+<td align="right">110</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 24 Nov 2026 | <a href="../../data/developers/JM.json">JSON</a> |
+| 🟡 Provisional | **410** | 26 Nov 2026 | <a href="../../data/developers/JM.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntfargo"><img src="https://avatars.githubusercontent.com/u/32229490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntfargo"><b>Nathan Fargo</b></a><br><sub>&#64;ntfargo</sub></td>
-<td align="right"><b>455</b></td>
+<td align="right"><b>456</b></td>
 <td align="right">9</td>
 <td><sub>Silent Hill</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/stefanocudini"><img src="https://avatars.githubusercontent.com/u/47107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanocudini"><b>Stefano Cudini</b></a><br><sub>&#64;stefanocudini</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">168</td>
 <td><sub>Alps</sub></td>
 </tr>
@@ -331,17 +331,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/javaniecampbell"><img src="https://avatars.githubusercontent.com/u/1676496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javaniecampbell"><b>Javanie Campbell</b></a><br><sub>&#64;javaniecampbell</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">151</td>
+<td><sub>Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/chenshuiluke"><img src="https://avatars.githubusercontent.com/u/7980284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenshuiluke"><b>Luke Chen Shui</b></a><br><sub>&#64;chenshuiluke</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">56</td>
 <td><sub>Kingston, Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/javaniecampbell"><img src="https://avatars.githubusercontent.com/u/1676496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javaniecampbell"><b>Javanie Campbell</b></a><br><sub>&#64;javaniecampbell</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">151</td>
-<td><sub>Jamaica</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1376,7 +1376,7 @@
 <td align="right">194</td>
 <td><a href="https://github.com/jesseframework"><img src="https://avatars.githubusercontent.com/u/61049847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesseframework"><b>Future Edge Pro</b></a><br><sub>&#64;jesseframework</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Kingston Jamaica</sub></td>
 </tr>
 <tr>

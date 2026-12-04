@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 29 Nov 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **35** | 01 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -52,15 +52,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/rofi-themes-collection"><b>newmanls/rofi-themes-collection</b></a><br><sub>Themes Collection for Rofi Launcher</sub></td>
-<td align="right"><b>1,052</b></td>
+<td align="right"><b>1,053</b></td>
 <td align="right">64</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/marsidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsidev/react-turnstile"><b>marsidev/react-turnstile</b></a><br><sub>Cloudflare Turnstile integration for React.</sub></td>
-<td align="right"><b>875</b></td>
-<td align="right">47</td>
+<td align="right"><b>877</b></td>
+<td align="right">49</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/gabrielbaute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabrielbaute/spotify-saver"><b>gabrielbaute/spotify-saver</b></a><br><sub>Download your Spotify albums from YoutubeMusic to your JellyFin music library.</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
@@ -275,7 +275,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 149 stars; 35 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

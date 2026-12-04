@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 29 Nov 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **25** | 01 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Esubaalew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Esubaalew/run"><b>Esubaalew/run</b></a><br><sub>Universal multi-language runner and smart REPL written in Rust.</sub></td>
-<td align="right"><b>940</b></td>
+<td align="right"><b>937</b></td>
 <td align="right">31</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/pglite-fusion"><b>frectonz/pglite-fusion</b></a><br><sub>Embed an SQLite database in your PostgreSQL table. AKA multitenancy has been solved.</sub></td>
-<td align="right"><b>834</b></td>
+<td align="right"><b>835</b></td>
 <td align="right">9</td>
 <td>Nix</td>
 </tr>
@@ -81,13 +81,13 @@
 <td align="right">9</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Adidas-Shoes-Ecommerce-App-UI"><b>devefy/Flutter-Adidas-Shoes-Ecommerce-App-UI</b></a></td>
 <td align="right"><b>375</b></td>
-<td align="right">144</td>
+<td align="right">143</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/jossephus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jossephus/chuchu"><b>jossephus/chuchu</b></a><br><sub>ssh client for android based on libghostty</sub></td>
-<td align="right"><b>308</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">29</td>
 <td>Kotlin</td>
 </tr>
@@ -182,6 +182,20 @@
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/penny"><b>frectonz/penny</b></a><br><sub>Serverless for your servers.</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">5</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/Login-System-PHP-and-MYSQL"><b>codingWithElias/Login-System-PHP-and-MYSQL</b></a><br><sub>Login System Using PHP and MYSQL</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">119</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -190,8 +204,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 155 stars; 23 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 142 stars; 25 attributed candidates are tracked.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

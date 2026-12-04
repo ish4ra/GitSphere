@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/AE.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/AE.json">JSON</a> |
 
 </div>
 
@@ -283,15 +283,15 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/reiniscimurs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reiniscimurs/DRL-robot-navigation"><b>reiniscimurs/DRL-robot-navigation</b></a><br><sub>Deep Reinforcement Learning for mobile robot navigation in ROS Gazebo simulator. Using Twin Delayed Deep Deterministic…</sub></td>
-<td align="right"><b>1,380</b></td>
+<td align="right"><b>1,381</b></td>
 <td align="right">196</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/FarazzShaikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarazzShaikh/THREE-CustomShaderMaterial"><b>FarazzShaikh/THREE-CustomShaderMaterial</b></a><br><sub>🧩 Extend Three.js standard materials with your own shaders!</sub></td>
-<td align="right"><b>1,374</b></td>
-<td align="right">79</td>
+<td align="right"><b>1,377</b></td>
+<td align="right">80</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -304,57 +304,57 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Price-Tracking-Web-Scraper"><b>techwithtim/Price-Tracking-Web-Scraper</b></a><br><sub>An automated price tracker that uses bright data, playwright, react and flask.</sub></td>
-<td align="right"><b>1,291</b></td>
+<td align="right"><b>1,292</b></td>
 <td align="right">511</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/MakeMoneyWithAI"><b>garylab/MakeMoneyWithAI</b></a><br><sub>A list of open-source AI projects you can use to generate income easily.</sub></td>
-<td align="right"><b>1,277</b></td>
-<td align="right">182</td>
+<td align="right"><b>1,288</b></td>
+<td align="right">183</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Awesome-DLMs"><b>VILA-Lab/Awesome-DLMs</b></a><br><sub>The official GitHub repo for the survey paper &quot;A Survey on Diffusion Language Models&quot;.</sub></td>
+<td align="right"><b>1,253</b></td>
+<td align="right">67</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/kumailht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumailht/responsive-elements"><b>kumailht/responsive-elements</b></a><br><sub>Responsive elements makes it possible for any element to adapt and respond to the area they occupy. It&#39;s a tiny javascr…</sub></td>
 <td align="right"><b>1,252</b></td>
 <td align="right">100</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Awesome-DLMs"><b>VILA-Lab/Awesome-DLMs</b></a><br><sub>The official GitHub repo for the survey paper &quot;A Survey on Diffusion Language Models&quot;.</sub></td>
-<td align="right"><b>1,252</b></td>
-<td align="right">67</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">45</td>
 <td><img src="https://github.com/hugeicons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugeicons/hugeicons"><b>hugeicons/hugeicons</b></a><br><sub>Beautiful, consistent, pixel-perfect icons for every framework. 60,000+ icons (6,000+ free) for React, Vue, Svelte, Ang…</sub></td>
-<td align="right"><b>1,245</b></td>
+<td align="right"><b>1,246</b></td>
 <td align="right">51</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Massad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Massad/gin-boilerplate"><b>Massad/gin-boilerplate</b></a><br><sub>The fastest way to deploy a RESTful API with Gin Framework — PostgreSQL, JWT auth, Redis, PDF generation, and Swagger d…</sub></td>
-<td align="right"><b>1,216</b></td>
+<td align="right"><b>1,217</b></td>
 <td align="right">223</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/ayoubfathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoubfathi/leaky-paths"><b>ayoubfathi/leaky-paths</b></a><br><sub>A collection of special paths linked to common sensitive APIs, devops internals, frameworks conf, known misconfiguratio…</sub></td>
-<td align="right"><b>1,203</b></td>
+<td align="right"><b>1,205</b></td>
 <td align="right">172</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/leap71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leap71/PicoGK"><b>leap71/PicoGK</b></a><br><sub>PicoGK is a compact and robust geometry kernel for Computational Engineering</sub></td>
-<td align="right"><b>1,182</b></td>
-<td align="right">199</td>
+<td align="right"><b>1,187</b></td>
+<td align="right">200</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/markomarkovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markomarkovic/simple-php-git-deploy"><b>markomarkovic/simple-php-git-deploy</b></a><br><sub>Automatically deploy the code using PHP and Git</sub></td>
 <td align="right"><b>1,040</b></td>
-<td align="right">266</td>
+<td align="right">265</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Flask-Web-App-Tutorial"><b>techwithtim/Flask-Web-App-Tutorial</b></a><br><sub>Code for the note storing flask web app made during a YouTube video.</sub></td>
 <td align="right"><b>1,008</b></td>
-<td align="right">1,047</td>
+<td align="right">1,048</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -436,23 +436,23 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/Gictorbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gictorbit/illustratorCClinux"><b>Gictorbit/illustratorCClinux</b></a><br><sub>Illustrator CC v17 installer for Gnu/Linux</sub></td>
+<td align="right"><b>935</b></td>
+<td align="right">110</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/slaylines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slaylines/canvas-engines-comparison"><b>slaylines/canvas-engines-comparison</b></a><br><sub>Performance comparison of different canvas rendering engines.</sub></td>
 <td align="right"><b>935</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><img src="https://github.com/Gictorbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gictorbit/illustratorCClinux"><b>Gictorbit/illustratorCClinux</b></a><br><sub>Illustrator CC v17 installer for Gnu/Linux</sub></td>
-<td align="right"><b>934</b></td>
-<td align="right">110</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">62</td>
 <td><img src="https://github.com/gitim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitim/react-native-sortable-list"><b>gitim/react-native-sortable-list</b></a><br><sub>React Native Sortable List component</sub></td>
-<td align="right"><b>927</b></td>
-<td align="right">281</td>
+<td align="right"><b>926</b></td>
+<td align="right">280</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/hieuvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hieuvp/react-native-fingerprint-scanner"><b>hieuvp/react-native-fingerprint-scanner</b></a><br><sub>Provide Fingerprint, Touch ID, and Face ID Scanner for React Native (Compatible with both Android and iOS)</sub></td>
-<td align="right"><b>888</b></td>
+<td align="right"><b>887</b></td>
 <td align="right">297</td>
 <td>Java</td>
 </tr>
@@ -479,28 +479,28 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/yukinarit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yukinarit/pyserde"><b>yukinarit/pyserde</b></a><br><sub>Yet another serialization library on top of dataclasses, inspired by serde-rs.</sub></td>
-<td align="right"><b>854</b></td>
-<td align="right">72</td>
+<td align="right"><b>855</b></td>
+<td align="right">74</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/creativeaura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creativeaura/threesixty-slider"><b>creativeaura/threesixty-slider</b></a><br><sub>jQuery 360 image slider plugin</sub></td>
-<td align="right"><b>851</b></td>
+<td align="right"><b>850</b></td>
 <td align="right">224</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/haonan-li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haonan-li/CMMLU"><b>haonan-li/CMMLU</b></a><br><sub>CMMLU: Measuring massive multitask language understanding in Chinese</sub></td>
-<td align="right"><b>840</b></td>
+<td align="right"><b>841</b></td>
 <td align="right">67</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/alexander-zuev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexander-zuev/supabase-mcp-server"><b>alexander-zuev/supabase-mcp-server</b></a><br><sub>Query MCP enables end-to-end management of Supabase via chat interface: read &amp; write query executions, management API s…</sub></td>
-<td align="right"><b>836</b></td>
+<td align="right"><b>837</b></td>
 <td align="right">104</td>
 <td>Python</td>
 </tr>
@@ -522,14 +522,14 @@
 <td align="right">72</td>
 <td><img src="https://github.com/mythxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mythxn/designcode-swiftui"><b>mythxn/designcode-swiftui</b></a><br><sub>📱 an app fully written in swiftui showcasing beautiful design and animations</sub></td>
 <td align="right"><b>827</b></td>
-<td align="right">95</td>
+<td align="right">94</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ematvey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ematvey/pybacktest"><b>ematvey/pybacktest</b></a><br><sub>Vectorized backtesting framework in Python / pandas, designed to make your backtesting easier — compact, simple and fast</sub></td>
 <td align="right"><b>825</b></td>
-<td align="right">239</td>
+<td align="right">238</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/2captcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2captcha/2captcha-python"><b>2captcha/2captcha-python</b></a><br><sub>Python 3 package for easy integration with the API of 2captcha captcha solving service to bypass recaptcha, сloudflare…</sub></td>
-<td align="right"><b>815</b></td>
+<td align="right"><b>816</b></td>
 <td align="right">143</td>
 <td>Python</td>
 </tr>
@@ -584,15 +584,15 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/mathusiast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathusiast/jquery.hotkeys"><b>mathusiast/jquery.hotkeys</b></a><br><sub>jquery.hotkeys plugin lets you easily add and remove handlers for keyboard events anywhere in your code supporting almo…</sub></td>
-<td align="right"><b>785</b></td>
+<td align="right"><b>784</b></td>
 <td align="right">625</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/HavenDV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HavenDV/H.NotifyIcon"><b>HavenDV/H.NotifyIcon</b></a><br><sub>TrayIcon for WPF/WinUI/Uno/MAUI</sub></td>
-<td align="right"><b>772</b></td>
-<td align="right">58</td>
+<td align="right"><b>773</b></td>
+<td align="right">57</td>
 <td>C#</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 29 Nov 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **21** | 01 Dec 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nysamnang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet"><b>nysamnang/react-native-raw-bottom-sheet</b></a><br><sub>Add Your Own Component To Bottom Sheet Whatever You Want (Android and iOS)</sub></td>
-<td align="right"><b>1,203</b></td>
+<td align="right"><b>1,202</b></td>
 <td align="right">191</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/theachoem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theachoem/storypad"><b>theachoem/storypad</b></a><br><sub>An open source diary &amp; journal app with over 100k downloads 🪴</sub></td>
-<td align="right"><b>1,050</b></td>
-<td align="right">133</td>
+<td align="right"><b>1,053</b></td>
+<td align="right">134</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/cheat2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheat2001/angkorgit"><b>cheat2001/angkorgit</b></a><br><sub>Everyday Git, made delightful. A modern, fast, beautiful open-source Git client for macOS, Windows, and Linux.</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">27</td>
 <td>TypeScript</td>
 </tr>
@@ -154,6 +154,20 @@
 <td align="right">44</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/OpenTor"><b>vichhka-git/OpenTor</b></a><br><sub>Tor/Dark Web access skill for AI agents (OpenCode &amp; Claude Code). Search 12 dark web engines, spider .onion sites, extr…</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">21</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/amvstrm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amvstrm/api"><b>amvstrm/api</b></a> <sub>archived</sub><br><sub>Open source anime streaming provider API</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">70</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -162,8 +176,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 19 attributed candidates are tracked.
-- 73 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 144 stars; 21 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

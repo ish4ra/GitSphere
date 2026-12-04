@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 29 Nov 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **21** | 01 Dec 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -114,62 +114,55 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/hussein-aitlahcen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussein-aitlahcen/BlackHole"><b>hussein-aitlahcen/BlackHole</b></a><br><sub>C# RAT (Remote Administration Tool)</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">95</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><img src="https://github.com/facundomedica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundomedica/fast_qr_reader_view"><b>facundomedica/fast&#95;qr&#95;reader&#95;view</b></a><br><sub>A Fast QR Reader widget for Flutter. For both Android and iOS</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">157</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><img src="https://github.com/loixlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loixlab/gstore-node"><b>loixlab/gstore-node</b></a><br><sub>Google Datastore Entities Modeling for Node.js</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/nucleus"><b>AlexAltea/nucleus</b></a> <sub>archived</sub><br><sub>High-performance retargetable emulator</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">39</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/django-sse"><b>niwinz/django-sse</b></a><br><sub>HTML5 Server-Sent Events integration for Django</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><img src="https://github.com/roboticswithjulia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roboticswithjulia/ros2_rust_workshop"><b>roboticswithjulia/ros2&#95;rust&#95;workshop</b></a><br><sub>Workshop to learn how to develop ROS2 applications using the Rust language</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">15</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/capstone.js"><b>AlexAltea/capstone.js</b></a><br><sub>Capstone disassembler framework for JavaScript</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><img src="https://github.com/viewstools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viewstools/yarn-workspaces-cra-crna"><b>viewstools/yarn-workspaces-cra-crna</b></a><br><sub>How to use yarn workspaces with Create React App and Create React Native App (Expo) to share common code across</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">21</td>
@@ -183,8 +176,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 150 stars; 22 attributed candidates are tracked.
-- 50 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 150 stars; 21 attributed candidates are tracked.
+- 46 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

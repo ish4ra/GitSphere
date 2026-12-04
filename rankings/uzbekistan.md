@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **46** | 29 Nov 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **49** | 01 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/pohuy"><b>smixs/pohuy</b></a><br><sub>Режим идиоматического русского мата для AI-агентов. Короче, душевнее, эффективнее. 18+</sub></td>
-<td align="right"><b>1,483</b></td>
-<td align="right">41</td>
+<td align="right"><b>1,490</b></td>
+<td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_VNCCS_Utils"><b>AHEKOT/ComfyUI&#95;VNCCS&#95;Utils</b></a><br><sub>A collection of utility nodes from the VNCCS project that are useful not only for the project&#39;s primary goals but also…</sub></td>
-<td align="right"><b>1,243</b></td>
+<td align="right"><b>1,248</b></td>
 <td align="right">92</td>
 <td>JavaScript</td>
 </tr>
@@ -135,30 +135,30 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
+<td align="right"><b>390</b></td>
+<td align="right">43</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/nixos-config"><b>Andrey0189/nixos-config</b></a><br><sub>❄️ My old NixOS configuration files</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">30</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">18</td>
-<td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">41</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">19</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/creative-director-skill"><b>smixs/creative-director-skill</b></a><br><sub>World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Ca…</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">70</td>
+<td align="right"><b>329</b></td>
+<td align="right">73</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/iva-agent"><b>smixs/iva-agent</b></a><br><sub>AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.</sub></td>
-<td align="right"><b>315</b></td>
-<td align="right">70</td>
+<td align="right"><b>318</b></td>
+<td align="right">71</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -255,8 +255,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">71</td>
+<td align="right"><b>196</b></td>
+<td align="right">72</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -290,23 +290,23 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/osint-skill"><b>smixs/osint-skill</b></a><br><sub>OSINT Skill for AI agents (Claude Code, OpenClaw, Codex, OpenCode) — from a name to a scored dossier with psychoprofile…</sub></td>
-<td align="right"><b>174</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">19</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/Kitsune-App"><b>professorDeveloper/Kitsune-App</b></a><br><sub>An Android Anilist &amp; MAL client. Working With Apollo</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">8</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/bexgboost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bexgboost/tricking-data-science"><b>bexgboost/tricking-data-science</b></a><br><sub>A book of subtle code tricks and gem resources for all things data, machine learning and deep learning.</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">29</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/Kitsune-App"><b>professorDeveloper/Kitsune-App</b></a><br><sub>An Android Anilist &amp; MAL client. Working With Apollo</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">8</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -343,6 +343,27 @@
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/kozalosev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kozalosev/DickGrowerBot"><b>kozalosev/DickGrowerBot</b></a><br><sub>Who has the biggest dick ever? A game bot for Telegram</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">54</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/ismoilovdevml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoilovdevml/devops-journey"><b>ismoilovdevml/devops-journey</b></a><br><sub>DevOps Journey is an open-source educational platform dedicated to advancing the DevOps industry.</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">29</td>
+<td>MDX</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/arch-dotfiles"><b>Andrey0189/arch-dotfiles</b></a><br><sub>A collection of my personal dotfiles for a consistent and beautiful Ayu-themed experience on Arch Linux with the Niri c…</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">10</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -351,7 +372,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 150 stars; 46 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 141 stars; 49 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

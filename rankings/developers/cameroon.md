@@ -212,24 +212,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/lele-maxwell"><img src="https://avatars.githubusercontent.com/u/180977993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lele-maxwell"><b>Lele Maxwell</b></a><br><sub>&#64;lele-maxwell</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">82</td>
-<td><sub>Cmeroon,Bangante</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/itzomen"><img src="https://avatars.githubusercontent.com/u/61752841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzomen"><b>Peng Boris Akebuon</b></a><br><sub>&#64;itzomen</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">38</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Njong392"><img src="https://avatars.githubusercontent.com/u/81039882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Njong392"><b>Njong Emy</b></a><br><sub>&#64;Njong392</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">107</td>
 <td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/lele-maxwell"><img src="https://avatars.githubusercontent.com/u/180977993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lele-maxwell"><b>Lele Maxwell</b></a><br><sub>&#64;lele-maxwell</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">82</td>
+<td><sub>Cmeroon,Bangante</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/konraddissake1808"><img src="https://avatars.githubusercontent.com/u/87385034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konraddissake1808"><b>Konrad Dissake</b></a><br><sub>&#64;konraddissake1808</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">28</td>
 <td><sub>Douala, Cameroon</sub></td>
 </tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/djantche"><img src="https://avatars.githubusercontent.com/u/165845809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djantche"><b>Djantche Ngamo</b></a><br><sub>&#64;djantche</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">0</td>
 <td><sub>Yaoundé, Cameroon.</sub></td>
 </tr>

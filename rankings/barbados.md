@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 29 Nov 2026 | <a href="../data/BB.json">JSON</a> |
+| 🟡 Provisional | **3** | 02 Dec 2026 | <a href="../data/BB.json">JSON</a> |
 
 </div>
 

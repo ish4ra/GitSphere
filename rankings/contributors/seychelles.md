@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 22 Nov 2026 | <a href="../../data/contributors/SC.json">JSON</a> |
+| 🟡 Provisional | **35** | 22 Nov 2026 | <a href="../../data/contributors/SC.json">JSON</a> |
 
 </div>
 
@@ -286,6 +286,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/QTXLabs"><img src="https://avatars.githubusercontent.com/u/236947955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QTXLabs"><b>QTX Labs</b></a><br><sub>&#64;QTXLabs · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/smichalowski"><img src="https://avatars.githubusercontent.com/u/3269993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smichalowski"><b>Sebastian Michalowski</b></a><br><sub>&#64;smichalowski · 17 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -294,7 +303,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/konstantin1722"><img src="https://avatars.githubusercontent.com/u/55327489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konstantin1722"><b>Konstantin</b></a><br><sub>&#64;konstantin1722 · 7 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -303,7 +312,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/finessed"><img src="https://avatars.githubusercontent.com/u/7689000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finessed"><b>Delroy Finesse</b></a><br><sub>&#64;finessed · 1 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -312,7 +321,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
+<td><a href="https://github.com/localusdt-hq"><img src="https://avatars.githubusercontent.com/u/283897625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/localusdt-hq"><b>LocalUSDT</b></a><br><sub>&#64;localusdt-hq · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/IDevelopes"><img src="https://avatars.githubusercontent.com/u/26610487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDevelopes"><b>Jeanluc Rotolo</b></a><br><sub>&#64;IDevelopes · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -327,7 +345,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 76 of 194 discovered developers (118 awaiting measurement).
+- **Measured:** 82 of 194 discovered developers (112 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 10 of 39 in round 1.

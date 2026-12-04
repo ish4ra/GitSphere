@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 22 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
+| 🟡 Provisional | **40** | 22 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/Akokonunes"><img src="https://avatars.githubusercontent.com/u/46332131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akokonunes"><b>Roberto Nunes</b></a><br><sub>&#64;Akokonunes · 76 followers</sub></td>
+<td><a href="https://github.com/Akokonunes"><img src="https://avatars.githubusercontent.com/u/46332131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akokonunes"><b>Roberto Nunes</b></a><br><sub>&#64;Akokonunes · 77 followers</sub></td>
 <td align="right"><b>2,309</b></td>
 <td align="right">1,385</td>
 <td align="right">344</td>
@@ -304,6 +304,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/distysousa-1996"><img src="https://avatars.githubusercontent.com/u/101489614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/distysousa-1996"><b>Disty Aparicio D&#39;Sousa</b></a><br><sub>&#64;distysousa-1996 · 0 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/sergiojosevalente"><img src="https://avatars.githubusercontent.com/u/74915846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiojosevalente"><b>Sergio Jose Valente Da Cruz</b></a><br><sub>&#64;sergiojosevalente · 14 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
@@ -312,7 +321,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/bairro-pite"><img src="https://avatars.githubusercontent.com/u/142384579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bairro-pite"><b>FRIGY7</b></a><br><sub>&#64;bairro-pite · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
@@ -321,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/domingos767993"><img src="https://avatars.githubusercontent.com/u/205253256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domingos767993"><b>Domingos Madeira Soares</b></a><br><sub>&#64;domingos767993 · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
@@ -330,7 +339,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/cunhamarshal"><img src="https://avatars.githubusercontent.com/u/35378451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cunhamarshal"><b>cunhamarshal</b></a><br><sub>&#64;cunhamarshal · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -339,7 +348,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/feliciofernandez24"><img src="https://avatars.githubusercontent.com/u/40064663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feliciofernandez24"><b>Felicio</b></a><br><sub>&#64;feliciofernandez24 · 3 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -348,7 +357,25 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
+<td><a href="https://github.com/FDSL-Collab"><img src="https://avatars.githubusercontent.com/u/344384422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FDSL-Collab"><b>FDSL-Collab</b></a><br><sub>&#64;FDSL-Collab · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/Gio030393"><img src="https://avatars.githubusercontent.com/u/211600474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gio030393"><b>Igildo Soares Brito</b></a><br><sub>&#64;Gio030393 · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/ajito89"><img src="https://avatars.githubusercontent.com/u/107695837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajito89"><b>Ajito Nelson</b></a><br><sub>&#64;ajito89 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -363,7 +390,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 74 of 215 discovered developers (141 awaiting measurement).
+- **Measured:** 80 of 215 discovered developers (135 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 10 of 49 in round 1.

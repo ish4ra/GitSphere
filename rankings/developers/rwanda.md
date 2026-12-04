@@ -226,17 +226,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/njosuedev"><img src="https://avatars.githubusercontent.com/u/149709646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njosuedev"><b>NIYOMWUNGERI Josue</b></a><br><sub>&#64;njosuedev</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">5</td>
+<td><sub>kigali,Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">57</td>
 <td><sub>Kigali</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/njosuedev"><img src="https://avatars.githubusercontent.com/u/149709646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njosuedev"><b>NIYOMWUNGERI Josue</b></a><br><sub>&#64;njosuedev</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">5</td>
-<td><sub>kigali,Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -548,24 +548,24 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/Remy1010"><img src="https://avatars.githubusercontent.com/u/276074275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Remy1010"><b>CYUSA REMY ISHIMWE</b></a><br><sub>&#64;Remy1010</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">5</td>
+<td><sub>Rwanda - Kigali</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/brunoblaise"><img src="https://avatars.githubusercontent.com/u/25270994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunoblaise"><b>Mudacumura Brunoblaise</b></a><br><sub>&#64;brunoblaise</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">214</td>
 <td><sub>kigali</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/elpacificmb"><img src="https://avatars.githubusercontent.com/u/62771569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpacificmb"><b>El Pacific Binagha</b></a><br><sub>&#64;elpacificmb</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">96</td>
 <td><sub>Kigali</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/Remy1010"><img src="https://avatars.githubusercontent.com/u/276074275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Remy1010"><b>CYUSA REMY ISHIMWE</b></a><br><sub>&#64;Remy1010</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">5</td>
-<td><sub>Rwanda - Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -660,30 +660,30 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/aumumararungu34-ops"><img src="https://avatars.githubusercontent.com/u/342914793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aumumararungu34-ops"><b>Ange</b></a><br><sub>&#64;aumumararungu34-ops</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">7</td>
+<td><sub>Kigali Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/bonheurNE"><img src="https://avatars.githubusercontent.com/u/121356750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonheurNE"><b>ndezeNE</b></a><br><sub>&#64;bonheurNE</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>rwanda,kigali</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><a href="https://github.com/aumumararungu34-ops"><img src="https://avatars.githubusercontent.com/u/342914793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aumumararungu34-ops"><b>Ange</b></a><br><sub>&#64;aumumararungu34-ops</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Kigali Rwanda</sub></td>
-</tr>
-<tr>
 <td align="right">94</td>
 <td><a href="https://github.com/EBANG-BERANGER"><img src="https://avatars.githubusercontent.com/u/223714715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EBANG-BERANGER"><b>EBANG BERANGER</b></a><br><sub>&#64;EBANG-BERANGER</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>KIGALI RWANDA</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/aimablendayisenga"><img src="https://avatars.githubusercontent.com/u/210757893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimablendayisenga"><b>THE WIDE TV</b></a><br><sub>&#64;aimablendayisenga</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Kigali-Rwanda</sub></td>
 </tr>
 <tr>

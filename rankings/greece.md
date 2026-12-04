@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/GR.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/GR.json">JSON</a> |
 
 </div>
 
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/XhmikosR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XhmikosR/notepad2-mod"><b>XhmikosR/notepad2-mod</b></a> <sub>archived</sub><br><sub>LOOKING FOR DEVELOPERS - Notepad2-mod, a Notepad2 fork, a fast and light-weight Notepad-like text editor with syntax hi…</sub></td>
-<td align="right"><b>1,464</b></td>
+<td align="right"><b>1,465</b></td>
 <td align="right">273</td>
 <td>C++</td>
 </tr>
@@ -340,36 +340,36 @@
 <td align="right">46</td>
 <td><img src="https://github.com/bitloops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda"><b>bitloops/ddd-hexagonal-cqrs-es-eda</b></a><br><sub>Complete working example of using Domain Driven Design (DDD), Hexagonal Architecture, CQRS, Event Sourcing (ES), Event…</sub></td>
 <td align="right"><b>1,453</b></td>
-<td align="right">126</td>
+<td align="right">125</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/wheremyfoodat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wheremyfoodat/Panda3DS"><b>wheremyfoodat/Panda3DS</b></a><br><sub>HLE 3DS emulator</sub></td>
-<td align="right"><b>1,418</b></td>
-<td align="right">94</td>
+<td align="right"><b>1,419</b></td>
+<td align="right">95</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/dspinellis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dspinellis/latex-advice"><b>dspinellis/latex-advice</b></a><br><sub>Advice for writing LaTeX documents</sub></td>
-<td align="right"><b>1,287</b></td>
+<td align="right"><b>1,288</b></td>
 <td align="right">132</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/PwnPad"><b>twelvesec/PwnPad</b></a><br><sub>PwnPad is an affordable, hands-on hardware hacking platform built for practical learning. It features a range of challe…</sub></td>
+<td align="right"><b>1,212</b></td>
+<td align="right">111</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-web"><b>Chalarangelo/30-seconds-web</b></a> <sub>archived</sub><br><sub>Website infrastructure for 30-seconds projects.</sub></td>
 <td align="right"><b>1,210</b></td>
 <td align="right">126</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/PwnPad"><b>twelvesec/PwnPad</b></a><br><sub>PwnPad is an affordable, hands-on hardware hacking platform built for practical learning. It features a range of challe…</sub></td>
-<td align="right"><b>1,210</b></td>
-<td align="right">111</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/anestisb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anestisb/vdexExtractor"><b>anestisb/vdexExtractor</b></a><br><sub>Tool to decompile &amp; extract Android Dex bytecode from Vdex files</sub></td>
-<td align="right"><b>1,147</b></td>
+<td align="right"><b>1,148</b></td>
 <td align="right">245</td>
 <td>C</td>
 </tr>
@@ -409,29 +409,29 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/hardpixel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardpixel/unite-shell"><b>hardpixel/unite-shell</b></a><br><sub>Unite is an extension that makes GNOME Shell look like Ubuntu Unity Shell.</sub></td>
-<td align="right"><b>1,092</b></td>
+<td align="right"><b>1,091</b></td>
 <td align="right">73</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/boubounokefalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boubounokefalos/Ender_SW"><b>boubounokefalos/Ender&#95;SW</b></a><br><sub>This is a full conversion of the popular Ender 3 Pro/V2 to a Voron Switchwire.</sub></td>
-<td align="right"><b>1,083</b></td>
-<td align="right">122</td>
+<td align="right"><b>1,084</b></td>
+<td align="right">121</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2</b></a><br><sub>Raylib C++ Starter Template for VSCODE V2</sub></td>
-<td align="right"><b>1,067</b></td>
-<td align="right">87</td>
+<td align="right"><b>1,073</b></td>
+<td align="right">86</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ggeop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggeop/Python-ai-assistant"><b>ggeop/Python-ai-assistant</b></a><br><sub>Python AI assistant 🧠</sub></td>
 <td align="right"><b>1,014</b></td>
-<td align="right">246</td>
+<td align="right">245</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/maldevel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maldevel/IPGeoLocation"><b>maldevel/IPGeoLocation</b></a><br><sub>Retrieve IP Geolocation information</sub></td>
-<td align="right"><b>992</b></td>
+<td align="right"><b>995</b></td>
 <td align="right">349</td>
 <td>Python</td>
 </tr>
@@ -479,14 +479,14 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/ConduitPlatform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ConduitPlatform/Conduit"><b>ConduitPlatform/Conduit</b></a><br><sub>Batteries-included backend that works with any stack.</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>928</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/django-annoying"><b>skorokithakis/django-annoying</b></a><br><sub>A django application that tries to eliminate annoying things in the Django framework. ⛺</sub></td>
-<td align="right"><b>924</b></td>
+<td align="right"><b>923</b></td>
 <td align="right">83</td>
 <td>Python</td>
 </tr>
@@ -501,22 +501,22 @@
 <td align="right">69</td>
 <td><img src="https://github.com/daviwil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daviwil/dotfiles"><b>daviwil/dotfiles</b></a><br><sub>&#91;MIRROR&#93; The path to GNUrvana</sub></td>
 <td align="right"><b>896</b></td>
-<td align="right">164</td>
+<td align="right">163</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/1nikolas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1nikolas/play-integrity-checker-app"><b>1nikolas/play-integrity-checker-app</b></a><br><sub>Get info about your Device Integrity through the Play Intergrity API</sub></td>
+<td align="right"><b>888</b></td>
+<td align="right">105</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/dspinellis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dspinellis/git-issue"><b>dspinellis/git-issue</b></a><br><sub>Git-based decentralized issue management</sub></td>
 <td align="right"><b>888</b></td>
 <td align="right">75</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/1nikolas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1nikolas/play-integrity-checker-app"><b>1nikolas/play-integrity-checker-app</b></a><br><sub>Get info about your Device Integrity through the Play Intergrity API</sub></td>
-<td align="right"><b>884</b></td>
-<td align="right">105</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/homelab-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/homelab-00/TranscriptionSuite"><b>homelab-00/TranscriptionSuite</b></a><br><sub>A fully local and private Speech-To-Text app, offering multiple model backends, diarization &amp; calendar mode - Available…</sub></td>
-<td align="right"><b>819</b></td>
+<td align="right"><b>820</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
@@ -557,7 +557,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/Mcompetitions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mcompetitions/M4-methods"><b>Mcompetitions/M4-methods</b></a><br><sub>Data, Benchmarks, and methods submitted to the M4 forecasting competition</sub></td>
 <td align="right"><b>818</b></td>
-<td align="right">311</td>
+<td align="right">310</td>
 <td>R</td>
 </tr>
 <tr>
@@ -591,8 +591,8 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE</b></a><br><sub>Raylib C++ Starter Template for VSCODE</sub></td>
-<td align="right"><b>806</b></td>
-<td align="right">59</td>
+<td align="right"><b>809</b></td>
+<td align="right">60</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -626,7 +626,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/rewindui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rewindui/rewindui"><b>rewindui/rewindui</b></a><br><sub>A React component library for building modern web applications using Tailwind CSS.</sub></td>
-<td align="right"><b>761</b></td>
+<td align="right"><b>760</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>

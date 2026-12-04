@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 22 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
+| 🟡 Provisional | **40** | 22 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
 
 </div>
 
@@ -295,6 +295,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/akremm05"><img src="https://avatars.githubusercontent.com/u/75052848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akremm05"><b>Akremm.code</b></a><br><sub>&#64;akremm05 · 0 followers</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/TirtaAkdiTomaMesoyaHulu"><img src="https://avatars.githubusercontent.com/u/223584510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TirtaAkdiTomaMesoyaHulu"><b>Tirta Akdi Toma Mesoya Hulu</b></a><br><sub>&#64;TirtaAkdiTomaMesoyaHulu · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -303,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/YapengLang"><img src="https://avatars.githubusercontent.com/u/88304818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YapengLang"><b>Yapeng Lang</b></a><br><sub>&#64;YapengLang · 19 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
@@ -312,7 +321,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/iamJesusHusbands"><img src="https://avatars.githubusercontent.com/u/18147254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamJesusHusbands"><b>Jésus Husbands</b></a><br><sub>&#64;iamJesusHusbands · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
@@ -321,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/LDECODES"><img src="https://avatars.githubusercontent.com/u/94532389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LDECODES"><b>Leon Evans</b></a><br><sub>&#64;LDECODES · 5 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -330,7 +339,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/jarnickae"><img src="https://avatars.githubusercontent.com/u/293157326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarnickae"><b>jarnickae</b></a><br><sub>&#64;jarnickae · 1 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
@@ -339,7 +348,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/bythos14"><img src="https://avatars.githubusercontent.com/u/45720552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bythos14"><b>Bythos</b></a><br><sub>&#64;bythos14 · 46 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -348,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/bBankert"><img src="https://avatars.githubusercontent.com/u/25128826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bBankert"><b>Brandon Bankert</b></a><br><sub>&#64;bBankert · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -357,7 +366,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/ravmangar"><img src="https://avatars.githubusercontent.com/u/46112939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravmangar"><b>Ravindra Mangar</b></a><br><sub>&#64;ravmangar · 8 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -366,7 +375,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/sakib1646"><img src="https://avatars.githubusercontent.com/u/87639417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakib1646"><b>tanvir</b></a><br><sub>&#64;sakib1646 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -381,7 +390,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 76 of 204 discovered developers (128 awaiting measurement).
+- **Measured:** 82 of 204 discovered developers (122 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 9 of 30 in round 1.

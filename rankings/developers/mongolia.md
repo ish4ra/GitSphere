@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ByamB4"><img src="https://avatars.githubusercontent.com/u/43212232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ByamB4"><b>Byambadalai Sumiya</b></a><br><sub>&#64;ByamB4</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">20</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khangaikhuu"><b>khangaikhuu</b></a><br><sub>&#64;khangaikhuu</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">20</td>
 <td><sub>Ulaanbaatar</sub></td>
 </tr>

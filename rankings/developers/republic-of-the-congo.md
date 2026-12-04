@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **325** | 24 Nov 2026 | <a href="../../data/developers/CG.json">JSON</a> |
+| 🟡 Provisional | **325** | 25 Nov 2026 | <a href="../../data/developers/CG.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Ssnnee"><img src="https://avatars.githubusercontent.com/u/103636557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ssnnee"><b>Samuel Nandi</b></a><br><sub>&#64;Ssnnee</sub></td>
-<td align="right"><b>25</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">54</td>
 <td><sub>Republic of the Congo</sub></td>
 </tr>

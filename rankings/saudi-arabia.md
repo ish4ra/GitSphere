@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -67,21 +67,21 @@
 <td align="right">7</td>
 <td><img src="https://github.com/awssat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awssat/laravel-visits"><b>awssat/laravel-visits</b></a><br><sub>📊 Laravel Visits is a counter that can be attached to any model to track its visits using Redis or Eloquent. (with tag…</sub></td>
 <td align="right"><b>972</b></td>
-<td align="right">86</td>
+<td align="right">88</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>Electron-based Stremio desktop client with support for plugins and themes. This is a community project and is not affil…</sub></td>
-<td align="right"><b>917</b></td>
-<td align="right">50</td>
+<td align="right"><b>919</b></td>
+<td align="right">49</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/0xfff0800.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfff0800/Brute-force-Instagram-2025"><b>0xfff0800/Brute-force-Instagram-2025</b></a><br><sub>Brute force Instagram 2025 insTof 8.4v</sub></td>
-<td align="right"><b>914</b></td>
-<td align="right">223</td>
+<td align="right"><b>917</b></td>
+<td align="right">224</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/Yarob50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yarob50/Tarmeez-React-Course"><b>Yarob50/Tarmeez-React-Course</b></a><br><sub>كل الأكواد الخاصة بسلسلة رياكت مقسمة في الفروع حسب الدرس</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">118</td>
 <td>JavaScript</td>
 </tr>
@@ -290,8 +290,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/FatoomRe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FatoomRe/Tech-Books"><b>FatoomRe/Tech-Books</b></a><br><sub>This Repository will contain an updated list of Tech books across various fields</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">103</td>
+<td align="right"><b>352</b></td>
+<td align="right">107</td>
 <td>—</td>
 </tr>
 <tr>
@@ -304,30 +304,30 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/moalamri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moalamri/vscode-inline-fold"><b>moalamri/vscode-inline-fold</b></a><br><sub>A custom decorator that &quot;fold&quot; matching content in single line</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/BDROID"><b>BotolMehedi/BDROID</b></a><br><sub>ANDROID BOTNET &#124; ANDROID RAT &#124; EASY TO USE &#124; EASY TO CONTROL &#124; WITHOUT ROOT &#124; REMOTELY CONTROL ANDROID 2022</sub></td>
-<td align="right"><b>331</b></td>
-<td align="right">110</td>
-<td>Python</td>
+<td><img src="https://github.com/SamiEnazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamiEnazi/infamous2-port"><b>SamiEnazi/infamous2-port</b></a><br><sub>inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilat…</sub></td>
+<td align="right"><b>334</b></td>
+<td align="right">11</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/OthmanAba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OthmanAba/TeamFortress2"><b>OthmanAba/TeamFortress2</b></a><br><sub>TF2 Source Code leaked on 22/4/2020</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">125</td>
-<td>C++</td>
+<td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/BDROID"><b>BotolMehedi/BDROID</b></a><br><sub>ANDROID BOTNET &#124; ANDROID RAT &#124; EASY TO USE &#124; EASY TO CONTROL &#124; WITHOUT ROOT &#124; REMOTELY CONTROL ANDROID 2022</sub></td>
+<td align="right"><b>333</b></td>
+<td align="right">111</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/SamiEnazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamiEnazi/infamous2-port"><b>SamiEnazi/infamous2-port</b></a><br><sub>inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilat…</sub></td>
-<td align="right"><b>315</b></td>
-<td align="right">8</td>
-<td>C</td>
+<td><img src="https://github.com/OthmanAba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OthmanAba/TeamFortress2"><b>OthmanAba/TeamFortress2</b></a><br><sub>TF2 Source Code leaked on 22/4/2020</sub></td>
+<td align="right"><b>322</b></td>
+<td align="right">125</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -543,14 +543,14 @@
 <td align="right">75</td>
 <td><img src="https://github.com/yazeed44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazeed44/social-media-detector-api"><b>yazeed44/social-media-detector-api</b></a><br><sub>This api would allow you to check if a phone number has a certain social media app</sub></td>
 <td align="right"><b>194</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/mahmoudrabie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahmoudrabie/agentic-ai"><b>mahmoudrabie/agentic-ai</b></a><br><sub>Agentic AI research papers, benchmarks, frameworks, and tools curated across 24 domains.</sub></td>
 <td align="right"><b>193</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
@@ -605,14 +605,14 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Dev-Salem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dev-Salem/notat"><b>Dev-Salem/notat</b></a><br><sub>a simple note-taking app with a markdown editor, built with Flutter and Firebase</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">16</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 104 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 153 stars; 110 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

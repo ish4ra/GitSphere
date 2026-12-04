@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 29 Nov 2026 | <a href="../data/MV.json">JSON</a> |
+| 🟡 Provisional | **8** | 02 Dec 2026 | <a href="../data/MV.json">JSON</a> |
 
 </div>
 
@@ -44,16 +44,16 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/Z3d0X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z3d0X/filament-fabricator"><b>Z3d0X/filament-fabricator</b></a><br><sub>Block-Based Page Builder Skeleton for your Filament Apps</sub></td>
-<td align="right"><b>388</b></td>
-<td align="right">70</td>
+<td><img src="https://github.com/Z3d0X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z3d0X/filament-logger"><b>Z3d0X/filament-logger</b></a> <sub>archived</sub><br><sub>Extensible activity logger for filament that works out-of-the-box.</sub></td>
+<td align="right"><b>387</b></td>
+<td align="right">75</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/Z3d0X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z3d0X/filament-logger"><b>Z3d0X/filament-logger</b></a> <sub>archived</sub><br><sub>Extensible activity logger for filament that works out-of-the-box.</sub></td>
+<td><img src="https://github.com/Z3d0X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z3d0X/filament-fabricator"><b>Z3d0X/filament-fabricator</b></a><br><sub>Block-Based Page Builder Skeleton for your Filament Apps</sub></td>
 <td align="right"><b>387</b></td>
-<td align="right">76</td>
+<td align="right">70</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/athphane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/athphane/userbot"><b>athphane/userbot</b></a><br><sub>Telegram Userbot built with Pyrogram</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">117</td>
 <td>Python</td>
 </tr>
@@ -86,7 +86,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 187 stars; 8 attributed candidates are tracked.
-- 22 multi-repository owners are queued for expansion.
+- 16 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

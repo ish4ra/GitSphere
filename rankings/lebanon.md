@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 30 Nov 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **21** | 01 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS"><b>V-i-x-x/AMSI-WRITE-RAID-BYPASS</b></a><br><sub>&quot;AMSI WRITE RAID&quot; Vulnerability that leads to an effective AMSI BYPASS</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>342</b></td>
 <td align="right">55</td>
 <td>PowerShell</td>
 </tr>
@@ -161,6 +161,13 @@
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/abbood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample"><b>abbood/Learning-Core-Audio-Book-Code-Sample</b></a><br><sub>This contains all the sample code in the Learning Core Audio book. See http://www.amazon.com/Learning-Core-Audio-Hands-…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">53</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,8 +176,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 20 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 146 stars; 21 attributed candidates are tracked.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

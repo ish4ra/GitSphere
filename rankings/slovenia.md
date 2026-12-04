@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/SI.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/SI.json">JSON</a> |
 
 </div>
 
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/dz0ny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dz0ny/leapcast"><b>dz0ny/leapcast</b></a> <sub>archived</sub><br><sub>ChromeCast emulation app for any device</sub></td>
 <td align="right"><b>1,399</b></td>
-<td align="right">167</td>
+<td align="right">166</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/rdvojmoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdvojmoc/DinkToPdf"><b>rdvojmoc/DinkToPdf</b></a><br><sub>C# .NET Core wrapper for wkhtmltopdf library that uses Webkit engine to convert HTML pages to PDF.</sub></td>
-<td align="right"><b>1,191</b></td>
+<td align="right"><b>1,190</b></td>
 <td align="right">433</td>
 <td>C#</td>
 </tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Klemen1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klemen1337/node-thermal-printer"><b>Klemen1337/node-thermal-printer</b></a><br><sub>Node.js module for Epson, Star, Tanca, Drauma, Custom and Brother thermal printers command line printing.</sub></td>
-<td align="right"><b>919</b></td>
+<td align="right"><b>921</b></td>
 <td align="right">256</td>
 <td>JavaScript</td>
 </tr>
@@ -220,14 +220,14 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/luksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luksa/kubernetes-in-action-2nd-edition"><b>luksa/kubernetes-in-action-2nd-edition</b></a><br><sub>Code from the Kubernetes in Action 2nd Edition book</sub></td>
-<td align="right"><b>852</b></td>
+<td align="right"><b>854</b></td>
 <td align="right">397</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/bokysan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bokysan/docker-postfix"><b>bokysan/docker-postfix</b></a><br><sub>Multi architecture simple SMTP server (postfix null relay) host for your Docker and Kubernetes containers. Based on Deb…</sub></td>
-<td align="right"><b>824</b></td>
+<td align="right"><b>825</b></td>
 <td align="right">174</td>
 <td>Shell</td>
 </tr>
@@ -429,7 +429,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/timkmecl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timkmecl/chatgpt-vscode"><b>timkmecl/chatgpt-vscode</b></a><br><sub>VSCode extension that allows you to use ChatGPT or GPT4 inside the IDE</sub></td>
+<td><img src="https://github.com/timkmecl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timkmecl/chatgpt-vscode"><b>timkmecl/chatgpt-vscode</b></a><br><sub>VSCode extension that allows you to use ChatGPT or GPT4 inside the IDE (400k+ installs; cited in ACM/IEEE ASE &#39;23)</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">72</td>
 <td>TypeScript</td>
@@ -438,7 +438,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/ArnesSI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArnesSI/netbox-inventory"><b>ArnesSI/netbox-inventory</b></a><br><sub>Manage your hardware inventory in NetBox</sub></td>
 <td align="right"><b>331</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -472,14 +472,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/xtruder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtruder/nix-devcontainer"><b>xtruder/nix-devcontainer</b></a> <sub>archived</sub><br><sub>Swiss army knife container for vscode development environments</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">34</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/OpenHabitTracker"><b>Jinjinov/OpenHabitTracker</b></a><br><sub>C# .NET 10 Blazor habit tracker application. Works on Web, Windows, Linux, Android, iOS and macOS.</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">29</td>
 <td>C#</td>
 </tr>
@@ -499,8 +499,8 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/rokbenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokbenko/quackd"><b>rokbenko/quackd</b></a><br><sub>The communication layer between people and robots, and between robots. Talk to any robot in your own words, with an LLM…</sub></td>
-<td align="right"><b>300</b></td>
+<td><img src="https://github.com/rokbenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokbenko/roboglot"><b>rokbenko/roboglot</b></a><br><sub>The communication layer between people and robots, and between robots. Talk to any robot in your own words, with an LLM…</sub></td>
+<td align="right"><b>301</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>

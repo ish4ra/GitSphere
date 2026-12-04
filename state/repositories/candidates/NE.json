@@ -1,8 +1,6 @@
 {
 "schemaVersion": 3,
 "country": {"code":"NE","name":"Niger","slug":"niger"},
-"count": 1,
-"repositories": [
-  {"id":"R_kgDOJ46_tw","name":"kodjodevf/mangayomi-extensions","stars":364,"forks":75,"language":"JavaScript","license":"Apache-2.0","description":"Public source extensions (Manga & novels only) for the Mangayomi app.","archived":true,"createdAt":"2023-07-07T20:39:39Z","pushedAt":"2025-10-01T14:28:07Z","owner":{"id":"U_kgDOBm_ZJg","login":"kodjodevf","type":"User","name":"Moustapha Kodjo Amadou","location":"Niamey,Niger"},"attribution":{"code":"NE","confidence":"medium","evidence":"consistent-places"},"seenAt":"2026-11-30T02:24:35.423Z","verifiedAt":"2026-11-30T02:24:35.423Z","cycle":1,"revalidatedAt":"2026-11-30T02:24:35.423Z"}
-]
+"count": 0,
+"repositories": []
 }

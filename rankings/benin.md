@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 29 Nov 2026 | <a href="../data/BJ.json">JSON</a> |
+| 🟡 Provisional | **18** | 01 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterTravel"><b>JideGuru/FlutterTravel</b></a><br><sub>Flutter representation of a Travel App Concept.</sub></td>
-<td align="right"><b>1,192</b></td>
+<td align="right"><b>1,191</b></td>
 <td align="right">314</td>
 <td>Dart</td>
 </tr>

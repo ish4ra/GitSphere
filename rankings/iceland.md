@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/IS.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
 
@@ -129,14 +129,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/gunnartorfis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gunnartorfis/sonner-native-toasts"><b>gunnartorfis/sonner-native-toasts</b></a><br><sub>An opinionated toast component for React Native. A port of &#64;emilkowalski&#39;s sonner.</sub></td>
-<td align="right"><b>1,370</b></td>
+<td align="right"><b>1,369</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/driftingly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driftingly/rector-laravel"><b>driftingly/rector-laravel</b></a><br><sub>Rector upgrades rules for Laravel</sub></td>
-<td align="right"><b>1,301</b></td>
+<td align="right"><b>1,302</b></td>
 <td align="right">124</td>
 <td>PHP</td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/valtyr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valtyr/prisma-kysely"><b>valtyr/prisma-kysely</b></a><br><sub>🪄 Generate Kysely types directly from your Prisma schema!</sub></td>
-<td align="right"><b>1,186</b></td>
+<td align="right"><b>1,187</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/SuprDewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuprDewd/T-414-AFLV"><b>SuprDewd/T-414-AFLV</b></a><br><sub>T-414-ÁFLV: A Competitive Programming Course</sub></td>
-<td align="right"><b>920</b></td>
+<td align="right"><b>921</b></td>
 <td align="right">251</td>
 <td>TeX</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/birkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/birkir/react-native-carplay"><b>birkir/react-native-carplay</b></a><br><sub>CarPlay with React Native</sub></td>
-<td align="right"><b>813</b></td>
+<td align="right"><b>814</b></td>
 <td align="right">133</td>
 <td>TypeScript</td>
 </tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/vincent-van-git"><b>jh3y/vincent-van-git</b></a><br><sub>Use your Github commit history as a canvas!</sub></td>
-<td align="right"><b>312</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/mattmueller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattmueller/foursquare2"><b>mattmueller/foursquare2</b></a><br><sub>Ruby wrapper for the foursquare v2 api</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">106</td>
 <td>Ruby</td>
 </tr>
@@ -695,24 +695,24 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/thordursk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thordursk/gauge-ui"><b>thordursk/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/hjalti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hjalti/mossum"><b>hjalti/mossum</b></a><br><sub>Moss summarizer</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/NoOfficeLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoOfficeLabs/how-to-work-remotely"><b>NoOfficeLabs/how-to-work-remotely</b></a><br><sub>A list of companies or job boards advertising Remote Jobs.</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">9</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/thordursk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thordursk/gauge-ui"><b>thordursk/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 189 stars; 128 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 189 stars; 134 attributed candidates are tracked.
 - 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

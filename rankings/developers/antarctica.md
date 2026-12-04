@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **397** | 24 Nov 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
+| 🟡 Provisional | **397** | 25 Nov 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
 
 </div>
 
@@ -835,23 +835,23 @@
 </tr>
 <tr>
 <td align="right">117</td>
+<td><a href="https://github.com/DrgxByteZone"><img src="https://avatars.githubusercontent.com/u/90963421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrgxByteZone"><b>Mr04</b></a><br><sub>&#64;DrgxByteZone</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">27</td>
+<td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">118</td>
 <td><a href="https://github.com/Direnta"><img src="https://avatars.githubusercontent.com/u/33453589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Direnta"><b>Direnta</b></a><br><sub>&#64;Direnta</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><a href="https://github.com/allencdhas"><img src="https://avatars.githubusercontent.com/u/96862234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allencdhas"><b>Allen Chrisso Dhas</b></a><br><sub>&#64;allencdhas</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">51</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/DrgxByteZone"><img src="https://avatars.githubusercontent.com/u/90963421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrgxByteZone"><b>Mr04</b></a><br><sub>&#64;DrgxByteZone</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">27</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -863,119 +863,119 @@
 </tr>
 <tr>
 <td align="right">121</td>
+<td><a href="https://github.com/cilegordev"><img src="https://avatars.githubusercontent.com/u/123652808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cilegordev"><b>Narogong Guy</b></a><br><sub>&#64;cilegordev</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">26</td>
+<td><sub>Davis Station</sub></td>
+</tr>
+<tr>
+<td align="right">122</td>
 <td><a href="https://github.com/whiplashcd"><img src="https://avatars.githubusercontent.com/u/95712581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whiplashcd"><b>whipslashcd</b></a><br><sub>&#64;whiplashcd</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">23</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/Lukasisnot"><img src="https://avatars.githubusercontent.com/u/115619432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lukasisnot"><b>Lukas Pavlicek</b></a><br><sub>&#64;Lukasisnot</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">21</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/morgaesis"><img src="https://avatars.githubusercontent.com/u/91963632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morgaesis"><b>Mörgæsis</b></a><br><sub>&#64;morgaesis</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">18</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/sdkyuanpanda"><img src="https://avatars.githubusercontent.com/u/49769610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdkyuanpanda"><b>Samuel Yuan</b></a><br><sub>&#64;sdkyuanpanda</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">12</td>
 <td><sub>antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><a href="https://github.com/adwait1290"><img src="https://avatars.githubusercontent.com/u/25933497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adwait1290"><b>Adwait Athale</b></a><br><sub>&#64;adwait1290</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">11</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/Infinityvy"><img src="https://avatars.githubusercontent.com/u/17906831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Infinityvy"><b>Infinityvy</b></a><br><sub>&#64;Infinityvy</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">10</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/whystars"><img src="https://avatars.githubusercontent.com/u/111120870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whystars"><b>whystars</b></a><br><sub>&#64;whystars</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">10</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/DigitalVanilla"><img src="https://avatars.githubusercontent.com/u/334690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DigitalVanilla"><b>Davide Scheriani</b></a><br><sub>&#64;DigitalVanilla</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/Atrahasis369"><img src="https://avatars.githubusercontent.com/u/59479610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atrahasis369"><b>Carlos Verbelen</b></a><br><sub>&#64;Atrahasis369</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/biodag"><img src="https://avatars.githubusercontent.com/u/64213772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biodag"><b>biodag</b></a><br><sub>&#64;biodag</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td><sub>The People&#39;s Technocracy of Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/bharxhav"><img src="https://avatars.githubusercontent.com/u/70275374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bharxhav"><b>Bhargav Kantheti</b></a><br><sub>&#64;bharxhav</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td><sub>antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><a href="https://github.com/teethtastegood"><img src="https://avatars.githubusercontent.com/u/85144404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teethtastegood"><b>teeth guy</b></a><br><sub>&#64;teethtastegood</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">134</td>
 <td><a href="https://github.com/kabbagepatch"><img src="https://avatars.githubusercontent.com/u/23285466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kabbagepatch"><b>Kavish</b></a><br><sub>&#64;kabbagepatch</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">101</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">135</td>
 <td><a href="https://github.com/kr1sal"><img src="https://avatars.githubusercontent.com/u/68711982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kr1sal"><b>Kr1saL</b></a><br><sub>&#64;kr1sal</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">41</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">136</td>
 <td><a href="https://github.com/ajTronic"><img src="https://avatars.githubusercontent.com/u/83540738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajTronic"><b>Mr. Tronic</b></a><br><sub>&#64;ajTronic</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">31</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
-<td><a href="https://github.com/avmolaei"><img src="https://avatars.githubusercontent.com/u/32802803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avmolaei"><b>Avesta Molaei</b></a><br><sub>&#64;avmolaei</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">26</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
 <td align="right">137</td>
-<td><a href="https://github.com/cilegordev"><img src="https://avatars.githubusercontent.com/u/123652808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cilegordev"><b>Narogong Guy</b></a><br><sub>&#64;cilegordev</sub></td>
+<td><a href="https://github.com/avmolaei"><img src="https://avatars.githubusercontent.com/u/32802803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avmolaei"><b>Avesta Molaei</b></a><br><sub>&#64;avmolaei</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">26</td>
 <td><sub>Antarctica</sub></td>

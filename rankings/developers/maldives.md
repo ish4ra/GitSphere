@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **869** | 24 Nov 2026 | <a href="../../data/developers/MV.json">JSON</a> |
+| 🟡 Provisional | **869** | 25 Nov 2026 | <a href="../../data/developers/MV.json">JSON</a> |
 
 </div>
 
@@ -79,17 +79,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/Z3d0X"><img src="https://avatars.githubusercontent.com/u/75579178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Z3d0X"><b>ZedoX</b></a><br><sub>&#64;Z3d0X</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">21</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/aharen"><img src="https://avatars.githubusercontent.com/u/46440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aharen"><b>Ahmed Khusaam</b></a><br><sub>&#64;aharen</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">39</td>
 <td><sub>Malé, Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/Z3d0X"><img src="https://avatars.githubusercontent.com/u/75579178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Z3d0X"><b>ZedoX</b></a><br><sub>&#64;Z3d0X</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">21</td>
-<td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

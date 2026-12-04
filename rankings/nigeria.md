@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -151,14 +151,14 @@
 <td align="right">19</td>
 <td><img src="https://github.com/FeezyHendrix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FeezyHendrix/Insta-mass-account-creator"><b>FeezyHendrix/Insta-mass-account-creator</b></a> <sub>archived</sub><br><sub>Instagram Account Creator 2024 - Not Maintained</sub></td>
 <td align="right"><b>1,198</b></td>
-<td align="right">367</td>
+<td align="right">368</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/goodnesskay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goodnesskay/Laravel-Open-Source-Projects"><b>goodnesskay/Laravel-Open-Source-Projects</b></a><br><sub>A Web Artisan list of categorized OPEN SOURCE PROJECTS built with Laravel PHP Framework.</sub></td>
-<td align="right"><b>1,173</b></td>
-<td align="right">376</td>
+<td align="right"><b>1,172</b></td>
+<td align="right">377</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -178,15 +178,15 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/sirrobot01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirrobot01/decypharr"><b>sirrobot01/decypharr</b></a><br><sub>Media gateway for Debrid &amp; Usenet.</sub></td>
-<td align="right"><b>944</b></td>
+<td align="right"><b>949</b></td>
 <td align="right">157</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/eyeke04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyeke04/Books"><b>eyeke04/Books</b></a></td>
-<td align="right"><b>940</b></td>
-<td align="right">193</td>
+<td align="right"><b>944</b></td>
+<td align="right">196</td>
 <td>—</td>
 </tr>
 <tr>
@@ -200,14 +200,14 @@
 <td align="right">26</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/caddy-docker"><b>abiosoft/caddy-docker</b></a><br><sub>Docker container for Caddy</sub></td>
 <td align="right"><b>787</b></td>
-<td align="right">300</td>
+<td align="right">299</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/CodeWithKyrian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeWithKyrian/transformers-php"><b>CodeWithKyrian/transformers-php</b></a><br><sub>Transformers PHP is a toolkit for PHP developers to add machine learning magic to their projects easily.</sub></td>
-<td align="right"><b>768</b></td>
-<td align="right">54</td>
+<td align="right"><b>767</b></td>
+<td align="right">53</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -347,13 +347,13 @@
 <td align="right">47</td>
 <td><img src="https://github.com/flexcomng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flexcomng/erpnext_quick_install"><b>flexcomng/erpnext&#95;quick&#95;install</b></a><br><sub>Unattended install script for ERPNext Versions, 13 to 16</sub></td>
 <td align="right"><b>383</b></td>
-<td align="right">243</td>
+<td align="right">246</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/zeemscript.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeemscript/radix-nova"><b>zeemscript/radix-nova</b></a></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">81</td>
 <td>TypeScript</td>
 </tr>
@@ -375,7 +375,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/dhatGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhatGuy/PERN-Store"><b>dhatGuy/PERN-Store</b></a><br><sub>A full-stack e-commerce project built with Postgres, Express, React and Node.</sub></td>
 <td align="right"><b>356</b></td>
-<td align="right">135</td>
+<td align="right">136</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -389,28 +389,28 @@
 <td align="right">53</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V5"><b>DavidCyrilTech/Anita-V5</b></a><br><sub>Powered by David Cyril Tech</sub></td>
 <td align="right"><b>354</b></td>
-<td align="right">1,008</td>
+<td align="right">1,007</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/preciousokwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/preciousokwu/developer-roadmap-guide-2018"><b>preciousokwu/developer-roadmap-guide-2018</b></a></td>
-<td align="right"><b>347</b></td>
-<td align="right">76</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><img src="https://github.com/Godofbrowser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godofbrowser/vuejs-dialog"><b>Godofbrowser/vuejs-dialog</b></a><br><sub>A lightweight, promise based alert, prompt and confirm dialog</sub></td>
 <td align="right"><b>346</b></td>
 <td align="right">101</td>
 <td>Vue</td>
 </tr>
 <tr>
+<td align="right">55</td>
+<td><img src="https://github.com/preciousokwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/preciousokwu/developer-roadmap-guide-2018"><b>preciousokwu/developer-roadmap-guide-2018</b></a></td>
+<td align="right"><b>346</b></td>
+<td align="right">76</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">56</td>
 <td><img src="https://github.com/nkowaokwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nkowaokwu/igbo_api"><b>nkowaokwu/igbo&#95;api</b></a><br><sub>An API exposing Igbo words, definitions, and more</sub></td>
 <td align="right"><b>336</b></td>
-<td align="right">144</td>
+<td align="right">143</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -661,7 +661,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
@@ -676,7 +676,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/bolorundurowb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolorundurowb/Open-Exam-Suite"><b>bolorundurowb/Open-Exam-Suite</b></a><br><sub>🎓 Open-source exam creator &amp; simulator - design, build, and take computer-based practice tests. A free alternative to…</sub></td>
 <td align="right"><b>181</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 174 stars; 118 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 174 stars; 121 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **97** | 24 Nov 2026 | <a href="../../data/developers/VA.json">JSON</a> |
+| 🟡 Provisional | **97** | 25 Nov 2026 | <a href="../../data/developers/VA.json">JSON</a> |
 
 </div>
 
@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/Czuowuek-SOS"><img src="https://avatars.githubusercontent.com/u/91487506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Czuowuek-SOS"><b>amogus</b></a><br><sub>&#64;Czuowuek-SOS</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Vatican</sub></td>
 </tr>
 <tr>

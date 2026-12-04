@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 29 Nov 2026 | <a href="../data/LS.json">JSON</a> |
+| 🟡 Provisional | **1** | 04 Dec 2026 | <a href="../data/LS.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/tshakalekholoane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tshakalekholoane/bat"><b>tshakalekholoane/bat</b></a><br><sub>Battery management utility for Linux laptops.</sub></td>
 <td align="right"><b>378</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td>Go</td>
 </tr>
 </tbody>

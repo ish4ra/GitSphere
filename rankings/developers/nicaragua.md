@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 24 Nov 2026 | <a href="../../data/developers/NI.json">JSON</a> |
+| 🟡 Provisional | **410** | 25 Nov 2026 | <a href="../../data/developers/NI.json">JSON</a> |
 
 </div>
 
@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/roninJosue"><img src="https://avatars.githubusercontent.com/u/13126579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roninJosue"><b>Reynaldo Josué Cano Bárcenas</b></a><br><sub>&#64;roninJosue</sub></td>
-<td align="right"><b>159</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">70</td>
 <td><sub>León - Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/QuesilloLover"><img src="https://avatars.githubusercontent.com/u/114848771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuesilloLover"><b>Adilia Moreno</b></a><br><sub>&#64;QuesilloLover</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">24</td>
 <td><sub>Nicaragua</sub></td>
 </tr>

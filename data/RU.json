@@ -5,7 +5,7 @@
 "country": {"code":"RU","name":"Russia","slug":"russia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":1788,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":200,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":1788,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":200,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5MTQ5MzA4OA==","name":"GoodbyeDPI","nameWithOwner":"ValdikSS/GoodbyeDPI","url":"https://github.com/ValdikSS/GoodbyeDPI","description":"GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)","stars":28904,"forks":2269,"primaryLanguage":"C","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-05-16T18:48:52Z","pushedAt":"2026-01-19T12:59:23Z","archived":false,"owner":{"login":"ValdikSS","name":"ValdikSS","type":"User","url":"https://github.com/ValdikSS","location":"Russia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNTYwOTA4Ng==","name":"rdpwrap","nameWithOwner":"stascorp/rdpwrap","url":"https://github.com/stascorp/rdpwrap","description":"RDP Wrapper Library","stars":17033,"forks":4067,"primaryLanguage":"Pascal","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-10-22T23:18:28Z","pushedAt":"2024-06-18T15:08:33Z","archived":false,"owner":{"login":"stascorp","name":"Stas'M Corp.","type":"Organization","url":"https://github.com/stascorp","location":"Russia, Moscow","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-02"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMDEyNTMxOQ==","name":"kxmenu","nameWithOwner":"kolyvan/kxmenu","url":"https://github.com/kolyvan/kxmenu","description":"KxMenu is a vertical popup menu for using in iOS applications","stars":1788,"forks":355,"primaryLanguage":"Objective-C","license":{"spdxId":"BSD-2-Clause"},"createdAt":"2013-05-17T14:41:49Z","pushedAt":"2020-01-02T18:21:19Z","archived":false,"owner":{"login":"kolyvan","name":"Konstantin Boukreev","type":"User","url":"https://github.com/kolyvan","location":"Russia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMjI4MTAzMTY=","name":"VideoRenderer","nameWithOwner":"Aleksoid1978/VideoRenderer","url":"https://github.com/Aleksoid1978/VideoRenderer","description":"Внешний видео-рендерер","stars":1788,"forks":201,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2018-02-25T06:09:16Z","pushedAt":"2026-12-03T18:40:09Z","archived":false,"owner":{"login":"Aleksoid1978","name":"Aleksoid1978","type":"User","url":"https://github.com/Aleksoid1978","location":"Russian Federation","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"}
 ],
-"contentHash": "cb9e950631739c70",
-"updatedAt": "2026-12-03T18:50:46.597Z",
+"contentHash": "39541adf9fab0d02",
+"updatedAt": "2026-12-04T10:21:13.127Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-03T18:50:46.597Z"
+"generatedAt": "2026-12-04T10:21:13.127Z"
 }

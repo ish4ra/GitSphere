@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **83** | 29 Nov 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **86** | 01 Dec 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/terrakube-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakube-io/terrakube"><b>terrakube-io/terrakube</b></a><br><sub>Open source IaC Automation and Collaboration Software.</sub></td>
-<td align="right"><b>1,015</b></td>
-<td align="right">156</td>
+<td align="right"><b>1,020</b></td>
+<td align="right">159</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/AtlantaBot"><b>Androz2091/AtlantaBot</b></a><br><sub>🤖 Another powerful Discord Bot with a web-dashboard used by more than 130k users!</sub></td>
-<td align="right"><b>917</b></td>
+<td align="right"><b>918</b></td>
 <td align="right">555</td>
 <td>Less</td>
 </tr>
@@ -298,7 +298,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/scratch-for-discord"><b>Androz2091/scratch-for-discord</b></a><br><sub>🐱Create your own Discord Bot easily using Scratch-styled blocks! Made with Vue.js</sub></td>
 <td align="right"><b>353</b></td>
-<td align="right">123</td>
+<td align="right">122</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -527,17 +527,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/cheng-kang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheng-kang/wildfire"><b>cheng-kang/wildfire</b></a><br><sub>🔥From a little spark may burst a flame.</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">18</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/XSkinLoader"><b>WindySha/XSkinLoader</b></a><br><sub>侵入性最低，功能强大的Android换肤框架XSkinLoader</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">38</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/cheng-kang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheng-kang/wildfire"><b>cheng-kang/wildfire</b></a><br><sub>🔥From a little spark may burst a flame.</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">18</td>
-<td>CSS</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -602,6 +602,27 @@
 <td align="right">15</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/TKanX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKanX/bio-forge"><b>TKanX/bio-forge</b></a><br><sub>A high-performance, pure Rust toolkit for standardizing and preparing biomolecular systems (proteins &amp; nucleic acids).…</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">7</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/insta.js"><b>Androz2091/insta.js</b></a><br><sub>💬 Object-oriented library for sending and receiving messages via Instagram</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">41</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/opentable"><b>sosedoff/opentable</b></a> <sub>archived</sub><br><sub>Unofficial OpenTable API</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">37</td>
+<td>Ruby</td>
+</tr>
 </tbody>
 </table>
 
@@ -610,8 +631,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 148 stars; 83 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 142 stars; 86 attributed candidates are tracked.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

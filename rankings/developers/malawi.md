@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **408** | 24 Nov 2026 | <a href="../../data/developers/MW.json">JSON</a> |
+| 🟡 Provisional | **408** | 25 Nov 2026 | <a href="../../data/developers/MW.json">JSON</a> |
 
 </div>
 
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/melodykellys"><img src="https://avatars.githubusercontent.com/u/194480268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melodykellys"><b>Kelly</b></a><br><sub>&#64;melodykellys</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">20</td>
+<td align="right"><b>150</b></td>
+<td align="right">21</td>
 <td><sub>Lilongwe Malawi</sub></td>
 </tr>
 <tr>

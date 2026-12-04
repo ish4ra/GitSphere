@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/EE.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/EE.json">JSON</a> |
 
 </div>
 
@@ -256,7 +256,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/digitalfruit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalfruit/limejs"><b>digitalfruit/limejs</b></a><br><sub>HTML5 game framework for web and iOS</sub></td>
 <td align="right"><b>1,386</b></td>
-<td align="right">271</td>
+<td align="right">270</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
-<td align="right"><b>1,335</b></td>
-<td align="right">104</td>
+<td align="right"><b>1,344</b></td>
+<td align="right">109</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/surveyjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/surveyjs/survey-creator"><b>surveyjs/survey-creator</b></a><br><sub>Embeddable JSON form builder for React, Angular, Vue, and plain JavaScript. Drag-and-drop UI, your backend.</sub></td>
 <td align="right"><b>1,285</b></td>
-<td align="right">460</td>
+<td align="right">459</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -297,8 +297,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/AvaloniaEdit"><b>AvaloniaUI/AvaloniaEdit</b></a><br><sub>Avalonia-based text editor (port of AvalonEdit)</sub></td>
-<td align="right"><b>1,153</b></td>
-<td align="right">244</td>
+<td align="right"><b>1,152</b></td>
+<td align="right">243</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/xikipedia"><b>rebane2001/xikipedia</b></a><br><sub>Wikipedia as a social media feed</sub></td>
-<td align="right"><b>1,147</b></td>
+<td align="right"><b>1,146</b></td>
 <td align="right">77</td>
 <td>HTML</td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/icon-sets"><b>iconify/icon-sets</b></a><br><sub>200+ open source icon sets. Icons are validated, cleaned up, optimised, ready to render as SVG. Updated automatically s…</sub></td>
-<td align="right"><b>1,091</b></td>
+<td align="right"><b>1,096</b></td>
 <td align="right">100</td>
 <td>TypeScript</td>
 </tr>
@@ -338,38 +338,38 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
+<td align="right"><b>982</b></td>
+<td align="right">85</td>
+<td>Markdown</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/martinpaljak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinpaljak/GlobalPlatformPro"><b>martinpaljak/GlobalPlatformPro</b></a><br><sub>Manage applets and keys on JavaCard-s like a pro 🌐 🔐</sub></td>
 <td align="right"><b>961</b></td>
 <td align="right">255</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>958</b></td>
-<td align="right">85</td>
-<td>Markdown</td>
-</tr>
-<tr>
 <td align="right">48</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/x86CSS"><b>rebane2001/x86CSS</b></a><br><sub>x86CSS is a working CSS-only x86 CPU/emulator/computer. No JavaScript required.</sub></td>
-<td align="right"><b>944</b></td>
+<td align="right"><b>943</b></td>
 <td align="right">24</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/smtp-server"><b>nodemailer/smtp-server</b></a><br><sub>Create custom SMTP servers on the fly</sub></td>
+<td align="right"><b>919</b></td>
+<td align="right">151</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/zeroturnaround.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroturnaround/zt-exec"><b>zeroturnaround/zt-exec</b></a><br><sub>ZeroTurnaround Process Executor</sub></td>
 <td align="right"><b>919</b></td>
 <td align="right">112</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/smtp-server"><b>nodemailer/smtp-server</b></a><br><sub>Create custom SMTP servers on the fly</sub></td>
-<td align="right"><b>918</b></td>
-<td align="right">151</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -387,36 +387,36 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/wp-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wp-statistics/GeoLite2-City"><b>wp-statistics/GeoLite2-City</b></a><br><sub>Free MaxMind GeoLite2-City database for IP geolocation. Auto-updated, served via jsDelivr CDN. No API keys required.</sub></td>
+<td align="right"><b>893</b></td>
+<td align="right">102</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/maciejczyzewski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maciejczyzewski/hyhyhy"><b>maciejczyzewski/hyhyhy</b></a><br><sub>A tool for creating nice looking HTML5 presentations. :trollface:</sub></td>
 <td align="right"><b>893</b></td>
 <td align="right">55</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
-<td><img src="https://github.com/wp-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wp-statistics/GeoLite2-City"><b>wp-statistics/GeoLite2-City</b></a><br><sub>Free MaxMind GeoLite2-City database for IP geolocation. Auto-updated, served via jsDelivr CDN. No API keys required.</sub></td>
-<td align="right"><b>891</b></td>
-<td align="right">101</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">55</td>
 <td><img src="https://github.com/nordic-institute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nordic-institute/X-Road"><b>nordic-institute/X-Road</b></a><br><sub>Source code of the X-Road® data exchange layer software</sub></td>
-<td align="right"><b>880</b></td>
+<td align="right"><b>881</b></td>
 <td align="right">278</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/srcnalt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srcnalt/OpenAI-Unity"><b>srcnalt/OpenAI-Unity</b></a><br><sub>An unofficial OpenAI Unity Package that aims to help you use OpenAI API directly in Unity Game engine.</sub></td>
-<td align="right"><b>842</b></td>
+<td align="right"><b>843</b></td>
 <td align="right">169</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/tonl-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonl-dev/tonl"><b>tonl-dev/tonl</b></a><br><sub>TONL (Token-Optimized Notation Language)</sub></td>
-<td align="right"><b>832</b></td>
+<td align="right"><b>830</b></td>
 <td align="right">35</td>
 <td>TypeScript</td>
 </tr>
@@ -438,13 +438,13 @@
 <td align="right">60</td>
 <td><img src="https://github.com/twirl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twirl/The-API-Book"><b>twirl/The-API-Book</b></a><br><sub>‘The API’ book by Sergey Konstantinov</sub></td>
 <td align="right"><b>809</b></td>
-<td align="right">49</td>
+<td align="right">48</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/moll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moll/vim-node"><b>moll/vim-node</b></a><br><sub>Tools and environment to make Vim superb for developing with Node.js. Like Rails.vim for Node.</sub></td>
-<td align="right"><b>798</b></td>
+<td align="right"><b>799</b></td>
 <td align="right">58</td>
 <td>Ruby</td>
 </tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/carlrannaberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrannaberg/claudekit"><b>carlrannaberg/claudekit</b></a><br><sub>A toolkit of custom commands, hooks, and utilities for Claude Code</sub></td>
-<td align="right"><b>763</b></td>
+<td align="right"><b>762</b></td>
 <td align="right">114</td>
 <td>TypeScript</td>
 </tr>

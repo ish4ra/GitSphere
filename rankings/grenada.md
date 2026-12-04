@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 01 Dec 2026 | <a href="../data/GD.json">JSON</a> |
+| 🟡 Provisional | **13** | 01 Dec 2026 | <a href="../data/GD.json">JSON</a> |
 
 </div>
 
@@ -98,6 +98,20 @@
 <td align="right">43</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/SalmeronDevZone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SalmeronDevZone/azure-lab"><b>SalmeronDevZone/azure-lab</b></a><br><sub>Simulador de Azure para aprender DevOps sin cuenta ni costes: portal, Cloud Shell, Azure DevOps y una academia de 13 ni…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">45</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/Jerry-Master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jerry-Master/KAN-benchmarking"><b>Jerry-Master/KAN-benchmarking</b></a><br><sub>Benchmark for efficiency in memory and time of different KAN implementations.</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -106,7 +120,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 151 stars; 11 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 142 stars; 13 attributed candidates are tracked.
 - 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 15 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

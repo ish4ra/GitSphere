@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **78** | 24 Nov 2026 | <a href="../../data/developers/SB.json">JSON</a> |
+| 🟡 Provisional | **78** | 25 Nov 2026 | <a href="../../data/developers/SB.json">JSON</a> |
 
 </div>
 
@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/ReversalRedGarnet"><img src="https://avatars.githubusercontent.com/u/308604763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReversalRedGarnet"><b>Aziel Douglas Orihao</b></a><br><sub>&#64;ReversalRedGarnet</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">10</td>
+<td align="right">13</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>

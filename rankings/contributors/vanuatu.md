@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 22 Nov 2026 | <a href="../../data/contributors/VU.json">JSON</a> |
+| 🟡 Provisional | **20** | 22 Nov 2026 | <a href="../../data/contributors/VU.json">JSON</a> |
 
 </div>
 
@@ -133,6 +133,15 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/Polinarium"><img src="https://avatars.githubusercontent.com/u/8412004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Polinarium"><b>Polina</b></a><br><sub>&#64;Polinarium · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/riverski9l283k"><img src="https://avatars.githubusercontent.com/u/331328905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riverski9l283k"><b>Bryce Manu</b></a><br><sub>&#64;riverski9l283k · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -141,7 +150,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/chrislombardoau"><img src="https://avatars.githubusercontent.com/u/17217047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrislombardoau"><b>Chris Lombardo</b></a><br><sub>&#64;chrislombardoau · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -150,7 +159,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/CRIMVANUATU"><img src="https://avatars.githubusercontent.com/u/346593767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CRIMVANUATU"><b>CRIM VANUATU</b></a><br><sub>&#64;CRIMVANUATU · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -159,7 +168,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/dobby127"><img src="https://avatars.githubusercontent.com/u/37408507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dobby127"><b>Je</b></a><br><sub>&#64;dobby127 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -168,7 +177,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/henryotto"><img src="https://avatars.githubusercontent.com/u/25235013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henryotto"><b>Henry Otto</b></a><br><sub>&#64;henryotto · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -177,7 +186,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/nijela"><img src="https://avatars.githubusercontent.com/u/282078422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nijela"><b>Nijela</b></a><br><sub>&#64;nijela · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -186,7 +195,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/SolaFide"><img src="https://avatars.githubusercontent.com/u/3750351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SolaFide"><b>Michael Smith</b></a><br><sub>&#64;SolaFide · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -201,7 +210,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 71 of 79 discovered developers (8 awaiting measurement).
+- **Measured:** 77 of 79 discovered developers (2 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 11 of 21 in round 1.

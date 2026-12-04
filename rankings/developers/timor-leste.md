@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **215** | 24 Nov 2026 | <a href="../../data/developers/TL.json">JSON</a> |
+| 🟡 Provisional | **215** | 25 Nov 2026 | <a href="../../data/developers/TL.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Akokonunes"><img src="https://avatars.githubusercontent.com/u/46332131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akokonunes"><b>Roberto Nunes</b></a><br><sub>&#64;Akokonunes</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">42</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>

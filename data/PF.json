@@ -5,12 +5,13 @@
 "country": {"code":"PF","name":"French Polynesia","slug":"french-polynesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":673,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":75,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":55,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":142,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":75,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":55,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxODQwNzc4Njg=","name":"spring-addons","nameWithOwner":"ch4mpy/spring-addons","url":"https://github.com/ch4mpy/spring-addons","description":"OAuth2 / OIDC for Spring backends of SPAs and mobile apps: the Spring Security beans the official starters leave to you (authorities, CORS, 2xx/401 for fetch,…","stars":673,"forks":98,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2019-04-29T13:37:17Z","pushedAt":"2026-11-23T16:09:02Z","archived":false,"owner":{"login":"ch4mpy","name":"Jérôme Wacongne","type":"User","url":"https://github.com/ch4mpy","location":"Papeete, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-01"}
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxODQwNzc4Njg=","name":"spring-addons","nameWithOwner":"ch4mpy/spring-addons","url":"https://github.com/ch4mpy/spring-addons","description":"OAuth2 / OIDC for Spring backends of SPAs and mobile apps: the Spring Security beans the official starters leave to you (authorities, CORS, 2xx/401 for fetch,…","stars":673,"forks":98,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2019-04-29T13:37:17Z","pushedAt":"2026-11-23T16:09:02Z","archived":false,"owner":{"login":"ch4mpy","name":"Jérôme Wacongne","type":"User","url":"https://github.com/ch4mpy","location":"Papeete, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-01"},
+  {"rank":2,"id":"R_kgDOKH8gNA","name":"bilbox-comfyui","nameWithOwner":"syllebra/bilbox-comfyui","url":"https://github.com/syllebra/bilbox-comfyui","description":"Various custom nodes for ComfyUI","stars":142,"forks":11,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2023-08-16T19:57:29Z","pushedAt":"2025-09-17T19:49:51Z","archived":false,"owner":{"login":"syllebra","name":"BilboX","type":"User","url":"https://github.com/syllebra","location":"French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "3b9dfbf3beea8acb",
-"updatedAt": "2026-12-03T18:50:46.597Z",
+"contentHash": "dbea93355b2bf65e",
+"updatedAt": "2026-12-04T10:21:13.127Z",
 "verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-03T18:50:46.597Z"
+"generatedAt": "2026-12-04T10:21:13.127Z"
 }

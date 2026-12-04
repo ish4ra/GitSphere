@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/Toni-d-e-v"><img src="https://avatars.githubusercontent.com/u/62844491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Toni-d-e-v"><b>toni-dev</b></a><br><sub>&#64;Toni-d-e-v</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">174</td>
+<td align="right">175</td>
 <td><sub>Bosnia &amp; Herzegovina</sub></td>
 </tr>
 <tr>
@@ -2237,7 +2237,7 @@
 <td align="right">317</td>
 <td><a href="https://github.com/darkogoluza"><img src="https://avatars.githubusercontent.com/u/9008571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkogoluza"><b>Darko Goluža</b></a><br><sub>&#64;darkogoluza</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>

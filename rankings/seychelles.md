@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 30 Nov 2026 | <a href="../data/SC.json">JSON</a> |
+| 🟡 Provisional | **2** | 02 Dec 2026 | <a href="../data/SC.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/BitMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitMEX/api-connectors"><b>BitMEX/api-connectors</b></a><br><sub>Libraries for connecting to the BitMEX API.</sub></td>
 <td align="right"><b>906</b></td>
-<td align="right">773</td>
+<td align="right">772</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -44,7 +44,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 159 stars; 2 attributed candidates are tracked.
-- 121 multi-repository owners are queued for expansion.
+- 120 multi-repository owners are queued for expansion.
 - **Location discovery:** term 10 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

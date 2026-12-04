@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **55** | 29 Nov 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **57** | 01 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -52,35 +52,35 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/gruvbox-wallpapers"><b>AngelJumbo/gruvbox-wallpapers</b></a><br><sub>Gruvbox theme Wallpapers</sub></td>
-<td align="right"><b>1,287</b></td>
+<td align="right"><b>1,293</b></td>
 <td align="right">133</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/vargasjona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vargasjona/fastapi-alembic-sqlmodel-async"><b>vargasjona/fastapi-alembic-sqlmodel-async</b></a><br><sub>This is a project template which uses FastAPI, Pydantic 2.0, Alembic and async SQLModel as ORM. It shows a complete asy…</sub></td>
-<td align="right"><b>1,265</b></td>
-<td align="right">170</td>
+<td align="right"><b>1,266</b></td>
+<td align="right">169</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/sauljabin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sauljabin/kaskade"><b>sauljabin/kaskade</b></a><br><sub>kaskade is a text user interface for kafka, which allows you to interact and consume topics from your terminal in style!</sub></td>
-<td align="right"><b>1,045</b></td>
-<td align="right">22</td>
+<td align="right"><b>1,044</b></td>
+<td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-calendar"><b>asantibanez/livewire-calendar</b></a><br><sub>Laravel Livewire component to show Events in a good looking monthly calendar</sub></td>
 <td align="right"><b>967</b></td>
-<td align="right">232</td>
+<td align="right">235</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/voice-satellite-card-integration"><b>jxlarrea/voice-satellite-card-integration</b></a><br><sub>Voice Satellite turns any tablet, phone, or browser into a hands-free voice assistant for Home Assistant</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>955</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>
@@ -88,14 +88,14 @@
 <td align="right">10</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-charts"><b>asantibanez/livewire-charts</b></a><br><sub>Neat Livewire Charts for your Laravel projects</sub></td>
 <td align="right"><b>897</b></td>
-<td align="right">180</td>
+<td align="right">181</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-UI"><b>Eddycrack864/UVR5-UI</b></a><br><sub>Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple models</sub></td>
-<td align="right"><b>826</b></td>
-<td align="right">75</td>
+<td align="right"><b>831</b></td>
+<td align="right">76</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -199,8 +199,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBotLite-MD"><b>GataNina-Li/GataBotLite-MD</b></a><br><sub>𝗕𝗶𝗲𝗻𝘃𝗲𝗻𝗶𝗱𝗼(𝗮)!! 𝗘𝘅𝗽𝗹𝗼𝗿𝗮 𝗲𝘀𝘁𝗲 𝗿𝗲𝗽𝗼𝘀𝗶𝘁𝗼𝗿𝗶𝗼, 𝗚𝗮𝘁𝗮𝗕𝗼𝘁𝗟𝗶𝘁𝗲-𝗠𝗗 🌸 𝗲𝘀 𝘂𝗻 𝗕�…</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">661</td>
+<td align="right"><b>296</b></td>
+<td align="right">660</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -275,43 +275,43 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">8</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/react-native-update-apk"><b>mikehardy/react-native-update-apk</b></a><br><sub>Update apk from non-play store servers, and update ios from app store in React Native.</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">61</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SysO-Termux"><b>Darkmux/SysO-Termux</b></a><br><sub>System Operating Termux</sub></td>
 <td align="right"><b>194</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/RGJorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RGJorge/ContainerFlow"><b>RGJorge/ContainerFlow</b></a><br><sub>Real-time Docker architecture visualizer with monitoring, alerts and best-practice recommendations</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">8</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">42</td>
 <td><img src="https://github.com/enmanuelmag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enmanuelmag/agent-harness-kit"><b>enmanuelmag/agent-harness-kit</b></a><br><sub>A provider-agnostic scaffolding kit for running structured multi-agent workflows in your codebase.</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>184</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
@@ -406,6 +406,20 @@
 <td align="right">48</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/moonstar-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonstar-x/discord-music-24-7"><b>moonstar-x/discord-music-24-7</b></a> <sub>archived</sub><br><sub>A 24/7 music bot for Discord that pauses when nobody is listening.</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">118</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/laravel-subscribable-notifications"><b>asantibanez/laravel-subscribable-notifications</b></a><br><sub>Laravel Subscribable Notifications</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">5</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -414,8 +428,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 150 stars; 55 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 142 stars; 57 attributed candidates are tracked.
+- 97 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

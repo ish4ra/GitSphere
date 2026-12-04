@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 30 Nov 2026 | <a href="../data/PS.json">JSON</a> |
+| 🟡 Provisional | **15** | 01 Dec 2026 | <a href="../data/PS.json">JSON</a> |
 
 </div>
 
@@ -112,6 +112,20 @@
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/MrM8BRH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrM8BRH/CRLJ"><b>MrM8BRH/CRLJ</b></a><br><sub>The repository is a valuable resource for individuals looking to enhance their knowledge and skills in cybersecurity. I…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">20</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/aqsharef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqsharef/flutter_grocery_app"><b>aqsharef/flutter&#95;grocery&#95;app</b></a><br><sub>A Grocery App made with Flutter.</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">43</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 147 stars; 13 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 143 stars; 15 attributed candidates are tracked.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

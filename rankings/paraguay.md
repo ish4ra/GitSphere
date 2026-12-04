@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 29 Nov 2026 | <a href="../data/PY.json">JSON</a> |
+| 🟡 Provisional | **19** | 01 Dec 2026 | <a href="../data/PY.json">JSON</a> |
 
 </div>
 
@@ -39,28 +39,28 @@
 <td align="right">3</td>
 <td><img src="https://github.com/mullwar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mullwar/telebot"><b>mullwar/telebot</b></a> <sub>archived</sub><br><sub>The easy way to write Telegram bots in Node.js</sub></td>
 <td align="right"><b>1,471</b></td>
-<td align="right">252</td>
+<td align="right">251</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/facebook-tunnel"><b>matiasinsaurralde/facebook-tunnel</b></a><br><sub>Tunneling Internet traffic over Facebook chat.</sub></td>
 <td align="right"><b>1,288</b></td>
-<td align="right">82</td>
+<td align="right">81</td>
 <td>Roff</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/Super-Blur"><b>PavelDoGreat/Super-Blur</b></a><br><sub>Screen and UI gaussian blur for Unity</sub></td>
 <td align="right"><b>1,076</b></td>
-<td align="right">111</td>
+<td align="right">110</td>
 <td>HLSL</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pwh-pwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwh-pwh/aiwechat-vercel"><b>pwh-pwh/aiwechat-vercel</b></a><br><sub>使用vercel的functions，将ai功能加入微信公众号</sub></td>
-<td align="right"><b>803</b></td>
-<td align="right">438</td>
+<td align="right"><b>802</b></td>
+<td align="right">437</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -133,6 +133,27 @@
 <td align="right">77</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/nemesiscodex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nemesiscodex/actix-todo"><b>nemesiscodex/actix-todo</b></a><br><sub>Todo list API made in rust + actix-web + tokio-postgres</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">20</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/Gameeky"><b>tchx84/Gameeky</b></a><br><sub>Play, create and learn</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/roshkadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roshkadev/rshk-jsifenlib"><b>roshkadev/rshk-jsifenlib</b></a><br><sub>Librería de código abierto para interactuar con SIFEN de la SET.</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">61</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,8 +162,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 155 stars; 16 attributed candidates are tracked.
-- 73 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 143 stars; 19 attributed candidates are tracked.
+- 70 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

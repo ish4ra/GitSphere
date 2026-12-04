@@ -5,10 +5,10 @@
 "country": {"code":"HM","name":"Heard & McDonald Islands","slug":"heard-mcdonald-islands"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":25,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":20,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":25,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":20,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "851cd7e5fb0133e3",
-"updatedAt": "2026-11-30T02:35:32.408Z",
+"contentHash": "60e6786e3834ad74",
+"updatedAt": "2026-12-04T10:21:13.127Z",
 "verifiedOn": null,
-"generatedAt": "2026-11-30T02:35:32.408Z"
+"generatedAt": "2026-12-04T10:21:13.127Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 22 Nov 2026 | <a href="../../data/contributors/GF.json">JSON</a> |
+| 🟡 Provisional | **32** | 23 Nov 2026 | <a href="../../data/contributors/GF.json">JSON</a> |
 
 </div>
 
@@ -79,21 +79,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00 · 3 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">68</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/Nzox973"><img src="https://avatars.githubusercontent.com/u/192162169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nzox973"><b>Enzo ATTICOT</b></a><br><sub>&#64;Nzox973 · 0 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">68</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00 · 2 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">52</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -106,18 +106,18 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/ashiyr-agency"><img src="https://avatars.githubusercontent.com/u/265414058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashiyr-agency"><b>ashiyr-agency</b></a><br><sub>&#64;ashiyr-agency · 0 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/qlspanda17"><img src="https://avatars.githubusercontent.com/u/170960410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qlspanda17"><b>SONY PAME</b></a><br><sub>&#64;qlspanda17 · 6 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/qlspanda17"><img src="https://avatars.githubusercontent.com/u/170960410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qlspanda17"><b>SONY PAME</b></a><br><sub>&#64;qlspanda17 · 6 followers</sub></td>
+<td><a href="https://github.com/ashiyr-agency"><img src="https://avatars.githubusercontent.com/u/265414058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashiyr-agency"><b>ashiyr-agency</b></a><br><sub>&#64;ashiyr-agency · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">21</td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

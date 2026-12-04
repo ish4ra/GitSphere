@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **350** | 24 Nov 2026 | <a href="../../data/developers/BN.json">JSON</a> |
+| 🟡 Provisional | **350** | 25 Nov 2026 | <a href="../../data/developers/BN.json">JSON</a> |
 
 </div>
 
@@ -940,7 +940,7 @@
 </tr>
 <tr>
 <td align="right">132</td>
-<td><a href="https://github.com/kmkura"><img src="https://avatars.githubusercontent.com/u/72592330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmkura"><b>Kabiru Maitama Kura</b></a><br><sub>&#64;kmkura</sub></td>
+<td><a href="https://github.com/kmkura-blog"><img src="https://avatars.githubusercontent.com/u/72592330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmkura-blog"><b>Kabiru Maitama Kura</b></a><br><sub>&#64;kmkura-blog</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Brunei Darussalam</sub></td>

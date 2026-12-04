@@ -142,31 +142,31 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">9</td>
+<td><sub>Guyane Française</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/StephaneKourou"><img src="https://avatars.githubusercontent.com/u/33133738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StephaneKourou"><b>StephaneKourou</b></a><br><sub>&#64;StephaneKourou</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Kourou, French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/rhowanpaul"><img src="https://avatars.githubusercontent.com/u/183942172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhowanpaul"><b>Rhowan Paul</b></a><br><sub>&#64;rhowanpaul</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Guyane française</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Ludoc0de"><img src="https://avatars.githubusercontent.com/u/46927766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ludoc0de"><b>Ludocode</b></a><br><sub>&#64;Ludoc0de</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">32</td>
 <td><sub>French Guiana</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Guyane Française</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

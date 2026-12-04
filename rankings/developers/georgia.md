@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/rlidwka"><img src="https://avatars.githubusercontent.com/u/999113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rlidwka"><b>Alex Kocharin</b></a><br><sub>&#64;rlidwka</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">140</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -108,14 +108,14 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/h-mdm"><img src="https://avatars.githubusercontent.com/u/52421141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h-mdm"><b>Headwind MDM</b></a><br><sub>&#64;h-mdm</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">18</td>
 <td><sub>Iustine Abuladze st. N15, Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/bumbeishvili"><img src="https://avatars.githubusercontent.com/u/6873202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bumbeishvili"><b>David Bumbeishvili</b></a><br><sub>&#64;bumbeishvili</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">281</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -143,14 +143,14 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/7rulnik"><img src="https://avatars.githubusercontent.com/u/5969049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7rulnik"><b>Valentin Semirulnik</b></a><br><sub>&#64;7rulnik</sub></td>
-<td align="right"><b>368</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">123</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tornikegomareli"><b>Tornike Gomareli</b></a><br><sub>&#64;tornikegomareli</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">154</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/DimiMikadze"><img src="https://avatars.githubusercontent.com/u/8871615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DimiMikadze"><b>Dimi Mikadze</b></a><br><sub>&#64;DimiMikadze</sub></td>
-<td align="right"><b>277</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">24</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">134</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/zhukovsd"><img src="https://avatars.githubusercontent.com/u/14361885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhukovsd"><b>Sergey Zhukov</b></a><br><sub>&#64;zhukovsd</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">46</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
@@ -331,36 +331,36 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/kalashnikovisme"><img src="https://avatars.githubusercontent.com/u/2001025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalashnikovisme"><b>Pavel Kalashnikov</b></a><br><sub>&#64;kalashnikovisme</sub></td>
+<td><a href="https://github.com/nikanoza"><img src="https://avatars.githubusercontent.com/u/81360200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikanoza"><b>Nika Nozadze</b></a><br><sub>&#64;nikanoza</sub></td>
 <td align="right"><b>160</b></td>
-<td align="right">155</td>
-<td><sub>Batumi</sub></td>
+<td align="right">182</td>
+<td><sub>Rustavi, georgia</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/nikanoza"><img src="https://avatars.githubusercontent.com/u/81360200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikanoza"><b>Nika Nozadze</b></a><br><sub>&#64;nikanoza</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">182</td>
-<td><sub>Rustavi, georgia</sub></td>
+<td><a href="https://github.com/kalashnikovisme"><img src="https://avatars.githubusercontent.com/u/2001025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalashnikovisme"><b>Pavel Kalashnikov</b></a><br><sub>&#64;kalashnikovisme</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">157</td>
+<td><sub>Batumi</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roxblnfk"><b>Aleksei Gagarin</b></a><br><sub>&#64;roxblnfk</sub></td>
 <td align="right"><b>159</b></td>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><sub>Batumi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/IrakliJani"><img src="https://avatars.githubusercontent.com/u/962095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrakliJani"><b>Irakli Janiashvili</b></a><br><sub>&#64;IrakliJani</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">32</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Olegbobokhidze"><img src="https://avatars.githubusercontent.com/u/105369627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Olegbobokhidze"><b>Oleg Bobokhidze</b></a><br><sub>&#64;Olegbobokhidze</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">9</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/zmievsa"><img src="https://avatars.githubusercontent.com/u/17561586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmievsa"><b>Stanislav Zmiev</b></a><br><sub>&#64;zmievsa</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">69</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
@@ -576,17 +576,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/dakenf"><img src="https://avatars.githubusercontent.com/u/7466130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dakenf"><b>Arthur Islamov</b></a><br><sub>&#64;dakenf</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">0</td>
+<td><sub>Tbilisi, Georgia</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/databasus"><img src="https://avatars.githubusercontent.com/u/250606279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/databasus"><b>Databasus</b></a><br><sub>&#64;databasus</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">0</td>
 <td><sub>Tbilisi, Georgin</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/dakenf"><img src="https://avatars.githubusercontent.com/u/7466130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dakenf"><b>Arthur Islamov</b></a><br><sub>&#64;dakenf</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">0</td>
-<td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -612,7 +612,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/asvae"><img src="https://avatars.githubusercontent.com/u/5394573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asvae"><b>Yauheni Prakopchyk</b></a><br><sub>&#64;asvae</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">0</td>
 <td><sub>Batumi</sub></td>
 </tr>
@@ -654,7 +654,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/sepivip"><img src="https://avatars.githubusercontent.com/u/72915556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sepivip"><b>PowMowWow</b></a><br><sub>&#64;sepivip</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">0</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
@@ -696,7 +696,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/mbarinov"><img src="https://avatars.githubusercontent.com/u/399211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbarinov"><b>Max Barinov</b></a><br><sub>&#64;mbarinov</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">0</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -724,7 +724,7 @@
 <tr>
 <td align="right">101</td>
 <td><a href="https://github.com/thecmdguy"><img src="https://avatars.githubusercontent.com/u/74511841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thecmdguy"><b>Georgy</b></a><br><sub>&#64;thecmdguy</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">0</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **412** | 24 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
+| 🟡 Provisional | **412** | 26 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
 
 </div>
 
@@ -261,16 +261,16 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/pA1nD"><img src="https://avatars.githubusercontent.com/u/8961100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pA1nD"><b>Björn Schmidtke</b></a><br><sub>&#64;pA1nD</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">59</td>
+<td><a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathiasgrimm"><b>Mathias Grimm</b></a><br><sub>&#64;mathiasgrimm</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">49</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathiasgrimm"><b>Mathias Grimm</b></a><br><sub>&#64;mathiasgrimm</sub></td>
+<td><a href="https://github.com/pA1nD"><img src="https://avatars.githubusercontent.com/u/8961100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pA1nD"><b>Björn Schmidtke</b></a><br><sub>&#64;pA1nD</sub></td>
 <td align="right"><b>89</b></td>
-<td align="right">49</td>
+<td align="right">59</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
@@ -345,17 +345,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/carloslugoo"><img src="https://avatars.githubusercontent.com/u/112581880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carloslugoo"><b>Carlos Lugo</b></a><br><sub>&#64;carloslugoo</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">19</td>
+<td><sub>Encarnación, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/dschulz"><img src="https://avatars.githubusercontent.com/u/36960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dschulz"><b>Diego Schulz</b></a><br><sub>&#64;dschulz</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">50</td>
 <td><sub>Hohenau, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/carloslugoo"><img src="https://avatars.githubusercontent.com/u/112581880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carloslugoo"><b>Carlos Lugo</b></a><br><sub>&#64;carloslugoo</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">19</td>
-<td><sub>Encarnación, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/vanecanhete"><img src="https://avatars.githubusercontent.com/u/740239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanecanhete"><b>Vanessa Cañete</b></a><br><sub>&#64;vanecanhete</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">10</td>
 <td><sub>Asunción-Paraguay</sub></td>
 </tr>
@@ -1024,423 +1024,423 @@
 </tr>
 <tr>
 <td align="right">144</td>
+<td><a href="https://github.com/4l3dx"><img src="https://avatars.githubusercontent.com/u/40345746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4l3dx"><b>4l3dx</b></a><br><sub>&#64;4l3dx</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">5</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">145</td>
 <td><a href="https://github.com/aleolmedo"><img src="https://avatars.githubusercontent.com/u/154987371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleolmedo"><b>Alexander Olmedo</b></a><br><sub>&#64;aleolmedo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">146</td>
 <td><a href="https://github.com/EnmanuelOcampos"><img src="https://avatars.githubusercontent.com/u/100222556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnmanuelOcampos"><b>Enmanuel Ocampos</b></a><br><sub>&#64;EnmanuelOcampos</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>San Lorenzo, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">147</td>
 <td><a href="https://github.com/ericajsjsjs"><img src="https://avatars.githubusercontent.com/u/130886646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericajsjsjs"><b>Erica Sanabria</b></a><br><sub>&#64;ericajsjsjs</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">147</td>
+<td align="right">148</td>
 <td><a href="https://github.com/MORKI211"><img src="https://avatars.githubusercontent.com/u/102903338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MORKI211"><b>morki</b></a><br><sub>&#64;MORKI211</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">148</td>
+<td align="right">149</td>
 <td><a href="https://github.com/864222-jcabrera"><img src="https://avatars.githubusercontent.com/u/12435978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/864222-jcabrera"><b>Jorge Antonio Cabrera Gonzalez</b></a><br><sub>&#64;864222-jcabrera</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Ypacarai, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">149</td>
+<td align="right">150</td>
 <td><a href="https://github.com/alesanabriap"><img src="https://avatars.githubusercontent.com/u/119016481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alesanabriap"><b>Alejandro Sanabria Penayo</b></a><br><sub>&#64;alesanabriap</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>San Lorenzo, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">151</td>
 <td><a href="https://github.com/arturonoguera"><img src="https://avatars.githubusercontent.com/u/24389932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturonoguera"><b>Arturo Noguera</b></a><br><sub>&#64;arturonoguera</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><a href="https://github.com/jbendahan"><img src="https://avatars.githubusercontent.com/u/26184509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbendahan"><b>Jorge Bendahan</b></a><br><sub>&#64;jbendahan</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/pmmrpy"><img src="https://avatars.githubusercontent.com/u/18523300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmmrpy"><b>PmmR</b></a><br><sub>&#64;pmmrpy</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/SadisticNight"><img src="https://avatars.githubusercontent.com/u/96266912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SadisticNight"><b>Luis Morinigo</b></a><br><sub>&#64;SadisticNight</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/santigonzalezv0"><img src="https://avatars.githubusercontent.com/u/121839449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santigonzalezv0"><b>santig</b></a><br><sub>&#64;santigonzalezv0</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><a href="https://github.com/sensalexander59"><img src="https://avatars.githubusercontent.com/u/220671239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sensalexander59"><b>Alexander Sens</b></a><br><sub>&#64;sensalexander59</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Encarnación - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">157</td>
 <td><a href="https://github.com/adrianosvaldomartinez"><img src="https://avatars.githubusercontent.com/u/63734352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianosvaldomartinez"><b>Adrian Martinez</b></a><br><sub>&#64;adrianosvaldomartinez</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Asuncion Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">158</td>
 <td><a href="https://github.com/Aiivann"><img src="https://avatars.githubusercontent.com/u/90987305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aiivann"><b>Ivan Leguizamon</b></a><br><sub>&#64;Aiivann</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">159</td>
 <td><a href="https://github.com/alejandr0k"><img src="https://avatars.githubusercontent.com/u/41342119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandr0k"><b>Alejandro Lopez</b></a><br><sub>&#64;alejandr0k</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Ciudad del Esete Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">160</td>
 <td><a href="https://github.com/AstorgaMiguel"><img src="https://avatars.githubusercontent.com/u/18409348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AstorgaMiguel"><b>Miguel Astorga</b></a><br><sub>&#64;AstorgaMiguel</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">161</td>
 <td><a href="https://github.com/Borda04"><img src="https://avatars.githubusercontent.com/u/226094373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Borda04"><b>César Bordaberry</b></a><br><sub>&#64;Borda04</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Asuncion-Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><a href="https://github.com/Fatima6510"><img src="https://avatars.githubusercontent.com/u/202722123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fatima6510"><b>Fatima B. Rojas Escurra</b></a><br><sub>&#64;Fatima6510</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Ciudad del Este, Paraguay 🇵🇾</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><a href="https://github.com/nsfashion"><img src="https://avatars.githubusercontent.com/u/1112481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nsfashion"><b>syed faysal uddin ahmed</b></a><br><sub>&#64;nsfashion</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Avenida Las Acacias district Puerta del Sol (th…</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">164</td>
 <td><a href="https://github.com/puertochenta"><img src="https://avatars.githubusercontent.com/u/1408406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puertochenta"><b>PuertoChenta</b></a><br><sub>&#64;puertochenta</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><a href="https://github.com/RumBem"><img src="https://avatars.githubusercontent.com/u/182833401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RumBem"><b>Rubén 🤠</b></a><br><sub>&#64;RumBem</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><a href="https://github.com/LuisValdesZero"><img src="https://avatars.githubusercontent.com/u/2366857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisValdesZero"><b>Luis Valdés</b></a><br><sub>&#64;LuisValdesZero</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">168</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
+<td align="right">167</td>
 <td><a href="https://github.com/Ro1984Bi"><img src="https://avatars.githubusercontent.com/u/70768075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ro1984Bi"><b>Ro1984Bi</b></a><br><sub>&#64;Ro1984Bi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">139</td>
 <td><sub>Asuncion-Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">167</td>
+<td align="right">168</td>
 <td><a href="https://github.com/akshmohan"><img src="https://avatars.githubusercontent.com/u/145959795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akshmohan"><b>Akshay Mohan</b></a><br><sub>&#64;akshmohan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">80</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">168</td>
+<td align="right">169</td>
 <td><a href="https://github.com/danielgomezcantero"><img src="https://avatars.githubusercontent.com/u/12301876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielgomezcantero"><b>Daniel Maximiliano Gómez Cantero</b></a><br><sub>&#64;danielgomezcantero</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">59</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><a href="https://github.com/victor-romero-martinez"><img src="https://avatars.githubusercontent.com/u/104655407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victor-romero-martinez"><b>Victor Romero</b></a><br><sub>&#64;victor-romero-martinez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">54</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">170</td>
+<td align="right">171</td>
 <td><a href="https://github.com/Franriquelme4"><img src="https://avatars.githubusercontent.com/u/83725722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Franriquelme4"><b>Francisco Riquelme</b></a><br><sub>&#64;Franriquelme4</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">42</td>
 <td><sub>Capiata , Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">171</td>
+<td align="right">172</td>
 <td><a href="https://github.com/delamente"><img src="https://avatars.githubusercontent.com/u/68790743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delamente"><b>Alexis Amir Giubi</b></a><br><sub>&#64;delamente</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">40</td>
 <td><sub>Paraguay - Asunción</sub></td>
 </tr>
 <tr>
-<td align="right">172</td>
+<td align="right">173</td>
 <td><a href="https://github.com/roskoff"><img src="https://avatars.githubusercontent.com/u/25438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roskoff"><b>Eliseo Ocampos</b></a><br><sub>&#64;roskoff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">38</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">173</td>
+<td align="right">174</td>
 <td><a href="https://github.com/gustav018"><img src="https://avatars.githubusercontent.com/u/15706403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustav018"><b>Gustavo Fleitas</b></a><br><sub>&#64;gustav018</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">37</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">174</td>
+<td align="right">175</td>
 <td><a href="https://github.com/AlexArce2000"><img src="https://avatars.githubusercontent.com/u/102830420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexArce2000"><b>Alexis Arce</b></a><br><sub>&#64;AlexArce2000</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">35</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">175</td>
+<td align="right">176</td>
 <td><a href="https://github.com/bartivs"><img src="https://avatars.githubusercontent.com/u/30963148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartivs"><b>Oscar Bartolome Valdez Sarubbi</b></a><br><sub>&#64;bartivs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">33</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">176</td>
+<td align="right">177</td>
 <td><a href="https://github.com/DaniloMereles"><img src="https://avatars.githubusercontent.com/u/69942150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaniloMereles"><b>Danilo Mereles</b></a><br><sub>&#64;DaniloMereles</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">32</td>
 <td><sub>Encarnacion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">177</td>
+<td align="right">178</td>
 <td><a href="https://github.com/eemilianomiranda"><img src="https://avatars.githubusercontent.com/u/119908101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eemilianomiranda"><b>Emiliano Miranda</b></a><br><sub>&#64;eemilianomiranda</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">25</td>
 <td><sub>Encarnacion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">178</td>
+<td align="right">179</td>
 <td><a href="https://github.com/marcelocuba10"><img src="https://avatars.githubusercontent.com/u/67807919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelocuba10"><b>Marcelo Cuba</b></a><br><sub>&#64;marcelocuba10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">24</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">179</td>
+<td align="right">180</td>
 <td><a href="https://github.com/AlanRuiz01"><img src="https://avatars.githubusercontent.com/u/91106421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlanRuiz01"><b>Alan Ruiz</b></a><br><sub>&#64;AlanRuiz01</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">23</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">180</td>
+<td align="right">181</td>
 <td><a href="https://github.com/nbenitz"><img src="https://avatars.githubusercontent.com/u/8961724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbenitz"><b>Néstor Benítez</b></a><br><sub>&#64;nbenitz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Coronel Oviedo, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">181</td>
+<td align="right">182</td>
 <td><a href="https://github.com/dannyverm"><img src="https://avatars.githubusercontent.com/u/69257644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannyverm"><b>Dani Veron</b></a><br><sub>&#64;dannyverm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">21</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">182</td>
+<td align="right">183</td>
 <td><a href="https://github.com/waytooeasy"><img src="https://avatars.githubusercontent.com/u/67506785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waytooeasy"><b>waytooeasy</b></a><br><sub>&#64;waytooeasy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
+<td align="right">184</td>
 <td><a href="https://github.com/aodlfvelarde"><img src="https://avatars.githubusercontent.com/u/129921638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aodlfvelarde"><b>Adolfo Velarde</b></a><br><sub>&#64;aodlfvelarde</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">184</td>
+<td align="right">185</td>
 <td><a href="https://github.com/joseiba"><img src="https://avatars.githubusercontent.com/u/55365359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joseiba"><b>Jose Ibañez</b></a><br><sub>&#64;joseiba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">186</td>
 <td><a href="https://github.com/acner999"><img src="https://avatars.githubusercontent.com/u/160486305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acner999"><b>Acner Pinazo</b></a><br><sub>&#64;acner999</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">187</td>
 <td><a href="https://github.com/casco-albert"><img src="https://avatars.githubusercontent.com/u/143750781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/casco-albert"><b>Alberto Casco</b></a><br><sub>&#64;casco-albert</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>Ciuadad del Este, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">188</td>
 <td><a href="https://github.com/Ing-chuck"><img src="https://avatars.githubusercontent.com/u/8847789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ing-chuck"><b>Jose Chavez</b></a><br><sub>&#64;Ing-chuck</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">189</td>
 <td><a href="https://github.com/AngelCub"><img src="https://avatars.githubusercontent.com/u/151705480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelCub"><b>Angel Vera Cubilla</b></a><br><sub>&#64;AngelCub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
+<td align="right">190</td>
+<td><a href="https://github.com/CarlosrGarciab"><img src="https://avatars.githubusercontent.com/u/143222117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlosrGarciab"><b>Carlos René García Balladares</b></a><br><sub>&#64;CarlosrGarciab</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">17</td>
+<td><sub>Paraguay, Asunción</sub></td>
+</tr>
+<tr>
+<td align="right">191</td>
 <td><a href="https://github.com/marfig"><img src="https://avatars.githubusercontent.com/u/6665282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marfig"><b>marfig</b></a><br><sub>&#64;marfig</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>San Lorenzo, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">190</td>
+<td align="right">192</td>
 <td><a href="https://github.com/martintamay"><img src="https://avatars.githubusercontent.com/u/23505919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martintamay"><b>Martín Tamay</b></a><br><sub>&#64;martintamay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">191</td>
+<td align="right">193</td>
 <td><a href="https://github.com/alejandrafrancog"><img src="https://avatars.githubusercontent.com/u/118094313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandrafrancog"><b>Alejandra Mariángel Franco González</b></a><br><sub>&#64;alejandrafrancog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">192</td>
-<td><a href="https://github.com/CarlosrGarciab"><img src="https://avatars.githubusercontent.com/u/143222117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlosrGarciab"><b>Carlos René García Balladares</b></a><br><sub>&#64;CarlosrGarciab</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">16</td>
-<td><sub>Paraguay, Asunción</sub></td>
-</tr>
-<tr>
-<td align="right">193</td>
+<td align="right">194</td>
 <td><a href="https://github.com/Alice0693"><img src="https://avatars.githubusercontent.com/u/222462733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alice0693"><b>Alicia Segovia</b></a><br><sub>&#64;Alice0693</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">194</td>
+<td align="right">195</td>
 <td><a href="https://github.com/giaaugarte"><img src="https://avatars.githubusercontent.com/u/150762447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giaaugarte"><b>Giannina Ugarte</b></a><br><sub>&#64;giaaugarte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Asuncion,Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">195</td>
+<td align="right">196</td>
 <td><a href="https://github.com/lucasyoboy"><img src="https://avatars.githubusercontent.com/u/67701018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucasyoboy"><b>Lucas Heidebrecht Penner</b></a><br><sub>&#64;lucasyoboy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">196</td>
+<td align="right">197</td>
 <td><a href="https://github.com/ronaldgal"><img src="https://avatars.githubusercontent.com/u/140562562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronaldgal"><b>Ronald Britez</b></a><br><sub>&#64;ronaldgal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">197</td>
+<td align="right">198</td>
 <td><a href="https://github.com/sebastianzehner"><img src="https://avatars.githubusercontent.com/u/174195879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastianzehner"><b>Sebastian Zehner</b></a><br><sub>&#64;sebastianzehner</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">198</td>
+<td align="right">199</td>
 <td><a href="https://github.com/andresgfuente"><img src="https://avatars.githubusercontent.com/u/89053781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresgfuente"><b>Andres Gomez de la Fuente</b></a><br><sub>&#64;andresgfuente</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">200</td>
 <td><a href="https://github.com/angyadorno"><img src="https://avatars.githubusercontent.com/u/20617411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angyadorno"><b>Angelica Adorno</b></a><br><sub>&#64;angyadorno</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">201</td>
 <td><a href="https://github.com/cesarpatino7"><img src="https://avatars.githubusercontent.com/u/146987049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cesarpatino7"><b>Patiño Vera César David</b></a><br><sub>&#64;cesarpatino7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">202</td>
 <td><a href="https://github.com/diegodov"><img src="https://avatars.githubusercontent.com/u/115510449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegodov"><b>diegodov</b></a><br><sub>&#64;diegodov</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><a href="https://github.com/JavierS084"><img src="https://avatars.githubusercontent.com/u/49078126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JavierS084"><b>Javier Sánchez</b></a><br><sub>&#64;JavierS084</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Encarnacion-Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">203</td>
-<td><a href="https://github.com/arields-py"><img src="https://avatars.githubusercontent.com/u/167014868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arields-py"><b>arields</b></a><br><sub>&#64;arields-py</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">12</td>
-<td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">204</td>
@@ -1493,308 +1493,308 @@
 </tr>
 <tr>
 <td align="right">211</td>
+<td><a href="https://github.com/arields-py"><img src="https://avatars.githubusercontent.com/u/167014868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arields-py"><b>arields</b></a><br><sub>&#64;arields-py</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">11</td>
+<td><sub>Asuncion, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">212</td>
 <td><a href="https://github.com/FrancoSoilan-DEV"><img src="https://avatars.githubusercontent.com/u/217772637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancoSoilan-DEV"><b>Franco Soilan</b></a><br><sub>&#64;FrancoSoilan-DEV</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Asunción, Paraguay 🇵🇾</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">213</td>
 <td><a href="https://github.com/alamgbs"><img src="https://avatars.githubusercontent.com/u/109117620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alamgbs"><b>Alam B. Salgado</b></a><br><sub>&#64;alamgbs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">214</td>
 <td><a href="https://github.com/robertdmr"><img src="https://avatars.githubusercontent.com/u/70726233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertdmr"><b>RobertM</b></a><br><sub>&#64;robertdmr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">215</td>
 <td><a href="https://github.com/romyro22"><img src="https://avatars.githubusercontent.com/u/22295900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romyro22"><b>Romina Rotela</b></a><br><sub>&#64;romyro22</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">216</td>
 <td><a href="https://github.com/todoescapeivan"><img src="https://avatars.githubusercontent.com/u/210538677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/todoescapeivan"><b>todoescapeivan</b></a><br><sub>&#64;todoescapeivan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">217</td>
 <td><a href="https://github.com/ArielG100"><img src="https://avatars.githubusercontent.com/u/54652541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielG100"><b>Ariel Garcia</b></a><br><sub>&#64;ArielG100</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">218</td>
 <td><a href="https://github.com/eliasedgar99"><img src="https://avatars.githubusercontent.com/u/21276618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliasedgar99"><b>Edgar Elias</b></a><br><sub>&#64;eliasedgar99</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">219</td>
 <td><a href="https://github.com/favillar16"><img src="https://avatars.githubusercontent.com/u/88635093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/favillar16"><b>Fabrizio Villar</b></a><br><sub>&#64;favillar16</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Coronel Oviedo, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">219</td>
+<td align="right">220</td>
 <td><a href="https://github.com/jaqnya"><img src="https://avatars.githubusercontent.com/u/35423296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaqnya"><b>José Acuña</b></a><br><sub>&#64;jaqnya</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">220</td>
+<td align="right">221</td>
 <td><a href="https://github.com/mavirc"><img src="https://avatars.githubusercontent.com/u/183554299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mavirc"><b>Maria Victoria Riveros Cano</b></a><br><sub>&#64;mavirc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">221</td>
+<td align="right">222</td>
 <td><a href="https://github.com/robert-salinas"><img src="https://avatars.githubusercontent.com/u/129564052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robert-salinas"><b>Robert Salinas</b></a><br><sub>&#64;robert-salinas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">223</td>
 <td><a href="https://github.com/ThianR"><img src="https://avatars.githubusercontent.com/u/222518649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThianR"><b>ThianR</b></a><br><sub>&#64;ThianR</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Capiatá,Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">224</td>
 <td><a href="https://github.com/acostadlucas"><img src="https://avatars.githubusercontent.com/u/88989607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acostadlucas"><b>Lucas</b></a><br><sub>&#64;acostadlucas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">225</td>
 <td><a href="https://github.com/Ajacxk"><img src="https://avatars.githubusercontent.com/u/40832877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ajacxk"><b>Carlos Ariel Chávez</b></a><br><sub>&#64;Ajacxk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">226</td>
 <td><a href="https://github.com/AlfaroT"><img src="https://avatars.githubusercontent.com/u/231385884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlfaroT"><b>Mauricio Nicolas Alfaro Torres</b></a><br><sub>&#64;AlfaroT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">226</td>
+<td align="right">227</td>
 <td><a href="https://github.com/authmati"><img src="https://avatars.githubusercontent.com/u/138539340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/authmati"><b>Mati</b></a><br><sub>&#64;authmati</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">227</td>
-<td><a href="https://github.com/MarceloPY722"><img src="https://avatars.githubusercontent.com/u/114116032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarceloPY722"><b>MarkDev722</b></a><br><sub>&#64;MarceloPY722</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Capiata Paraguay</sub></td>
-</tr>
-<tr>
 <td align="right">228</td>
-<td><a href="https://github.com/perrokaure"><img src="https://avatars.githubusercontent.com/u/39927544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perrokaure"><b>NICO&#95;GX</b></a><br><sub>&#64;perrokaure</sub></td>
+<td><a href="https://github.com/gusriosromero"><img src="https://avatars.githubusercontent.com/u/5255714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusriosromero"><b>Gustavo Rios Romero</b></a><br><sub>&#64;gusriosromero</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">229</td>
+<td><a href="https://github.com/MarceloPY722"><img src="https://avatars.githubusercontent.com/u/114116032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarceloPY722"><b>MarkDev722</b></a><br><sub>&#64;MarceloPY722</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">8</td>
+<td><sub>Capiata Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">230</td>
+<td><a href="https://github.com/perrokaure"><img src="https://avatars.githubusercontent.com/u/39927544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perrokaure"><b>NICO&#95;GX</b></a><br><sub>&#64;perrokaure</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">8</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">231</td>
 <td><a href="https://github.com/sannicosan"><img src="https://avatars.githubusercontent.com/u/53920889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannicosan"><b>Nicolás Sánchez</b></a><br><sub>&#64;sannicosan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">230</td>
+<td align="right">232</td>
 <td><a href="https://github.com/Thesadboypy"><img src="https://avatars.githubusercontent.com/u/64992686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thesadboypy"><b>Thesadboypy</b></a><br><sub>&#64;Thesadboypy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Ciudad del Este - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">231</td>
+<td align="right">233</td>
 <td><a href="https://github.com/adamnunez96"><img src="https://avatars.githubusercontent.com/u/83050566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamnunez96"><b>Adam Núñez</b></a><br><sub>&#64;adamnunez96</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">232</td>
+<td align="right">234</td>
 <td><a href="https://github.com/alangwynn"><img src="https://avatars.githubusercontent.com/u/83969700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alangwynn"><b>Alan Gwynn</b></a><br><sub>&#64;alangwynn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Paraguay, Asuncion</sub></td>
 </tr>
 <tr>
-<td align="right">233</td>
+<td align="right">235</td>
 <td><a href="https://github.com/alvarodure"><img src="https://avatars.githubusercontent.com/u/72114981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarodure"><b>Álvaro Duré</b></a><br><sub>&#64;alvarodure</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">234</td>
+<td align="right">236</td>
 <td><a href="https://github.com/AnahiCandia"><img src="https://avatars.githubusercontent.com/u/143009077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnahiCandia"><b>Anahi Candia S.</b></a><br><sub>&#64;AnahiCandia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Hernandarias, Alto Paraná, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">235</td>
+<td align="right">237</td>
 <td><a href="https://github.com/fabrizioarriolamedina-gif"><img src="https://avatars.githubusercontent.com/u/272262384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabrizioarriolamedina-gif"><b>Fabrizio Arriola</b></a><br><sub>&#64;fabrizioarriolamedina-gif</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Paraguay, Asuncion</sub></td>
 </tr>
 <tr>
-<td align="right">236</td>
-<td><a href="https://github.com/gusriosromero"><img src="https://avatars.githubusercontent.com/u/5255714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusriosromero"><b>Gustavo Rios Romero</b></a><br><sub>&#64;gusriosromero</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">237</td>
+<td align="right">238</td>
 <td><a href="https://github.com/marior102"><img src="https://avatars.githubusercontent.com/u/119633101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marior102"><b>Mario Rodriguez</b></a><br><sub>&#64;marior102</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">238</td>
+<td align="right">239</td>
 <td><a href="https://github.com/Somnus-py"><img src="https://avatars.githubusercontent.com/u/104080277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Somnus-py"><b>Juanfer Dominguez</b></a><br><sub>&#64;Somnus-py</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Asunción - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">239</td>
+<td align="right">240</td>
 <td><a href="https://github.com/1ucas1eguizam0n"><img src="https://avatars.githubusercontent.com/u/156928996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1ucas1eguizam0n"><b>Lucas Leguizamon</b></a><br><sub>&#64;1ucas1eguizam0n</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>San Juan Bautista, Misiones - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">240</td>
+<td align="right">241</td>
 <td><a href="https://github.com/ablishek"><img src="https://avatars.githubusercontent.com/u/12589654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ablishek"><b>Abhishek Shah</b></a><br><sub>&#64;ablishek</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">241</td>
+<td align="right">242</td>
 <td><a href="https://github.com/AlanFn"><img src="https://avatars.githubusercontent.com/u/142848174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlanFn"><b>Alan Fabricio Nuñez Vera</b></a><br><sub>&#64;AlanFn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">242</td>
+<td align="right">243</td>
 <td><a href="https://github.com/alexandresilvaaa"><img src="https://avatars.githubusercontent.com/u/79987544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandresilvaaa"><b>Alexandre Lobato</b></a><br><sub>&#64;alexandresilvaaa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">244</td>
 <td><a href="https://github.com/alexsto03ckel"><img src="https://avatars.githubusercontent.com/u/137401369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexsto03ckel"><b>Alex Stockel</b></a><br><sub>&#64;alexsto03ckel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">245</td>
 <td><a href="https://github.com/AntEDra"><img src="https://avatars.githubusercontent.com/u/50809386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntEDra"><b>Anthony Drake</b></a><br><sub>&#64;AntEDra</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">246</td>
 <td><a href="https://github.com/arturoestigarribia"><img src="https://avatars.githubusercontent.com/u/43422791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturoestigarribia"><b>Arturo Estigarribia</b></a><br><sub>&#64;arturoestigarribia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">247</td>
 <td><a href="https://github.com/azuaga7"><img src="https://avatars.githubusercontent.com/u/247460988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azuaga7"><b>Jose Azuaga</b></a><br><sub>&#64;azuaga7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">247</td>
+<td align="right">248</td>
 <td><a href="https://github.com/baezsoft"><img src="https://avatars.githubusercontent.com/u/128924849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baezsoft"><b>BaezSoft</b></a><br><sub>&#64;baezsoft</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">248</td>
+<td align="right">249</td>
 <td><a href="https://github.com/donapy"><img src="https://avatars.githubusercontent.com/u/93212466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donapy"><b>Donato G.</b></a><br><sub>&#64;donapy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">249</td>
+<td align="right">250</td>
 <td><a href="https://github.com/EnriqueRiosChyrnia"><img src="https://avatars.githubusercontent.com/u/59805981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnriqueRiosChyrnia"><b>Enrique Emmanuel Rios Chyrnia</b></a><br><sub>&#64;EnriqueRiosChyrnia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">251</td>
 <td><a href="https://github.com/ferregon"><img src="https://avatars.githubusercontent.com/u/45715881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferregon"><b>Javier Ferreira</b></a><br><sub>&#64;ferregon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">252</td>
 <td><a href="https://github.com/martinsalcedoapps"><img src="https://avatars.githubusercontent.com/u/44856535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinsalcedoapps"><b>Martin Salcedo</b></a><br><sub>&#64;martinsalcedoapps</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">253</td>
 <td><a href="https://github.com/rodrigo-ponce"><img src="https://avatars.githubusercontent.com/u/94070727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigo-ponce"><b>Rodrigo Ponce</b></a><br><sub>&#64;rodrigo-ponce</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">253</td>
-<td><a href="https://github.com/14eagle"><img src="https://avatars.githubusercontent.com/u/208962905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/14eagle"><b>Matias Dev</b></a><br><sub>&#64;14eagle</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
 <td align="right">254</td>
-<td><a href="https://github.com/4l3dx"><img src="https://avatars.githubusercontent.com/u/40345746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4l3dx"><b>4l3dx</b></a><br><sub>&#64;4l3dx</sub></td>
+<td><a href="https://github.com/14eagle"><img src="https://avatars.githubusercontent.com/u/208962905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/14eagle"><b>Matias Dev</b></a><br><sub>&#64;14eagle</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Paraguay</sub></td>
@@ -1815,192 +1815,192 @@
 </tr>
 <tr>
 <td align="right">257</td>
-<td><a href="https://github.com/Agustin354"><img src="https://avatars.githubusercontent.com/u/110421147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agustin354"><b>Agustin Gonzalez</b></a><br><sub>&#64;Agustin354</sub></td>
+<td><a href="https://github.com/adriansauer"><img src="https://avatars.githubusercontent.com/u/60236462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriansauer"><b>Adrian Sauer</b></a><br><sub>&#64;adriansauer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">258</td>
+<td><a href="https://github.com/Agustin354"><img src="https://avatars.githubusercontent.com/u/110421147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agustin354"><b>Agustin Gonzalez</b></a><br><sub>&#64;Agustin354</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">259</td>
 <td><a href="https://github.com/AldoAlfredo"><img src="https://avatars.githubusercontent.com/u/72360010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AldoAlfredo"><b>Aldo Torrecilla</b></a><br><sub>&#64;AldoAlfredo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Asuncion - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">260</td>
 <td><a href="https://github.com/alejandroportillo-py"><img src="https://avatars.githubusercontent.com/u/262000425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandroportillo-py"><b>Alejandro Portillo</b></a><br><sub>&#64;alejandroportillo-py</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">261</td>
 <td><a href="https://github.com/alpaoli433-jpg"><img src="https://avatars.githubusercontent.com/u/307187542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alpaoli433-jpg"><b>Alvaro Paoli Sotelo</b></a><br><sub>&#64;alpaoli433-jpg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Caacupé, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">261</td>
+<td align="right">262</td>
 <td><a href="https://github.com/AndreSelfless"><img src="https://avatars.githubusercontent.com/u/180892349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreSelfless"><b>Andres Ferreira</b></a><br><sub>&#64;AndreSelfless</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">262</td>
+<td align="right">263</td>
 <td><a href="https://github.com/AndresLedesma00123"><img src="https://avatars.githubusercontent.com/u/124077494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndresLedesma00123"><b>AndrewL</b></a><br><sub>&#64;AndresLedesma00123</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">263</td>
+<td align="right">264</td>
+<td><a href="https://github.com/AttaRocco"><img src="https://avatars.githubusercontent.com/u/164903128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AttaRocco"><b>Rocco Attademo</b></a><br><sub>&#64;AttaRocco</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Asuncion, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">265</td>
 <td><a href="https://github.com/avillalbavv"><img src="https://avatars.githubusercontent.com/u/228408889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avillalbavv"><b>Alejandro Jeremias Villalba Vega</b></a><br><sub>&#64;avillalbavv</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">264</td>
+<td align="right">266</td>
 <td><a href="https://github.com/B-CX"><img src="https://avatars.githubusercontent.com/u/88257213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B-CX"><b>Bruno Candia (BCX)</b></a><br><sub>&#64;B-CX</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">265</td>
+<td align="right">267</td>
 <td><a href="https://github.com/bebeto23"><img src="https://avatars.githubusercontent.com/u/119893861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bebeto23"><b>Eladio Torales</b></a><br><sub>&#64;bebeto23</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">266</td>
+<td align="right">268</td>
 <td><a href="https://github.com/gussq"><img src="https://avatars.githubusercontent.com/u/167815885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gussq"><b>&#95;Gussq</b></a><br><sub>&#64;gussq</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">267</td>
+<td align="right">269</td>
 <td><a href="https://github.com/locodxd"><img src="https://avatars.githubusercontent.com/u/151794620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/locodxd"><b>Juan Manuel Acosta Ramírez</b></a><br><sub>&#64;locodxd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">268</td>
+<td align="right">270</td>
 <td><a href="https://github.com/MarcMarTG"><img src="https://avatars.githubusercontent.com/u/185615797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcMarTG"><b>Marcos Alejandro Martínez Gaona</b></a><br><sub>&#64;MarcMarTG</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">269</td>
+<td align="right">271</td>
 <td><a href="https://github.com/rik44r"><img src="https://avatars.githubusercontent.com/u/133175106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rik44r"><b>Ricardo Muñoz</b></a><br><sub>&#64;rik44r</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>San Lorenzo, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">272</td>
 <td><a href="https://github.com/sebalopez1611"><img src="https://avatars.githubusercontent.com/u/81757481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebalopez1611"><b>Sebas</b></a><br><sub>&#64;sebalopez1611</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">271</td>
+<td align="right">273</td>
 <td><a href="https://github.com/stefan-sedlak"><img src="https://avatars.githubusercontent.com/u/5908540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefan-sedlak"><b>Stefan Sedlak</b></a><br><sub>&#64;stefan-sedlak</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">272</td>
+<td align="right">274</td>
 <td><a href="https://github.com/zothifX"><img src="https://avatars.githubusercontent.com/u/107172051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zothifX"><b>Mauri</b></a><br><sub>&#64;zothifX</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">273</td>
-<td><a href="https://github.com/adriansauer"><img src="https://avatars.githubusercontent.com/u/60236462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriansauer"><b>Adrian Sauer</b></a><br><sub>&#64;adriansauer</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">274</td>
+<td align="right">275</td>
 <td><a href="https://github.com/albie-89"><img src="https://avatars.githubusercontent.com/u/74222930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albie-89"><b>Alba O.</b></a><br><sub>&#64;albie-89</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">275</td>
+<td align="right">276</td>
 <td><a href="https://github.com/alejandromlzz"><img src="https://avatars.githubusercontent.com/u/219572601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandromlzz"><b>Alejandro Melgarejo</b></a><br><sub>&#64;alejandromlzz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">276</td>
+<td align="right">277</td>
 <td><a href="https://github.com/alexismorinigo"><img src="https://avatars.githubusercontent.com/u/94861450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexismorinigo"><b>Alexis Morinigo</b></a><br><sub>&#64;alexismorinigo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ciudad del Este, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">277</td>
+<td align="right">278</td>
 <td><a href="https://github.com/alexsaynt"><img src="https://avatars.githubusercontent.com/u/103153782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexsaynt"><b>Alejandro Agüero</b></a><br><sub>&#64;alexsaynt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>San Antonio, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">278</td>
+<td align="right">279</td>
 <td><a href="https://github.com/AlfonsoMedina"><img src="https://avatars.githubusercontent.com/u/10390344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlfonsoMedina"><b>Alfonso Medina</b></a><br><sub>&#64;AlfonsoMedina</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Asuncion - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">279</td>
+<td align="right">280</td>
 <td><a href="https://github.com/anderkennedy"><img src="https://avatars.githubusercontent.com/u/57116655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anderkennedy"><b>Mark</b></a><br><sub>&#64;anderkennedy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>San Lorenzo Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">280</td>
+<td align="right">281</td>
 <td><a href="https://github.com/AntIns01"><img src="https://avatars.githubusercontent.com/u/110687301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntIns01"><b>Antonio Insfran</b></a><br><sub>&#64;AntIns01</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">281</td>
+<td align="right">282</td>
 <td><a href="https://github.com/atakasuki"><img src="https://avatars.githubusercontent.com/u/79166680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atakasuki"><b>Dany Ferreira</b></a><br><sub>&#64;atakasuki</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">282</td>
+<td align="right">283</td>
 <td><a href="https://github.com/ATellez22"><img src="https://avatars.githubusercontent.com/u/61438075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ATellez22"><b>Sawgore</b></a><br><sub>&#64;ATellez22</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">283</td>
-<td><a href="https://github.com/AttaRocco"><img src="https://avatars.githubusercontent.com/u/164903128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AttaRocco"><b>Rocco Attademo</b></a><br><sub>&#64;AttaRocco</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">284</td>
@@ -2018,168 +2018,168 @@
 </tr>
 <tr>
 <td align="right">286</td>
+<td><a href="https://github.com/Juan-Gonzalez-M"><img src="https://avatars.githubusercontent.com/u/190649543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juan-Gonzalez-M"><b>Juan Manuel Gonzalez Masulli</b></a><br><sub>&#64;Juan-Gonzalez-M</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Asunción, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">287</td>
 <td><a href="https://github.com/Rinuxpy"><img src="https://avatars.githubusercontent.com/u/117863223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rinuxpy"><b>Rinux</b></a><br><sub>&#64;Rinuxpy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ciudad del Este, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">287</td>
+<td align="right">288</td>
 <td><a href="https://github.com/SebasVazquez"><img src="https://avatars.githubusercontent.com/u/152028470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebasVazquez"><b>Sebastian Vazquez</b></a><br><sub>&#64;SebasVazquez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">288</td>
+<td align="right">289</td>
 <td><a href="https://github.com/Agustina-Ponce"><img src="https://avatars.githubusercontent.com/u/216639172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agustina-Ponce"><b>A6U5T1NA P0NC3</b></a><br><sub>&#64;Agustina-Ponce</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">289</td>
+<td align="right">290</td>
 <td><a href="https://github.com/alandlopezg"><img src="https://avatars.githubusercontent.com/u/136729338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alandlopezg"><b>Alan Lopez</b></a><br><sub>&#64;alandlopezg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Asunción, Paraguay.</sub></td>
 </tr>
 <tr>
-<td align="right">290</td>
+<td align="right">291</td>
 <td><a href="https://github.com/alanlezcanod"><img src="https://avatars.githubusercontent.com/u/256147987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanlezcanod"><b>Alan Lezcano</b></a><br><sub>&#64;alanlezcanod</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">291</td>
+<td align="right">292</td>
 <td><a href="https://github.com/AlcidesGonzalezR"><img src="https://avatars.githubusercontent.com/u/163701095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlcidesGonzalezR"><b>Alcides González</b></a><br><sub>&#64;AlcidesGonzalezR</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">292</td>
+<td align="right">293</td>
 <td><a href="https://github.com/alex-arce-dev"><img src="https://avatars.githubusercontent.com/u/256636726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alex-arce-dev"><b>alex dev</b></a><br><sub>&#64;alex-arce-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">293</td>
+<td align="right">294</td>
 <td><a href="https://github.com/alexisirala94"><img src="https://avatars.githubusercontent.com/u/54634137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexisirala94"><b>Alexis Irala Insfran</b></a><br><sub>&#64;alexisirala94</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">294</td>
+<td align="right">295</td>
 <td><a href="https://github.com/alternapy"><img src="https://avatars.githubusercontent.com/u/108440599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alternapy"><b>Derlis Gonzalez</b></a><br><sub>&#64;alternapy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">295</td>
+<td align="right">296</td>
 <td><a href="https://github.com/alvatec"><img src="https://avatars.githubusercontent.com/u/77040891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvatec"><b>gustavo</b></a><br><sub>&#64;alvatec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>san lorenzo, paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">296</td>
+<td align="right">297</td>
 <td><a href="https://github.com/Anahidu"><img src="https://avatars.githubusercontent.com/u/222330314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anahidu"><b>Andrea Duarte</b></a><br><sub>&#64;Anahidu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">297</td>
+<td align="right">298</td>
 <td><a href="https://github.com/andrea-servin"><img src="https://avatars.githubusercontent.com/u/81499947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrea-servin"><b>andrea-servin</b></a><br><sub>&#64;andrea-servin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Encarnación - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">298</td>
+<td align="right">299</td>
 <td><a href="https://github.com/Andresleetter"><img src="https://avatars.githubusercontent.com/u/195150039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andresleetter"><b>Andres Gomez</b></a><br><sub>&#64;Andresleetter</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">299</td>
+<td align="right">300</td>
 <td><a href="https://github.com/AntaresAK47"><img src="https://avatars.githubusercontent.com/u/79626221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntaresAK47"><b>Antares Alessio W. C.</b></a><br><sub>&#64;AntaresAK47</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">300</td>
+<td align="right">301</td>
 <td><a href="https://github.com/ArbusGod"><img src="https://avatars.githubusercontent.com/u/56436948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArbusGod"><b>José Agustín Ruiz Cabrera</b></a><br><sub>&#64;ArbusGod</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">301</td>
+<td align="right">302</td>
 <td><a href="https://github.com/ArielSchultz"><img src="https://avatars.githubusercontent.com/u/90053344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielSchultz"><b>Ariel&#95;Schultz</b></a><br><sub>&#64;ArielSchultz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Luque, Central, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">302</td>
+<td align="right">303</td>
 <td><a href="https://github.com/Arsha7"><img src="https://avatars.githubusercontent.com/u/113846644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arsha7"><b>JBenitezCuquejo</b></a><br><sub>&#64;Arsha7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">303</td>
+<td align="right">304</td>
 <td><a href="https://github.com/arturojeich"><img src="https://avatars.githubusercontent.com/u/72317715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturojeich"><b>Arturo Jara</b></a><br><sub>&#64;arturojeich</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>San Lorenzo, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">304</td>
+<td align="right">305</td>
 <td><a href="https://github.com/ayelenvera"><img src="https://avatars.githubusercontent.com/u/181534682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayelenvera"><b>Ayelen Vera</b></a><br><sub>&#64;ayelenvera</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">305</td>
+<td align="right">306</td>
 <td><a href="https://github.com/carissimo07"><img src="https://avatars.githubusercontent.com/u/54000223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carissimo07"><b>Alejandro Carissimo</b></a><br><sub>&#64;carissimo07</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">306</td>
+<td align="right">307</td>
 <td><a href="https://github.com/carlitox89py"><img src="https://avatars.githubusercontent.com/u/6624440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlitox89py"><b>Carlos Patiño</b></a><br><sub>&#64;carlitox89py</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">307</td>
+<td align="right">308</td>
 <td><a href="https://github.com/cyberpunkpy"><img src="https://avatars.githubusercontent.com/u/183992277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberpunkpy"><b>alexander</b></a><br><sub>&#64;cyberpunkpy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">308</td>
-<td><a href="https://github.com/DanielTalavera1307"><img src="https://avatars.githubusercontent.com/u/223864831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielTalavera1307"><b>DanTal1307</b></a><br><sub>&#64;DanielTalavera1307</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
 <td align="right">309</td>
-<td><a href="https://github.com/Draggypy"><img src="https://avatars.githubusercontent.com/u/187053661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Draggypy"><b>Gianni E.</b></a><br><sub>&#64;Draggypy</sub></td>
+<td><a href="https://github.com/DanielTalavera1307"><img src="https://avatars.githubusercontent.com/u/223864831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielTalavera1307"><b>DanTal1307</b></a><br><sub>&#64;DanielTalavera1307</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
@@ -2263,255 +2263,255 @@
 </tr>
 <tr>
 <td align="right">321</td>
+<td><a href="https://github.com/saulnownowindie"><img src="https://avatars.githubusercontent.com/u/299392945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saulnownowindie"><b>Saúl González</b></a><br><sub>&#64;saulnownowindie</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Horqueta, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">322</td>
 <td><a href="https://github.com/SebasuGD"><img src="https://avatars.githubusercontent.com/u/186201207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebasuGD"><b>Sebasu</b></a><br><sub>&#64;SebasuGD</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
+<td align="right">323</td>
 <td><a href="https://github.com/wooowpy-ai"><img src="https://avatars.githubusercontent.com/u/236927005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wooowpy-ai"><b>wooow py</b></a><br><sub>&#64;wooowpy-ai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">323</td>
+<td align="right">324</td>
 <td><a href="https://github.com/1010cesar"><img src="https://avatars.githubusercontent.com/u/183887899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1010cesar"><b>Cesar</b></a><br><sub>&#64;1010cesar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Canindeyu nueva esperanza paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">324</td>
+<td align="right">325</td>
 <td><a href="https://github.com/1855357"><img src="https://avatars.githubusercontent.com/u/80365042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1855357"><b>Victor Candia</b></a><br><sub>&#64;1855357</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Villarrica - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">325</td>
+<td align="right">326</td>
 <td><a href="https://github.com/21fervillalbag"><img src="https://avatars.githubusercontent.com/u/61202034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/21fervillalbag"><b>Fernando Villalba</b></a><br><sub>&#64;21fervillalbag</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">326</td>
+<td align="right">327</td>
 <td><a href="https://github.com/781860celeste"><img src="https://avatars.githubusercontent.com/u/98889273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/781860celeste"><b>&#64;Celeste&#95;Edith</b></a><br><sub>&#64;781860celeste</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">327</td>
+<td align="right">328</td>
 <td><a href="https://github.com/aallende94"><img src="https://avatars.githubusercontent.com/u/72399163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aallende94"><b>aallende</b></a><br><sub>&#64;aallende94</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">328</td>
+<td align="right">329</td>
 <td><a href="https://github.com/aavmzza-v94"><img src="https://avatars.githubusercontent.com/u/277508469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aavmzza-v94"><b>Agustin Villarreal</b></a><br><sub>&#64;aavmzza-v94</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>San Lorenzo, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">329</td>
+<td align="right">330</td>
 <td><a href="https://github.com/ABordon"><img src="https://avatars.githubusercontent.com/u/67333701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABordon"><b>Andres Bordon</b></a><br><sub>&#64;ABordon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">330</td>
+<td align="right">331</td>
 <td><a href="https://github.com/ACristald0"><img src="https://avatars.githubusercontent.com/u/97709962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACristald0"><b>ACristaldo</b></a><br><sub>&#64;ACristald0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Asuncion,Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">331</td>
+<td align="right">332</td>
 <td><a href="https://github.com/AleCandiaOktana"><img src="https://avatars.githubusercontent.com/u/97185948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleCandiaOktana"><b>Alejandro Candia</b></a><br><sub>&#64;AleCandiaOktana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">332</td>
+<td align="right">333</td>
 <td><a href="https://github.com/aleferres"><img src="https://avatars.githubusercontent.com/u/99542042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleferres"><b>Alejandro Ferrés</b></a><br><sub>&#64;aleferres</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">333</td>
+<td align="right">334</td>
 <td><a href="https://github.com/alegenovesi"><img src="https://avatars.githubusercontent.com/u/6819692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alegenovesi"><b>alegenovesi</b></a><br><sub>&#64;alegenovesi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">334</td>
+<td align="right">335</td>
 <td><a href="https://github.com/aleksei-zheretintsev"><img src="https://avatars.githubusercontent.com/u/343124674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleksei-zheretintsev"><b>Aleksei Zheretintsev</b></a><br><sub>&#64;aleksei-zheretintsev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">335</td>
+<td align="right">336</td>
 <td><a href="https://github.com/AleNakaPe"><img src="https://avatars.githubusercontent.com/u/186720961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleNakaPe"><b>Alejandro Carmelo Tadashi Peralta Nakayama</b></a><br><sub>&#64;AleNakaPe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Salto del Guaira, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">336</td>
+<td align="right">337</td>
 <td><a href="https://github.com/alfduca"><img src="https://avatars.githubusercontent.com/u/18432635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfduca"><b>Alfredo Duarte Cabral</b></a><br><sub>&#64;alfduca</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay - Lambaré</sub></td>
 </tr>
 <tr>
-<td align="right">337</td>
+<td align="right">338</td>
 <td><a href="https://github.com/alisrojass"><img src="https://avatars.githubusercontent.com/u/150929406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alisrojass"><b>ALIS</b></a><br><sub>&#64;alisrojass</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">338</td>
+<td align="right">339</td>
 <td><a href="https://github.com/AlvaroRivasDev"><img src="https://avatars.githubusercontent.com/u/219127119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlvaroRivasDev"><b>AlvaritoRivasDev</b></a><br><sub>&#64;AlvaroRivasDev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>San Lorenzo, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">339</td>
+<td align="right">340</td>
 <td><a href="https://github.com/antonyx2016"><img src="https://avatars.githubusercontent.com/u/42977096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonyx2016"><b>Edgar Antonio Estigarribia Alvarez</b></a><br><sub>&#64;antonyx2016</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">340</td>
+<td align="right">341</td>
 <td><a href="https://github.com/apolloparaguay"><img src="https://avatars.githubusercontent.com/u/289076921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apolloparaguay"><b>Apollo Robotics</b></a><br><sub>&#64;apolloparaguay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">341</td>
+<td align="right">342</td>
 <td><a href="https://github.com/asanzdu"><img src="https://avatars.githubusercontent.com/u/157480484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asanzdu"><b>Ale</b></a><br><sub>&#64;asanzdu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">342</td>
+<td align="right">343</td>
 <td><a href="https://github.com/ashb-official"><img src="https://avatars.githubusercontent.com/u/321881883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashb-official"><b>ASHB Technology</b></a><br><sub>&#64;ashb-official</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">343</td>
+<td align="right">344</td>
 <td><a href="https://github.com/atbitsolutions"><img src="https://avatars.githubusercontent.com/u/280871397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atbitsolutions"><b>ATB IT Solutions</b></a><br><sub>&#64;atbitsolutions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">344</td>
+<td align="right">345</td>
 <td><a href="https://github.com/Author-ARK"><img src="https://avatars.githubusercontent.com/u/285246990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Author-ARK"><b>A.R.K.</b></a><br><sub>&#64;Author-ARK</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">345</td>
+<td align="right">346</td>
 <td><a href="https://github.com/av-dmonitor"><img src="https://avatars.githubusercontent.com/u/128407736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/av-dmonitor"><b>Jose Alberto Villalba</b></a><br><sub>&#64;av-dmonitor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">346</td>
+<td align="right">347</td>
 <td><a href="https://github.com/axel-benitez"><img src="https://avatars.githubusercontent.com/u/110740913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axel-benitez"><b>Axel Benítez</b></a><br><sub>&#64;axel-benitez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Asunción, Paraguay.</sub></td>
 </tr>
 <tr>
-<td align="right">347</td>
+<td align="right">348</td>
 <td><a href="https://github.com/baezsanti"><img src="https://avatars.githubusercontent.com/u/126016638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baezsanti"><b>Santiago Adrián Báez Monges</b></a><br><sub>&#64;baezsanti</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Ypacaraí - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">348</td>
+<td align="right">349</td>
 <td><a href="https://github.com/Bluesit"><img src="https://avatars.githubusercontent.com/u/86802703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bluesit"><b>Kevin Giesbrecht</b></a><br><sub>&#64;Bluesit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">349</td>
+<td align="right">350</td>
 <td><a href="https://github.com/brumadodev"><img src="https://avatars.githubusercontent.com/u/172115473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brumadodev"><b>Wagner Braga</b></a><br><sub>&#64;brumadodev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Ciudad del Este, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">350</td>
+<td align="right">351</td>
 <td><a href="https://github.com/DavidOWright"><img src="https://avatars.githubusercontent.com/u/54251699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidOWright"><b>David Wright</b></a><br><sub>&#64;DavidOWright</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Ciudad del Este - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">351</td>
+<td align="right">352</td>
 <td><a href="https://github.com/FleitasEdgar"><img src="https://avatars.githubusercontent.com/u/91343217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FleitasEdgar"><b>Fleitax</b></a><br><sub>&#64;FleitasEdgar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">352</td>
+<td align="right">353</td>
 <td><a href="https://github.com/fredylopezs"><img src="https://avatars.githubusercontent.com/u/2915059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredylopezs"><b>Fredy López Sosa</b></a><br><sub>&#64;fredylopezs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Asunción/Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">353</td>
+<td align="right">354</td>
 <td><a href="https://github.com/guillebarker-spec"><img src="https://avatars.githubusercontent.com/u/285267880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillebarker-spec"><b>guillebarker</b></a><br><sub>&#64;guillebarker-spec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">354</td>
+<td align="right">355</td>
 <td><a href="https://github.com/hdhector95"><img src="https://avatars.githubusercontent.com/u/108815775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hdhector95"><b>Hector Fabian Diaz Florentin</b></a><br><sub>&#64;hdhector95</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">355</td>
+<td align="right">356</td>
 <td><a href="https://github.com/jacuna-dev"><img src="https://avatars.githubusercontent.com/u/106441591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacuna-dev"><b>José Acuña</b></a><br><sub>&#64;jacuna-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">356</td>
-<td><a href="https://github.com/Juan-Gonzalez-M"><img src="https://avatars.githubusercontent.com/u/190649543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juan-Gonzalez-M"><b>Juan Manuel Gonzalez Masulli</b></a><br><sub>&#64;Juan-Gonzalez-M</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">357</td>
@@ -2830,80 +2830,80 @@
 </tr>
 <tr>
 <td align="right">402</td>
+<td><a href="https://github.com/Draggypy"><img src="https://avatars.githubusercontent.com/u/187053661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Draggypy"><b>Gianni E.</b></a><br><sub>&#64;Draggypy</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">403</td>
 <td><a href="https://github.com/Dudusk8"><img src="https://avatars.githubusercontent.com/u/196592163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dudusk8"><b>Eduardo Garcia</b></a><br><sub>&#64;Dudusk8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">403</td>
+<td align="right">404</td>
 <td><a href="https://github.com/GaelMelga"><img src="https://avatars.githubusercontent.com/u/217102645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaelMelga"><b>Gaël Giovanni Melgarejo Silvera</b></a><br><sub>&#64;GaelMelga</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Asunción - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">404</td>
+<td align="right">405</td>
 <td><a href="https://github.com/hherbert1978"><img src="https://avatars.githubusercontent.com/u/123484928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hherbert1978"><b>Heiko Herbert</b></a><br><sub>&#64;hherbert1978</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Paraguay, Departamento Guairá</sub></td>
 </tr>
 <tr>
-<td align="right">405</td>
+<td align="right">406</td>
 <td><a href="https://github.com/janpere"><img src="https://avatars.githubusercontent.com/u/1498250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janpere"><b>Janaê Pereira</b></a><br><sub>&#64;janpere</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Asunción Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">406</td>
+<td align="right">407</td>
 <td><a href="https://github.com/lizbettinag-dotcom"><img src="https://avatars.githubusercontent.com/u/270862313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lizbettinag-dotcom"><b>Liz Garcia</b></a><br><sub>&#64;lizbettinag-dotcom</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Encarnación, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">407</td>
+<td align="right">408</td>
 <td><a href="https://github.com/luizmi729-eng"><img src="https://avatars.githubusercontent.com/u/254764724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luizmi729-eng"><b>Lui</b></a><br><sub>&#64;luizmi729-eng</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Luque Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">408</td>
+<td align="right">409</td>
 <td><a href="https://github.com/matias-gauto"><img src="https://avatars.githubusercontent.com/u/96959046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matias-gauto"><b>Matias Gauto</b></a><br><sub>&#64;matias-gauto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">409</td>
+<td align="right">410</td>
 <td><a href="https://github.com/ralfmor"><img src="https://avatars.githubusercontent.com/u/169208925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralfmor"><b>Rafael Mor</b></a><br><sub>&#64;ralfmor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">410</td>
+<td align="right">411</td>
 <td><a href="https://github.com/SofiaIslas"><img src="https://avatars.githubusercontent.com/u/77293560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SofiaIslas"><b>Sofía Islas</b></a><br><sub>&#64;SofiaIslas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">411</td>
+<td align="right">412</td>
 <td><a href="https://github.com/solupropy"><img src="https://avatars.githubusercontent.com/u/131036471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solupropy"><b>SoluPro.py</b></a><br><sub>&#64;solupropy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Asunción, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">412</td>
-<td><a href="https://github.com/saulnownowindie"><img src="https://avatars.githubusercontent.com/u/299392945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saulnownowindie"><b>Saúl González</b></a><br><sub>&#64;saulnownowindie</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Horqueta, Paraguay</sub></td>
 </tr>
 </tbody>
 </table>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/LK.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/LK.json">JSON</a> |
 
 </div>
 
@@ -115,8 +115,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Sandakan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sandakan/Nora"><b>Sandakan/Nora</b></a><br><sub>An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar.</sub></td>
-<td align="right"><b>1,266</b></td>
-<td align="right">62</td>
+<td align="right"><b>1,264</b></td>
+<td align="right">63</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -129,71 +129,71 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/MediaFusion"><b>mhdzumair/MediaFusion</b></a><br><sub>The ultimate open-source streaming platform</sub></td>
-<td align="right"><b>985</b></td>
+<td align="right"><b>986</b></td>
 <td align="right">145</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/Dakkshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dakkshin/after-effects-mcp"><b>Dakkshin/after-effects-mcp</b></a><br><sub>MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Mod…</sub></td>
+<td align="right"><b>976</b></td>
+<td align="right">169</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/thusvill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thusvill/LiveWallpaperMacOS"><b>thusvill/LiveWallpaperMacOS</b></a><br><sub>This is a Opensource Live wallpaper solution for MacOS</sub></td>
 <td align="right"><b>976</b></td>
 <td align="right">55</td>
 <td>Objective-C++</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/kadirahq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kadirahq/mantra"><b>kadirahq/mantra</b></a><br><sub>Mantra - An Application Architecture for Meteor</sub></td>
 <td align="right"><b>974</b></td>
 <td align="right">50</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">19</td>
-<td><img src="https://github.com/Dakkshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dakkshin/after-effects-mcp"><b>Dakkshin/after-effects-mcp</b></a><br><sub>MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Mod…</sub></td>
-<td align="right"><b>963</b></td>
-<td align="right">168</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Oshan96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oshan96/monkey-dl"><b>Oshan96/monkey-dl</b></a><br><sub>Bulk download your favourite anime episodes from your favourite anime websites</sub></td>
-<td align="right"><b>915</b></td>
+<td align="right"><b>916</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/folder-icons"><b>sameerasw/folder-icons</b></a><br><sub>Folder icons I made in Windows 11 style.</sub></td>
-<td align="right"><b>904</b></td>
-<td align="right">47</td>
+<td align="right"><b>910</b></td>
+<td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-mac"><b>sameerasw/airsync-mac</b></a><br><sub>AirSync macOS - Bring the forbidden macOS continuity to Android</sub></td>
-<td align="right"><b>896</b></td>
-<td align="right">100</td>
+<td align="right"><b>906</b></td>
+<td align="right">101</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/mediaflow-proxy"><b>mhdzumair/mediaflow-proxy</b></a><br><sub>A high-performance proxy server for streaming media, supporting HTTP(S), HLS, and MPEG-DASH with real-time DRM decrypti…</sub></td>
-<td align="right"><b>845</b></td>
-<td align="right">555</td>
+<td align="right"><b>846</b></td>
+<td align="right">554</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/nbbb15092.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nbbb15092/abc"><b>nbbb15092/abc</b></a></td>
-<td align="right"><b>788</b></td>
-<td align="right">4,100</td>
+<td align="right"><b>789</b></td>
+<td align="right">4,098</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Android-Kernel-Tutorials"><b>ravindu644/Android-Kernel-Tutorials</b></a><br><sub>Kernel building tutorials for Any device for newbies..! 🎉</sub></td>
-<td align="right"><b>765</b></td>
-<td align="right">141</td>
+<td align="right"><b>767</b></td>
+<td align="right">143</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/sakithb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sakithb/media-controls"><b>sakithb/media-controls</b></a> <sub>archived</sub><br><sub>A mpris client for the Gnome shell.</sub></td>
 <td align="right"><b>395</b></td>
-<td align="right">90</td>
+<td align="right">92</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -431,7 +431,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/darkalphaxteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkalphaxteam/CYBER-X-WHATSAPP-BOT"><b>darkalphaxteam/CYBER-X-WHATSAPP-BOT</b></a><br><sub>A 3ʳᵈ Party user bot for WhatsApp. Developed by &#64;darkalphaxteam</sub></td>
 <td align="right"><b>385</b></td>
-<td align="right">2,503</td>
+<td align="right">2,502</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -451,8 +451,8 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/PehanIn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PehanIn/ISO-27001-2022-Toolkit"><b>PehanIn/ISO-27001-2022-Toolkit</b></a><br><sub>This repository provides an ISO 27001:2022 Toolkit, including templates, checklists, and policies to help organizations…</sub></td>
-<td align="right"><b>376</b></td>
-<td align="right">160</td>
+<td align="right"><b>377</b></td>
+<td align="right">161</td>
 <td>—</td>
 </tr>
 <tr>
@@ -472,8 +472,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralino.js"><b>neutralinojs/neutralino.js</b></a><br><sub>JavaScript API for Neutralinojs</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">133</td>
+<td align="right"><b>354</b></td>
+<td align="right">134</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -486,7 +486,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/Althinect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Althinect/filament-spatie-roles-permissions"><b>Althinect/filament-spatie-roles-permissions</b></a></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>350</b></td>
 <td align="right">118</td>
 <td>PHP</td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/manulthanura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manulthanura/Positivus"><b>manulthanura/Positivus</b></a><br><sub>A stunning and versatile Astro theme designed for digital marketing agencies.</sub></td>
-<td align="right"><b>344</b></td>
+<td align="right"><b>345</b></td>
 <td align="right">104</td>
 <td>Astro</td>
 </tr>
@@ -513,29 +513,29 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/Sameera-Perera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App"><b>Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App</b></a><br><sub>A modern E-Commerce mobile application built with Flutter, TDD, Clean Architecture, and BLoC.</sub></td>
+<td align="right"><b>309</b></td>
+<td align="right">104</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/MiragianCycle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MiragianCycle/OVIWrite"><b>MiragianCycle/OVIWrite</b></a><br><sub>Integrated Writing Environment (IWE) based on NeoVim</sub></td>
 <td align="right"><b>309</b></td>
 <td align="right">26</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/Sameera-Perera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App"><b>Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App</b></a><br><sub>A modern E-Commerce mobile application built with Flutter, TDD, Clean Architecture, and BLoC.</sub></td>
-<td align="right"><b>307</b></td>
-<td align="right">103</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">73</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/grpc-demo"><b>poorna-soysa/grpc-demo</b></a><br><sub>This repository contains a sample application built with .NET 8, demonstrating the use of gRPC for high-performance rem…</sub></td>
 <td align="right"><b>306</b></td>
-<td align="right">156</td>
+<td align="right">157</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/harshq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harshq/react-native-mentions"><b>harshq/react-native-mentions</b></a> <sub>archived</sub><br><sub>Mentions textbox for React Native. Works on both ios and android. :whale:</sub></td>
-<td align="right"><b>303</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">80</td>
 <td>JavaScript</td>
 </tr>
@@ -543,14 +543,14 @@
 <td align="right">75</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/vertical-slice-architecture-template"><b>poorna-soysa/vertical-slice-architecture-template</b></a><br><sub>Vertical Slice Architecture Template for .NET 10</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">135</td>
+<td align="right">134</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-android"><b>sameerasw/airsync-android</b></a><br><sub>Android app for AirSync - Bring the forbidden mac continuity to Android</sub></td>
 <td align="right"><b>299</b></td>
-<td align="right">42</td>
+<td align="right">44</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 219 stars; 137 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 219 stars; 143 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

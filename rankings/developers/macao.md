@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **533** | 24 Nov 2026 | <a href="../../data/developers/MO.json">JSON</a> |
+| 🟡 Provisional | **533** | 26 Nov 2026 | <a href="../../data/developers/MO.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/walkdoer"><img src="https://avatars.githubusercontent.com/u/543407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walkdoer"><b>Andrew Cheong</b></a><br><sub>&#64;walkdoer</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>79</b></td>
 <td align="right">71</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -240,17 +240,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sou350121"><b>KenSou</b></a><br><sub>&#64;sou350121</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">62</td>
+<td><sub>Macau</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/hongbo-yao"><img src="https://avatars.githubusercontent.com/u/44011619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hongbo-yao"><b>Hongbo Yao</b></a><br><sub>&#64;hongbo-yao</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">6</td>
 <td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sou350121"><b>KenSou</b></a><br><sub>&#64;sou350121</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">62</td>
-<td><sub>Macau</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -681,45 +681,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/hjj194"><img src="https://avatars.githubusercontent.com/u/58144134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hjj194"><b>HUANG JIAJU</b></a><br><sub>&#64;hjj194</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">203</td>
+<td><sub>Macao</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/Sunhaha520"><img src="https://avatars.githubusercontent.com/u/67938343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sunhaha520"><b>Sunhaha520</b></a><br><sub>&#64;Sunhaha520</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">58</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/rootadminWalker"><img src="https://avatars.githubusercontent.com/u/47111874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rootadminWalker"><b>Thomas Leong</b></a><br><sub>&#64;rootadminWalker</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">26</td>
 <td><sub>Macao</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/XilinGuo"><img src="https://avatars.githubusercontent.com/u/35366415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XilinGuo"><b>550W&#95;Plus</b></a><br><sub>&#64;XilinGuo</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">26</td>
 <td><sub>Macao</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/zerong7777-boop"><img src="https://avatars.githubusercontent.com/u/240618132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zerong7777-boop"><b>Ron</b></a><br><sub>&#64;zerong7777-boop</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">22</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/scooorpion"><img src="https://avatars.githubusercontent.com/u/108573093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scooorpion"><b>Xiao</b></a><br><sub>&#64;scooorpion</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">15</td>
 <td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/hjj194"><img src="https://avatars.githubusercontent.com/u/58144134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hjj194"><b>HUANG JIAJU</b></a><br><sub>&#64;hjj194</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">203</td>
-<td><sub>Macao</sub></td>
 </tr>
 <tr>
 <td align="right">101</td>
@@ -1257,7 +1257,7 @@
 <td align="right">177</td>
 <td><a href="https://github.com/YuSekai"><img src="https://avatars.githubusercontent.com/u/20693131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuSekai"><b>YU JUNJIE</b></a><br><sub>&#64;YuSekai</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>macao</sub></td>
 </tr>
 <tr>
@@ -2629,7 +2629,7 @@
 <td align="right">373</td>
 <td><a href="https://github.com/sunmica"><img src="https://avatars.githubusercontent.com/u/196459159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunmica"><b>Savanna Wang</b></a><br><sub>&#64;sunmica</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>Macao</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **590** | 24 Nov 2026 | <a href="../../data/developers/BI.json">JSON</a> |
+| 🟡 Provisional | **590** | 25 Nov 2026 | <a href="../../data/developers/BI.json">JSON</a> |
 
 </div>
 
@@ -2482,7 +2482,7 @@
 <td align="right">352</td>
 <td><a href="https://github.com/Jean-Lionel"><img src="https://avatars.githubusercontent.com/u/43615104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jean-Lionel"><b>Jean Lionel</b></a><br><sub>&#64;Jean-Lionel</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><sub>Bujumbura-Burundi</sub></td>
 </tr>
 <tr>

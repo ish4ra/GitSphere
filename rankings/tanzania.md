@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 29 Nov 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **31** | 01 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -109,21 +109,21 @@
 <td align="right">13</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/alright"><b>Kalebu/alright</b></a><br><sub>Python wrapper for WhatsApp web-based on selenium</sub></td>
 <td align="right"><b>393</b></td>
-<td align="right">117</td>
+<td align="right">118</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Plagiarism-checker-Python"><b>Kalebu/Plagiarism-checker-Python</b></a><br><sub>A python project for checking plagiarism of documents based on cosine similarity</sub></td>
-<td align="right"><b>331</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">174</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Fred1e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fred1e/FEE-XMD"><b>Fred1e/FEE-XMD</b></a><br><sub>FEE-XMD is a modern, fast, and AI-powered WhatsApp Multi Device bot by FrediAI / Fee&#95;Tech. Built for 2026 with over 150…</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">1,187</td>
+<td align="right"><b>325</b></td>
+<td align="right">1,188</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -217,6 +217,27 @@
 <td align="right">374</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/greact"><b>gernest/greact</b></a><br><sub>like preact, but for go with wasm</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">2</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/racka98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/racka98/Lenovo-Thinkpad-T450-T450s-Hackintosh-Guide-Opencore"><b>racka98/Lenovo-Thinkpad-T450-T450s-Hackintosh-Guide-Opencore</b></a> <sub>archived</sub><br><sub>This repo contains the installation guide and EFI files required to get a perfectly functional Catalina and Big Sur hac…</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Website-blocker-python"><b>Kalebu/Website-blocker-python</b></a><br><sub>A simple website blocker project implemented in Python, It can be used to block certain websites during working time to…</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">57</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -225,8 +246,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 176 stars; 28 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 142 stars; 31 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

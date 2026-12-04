@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **50** | 29 Nov 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **52** | 01 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -81,13 +81,13 @@
 <td align="right">9</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Posh-SSH"><b>darkoperator/Posh-SSH</b></a><br><sub>PowerShell Module for automating tasks on remote systems using SSH</sub></td>
 <td align="right"><b>1,061</b></td>
-<td align="right">219</td>
+<td align="right">220</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/jgmdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgmdev/ddos-deflate"><b>jgmdev/ddos-deflate</b></a><br><sub>Fork of DDoS Deflate with fixes, improvements and new features.</sub></td>
-<td align="right"><b>858</b></td>
+<td align="right"><b>857</b></td>
 <td align="right">265</td>
 <td>Shell</td>
 </tr>
@@ -198,22 +198,22 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/Chain-Love.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chain-Love/chain-love"><b>Chain-Love/chain-love</b></a><br><sub>Open-source collaborative database of all the Web3 infrastructure services. Discover, compare and access Web3 services…</sub></td>
+<td align="right"><b>343</b></td>
+<td align="right">427</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/n6617x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n6617x/Fortnitebuilds"><b>n6617x/Fortnitebuilds</b></a><br><sub>The largest Fortnite Builds archive.</sub></td>
 <td align="right"><b>343</b></td>
 <td align="right">97</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><img src="https://github.com/Chain-Love.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chain-Love/chain-love"><b>Chain-Love/chain-love</b></a><br><sub>Open-source collaborative database of all the Web3 infrastructure services. Discover, compare and access Web3 services…</sub></td>
-<td align="right"><b>332</b></td>
-<td align="right">417</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">28</td>
 <td><img src="https://github.com/FrenzyExists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrenzyExists/aquarium-vim"><b>FrenzyExists/aquarium-vim</b></a><br><sub>🌊 Aquarium, a simple vibrant dark theme for vim 🗒</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">15</td>
 <td>Vim Script</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/FrenzyExists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrenzyExists/programming-books"><b>FrenzyExists/programming-books</b></a><br><sub>My personal dump of ebooks related to programming and engineering</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">53</td>
 <td>—</td>
 </tr>
@@ -371,6 +371,20 @@
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/clippy"><b>EsotericSoftware/clippy</b></a><br><sub>Multifunctional Windows productivity tool for programmers and other power users</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">15</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/JamesMessinger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JamesMessinger/postman-bdd"><b>JamesMessinger/postman-bdd</b></a> <sub>archived</sub><br><sub>A BDD test framework for Postman and Newman</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">28</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -379,8 +393,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 148 stars; 50 attributed candidates are tracked.
-- 71 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 142 stars; 52 attributed candidates are tracked.
+- 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

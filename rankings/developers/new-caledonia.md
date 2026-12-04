@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **247** | 24 Nov 2026 | <a href="../../data/developers/NC.json">JSON</a> |
+| 🟡 Provisional | **247** | 25 Nov 2026 | <a href="../../data/developers/NC.json">JSON</a> |
 
 </div>
 
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/PLStenger"><img src="https://avatars.githubusercontent.com/u/16536974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PLStenger"><b>Pierre-Louis Stenger</b></a><br><sub>&#64;PLStenger</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><sub>Nouméa, New-Caledonia</sub></td>
 </tr>
 <tr>

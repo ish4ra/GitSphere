@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **409** | 24 Nov 2026 | <a href="../../data/developers/MD.json">JSON</a> |
+| 🟡 Provisional | **409** | 25 Nov 2026 | <a href="../../data/developers/MD.json">JSON</a> |
 
 </div>
 
@@ -529,7 +529,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/Really-true-dude"><img src="https://avatars.githubusercontent.com/u/85614619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Really-true-dude"><b>Andrew Kornev</b></a><br><sub>&#64;Really-true-dude</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Moldova Republic of, Chisinau</sub></td>
 </tr>
 <tr>

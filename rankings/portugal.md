@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/PT.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/PT.json">JSON</a> |
 
 </div>
 
@@ -562,31 +562,31 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/marmottajr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmottajr/habblaud"><b>marmottajr/habblaud</b></a></td>
+<td align="right"><b>1,614</b></td>
+<td align="right">414</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/Sharkord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sharkord/sharkord"><b>Sharkord/sharkord</b></a><br><sub>Lightweight, self-hosted, open-source chat server with voice, video, text, and screen sharing. Built for small groups w…</sub></td>
 <td align="right"><b>1,614</b></td>
 <td align="right">161</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/kanytu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kanytu/android-parallax-recyclerview"><b>kanytu/android-parallax-recyclerview</b></a><br><sub>An adapter which could be used to achieve a parallax effect on RecyclerView.</sub></td>
 <td align="right"><b>1,601</b></td>
 <td align="right">277</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/m1guelpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1guelpf/plz-cli"><b>m1guelpf/plz-cli</b></a><br><sub>Copilot for your terminal</sub></td>
 <td align="right"><b>1,587</b></td>
 <td align="right">81</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/marmottajr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmottajr/habblaud"><b>marmottajr/habblaud</b></a></td>
-<td align="right"><b>1,576</b></td>
-<td align="right">397</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -654,7 +654,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/ruimarinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruimarinho/google-libphonenumber"><b>ruimarinho/google-libphonenumber</b></a><br><sub>The up-to-date and reliable Google&#39;s libphonenumber package for node.js.</sub></td>
-<td align="right"><b>1,490</b></td>
+<td align="right"><b>1,491</b></td>
 <td align="right">153</td>
 <td>JavaScript</td>
 </tr>
@@ -667,24 +667,24 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/voxivoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voxivoid/recipe-lab-sony-pmca"><b>voxivoid/recipe-lab-sony-pmca</b></a></td>
+<td align="right"><b>1,474</b></td>
+<td align="right">89</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/react-globe.gl"><b>vasturiano/react-globe.gl</b></a><br><sub>React component for Globe Data Visualization using ThreeJS/WebGL</sub></td>
 <td align="right"><b>1,468</b></td>
 <td align="right">194</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/sly"><b>joaotavora/sly</b></a><br><sub>Sylvester the Cat&#39;s Common Lisp IDE</sub></td>
-<td align="right"><b>1,450</b></td>
+<td align="right"><b>1,453</b></td>
 <td align="right">159</td>
 <td>Common Lisp</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/voxivoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voxivoid/recipe-lab-sony-pmca"><b>voxivoid/recipe-lab-sony-pmca</b></a></td>
-<td align="right"><b>1,447</b></td>
-<td align="right">86</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -703,21 +703,21 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/imaginary-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imaginary-cloud/CameraManager"><b>imaginary-cloud/CameraManager</b></a><br><sub>Simple Swift class to provide all the configurations you need to create custom camera view in your app</sub></td>
-<td align="right"><b>1,391</b></td>
+<td align="right"><b>1,390</b></td>
 <td align="right">319</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/0xacb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xacb/recollapse"><b>0xacb/recollapse</b></a><br><sub>REcollapse is a helper tool for black-box regex fuzzing to bypass validations and discover normalizations in web applic…</sub></td>
-<td align="right"><b>1,388</b></td>
+<td align="right"><b>1,389</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Suzie1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes"><b>Suzie1/ComfyUI&#95;Comfyroll&#95;CustomNodes</b></a><br><sub>Custom nodes for SDXL and SD1.5 including Multi-ControlNet, LoRA, Aspect Ratio, Process Switches, and many more nodes.</sub></td>
-<td align="right"><b>1,357</b></td>
+<td align="right"><b>1,358</b></td>
 <td align="right">181</td>
 <td>Python</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,357 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,358 stars; 150 attributed candidates are tracked.
 - 126 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

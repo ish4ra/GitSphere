@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -80,15 +80,15 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/onthespot"><b>casualsnek/onthespot</b></a><br><sub>qt based music downloader written in python</sub></td>
-<td align="right"><b>1,248</b></td>
-<td align="right">215</td>
+<td align="right"><b>1,250</b></td>
+<td align="right">217</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bishwaghimire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bishwaghimire/ai-learning-roadmaps"><b>bishwaghimire/ai-learning-roadmaps</b></a><br><sub>A complete, structured hub for learning Artificial Intelligence — covering AI, Machine Learning, Deep Learning, and Dat…</sub></td>
-<td align="right"><b>1,214</b></td>
-<td align="right">138</td>
+<td align="right"><b>1,218</b></td>
+<td align="right">139</td>
 <td>—</td>
 </tr>
 <tr>
@@ -101,15 +101,15 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Prajwal100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10"><b>Prajwal100/Complete-Ecommerce-in-laravel-10</b></a><br><sub>Complete E-commerce Website in Laravel 10 - Full-featured eCommerce solution with modern UI, admin panel, PayPal integr…</sub></td>
-<td align="right"><b>1,023</b></td>
+<td align="right"><b>1,022</b></td>
 <td align="right">561</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ghimiresunil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghimiresunil/Top-AI-Tools"><b>ghimiresunil/Top-AI-Tools</b></a><br><sub>Curated list of AI Tools</sub></td>
-<td align="right"><b>959</b></td>
-<td align="right">734</td>
+<td align="right"><b>961</b></td>
+<td align="right">744</td>
 <td>—</td>
 </tr>
 <tr>
@@ -122,14 +122,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/sarbagyastha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarbagyastha/youtube_player_flutter"><b>sarbagyastha/youtube&#95;player&#95;flutter</b></a><br><sub>A Flutter plugin for inline playback or streaming of YouTube videos using the official iFrame Player API.</sub></td>
-<td align="right"><b>813</b></td>
-<td align="right">1,003</td>
+<td align="right"><b>815</b></td>
+<td align="right">1,002</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/bhimrazy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhimrazy/receipt-ocr"><b>bhimrazy/receipt-ocr</b></a><br><sub>An efficient OCR engine for receipt image processing.</sub></td>
-<td align="right"><b>765</b></td>
+<td align="right"><b>767</b></td>
 <td align="right">92</td>
 <td>Python</td>
 </tr>
@@ -170,38 +170,38 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/SantoshKurmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SantoshKurmi/antigem"><b>SantoshKurmi/antigem</b></a><br><sub>A mobile IDE wrapping antigravity cli, opencode , codex and claude cli to provide a full Android coding environment. Fe…</sub></td>
+<td align="right"><b>553</b></td>
+<td align="right">168</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/bimsina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bimsina/notes-app"><b>bimsina/notes-app</b></a><br><sub>Note Taking App made with Flutter with Sqlite as database..</sub></td>
 <td align="right"><b>542</b></td>
 <td align="right">118</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/dipeshdulal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dipeshdulal/clean-gin"><b>dipeshdulal/clean-gin</b></a><br><sub>Implementation of clean architecture in Go, Gin with dependency injection.</sub></td>
 <td align="right"><b>536</b></td>
 <td align="right">73</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/NischalDawadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NischalDawadi/Hyprlust"><b>NischalDawadi/Hyprlust</b></a><br><sub>Hyprlust: Minimal hyprland setup</sub></td>
 <td align="right"><b>523</b></td>
 <td align="right">24</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/vijaythapa333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaythapa333/django-student-management-system"><b>vijaythapa333/django-student-management-system</b></a><br><sub>This is a Simple Student Management System Developed for Educational Purpose using Python (Django).</sub></td>
 <td align="right"><b>443</b></td>
 <td align="right">278</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/SantoshKurmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SantoshKurmi/antigem"><b>SantoshKurmi/antigem</b></a><br><sub>A mobile IDE wrapping antigravity cli, opencode , codex and claude cli to provide a full Android coding environment. Fe…</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">148</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -254,29 +254,29 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/AbhishekBarali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbhishekBarali/SpeakoFlow"><b>AbhishekBarali/SpeakoFlow</b></a><br><sub>Free, open-source offline voice dictation for Windows, macOS, and Linux. A Wispr Flow alternative with an AI assistant…</sub></td>
+<td align="right"><b>413</b></td>
+<td align="right">48</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/dearhive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dearhive/dearflip-js-flipbook"><b>dearhive/dearflip-js-flipbook</b></a><br><sub>DearFlip - 3D FlipBook JS/jQuery Plugin. Create 3D Flipbook or PDF Flipbook using JavaScript / jQuery</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/hemanta212.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hemanta212/blogger-cli"><b>hemanta212/blogger-cli</b></a><br><sub>A cli tool to convert and manage jupyter notebook blogs. Proudly host your notebooks even as a static site.</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><img src="https://github.com/AbhishekBarali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbhishekBarali/SpeakoFlow"><b>AbhishekBarali/SpeakoFlow</b></a><br><sub>Free, open-source offline voice dictation for Windows, macOS, and Linux. A Wispr Flow alternative with an AI assistant…</sub></td>
-<td align="right"><b>410</b></td>
-<td align="right">47</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">37</td>
 <td><img src="https://github.com/paurakhsharma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paurakhsharma/python-microservice-fastapi"><b>paurakhsharma/python-microservice-fastapi</b></a><br><sub>Learn to build your own microservice using Python and FastAPI</sub></td>
-<td align="right"><b>389</b></td>
+<td align="right"><b>390</b></td>
 <td align="right">143</td>
 <td>Python</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/TheBinitGhimire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheBinitGhimire/NtHiM"><b>TheBinitGhimire/NtHiM</b></a><br><sub>Now, the Host is Mine! - Super Fast Sub-domain Takeover Detection!</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">62</td>
 <td>Rust</td>
 </tr>
@@ -318,21 +318,21 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/sajxraj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sajxraj/InventoryManagementSystem"><b>sajxraj/InventoryManagementSystem</b></a><br><sub>A software developed using Java SE which provides as easy way to track the products, suppliers, customers as well as pu…</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">155</td>
+<td align="right"><b>348</b></td>
+<td align="right">154</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/hemantapkh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hemantapkh/PyBirthdayWish"><b>hemantapkh/PyBirthdayWish</b></a><br><sub>🎈🎁 Wish your loved one a warm Happy Birthday in a pythonic way inside a terminal.</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>343</b></td>
 <td align="right">238</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/toggle-corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toggle-corp/alacritty-colorscheme"><b>toggle-corp/alacritty-colorscheme</b></a><br><sub>Change colorscheme of alacritty with ease.</sub></td>
-<td align="right"><b>339</b></td>
+<td align="right"><b>338</b></td>
 <td align="right">31</td>
 <td>Python</td>
 </tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/AkkalDhami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkkalDhami/servercn"><b>AkkalDhami/servercn</b></a><br><sub>Servercn , the backend component registry for Node.js inspired by shadcn/ui. The shadcn philosophy for Node.js backend.</sub></td>
 <td align="right"><b>315</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Bikranshu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bikranshu/express-react-boilerplate"><b>Bikranshu/express-react-boilerplate</b></a><br><sub>Express, MySQL, React/Redux, NodeJs Application Boilerplate</sub></td>
-<td align="right"><b>302</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">112</td>
 <td>JavaScript</td>
 </tr>
@@ -591,21 +591,21 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/yarsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarsa/nepal-compliance"><b>yarsa/nepal-compliance</b></a><br><sub>Open source ERP for Nepal with HR, Payroll &amp; Accounting compliance, based on ERPNext by Frappe Technologies.</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">93</td>
+<td align="right"><b>182</b></td>
+<td align="right">94</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/lohanidamodar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lohanidamodar/flutter_audiobooks_app"><b>lohanidamodar/flutter&#95;audiobooks&#95;app</b></a><br><sub>Now runs on Flutter 3 - An audiobook downloader and player in flutter using librivox api</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">56</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Nabinji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabinji/Flutter-App-Design"><b>Nabinji/Flutter-App-Design</b></a><br><sub>Flutter ui design tutorial source code.</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">75</td>
 <td>Dart</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 155 stars; 111 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 155 stars; 117 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 29 Nov 2026 | <a href="../data/CV.json">JSON</a> |
+| 🟡 Provisional | **11** | 01 Dec 2026 | <a href="../data/CV.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/blockcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blockcypher/explorer"><b>blockcypher/explorer</b></a><br><sub>Block explorer showcasing the BlockCypher APIs.</sub></td>
-<td align="right"><b>1,194</b></td>
+<td align="right"><b>1,195</b></td>
 <td align="right">791</td>
 <td>Python</td>
 </tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Gonzih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gonzih/glue"><b>Gonzih/glue</b></a><br><sub>Configure Vue.js components using ClojureScript, manage global state using Atoms.</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">7</td>
+<td align="right"><b>188</b></td>
+<td align="right">8</td>
 <td>Clojure</td>
 </tr>
 <tr>
@@ -107,7 +107,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 183 stars; 11 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 11 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

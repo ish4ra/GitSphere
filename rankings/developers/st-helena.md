@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 26 Nov 2026 | <a href="../../data/developers/SH.json">JSON</a> |
+| 🟡 Provisional | **29** | 27 Nov 2026 | <a href="../../data/developers/SH.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/HeyNicollasHey"><img src="https://avatars.githubusercontent.com/u/104599053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyNicollasHey"><b>João Nicollas</b></a><br><sub>&#64;HeyNicollasHey</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>Santa Helena</sub></td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/fcoliveira-utfpr"><img src="https://avatars.githubusercontent.com/u/81457786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoliveira-utfpr"><b>Fabrício de Oliveira</b></a><br><sub>&#64;fcoliveira-utfpr</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">29</td>
+<td align="right">32</td>
 <td><sub>Prolongamento Rua Cerejeira s/n, Bairro São Lui…</sub></td>
 </tr>
 <tr>

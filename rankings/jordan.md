@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 29 Nov 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **44** | 01 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/AngularJSAuthentication"><b>tjoudeh/AngularJSAuthentication</b></a><br><sub>Tutorial shows Authentication in AngularJS with ASP.NET Web API 2 and Owin Middle-ware using access tokens and refresh…</sub></td>
 <td align="right"><b>1,167</b></td>
-<td align="right">737</td>
+<td align="right">738</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/yazanbaker94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazanbaker94/AntiGravity-AutoAccept"><b>yazanbaker94/AntiGravity-AutoAccept</b></a><br><sub>AntiGravity AutoAccept that actually works and safe</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>404</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack"><b>DefinetlyNotAI/Solidworks-Crack</b></a><br><sub>Guide/Cheatsheet to install Solidworks</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">23</td>
+<td align="right"><b>328</b></td>
+<td align="right">24</td>
 <td>—</td>
 </tr>
 <tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/rakanalh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakanalh/scheduler"><b>rakanalh/scheduler</b></a> <sub>archived</sub><br><sub>Task scheduler for Golang</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">49</td>
 <td>Go</td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/saleh2001k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saleh2001k/react-native-nitro-theme-transition"><b>saleh2001k/react-native-nitro-theme-transition</b></a><br><sub>Native theme transitions for React Native with Nitro Modules</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
@@ -338,7 +338,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 151 stars; 44 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

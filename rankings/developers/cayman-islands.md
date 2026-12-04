@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **287** | 24 Nov 2026 | <a href="../../data/developers/KY.json">JSON</a> |
+| 🟡 Provisional | **287** | 25 Nov 2026 | <a href="../../data/developers/KY.json">JSON</a> |
 
 </div>
 
@@ -219,17 +219,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/adriankuklinski"><img src="https://avatars.githubusercontent.com/u/74272632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriankuklinski"><b>Adrian Kuklinski</b></a><br><sub>&#64;adriankuklinski</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">4</td>
+<td><sub>George Town, Cayman Islands</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/govardhanpagidi"><img src="https://avatars.githubusercontent.com/u/15726683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/govardhanpagidi"><b>Govardhan Pagidi</b></a><br><sub>&#64;govardhanpagidi</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">42</td>
 <td><sub>Cayman Islands</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/adriankuklinski"><img src="https://avatars.githubusercontent.com/u/74272632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriankuklinski"><b>Adrian Kuklinski</b></a><br><sub>&#64;adriankuklinski</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">4</td>
-<td><sub>George Town, Cayman Islands</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -2039,7 +2039,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 287 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 7 of 67 in round 1.
+- **Location discovery:** term 10 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/IR.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/IR.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/v2ray-worker"><b>vfarid/v2ray-worker</b></a><br><sub>Total solution for V2Ray over Cloudflare&#39;s worker</sub></td>
 <td align="right"><b>1,423</b></td>
-<td align="right">2,207</td>
+<td align="right">2,206</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/barnamenevisi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnamenevisi/free-resources"><b>barnamenevisi/free-resources</b></a><br><sub>آرشیو منابع رایگان آموزش برنامه نویسی به زبان فارسی ( هر کسی باید بتونه برنامه نویسی رو یاد بگیره، مهم نیست پول داره یا…</sub></td>
-<td align="right"><b>1,302</b></td>
+<td align="right"><b>1,303</b></td>
 <td align="right">116</td>
 <td>—</td>
 </tr>
@@ -122,21 +122,21 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/KaisenAmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaisenAmin/c_std"><b>KaisenAmin/c&#95;std</b></a><br><sub>Implementation of C++ standard libraries in C</sub></td>
-<td align="right"><b>1,252</b></td>
+<td align="right"><b>1,253</b></td>
 <td align="right">69</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/HirbodBehnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller"><b>HirbodBehnam/MTProtoProxyInstaller</b></a><br><sub>One-click script to install MTProto Proxy server on CentOS, Ubuntu and Debian</sub></td>
-<td align="right"><b>1,216</b></td>
-<td align="right">222</td>
+<td align="right"><b>1,215</b></td>
+<td align="right">219</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/FDX100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FDX100/Auto_Tor_IP_changer"><b>FDX100/Auto&#95;Tor&#95;IP&#95;changer</b></a><br><sub>change your Ip address automatically This tool based on tor project</sub></td>
-<td align="right"><b>1,182</b></td>
+<td align="right"><b>1,185</b></td>
 <td align="right">308</td>
 <td>Python</td>
 </tr>
@@ -156,17 +156,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/0xRadikal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRadikal/Free-v2ray-Configs"><b>0xRadikal/Free-v2ray-Configs</b></a><br><sub>🔒 Free V2Ray configs auto-updated every 15m &#124; VLESS, VMess, Trojan, Shadowsocks, Hysteria2, Reality &#124; subscription lin…</sub></td>
+<td align="right"><b>971</b></td>
+<td align="right">70</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/shetabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shetabit/payment"><b>shetabit/payment</b></a><br><sub>simple laravel payment package , supports multiple drivers</sub></td>
 <td align="right"><b>961</b></td>
 <td align="right">155</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/0xRadikal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRadikal/Free-v2ray-Configs"><b>0xRadikal/Free-v2ray-Configs</b></a><br><sub>🔒 Free V2Ray configs auto-updated every 15m &#124; VLESS, VMess, Trojan, Shadowsocks, Hysteria2, Reality &#124; subscription lin…</sub></td>
-<td align="right"><b>957</b></td>
-<td align="right">68</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/ehsannarmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ehsannarmani/ComposeCharts"><b>ehsannarmani/ComposeCharts</b></a><br><sub>Animated &amp; Flexible Practical Charts For Jetpack Compose</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>924</b></td>
 <td align="right">75</td>
 <td>Kotlin</td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/ramtinak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramtinak/InstagramApiSharp"><b>ramtinak/InstagramApiSharp</b></a><br><sub>A complete Private Instagram API for .NET (C#, VB.NET).</sub></td>
-<td align="right"><b>895</b></td>
+<td align="right"><b>894</b></td>
 <td align="right">243</td>
 <td>C#</td>
 </tr>
@@ -200,22 +200,22 @@
 <td align="right">26</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Proxy-App"><b>IRNova/Nova-Proxy-App</b></a><br><sub>نوا پروکسی - ابزار پروکسی محلی قدرتمند با قابلیتهای GSA (Google Apps Script) با Domain Fronting، تکهتکهسازی TLS، تزریق…</sub></td>
 <td align="right"><b>865</b></td>
-<td align="right">130</td>
+<td align="right">129</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/junguler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junguler/m3u-radio-music-playlists"><b>junguler/m3u-radio-music-playlists</b></a><br><sub>m3u playlists for radio music, sorted by popularity</sub></td>
+<td align="right"><b>775</b></td>
+<td align="right">114</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/mhbashari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhbashari/awesome-persian-nlp-ir"><b>mhbashari/awesome-persian-nlp-ir</b></a><br><sub>Curated List of Persian Natural Language Processing and Information Retrieval Tools and Resources</sub></td>
 <td align="right"><b>773</b></td>
 <td align="right">120</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/junguler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junguler/m3u-radio-music-playlists"><b>junguler/m3u-radio-music-playlists</b></a><br><sub>m3u playlists for radio music, sorted by popularity</sub></td>
-<td align="right"><b>772</b></td>
-<td align="right">114</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/Azumi67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azumi67/6TO4-GRE-IPIP-SIT"><b>Azumi67/6TO4-GRE-IPIP-SIT</b></a><br><sub>&#91;Multiple Servers&#93; Tunneling methods such as 6to4, GRE6, and IP6IP6, Geneve provide solutions for transmitting IPv6 pac…</sub></td>
 <td align="right"><b>407</b></td>
-<td align="right">152</td>
+<td align="right">151</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/fragment"><b>ircfspace/fragment</b></a><br><sub>توسط ابزار فرگمنت میتونین دامنههای مردهتون رو مجدد زنده کنید! / Using the Fragment tool, you can revive your dead domai…</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">47</td>
 <td>JavaScript</td>
 </tr>
@@ -625,17 +625,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/ALIILAPRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALIILAPRO/v2rayNG-Config"><b>ALIILAPRO/v2rayNG-Config</b></a><br><sub>Get new and fast config for bypassing net.</sub></td>
+<td align="right"><b>379</b></td>
+<td align="right">53</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/mehrabmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mehrabmp/kara-shop"><b>mehrabmp/kara-shop</b></a> <sub>archived</sub><br><sub>KARA - Ecommerce built with T3 Stack : NextJS, TypeScript, tRPC, Prisma, NextAuth and styled with Tailwind CSS</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/ALIILAPRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALIILAPRO/v2rayNG-Config"><b>ALIILAPRO/v2rayNG-Config</b></a><br><sub>Get new and fast config for bypassing net.</sub></td>
-<td align="right"><b>376</b></td>
-<td align="right">53</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -646,31 +646,31 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/ParsaKSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParsaKSH/spoof-tunnel"><b>ParsaKSH/spoof-tunnel</b></a><br><sub>client-server tunnel with IP-Spoofing</sub></td>
+<td align="right"><b>372</b></td>
+<td align="right">114</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/PdfReport.Core"><b>VahidN/PdfReport.Core</b></a><br><sub>PdfReport.Core is a code first reporting engine, which is built on top of the iTextSharp.LGPLv2.Core and EPPlus.Core li…</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">84</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/ParsaKSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParsaKSH/spoof-tunnel"><b>ParsaKSH/spoof-tunnel</b></a><br><sub>client-server tunnel with IP-Spoofing</sub></td>
-<td align="right"><b>371</b></td>
-<td align="right">114</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">92</td>
-<td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/EPPlus.Core"><b>VahidN/EPPlus.Core</b></a> <sub>archived</sub><br><sub>EPPlus.Core is an unofficial port of the EPPlus library to .NET Core</sub></td>
-<td align="right"><b>367</b></td>
-<td align="right">87</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><img src="https://github.com/Mds92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mds92/MD.BootstrapPersianDateTimePicker"><b>Mds92/MD.BootstrapPersianDateTimePicker</b></a><br><sub>Bootstrap Persian/Gregorian Date Time Picker</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">103</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/EPPlus.Core"><b>VahidN/EPPlus.Core</b></a> <sub>archived</sub><br><sub>EPPlus.Core is an unofficial port of the EPPlus library to .NET Core</sub></td>
+<td align="right"><b>366</b></td>
+<td align="right">87</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -682,7 +682,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Server"><b>IRNova/Nova-Server</b></a><br><sub>Self-hosted, censorship-resistant proxy server with an all-in-one admin panel for Xray-core, sing-box, Hysteria2, and A…</sub></td>
-<td align="right"><b>362</b></td>
+<td align="right"><b>361</b></td>
 <td align="right">88</td>
 <td>Shell</td>
 </tr>
@@ -697,13 +697,13 @@
 <td align="right">97</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/cf-ip-scanner-py"><b>vfarid/cf-ip-scanner-py</b></a><br><sub>Cloudflare&#39;s IP Scanner in Python</sub></td>
 <td align="right"><b>356</b></td>
-<td align="right">72</td>
+<td align="right">71</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/kavaan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavaan/awesome-clean-code-projects-across-languages-and-framework"><b>kavaan/awesome-clean-code-projects-across-languages-and-framework</b></a><br><sub>Explore a curated list of awesome clean code projects across various programming languages and frameworks. Perfect for…</sub></td>
-<td align="right"><b>356</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">70</td>
 <td>—</td>
 </tr>

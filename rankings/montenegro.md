@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 30 Nov 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **30** | 01 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -108,14 +108,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/raycastly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raycastly/texture-ripper"><b>raycastly/texture-ripper</b></a><br><sub>Extract and flatten textures from perspective images.</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kostafey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kostafey/ejc-sql"><b>kostafey/ejc-sql</b></a><br><sub>Emacs SQL client uses Clojure JDBC.</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">37</td>
 <td>Clojure</td>
 </tr>
@@ -177,9 +177,9 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/GoranBrkuljan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoranBrkuljan/charybdis"><b>GoranBrkuljan/charybdis</b></a><br><sub>Rust ORM for ScyllaDB and Apache Cassandra</sub></td>
+<td><img src="https://github.com/goshi-goruma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goshi-goruma/charybdis"><b>goshi-goruma/charybdis</b></a><br><sub>Rust ORM for ScyllaDB and Apache Cassandra</sub></td>
 <td align="right"><b>178</b></td>
-<td align="right">14</td>
+<td align="right">13</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -210,6 +210,27 @@
 <td align="right">11</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/SimdIntroArticle"><b>Const-me/SimdIntroArticle</b></a></td>
+<td align="right"><b>147</b></td>
+<td align="right">13</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/vovkasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vovkasm/react-native-web-image"><b>vovkasm/react-native-web-image</b></a><br><sub>An image component for react-native with persistent disk and memory caching.</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">27</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/scrypt-async-js"><b>dchest/scrypt-async-js</b></a><br><sub>Fast &quot;async&quot; scrypt implementation in JavaScript</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">24</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -218,7 +239,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 148 stars; 27 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 142 stars; 30 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

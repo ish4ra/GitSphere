@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 29 Nov 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **25** | 01 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/VLA-Handbook"><b>sou350121/VLA-Handbook</b></a><br><sub>本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战</sub></td>
-<td align="right"><b>802</b></td>
-<td align="right">48</td>
+<td align="right"><b>811</b></td>
+<td align="right">49</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/Active-SLAM-Paper-List"><b>DoongLi/Active-SLAM-Paper-List</b></a><br><sub>This repository primarily organizes papers, code, and other relevant materials related to Active SLAM and Robotic Explo…</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">20</td>
 <td>—</td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/EthanChan050430.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EthanChan050430/Saki-Panel"><b>EthanChan050430/Saki-Panel</b></a><br><sub>Next-gen AI-native server ops panel with an in-workspace SRE agent. Crash self-healing, safe rollbacks, Docker/game ser…</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
@@ -165,29 +165,29 @@
 <td align="right">21</td>
 <td><img src="https://github.com/dainachiba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dainachiba/RiichiBooks"><b>dainachiba/RiichiBooks</b></a><br><sub>A book on riichi mahjong strategies</sub></td>
 <td align="right"><b>175</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/JacksonTai2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacksonTai2007/cc-unlock"><b>JacksonTai2007/cc-unlock</b></a></td>
+<td align="right"><b>170</b></td>
+<td align="right">23</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/yczhou001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM"><b>yczhou001/Awesome-Diffusion-LLM</b></a><br><sub>paper list, tutorial, and nano code snippet for Diffusion Large Language Models.</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">16</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/Awesome-Scene-Change-Detection"><b>DoongLi/Awesome-Scene-Change-Detection</b></a><br><sub>This repo contains a curative list of scene change detection(SCD), including papers, videos, codes, and related website…</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">11</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/JacksonTai2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacksonTai2007/cc-unlock"><b>JacksonTai2007/cc-unlock</b></a></td>
-<td align="right"><b>169</b></td>
-<td align="right">23</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>

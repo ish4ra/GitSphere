@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 29 Nov 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **29** | 01 Dec 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/twl"><b>openlibrecommunity/twl</b></a> <sub>archived</sub><br><sub>twl - a large scientific work on whitelists</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">18</td>
 <td>Go</td>
 </tr>
@@ -203,6 +203,27 @@
 <td align="right">41</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/anticope.ml"><b>AntiCope/anticope.ml</b></a><br><sub>Welcome to the AntiCope Website! Here you can find a list of free and open-source Meteor Client addons as well as other…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Photography-Application"><b>afgprogrammer/Flutter-Photography-Application</b></a><br><sub>Flutter Photography Application Design and Animation - day 22</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">20</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/shayanheidari01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayanheidari01/ShineNETVPN"><b>shayanheidari01/ShineNETVPN</b></a><br><sub>ShineNET - Android Open-Source VPN</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">15</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,8 +232,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 148 stars; 26 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 143 stars; 29 attributed candidates are tracked.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

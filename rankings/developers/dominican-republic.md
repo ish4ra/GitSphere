@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/gavilanch"><img src="https://avatars.githubusercontent.com/u/2516407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavilanch"><b>Felipe Gavilán</b></a><br><sub>&#64;gavilanch</sub></td>
-<td align="right"><b>1,278</b></td>
+<td align="right"><b>1,277</b></td>
 <td align="right">168</td>
 <td><sub>República Dominicana</sub></td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sgermosen"><img src="https://avatars.githubusercontent.com/u/23745678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgermosen"><b>Starling Germosen</b></a><br><sub>&#64;sgermosen</sub></td>
-<td align="right"><b>728</b></td>
+<td align="right"><b>729</b></td>
 <td align="right">46</td>
 <td><sub>Santo Domingo, Republica Dominicana</sub></td>
 </tr>
@@ -107,16 +107,16 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Jadhielv"><img src="https://avatars.githubusercontent.com/u/24376900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jadhielv"><b>Jadhiel Vélez</b></a><br><sub>&#64;Jadhielv</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">43</td>
+<td><a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevRojo"><b>Kevin Rojo</b></a><br><sub>&#64;KevRojo</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">15</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevRojo"><b>Kevin Rojo</b></a><br><sub>&#64;KevRojo</sub></td>
+<td><a href="https://github.com/Jadhielv"><img src="https://avatars.githubusercontent.com/u/24376900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jadhielv"><b>Jadhiel Vélez</b></a><br><sub>&#64;Jadhielv</sub></td>
 <td align="right"><b>218</b></td>
-<td align="right">15</td>
+<td align="right">43</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
@@ -157,23 +157,23 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/wilburhimself"><img src="https://avatars.githubusercontent.com/u/8761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilburhimself"><b>Wilbur Suero</b></a><br><sub>&#64;wilburhimself</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">72</td>
 <td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/LuisMiguelS"><img src="https://avatars.githubusercontent.com/u/20175969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisMiguelS"><b>Luis Miguel R.</b></a><br><sub>&#64;LuisMiguelS</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">6</td>
-<td><sub>República Dominicana</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/itsalb3rt"><img src="https://avatars.githubusercontent.com/u/35310226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsalb3rt"><b>Albert E. Hidalgo Taveras</b></a><br><sub>&#64;itsalb3rt</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">75</td>
 <td><sub>Santiago,Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/LuisMiguelS"><img src="https://avatars.githubusercontent.com/u/20175969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisMiguelS"><b>Luis Miguel R.</b></a><br><sub>&#64;LuisMiguelS</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">6</td>
+<td><sub>República Dominicana</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/edwin170"><img src="https://avatars.githubusercontent.com/u/122418602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwin170"><b>Edwin</b></a><br><sub>&#64;edwin170</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>75</b></td>
 <td align="right">0</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>

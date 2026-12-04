@@ -249,7 +249,7 @@
 <td align="right">33</td>
 <td><a href="https://github.com/Cod3Uchiha"><img src="https://avatars.githubusercontent.com/u/157640942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cod3Uchiha"><b>Takudzwa-Mlambo</b></a><br><sub>&#64;Cod3Uchiha</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">24</td>
+<td align="right">27</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>

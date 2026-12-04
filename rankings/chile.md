@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -80,23 +80,23 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Mjrovai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mjrovai/OpenCV-Face-Recognition"><b>Mjrovai/OpenCV-Face-Recognition</b></a><br><sub>Real-time face recognition project with OpenCV and Python</sub></td>
-<td align="right"><b>1,352</b></td>
-<td align="right">1,010</td>
+<td align="right"><b>1,353</b></td>
+<td align="right">1,011</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/TriForceX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriForceX/MiyooCFW"><b>TriForceX/MiyooCFW</b></a><br><sub>Custom firmware source code and resources for BittBoy, PocketGo, PowKiddy V90-Q90-Q20 and third party handheld consoles</sub></td>
-<td align="right"><b>1,231</b></td>
-<td align="right">119</td>
-<td>—</td>
+<td><img src="https://github.com/alexeyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyw/lot-map"><b>alexeyw/lot-map</b></a><br><sub>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks,…</sub></td>
+<td align="right"><b>1,246</b></td>
+<td align="right">134</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/alexeyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyw/lot-map"><b>alexeyw/lot-map</b></a><br><sub>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks,…</sub></td>
-<td align="right"><b>1,219</b></td>
-<td align="right">127</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/TriForceX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriForceX/MiyooCFW"><b>TriForceX/MiyooCFW</b></a><br><sub>Custom firmware source code and resources for BittBoy, PocketGo, PowKiddy V90-Q90-Q20 and third party handheld consoles</sub></td>
+<td align="right"><b>1,232</b></td>
+<td align="right">119</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/jlobos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jlobos/instagram-web-api"><b>jlobos/instagram-web-api</b></a><br><sub>🤳 Instagram Private Web API client for Node</sub></td>
-<td align="right"><b>1,153</b></td>
+<td align="right"><b>1,152</b></td>
 <td align="right">177</td>
 <td>JavaScript</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/juanbrujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbrujo/listado-apis-publicas-en-chile"><b>juanbrujo/listado-apis-publicas-en-chile</b></a><br><sub>Listado de API&#39;s Públicas para distintos tipos de servicios digitales nacionales</sub></td>
-<td align="right"><b>1,034</b></td>
+<td align="right"><b>1,035</b></td>
 <td align="right">192</td>
 <td>—</td>
 </tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/chevereto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chevereto/chevereto"><b>chevereto/chevereto</b></a><br><sub>The mature, battle-tested, high-end, OG self-hosted image and video hosting solution trusted since 2007. Build your own…</sub></td>
-<td align="right"><b>1,021</b></td>
-<td align="right">90</td>
+<td align="right"><b>1,022</b></td>
+<td align="right">91</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -150,15 +150,15 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/ofou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ofou/graham-essays"><b>ofou/graham-essays</b></a><br><sub>📚 Download the full collection of Paul Graham essays in EPUB, PDF &amp; Markdown for easy reading.</sub></td>
-<td align="right"><b>997</b></td>
+<td align="right"><b>999</b></td>
 <td align="right">63</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ramaureirac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramaureirac/godot-tactical-rpg"><b>ramaureirac/godot-tactical-rpg</b></a><br><sub>A tactical role-playing game demo for the Godot Engine</sub></td>
-<td align="right"><b>986</b></td>
-<td align="right">118</td>
+<td align="right"><b>988</b></td>
+<td align="right">119</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -178,14 +178,14 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/rvera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rvera/image-picker"><b>rvera/image-picker</b></a><br><sub>Image Picker is a simple jQuery plugin that transforms a select element into a more user friendly graphical interface.</sub></td>
-<td align="right"><b>898</b></td>
+<td align="right"><b>897</b></td>
 <td align="right">210</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/z411.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z411/trackma"><b>z411/trackma</b></a><br><sub>Open multi-site list manager for Unix-like systems. (ex-wMAL)</sub></td>
-<td align="right"><b>890</b></td>
+<td align="right"><b>891</b></td>
 <td align="right">93</td>
 <td>Python</td>
 </tr>
@@ -207,13 +207,13 @@
 <td align="right">27</td>
 <td><img src="https://github.com/hollowstrawberry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hollowstrawberry/kohya-colab"><b>hollowstrawberry/kohya-colab</b></a><br><sub>Accessible Google Colab notebooks for Stable Diffusion Lora training, based on the work of kohya-ss and Linaqruf</sub></td>
 <td align="right"><b>823</b></td>
-<td align="right">139</td>
+<td align="right">140</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/jsgrrchg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsgrrchg/NeverWrite"><b>jsgrrchg/NeverWrite</b></a><br><sub>Your ultimate agentic markdown workspace</sub></td>
-<td align="right"><b>805</b></td>
+<td align="right"><b>807</b></td>
 <td align="right">75</td>
 <td>TypeScript</td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/CoffeSiberian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoffeSiberian/truck-tools"><b>CoffeSiberian/truck-tools</b></a><br><sub>Edit your saves game in Euro Truck Simulator 2 and American Truck Simulator with this simple Desktop App</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
@@ -556,8 +556,8 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">53</td>
+<td align="right"><b>318</b></td>
+<td align="right">52</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -590,17 +590,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>837 CLI commands. Multi-operator C2. 153 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + bu…</sub></td>
+<td align="right"><b>307</b></td>
+<td align="right">66</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/FxxMorgan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxxMorgan/anime1v-api"><b>FxxMorgan/anime1v-api</b></a><br><sub>Sistema de API para scraping de anime desde AnimeAV1.com totalmente open source, de fans para fans.</sub></td>
 <td align="right"><b>306</b></td>
 <td align="right">56</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>837 CLI commands. Multi-operator C2. 153 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + bu…</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">65</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>

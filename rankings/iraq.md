@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 29 Nov 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **25** | 01 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -52,21 +52,21 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Gemail-Hack"><b>Ha3MrX/Gemail-Hack</b></a><br><sub>python script for Hack gmail account brute force</sub></td>
-<td align="right"><b>1,268</b></td>
+<td align="right"><b>1,273</b></td>
 <td align="right">422</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Xoshbin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xoshbin/asyar"><b>Xoshbin/asyar</b></a><br><sub>The power of Raycast. The speed of Alfred. Privacy by design.</sub></td>
-<td align="right"><b>1,061</b></td>
-<td align="right">87</td>
+<td align="right"><b>1,097</b></td>
+<td align="right">86</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/alexcorvi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcorvi/heic2any"><b>alexcorvi/heic2any</b></a><br><sub>Converting HEIF/HEIF image formats to PNG/GIF/JPEG in the browser</sub></td>
-<td align="right"><b>896</b></td>
+<td align="right"><b>898</b></td>
 <td align="right">101</td>
 <td>TypeScript</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/ChatGPT.Net"><b>PawanOsman/ChatGPT.Net</b></a><br><sub>C# library for ChatGPT using official OpenAI API</sub></td>
-<td align="right"><b>383</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">69</td>
 <td>C#</td>
 </tr>
@@ -135,17 +135,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/devs-krd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devs-krd/permadelete"><b>devs-krd/permadelete</b></a><br><sub>Permanently shreds files, easily.</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">38</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><img src="https://github.com/FinNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinNLP/en-inflectors"><b>FinNLP/en-inflectors</b></a><br><sub>📦 English inflection library for noun (plural to singular and singular to plural), verb (gerund, present &amp; past) and a…</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/devs-krd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devs-krd/permadelete"><b>devs-krd/permadelete</b></a><br><sub>Permanently shreds files, easily.</sub></td>
+<td align="right"><b>346</b></td>
+<td align="right">38</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/devmuaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmuaz/CoreDeck"><b>devmuaz/CoreDeck</b></a><br><sub>Engineered for fast, low-overhead workflows, CoreDeck brings a sleek C++20 desktop interface to official Android SDK to…</sub></td>
-<td align="right"><b>186</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">17</td>
 <td>C++</td>
 </tr>

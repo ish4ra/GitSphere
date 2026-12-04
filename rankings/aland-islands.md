@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 30 Nov 2026 | <a href="../data/AX.json">JSON</a> |
+| 🟡 Provisional | **6** | 01 Dec 2026 | <a href="../data/AX.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/namnlos-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namnlos-io/choc_keycaps"><b>namnlos-io/choc&#95;keycaps</b></a><br><sub>Collected keycaps for Choc switches.</sub></td>
-<td align="right"><b>360</b></td>
+<td align="right"><b>359</b></td>
 <td align="right">29</td>
 <td>—</td>
 </tr>
@@ -56,6 +56,13 @@
 <td align="right">23</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/Serendipity-Theme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Serendipity-Theme/vs-code"><b>Serendipity-Theme/vs-code</b></a><br><sub>Relaxed, gentle and modern.</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">9</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -64,8 +71,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 157 stars; 5 attributed candidates are tracked.
-- 85 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 144 stars; 6 attributed candidates are tracked.
+- 83 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

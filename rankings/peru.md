@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 29 Nov 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟡 Provisional | **95** | 01 Dec 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -130,7 +130,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/marcelo-earth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcelo-earth/generative-manim"><b>marcelo-earth/generative-manim</b></a><br><sub>🎨 GPT for video generation ⚡️</sub></td>
 <td align="right"><b>945</b></td>
-<td align="right">140</td>
+<td align="right">141</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/DataScienceResearchPeru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DataScienceResearchPeru/OpenSource-RoadMap-DataScience"><b>DataScienceResearchPeru/OpenSource-RoadMap-DataScience</b></a><br><sub>¡Camino a una educación autodidacta en Ciencia de Datos!</sub></td>
-<td align="right"><b>808</b></td>
+<td align="right"><b>807</b></td>
 <td align="right">209</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -303,17 +303,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
+<td align="right"><b>361</b></td>
+<td align="right">10</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/emacs-pe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emacs-pe/docker-tramp.el"><b>emacs-pe/docker-tramp.el</b></a> <sub>archived</sub><br><sub>TRAMP integration for docker containers</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">25</td>
 <td>Emacs Lisp</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">9</td>
-<td>Lua</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -324,17 +324,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/continuum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/continuum/active_importer"><b>continuum/active&#95;importer</b></a> <sub>archived</sub><br><sub>Define importers that load tabular data from spreadsheets or CSV files into any ActiveRecord-like ORM.</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">19</td>
-<td>Ruby</td>
+<td><img src="https://github.com/rodyuzuriaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark"><b>rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark</b></a><br><sub>StarUML Full License &amp; Exporting Diagrams in High Resolution</sub></td>
+<td align="right"><b>326</b></td>
+<td align="right">31</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/rodyuzuriaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark"><b>rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark</b></a><br><sub>StarUML Full License &amp; Exporting Diagrams in High Resolution</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">31</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/continuum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/continuum/active_importer"><b>continuum/active&#95;importer</b></a> <sub>archived</sub><br><sub>Define importers that load tabular data from spreadsheets or CSV files into any ActiveRecord-like ORM.</sub></td>
+<td align="right"><b>326</b></td>
+<td align="right">19</td>
+<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Ender-Wang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ender-Wang/EdgeMark"><b>Ender-Wang/EdgeMark</b></a><br><sub>A native macOS side-panel Markdown notes app. Always one edge away.</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">30</td>
 <td>Swift</td>
 </tr>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800_DHO900"><b>mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800&#95;DHO900</b></a><br><sub>Sparrow Android GUI project for Rigol DHO800 and DHO900 series Oscilloscopes</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">13</td>
 <td>Smali</td>
 </tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/erickdc7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erickdc7/coffee-shop-website-design"><b>erickdc7/coffee-shop-website-design</b></a><br><sub>Coffee Shop Website</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">121</td>
 <td>HTML</td>
 </tr>
@@ -672,6 +672,20 @@
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/rcjuancarlosuwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcjuancarlosuwu/flutter_movie_ticket"><b>rcjuancarlosuwu/flutter&#95;movie&#95;ticket</b></a><br><sub>Flutter Movie Tickets App with Animations</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">40</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/bzapata95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bzapata95/instagram-clone"><b>bzapata95/instagram-clone</b></a><br><sub>A Instagram clone with (Nodejs, Postgres, ReactJS, Styled components)</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">60</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -680,8 +694,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 148 stars; 93 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 144 stars; 95 attributed candidates are tracked.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

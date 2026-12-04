@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><a href="https://github.com/UncleJ4ck"><img src="https://avatars.githubusercontent.com/u/52085661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UncleJ4ck"><b>Sc4r3Cr0w</b></a><br><sub>&#64;UncleJ4ck</sub></td>
 <td align="right"><b>152</b></td>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><sub>The Farm</sub></td>
 </tr>
 <tr>
@@ -191,24 +191,24 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/RaGii93"><img src="https://avatars.githubusercontent.com/u/26581579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaGii93"><b>Rademier Streden</b></a><br><sub>&#64;RaGii93</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Bonaire, Caribbean Netherlands</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/oliviervet"><img src="https://avatars.githubusercontent.com/u/19237920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oliviervet"><b>Olivier Vet</b></a><br><sub>&#64;oliviervet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bonaire</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/polamierzejewska"><img src="https://avatars.githubusercontent.com/u/74303309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polamierzejewska"><b>Pola Mierzejewska</b></a><br><sub>&#64;polamierzejewska</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kralendijk, Bonaire</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/RaGii93"><img src="https://avatars.githubusercontent.com/u/26581579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaGii93"><b>Rademier Streden</b></a><br><sub>&#64;RaGii93</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bonaire, Caribbean Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

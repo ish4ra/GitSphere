@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 29 Nov 2026 | <a href="../../data/developers/GS.json">JSON</a> |
+| 🟡 Provisional | **15** | 29 Nov 2026 | <a href="../../data/developers/GS.json">JSON</a> |
 
 </div>
 
@@ -79,41 +79,48 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/mrpouderfield"><img src="https://avatars.githubusercontent.com/u/183204224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrpouderfield"><b>mrpouderfield</b></a><br><sub>&#64;mrpouderfield</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Zuid-Georgia en Zuidelijke Sandwicheilanden (GS)</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Androidx8791"><img src="https://avatars.githubusercontent.com/u/1621867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Androidx8791"><b>Stacey C.</b></a><br><sub>&#64;Androidx8791</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>South Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/sweetgermanakxo"><img src="https://avatars.githubusercontent.com/u/182475147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweetgermanakxo"><b>sweetgermanakxo</b></a><br><sub>&#64;sweetgermanakxo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>South Georgia &amp; South Sandwich Islands (GS)</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/60928375092815"><img src="https://avatars.githubusercontent.com/u/103327796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/60928375092815"><b>60928375092815</b></a><br><sub>&#64;60928375092815</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Grytviken</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Ienaella"><img src="https://avatars.githubusercontent.com/u/25495904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ienaella"><b>Iena</b></a><br><sub>&#64;Ienaella</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>South Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/lpr-587"><img src="https://avatars.githubusercontent.com/u/79888912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lpr-587"><b>lpr-587</b></a><br><sub>&#64;lpr-587</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>South Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/MrTennessee"><img src="https://avatars.githubusercontent.com/u/11378709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrTennessee"><b>Robert</b></a><br><sub>&#64;MrTennessee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -127,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 14 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 12 of 22 in round 1.
+- Organizations are excluded. 15 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 15 of 22 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

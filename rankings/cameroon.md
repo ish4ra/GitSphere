@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 29 Nov 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **25** | 01 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Blair2004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blair2004/NexoPOS"><b>Blair2004/NexoPOS</b></a><br><sub>Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, repor…</sub></td>
-<td align="right"><b>1,311</b></td>
-<td align="right">586</td>
+<td align="right"><b>1,312</b></td>
+<td align="right">588</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/tcgdex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcgdex/cards-database"><b>tcgdex/cards-database</b></a><br><sub>Pokémon Trading Card Game Card (TCG) Database for the TCGdex API. ⭐ Leave a star if the project interest you !</sub></td>
-<td align="right"><b>1,215</b></td>
-<td align="right">251</td>
+<td align="right"><b>1,221</b></td>
+<td align="right">254</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,22 +80,22 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/djantche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djantche/site-du-zero-old-pdf"><b>djantche/site-du-zero-old-pdf</b></a><br><sub>La bibliothèque du Site du Zéro : les 431 anciens tutoriels PDF (OpenClassrooms), à rechercher et télécharger en ligne.</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>370</b></td>
 <td align="right">195</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/Leoneldev532.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Leoneldev532/Free-Ui-game"><b>Leoneldev532/Free-Ui-game</b></a></td>
+<td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/landing-pages"><b>ln-dev7/landing-pages</b></a><br><sub>Open-source landing pages with a personality of their own.</sub></td>
 <td align="right"><b>363</b></td>
-<td align="right">0</td>
+<td align="right">64</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/landing-pages"><b>ln-dev7/landing-pages</b></a><br><sub>Open-source landing pages with a personality of their own.</sub></td>
-<td align="right"><b>362</b></td>
-<td align="right">63</td>
+<td><img src="https://github.com/Leoneldev532.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Leoneldev532/Free-Ui-game"><b>Leoneldev532/Free-Ui-game</b></a></td>
+<td align="right"><b>363</b></td>
+<td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -182,6 +182,20 @@
 <td align="right">66</td>
 <td>MQL5</td>
 </tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/yunweneric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunweneric/flutter-widgethub"><b>yunweneric/flutter-widgethub</b></a><br><sub>From ready-to-use components and flexible layout blocks to smooth animations and striking effects, Flutter Widget Hub i…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">21</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/world-portfolios"><b>ln-dev7/world-portfolios</b></a><br><sub>Open source collection of World Portfolios</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">118</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -190,8 +204,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 148 stars; 23 attributed candidates are tracked.
-- 78 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 142 stars; 25 attributed candidates are tracked.
+- 73 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

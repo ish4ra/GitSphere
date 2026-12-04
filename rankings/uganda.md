@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 29 Nov 2026 | <a href="../data/UG.json">JSON</a> |
+| 🟡 Provisional | **14** | 01 Dec 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/nmmapper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nmmapper/dnsdumpster"><b>nmmapper/dnsdumpster</b></a><br><sub>A tool to perform DNS reconnaissance on target networks. Among the DNS information got from include subdomains, mx reco…</sub></td>
 <td align="right"><b>384</b></td>
-<td align="right">57</td>
+<td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -73,14 +73,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/error27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/error27/smatch"><b>error27/smatch</b></a><br><sub>Static Analyser for C</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">29</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/grit"><b>MUKE-coder/grit</b></a><br><sub>The Laravel + Filament experience for Go and React. One command scaffolds a production-ready monorepo (API, web, admin,…</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">25</td>
 <td>Go</td>
 </tr>
@@ -105,6 +105,20 @@
 <td align="right">108</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/TimothyMeadows.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore"><b>TimothyMeadows/reCAPTCHA.AspNetCore</b></a><br><sub>Google reCAPTCHA v2/v3 for .NET Core 3.x</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">50</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/mtvbrianking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtvbrianking/laravel-mtn-momo"><b>mtvbrianking/laravel-mtn-momo</b></a><br><sub>Laravel MTN Mobile Money Integration</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">50</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,8 +127,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 157 stars; 12 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 142 stars; 14 attributed candidates are tracked.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

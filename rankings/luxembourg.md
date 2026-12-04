@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 29 Nov 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/fmind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fmind/mlops-python-package"><b>fmind/mlops-python-package</b></a><br><sub>Production-shaped MLOps Python package and reference implementation of the MLOps Coding Course: MLflow, scikit-learn, P…</sub></td>
-<td align="right"><b>1,422</b></td>
-<td align="right">200</td>
+<td align="right"><b>1,424</b></td>
+<td align="right">199</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -95,35 +95,35 @@
 <td align="right">11</td>
 <td><img src="https://github.com/0xrawsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrawsec/whids"><b>0xrawsec/whids</b></a><br><sub>Open Source EDR for Windows</sub></td>
 <td align="right"><b>1,324</b></td>
-<td align="right">154</td>
+<td align="right">155</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/gluetun-wiki"><b>qdm12/gluetun-wiki</b></a><br><sub>Home to the Markdown Wiki page for Gluetun</sub></td>
-<td align="right"><b>1,207</b></td>
+<td align="right"><b>1,209</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/koosoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koosoli/ESPHomeDesigner"><b>koosoli/ESPHomeDesigner</b></a><br><sub>A visual drag-and-drop editor for ESPHome displays (E-Ink, OLED, LCD, Touch), running as a Home Assistant integration o…</sub></td>
-<td align="right"><b>1,166</b></td>
-<td align="right">84</td>
+<td align="right"><b>1,170</b></td>
+<td align="right">85</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primesieve"><b>kimwalisch/primesieve</b></a><br><sub>🚀 Fast prime number generator</sub></td>
-<td align="right"><b>1,132</b></td>
-<td align="right">144</td>
+<td align="right"><b>1,133</b></td>
+<td align="right">145</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/kunai-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kunai-project/kunai"><b>kunai-project/kunai</b></a><br><sub>Threat-hunting tool for Linux</sub></td>
-<td align="right"><b>1,103</b></td>
-<td align="right">80</td>
+<td align="right"><b>1,106</b></td>
+<td align="right">81</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/sourcentis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sourcentis/deming"><b>sourcentis/deming</b></a><br><sub>Management tool for the information security management system / Outil de gestion du système de management de la sécuri…</sub></td>
-<td align="right"><b>393</b></td>
-<td align="right">100</td>
+<td align="right"><b>394</b></td>
+<td align="right">101</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -283,23 +283,23 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/pymoveit2"><b>AndrejOrsula/pymoveit2</b></a><br><sub>Python interface for MoveIt 2</sub></td>
-<td align="right"><b>368</b></td>
-<td align="right">113</td>
+<td align="right"><b>369</b></td>
+<td align="right">112</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primecount"><b>kimwalisch/primecount</b></a><br><sub>🚀 Fast prime counting function library</sub></td>
+<td align="right"><b>368</b></td>
+<td align="right">50</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/costezki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/costezki/awesome-nlprojects"><b>costezki/awesome-nlprojects</b></a><br><sub>List of projects related to Natural Language Processing (NLP) that make a geek smile for they exist</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">88</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primecount"><b>kimwalisch/primecount</b></a><br><sub>🚀 Fast prime counting function library</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">50</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -325,21 +325,21 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/snt-arg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snt-arg/lidar_situational_graphs"><b>snt-arg/lidar&#95;situational&#95;graphs</b></a><br><sub>Repository to generate in real-time Situational Graphs (S-Graphs) for robot pose and map optimization using 3D LiDAR Da…</sub></td>
-<td align="right"><b>331</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">35</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/tinesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinesoft/nxrocks"><b>tinesoft/nxrocks</b></a><br><sub>Set of Nx plugins to enhance your Nx workspace (even more!)</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/KoStard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KoStard/ESP32S3-USB-Keyboard-To-BLE"><b>KoStard/ESP32S3-USB-Keyboard-To-BLE</b></a><br><sub>Add BLE to your USB Keyboard</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">46</td>
 <td>C++</td>
 </tr>
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/phcollignon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phcollignon/helm3"><b>phcollignon/helm3</b></a><br><sub>Ressources for &quot;Packaging Applications with Helm for Kubernetes&quot; &#64; Pluralsight (Helm version 3)</sub></td>
 <td align="right"><b>306</b></td>
-<td align="right">532</td>
+<td align="right">531</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -598,7 +598,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/0xastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xastro/fmcw-RADAR"><b>0xastro/fmcw-RADAR</b></a><br><sub>&#91;mmWave based fmcw radar design files&#93; based on AWR1843 chip operating at 76-GHz to 81-GHz.</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">47</td>
 <td>C</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 107 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 111 attributed candidates are tracked.
 - 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

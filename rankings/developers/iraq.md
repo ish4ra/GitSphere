@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **419** | 24 Nov 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
+| 🟡 Provisional | **419** | 27 Nov 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-AXG"><b>Aziz falah</b></a><br><sub>&#64;Aziz-AXG</sub></td>
-<td align="right"><b>3,599</b></td>
+<td align="right"><b>3,595</b></td>
 <td align="right">23</td>
 <td><sub>Baghdad, Iraq</sub></td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Ha3MrX"><img src="https://avatars.githubusercontent.com/u/33704360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ha3MrX"><b>Ha3MrX</b></a><br><sub>&#64;Ha3MrX</sub></td>
-<td align="right"><b>2,077</b></td>
+<td align="right"><b>2,078</b></td>
 <td align="right">14</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Asiasama710"><img src="https://avatars.githubusercontent.com/u/105972942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asiasama710"><b>Asia sama</b></a><br><sub>&#64;Asiasama710</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">32</td>
 <td><sub>Iraq - Baghdad</sub></td>
 </tr>
@@ -233,24 +233,24 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/JADE3E"><img src="https://avatars.githubusercontent.com/u/264783980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JADE3E"><b>&#42;:･ﾟ✧&#42;:･ﾟ JADE! &#42;:･ﾟ✧&#42;:･ﾟ</b></a><br><sub>&#64;JADE3E</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">3</td>
+<td><sub>Can be found close by spawn, JJK, Gachikuta, KN…</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/MrSarkaw"><img src="https://avatars.githubusercontent.com/u/61392484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrSarkaw"><b>sarkaw salar</b></a><br><sub>&#64;MrSarkaw</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">24</td>
 <td><sub>sulaymaniyah</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Ledear-Hacker"><img src="https://avatars.githubusercontent.com/u/57725651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ledear-Hacker"><b>Ledear-Hacker</b></a><br><sub>&#64;Ledear-Hacker</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">17</td>
 <td><sub>Iraq</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/JADE3E"><img src="https://avatars.githubusercontent.com/u/264783980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JADE3E"><b>&#42;:･ﾟ✧&#42;:･ﾟ JADE! &#42;:･ﾟ✧&#42;:･ﾟ</b></a><br><sub>&#64;JADE3E</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">3</td>
-<td><sub>Can be found close by spawn, JJK, Gachikuta, KN…</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
