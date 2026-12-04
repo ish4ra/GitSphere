@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Massaquoi716"><img src="https://avatars.githubusercontent.com/u/67973221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Massaquoi716"><b>Massaquoi L Dehmie</b></a><br><sub>&#64;Massaquoi716</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">28</td>
 <td><sub>Liberia</sub></td>
 </tr>
@@ -5819,7 +5819,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 827 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 3 of 42 in round 1.
+- **Location discovery:** term 6 of 42 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

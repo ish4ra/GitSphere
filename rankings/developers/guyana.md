@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mysourheart"><img src="https://avatars.githubusercontent.com/u/270855049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mysourheart"><b>(⸝⸝•⩊•⸝⸝)⠀𝒮our⠀ノ⠀𑂘ilas⠀+</b></a><br><sub>&#64;mysourheart</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">3</td>
 <td><sub>꒰ঌ . mcyt area, phighting area, or wandering w/…</sub></td>
 </tr>
@@ -115,21 +115,21 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ExpiredBeanz"><img src="https://avatars.githubusercontent.com/u/223079244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExpiredBeanz"><b>todd!!!😸&#42;. : ･ DNC.</b></a><br><sub>&#64;ExpiredBeanz</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">1</td>
 <td><sub>&#91; ★╭ You will probably find me &#64; kingdom rps so…</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/pr0bhal14"><img src="https://avatars.githubusercontent.com/u/177406251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pr0bhal14"><b>haley (w2i)</b></a><br><sub>&#64;pr0bhal14</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">1</td>
 <td><sub>pt -&gt; at upper/docks, near bakery or w/ friends!</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/zeekyboogydoog"><img src="https://avatars.githubusercontent.com/u/219071742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeekyboogydoog"><b>andy</b></a><br><sub>&#64;zeekyboogydoog</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>138</b></td>
 <td align="right">1</td>
 <td><sub>safe server ; afk anywhere w/ friends</sub></td>
 </tr>

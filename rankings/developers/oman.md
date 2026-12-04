@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 25 Nov 2026 | <a href="../../data/developers/OM.json">JSON</a> |
+| 🟡 Provisional | **400** | 26 Nov 2026 | <a href="../../data/developers/OM.json">JSON</a> |
 
 </div>
 
@@ -135,31 +135,31 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Fahad-Al-Maashani"><img src="https://avatars.githubusercontent.com/u/122757915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fahad-Al-Maashani"><b>Fahad Al Maashani</b></a><br><sub>&#64;Fahad-Al-Maashani</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">136</td>
-<td><sub>Salalah, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">30</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/alexanderjohnso"><img src="https://avatars.githubusercontent.com/u/301923318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderjohnso"><b>Musallama Mohammed Al-Kharusi</b></a><br><sub>&#64;alexanderjohnso</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">1</td>
 <td><sub>Seeb, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Mahanmmi"><img src="https://avatars.githubusercontent.com/u/43912482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahanmmi"><b>Mahan Zendedel DH</b></a><br><sub>&#64;Mahanmmi</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">39</td>
 <td><sub>Muscat, Oman</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/Fahad-Al-Maashani"><img src="https://avatars.githubusercontent.com/u/122757915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fahad-Al-Maashani"><b>Fahad Al Maashani</b></a><br><sub>&#64;Fahad-Al-Maashani</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">138</td>
+<td><sub>Salalah, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>

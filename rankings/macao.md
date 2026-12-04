@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 01 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **26** | 01 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -196,6 +196,13 @@
 <td align="right">19</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/SciImage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SciImage/zotero-attachment-scanner"><b>SciImage/zotero-attachment-scanner</b></a><br><sub>Attachment scanner (for Zotero v.7.0+)</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,7 +211,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 149 stars; 25 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 137 stars; 26 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

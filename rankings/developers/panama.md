@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **404** | 25 Nov 2026 | <a href="../../data/developers/PA.json">JSON</a> |
+| 🟡 Provisional | **404** | 26 Nov 2026 | <a href="../../data/developers/PA.json">JSON</a> |
 
 </div>
 
@@ -156,44 +156,44 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/gluneau"><img src="https://avatars.githubusercontent.com/u/2903505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gluneau"><b>Gregory Luneau</b></a><br><sub>&#64;gluneau</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">152</td>
+<td><sub>Panama</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/Commandtechno"><img src="https://avatars.githubusercontent.com/u/68407783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Commandtechno"><b>Techno</b></a><br><sub>&#64;Commandtechno</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">124</td>
 <td><sub>David, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/quitmeyer"><img src="https://avatars.githubusercontent.com/u/742627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quitmeyer"><b>Andrew Quitmeyer</b></a><br><sub>&#64;quitmeyer</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">38</td>
 <td><sub>Gamboa Panama</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Iardo"><img src="https://avatars.githubusercontent.com/u/6209460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iardo"><b>Ivan Ramos</b></a><br><sub>&#64;Iardo</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">10</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/ytzvan"><img src="https://avatars.githubusercontent.com/u/703873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ytzvan"><b>Ytzvan Mastino</b></a><br><sub>&#64;ytzvan</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">84</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/RaulXH"><img src="https://avatars.githubusercontent.com/u/77165035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaulXH"><b>Raul XH</b></a><br><sub>&#64;RaulXH</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">15</td>
-<td><sub>Panama</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/gluneau"><img src="https://avatars.githubusercontent.com/u/2903505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gluneau"><b>Gregory Luneau</b></a><br><sub>&#64;gluneau</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">150</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>

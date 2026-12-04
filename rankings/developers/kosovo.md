@@ -1411,7 +1411,7 @@
 <td align="right">199</td>
 <td><a href="https://github.com/ergini"><img src="https://avatars.githubusercontent.com/u/113962607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergini"><b>Ergini</b></a><br><sub>&#64;ergini</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">20</td>
+<td align="right">23</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>

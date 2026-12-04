@@ -5,7 +5,7 @@
 "country": {"code":"AL","name":"Albania","slug":"albania"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":149,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":17,"candidates":27,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":149,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":9,"candidates":27,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOHaGpfg","name":"ytdlnis","nameWithOwner":"deniscerri/ytdlnis","url":"https://github.com/deniscerri/ytdlnis","description":"Full-featured audio/video downloader for Android using yt-dlp","stars":11412,"forks":550,"primaryLanguage":"Kotlin","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-05-27T20:46:51Z","pushedAt":"2026-12-01T20:07:24Z","archived":false,"owner":{"login":"deniscerri","name":"Denis Çerri","type":"User","url":"https://github.com/deniscerri","location":"Albania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOG_Lw5g","name":"ALHacking","nameWithOwner":"4lbH4cker/ALHacking","url":"https://github.com/4lbH4cker/ALHacking","description":"Albanian Hacking Tool!! Tools to help you with ethical hacking, Social media hack, phone info, Gmail attack, phone number attack, user discovery, Anonymous-sms…","stars":1709,"forks":369,"primaryLanguage":"Shell","license":{"spdxId":"NOASSERTION"},"createdAt":"2022-03-11T21:35:30Z","pushedAt":"2024-12-24T16:33:35Z","archived":false,"owner":{"login":"4lbH4cker","name":"4lbH4cker","type":"User","url":"https://github.com/4lbH4cker","location":"Albania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
@@ -35,8 +35,8 @@
   {"rank":26,"id":"MDEwOlJlcG9zaXRvcnkzMzc0MTU3NTU=","name":"jspdf-invoice-template","nameWithOwner":"edisonneza/jspdf-invoice-template","url":"https://github.com/edisonneza/jspdf-invoice-template","description":"PDF template created to generate invoices based on props object. Using jsPDF library.","stars":170,"forks":43,"primaryLanguage":"HTML","license":null,"createdAt":"2021-02-09T13:38:18Z","pushedAt":"2026-04-22T10:36:13Z","archived":false,"owner":{"login":"edisonneza","name":"Edison Neza","type":"User","url":"https://github.com/edisonneza","location":"Durres, Albania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":27,"id":"R_kgDOHB-EdQ","name":"ngx-isr","nameWithOwner":"eneajaho/ngx-isr","url":"https://github.com/eneajaho/ngx-isr","description":"Incremental Static Regeneration for Angular","stars":149,"forks":10,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-03-19T22:36:42Z","pushedAt":"2023-09-15T18:41:40Z","archived":true,"owner":{"login":"eneajaho","name":"Enea Jahollari","type":"User","url":"https://github.com/eneajaho","location":"Albania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"}
 ],
-"contentHash": "948a160177f6a9b2",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "26d8a1d32f2b8506",
+"updatedAt": "2026-12-04T19:44:22.719Z",
 "verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-04T19:44:22.719Z"
 }

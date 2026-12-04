@@ -689,7 +689,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>161</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 155 stars; 117 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 155 stars; 126 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

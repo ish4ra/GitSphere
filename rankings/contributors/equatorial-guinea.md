@@ -133,21 +133,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Owono2001"><img src="https://avatars.githubusercontent.com/u/94006907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Owono2001"><b>Pedro Fabian Owono</b></a><br><sub>&#64;Owono2001 · 30 followers</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">21</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/INFO-LSGE"><img src="https://avatars.githubusercontent.com/u/310596583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/INFO-LSGE"><b>Asociación LSGE — Lengua de Signos de Guinea Ecuatorial</b></a><br><sub>&#64;INFO-LSGE · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/Owono2001"><img src="https://avatars.githubusercontent.com/u/94006907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Owono2001"><b>Pedro Fabian Owono</b></a><br><sub>&#64;Owono2001 · 30 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">15</td>

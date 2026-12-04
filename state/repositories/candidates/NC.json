@@ -1,8 +1,9 @@
 {
 "schemaVersion": 3,
 "country": {"code":"NC","name":"New Caledonia","slug":"new-caledonia"},
-"count": 1,
+"count": 2,
 "repositories": [
-  {"id":"MDEwOlJlcG9zaXRvcnk2NjgyMTYzOA==","name":"darwiin/yaac-another-awesome-cv","stars":1054,"forks":286,"language":"TeX","license":"LPPL-1.3c","description":"YAAC: Another Awesome CV is a template using Font Awesome and Adobe Source Font.","archived":false,"createdAt":"2016-08-29T07:29:23Z","pushedAt":"2022-11-14T22:46:27Z","owner":{"id":"MDQ6VXNlcjMxODk5OA==","login":"darwiin","type":"User","name":"Christophe ROGER","location":"New Caledonia"},"attribution":{"code":"NC","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-04T10:09:28.065Z","verifiedAt":"2026-12-04T10:09:28.065Z","cycle":1,"revalidatedAt":"2026-12-04T10:09:28.065Z"}
+  {"id":"MDEwOlJlcG9zaXRvcnk2NjgyMTYzOA==","name":"darwiin/yaac-another-awesome-cv","stars":1054,"forks":286,"language":"TeX","license":"LPPL-1.3c","description":"YAAC: Another Awesome CV is a template using Font Awesome and Adobe Source Font.","archived":false,"createdAt":"2016-08-29T07:29:23Z","pushedAt":"2022-11-14T22:46:27Z","owner":{"id":"MDQ6VXNlcjMxODk5OA==","login":"darwiin","type":"User","name":"Christophe ROGER","location":"New Caledonia"},"attribution":{"code":"NC","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-04T10:09:28.065Z","verifiedAt":"2026-12-04T10:09:28.065Z","cycle":1,"revalidatedAt":"2026-12-04T10:09:28.065Z"},
+  {"id":"MDEwOlJlcG9zaXRvcnk3MjY3NDMyMA==","name":"ellisp/forecastxgb-r-package","stars":139,"forks":39,"language":"HTML","license":"GPL-3.0","description":"An R package for time series models and forecasts with xgboost compatible with {forecast} S3 classes","archived":false,"createdAt":"2016-11-02T19:31:58Z","pushedAt":"2017-05-20T01:28:16Z","owner":{"id":"MDQ6VXNlcjU3NDA1NzA=","login":"ellisp","type":"User","name":"Peter Ellis","location":"Nouméa, Nouvelle-Calédonie"},"attribution":{"code":"NC","confidence":"high","evidence":"explicit-country-with-place"},"seenAt":"2026-12-04T19:08:18.623Z","verifiedAt":"2026-12-04T19:08:18.623Z","cycle":1}
 ]
 }

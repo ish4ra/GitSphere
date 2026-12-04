@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 01 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **53** | 01 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -378,6 +378,20 @@
 <td align="right">35</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/DustMite"><b>CyberShadow/DustMite</b></a><br><sub>General-purpose data reduction tool</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">19</td>
+<td>D</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/subterfuge"><b>face-hh/subterfuge</b></a><br><sub>A CLI tool designed to gamify your TypeScript learning.</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">17</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,8 +400,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 51 attributed candidates are tracked.
-- 13 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 140 stars; 53 attributed candidates are tracked.
+- 8 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

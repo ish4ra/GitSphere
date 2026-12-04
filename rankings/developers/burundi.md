@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/gatarelib"><img src="https://avatars.githubusercontent.com/u/29035759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatarelib"><b>Gatare Libère</b></a><br><sub>&#64;gatarelib</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">553</td>
 <td><sub>Burundi</sub></td>
 </tr>
@@ -1276,9 +1276,9 @@
 </tr>
 <tr>
 <td align="right">180</td>
-<td><a href="https://github.com/mfabricerwath"><img src="https://avatars.githubusercontent.com/u/8184445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfabricerwath"><b>Mugisha</b></a><br><sub>&#64;mfabricerwath</sub></td>
+<td><a href="https://github.com/mfabricerwath"><img src="https://avatars.githubusercontent.com/u/8184445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfabricerwath"><b>Fabrice Mugisha</b></a><br><sub>&#64;mfabricerwath</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><sub>Bujumbura/Burundi</sub></td>
 </tr>
 <tr>

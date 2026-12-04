@@ -79,16 +79,16 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/jmbertin"><img src="https://avatars.githubusercontent.com/u/143587714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmbertin"><b>Jean-Michel Bertin</b></a><br><sub>&#64;jmbertin</sub></td>
+<td><a href="https://github.com/LovelessCodes"><img src="https://avatars.githubusercontent.com/u/45143926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LovelessCodes"><b>LovelessCodes</b></a><br><sub>&#64;LovelessCodes</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">39</td>
+<td align="right">72</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/LovelessCodes"><img src="https://avatars.githubusercontent.com/u/45143926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LovelessCodes"><b>LovelessCodes</b></a><br><sub>&#64;LovelessCodes</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">71</td>
+<td><a href="https://github.com/jmbertin"><img src="https://avatars.githubusercontent.com/u/143587714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmbertin"><b>Jean-Michel Bertin</b></a><br><sub>&#64;jmbertin</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">39</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
@@ -1164,28 +1164,28 @@
 </tr>
 <tr>
 <td align="right">164</td>
+<td><a href="https://github.com/PierreThoumsin"><img src="https://avatars.githubusercontent.com/u/78347899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PierreThoumsin"><b>PierTho</b></a><br><sub>&#64;PierreThoumsin</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">7</td>
+<td><sub>Monaco</sub></td>
+</tr>
+<tr>
+<td align="right">165</td>
 <td><a href="https://github.com/Adair3"><img src="https://avatars.githubusercontent.com/u/63177739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adair3"><b>iran adair martinez diaz</b></a><br><sub>&#64;Adair3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>monaco</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><a href="https://github.com/heidarodorotea"><img src="https://avatars.githubusercontent.com/u/183195999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heidarodorotea"><b>heidarodorotea</b></a><br><sub>&#64;heidarodorotea</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Monaco (MC)</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
-<td><a href="https://github.com/kiminmonaco"><img src="https://avatars.githubusercontent.com/u/106341436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiminmonaco"><b>Kim Dachung</b></a><br><sub>&#64;kiminmonaco</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Monaco</sub></td>
-</tr>
-<tr>
 <td align="right">167</td>
-<td><a href="https://github.com/PierreThoumsin"><img src="https://avatars.githubusercontent.com/u/78347899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PierreThoumsin"><b>PierTho</b></a><br><sub>&#64;PierreThoumsin</sub></td>
+<td><a href="https://github.com/kiminmonaco"><img src="https://avatars.githubusercontent.com/u/106341436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiminmonaco"><b>Kim Dachung</b></a><br><sub>&#64;kiminmonaco</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Monaco</sub></td>
@@ -2725,7 +2725,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 385 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 7 of 23 in round 1.
+- **Location discovery:** term 10 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

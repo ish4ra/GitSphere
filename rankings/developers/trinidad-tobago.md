@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/YuvrajM108"><img src="https://avatars.githubusercontent.com/u/70488620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuvrajM108"><b>Yuvraj Manoo</b></a><br><sub>&#64;YuvrajM108</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
@@ -508,7 +508,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/Brandonbr1"><img src="https://avatars.githubusercontent.com/u/74426342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brandonbr1"><b>Java sauce</b></a><br><sub>&#64;Brandonbr1</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">172</td>
+<td align="right">173</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>

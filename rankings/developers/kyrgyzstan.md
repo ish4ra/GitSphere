@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 25 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
+| 🟡 Provisional | **410** | 26 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
 
 </div>
 
@@ -1985,7 +1985,7 @@
 <td align="right">281</td>
 <td><a href="https://github.com/enoobis"><img src="https://avatars.githubusercontent.com/u/62465404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enoobis"><b>Daniel Becerra</b></a><br><sub>&#64;enoobis</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><sub>Bishkek / Kyrgyzstan</sub></td>
 </tr>
 <tr>

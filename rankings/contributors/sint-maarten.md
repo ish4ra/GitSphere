@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **5** | 27 Nov 2026 | <a href="../../data/contributors/SX.json">JSON</a> |
+| 🟢 Published | **5** | 29 Nov 2026 | <a href="../../data/contributors/SX.json">JSON</a> |
 
 </div>
 
@@ -34,21 +34,21 @@
 </tr>
 <tr>
 <td align="right">2</td>
+<td><a href="https://github.com/kyepai"><img src="https://avatars.githubusercontent.com/u/317004991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyepai"><b>Kyle Patrick</b></a><br><sub>&#64;kyepai · 0 followers</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">127</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">3</td>
 <td><a href="https://github.com/repro-code"><img src="https://avatars.githubusercontent.com/u/114733774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/repro-code"><b>Maarten Plonk</b></a><br><sub>&#64;repro-code · 3 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">46</td>
 <td align="right">60</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">3</td>
-<td><a href="https://github.com/kyepai"><img src="https://avatars.githubusercontent.com/u/317004991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyepai"><b>Kyle Patrick</b></a><br><sub>&#64;kyepai · 0 followers</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">119</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>

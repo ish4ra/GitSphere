@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisAlejandro"><b>Luis Alejandro Martínez</b></a><br><sub>&#64;LuisAlejandro · 139 followers</sub></td>
+<td><a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisAlejandro"><b>Luis Alejandro Martínez</b></a><br><sub>&#64;LuisAlejandro · 140 followers</sub></td>
 <td align="right"><b>4,087</b></td>
 <td align="right">3,316</td>
 <td align="right">261</td>
@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/rockcesar"><img src="https://avatars.githubusercontent.com/u/5984401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rockcesar"><b>César Cordero Rodríguez</b></a><br><sub>&#64;rockcesar · 143 followers</sub></td>
+<td><a href="https://github.com/rockcesar"><img src="https://avatars.githubusercontent.com/u/5984401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rockcesar"><b>César Cordero Rodríguez</b></a><br><sub>&#64;rockcesar · 144 followers</sub></td>
 <td align="right"><b>2,729</b></td>
 <td align="right">2,724</td>
 <td align="right">1</td>
@@ -543,7 +543,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 77 of 424 discovered developers (347 awaiting measurement).
+- **Measured:** 81 of 426 discovered developers (345 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 127 in round 1.

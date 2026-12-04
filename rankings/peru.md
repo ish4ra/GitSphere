@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **95** | 01 Dec 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -686,15 +686,50 @@
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/rafnixg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafnixg/rafnixg"><b>rafnixg/rafnixg</b></a><br><sub>Personal README for GitHub Profile</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">35</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/bjrmatos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bjrmatos/electron-workers"><b>bjrmatos/electron-workers</b></a><br><sub>Run electron scripts in managed workers :rocket:</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">9</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/whatslookup"><b>HackUnderway/whatslookup</b></a><br><sub>Herramienta de OSINT para WhatsApp que permite obtener fotos de perfil, ver cuentas Business, consultar estado e inform…</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">34</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/javierlecca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javierlecca/nodejs-hexagonal-architecture-and-unit-test"><b>javierlecca/nodejs-hexagonal-architecture-and-unit-test</b></a><br><sub>This is a project to explain hexagonal architecture and unit tests in node.js</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">33</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/webfont-kit-generator"><b>rafaelmardojai/webfont-kit-generator</b></a><br><sub>Create &#64; font-face kits easily</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">22</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 144 stars; 95 attributed candidates are tracked.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 139 stars; 101 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

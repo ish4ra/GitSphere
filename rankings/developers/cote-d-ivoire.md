@@ -65,17 +65,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/boyeClaude"><img src="https://avatars.githubusercontent.com/u/25248586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boyeClaude"><b>Frederic Boye</b></a><br><sub>&#64;boyeClaude</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">11</td>
-<td><sub>Ivory Coast</sub></td>
+<td><a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papac"><b>Franck DAKIA</b></a><br><sub>&#64;papac</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">103</td>
+<td><sub>Abidjan, CI</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papac"><b>Franck DAKIA</b></a><br><sub>&#64;papac</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">102</td>
-<td><sub>Abidjan, CI</sub></td>
+<td><a href="https://github.com/boyeClaude"><img src="https://avatars.githubusercontent.com/u/25248586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boyeClaude"><b>Frederic Boye</b></a><br><sub>&#64;boyeClaude</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">11</td>
+<td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>

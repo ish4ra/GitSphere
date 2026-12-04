@@ -655,7 +655,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/ionicthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionicthemes/ionic-forms-and-validations"><b>ionicthemes/ionic-forms-and-validations</b></a><br><sub>📝 Ionic Tutorial - Learn to use Forms and Validations in Ionic Angular apps. Get a FREE Ionic 5 Forms Starter App and…</sub></td>
 <td align="right"><b>162</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 108 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 153 stars; 110 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 01 Dec 2026 | <a href="../data/MU.json">JSON</a> |
+| 🟡 Provisional | **22** | 01 Dec 2026 | <a href="../data/MU.json">JSON</a> |
 
 </div>
 
@@ -161,6 +161,20 @@
 <td align="right">21</td>
 <td>Vue</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/visuals"><b>thatstraw/visuals</b></a><br><sub>Learn developer tools, networking, Linux, DevOps, security, databases, APIs, and cloud concepts through visuals and sim…</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">16</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Depth-Anything-Tensorrt"><b>yuvraj108c/ComfyUI-Depth-Anything-Tensorrt</b></a><br><sub>ComfyUI Depth Anything (v1/v2/v3/distill-any-depth) Tensorrt Custom Node (up to 14x faster) ⚡</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,7 +183,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 158 stars; 20 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 136 stars; 22 attributed candidates are tracked.
 - **Location discovery:** term 0 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

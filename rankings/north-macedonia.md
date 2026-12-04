@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 01 Dec 2026 | <a href="../data/MK.json">JSON</a> |
+| 🟡 Provisional | **25** | 01 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
 
@@ -189,6 +189,13 @@
 <td align="right">7</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/KalimeroMK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KalimeroMK/LaravelEcomm"><b>KalimeroMK/LaravelEcomm</b></a><br><sub>E-commerce website in laravel 13, modular patern development, docker setup</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">45</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -197,8 +204,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 144 stars; 24 attributed candidates are tracked.
-- 63 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 139 stars; 25 attributed candidates are tracked.
+- 59 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

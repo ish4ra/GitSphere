@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **78** | 01 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **85** | 01 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -480,7 +480,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/state-municipality-tunisia"><b>mn-youssef/state-municipality-tunisia</b></a></td>
 <td align="right"><b>163</b></td>
-<td align="right">56</td>
+<td align="right">55</td>
 <td>—</td>
 </tr>
 <tr>
@@ -567,6 +567,55 @@
 <td align="right">38</td>
 <td>Jupyter Notebook</td>
 </tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/svelte-dashboards"><b>salvia-kit/svelte-dashboards</b></a><br><sub>Salvia-kit Svelte dashboards templates</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">22</td>
+<td>Svelte</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/tn-municipality-api"><b>mn-youssef/tn-municipality-api</b></a></td>
+<td align="right"><b>141</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/koukicons_flutter"><b>Ademking/koukicons&#95;flutter</b></a><br><sub>🍪 Colorful Icons for your Flutter App</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">27</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/next-dashboards"><b>salvia-kit/next-dashboards</b></a><br><sub>Salvia-kit Next.js dashboards templates</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">41</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/MakerLabTunisia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MakerLabTunisia/CARVER_X5"><b>MakerLabTunisia/CARVER&#95;X5</b></a><br><sub>CARVER X5 is an OpenSourceHarware 5 Axis CNC Carving Machine - by MakerLabTunisia</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">36</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/FirasLatrech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FirasLatrech/reqlog"><b>FirasLatrech/reqlog</b></a></td>
+<td align="right"><b>137</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/svdwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svdwi/OSWE-Labs-Poc"><b>svdwi/OSWE-Labs-Poc</b></a><br><sub>Dockerized labs For Web Expert (OSWE) certification. Preparation for coming AWAE Training ...</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">27</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -575,8 +624,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 78 attributed candidates are tracked.
-- 79 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 136 stars; 85 attributed candidates are tracked.
+- 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

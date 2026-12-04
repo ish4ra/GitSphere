@@ -5,7 +5,7 @@
 "country": {"code":"IS","name":"Iceland","slug":"iceland"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":189,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":37,"candidates":134,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":107,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":189,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":37,"candidates":144,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":107,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOOjqi0Q","name":"system_prompts_leaks","nameWithOwner":"asgeirtj/system_prompts_leaks","url":"https://github.com/asgeirtj/system_prompts_leaks","description":"Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthr…","stars":73960,"forks":12152,"primaryLanguage":"Python","license":{"spdxId":"CC0-1.0"},"createdAt":"2025-05-03T02:43:56Z","pushedAt":"2026-11-29T01:44:55Z","archived":false,"owner":{"login":"asgeirtj","name":"Ásgeir Thor Johnson","type":"User","url":"https://github.com/asgeirtj","location":"Iceland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTM1MDM4","name":"Sloth","nameWithOwner":"sveinbjornt/Sloth","url":"https://github.com/sveinbjornt/Sloth","description":"Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI for lsof.","stars":9008,"forks":177,"primaryLanguage":"Objective-C","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2011-03-28T02:47:23Z","pushedAt":"2026-10-15T16:48:50Z","archived":false,"owner":{"login":"sveinbjornt","name":"Sveinbjorn Thordarson","type":"User","url":"https://github.com/sveinbjornt","location":"Reykjavík, Iceland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-02"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHgS4rA","name":"how-to-work-remotely","nameWithOwner":"NoOfficeLabs/how-to-work-remotely","url":"https://github.com/NoOfficeLabs/how-to-work-remotely","description":"A list of companies or job boards advertising Remote Jobs.","stars":192,"forks":9,"primaryLanguage":null,"license":null,"createdAt":"2022-06-15T05:22:08Z","pushedAt":"2022-07-23T02:34:36Z","archived":false,"owner":{"login":"NoOfficeLabs","name":"No Office Labs","type":"Organization","url":"https://github.com/NoOfficeLabs","location":"Iceland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":100,"id":"R_kgDOHDRO_A","name":"EO-jobs","nameWithOwner":"DahnJ/EO-jobs","url":"https://github.com/DahnJ/EO-jobs","description":"🛰️ List of earth observation companies and job sites","stars":189,"forks":12,"primaryLanguage":"Haskell","license":{"spdxId":"Apache-2.0"},"createdAt":"2022-03-23T13:01:41Z","pushedAt":"2026-11-16T00:58:39Z","archived":false,"owner":{"login":"DahnJ","name":"Daniel Jahn (dahn)","type":"User","url":"https://github.com/DahnJ","location":"null island (epsg:3068)","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "6652e58e87a6096b",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "46350df40b07a39c",
+"updatedAt": "2026-12-04T19:44:22.719Z",
 "verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-04T19:44:22.719Z"
 }

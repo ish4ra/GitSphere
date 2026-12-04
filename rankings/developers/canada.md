@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/wesbos"><img src="https://avatars.githubusercontent.com/u/176013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesbos"><b>Wes Bos</b></a><br><sub>&#64;wesbos</sub></td>
-<td align="right"><b>36,558</b></td>
+<td align="right"><b>36,591</b></td>
 <td align="right">442</td>
 <td><sub>Hamilton, Ontario</sub></td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/adamwathan"><img src="https://avatars.githubusercontent.com/u/4323180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamwathan"><b>Adam Wathan</b></a><br><sub>&#64;adamwathan</sub></td>
-<td align="right"><b>13,461</b></td>
+<td align="right"><b>13,482</b></td>
 <td align="right">178</td>
 <td><sub>Ontario, Canada</sub></td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/jennybc"><img src="https://avatars.githubusercontent.com/u/599454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jennybc"><b>Jennifer (Jenny) Bryan</b></a><br><sub>&#64;jennybc</sub></td>
-<td align="right"><b>5,696</b></td>
+<td align="right"><b>5,698</b></td>
 <td align="right">278</td>
 <td><sub>Vancouver, BC, Canada</sub></td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Xe"><img src="https://avatars.githubusercontent.com/u/529003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xe"><b>Xe Iaso</b></a><br><sub>&#64;Xe</sub></td>
-<td align="right"><b>4,297</b></td>
+<td align="right"><b>4,298</b></td>
 <td align="right">250</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/dgryski"><img src="https://avatars.githubusercontent.com/u/970862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgryski"><b>Damian Gryski</b></a><br><sub>&#64;dgryski</sub></td>
-<td align="right"><b>3,299</b></td>
+<td align="right"><b>3,301</b></td>
 <td align="right">208</td>
 <td><sub>Vancouver, Canada</sub></td>
 </tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/michaelshimeles"><img src="https://avatars.githubusercontent.com/u/69605071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelshimeles"><b>Michael Shimeles</b></a><br><sub>&#64;michaelshimeles</sub></td>
-<td align="right"><b>3,030</b></td>
+<td align="right"><b>3,040</b></td>
 <td align="right">74</td>
 <td><sub>Toronto</sub></td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/priya-dwivedi"><img src="https://avatars.githubusercontent.com/u/21087800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/priya-dwivedi"><b>Priyanka Dwivedi</b></a><br><sub>&#64;priya-dwivedi</sub></td>
-<td align="right"><b>2,289</b></td>
+<td align="right"><b>2,288</b></td>
 <td align="right">27</td>
 <td><sub>Toronto, Canada</sub></td>
 </tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/codereport"><img src="https://avatars.githubusercontent.com/u/36027403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codereport"><b>Conor Shakory</b></a><br><sub>&#64;codereport</sub></td>
-<td align="right"><b>1,997</b></td>
+<td align="right"><b>1,998</b></td>
 <td align="right">164</td>
 <td><sub>Toronto, ON</sub></td>
 </tr>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/rkhal101"><img src="https://avatars.githubusercontent.com/u/19655290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rkhal101"><b>Rana Khalil</b></a><br><sub>&#64;rkhal101</sub></td>
-<td align="right"><b>1,626</b></td>
+<td align="right"><b>1,624</b></td>
 <td align="right">16</td>
 <td><sub>Ottawa, ON.</sub></td>
 </tr>
@@ -731,8 +731,8 @@
 <tr>
 <td align="right">102</td>
 <td><a href="https://github.com/Redth"><img src="https://avatars.githubusercontent.com/u/271950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Redth"><b>Jonathan Dick</b></a><br><sub>&#64;Redth</sub></td>
-<td align="right"><b>1,601</b></td>
-<td align="right">339</td>
+<td align="right"><b>1,602</b></td>
+<td align="right">341</td>
 <td><sub>Ontario, Canada</sub></td>
 </tr>
 <tr>
@@ -927,14 +927,14 @@
 <tr>
 <td align="right">130</td>
 <td><a href="https://github.com/alecjacobson"><img src="https://avatars.githubusercontent.com/u/2241689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alecjacobson"><b>Alec Jacobson</b></a><br><sub>&#64;alecjacobson</sub></td>
-<td align="right"><b>1,355</b></td>
+<td align="right"><b>1,356</b></td>
 <td align="right">258</td>
 <td><sub>Toronto</sub></td>
 </tr>
 <tr>
 <td align="right">131</td>
 <td><a href="https://github.com/ferd"><img src="https://avatars.githubusercontent.com/u/111141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferd"><b>Fred Hebert</b></a><br><sub>&#64;ferd</sub></td>
-<td align="right"><b>1,339</b></td>
+<td align="right"><b>1,338</b></td>
 <td align="right">132</td>
 <td><sub>Saguenay, Qc, Canada</sub></td>
 </tr>
@@ -1136,16 +1136,16 @@
 </tr>
 <tr>
 <td align="right">160</td>
-<td><a href="https://github.com/enderh3art"><img src="https://avatars.githubusercontent.com/u/64457282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enderh3art"><b>Jesse Zhou</b></a><br><sub>&#64;enderh3art</sub></td>
-<td align="right"><b>1,190</b></td>
-<td align="right">8</td>
+<td><a href="https://github.com/JunMa11"><img src="https://avatars.githubusercontent.com/u/19947331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JunMa11"><b>Jun</b></a><br><sub>&#64;JunMa11</sub></td>
+<td align="right"><b>1,189</b></td>
+<td align="right">57</td>
 <td><sub>Toronto</sub></td>
 </tr>
 <tr>
 <td align="right">161</td>
-<td><a href="https://github.com/JunMa11"><img src="https://avatars.githubusercontent.com/u/19947331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JunMa11"><b>Jun</b></a><br><sub>&#64;JunMa11</sub></td>
+<td><a href="https://github.com/enderh3art"><img src="https://avatars.githubusercontent.com/u/64457282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enderh3art"><b>Jesse Zhou</b></a><br><sub>&#64;enderh3art</sub></td>
 <td align="right"><b>1,189</b></td>
-<td align="right">57</td>
+<td align="right">8</td>
 <td><sub>Toronto</sub></td>
 </tr>
 <tr>
@@ -1500,17 +1500,17 @@
 </tr>
 <tr>
 <td align="right">212</td>
+<td><a href="https://github.com/xuebinqin"><img src="https://avatars.githubusercontent.com/u/14968645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xuebinqin"><b>Xuebin Qin</b></a><br><sub>&#64;xuebinqin</sub></td>
+<td align="right"><b>927</b></td>
+<td align="right">53</td>
+<td><sub>Edmonton, Alberta, Canada</sub></td>
+</tr>
+<tr>
+<td align="right">213</td>
 <td><a href="https://github.com/iansu"><img src="https://avatars.githubusercontent.com/u/433725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iansu"><b>Ian Sutherland</b></a><br><sub>&#64;iansu</sub></td>
 <td align="right"><b>926</b></td>
 <td align="right">157</td>
 <td><sub>Calgary, AB</sub></td>
-</tr>
-<tr>
-<td align="right">213</td>
-<td><a href="https://github.com/xuebinqin"><img src="https://avatars.githubusercontent.com/u/14968645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xuebinqin"><b>Xuebin Qin</b></a><br><sub>&#64;xuebinqin</sub></td>
-<td align="right"><b>926</b></td>
-<td align="right">53</td>
-<td><sub>Edmonton, Alberta, Canada</sub></td>
 </tr>
 <tr>
 <td align="right">214</td>
@@ -1913,52 +1913,52 @@
 </tr>
 <tr>
 <td align="right">271</td>
+<td><a href="https://github.com/CluvexStudio"><img src="https://avatars.githubusercontent.com/u/125141320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CluvexStudio"><b>Cluvex</b></a><br><sub>&#64;CluvexStudio</sub></td>
+<td align="right"><b>752</b></td>
+<td align="right">35</td>
+<td><sub>Toronto, Canada</sub></td>
+</tr>
+<tr>
+<td align="right">272</td>
 <td><a href="https://github.com/stevebauman"><img src="https://avatars.githubusercontent.com/u/6421846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevebauman"><b>Steve Bauman</b></a><br><sub>&#64;stevebauman</sub></td>
 <td align="right"><b>748</b></td>
 <td align="right">116</td>
 <td><sub>Ontario, Canada</sub></td>
 </tr>
 <tr>
-<td align="right">272</td>
+<td align="right">273</td>
 <td><a href="https://github.com/egoan82"><img src="https://avatars.githubusercontent.com/u/29617555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoan82"><b>Edward Gómez</b></a><br><sub>&#64;egoan82</sub></td>
 <td align="right"><b>748</b></td>
 <td align="right">14</td>
 <td><sub>Canada</sub></td>
 </tr>
 <tr>
-<td align="right">273</td>
+<td align="right">274</td>
 <td><a href="https://github.com/paleolimbot"><img src="https://avatars.githubusercontent.com/u/10995762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paleolimbot"><b>Dewey Dunnington</b></a><br><sub>&#64;paleolimbot</sub></td>
 <td align="right"><b>747</b></td>
 <td align="right">261</td>
 <td><sub>Winnipeg, MB, Canada</sub></td>
 </tr>
 <tr>
-<td align="right">274</td>
+<td align="right">275</td>
 <td><a href="https://github.com/jlesage"><img src="https://avatars.githubusercontent.com/u/1791123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlesage"><b>Jocelyn Le Sage</b></a><br><sub>&#64;jlesage</sub></td>
 <td align="right"><b>746</b></td>
 <td align="right">100</td>
 <td><sub>Chambly, Quebec, Canada</sub></td>
 </tr>
 <tr>
-<td align="right">275</td>
+<td align="right">276</td>
 <td><a href="https://github.com/bboym0de"><img src="https://avatars.githubusercontent.com/u/61428067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bboym0de"><b>m0dE</b></a><br><sub>&#64;bboym0de</sub></td>
 <td align="right"><b>746</b></td>
 <td align="right">67</td>
 <td><sub>Canada</sub></td>
 </tr>
 <tr>
-<td align="right">276</td>
+<td align="right">277</td>
 <td><a href="https://github.com/shopizer-ecommerce"><img src="https://avatars.githubusercontent.com/u/2850035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shopizer-ecommerce"><b>Shopizer</b></a><br><sub>&#64;shopizer-ecommerce</sub></td>
 <td align="right"><b>745</b></td>
 <td align="right">27</td>
 <td><sub>Montreal - Canada</sub></td>
-</tr>
-<tr>
-<td align="right">277</td>
-<td><a href="https://github.com/CluvexStudio"><img src="https://avatars.githubusercontent.com/u/125141320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CluvexStudio"><b>Cluvex</b></a><br><sub>&#64;CluvexStudio</sub></td>
-<td align="right"><b>741</b></td>
-<td align="right">35</td>
-<td><sub>Toronto, Canada</sub></td>
 </tr>
 <tr>
 <td align="right">278</td>
@@ -2368,24 +2368,24 @@
 </tr>
 <tr>
 <td align="right">336</td>
+<td><a href="https://github.com/tiredofit"><img src="https://avatars.githubusercontent.com/u/23528985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiredofit"><b>Dave Conroy</b></a><br><sub>&#64;tiredofit</sub></td>
+<td align="right"><b>637</b></td>
+<td align="right">84</td>
+<td><sub>British Columbia, Canada</sub></td>
+</tr>
+<tr>
+<td align="right">337</td>
 <td><a href="https://github.com/timbeiko"><img src="https://avatars.githubusercontent.com/u/9390255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timbeiko"><b>Tim Beiko</b></a><br><sub>&#64;timbeiko</sub></td>
 <td align="right"><b>637</b></td>
 <td align="right">78</td>
 <td><sub>Montreal</sub></td>
 </tr>
 <tr>
-<td align="right">337</td>
+<td align="right">338</td>
 <td><a href="https://github.com/cpu"><img src="https://avatars.githubusercontent.com/u/292650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpu"><b>Daniel McCarney</b></a><br><sub>&#64;cpu</sub></td>
 <td align="right"><b>636</b></td>
 <td align="right">217</td>
 <td><sub>Les Laurentides, Québec</sub></td>
-</tr>
-<tr>
-<td align="right">338</td>
-<td><a href="https://github.com/tiredofit"><img src="https://avatars.githubusercontent.com/u/23528985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiredofit"><b>Dave Conroy</b></a><br><sub>&#64;tiredofit</sub></td>
-<td align="right"><b>636</b></td>
-<td align="right">84</td>
-<td><sub>British Columbia, Canada</sub></td>
 </tr>
 <tr>
 <td align="right">339</td>
@@ -2823,24 +2823,24 @@
 </tr>
 <tr>
 <td align="right">401</td>
+<td><a href="https://github.com/sylveon"><img src="https://avatars.githubusercontent.com/u/6440374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sylveon"><b>Charles Milette</b></a><br><sub>&#64;sylveon</sub></td>
+<td align="right"><b>542</b></td>
+<td align="right">37</td>
+<td><sub>Montreal, Canada</sub></td>
+</tr>
+<tr>
+<td align="right">402</td>
 <td><a href="https://github.com/dnephin"><img src="https://avatars.githubusercontent.com/u/442180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnephin"><b>Daniel Nephin</b></a><br><sub>&#64;dnephin</sub></td>
 <td align="right"><b>541</b></td>
 <td align="right">219</td>
 <td><sub>Toronto</sub></td>
 </tr>
 <tr>
-<td align="right">402</td>
+<td align="right">403</td>
 <td><a href="https://github.com/aarnphm"><img src="https://avatars.githubusercontent.com/u/29749331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aarnphm"><b>Aaron Pham</b></a><br><sub>&#64;aarnphm</sub></td>
 <td align="right"><b>541</b></td>
 <td align="right">45</td>
 <td><sub>Toronto, Canada</sub></td>
-</tr>
-<tr>
-<td align="right">403</td>
-<td><a href="https://github.com/sylveon"><img src="https://avatars.githubusercontent.com/u/6440374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sylveon"><b>Charles Milette</b></a><br><sub>&#64;sylveon</sub></td>
-<td align="right"><b>541</b></td>
-<td align="right">37</td>
-<td><sub>Montreal, Canada</sub></td>
 </tr>
 <tr>
 <td align="right">404</td>
@@ -3488,24 +3488,24 @@
 </tr>
 <tr>
 <td align="right">496</td>
+<td><a href="https://github.com/SahilGogna"><img src="https://avatars.githubusercontent.com/u/29401318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SahilGogna"><b>Sahil Gogna</b></a><br><sub>&#64;SahilGogna</sub></td>
+<td align="right"><b>445</b></td>
+<td align="right">44</td>
+<td><sub>Kitchener</sub></td>
+</tr>
+<tr>
+<td align="right">497</td>
 <td><a href="https://github.com/sfujim"><img src="https://avatars.githubusercontent.com/u/12649111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sfujim"><b>Scott Fujimoto</b></a><br><sub>&#64;sfujim</sub></td>
 <td align="right"><b>445</b></td>
 <td align="right">7</td>
 <td><sub>Montreal, Quebec, Canada</sub></td>
 </tr>
 <tr>
-<td align="right">497</td>
+<td align="right">498</td>
 <td><a href="https://github.com/maruel"><img src="https://avatars.githubusercontent.com/u/75011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maruel"><b>M-A</b></a><br><sub>&#64;maruel</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">128</td>
 <td><sub>Ottawa, Canada</sub></td>
-</tr>
-<tr>
-<td align="right">498</td>
-<td><a href="https://github.com/SahilGogna"><img src="https://avatars.githubusercontent.com/u/29401318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SahilGogna"><b>Sahil Gogna</b></a><br><sub>&#64;SahilGogna</sub></td>
-<td align="right"><b>444</b></td>
-<td align="right">44</td>
-<td><sub>Kitchener</sub></td>
 </tr>
 <tr>
 <td align="right">499</td>
@@ -3733,17 +3733,17 @@
 </tr>
 <tr>
 <td align="right">531</td>
+<td><a href="https://github.com/ReikaKalseki"><img src="https://avatars.githubusercontent.com/u/3230328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReikaKalseki"><b>Reika</b></a><br><sub>&#64;ReikaKalseki</sub></td>
+<td align="right"><b>426</b></td>
+<td align="right">118</td>
+<td><sub>Toronto, Canada</sub></td>
+</tr>
+<tr>
+<td align="right">532</td>
 <td><a href="https://github.com/charpeni"><img src="https://avatars.githubusercontent.com/u/7189823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charpeni"><b>Nicolas Charpentier</b></a><br><sub>&#64;charpeni</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">180</td>
 <td><sub>Quebec, Canada</sub></td>
-</tr>
-<tr>
-<td align="right">532</td>
-<td><a href="https://github.com/ReikaKalseki"><img src="https://avatars.githubusercontent.com/u/3230328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReikaKalseki"><b>Reika</b></a><br><sub>&#64;ReikaKalseki</sub></td>
-<td align="right"><b>425</b></td>
-<td align="right">118</td>
-<td><sub>Toronto, Canada</sub></td>
 </tr>
 <tr>
 <td align="right">533</td>
@@ -3965,7 +3965,7 @@
 <tr>
 <td align="right">564</td>
 <td><a href="https://github.com/honza"><img src="https://avatars.githubusercontent.com/u/206357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honza"><b>Honza Pokorný</b></a><br><sub>&#64;honza</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">205</td>
 <td><sub>Halifax, Canada</sub></td>
 </tr>
@@ -4615,38 +4615,38 @@
 </tr>
 <tr>
 <td align="right">657</td>
-<td><a href="https://github.com/ttttonyhe"><img src="https://avatars.githubusercontent.com/u/21199796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttttonyhe"><b>Tony L. He</b></a><br><sub>&#64;ttttonyhe</sub></td>
-<td align="right"><b>368</b></td>
-<td align="right">129</td>
-<td><sub>Waterloo, ON</sub></td>
-</tr>
-<tr>
-<td align="right">658</td>
 <td><a href="https://github.com/mpezeshki"><img src="https://avatars.githubusercontent.com/u/3185764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mpezeshki"><b>Mohammad Pezeshki</b></a><br><sub>&#64;mpezeshki</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">124</td>
 <td><sub>Montreal, Canada</sub></td>
 </tr>
 <tr>
-<td align="right">659</td>
+<td align="right">658</td>
 <td><a href="https://github.com/runjuu"><img src="https://avatars.githubusercontent.com/u/12002941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/runjuu"><b>runjuu</b></a><br><sub>&#64;runjuu</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">71</td>
 <td><sub>British Columbia, Canada</sub></td>
 </tr>
 <tr>
-<td align="right">660</td>
+<td align="right">659</td>
 <td><a href="https://github.com/loljoshie"><img src="https://avatars.githubusercontent.com/u/91661118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loljoshie"><b>Joshua</b></a><br><sub>&#64;loljoshie</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">9</td>
 <td><sub>Alberta, Canada</sub></td>
 </tr>
 <tr>
-<td align="right">661</td>
+<td align="right">660</td>
 <td><a href="https://github.com/bonedaddy"><img src="https://avatars.githubusercontent.com/u/17089485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonedaddy"><b>bonedaddy</b></a><br><sub>&#64;bonedaddy</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">1,901</td>
 <td><sub>Canada</sub></td>
+</tr>
+<tr>
+<td align="right">661</td>
+<td><a href="https://github.com/ttttonyhe"><img src="https://avatars.githubusercontent.com/u/21199796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttttonyhe"><b>Tony L. He</b></a><br><sub>&#64;ttttonyhe</sub></td>
+<td align="right"><b>367</b></td>
+<td align="right">129</td>
+<td><sub>Waterloo, ON</sub></td>
 </tr>
 <tr>
 <td align="right">662</td>
@@ -5672,17 +5672,17 @@
 </tr>
 <tr>
 <td align="right">808</td>
+<td><a href="https://github.com/pgaskin"><img src="https://avatars.githubusercontent.com/u/13909717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pgaskin"><b>Patrick Gaskin</b></a><br><sub>&#64;pgaskin</sub></td>
+<td align="right"><b>309</b></td>
+<td align="right">105</td>
+<td><sub>Ottawa, Canada</sub></td>
+</tr>
+<tr>
+<td align="right">809</td>
 <td><a href="https://github.com/carlsverre"><img src="https://avatars.githubusercontent.com/u/82591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlsverre"><b>Carl Sverre</b></a><br><sub>&#64;carlsverre</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">170</td>
 <td><sub>Vancouver, BC, Canada</sub></td>
-</tr>
-<tr>
-<td align="right">809</td>
-<td><a href="https://github.com/pgaskin"><img src="https://avatars.githubusercontent.com/u/13909717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pgaskin"><b>Patrick Gaskin</b></a><br><sub>&#64;pgaskin</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">105</td>
-<td><sub>Ottawa, Canada</sub></td>
 </tr>
 <tr>
 <td align="right">810</td>
@@ -6036,59 +6036,59 @@
 </tr>
 <tr>
 <td align="right">860</td>
+<td><a href="https://github.com/pushrax"><img src="https://avatars.githubusercontent.com/u/984857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pushrax"><b>justine li</b></a><br><sub>&#64;pushrax</sub></td>
+<td align="right"><b>296</b></td>
+<td align="right">87</td>
+<td><sub>Canada</sub></td>
+</tr>
+<tr>
+<td align="right">861</td>
 <td><a href="https://github.com/EverythingSuckz"><img src="https://avatars.githubusercontent.com/u/65120517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EverythingSuckz"><b>wrench</b></a><br><sub>&#64;EverythingSuckz</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">44</td>
 <td><sub>Toronto, Canada</sub></td>
 </tr>
 <tr>
-<td align="right">861</td>
+<td align="right">862</td>
 <td><a href="https://github.com/ehsanmok"><img src="https://avatars.githubusercontent.com/u/6980212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehsanmok"><b>Ehsan M. Kermani</b></a><br><sub>&#64;ehsanmok</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">32</td>
 <td><sub>Vancouver, BC</sub></td>
 </tr>
 <tr>
-<td align="right">862</td>
+<td align="right">863</td>
 <td><a href="https://github.com/kennethormandy"><img src="https://avatars.githubusercontent.com/u/1581276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennethormandy"><b>Kenneth Ormandy</b></a><br><sub>&#64;kennethormandy</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">192</td>
 <td><sub>Vancouver, Canada</sub></td>
 </tr>
 <tr>
-<td align="right">863</td>
+<td align="right">864</td>
 <td><a href="https://github.com/skellock"><img src="https://avatars.githubusercontent.com/u/68273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skellock"><b>Steve Kellock</b></a><br><sub>&#64;skellock</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">121</td>
 <td><sub>Canada 🇨🇦</sub></td>
 </tr>
 <tr>
-<td align="right">864</td>
+<td align="right">865</td>
 <td><a href="https://github.com/TylerBarnes"><img src="https://avatars.githubusercontent.com/u/14190743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TylerBarnes"><b>Tyler Barnes</b></a><br><sub>&#64;TylerBarnes</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">119</td>
 <td><sub>Victoria, BC, Canada</sub></td>
 </tr>
 <tr>
-<td align="right">865</td>
+<td align="right">866</td>
 <td><a href="https://github.com/alexminnaar"><img src="https://avatars.githubusercontent.com/u/3454453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexminnaar"><b>Alex Minnaar</b></a><br><sub>&#64;alexminnaar</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">113</td>
 <td><sub>Toronto</sub></td>
 </tr>
 <tr>
-<td align="right">866</td>
+<td align="right">867</td>
 <td><a href="https://github.com/adryd325"><img src="https://avatars.githubusercontent.com/u/48024900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adryd325"><b>adryd</b></a><br><sub>&#64;adryd325</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">92</td>
 <td><sub>Toronto, ON</sub></td>
-</tr>
-<tr>
-<td align="right">867</td>
-<td><a href="https://github.com/pushrax"><img src="https://avatars.githubusercontent.com/u/984857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pushrax"><b>justine li</b></a><br><sub>&#64;pushrax</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">87</td>
-<td><sub>Canada</sub></td>
 </tr>
 <tr>
 <td align="right">868</td>
@@ -6134,24 +6134,24 @@
 </tr>
 <tr>
 <td align="right">874</td>
-<td><a href="https://github.com/dalenguyen"><img src="https://avatars.githubusercontent.com/u/14116156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalenguyen"><b>Dale Nguyen</b></a><br><sub>&#64;dalenguyen</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">127</td>
-<td><sub>Toronto, Canada</sub></td>
-</tr>
-<tr>
-<td align="right">875</td>
 <td><a href="https://github.com/orchetect"><img src="https://avatars.githubusercontent.com/u/11605557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orchetect"><b>Steffan Andrews</b></a><br><sub>&#64;orchetect</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">46</td>
 <td><sub>Vancouver, BC, Canada</sub></td>
 </tr>
 <tr>
-<td align="right">876</td>
+<td align="right">875</td>
 <td><a href="https://github.com/andydlindsay"><img src="https://avatars.githubusercontent.com/u/16171227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andydlindsay"><b>Andy Lindsay</b></a><br><sub>&#64;andydlindsay</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">312</td>
 <td><sub>Vancouver, BC</sub></td>
+</tr>
+<tr>
+<td align="right">876</td>
+<td><a href="https://github.com/scastiel"><img src="https://avatars.githubusercontent.com/u/301948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scastiel"><b>Sebastien Castiel</b></a><br><sub>&#64;scastiel</sub></td>
+<td align="right"><b>292</b></td>
+<td align="right">147</td>
+<td><sub>Montreal, Canada</sub></td>
 </tr>
 <tr>
 <td align="right">877</td>
@@ -6162,17 +6162,17 @@
 </tr>
 <tr>
 <td align="right">878</td>
+<td><a href="https://github.com/dalenguyen"><img src="https://avatars.githubusercontent.com/u/14116156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalenguyen"><b>Dale Nguyen</b></a><br><sub>&#64;dalenguyen</sub></td>
+<td align="right"><b>292</b></td>
+<td align="right">127</td>
+<td><sub>Toronto, Canada</sub></td>
+</tr>
+<tr>
+<td align="right">879</td>
 <td><a href="https://github.com/ddossot"><img src="https://avatars.githubusercontent.com/u/119028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddossot"><b>David Dossot</b></a><br><sub>&#64;ddossot</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">75</td>
 <td><sub>Vancouver, BC</sub></td>
-</tr>
-<tr>
-<td align="right">879</td>
-<td><a href="https://github.com/scastiel"><img src="https://avatars.githubusercontent.com/u/301948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scastiel"><b>Sebastien Castiel</b></a><br><sub>&#64;scastiel</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">147</td>
-<td><sub>Montreal, Canada</sub></td>
 </tr>
 <tr>
 <td align="right">880</td>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,777 attributed developers are tracked; the cutoff is 257 followers.
+- Organizations are excluded. 1,779 attributed developers are tracked; the cutoff is 257 followers.
 - **Location discovery:** term 0 of 103 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

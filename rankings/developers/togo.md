@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Agadafrancis"><img src="https://avatars.githubusercontent.com/u/57049528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agadafrancis"><b>Agada Francis Louis N.</b></a><br><sub>&#64;Agadafrancis</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">17</td>
 <td><sub>Togo</sub></td>
 </tr>
@@ -1313,7 +1313,7 @@
 <td align="right">185</td>
 <td><a href="https://github.com/FulbertDev-AI"><img src="https://avatars.githubusercontent.com/u/172681558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FulbertDev-AI"><b>FulbertDev-AI</b></a><br><sub>&#64;FulbertDev-AI</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><sub>Lomé,Togo</sub></td>
 </tr>
 <tr>

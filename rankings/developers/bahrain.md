@@ -1985,7 +1985,7 @@
 <td align="right">281</td>
 <td><a href="https://github.com/Zainab476"><img src="https://avatars.githubusercontent.com/u/126407848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zainab476"><b>Zainab A.shaheed Ali Alshaikh</b></a><br><sub>&#64;Zainab476</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">28</td>
+<td align="right">26</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
@@ -2396,16 +2396,16 @@
 </tr>
 <tr>
 <td align="right">340</td>
-<td><a href="https://github.com/martonz"><img src="https://avatars.githubusercontent.com/u/24993480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martonz"><b>martonz</b></a><br><sub>&#64;martonz</sub></td>
+<td><a href="https://github.com/7manr00t"><img src="https://avatars.githubusercontent.com/u/298059421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7manr00t"><b>ABDELRAHMAN ELSAYED</b></a><br><sub>&#64;7manr00t</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
 <td align="right">341</td>
-<td><a href="https://github.com/7manr00t"><img src="https://avatars.githubusercontent.com/u/298059421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7manr00t"><b>ABDELRAHMAN ELSAYED</b></a><br><sub>&#64;7manr00t</sub></td>
+<td><a href="https://github.com/martonz"><img src="https://avatars.githubusercontent.com/u/24993480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martonz"><b>martonz</b></a><br><sub>&#64;martonz</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>

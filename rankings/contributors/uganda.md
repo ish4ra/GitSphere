@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 22 Nov 2026 | <a href="../../data/contributors/UG.json">JSON</a> |
+| 🟡 Provisional | **70** | 22 Nov 2026 | <a href="../../data/contributors/UG.json">JSON</a> |
 
 </div>
 
@@ -340,7 +340,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/kolynzb"><img src="https://avatars.githubusercontent.com/u/45392987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kolynzb"><b>Atuhaire Collins Benda</b></a><br><sub>&#64;kolynzb · 142 followers</sub></td>
+<td><a href="https://github.com/kolynzb"><img src="https://avatars.githubusercontent.com/u/45392987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kolynzb"><b>Atuhaire Collins Benda</b></a><br><sub>&#64;kolynzb · 144 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">119</td>
 <td align="right">8</td>
@@ -565,6 +565,15 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/Akuayo"><img src="https://avatars.githubusercontent.com/u/58482309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akuayo"><b>Akuayo Ronald</b></a><br><sub>&#64;Akuayo · 0 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/mtvbrianking"><img src="https://avatars.githubusercontent.com/u/5412360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtvbrianking"><b>Brian Matovu</b></a><br><sub>&#64;mtvbrianking · 103 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
@@ -573,7 +582,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/KabohaJeanMark"><img src="https://avatars.githubusercontent.com/u/44635784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KabohaJeanMark"><b>kjeanmark</b></a><br><sub>&#64;KabohaJeanMark · 112 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -582,7 +591,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Tumworobere"><img src="https://avatars.githubusercontent.com/u/57252352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tumworobere"><b>Annah Tumworobere</b></a><br><sub>&#64;Tumworobere · 152 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
@@ -591,7 +600,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/1GORDON"><img src="https://avatars.githubusercontent.com/u/63917725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1GORDON"><b>Gordon Tinyefuza</b></a><br><sub>&#64;1GORDON · 137 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
@@ -600,7 +609,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/MillanMax"><img src="https://avatars.githubusercontent.com/u/90354978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MillanMax"><b>Okiring Millan Edward</b></a><br><sub>&#64;MillanMax · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -609,7 +618,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/AaronOnosala"><img src="https://avatars.githubusercontent.com/u/164625563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AaronOnosala"><b>Aaron On&#39;osala</b></a><br><sub>&#64;AaronOnosala · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
@@ -618,7 +627,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/jesar-enl"><img src="https://avatars.githubusercontent.com/u/85540701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesar-enl"><b>Jesse Kyambadde</b></a><br><sub>&#64;jesar-enl · 378 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -627,7 +636,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/rukundob451"><img src="https://avatars.githubusercontent.com/u/67878128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rukundob451"><b>Benjamin Rukundo</b></a><br><sub>&#64;rukundob451 · 130 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -636,7 +645,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Xchricent1"><img src="https://avatars.githubusercontent.com/u/181675969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xchricent1"><b>bwambale chricent</b></a><br><sub>&#64;Xchricent1 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -651,7 +660,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 77 of 423 discovered developers (346 awaiting measurement).
+- **Measured:** 82 of 423 discovered developers (341 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 169 in round 1.

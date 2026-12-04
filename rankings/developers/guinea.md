@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 25 Nov 2026 | <a href="../../data/developers/GN.json">JSON</a> |
+| 🟡 Provisional | **398** | 25 Nov 2026 | <a href="../../data/developers/GN.json">JSON</a> |
 
 </div>
 
@@ -2711,104 +2711,97 @@
 </tr>
 <tr>
 <td align="right">385</td>
-<td><a href="https://github.com/muc409w61ln0w"><img src="https://avatars.githubusercontent.com/u/321606885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muc409w61ln0w"><b>John Vaughn</b></a><br><sub>&#64;muc409w61ln0w</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Port Jeanetteland, Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">386</td>
 <td><a href="https://github.com/NowaFelix"><img src="https://avatars.githubusercontent.com/u/93715025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NowaFelix"><b>Felix Nnoowa</b></a><br><sub>&#64;NowaFelix</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">387</td>
+<td align="right">386</td>
 <td><a href="https://github.com/penielvision"><img src="https://avatars.githubusercontent.com/u/86705723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/penielvision"><b>penielvision</b></a><br><sub>&#64;penielvision</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">388</td>
+<td align="right">387</td>
 <td><a href="https://github.com/popopipo-official"><img src="https://avatars.githubusercontent.com/u/330596415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/popopipo-official"><b>Popopipo</b></a><br><sub>&#64;popopipo-official</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">389</td>
+<td align="right">388</td>
 <td><a href="https://github.com/RiskyDiesel"><img src="https://avatars.githubusercontent.com/u/97064231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RiskyDiesel"><b>RiskyDiesel</b></a><br><sub>&#64;RiskyDiesel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">390</td>
+<td align="right">389</td>
 <td><a href="https://github.com/Salihanbayo"><img src="https://avatars.githubusercontent.com/u/51749598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Salihanbayo"><b>Salihan Bayo</b></a><br><sub>&#64;Salihanbayo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">391</td>
+<td align="right">390</td>
 <td><a href="https://github.com/SlayerAlpha"><img src="https://avatars.githubusercontent.com/u/276092277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SlayerAlpha"><b>SlayerAlpha</b></a><br><sub>&#64;SlayerAlpha</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">392</td>
+<td align="right">391</td>
 <td><a href="https://github.com/smaneba"><img src="https://avatars.githubusercontent.com/u/222785692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smaneba"><b>smanconde</b></a><br><sub>&#64;smaneba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Conakry, Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">393</td>
+<td align="right">392</td>
 <td><a href="https://github.com/Smart-glitch"><img src="https://avatars.githubusercontent.com/u/173067280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Smart-glitch"><b>Smart sombie</b></a><br><sub>&#64;Smart-glitch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">394</td>
+<td align="right">393</td>
 <td><a href="https://github.com/SyliDev"><img src="https://avatars.githubusercontent.com/u/100707358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SyliDev"><b>SyliDev</b></a><br><sub>&#64;SyliDev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">395</td>
+<td align="right">394</td>
 <td><a href="https://github.com/Techezy525"><img src="https://avatars.githubusercontent.com/u/230862221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Techezy525"><b>TechEzy525</b></a><br><sub>&#64;Techezy525</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papu New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">396</td>
+<td align="right">395</td>
 <td><a href="https://github.com/ThePapeee"><img src="https://avatars.githubusercontent.com/u/199485469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThePapeee"><b>YaOriginalLife</b></a><br><sub>&#64;ThePapeee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">397</td>
+<td align="right">396</td>
 <td><a href="https://github.com/TheSpinXD"><img src="https://avatars.githubusercontent.com/u/109793070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheSpinXD"><b>Ferdi</b></a><br><sub>&#64;TheSpinXD</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">398</td>
+<td align="right">397</td>
 <td><a href="https://github.com/YALOjames"><img src="https://avatars.githubusercontent.com/u/231459983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YALOjames"><b>James Yalo</b></a><br><sub>&#64;YALOjames</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Australia &amp; Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">399</td>
+<td align="right">398</td>
 <td><a href="https://github.com/yuhtechmultiservices-rgb"><img src="https://avatars.githubusercontent.com/u/253055868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuhtechmultiservices-rgb"><b>YUHTECH-MULTISERVICES</b></a><br><sub>&#64;yuhtechmultiservices-rgb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -2822,7 +2815,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 399 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 398 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 5 of 76 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 23 Nov 2026 | <a href="../../data/contributors/GF.json">JSON</a> |
+| 🟡 Provisional | **32** | 27 Nov 2026 | <a href="../../data/contributors/GF.json">JSON</a> |
 
 </div>
 
@@ -43,20 +43,20 @@
 </tr>
 <tr>
 <td align="right">3</td>
+<td><a href="https://github.com/fredericguiose"><img src="https://avatars.githubusercontent.com/u/277449443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredericguiose"><b>Frédéric Guiose</b></a><br><sub>&#64;fredericguiose · 1 followers</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">122</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/Hanaasagi"><img src="https://avatars.githubusercontent.com/u/9482395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanaasagi"><b>Hanaasagi</b></a><br><sub>&#64;Hanaasagi · 448 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">83</td>
 <td align="right">35</td>
 <td align="right">3</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/fredericguiose"><img src="https://avatars.githubusercontent.com/u/277449443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredericguiose"><b>Frédéric Guiose</b></a><br><sub>&#64;fredericguiose · 1 followers</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">111</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>

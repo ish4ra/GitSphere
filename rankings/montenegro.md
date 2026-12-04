@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 01 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **31** | 01 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -231,6 +231,13 @@
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/fast-sha256-js"><b>dchest/fast-sha256-js</b></a><br><sub>SHA-256, HMAC, HKDF and PBKDF2 implementation for JavaScript/TypeScript with typed arrays for modern browsers and Node.…</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">25</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -239,7 +246,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 30 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 138 stars; 31 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

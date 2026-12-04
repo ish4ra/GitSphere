@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **284** | 25 Nov 2026 | <a href="../../data/developers/TD.json">JSON</a> |
+| 🟡 Provisional | **284** | 26 Nov 2026 | <a href="../../data/developers/TD.json">JSON</a> |
 
 </div>
 
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/malachieborohoul"><img src="https://avatars.githubusercontent.com/u/80067657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malachieborohoul"><b>BOROHOUL Soguelni Malachie</b></a><br><sub>&#64;malachieborohoul</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><sub>Chad</sub></td>
 </tr>
 <tr>

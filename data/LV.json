@@ -5,7 +5,7 @@
 "country": {"code":"LV","name":"Latvia","slug":"latvia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":253,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":136,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":253,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":136,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNTQyODQ4MA==","name":"AdminLTE","nameWithOwner":"ColorlibHQ/AdminLTE","url":"https://github.com/ColorlibHQ/AdminLTE","description":"AdminLTE - Free admin dashboard template based on Bootstrap 5","stars":45725,"forks":18074,"primaryLanguage":"Astro","license":{"spdxId":"MIT"},"createdAt":"2013-12-25T02:52:40Z","pushedAt":"2026-12-01T15:16:38Z","archived":false,"owner":{"login":"ColorlibHQ","name":"Colorlib","type":"Organization","url":"https://github.com/ColorlibHQ","location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNTY1ODg2Mw==","name":"gentelella","nameWithOwner":"ColorlibHQ/gentelella","url":"https://github.com/ColorlibHQ/gentelella","description":"Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery.","stars":21584,"forks":6814,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2015-05-15T06:57:27Z","pushedAt":"2026-11-16T22:08:45Z","archived":false,"owner":{"login":"ColorlibHQ","name":"Colorlib","type":"Organization","url":"https://github.com/ColorlibHQ","location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk4MDAxNzMwNw==","name":"go-tiled","nameWithOwner":"lafriks/go-tiled","url":"https://github.com/lafriks/go-tiled","description":"Go library to parse Tiled map editor file format (TMX) and render map to image","stars":257,"forks":52,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2017-01-25T13:33:28Z","pushedAt":"2026-07-10T15:10:05Z","archived":false,"owner":{"login":"lafriks","name":"Lauris B","type":"User","url":"https://github.com/lafriks","location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-01"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNDU2ODc2Njc=","name":"tooling","nameWithOwner":"slikts/tooling","url":"https://github.com/slikts/tooling","description":"🧰 (Not currently) up-to-date list of JavaScript and TypeScript tooling resources","stars":253,"forks":9,"primaryLanguage":"HTML","license":{"spdxId":"CC0-1.0"},"createdAt":"2020-03-07T18:51:47Z","pushedAt":"2020-05-29T14:44:38Z","archived":false,"owner":{"login":"slikts","name":"Reinis Ivanovs","type":"User","url":"https://github.com/slikts","location":"Riga, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-01"}
 ],
-"contentHash": "d96eafdbec6a7405",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "31d04a479a4dc64d",
+"updatedAt": "2026-12-04T19:44:22.719Z",
 "verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-04T19:44:22.719Z"
 }

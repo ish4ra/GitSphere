@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **54** | 01 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **58** | 01 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -399,6 +399,34 @@
 <td align="right">87</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/DarthTigerson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarthTigerson/Simple-Site-Monitor"><b>DarthTigerson/Simple-Site-Monitor</b></a><br><sub>A robust web application for monitoring website uptime, performance, and SSL certificate expiration.</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">20</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/nevillegrech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevillegrech/MadMax"><b>nevillegrech/MadMax</b></a><br><sub>Ethereum Static Vulnerability Detector for Gas-Focussed Vulnerabilities</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">17</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/BatuhanYilmaz26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BatuhanYilmaz26/Auto-Subtitled-Video-Generator"><b>BatuhanYilmaz26/Auto-Subtitled-Video-Generator</b></a><br><sub>Input a YouTube video link or upload a video file and get a video with subtitles.</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">29</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/terranc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terranc/claude-telegram-bot-bridge"><b>terranc/claude-telegram-bot-bridge</b></a><br><sub>A lightweight Telegram bot that bridges Claude Code to any local folder, with autostart support for remote mobile devel…</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -407,7 +435,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 145 stars; 54 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 137 stars; 58 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 01 Dec 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **26** | 01 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -157,14 +157,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/Formation-Devops"><b>donaldte/Formation-Devops</b></a><br><sub>Formation DevOps DevOps avec Linux, Shell, Git/GitHub, AWS et CI/CD, Jenkins, Terraform, K8s, Ansible, ArgoCD, Projet,…</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">192</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert"><b>donaldte/azure-devops-bootcamp-zero-a-expert</b></a><br><sub>Dépôt pour apprendre Azure à partir de zéro. Ce dépôt couvre l&#39;ensemble des fondamentaux d&#39;Azure requis pour un ingénie…</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>161</b></td>
 <td align="right">181</td>
 <td>HCL</td>
 </tr>
@@ -196,6 +196,13 @@
 <td align="right">118</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/unique-transition-between-grid-and-list-views"><b>ln-dev7/unique-transition-between-grid-and-list-views</b></a><br><sub>Funny Grid Animation</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">9</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,8 +211,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 25 attributed candidates are tracked.
-- 73 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 141 stars; 26 attributed candidates are tracked.
+- 65 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

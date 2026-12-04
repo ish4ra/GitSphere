@@ -3,9 +3,9 @@
 "mode": "developers",
 "methodologyVersion": "1.0.0",
 "country": {"code":"MF","name":"St. Martin","slug":"st-martin"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":26,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":12,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":26,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":12,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ2ODIzMjg=","login":"Sandra97","name":"Sandra Decoux","url":"https://github.com/Sandra97","avatarUrl":"https://avatars.githubusercontent.com/u/4682328?s=80&v=4","followers":21,"publicRepos":17,"location":"Saint-Martin (Caribbean)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
   {"rank":2,"id":"U_kgDOCJ-JFw","login":"lucilebgt","name":"Lucile Bergeat","url":"https://github.com/lucilebgt","avatarUrl":"https://avatars.githubusercontent.com/u/144673047?s=80&v=4","followers":13,"publicRepos":18,"location":"saint martin","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
@@ -27,15 +27,15 @@
   {"rank":18,"id":"U_kgDOBar9Iw","login":"anavel-assurance","name":"Anavel","url":"https://github.com/anavel-assurance","avatarUrl":"https://avatars.githubusercontent.com/u/95092003?s=80&v=4","followers":0,"publicRepos":0,"location":"Combourg | Rennes-Saint Martin","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":19,"id":"U_kgDOD2Gsng","login":"bcaronogalina-beep","name":"Aron Ogalina","url":"https://github.com/bcaronogalina-beep","avatarUrl":"https://avatars.githubusercontent.com/u/258059422?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Martin, Fourth Estate, San Antonio, Sucat, Parañaque City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":20,"id":"U_kgDOBX0XDg","login":"BenoitHardier","name":"Benoît Hardier","url":"https://github.com/BenoitHardier","avatarUrl":"https://avatars.githubusercontent.com/u/92083982?s=80&v=4","followers":0,"publicRepos":0,"location":"53 Av. Jean Kuntzmann, 38330 Montbonnot-Saint-Martin","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
-  {"rank":21,"id":"U_kgDOBfQevQ","login":"BookingFWI","name":null,"url":"https://github.com/BookingFWI","avatarUrl":"https://avatars.githubusercontent.com/u/99884733?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Martin","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27"},
-  {"rank":22,"id":"U_kgDOC5fodQ","login":"capitaine-sam","name":"Sam Bartlett","url":"https://github.com/capitaine-sam","avatarUrl":"https://avatars.githubusercontent.com/u/194504821?s=80&v=4","followers":0,"publicRepos":0,"location":"St Martin","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-11-27"},
-  {"rank":23,"id":"U_kgDOBeno1g","login":"jclat","name":null,"url":"https://github.com/jclat","avatarUrl":"https://avatars.githubusercontent.com/u/99215574?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Martin","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27"},
+  {"rank":21,"id":"U_kgDOBfQevQ","login":"BookingFWI","name":null,"url":"https://github.com/BookingFWI","avatarUrl":"https://avatars.githubusercontent.com/u/99884733?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Martin","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
+  {"rank":22,"id":"U_kgDOC5fodQ","login":"capitaine-sam","name":"Sam Bartlett","url":"https://github.com/capitaine-sam","avatarUrl":"https://avatars.githubusercontent.com/u/194504821?s=80&v=4","followers":0,"publicRepos":0,"location":"St Martin","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-04"},
+  {"rank":23,"id":"U_kgDOBeno1g","login":"jclat","name":null,"url":"https://github.com/jclat","avatarUrl":"https://avatars.githubusercontent.com/u/99215574?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Martin","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":24,"id":"MDQ6VXNlcjQ0NDA0NjA=","login":"paulbourgine","name":"Paul Bourgine","url":"https://github.com/paulbourgine","avatarUrl":"https://avatars.githubusercontent.com/u/4440460?s=80&v=4","followers":0,"publicRepos":0,"location":"218 rue du Faubourg Saint Martin - 75010 Paris","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27"},
   {"rank":25,"id":"U_kgDOCzxVyw","login":"thierrysxm97150","name":null,"url":"https://github.com/thierrysxm97150","avatarUrl":"https://avatars.githubusercontent.com/u/188503499?s=80&v=4","followers":0,"publicRepos":0,"location":"saint martin","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27"},
   {"rank":26,"id":"MDQ6VXNlcjE5MjI3MzQ2","login":"WillyHoteratus","name":"Willy","url":"https://github.com/WillyHoteratus","avatarUrl":"https://avatars.githubusercontent.com/u/19227346?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Martin","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27"}
 ],
-"contentHash": "bb95f7b82893a4ec",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "93d9670e00bb811e",
+"updatedAt": "2026-12-04T19:44:22.719Z",
 "verifiedOn": "2026-11-27",
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-04T19:44:22.719Z"
 }

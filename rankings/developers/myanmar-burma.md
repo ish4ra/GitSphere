@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/lwinmoepaing"><img src="https://avatars.githubusercontent.com/u/49163775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lwinmoepaing"><b>Lwin Moe Paing</b></a><br><sub>&#64;lwinmoepaing</sub></td>
-<td align="right"><b>687</b></td>
+<td align="right"><b>688</b></td>
 <td align="right">14</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/heinhtetzaw949"><img src="https://avatars.githubusercontent.com/u/83506573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinhtetzaw949"><b>Hein Htet Zaw</b></a><br><sub>&#64;heinhtetzaw949</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">14</td>
 <td><sub>Yangon</sub></td>
 </tr>

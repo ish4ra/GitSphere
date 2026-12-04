@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 01 Dec 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **33** | 01 Dec 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -238,6 +238,20 @@
 <td align="right">80</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/FastQL"><b>obytes/FastQL</b></a> <sub>archived</sub><br><sub>⚙️ Full stack, Modern Web Application Generator. ✨ Using FastAPI, GraphQL, PostgreSQL as database, Docker, automatic HT…</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">20</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">9</td>
+<td>Swift</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,8 +260,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 147 stars; 31 attributed candidates are tracked.
-- 59 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 136 stars; 33 attributed candidates are tracked.
+- 54 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

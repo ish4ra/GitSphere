@@ -5,7 +5,7 @@
 "country": {"code":"SS","name":"South Sudan","slug":"south-sudan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":149,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":138,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":149,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":136,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5NTMzMTI2Mw==","name":"bundle-buddy","nameWithOwner":"samccone/bundle-buddy","url":"https://github.com/samccone/bundle-buddy","description":"A tool to understand your bundle size and why files are in your bundle","stars":2874,"forks":58,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-06-25T01:15:25Z","pushedAt":"2024-01-09T00:14:27Z","archived":false,"owner":{"login":"samccone","name":"Sam Saccone","type":"User","url":"https://github.com/samccone","location":"∆∆∆<script>alert(prompt('why'))</script>","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzM4NzIwNzc=","name":"SanAndreasUnity","nameWithOwner":"in0finite/SanAndreasUnity","url":"https://github.com/in0finite/SanAndreasUnity","description":"Open source reimplementation of GTA San Andreas game engine in Unity","stars":2725,"forks":489,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2018-05-17T21:51:27Z","pushedAt":"2023-06-16T14:51:41Z","archived":false,"owner":{"login":"in0finite","name":null,"type":"User","url":"https://github.com/in0finite","location":"/opt/Unity/Editor/","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-03"},
@@ -17,8 +17,8 @@
   {"rank":8,"id":"MDEwOlJlcG9zaXRvcnkzMjgzNDAxMg==","name":"noise","nameWithOwner":"samccone/noise","url":"https://github.com/samccone/noise","description":":speaker: Recreating the dialup modem in JS","stars":156,"forks":9,"primaryLanguage":"JavaScript","license":null,"createdAt":"2015-03-25T00:54:09Z","pushedAt":"2015-06-29T15:22:23Z","archived":false,"owner":{"login":"samccone","name":"Sam Saccone","type":"User","url":"https://github.com/samccone","location":"∆∆∆<script>alert(prompt('why'))</script>","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-02"},
   {"rank":9,"id":"R_kgDOI3EyrA","name":"AwesomeFilterPro","nameWithOwner":"TamilanBotsZ/AwesomeFilterPro","url":"https://github.com/TamilanBotsZ/AwesomeFilterPro","description":"💌 AutoFilter Bot With Url Shortner Repo 🤑 Not Like Other Repo's 🤪 This Is Different 😇 Atleast Use One Time This Repo 👋 By TamilanBotsZ ♥️","stars":149,"forks":327,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2023-01-29T05:22:03Z","pushedAt":"2024-06-07T04:36:54Z","archived":false,"owner":{"login":"TamilanBotsZ","name":"Sharath 🤍","type":"User","url":"https://github.com/TamilanBotsZ","location":"why ?","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-03"}
 ],
-"contentHash": "43fbe70de649b388",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "0c9843a0cbb14527",
+"updatedAt": "2026-12-04T19:44:22.719Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-04T19:44:22.719Z"
 }

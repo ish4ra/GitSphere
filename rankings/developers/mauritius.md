@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **404** | 25 Nov 2026 | <a href="../../data/developers/MU.json">JSON</a> |
+| 🟡 Provisional | **404** | 26 Nov 2026 | <a href="../../data/developers/MU.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 01 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **38** | 01 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/Gabominated.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabominated/PCSX2"><b>Gabominated/PCSX2</b></a><br><sub>Compilation of 50/60 FPS, widescreen and improvement patches for PCSX2 and ARMSX2 emulator</sub></td>
 <td align="right"><b>163</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -266,6 +266,27 @@
 <td align="right">196</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/zhanglichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhanglichao/updatenet"><b>zhanglichao/updatenet</b></a><br><sub>Learning the Model Update for Siamese Trackers (ICCV 2019)</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">23</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/andersonjoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersonjoseph/jailed-agents"><b>andersonjoseph/jailed-agents</b></a><br><sub>Secure Nix sandbox for LLM agents</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">14</td>
+<td>Nix</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/OnelineProton"><b>newmanls/OnelineProton</b></a><br><sub>An oneline userChrome.css theme for Firefox, which aims to keep the Proton experience</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">17</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -274,7 +295,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 149 stars; 35 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 136 stars; 38 attributed candidates are tracked.
 - 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

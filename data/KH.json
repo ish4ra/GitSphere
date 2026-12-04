@@ -5,7 +5,7 @@
 "country": {"code":"KH","name":"Cambodia","slug":"cambodia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":144,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":69,"candidates":21,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":144,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":65,"candidates":21,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":174,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjY2Njg5NTE=","name":"react-native-raw-bottom-sheet","nameWithOwner":"nysamnang/react-native-raw-bottom-sheet","url":"https://github.com/nysamnang/react-native-raw-bottom-sheet","description":"Add Your Own Component To Bottom Sheet Whatever You Want (Android and iOS)","stars":1202,"forks":191,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2019-01-20T14:12:34Z","pushedAt":"2024-05-02T04:21:59Z","archived":false,"owner":{"login":"nysamnang","name":"NY Samnang","type":"User","url":"https://github.com/nysamnang","location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":2,"id":"R_kgDOGnj9pg","name":"storypad","nameWithOwner":"theachoem/storypad","url":"https://github.com/theachoem/storypad","description":"An open source diary & journal app with over 100k downloads 🪴","stars":1053,"forks":134,"primaryLanguage":"Dart","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-01-03T16:59:26Z","pushedAt":"2026-12-04T03:44:24Z","archived":false,"owner":{"login":"theachoem","name":"Thea Choem","type":"User","url":"https://github.com/theachoem","location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
@@ -29,8 +29,8 @@
   {"rank":20,"id":"R_kgDOSRpFFw","name":"OpenTor","nameWithOwner":"vichhka-git/OpenTor","url":"https://github.com/vichhka-git/OpenTor","description":"Tor/Dark Web access skill for AI agents (OpenCode & Claude Code). Search 12 dark web engines, spider .onion sites, extract IOCs. Orchestrator-conductor archite…","stars":145,"forks":21,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-05-01T12:28:35Z","pushedAt":"2026-05-01T13:28:28Z","archived":false,"owner":{"login":"vichhka-git","name":"VICHHKA P.","type":"User","url":"https://github.com/vichhka-git","location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":21,"id":"R_kgDOH3fp3Q","name":"api","nameWithOwner":"amvstrm/api","url":"https://github.com/amvstrm/api","description":"Open source anime streaming provider API","stars":144,"forks":70,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-08-23T11:07:35Z","pushedAt":"2025-07-08T01:51:08Z","archived":true,"owner":{"login":"amvstrm","name":"amvstrm","type":"Organization","url":"https://github.com/amvstrm","location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "04c49ece16a495dc",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "ffe5c923043af348",
+"updatedAt": "2026-12-04T19:44:22.719Z",
 "verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-04T19:44:22.719Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **287** | 25 Nov 2026 | <a href="../../data/developers/KY.json">JSON</a> |
+| 🟡 Provisional | **287** | 26 Nov 2026 | <a href="../../data/developers/KY.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/pjdurden"><img src="https://avatars.githubusercontent.com/u/48603194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjdurden"><b>Prajjwal Chittori</b></a><br><sub>&#64;pjdurden</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">165</td>
+<td align="right"><b>148</b></td>
+<td align="right">168</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>

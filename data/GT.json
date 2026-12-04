@@ -5,7 +5,7 @@
 "country": {"code":"GT","name":"Guatemala","slug":"guatemala"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":144,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":22,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":144,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":22,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNDY4NDIxMzY=","name":"flutter_ecommerce_template","nameWithOwner":"robertodevs/flutter_ecommerce_template","url":"https://github.com/robertodevs/flutter_ecommerce_template","description":"This is an eCommerce minimalist template with a clean and beautiful design for Flutter.","stars":1589,"forks":712,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2020-03-12T13:31:33Z","pushedAt":"2024-08-14T13:59:13Z","archived":false,"owner":{"login":"robertodevs","name":"Roberto Juarez","type":"User","url":"https://github.com/robertodevs","location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"R_kgDOSGPyiQ","name":"docky","nameWithOwner":"josejuanqm/docky","url":"https://github.com/josejuanqm/docky","description":"Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quieter, smarter, and native-feeling, with a…","stars":1447,"forks":87,"primaryLanguage":"Swift","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-04-18T17:14:25Z","pushedAt":"2026-11-22T15:34:26Z","archived":false,"owner":{"login":"josejuanqm","name":"Jose Quintero","type":"User","url":"https://github.com/josejuanqm","location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
@@ -30,8 +30,8 @@
   {"rank":21,"id":"R_kgDORy8N9Q","name":"EsotericEbb_Chinese","nameWithOwner":"RandolphVI/EsotericEbb_Chinese","url":"https://github.com/RandolphVI/EsotericEbb_Chinese","description":"Simplified Chinese localization for Esoteric Ebb | 奥秘消退简体中文汉化补丁","stars":148,"forks":4,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2026-03-28T05:44:19Z","pushedAt":"2026-08-22T03:50:01Z","archived":false,"owner":{"login":"RandolphVI","name":"Randolph","type":"User","url":"https://github.com/RandolphVI","location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":22,"id":"MDEwOlJlcG9zaXRvcnkzMTE5ODcyOTM=","name":"nord-wallpapers","nameWithOwner":"dxnst/nord-wallpapers","url":"https://github.com/dxnst/nord-wallpapers","description":"moved to https://github.com/dxnst/nord-backgrounds","stars":144,"forks":7,"primaryLanguage":null,"license":null,"createdAt":"2020-11-11T14:00:17Z","pushedAt":"2021-01-13T04:59:06Z","archived":false,"owner":{"login":"dxnst","name":"Daniel Soto","type":"User","url":"https://github.com/dxnst","location":"Quetzaltenango","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "c079238f91682d18",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "84dbe61dc66cb666",
+"updatedAt": "2026-12-04T19:44:22.719Z",
 "verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-04T19:44:22.719Z"
 }

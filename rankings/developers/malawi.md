@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **408** | 25 Nov 2026 | <a href="../../data/developers/MW.json">JSON</a> |
+| 🟡 Provisional | **408** | 26 Nov 2026 | <a href="../../data/developers/MW.json">JSON</a> |
 
 </div>
 

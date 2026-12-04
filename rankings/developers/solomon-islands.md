@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **78** | 25 Nov 2026 | <a href="../../data/developers/SB.json">JSON</a> |
+| 🟡 Provisional | **78** | 26 Nov 2026 | <a href="../../data/developers/SB.json">JSON</a> |
 
 </div>
 
@@ -100,38 +100,38 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/riehjs"><img src="https://avatars.githubusercontent.com/u/36592732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riehjs"><b>Brijesh</b></a><br><sub>&#64;riehjs</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">18</td>
+<td><sub>honeycomb</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/mangiBr"><img src="https://avatars.githubusercontent.com/u/7527607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mangiBr"><b>Brian Mangi</b></a><br><sub>&#64;mangiBr</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Pegah461"><img src="https://avatars.githubusercontent.com/u/170420795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pegah461"><b>Perry Siola</b></a><br><sub>&#64;Pegah461</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/replica47"><img src="https://avatars.githubusercontent.com/u/34620039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/replica47"><b>Emmanuel Tora Jnr</b></a><br><sub>&#64;replica47</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/seishimaybeC"><img src="https://avatars.githubusercontent.com/u/18252487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seishimaybeC"><b>Saria</b></a><br><sub>&#64;seishimaybeC</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/riehjs"><img src="https://avatars.githubusercontent.com/u/36592732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riehjs"><b>Brijesh</b></a><br><sub>&#64;riehjs</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">18</td>
-<td><sub>honeycomb</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>

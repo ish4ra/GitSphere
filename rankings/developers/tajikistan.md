@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Thexasan"><img src="https://avatars.githubusercontent.com/u/129182612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thexasan"><b>Husenov Hasan</b></a><br><sub>&#64;Thexasan</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">9</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
@@ -471,17 +471,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/kurushqosimi"><img src="https://avatars.githubusercontent.com/u/141029600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurushqosimi"><b>Kurush Qosimi</b></a><br><sub>&#64;kurushqosimi</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">28</td>
+<td><sub>Tajikistan, Dushanbe</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/jabduvohidov"><img src="https://avatars.githubusercontent.com/u/35222740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jabduvohidov"><b>Jasur Abduvohidov</b></a><br><sub>&#64;jabduvohidov</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">27</td>
 <td><sub>Tajikistan</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/kurushqosimi"><img src="https://avatars.githubusercontent.com/u/141029600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurushqosimi"><b>Kurush Qosimi</b></a><br><sub>&#64;kurushqosimi</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">27</td>
-<td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>

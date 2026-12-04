@@ -26,8 +26,8 @@
 - **Status:** Building. 
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has — stars; 0 attributed candidates are tracked.
-- 5 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 19 in round 1.
+- 4 multi-repository owners are queued for expansion.
+- **Location discovery:** term 15 of 19 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

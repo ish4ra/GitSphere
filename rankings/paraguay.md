@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 01 Dec 2026 | <a href="../data/PY.json">JSON</a> |
+| 🟡 Provisional | **22** | 01 Dec 2026 | <a href="../data/PY.json">JSON</a> |
 
 </div>
 
@@ -154,6 +154,27 @@
 <td align="right">61</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/Karlheinzniebuhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karlheinzniebuhr/the-weather-scraper"><b>Karlheinzniebuhr/the-weather-scraper</b></a><br><sub>A Lightweight Weather Scraper</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">44</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/replay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/replay/ngx_http_consistent_hash"><b>replay/ngx&#95;http&#95;consistent&#95;hash</b></a><br><sub>a module which enables the nginx to use the same consistent hashing distribution for memcache servers as the php memcac…</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">77</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/awesome-ai-pentesting"><b>skyvanguard/awesome-ai-pentesting</b></a><br><sub>A curated list of AI-powered pentesting tools, frameworks, MCP servers, and resources for autonomous cybersecurity oper…</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">35</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -162,8 +183,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 143 stars; 19 attributed candidates are tracked.
-- 70 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 139 stars; 22 attributed candidates are tracked.
+- 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **415** | 25 Nov 2026 | <a href="../../data/developers/PR.json">JSON</a> |
+| 🟡 Provisional | **415** | 26 Nov 2026 | <a href="../../data/developers/PR.json">JSON</a> |
 
 </div>
 
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/perazaharmonics"><img src="https://avatars.githubusercontent.com/u/141517235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perazaharmonics"><b>J. Enrique Peraza, MEngEE</b></a><br><sub>&#64;perazaharmonics</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">8</td>
 <td><sub>Hatillo, Puerto Rico</sub></td>
 </tr>
@@ -346,8 +346,8 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/Wolfkid200444"><img src="https://avatars.githubusercontent.com/u/32025746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wolfkid200444"><b>Wolfie</b></a><br><sub>&#64;Wolfkid200444</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">158</td>
+<td align="right"><b>53</b></td>
+<td align="right">159</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

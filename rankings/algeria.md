@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **81** | 01 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟡 Provisional | **85** | 01 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -588,6 +588,34 @@
 <td align="right">17</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/abdoutech19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoutech19/shop-app"><b>abdoutech19/shop-app</b></a><br><sub>A shopping mobile application made with react native for Android.</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">35</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/dzcode-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dzcode-io/dzcode.io"><b>dzcode-io/dzcode.io</b></a><br><sub>Website for the Algerian open-source community.</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">46</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/M4sc3r4n0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M4sc3r4n0/avoidz"><b>M4sc3r4n0/avoidz</b></a><br><sub>Avoidz tool to bypass most A.V softwares</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">39</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/happy05dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/happy05dz/Batch-Script-Collection"><b>happy05dz/Batch-Script-Collection</b></a><br><sub>Collection of Batch scripts, examples and some details for various commands are considered.</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">21</td>
+<td>Batchfile</td>
+</tr>
 </tbody>
 </table>
 
@@ -596,8 +624,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 143 stars; 81 attributed candidates are tracked.
-- 82 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 136 stars; 85 attributed candidates are tracked.
+- 80 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

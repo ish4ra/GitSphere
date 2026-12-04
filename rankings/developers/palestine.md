@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **414** | 25 Nov 2026 | <a href="../../data/developers/PS.json">JSON</a> |
+| 🟡 Provisional | **414** | 26 Nov 2026 | <a href="../../data/developers/PS.json">JSON</a> |
 
 </div>
 
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/ShakerAlshurafa"><img src="https://avatars.githubusercontent.com/u/97395415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShakerAlshurafa"><b>Shaker Yousef</b></a><br><sub>&#64;ShakerAlshurafa</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">22</td>
 <td><sub>Palestine</sub></td>
 </tr>

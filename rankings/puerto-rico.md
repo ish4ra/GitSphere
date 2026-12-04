@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **52** | 01 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **54** | 01 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -385,6 +385,20 @@
 <td align="right">28</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/FrenzyExists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrenzyExists/dotfiles"><b>FrenzyExists/dotfiles</b></a><br><sub>My chaotic dotfiles, it ain&#39;t much, but its honest work</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">4</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/vscode-language-aggressor"><b>darkoperator/vscode-language-aggressor</b></a><br><sub>Cobalt Strike Aggressor extension for Visual Studio Code</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">23</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -393,8 +407,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 52 attributed candidates are tracked.
-- 66 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 137 stars; 54 attributed candidates are tracked.
+- 62 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

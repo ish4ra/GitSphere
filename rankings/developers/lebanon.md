@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/SaraSoueidan"><img src="https://avatars.githubusercontent.com/u/2527933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaraSoueidan"><b>Sara Soueidan</b></a><br><sub>&#64;SaraSoueidan</sub></td>
-<td align="right"><b>4,404</b></td>
+<td align="right"><b>4,405</b></td>
 <td align="right">4</td>
 <td><sub>Lebanon</sub></td>
 </tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/rafeasaayfan"><img src="https://avatars.githubusercontent.com/u/137558795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafeasaayfan"><b>Rafeh Saayfan</b></a><br><sub>&#64;rafeasaayfan</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">9</td>
 <td><sub>lebanon</sub></td>
 </tr>
@@ -226,23 +226,23 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/hrtsegv"><img src="https://avatars.githubusercontent.com/u/125296663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrtsegv"><b>Abdallah Aladdin</b></a><br><sub>&#64;hrtsegv</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">47</td>
+<td><sub>Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/samish-dev"><img src="https://avatars.githubusercontent.com/u/47642506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samish-dev"><b>Sami Shames El Deen</b></a><br><sub>&#64;samish-dev</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">12</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/ahmad-moussawi"><img src="https://avatars.githubusercontent.com/u/2517523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmad-moussawi"><b>Ahmad Moussawi</b></a><br><sub>&#64;ahmad-moussawi</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">125</td>
-<td><sub>Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/hrtsegv"><img src="https://avatars.githubusercontent.com/u/125296663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrtsegv"><b>Abdallah Aladdin</b></a><br><sub>&#64;hrtsegv</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">47</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 01 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **52** | 01 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -318,8 +318,8 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">38</td>
+<td align="right"><b>166</b></td>
+<td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -359,10 +359,31 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/arch-dotfiles"><b>Andrey0189/arch-dotfiles</b></a><br><sub>A collection of my personal dotfiles for a consistent and beautiful Ayu-themed experience on Arch Linux with the Niri c…</sub></td>
+<td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/mukammal-bot-paid"><b>anvarnarz/mukammal-bot-paid</b></a><br><sub>Mukammal telegram bot kursi darslari</sub></td>
 <td align="right"><b>141</b></td>
+<td align="right">147</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/arch-dotfiles"><b>Andrey0189/arch-dotfiles</b></a><br><sub>A collection of my personal dotfiles for a consistent and beautiful Ayu-themed experience on Arch Linux with the Niri c…</sub></td>
+<td align="right"><b>140</b></td>
 <td align="right">10</td>
 <td>CSS</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/anvarnarz.github.io"><b>anvarnarz/anvarnarz.github.io</b></a></td>
+<td align="right"><b>139</b></td>
+<td align="right">10</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/Acadbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acadbek/lumabar"><b>Acadbek/lumabar</b></a><br><sub>lumabar: a taskbar alternative for Windows 11 and 10. One live widget dock with your apps and 100+ widgets, including A…</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">2</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -372,8 +393,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 141 stars; 49 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 136 stars; 52 attributed candidates are tracked.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

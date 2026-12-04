@@ -275,30 +275,30 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/kolynzb"><img src="https://avatars.githubusercontent.com/u/45392987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kolynzb"><b>Atuhaire Collins Benda</b></a><br><sub>&#64;kolynzb</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">174</td>
+<td><sub>kampala,Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/AmaniJordanDev"><img src="https://avatars.githubusercontent.com/u/196569708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmaniJordanDev"><b>Amani Jordan Dev</b></a><br><sub>&#64;AmaniJordanDev</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">60</td>
 <td><sub>uganda</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><a href="https://github.com/kolynzb"><img src="https://avatars.githubusercontent.com/u/45392987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kolynzb"><b>Atuhaire Collins Benda</b></a><br><sub>&#64;kolynzb</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">174</td>
-<td><sub>kampala,Uganda</sub></td>
-</tr>
-<tr>
 <td align="right">39</td>
-<td><a href="https://github.com/1GORDON"><img src="https://avatars.githubusercontent.com/u/63917725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1GORDON"><b>Gordon Tinyefuza</b></a><br><sub>&#64;1GORDON</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">75</td>
+<td><a href="https://github.com/whiz25"><img src="https://avatars.githubusercontent.com/u/19773024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whiz25"><b>Afani Martin</b></a><br><sub>&#64;whiz25</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">30</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/whiz25"><img src="https://avatars.githubusercontent.com/u/19773024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whiz25"><b>Afani Martin</b></a><br><sub>&#64;whiz25</sub></td>
+<td><a href="https://github.com/1GORDON"><img src="https://avatars.githubusercontent.com/u/63917725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1GORDON"><b>Gordon Tinyefuza</b></a><br><sub>&#64;1GORDON</sub></td>
 <td align="right"><b>137</b></td>
-<td align="right">30</td>
+<td align="right">75</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>

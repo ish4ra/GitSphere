@@ -5,7 +5,7 @@
 "country": {"code":"AM","name":"Armenia","slug":"armenia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":228,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":144,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":135,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":228,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":135,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxODU4NjcwNQ==","name":"nopCommerce","nameWithOwner":"nopSolutions/nopCommerce","url":"https://github.com/nopSolutions/nopCommerce","description":"ASP.NET Core eCommerce software. nopCommerce is a free and open-source shopping cart.","stars":10191,"forks":6054,"primaryLanguage":"C#","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-04-09T05:47:50Z","pushedAt":"2026-12-02T12:20:57Z","archived":false,"owner":{"login":"nopSolutions","name":"Nop Solutions","type":"Organization","url":"https://github.com/nopSolutions","location":"Armenia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxOTIxNjQxOTg=","name":"monaco-react","nameWithOwner":"suren-atoyan/monaco-react","url":"https://github.com/suren-atoyan/monaco-react","description":"Monaco Editor for React - use the monaco-editor in any React application without needing to use webpack (or rollup/parcel/etc) configuration files / plugins","stars":4765,"forks":336,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2019-06-16T07:46:31Z","pushedAt":"2026-11-29T18:47:15Z","archived":false,"owner":{"login":"suren-atoyan","name":"Suren Atoyan","type":"User","url":"https://github.com/suren-atoyan","location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-02"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMTI3OTY4NTk=","name":"vue-timers","nameWithOwner":"Kelin2025/vue-timers","url":"https://github.com/Kelin2025/vue-timers","description":"Mixin to manage your intervals in Vue.js","stars":230,"forks":16,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-12-01T23:30:30Z","pushedAt":"2023-01-03T18:24:10Z","archived":false,"owner":{"login":"Kelin2025","name":"Anton Kosykh","type":"User","url":"https://github.com/Kelin2025","location":"Yerevan, Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-03"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk1MTE2MjQ2OA==","name":"awesome-opendata-rus","nameWithOwner":"infoculture/awesome-opendata-rus","url":"https://github.com/infoculture/awesome-opendata-rus","description":"Opendata resources in Russian / Открытые данные на русском языке","stars":228,"forks":34,"primaryLanguage":null,"license":{"spdxId":"CC0-1.0"},"createdAt":"2016-02-05T17:28:48Z","pushedAt":"2021-12-16T19:36:08Z","archived":false,"owner":{"login":"infoculture","name":"NGO \"Informational Culture\"","type":"Organization","url":"https://github.com/infoculture","location":"Armenia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"}
 ],
-"contentHash": "f11231fe1ab76d44",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "b9dc256d5d27bb7e",
+"updatedAt": "2026-12-04T19:44:22.719Z",
 "verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-04T19:44:22.719Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 25 Nov 2026 | <a href="../../data/developers/NI.json">JSON</a> |
+| 🟡 Provisional | **410** | 26 Nov 2026 | <a href="../../data/developers/NI.json">JSON</a> |
 
 </div>
 
@@ -58,22 +58,22 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/14BryanEspinoza"><img src="https://avatars.githubusercontent.com/u/252781788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/14BryanEspinoza"><b>Bryan Espinoza</b></a><br><sub>&#64;14BryanEspinoza</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">10</td>
+<td><sub>Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/fitoria"><img src="https://avatars.githubusercontent.com/u/9713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitoria"><b>Adolfo Fitoria</b></a><br><sub>&#64;fitoria</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">68</td>
 <td><sub>Mangua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">7</td>
-<td><a href="https://github.com/14BryanEspinoza"><img src="https://avatars.githubusercontent.com/u/252781788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/14BryanEspinoza"><b>Bryan Espinoza</b></a><br><sub>&#64;14BryanEspinoza</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">10</td>
-<td><sub>Nicaragua</sub></td>
-</tr>
-<tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Victor-0rtiz"><img src="https://avatars.githubusercontent.com/u/95834947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Victor-0rtiz"><b>Victor Oss</b></a><br><sub>&#64;Victor-0rtiz</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">21</td>
 <td><sub>Nicaragua</sub></td>
 </tr>

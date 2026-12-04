@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **76** | 01 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **80** | 01 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -553,6 +553,34 @@
 <td align="right">23</td>
 <td>Dockerfile</td>
 </tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">188</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/Rivers"><b>Washi1337/Rivers</b></a> <sub>archived</sub><br><sub>A fast graphing library that allows for constructing, importing, exporting, and analysing graph structures in .NET.</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">25</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/state-machines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/state-machines/state-machines-rs"><b>state-machines/state-machines-rs</b></a><br><sub>Compile-time state machine DSL for Rust, inspired by the Ruby state&#95;machines gem.</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">3</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/AvaloniaHex"><b>Washi1337/AvaloniaHex</b></a><br><sub>A hex editor control for Avalonia.</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">17</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -561,7 +589,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 76 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 136 stars; 80 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

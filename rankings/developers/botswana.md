@@ -156,24 +156,24 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/alakanani"><img src="https://avatars.githubusercontent.com/u/22003428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alakanani"><b>Alakanani Itireleng</b></a><br><sub>&#64;alakanani</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">5</td>
-<td><sub>Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/Tebalo"><img src="https://avatars.githubusercontent.com/u/20704041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tebalo"><b>Bopaki</b></a><br><sub>&#64;Tebalo</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">46</td>
 <td><sub>Botswana, Gaborone-Mokobaxane</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/snglenote"><img src="https://avatars.githubusercontent.com/u/77485946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snglenote"><b>Calvin Akoonyatse</b></a><br><sub>&#64;snglenote</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">16</td>
 <td><sub>Gaborone, Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/alakanani"><img src="https://avatars.githubusercontent.com/u/22003428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alakanani"><b>Alakanani Itireleng</b></a><br><sub>&#64;alakanani</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">5</td>
+<td><sub>Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>

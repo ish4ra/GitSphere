@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **57** | 01 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **58** | 01 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -420,6 +420,13 @@
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/ieee-pandoc-template"><b>stsewd/ieee-pandoc-template</b></a><br><sub>IEEE paper template for pandoc</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">49</td>
+<td>TeX</td>
+</tr>
 </tbody>
 </table>
 
@@ -428,8 +435,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 57 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 139 stars; 58 attributed candidates are tracked.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

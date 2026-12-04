@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 22 Nov 2026 | <a href="../../data/contributors/SY.json">JSON</a> |
+| 🟡 Provisional | **71** | 22 Nov 2026 | <a href="../../data/contributors/SY.json">JSON</a> |
 
 </div>
 
@@ -592,6 +592,15 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/mhmd-laravel-wd"><img src="https://avatars.githubusercontent.com/u/119810917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhmd-laravel-wd"><b>Eng.Muhamed Khyr Awad</b></a><br><sub>&#64;mhmd-laravel-wd · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/hamzaaldomane77"><img src="https://avatars.githubusercontent.com/u/114065714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamzaaldomane77"><b>Hamza-aldoumani</b></a><br><sub>&#64;hamzaaldomane77 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -600,7 +609,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Abdulaziz5h"><img src="https://avatars.githubusercontent.com/u/48730605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulaziz5h"><b>Abdulaziz Shahrour</b></a><br><sub>&#64;Abdulaziz5h · 60 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -609,7 +618,25 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
+<td><a href="https://github.com/Abdulmalek44"><img src="https://avatars.githubusercontent.com/u/132466477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulmalek44"><b>Abdulmalek Al-Aktaa</b></a><br><sub>&#64;Abdulmalek44 · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/AnasDurra"><img src="https://avatars.githubusercontent.com/u/177631448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnasDurra"><b>AnasDurra</b></a><br><sub>&#64;AnasDurra · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/SaleemAdhamKassab"><img src="https://avatars.githubusercontent.com/u/79147255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaleemAdhamKassab"><b>Saleem Kassab</b></a><br><sub>&#64;SaleemAdhamKassab · 136 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -618,7 +645,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">70</td>
 <td><a href="https://github.com/YaraGh22-engs"><img src="https://avatars.githubusercontent.com/u/50365379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaraGh22-engs"><b>Yara M Esmaiel</b></a><br><sub>&#64;YaraGh22-engs · 61 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -627,7 +654,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">71</td>
 <td><a href="https://github.com/majdawwad"><img src="https://avatars.githubusercontent.com/u/85615972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majdawwad"><b>Majd Awwad</b></a><br><sub>&#64;majdawwad · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -642,7 +669,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 80 of 407 discovered developers (327 awaiting measurement).
+- **Measured:** 85 of 408 discovered developers (323 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 136 in round 1.

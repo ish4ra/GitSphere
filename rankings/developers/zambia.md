@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/nmbazima"><img src="https://avatars.githubusercontent.com/u/31067101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmbazima"><b>Newton Mbazima</b></a><br><sub>&#64;nmbazima</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">150</td>
+<td align="right"><b>145</b></td>
+<td align="right">151</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
@@ -646,17 +646,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/Brighton13"><img src="https://avatars.githubusercontent.com/u/83787693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brighton13"><b>Banda Brighton</b></a><br><sub>&#64;Brighton13</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">29</td>
+<td><sub>zambia</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/ElijahChileshe"><img src="https://avatars.githubusercontent.com/u/97477375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElijahChileshe"><b>Elijah Chileshe</b></a><br><sub>&#64;ElijahChileshe</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">29</td>
 <td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/Brighton13"><img src="https://avatars.githubusercontent.com/u/83787693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brighton13"><b>Banda Brighton</b></a><br><sub>&#64;Brighton13</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">28</td>
-<td><sub>zambia</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>

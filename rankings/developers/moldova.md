@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **409** | 25 Nov 2026 | <a href="../../data/developers/MD.json">JSON</a> |
+| 🟡 Provisional | **409** | 26 Nov 2026 | <a href="../../data/developers/MD.json">JSON</a> |
 
 </div>
 
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/CRIK0VA"><img src="https://avatars.githubusercontent.com/u/3305228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CRIK0VA"><b>Alexandr Sochirca</b></a><br><sub>&#64;CRIK0VA</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">10</td>
 <td><sub>Chisinau</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/Angroys"><img src="https://avatars.githubusercontent.com/u/120798951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angroys"><b>Angroys</b></a><br><sub>&#64;Angroys</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>

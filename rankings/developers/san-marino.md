@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **129** | 25 Nov 2026 | <a href="../../data/developers/SM.json">JSON</a> |
+| 🟡 Provisional | **129** | 26 Nov 2026 | <a href="../../data/developers/SM.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/damiandominella"><img src="https://avatars.githubusercontent.com/u/16267714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damiandominella"><b>dodo</b></a><br><sub>&#64;damiandominella</sub></td>
-<td align="right"><b>11</b></td>
+<td align="right"><b>12</b></td>
 <td align="right">26</td>
 <td><sub>San Marino / Milan / Remotely</sub></td>
 </tr>

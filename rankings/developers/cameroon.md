@@ -235,22 +235,22 @@
 <td align="right">31</td>
 <td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel</sub></td>
 <td align="right"><b>145</b></td>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><sub>Yaounde</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/micheal-ndoh"><img src="https://avatars.githubusercontent.com/u/180943047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-ndoh"><b>Micheal Ndoh</b></a><br><sub>&#64;micheal-ndoh</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">80</td>
+<td><sub>Bangante, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/konraddissake1808"><img src="https://avatars.githubusercontent.com/u/87385034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konraddissake1808"><b>Konrad Dissake</b></a><br><sub>&#64;konraddissake1808</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">28</td>
 <td><sub>Douala, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/micheal-ndoh"><img src="https://avatars.githubusercontent.com/u/180943047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-ndoh"><b>Micheal Ndoh</b></a><br><sub>&#64;micheal-ndoh</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">79</td>
-<td><sub>Bangante, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>

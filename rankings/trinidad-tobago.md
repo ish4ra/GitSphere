@@ -191,17 +191,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/pitot"><b>labstack/pitot</b></a><br><sub>Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB.</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">3</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/chrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisdev/wagtail-cookiecutter-foundation"><b>chrisdev/wagtail-cookiecutter-foundation</b></a><br><sub>A Cookiecutter template for Wagtail CMS using Zurb Foundation 6</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">40</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/pitot"><b>labstack/pitot</b></a><br><sub>Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB.</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">3</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -226,7 +226,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 159 stars; 28 attributed candidates are tracked.
-- 62 multi-repository owners are queued for expansion.
+- 60 multi-repository owners are queued for expansion.
 - **Location discovery:** term 3 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

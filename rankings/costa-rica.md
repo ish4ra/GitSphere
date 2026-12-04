@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **40** | 01 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **45** | 01 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -301,6 +301,41 @@
 <td align="right">16</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/ixpantia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ixpantia/faucet"><b>ixpantia/faucet</b></a><br><sub>Fast and scalable R application deployment and orchestration</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">18</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/legion-del-mal"><b>Klerith/legion-del-mal</b></a><br><sub>Un repositorio para conquistar el mundo</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">5,230</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/rbadillap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbadillap/pastecn"><b>rbadillap/pastecn</b></a><br><sub>pastebin + shadcn = pastecn. Paste your code and get a shadcn-compatible registry URL instantly.</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">6</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/CodingAleCR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodingAleCR/http_interceptor"><b>CodingAleCR/http&#95;interceptor</b></a><br><sub>A lightweight, simple plugin that allows you to intercept request and response objects and modify them if desired.</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">71</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/rylexr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rylexr/android-show-hide-toolbar"><b>rylexr/android-show-hide-toolbar</b></a></td>
+<td align="right"><b>137</b></td>
+<td align="right">25</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -309,7 +344,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 40 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 137 stars; 45 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

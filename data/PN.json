@@ -5,10 +5,10 @@
 "country": {"code":"PN","name":"Pitcairn Islands","slug":"pitcairn-islands"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":11,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":18,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":10,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":18,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "3e4205d7d19cee3b",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "afaa80a409744ab5",
+"updatedAt": "2026-12-04T19:44:22.719Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-04T19:44:22.719Z"
 }

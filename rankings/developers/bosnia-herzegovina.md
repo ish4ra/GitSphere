@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Aydhiny"><img src="https://avatars.githubusercontent.com/u/114747386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aydhiny"><b>Ajdin Mehmedović</b></a><br><sub>&#64;Aydhiny</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">30</td>
 <td><sub>Bosnia, SA</sub></td>
 </tr>
@@ -674,24 +674,24 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/amir-hadzic"><img src="https://avatars.githubusercontent.com/u/126098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amir-hadzic"><b>Amir Hadzic</b></a><br><sub>&#64;amir-hadzic</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">31</td>
+<td><sub>Sarajevo, Bosnia And Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/MarkoMackic"><img src="https://avatars.githubusercontent.com/u/7548838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarkoMackic"><b>Marko Mackic</b></a><br><sub>&#64;MarkoMackic</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">24</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/jasminb"><img src="https://avatars.githubusercontent.com/u/3043239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasminb"><b>Jasmin Begic</b></a><br><sub>&#64;jasminb</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">14</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/amir-hadzic"><img src="https://avatars.githubusercontent.com/u/126098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amir-hadzic"><b>Amir Hadzic</b></a><br><sub>&#64;amir-hadzic</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">31</td>
-<td><sub>Sarajevo, Bosnia And Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 01 Dec 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **92** | 01 Dec 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -623,6 +623,48 @@
 <td align="right">37</td>
 <td>Ruby</td>
 </tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/vagrant-elastic-stack"><b>xeraa/vagrant-elastic-stack</b></a><br><sub>Giving the Elastic Stack a try in Vagrant</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">43</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/xposed_module_loader"><b>WindySha/xposed&#95;module&#95;loader</b></a><br><sub>This is a library that can load installed xposed modules and load xposed modules by file path. And native libraries in…</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">53</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/bypassHiddenApiRestriction"><b>WindySha/bypassHiddenApiRestriction</b></a><br><sub>This is a library that can bypass the hidden api restriction on Android 9-12.</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">32</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/slash-commands-gui"><b>Androz2091/slash-commands-gui</b></a><br><sub>GUI tool to explore Slash Commands of your bot, built on Vue 3 and TailwindCSS 🚀</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">22</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/calio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calio/ragel-cheat-sheet"><b>calio/ragel-cheat-sheet</b></a><br><sub>ragel cheat sheet</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">15</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/vitosans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitosans/rail"><b>vitosans/rail</b></a><br><sub>A modern terminal mail client for Gmail and Microsoft 365, with an MCP server for AI agents</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">9</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -631,8 +673,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 86 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 136 stars; 92 attributed candidates are tracked.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

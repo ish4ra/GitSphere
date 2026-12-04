@@ -65,31 +65,31 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Karel95"><img src="https://avatars.githubusercontent.com/u/162202243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karel95"><b>Karel Hernández</b></a><br><sub>&#64;Karel95</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">77</td>
-<td><sub>Paramaribo, Suriname</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/eSaniello"><img src="https://avatars.githubusercontent.com/u/36887478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eSaniello"><b>Shaniel</b></a><br><sub>&#64;eSaniello</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">34</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/m23ck"><img src="https://avatars.githubusercontent.com/u/35318825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m23ck"><b>Tafarél Mack</b></a><br><sub>&#64;m23ck</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">33</td>
 <td><sub>Paramaribo/Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/shayant98"><img src="https://avatars.githubusercontent.com/u/27793497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shayant98"><b>Shayant</b></a><br><sub>&#64;shayant98</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">38</td>
 <td><sub>Suriname</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/Karel95"><img src="https://avatars.githubusercontent.com/u/162202243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karel95"><b>Karel Hernández</b></a><br><sub>&#64;Karel95</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">77</td>
+<td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

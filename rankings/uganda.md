@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 01 Dec 2026 | <a href="../data/UG.json">JSON</a> |
+| 🟡 Provisional | **15** | 01 Dec 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
 
@@ -119,6 +119,13 @@
 <td align="right">50</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plotnine-examples"><b>has2k1/plotnine-examples</b></a><br><sub>Jupyter Notebooks that are part of the plotnine documentation</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">34</td>
+<td>Jupyter Notebook</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,7 +134,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 14 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 136 stars; 15 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

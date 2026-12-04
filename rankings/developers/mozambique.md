@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 25 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
+| 🟡 Provisional | **401** | 26 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
 
 </div>
 
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ltsaiete"><img src="https://avatars.githubusercontent.com/u/56188470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ltsaiete"><b>Luis Saiete</b></a><br><sub>&#64;ltsaiete</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">6</td>
 <td><sub>Matola, Maputo, Mozambique</sub></td>
 </tr>

@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/docziegler"><img src="https://avatars.githubusercontent.com/u/182004180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/docziegler"><b>star</b></a><br><sub>&#64;docziegler</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">2</td>
 <td><sub>watchpoint gibraltar</sub></td>
 </tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/crpol"><img src="https://avatars.githubusercontent.com/u/125162293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crpol"><b>Cesar Rosa Polanco</b></a><br><sub>&#64;crpol</sub></td>
-<td align="right"><b>10</b></td>
+<td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td><sub>Gibraltar</sub></td>
 </tr>

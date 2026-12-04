@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 01 Dec 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **37** | 01 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -259,6 +259,27 @@
 <td align="right">117</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/morpheums.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morpheums/Binance.API.Csharp.Client"><b>morpheums/Binance.API.Csharp.Client</b></a><br><sub>C#.NET client for Binance Exchange API.</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">79</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/cesarParra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesarParra/apexdocs"><b>cesarParra/apexdocs</b></a><br><sub>Generate documentation for your Salesforce Apex Classes.</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">23</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/GianCastle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GianCastle/FiraMonaco"><b>GianCastle/FiraMonaco</b></a><br><sub>Monaco Font with Firacode ligatures and patched for Powerline 📝</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">15</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -267,8 +288,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 34 attributed candidates are tracked.
-- 34 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 137 stars; 37 attributed candidates are tracked.
+- 27 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

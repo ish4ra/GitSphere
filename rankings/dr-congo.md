@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 01 Dec 2026 | <a href="../data/CD.json">JSON</a> |
+| 🟡 Provisional | **7** | 01 Dec 2026 | <a href="../data/CD.json">JSON</a> |
 
 </div>
 
@@ -56,6 +56,20 @@
 <td align="right">13</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/Y5neKO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Y5neKO/qq_xml_ip"><b>Y5neKO/qq&#95;xml&#95;ip</b></a> <sub>archived</sub><br><sub>通过QQ的xml卡片进行ip探测</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">29</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/Y5neKO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Y5neKO/SSReportTools"><b>Y5neKO/SSReportTools</b></a><br><sub>基于JavaFx开发的图形化安服/渗透测试报告自动生成工具，安服渗透仔摸鱼划水必备。</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">14</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -64,8 +78,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 148 stars; 5 attributed candidates are tracked.
-- 46 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 139 stars; 7 attributed candidates are tracked.
+- 36 multi-repository owners are queued for expansion.
 - **Location discovery:** term 4 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
