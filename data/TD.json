@@ -5,7 +5,7 @@
 "country": {"code":"TD","name":"Chad","slug":"chad"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":154,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":74,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":154,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":111,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":74,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMjUzODEzMTg=","name":"adversarial-robustness-toolbox","nameWithOwner":"Trusted-AI/adversarial-robustness-toolbox","url":"https://github.com/Trusted-AI/adversarial-robustness-toolbox","description":"Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams","stars":6336,"forks":1360,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2018-03-15T14:40:43Z","pushedAt":"2026-11-27T10:08:17Z","archived":false,"owner":{"login":"Trusted-AI","name":"Trusted-AI","type":"Organization","url":"https://github.com/Trusted-AI","location":"IBM","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNDU3NjExMjM=","name":"AIF360","nameWithOwner":"Trusted-AI/AIF360","url":"https://github.com/Trusted-AI/AIF360","description":"A comprehensive set of fairness metrics for datasets and machine learning models, explanations for these metrics, and algorithms to mitigate bias in datasets a…","stars":2888,"forks":932,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2018-08-22T20:47:15Z","pushedAt":"2026-06-15T19:55:33Z","archived":false,"owner":{"login":"Trusted-AI","name":"Trusted-AI","type":"Organization","url":"https://github.com/Trusted-AI","location":"IBM","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-03"},
@@ -13,8 +13,8 @@
   {"rank":4,"id":"R_kgDOJRlHMw","name":"rust-book-es","nameWithOwner":"RustLangES/rust-book-es","url":"https://github.com/RustLangES/rust-book-es","description":"Libro oficial de Rust en traducido al Español por la comunidad!","stars":181,"forks":50,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2023-04-02T03:06:55Z","pushedAt":"2026-11-24T16:18:42Z","archived":false,"owner":{"login":"RustLangES","name":"RustLang en Español","type":"Organization","url":"https://github.com/RustLangES","location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":5,"id":"R_kgDONonIFg","name":"chrome-extension","nameWithOwner":"0xIntuition/chrome-extension","url":"https://github.com/0xIntuition/chrome-extension","description":"Building a Safer Web, Together","stars":154,"forks":25,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-01-10T18:44:24Z","pushedAt":"2026-05-05T00:28:32Z","archived":false,"owner":{"login":"0xIntuition","name":"Intuition","type":"Organization","url":"https://github.com/0xIntuition","location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"}
 ],
-"contentHash": "0aa69d17ae9a9053",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "d6925a0b1acd0c36",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

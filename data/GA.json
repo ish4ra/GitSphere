@@ -5,10 +5,10 @@
 "country": {"code":"GA","name":"Gabon","slug":"gabon"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":45,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":120,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":45,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "9ec34f2c6e38eed5",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "7f7dbd0111674ae3",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

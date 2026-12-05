@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/deldesir"><img src="https://avatars.githubusercontent.com/u/16546989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deldesir"><b>Blondel Mondesir</b></a><br><sub>&#64;deldesir</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">133</td>
+<td align="right">134</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
@@ -625,72 +625,72 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/FalandyJEAN"><img src="https://avatars.githubusercontent.com/u/128002258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FalandyJEAN"><b>Falandy Jean</b></a><br><sub>&#64;FalandyJEAN</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">96</td>
-<td><sub>Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/jumoyz"><img src="https://avatars.githubusercontent.com/u/16882414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jumoyz"><b>Junior MOISE</b></a><br><sub>&#64;jumoyz</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">90</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/joassanon"><img src="https://avatars.githubusercontent.com/u/43215267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joassanon"><b>Joas Sanon</b></a><br><sub>&#64;joassanon</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">63</td>
 <td><sub>Port-au-prince, Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/vjeanty02"><img src="https://avatars.githubusercontent.com/u/61328054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjeanty02"><b>Virlus Jeanty</b></a><br><sub>&#64;vjeanty02</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">46</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/IziDevSpot"><img src="https://avatars.githubusercontent.com/u/23127917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IziDevSpot"><b>Sergot Ismael Chery</b></a><br><sub>&#64;IziDevSpot</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">32</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/LoyCassin"><img src="https://avatars.githubusercontent.com/u/25519348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LoyCassin"><b>Estefania Bode</b></a><br><sub>&#64;LoyCassin</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Mrazport, Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Ruthno-7877"><img src="https://avatars.githubusercontent.com/u/203430416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ruthno-7877"><b>Ruthno</b></a><br><sub>&#64;Ruthno-7877</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Cyberboyht"><img src="https://avatars.githubusercontent.com/u/95543127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cyberboyht"><b>Montissol Stevens</b></a><br><sub>&#64;Cyberboyht</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td><sub>2em Ruelle Nazon,Port-au-prince,Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/CeloHaiTiFreClean"><img src="https://avatars.githubusercontent.com/u/225712036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CeloHaiTiFreClean"><b>Celo-HaiTi &amp; FreClean</b></a><br><sub>&#64;CeloHaiTiFreClean</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/fabricemarcelin"><img src="https://avatars.githubusercontent.com/u/3242497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabricemarcelin"><b>Fabrice Marcelin</b></a><br><sub>&#64;fabricemarcelin</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
+<td><sub>Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/FalandyJEAN"><img src="https://avatars.githubusercontent.com/u/128002258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FalandyJEAN"><b>Falandy Jean</b></a><br><sub>&#64;FalandyJEAN</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">96</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>

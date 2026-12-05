@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/ramirezsebas"><img src="https://avatars.githubusercontent.com/u/61977214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramirezsebas"><b>Matias Sebastian Ramirez Brizuela</b></a><br><sub>&#64;ramirezsebas</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">58</td>
 <td><sub>Fernando de la Mora, Central, Paraguay</sub></td>
 </tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/everdaniel"><img src="https://avatars.githubusercontent.com/u/218794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/everdaniel"><b>Ever Daniel Barreto</b></a><br><sub>&#64;everdaniel</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">170</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>

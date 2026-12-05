@@ -5,7 +5,7 @@
 "country": {"code":"KY","name":"Cayman Islands","slug":"cayman-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":140,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":67,"candidates":20,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":67,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":140,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":65,"candidates":20,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":67,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5Njc2NzIwNg==","name":"web","nameWithOwner":"gitcoinco/web","url":"https://github.com/gitcoinco/web","description":"Grow Open Source","stars":1823,"forks":771,"primaryLanguage":"JavaScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-07-10T10:53:45Z","pushedAt":"2024-08-09T22:35:57Z","archived":false,"owner":{"login":"gitcoinco","name":"Gitcoin","type":"Organization","url":"https://github.com/gitcoinco","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"R_kgDOSVFaHw","name":"deeptide","nameWithOwner":"paean-ai/deeptide","url":"https://github.com/paean-ai/deeptide","description":"Built by DeepSeek, for DeepSeek — a Swift-native macOS coding agent","stars":1112,"forks":141,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-05-05T16:40:06Z","pushedAt":"2026-08-22T08:56:10Z","archived":false,"owner":{"login":"paean-ai","name":"Paean","type":"Organization","url":"https://github.com/paean-ai","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
@@ -28,8 +28,8 @@
   {"rank":19,"id":"R_kgDOKcmhQA","name":"smart-contracts","nameWithOwner":"etherfi-protocol/smart-contracts","url":"https://github.com/etherfi-protocol/smart-contracts","description":"ether.fi protocol smart contracts","stars":147,"forks":66,"primaryLanguage":"Solidity","license":null,"createdAt":"2023-10-05T21:51:34Z","pushedAt":"2026-11-25T22:30:57Z","archived":false,"owner":{"login":"etherfi-protocol","name":"ether.fi protocol","type":"Organization","url":"https://github.com/etherfi-protocol","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":20,"id":"MDEwOlJlcG9zaXRvcnkyNjEzMjEzMzM=","name":"wula-scifi","nameWithOwner":"guhhhhaa/wula-scifi","url":"https://github.com/guhhhhaa/wula-scifi","description":"chinese NLP corpus of chinese science fiction, chinese science fiction corpus: Archive of the Ark Plan of Ula Science Fiction Website 乌拉科幻小说网方舟计划存档，中文科幻小说自然语言处…","stars":140,"forks":35,"primaryLanguage":null,"license":null,"createdAt":"2020-05-04T23:52:51Z","pushedAt":"2022-10-22T11:27:10Z","archived":false,"owner":{"login":"guhhhhaa","name":"Guhhhhaa","type":"User","url":"https://github.com/guhhhhaa","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "8f4097c1839519ea",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "262446fdeab61edb",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

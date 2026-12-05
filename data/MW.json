@@ -5,12 +5,12 @@
 "country": {"code":"MW","name":"Malawi","slug":"malawi"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":133,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":23,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":46,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":133,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":17,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":46,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNDcyMzg2MDI=","name":"anigrab","nameWithOwner":"ngomile/anigrab","url":"https://github.com/ngomile/anigrab","description":"Anime downloader that is fast and efficient","stars":133,"forks":24,"primaryLanguage":"JavaScript","license":{"spdxId":"Unlicense"},"createdAt":"2020-03-14T08:21:05Z","pushedAt":"2025-02-17T07:08:16Z","archived":false,"owner":{"login":"ngomile","name":"Noel Gomile","type":"User","url":"https://github.com/ngomile","location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "b4d9992335f4cf85",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "b398318fdca0d6ac",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

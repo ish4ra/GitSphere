@@ -5,7 +5,7 @@
 "country": {"code":"AZ","name":"Azerbaijan","slug":"azerbaijan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":135,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":27,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":135,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":85,"candidates":27,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKUt_Hg","name":"invoify","nameWithOwner":"al1abb/invoify","url":"https://github.com/al1abb/invoify","description":"An invoice generator app built using Next.js, Typescript, and Shadcn","stars":6401,"forks":757,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-09-17T16:56:48Z","pushedAt":"2026-08-24T02:55:34Z","archived":false,"owner":{"login":"al1abb","name":"Ali Abbasov","type":"User","url":"https://github.com/al1abb","location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOLQWt4Q","name":"ScrewFast","nameWithOwner":"mearashadowfax/ScrewFast","url":"https://github.com/mearashadowfax/ScrewFast","description":"Open-source Astro website template with sleek, customizable TailwindCSS components","stars":1447,"forks":394,"primaryLanguage":"Astro","license":{"spdxId":"MIT"},"createdAt":"2024-02-09T23:52:17Z","pushedAt":"2026-11-30T09:12:30Z","archived":false,"owner":{"login":"mearashadowfax","name":"Emil Gulamov","type":"User","url":"https://github.com/mearashadowfax","location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
@@ -35,8 +35,8 @@
   {"rank":26,"id":"R_kgDOTXNa3A","name":"skills","nameWithOwner":"kamranbekirovyz/skills","url":"https://github.com/kamranbekirovyz/skills","description":"🤖 Agentic skills for building beautiful Flutter apps","stars":141,"forks":5,"primaryLanguage":null,"license":null,"createdAt":"2026-07-13T14:48:45Z","pushedAt":"2026-11-30T10:05:19Z","archived":false,"owner":{"login":"kamranbekirovyz","name":"Kamran Bekirov","type":"User","url":"https://github.com/kamranbekirovyz","location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":27,"id":"R_kgDONsjliQ","name":"deki","nameWithOwner":"RasulOs/deki","url":"https://github.com/RasulOs/deki","description":"ML model (or several models) to describe the contents of the UI screen","stars":135,"forks":12,"primaryLanguage":"Kotlin","license":{"spdxId":"GPL-3.0"},"createdAt":"2025-01-19T19:41:09Z","pushedAt":"2025-08-04T00:07:09Z","archived":false,"owner":{"login":"RasulOs","name":"Rasul Osmanbayli","type":"User","url":"https://github.com/RasulOs","location":"Baku","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "1c7d200e4a75bf5a",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "59a3c634ec249488",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

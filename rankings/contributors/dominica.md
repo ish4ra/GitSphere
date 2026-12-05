@@ -53,11 +53,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Seityl"><img src="https://avatars.githubusercontent.com/u/153787001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seityl"><b>Jeriel Francis</b></a><br><sub>&#64;Seityl · 0 followers</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">112</td>
-<td align="right">54</td>
+<td align="right"><b>239</b></td>
+<td align="right">117</td>
+<td align="right">57</td>
 <td align="right">0</td>
-<td align="right">58</td>
+<td align="right">63</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -89,8 +89,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ntoussaintdev"><img src="https://avatars.githubusercontent.com/u/49279507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntoussaintdev"><b>ntoussaintdev</b></a><br><sub>&#64;ntoussaintdev · 0 followers</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">41</td>
+<td align="right"><b>45</b></td>
+<td align="right">42</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

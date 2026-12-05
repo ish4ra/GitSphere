@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/al-latte"><img src="https://avatars.githubusercontent.com/u/90575629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al-latte"><b>Karlisha Roberts</b></a><br><sub>&#64;al-latte</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">19</td>
 <td><sub>Grenada</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/trudygill"><img src="https://avatars.githubusercontent.com/u/71855491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trudygill"><b>Trudy Gill</b></a><br><sub>&#64;trudygill</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">17</td>
+<td align="right">20</td>
 <td><sub>Grenada</sub></td>
 </tr>
 <tr>

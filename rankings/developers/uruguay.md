@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **462** | 26 Nov 2026 | <a href="../../data/developers/UY.json">JSON</a> |
+| 🟡 Provisional | **462** | 27 Nov 2026 | <a href="../../data/developers/UY.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daedalus"><b>Darío Clavijo</b></a><br><sub>&#64;daedalus</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">510</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
@@ -310,17 +310,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/erikfloresq"><img src="https://avatars.githubusercontent.com/u/1220717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erikfloresq"><b>Erik Flores</b></a><br><sub>&#64;erikfloresq</sub></td>
+<td><a href="https://github.com/natydasilva"><img src="https://avatars.githubusercontent.com/u/6579054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natydasilva"><b>Natalia da Silva</b></a><br><sub>&#64;natydasilva</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">69</td>
-<td><sub>Montevideo, Uruguay</sub></td>
+<td align="right">57</td>
+<td><sub>Montevideo-Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/natydasilva"><img src="https://avatars.githubusercontent.com/u/6579054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natydasilva"><b>Natalia da Silva</b></a><br><sub>&#64;natydasilva</sub></td>
+<td><a href="https://github.com/erikfloresq"><img src="https://avatars.githubusercontent.com/u/1220717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erikfloresq"><b>Erik Flores</b></a><br><sub>&#64;erikfloresq</sub></td>
 <td align="right"><b>122</b></td>
-<td align="right">57</td>
-<td><sub>Montevideo-Uruguay</sub></td>
+<td align="right">69</td>
+<td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -765,357 +765,357 @@
 </tr>
 <tr>
 <td align="right">107</td>
+<td><a href="https://github.com/elotrodavila"><img src="https://avatars.githubusercontent.com/u/30817202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elotrodavila"><b>Federico Davila</b></a><br><sub>&#64;elotrodavila</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">4</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">108</td>
 <td><a href="https://github.com/kevindel92"><img src="https://avatars.githubusercontent.com/u/105263185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevindel92"><b>Kevin Deleon</b></a><br><sub>&#64;kevindel92</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><a href="https://github.com/AgustinPadilla"><img src="https://avatars.githubusercontent.com/u/97632025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgustinPadilla"><b>Agustin Padilla</b></a><br><sub>&#64;AgustinPadilla</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><a href="https://github.com/dalbertt"><img src="https://avatars.githubusercontent.com/u/196974899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalbertt"><b>Daniel Alberto Tamayo</b></a><br><sub>&#64;dalbertt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">111</td>
 <td><a href="https://github.com/berrettadaniel"><img src="https://avatars.githubusercontent.com/u/92736441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berrettadaniel"><b>Daniel Berretta</b></a><br><sub>&#64;berrettadaniel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/deimisq"><img src="https://avatars.githubusercontent.com/u/101778704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deimisq"><b>deimisq</b></a><br><sub>&#64;deimisq</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/SoyJabox"><img src="https://avatars.githubusercontent.com/u/105179196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoyJabox"><b>Javier Miranda</b></a><br><sub>&#64;SoyJabox</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/dreamsder"><img src="https://avatars.githubusercontent.com/u/3628235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreamsder"><b>Dreamsder</b></a><br><sub>&#64;dreamsder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><a href="https://github.com/ulisesuy"><img src="https://avatars.githubusercontent.com/u/22680672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulisesuy"><b>Ulises Fernandez</b></a><br><sub>&#64;ulisesuy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/1ynxP"><img src="https://avatars.githubusercontent.com/u/22986671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1ynxP"><b>Pablo Sismondi</b></a><br><sub>&#64;1ynxP</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><a href="https://github.com/A1ex-B"><img src="https://avatars.githubusercontent.com/u/55016729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A1ex-B"><b>Alexander Blinov</b></a><br><sub>&#64;A1ex-B</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/agusdeze20"><img src="https://avatars.githubusercontent.com/u/77132465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agusdeze20"><b>Agustin Diaz</b></a><br><sub>&#64;agusdeze20</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><a href="https://github.com/agustin-recondo"><img src="https://avatars.githubusercontent.com/u/75533636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agustin-recondo"><b>Agustín Recondo</b></a><br><sub>&#64;agustin-recondo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/alberto-mvd"><img src="https://avatars.githubusercontent.com/u/6219138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alberto-mvd"><b>Alberto Suárez</b></a><br><sub>&#64;alberto-mvd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><a href="https://github.com/Alen-Rama"><img src="https://avatars.githubusercontent.com/u/95594357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alen-Rama"><b>Alen Rama</b></a><br><sub>&#64;Alen-Rama</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/alerezii"><img src="https://avatars.githubusercontent.com/u/64714487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alerezii"><b>l3xen</b></a><br><sub>&#64;alerezii</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/AleTrias"><img src="https://avatars.githubusercontent.com/u/19429258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleTrias"><b>Alejo Trias</b></a><br><sub>&#64;AleTrias</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/alexrodl"><img src="https://avatars.githubusercontent.com/u/24689116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexrodl"><b>Alex Rodríguez</b></a><br><sub>&#64;alexrodl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/alvaroarta"><img src="https://avatars.githubusercontent.com/u/946651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvaroarta"><b>Alvaro Artagaveytia</b></a><br><sub>&#64;alvaroarta</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><a href="https://github.com/amaury14"><img src="https://avatars.githubusercontent.com/u/57359400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amaury14"><b>Amaury Chong Rodríguez</b></a><br><sub>&#64;amaury14</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/amvdl95"><img src="https://avatars.githubusercontent.com/u/75945891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amvdl95"><b>Alejandro Vila</b></a><br><sub>&#64;amvdl95</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/ana-kaprielian"><img src="https://avatars.githubusercontent.com/u/88726937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ana-kaprielian"><b>ana kaprielian</b></a><br><sub>&#64;ana-kaprielian</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/Andreh-Z"><img src="https://avatars.githubusercontent.com/u/93933821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andreh-Z"><b>Maximiliano Zeballos</b></a><br><sub>&#64;Andreh-Z</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/andres11martin"><img src="https://avatars.githubusercontent.com/u/52333378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andres11martin"><b>Andrés Martín</b></a><br><sub>&#64;andres11martin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/anilovg"><img src="https://avatars.githubusercontent.com/u/86784772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anilovg"><b>Analía Nantes</b></a><br><sub>&#64;anilovg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/anthonydlsantos"><img src="https://avatars.githubusercontent.com/u/76794591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonydlsantos"><b>Anthony de los Santos</b></a><br><sub>&#64;anthonydlsantos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo-Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><a href="https://github.com/apereyral97"><img src="https://avatars.githubusercontent.com/u/40308750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apereyral97"><b>apereyral97</b></a><br><sub>&#64;apereyral97</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo,Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">134</td>
 <td><a href="https://github.com/aquinomv"><img src="https://avatars.githubusercontent.com/u/105457712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquinomv"><b>Maria Valeria Aquino</b></a><br><sub>&#64;aquinomv</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">135</td>
 <td><a href="https://github.com/axonintelia"><img src="https://avatars.githubusercontent.com/u/283434707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axonintelia"><b>Cristian Silva</b></a><br><sub>&#64;axonintelia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">136</td>
 <td><a href="https://github.com/belgrajales"><img src="https://avatars.githubusercontent.com/u/61763005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belgrajales"><b>Belén Grajales</b></a><br><sub>&#64;belgrajales</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">137</td>
 <td><a href="https://github.com/betoumpierrez"><img src="https://avatars.githubusercontent.com/u/3835296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/betoumpierrez"><b>Roberto Umpiérrez</b></a><br><sub>&#64;betoumpierrez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">137</td>
+<td align="right">138</td>
 <td><a href="https://github.com/bgior"><img src="https://avatars.githubusercontent.com/u/32691800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgior"><b>Bruno Giorello</b></a><br><sub>&#64;bgior</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">138</td>
+<td align="right">139</td>
 <td><a href="https://github.com/BlackHorse777"><img src="https://avatars.githubusercontent.com/u/34941318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlackHorse777"><b>Sebastián</b></a><br><sub>&#64;BlackHorse777</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay, Montevideo</sub></td>
 </tr>
 <tr>
-<td align="right">139</td>
+<td align="right">140</td>
 <td><a href="https://github.com/Bonino04"><img src="https://avatars.githubusercontent.com/u/108530780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bonino04"><b>Gonzalo Bonino</b></a><br><sub>&#64;Bonino04</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">140</td>
+<td align="right">141</td>
 <td><a href="https://github.com/bpoggio6"><img src="https://avatars.githubusercontent.com/u/215235891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpoggio6"><b>Benjamin Poggio</b></a><br><sub>&#64;bpoggio6</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">141</td>
+<td align="right">142</td>
 <td><a href="https://github.com/brahian-pena"><img src="https://avatars.githubusercontent.com/u/80271824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brahian-pena"><b>Brahian Peña</b></a><br><sub>&#64;brahian-pena</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Maldonado, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">142</td>
+<td align="right">143</td>
 <td><a href="https://github.com/BrunoCostanzo04"><img src="https://avatars.githubusercontent.com/u/64222160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrunoCostanzo04"><b>Bruno Costanzo</b></a><br><sub>&#64;BrunoCostanzo04</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">143</td>
+<td align="right">144</td>
 <td><a href="https://github.com/brunof94"><img src="https://avatars.githubusercontent.com/u/68806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunof94"><b>Bruno Fulco</b></a><br><sub>&#64;brunof94</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">144</td>
+<td align="right">145</td>
 <td><a href="https://github.com/BrunqCal"><img src="https://avatars.githubusercontent.com/u/49420277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrunqCal"><b>Bruno Gabriel Cal Olivera</b></a><br><sub>&#64;BrunqCal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">146</td>
 <td><a href="https://github.com/buenode"><img src="https://avatars.githubusercontent.com/u/114620066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buenode"><b>Miguel Bueno</b></a><br><sub>&#64;buenode</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">147</td>
 <td><a href="https://github.com/c0po"><img src="https://avatars.githubusercontent.com/u/91397874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c0po"><b>Nicolás López</b></a><br><sub>&#64;c0po</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">147</td>
+<td align="right">148</td>
 <td><a href="https://github.com/Charly94630"><img src="https://avatars.githubusercontent.com/u/97137104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Charly94630"><b>Carlos Adrián López</b></a><br><sub>&#64;Charly94630</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">148</td>
+<td align="right">149</td>
 <td><a href="https://github.com/cmaiquel"><img src="https://avatars.githubusercontent.com/u/1400333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmaiquel"><b>Maiquel Cabrera</b></a><br><sub>&#64;cmaiquel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">149</td>
+<td align="right">150</td>
 <td><a href="https://github.com/codewithagus"><img src="https://avatars.githubusercontent.com/u/120656167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewithagus"><b>codewithagus</b></a><br><sub>&#64;codewithagus</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">151</td>
 <td><a href="https://github.com/cristhiangonzalz"><img src="https://avatars.githubusercontent.com/u/120692728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristhiangonzalz"><b>Cristhian Gonzalez</b></a><br><sub>&#64;cristhiangonzalz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><a href="https://github.com/crove88"><img src="https://avatars.githubusercontent.com/u/12215710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crove88"><b>Andres Crovetto</b></a><br><sub>&#64;crove88</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/dasiel94"><img src="https://avatars.githubusercontent.com/u/91222213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dasiel94"><b>Dasiel Pedrero</b></a><br><sub>&#64;dasiel94</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/devmorggan"><img src="https://avatars.githubusercontent.com/u/87505818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devmorggan"><b>Gerardo Sandler</b></a><br><sub>&#64;devmorggan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/di3lu6"><img src="https://avatars.githubusercontent.com/u/17992491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/di3lu6"><b>Lucas</b></a><br><sub>&#64;di3lu6</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><a href="https://github.com/dpalace1"><img src="https://avatars.githubusercontent.com/u/59678218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpalace1"><b>Diego Palacios Rodriguez</b></a><br><sub>&#64;dpalace1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
-<td><a href="https://github.com/ekoleszar"><img src="https://avatars.githubusercontent.com/u/4240144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ekoleszar"><b>Erik Koleszar</b></a><br><sub>&#64;ekoleszar</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Uruguay</sub></td>
-</tr>
-<tr>
 <td align="right">157</td>
-<td><a href="https://github.com/elotrodavila"><img src="https://avatars.githubusercontent.com/u/30817202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elotrodavila"><b>Federico Davila</b></a><br><sub>&#64;elotrodavila</sub></td>
+<td><a href="https://github.com/ekoleszar"><img src="https://avatars.githubusercontent.com/u/4240144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ekoleszar"><b>Erik Koleszar</b></a><br><sub>&#64;ekoleszar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Uruguay</sub></td>
@@ -1283,787 +1283,787 @@
 </tr>
 <tr>
 <td align="right">181</td>
+<td><a href="https://github.com/Zetyre"><img src="https://avatars.githubusercontent.com/u/67591708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zetyre"><b>Cristian Marrero</b></a><br><sub>&#64;Zetyre</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Montevideo</sub></td>
+</tr>
+<tr>
+<td align="right">182</td>
 <td><a href="https://github.com/517004124"><img src="https://avatars.githubusercontent.com/u/109193400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/517004124"><b>Adriana&#95;Huerta&#64;hotmail.com</b></a><br><sub>&#64;517004124</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">182</td>
+<td align="right">183</td>
 <td><a href="https://github.com/5aitam4"><img src="https://avatars.githubusercontent.com/u/67342680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5aitam4"><b>Sebastián Orrego</b></a><br><sub>&#64;5aitam4</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
+<td align="right">184</td>
 <td><a href="https://github.com/aaldao"><img src="https://avatars.githubusercontent.com/u/13366176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaldao"><b>Andres</b></a><br><sub>&#64;aaldao</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay, Montevideo</sub></td>
 </tr>
 <tr>
-<td align="right">184</td>
+<td align="right">185</td>
 <td><a href="https://github.com/adomendoza"><img src="https://avatars.githubusercontent.com/u/88493602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adomendoza"><b>Adonis Mendoza</b></a><br><sub>&#64;adomendoza</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">186</td>
 <td><a href="https://github.com/agarracini"><img src="https://avatars.githubusercontent.com/u/47611250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agarracini"><b>Alvaro Garracini</b></a><br><sub>&#64;agarracini</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Florida, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">187</td>
 <td><a href="https://github.com/Agustin15"><img src="https://avatars.githubusercontent.com/u/60082275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agustin15"><b>Agustín Miranda</b></a><br><sub>&#64;Agustin15</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo,Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">188</td>
 <td><a href="https://github.com/agustintabarez"><img src="https://avatars.githubusercontent.com/u/32047325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agustintabarez"><b>Agustín Tabárez</b></a><br><sub>&#64;agustintabarez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">189</td>
 <td><a href="https://github.com/Aguu-in4k"><img src="https://avatars.githubusercontent.com/u/160598502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aguu-in4k"><b>Agustín Villalpando</b></a><br><sub>&#64;Aguu-in4k</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
+<td align="right">190</td>
 <td><a href="https://github.com/AlejandraXimenez"><img src="https://avatars.githubusercontent.com/u/57051251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejandraXimenez"><b>Alejandra Ximenez</b></a><br><sub>&#64;AlejandraXimenez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo / Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">190</td>
+<td align="right">191</td>
 <td><a href="https://github.com/alexismanghini"><img src="https://avatars.githubusercontent.com/u/88333227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexismanghini"><b>Alexis Manghini</b></a><br><sub>&#64;alexismanghini</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo,Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">191</td>
+<td align="right">192</td>
 <td><a href="https://github.com/alexisruiz08"><img src="https://avatars.githubusercontent.com/u/108156942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexisruiz08"><b>Alexis Ruiz Diaz</b></a><br><sub>&#64;alexisruiz08</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Santa Lucia, Canelones, Uruguay.</sub></td>
 </tr>
 <tr>
-<td align="right">192</td>
+<td align="right">193</td>
 <td><a href="https://github.com/alexisviazzo"><img src="https://avatars.githubusercontent.com/u/100795272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexisviazzo"><b>Alexis Viazzo</b></a><br><sub>&#64;alexisviazzo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">193</td>
+<td align="right">194</td>
 <td><a href="https://github.com/alfredoLopezpintos"><img src="https://avatars.githubusercontent.com/u/84357625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfredoLopezpintos"><b>alfredoLopezpintos</b></a><br><sub>&#64;alfredoLopezpintos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">194</td>
+<td align="right">195</td>
 <td><a href="https://github.com/amasonico"><img src="https://avatars.githubusercontent.com/u/20706598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amasonico"><b>Jean-Paul Massonnier</b></a><br><sub>&#64;amasonico</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paysandú, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">195</td>
+<td align="right">196</td>
 <td><a href="https://github.com/anderzeng"><img src="https://avatars.githubusercontent.com/u/81279000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anderzeng"><b>Adrian Quesada</b></a><br><sub>&#64;anderzeng</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">196</td>
+<td align="right">197</td>
 <td><a href="https://github.com/andiesm813"><img src="https://avatars.githubusercontent.com/u/86068582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andiesm813"><b>Andie S.</b></a><br><sub>&#64;andiesm813</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">197</td>
+<td align="right">198</td>
 <td><a href="https://github.com/Andres-fadu"><img src="https://avatars.githubusercontent.com/u/61099384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andres-fadu"><b>Andrés Fernández Armand Ugón</b></a><br><sub>&#64;Andres-fadu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">198</td>
+<td align="right">199</td>
 <td><a href="https://github.com/andres2337"><img src="https://avatars.githubusercontent.com/u/93355193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andres2337"><b>Andrés Aguirre</b></a><br><sub>&#64;andres2337</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">200</td>
 <td><a href="https://github.com/AngelaMakeviciuz"><img src="https://avatars.githubusercontent.com/u/67829139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelaMakeviciuz"><b>Angela Makeviciuz</b></a><br><sub>&#64;AngelaMakeviciuz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">201</td>
 <td><a href="https://github.com/angelarosat2"><img src="https://avatars.githubusercontent.com/u/21066387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelarosat2"><b>Angela Rosa</b></a><br><sub>&#64;angelarosat2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">202</td>
 <td><a href="https://github.com/AngelManay"><img src="https://avatars.githubusercontent.com/u/108861754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelManay"><b>Angel Mañay</b></a><br><sub>&#64;AngelManay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><a href="https://github.com/AngelSegura"><img src="https://avatars.githubusercontent.com/u/26988232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelSegura"><b>AngelSegura</b></a><br><sub>&#64;AngelSegura</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">204</td>
 <td><a href="https://github.com/Ariel-Collazo"><img src="https://avatars.githubusercontent.com/u/62707149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ariel-Collazo"><b>Ariel Collazo</b></a><br><sub>&#64;Ariel-Collazo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">205</td>
 <td><a href="https://github.com/arielrobaldo"><img src="https://avatars.githubusercontent.com/u/31019067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arielrobaldo"><b>Ariel Robaldo</b></a><br><sub>&#64;arielrobaldo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maldonado, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">206</td>
+<td><a href="https://github.com/ArthurPM"><img src="https://avatars.githubusercontent.com/u/19305653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurPM"><b>Arthur Perez</b></a><br><sub>&#64;ArthurPM</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">207</td>
 <td><a href="https://github.com/AZELNIKER"><img src="https://avatars.githubusercontent.com/u/29561208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AZELNIKER"><b>Alejandro Zelniker</b></a><br><sub>&#64;AZELNIKER</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">208</td>
 <td><a href="https://github.com/bruno-fleischer"><img src="https://avatars.githubusercontent.com/u/51244430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bruno-fleischer"><b>Bruno Fleischer</b></a><br><sub>&#64;bruno-fleischer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">207</td>
+<td align="right">209</td>
 <td><a href="https://github.com/BrunoBerois"><img src="https://avatars.githubusercontent.com/u/112662107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrunoBerois"><b>Bruno Berois</b></a><br><sub>&#64;BrunoBerois</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">208</td>
+<td align="right">210</td>
 <td><a href="https://github.com/BrunoLarrosa"><img src="https://avatars.githubusercontent.com/u/106547524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrunoLarrosa"><b>Bruno</b></a><br><sub>&#64;BrunoLarrosa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
+<td align="right">211</td>
+<td><a href="https://github.com/Bukaii"><img src="https://avatars.githubusercontent.com/u/72061608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bukaii"><b>Bukai&#95;</b></a><br><sub>&#64;Bukaii</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">212</td>
 <td><a href="https://github.com/camilorojas16"><img src="https://avatars.githubusercontent.com/u/86087717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/camilorojas16"><b>Camilo Rojas</b></a><br><sub>&#64;camilorojas16</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">210</td>
+<td align="right">213</td>
 <td><a href="https://github.com/campon"><img src="https://avatars.githubusercontent.com/u/83349096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/campon"><b>Ignacio Campón Villamayor</b></a><br><sub>&#64;campon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">214</td>
 <td><a href="https://github.com/careb1983"><img src="https://avatars.githubusercontent.com/u/19142613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/careb1983"><b>Carolina R. Pereira</b></a><br><sub>&#64;careb1983</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">215</td>
 <td><a href="https://github.com/chaconmd"><img src="https://avatars.githubusercontent.com/u/71942436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chaconmd"><b>Maribel</b></a><br><sub>&#64;chaconmd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">216</td>
 <td><a href="https://github.com/charlesmanuelrb"><img src="https://avatars.githubusercontent.com/u/46902478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charlesmanuelrb"><b>Charles Rodriguez</b></a><br><sub>&#64;charlesmanuelrb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">217</td>
 <td><a href="https://github.com/charlie-uy"><img src="https://avatars.githubusercontent.com/u/90582247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charlie-uy"><b>Carlos Elcura</b></a><br><sub>&#64;charlie-uy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">218</td>
 <td><a href="https://github.com/Chelo-94"><img src="https://avatars.githubusercontent.com/u/69119298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chelo-94"><b>Marcelo Salazar</b></a><br><sub>&#64;Chelo-94</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay, Montevideo</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">219</td>
 <td><a href="https://github.com/chiriuy"><img src="https://avatars.githubusercontent.com/u/97033207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chiriuy"><b>chiriuy</b></a><br><sub>&#64;chiriuy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">220</td>
 <td><a href="https://github.com/clippero"><img src="https://avatars.githubusercontent.com/u/5233529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clippero"><b>Fermín Barboza</b></a><br><sub>&#64;clippero</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paysandú, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">221</td>
 <td><a href="https://github.com/CyberSpora"><img src="https://avatars.githubusercontent.com/u/90989702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberSpora"><b>CyberSpora</b></a><br><sub>&#64;CyberSpora</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">219</td>
+<td align="right">222</td>
 <td><a href="https://github.com/daanit"><img src="https://avatars.githubusercontent.com/u/99295891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daanit"><b>Danilo B.</b></a><br><sub>&#64;daanit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">220</td>
+<td align="right">223</td>
 <td><a href="https://github.com/dalves82"><img src="https://avatars.githubusercontent.com/u/9562104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalves82"><b>Daniel Alves</b></a><br><sub>&#64;dalves82</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">221</td>
+<td align="right">224</td>
 <td><a href="https://github.com/dami-t"><img src="https://avatars.githubusercontent.com/u/75941365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dami-t"><b>dami-t</b></a><br><sub>&#64;dami-t</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Now in Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">225</td>
 <td><a href="https://github.com/dd055ant05"><img src="https://avatars.githubusercontent.com/u/13645091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dd055ant05"><b>Diego Dos Santos Alvez</b></a><br><sub>&#64;dd055ant05</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">226</td>
 <td><a href="https://github.com/Deadgear"><img src="https://avatars.githubusercontent.com/u/30240216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deadgear"><b>Deadgear</b></a><br><sub>&#64;Deadgear</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">227</td>
 <td><a href="https://github.com/DexenK"><img src="https://avatars.githubusercontent.com/u/44750703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DexenK"><b>DexenK</b></a><br><sub>&#64;DexenK</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">228</td>
 <td><a href="https://github.com/doimag"><img src="https://avatars.githubusercontent.com/u/45402875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doimag"><b>Doimag</b></a><br><sub>&#64;doimag</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">226</td>
+<td align="right">229</td>
 <td><a href="https://github.com/emilia-montauban"><img src="https://avatars.githubusercontent.com/u/88011060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilia-montauban"><b>Emilia</b></a><br><sub>&#64;emilia-montauban</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay, Montevideo.</sub></td>
 </tr>
 <tr>
-<td align="right">227</td>
+<td align="right">230</td>
 <td><a href="https://github.com/ezze99"><img src="https://avatars.githubusercontent.com/u/87913160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezze99"><b>Ezequiel Hernandez</b></a><br><sub>&#64;ezze99</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">228</td>
+<td align="right">231</td>
 <td><a href="https://github.com/fedesteves"><img src="https://avatars.githubusercontent.com/u/17435802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fedesteves"><b>Federico Esteves</b></a><br><sub>&#64;fedesteves</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">229</td>
+<td align="right">232</td>
 <td><a href="https://github.com/FrankHub5"><img src="https://avatars.githubusercontent.com/u/102123246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrankHub5"><b>Darío Franchi</b></a><br><sub>&#64;FrankHub5</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">230</td>
+<td align="right">233</td>
 <td><a href="https://github.com/Fzf-z"><img src="https://avatars.githubusercontent.com/u/57228021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fzf-z"><b>Z-Electronica-UY</b></a><br><sub>&#64;Fzf-z</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Paysandú - Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">231</td>
+<td align="right">234</td>
 <td><a href="https://github.com/ggismeroml"><img src="https://avatars.githubusercontent.com/u/20404446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggismeroml"><b>Gonzalo Gismero</b></a><br><sub>&#64;ggismeroml</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">232</td>
+<td align="right">235</td>
 <td><a href="https://github.com/guzmansb7"><img src="https://avatars.githubusercontent.com/u/70147870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guzmansb7"><b>Guzman</b></a><br><sub>&#64;guzmansb7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">233</td>
+<td align="right">236</td>
 <td><a href="https://github.com/haskellalan"><img src="https://avatars.githubusercontent.com/u/85572312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haskellalan"><b>Alan Avila</b></a><br><sub>&#64;haskellalan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">234</td>
+<td align="right">237</td>
 <td><a href="https://github.com/jmcaldas"><img src="https://avatars.githubusercontent.com/u/74320205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmcaldas"><b>Manuel Caldas</b></a><br><sub>&#64;jmcaldas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">235</td>
+<td align="right">238</td>
 <td><a href="https://github.com/leal-matias"><img src="https://avatars.githubusercontent.com/u/106327586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leal-matias"><b>Matías Leal</b></a><br><sub>&#64;leal-matias</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">236</td>
+<td align="right">239</td>
 <td><a href="https://github.com/Leoandrescr"><img src="https://avatars.githubusercontent.com/u/108907166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leoandrescr"><b>Leonel</b></a><br><sub>&#64;Leoandrescr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">237</td>
+<td align="right">240</td>
 <td><a href="https://github.com/lrmilians"><img src="https://avatars.githubusercontent.com/u/6795570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lrmilians"><b>Lazaro Milians Alvarez</b></a><br><sub>&#64;lrmilians</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">238</td>
+<td align="right">241</td>
 <td><a href="https://github.com/mateomautone"><img src="https://avatars.githubusercontent.com/u/30269678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateomautone"><b>Mateo</b></a><br><sub>&#64;mateomautone</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">239</td>
+<td align="right">242</td>
 <td><a href="https://github.com/mentorx25"><img src="https://avatars.githubusercontent.com/u/74566879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mentorx25"><b>Ignacio Aquino</b></a><br><sub>&#64;mentorx25</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Neptunia, Canelones, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">240</td>
+<td align="right">243</td>
 <td><a href="https://github.com/morcillarancia21"><img src="https://avatars.githubusercontent.com/u/87770565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morcillarancia21"><b>Tiago</b></a><br><sub>&#64;morcillarancia21</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">241</td>
+<td align="right">244</td>
 <td><a href="https://github.com/mverocai"><img src="https://avatars.githubusercontent.com/u/49489672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mverocai"><b>Maximiliano Verocai</b></a><br><sub>&#64;mverocai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">242</td>
+<td align="right">245</td>
 <td><a href="https://github.com/mzanelli"><img src="https://avatars.githubusercontent.com/u/7492457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mzanelli"><b>Marcello Zanelli</b></a><br><sub>&#64;mzanelli</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">246</td>
 <td><a href="https://github.com/Nacho3323"><img src="https://avatars.githubusercontent.com/u/62751425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nacho3323"><b>nacho.baccino</b></a><br><sub>&#64;Nacho3323</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Santa Lucia, Canelones, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">247</td>
 <td><a href="https://github.com/psanguinet"><img src="https://avatars.githubusercontent.com/u/12678030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psanguinet"><b>Pablo Sanguinet</b></a><br><sub>&#64;psanguinet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">248</td>
 <td><a href="https://github.com/rodo54"><img src="https://avatars.githubusercontent.com/u/10170568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodo54"><b>Rodolfo</b></a><br><sub>&#64;rodo54</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">249</td>
 <td><a href="https://github.com/SatoshiNakamotoUY"><img src="https://avatars.githubusercontent.com/u/104399044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SatoshiNakamotoUY"><b>Satoshi UY</b></a><br><sub>&#64;SatoshiNakamotoUY</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">247</td>
+<td align="right">250</td>
 <td><a href="https://github.com/Shentlemen"><img src="https://avatars.githubusercontent.com/u/116687466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shentlemen"><b>Shentleman</b></a><br><sub>&#64;Shentlemen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>montevideo uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">248</td>
+<td align="right">251</td>
 <td><a href="https://github.com/silver-js"><img src="https://avatars.githubusercontent.com/u/177476732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silver-js"><b>Silver</b></a><br><sub>&#64;silver-js</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">249</td>
+<td align="right">252</td>
 <td><a href="https://github.com/thiagoPacheco1"><img src="https://avatars.githubusercontent.com/u/103511069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiagoPacheco1"><b>Thiago Pacheco</b></a><br><sub>&#64;thiagoPacheco1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
-<td><a href="https://github.com/Zetyre"><img src="https://avatars.githubusercontent.com/u/67591708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zetyre"><b>Cristian Marrero</b></a><br><sub>&#64;Zetyre</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Montevideo</sub></td>
-</tr>
-<tr>
-<td align="right">251</td>
+<td align="right">253</td>
 <td><a href="https://github.com/acanavesiliveclicker"><img src="https://avatars.githubusercontent.com/u/48526674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acanavesiliveclicker"><b>Andres Canavesi</b></a><br><sub>&#64;acanavesiliveclicker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">254</td>
 <td><a href="https://github.com/acorreacds"><img src="https://avatars.githubusercontent.com/u/25640270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acorreacds"><b>Andrés Correa</b></a><br><sub>&#64;acorreacds</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">253</td>
+<td align="right">255</td>
 <td><a href="https://github.com/adrianborlido"><img src="https://avatars.githubusercontent.com/u/40171553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianborlido"><b>Adrian Borlido</b></a><br><sub>&#64;adrianborlido</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">254</td>
+<td align="right">256</td>
 <td><a href="https://github.com/agomezca"><img src="https://avatars.githubusercontent.com/u/4078221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agomezca"><b>Andrés Gomez Caram</b></a><br><sub>&#64;agomezca</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">255</td>
+<td align="right">257</td>
 <td><a href="https://github.com/AgustinaSanes"><img src="https://avatars.githubusercontent.com/u/121270375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgustinaSanes"><b>Agustina.S</b></a><br><sub>&#64;AgustinaSanes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">256</td>
+<td align="right">258</td>
 <td><a href="https://github.com/AgustinAveRam"><img src="https://avatars.githubusercontent.com/u/106932182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgustinAveRam"><b>Agustín Avelino</b></a><br><sub>&#64;AgustinAveRam</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">257</td>
+<td align="right">259</td>
 <td><a href="https://github.com/agustoth56"><img src="https://avatars.githubusercontent.com/u/56087100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agustoth56"><b>Agustin Toth</b></a><br><sub>&#64;agustoth56</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">258</td>
+<td align="right">260</td>
 <td><a href="https://github.com/ahsaldana"><img src="https://avatars.githubusercontent.com/u/29717170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahsaldana"><b>Hernan Saldaña</b></a><br><sub>&#64;ahsaldana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Colonia, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">261</td>
 <td><a href="https://github.com/aikidoIwamaUruguay"><img src="https://avatars.githubusercontent.com/u/28829937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aikidoIwamaUruguay"><b>Aikido Iwama Uruguay</b></a><br><sub>&#64;aikidoIwamaUruguay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo - Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">262</td>
 <td><a href="https://github.com/ale0952"><img src="https://avatars.githubusercontent.com/u/989350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ale0952"><b>Alvaro Avas</b></a><br><sub>&#64;ale0952</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">261</td>
+<td align="right">263</td>
 <td><a href="https://github.com/alejo-lava"><img src="https://avatars.githubusercontent.com/u/64720216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejo-lava"><b>Alejandro Lavarello</b></a><br><sub>&#64;alejo-lava</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo,Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">262</td>
+<td align="right">264</td>
 <td><a href="https://github.com/alemartinezintouch"><img src="https://avatars.githubusercontent.com/u/41215843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alemartinezintouch"><b>Alejandra</b></a><br><sub>&#64;alemartinezintouch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Maldonado,Punta del Este, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">263</td>
+<td align="right">265</td>
 <td><a href="https://github.com/alesilvabk"><img src="https://avatars.githubusercontent.com/u/20982949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alesilvabk"><b>Alejandro Silva</b></a><br><sub>&#64;alesilvabk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">264</td>
+<td align="right">266</td>
 <td><a href="https://github.com/alexisrosano89"><img src="https://avatars.githubusercontent.com/u/4732738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexisrosano89"><b>alexis</b></a><br><sub>&#64;alexisrosano89</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo - Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">265</td>
+<td align="right">267</td>
 <td><a href="https://github.com/alexlora87"><img src="https://avatars.githubusercontent.com/u/48989217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexlora87"><b>Alejandro Lora</b></a><br><sub>&#64;alexlora87</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">266</td>
+<td align="right">268</td>
 <td><a href="https://github.com/amg-design"><img src="https://avatars.githubusercontent.com/u/12733543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amg-design"><b>Andres</b></a><br><sub>&#64;amg-design</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">267</td>
+<td align="right">269</td>
 <td><a href="https://github.com/andresdbo"><img src="https://avatars.githubusercontent.com/u/11876326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresdbo"><b>Andres de Barros</b></a><br><sub>&#64;andresdbo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">268</td>
+<td align="right">270</td>
 <td><a href="https://github.com/andresfagundez"><img src="https://avatars.githubusercontent.com/u/108485374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresfagundez"><b>Andres Fagundez</b></a><br><sub>&#64;andresfagundez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">269</td>
+<td align="right">271</td>
 <td><a href="https://github.com/Andresq14"><img src="https://avatars.githubusercontent.com/u/44243334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andresq14"><b>Andres Quintero</b></a><br><sub>&#64;Andresq14</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">272</td>
 <td><a href="https://github.com/AndresSabiniPeYa"><img src="https://avatars.githubusercontent.com/u/84457516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndresSabiniPeYa"><b>Andres Sabini</b></a><br><sub>&#64;AndresSabiniPeYa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">271</td>
+<td align="right">273</td>
 <td><a href="https://github.com/Angel7Castillo"><img src="https://avatars.githubusercontent.com/u/116953135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angel7Castillo"><b>Angel Castillo</b></a><br><sub>&#64;Angel7Castillo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">272</td>
+<td align="right">274</td>
 <td><a href="https://github.com/AngelSsosa"><img src="https://avatars.githubusercontent.com/u/89154745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelSsosa"><b>Angel Sosa</b></a><br><sub>&#64;AngelSsosa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Canelones, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">273</td>
+<td align="right">275</td>
 <td><a href="https://github.com/ANIMAL-MOM"><img src="https://avatars.githubusercontent.com/u/64543472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ANIMAL-MOM"><b>MoM</b></a><br><sub>&#64;ANIMAL-MOM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">274</td>
+<td align="right">276</td>
 <td><a href="https://github.com/AnthonyPiastri"><img src="https://avatars.githubusercontent.com/u/38258743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnthonyPiastri"><b>Anthony</b></a><br><sub>&#64;AnthonyPiastri</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">275</td>
+<td align="right">277</td>
 <td><a href="https://github.com/AntonellaRomano"><img src="https://avatars.githubusercontent.com/u/86499011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntonellaRomano"><b>Antonella Romano</b></a><br><sub>&#64;AntonellaRomano</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">276</td>
+<td align="right">278</td>
 <td><a href="https://github.com/arielma77"><img src="https://avatars.githubusercontent.com/u/65302822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arielma77"><b>Ariel Machado</b></a><br><sub>&#64;arielma77</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">277</td>
-<td><a href="https://github.com/ArthurPM"><img src="https://avatars.githubusercontent.com/u/19305653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurPM"><b>Arthur Perez</b></a><br><sub>&#64;ArthurPM</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">278</td>
+<td align="right">279</td>
 <td><a href="https://github.com/artur2d2"><img src="https://avatars.githubusercontent.com/u/10374613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artur2d2"><b>Arturo Gabriel Hernández García</b></a><br><sub>&#64;artur2d2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Minas, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">279</td>
+<td align="right">280</td>
 <td><a href="https://github.com/asnioby-meli"><img src="https://avatars.githubusercontent.com/u/84544816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asnioby-meli"><b>Asnioby</b></a><br><sub>&#64;asnioby-meli</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">280</td>
+<td align="right">281</td>
 <td><a href="https://github.com/AugustoTh"><img src="https://avatars.githubusercontent.com/u/26699154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AugustoTh"><b>Thamires Augusto</b></a><br><sub>&#64;AugustoTh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">281</td>
+<td align="right">282</td>
 <td><a href="https://github.com/b3rch"><img src="https://avatars.githubusercontent.com/u/2502014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b3rch"><b>Berch</b></a><br><sub>&#64;b3rch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">282</td>
+<td align="right">283</td>
 <td><a href="https://github.com/belenfv96"><img src="https://avatars.githubusercontent.com/u/106493057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belenfv96"><b>Belén</b></a><br><sub>&#64;belenfv96</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">283</td>
+<td align="right">284</td>
 <td><a href="https://github.com/Bellinesa"><img src="https://avatars.githubusercontent.com/u/90639993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bellinesa"><b>BelliCabrera</b></a><br><sub>&#64;Bellinesa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">284</td>
+<td align="right">285</td>
 <td><a href="https://github.com/bettyarellano"><img src="https://avatars.githubusercontent.com/u/62253582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bettyarellano"><b>Betty Arellano</b></a><br><sub>&#64;bettyarellano</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">285</td>
+<td align="right">286</td>
 <td><a href="https://github.com/bgrecco"><img src="https://avatars.githubusercontent.com/u/88584885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgrecco"><b>Bruno Grecco</b></a><br><sub>&#64;bgrecco</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">286</td>
+<td align="right">287</td>
 <td><a href="https://github.com/billy-teske"><img src="https://avatars.githubusercontent.com/u/92169753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/billy-teske"><b>Billy Teske</b></a><br><sub>&#64;billy-teske</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">287</td>
+<td align="right">288</td>
 <td><a href="https://github.com/bolsomaniaco"><img src="https://avatars.githubusercontent.com/u/56445471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bolsomaniaco"><b>Juan Pablo Fagiani</b></a><br><sub>&#64;bolsomaniaco</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">288</td>
+<td align="right">289</td>
 <td><a href="https://github.com/Brandonandru"><img src="https://avatars.githubusercontent.com/u/115559831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brandonandru"><b>Brandon Rosales</b></a><br><sub>&#64;Brandonandru</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay, Montevideo.</sub></td>
 </tr>
 <tr>
-<td align="right">289</td>
+<td align="right">290</td>
 <td><a href="https://github.com/Brian7761"><img src="https://avatars.githubusercontent.com/u/76082928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brian7761"><b>Brian7761</b></a><br><sub>&#64;Brian7761</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">290</td>
+<td align="right">291</td>
 <td><a href="https://github.com/brugotor-zz"><img src="https://avatars.githubusercontent.com/u/60521293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brugotor-zz"><b>Bruno González</b></a><br><sub>&#64;brugotor-zz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">291</td>
+<td align="right">292</td>
 <td><a href="https://github.com/brusmat"><img src="https://avatars.githubusercontent.com/u/109383251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brusmat"><b>Bruno Matonte</b></a><br><sub>&#64;brusmat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montevideo, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">292</td>
-<td><a href="https://github.com/Bukaii"><img src="https://avatars.githubusercontent.com/u/72061608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bukaii"><b>Bukai&#95;</b></a><br><sub>&#64;Bukaii</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">293</td>

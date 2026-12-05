@@ -5,13 +5,13 @@
 "country": {"code":"GS","name":"South Georgia & South Sandwich Islands","slug":"south-georgia-south-sandwich-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":148,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":10,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":148,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":9,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":22,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNTQwMzg5NjY=","name":"autossh","nameWithOwner":"Autossh/autossh","url":"https://github.com/Autossh/autossh","description":"This is an unofficial image,If you are the owner, you can apply for ownership.","stars":635,"forks":46,"primaryLanguage":"C","license":null,"createdAt":"2021-04-02T14:13:00Z","pushedAt":"2024-07-20T14:21:49Z","archived":false,"owner":{"login":"Autossh","name":"Autossh","type":"Organization","url":"https://github.com/Autossh","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDOMhLxVg","name":"pyjailbreaker","nameWithOwner":"jailctf/pyjailbreaker","url":"https://github.com/jailctf/pyjailbreaker","description":"Python sandbox escape wiki + payload generator","stars":148,"forks":4,"primaryLanguage":"Python","license":null,"createdAt":"2024-08-09T01:26:02Z","pushedAt":"2024-09-18T05:35:54Z","archived":false,"owner":{"login":"jailctf","name":"jailctf","type":"Organization","url":"https://github.com/jailctf","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"}
 ],
-"contentHash": "81e7e1950c903e87",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "ea06c1661135364b",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

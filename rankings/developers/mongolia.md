@@ -240,30 +240,30 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/hurelhuyag"><img src="https://avatars.githubusercontent.com/u/1059242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hurelhuyag"><b>Khurelkhuyag</b></a><br><sub>&#64;hurelhuyag</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">91</td>
+<td><sub>Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/andyerdene"><img src="https://avatars.githubusercontent.com/u/97221043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andyerdene"><b>Andy Erdene</b></a><br><sub>&#64;andyerdene</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">52</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Uranbold"><img src="https://avatars.githubusercontent.com/u/1425854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uranbold"><b>Убо</b></a><br><sub>&#64;Uranbold</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">51</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><a href="https://github.com/hurelhuyag"><img src="https://avatars.githubusercontent.com/u/1059242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hurelhuyag"><b>Khurelkhuyag</b></a><br><sub>&#64;hurelhuyag</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">91</td>
-<td><sub>Mongolia</sub></td>
-</tr>
-<tr>
 <td align="right">35</td>
 <td><a href="https://github.com/unobatbayar"><img src="https://avatars.githubusercontent.com/u/38866249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unobatbayar"><b>Usukhbayar Batbayar</b></a><br><sub>&#64;unobatbayar</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 22 Nov 2026 | <a href="../../data/contributors/KG.json">JSON</a> |
+| 🟡 Provisional | **70** | 22 Nov 2026 | <a href="../../data/contributors/KG.json">JSON</a> |
 
 </div>
 
@@ -574,6 +574,15 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/BaielAkunov"><img src="https://avatars.githubusercontent.com/u/163478579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaielAkunov"><b>Baiel</b></a><br><sub>&#64;BaielAkunov · 1 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/ErjanEsengeldiev"><img src="https://avatars.githubusercontent.com/u/92445972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErjanEsengeldiev"><b>Erjan</b></a><br><sub>&#64;ErjanEsengeldiev · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -582,7 +591,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/progyan"><img src="https://avatars.githubusercontent.com/u/19747072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/progyan"><b>Yan</b></a><br><sub>&#64;progyan · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -591,7 +600,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/bakdoolot-kg"><img src="https://avatars.githubusercontent.com/u/85367781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakdoolot-kg"><b>Bakdoolot A</b></a><br><sub>&#64;bakdoolot-kg · 4 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -600,7 +609,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/bakai-dev"><img src="https://avatars.githubusercontent.com/u/13073820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakai-dev"><b>Bakai Jumadylov</b></a><br><sub>&#64;bakai-dev · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -609,7 +618,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Akmatova04"><img src="https://avatars.githubusercontent.com/u/201136143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akmatova04"><b>Nazira</b></a><br><sub>&#64;Akmatova04 · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -618,7 +627,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/domino4991"><img src="https://avatars.githubusercontent.com/u/40690465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domino4991"><b>Vladislav Kochkin</b></a><br><sub>&#64;domino4991 · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -627,7 +636,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Alymbekov"><img src="https://avatars.githubusercontent.com/u/32132050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alymbekov"><b>Alymbekov</b></a><br><sub>&#64;Alymbekov · 141 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -636,7 +645,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/E-Shangeraev"><img src="https://avatars.githubusercontent.com/u/58084319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/E-Shangeraev"><b>E-Shangeraev</b></a><br><sub>&#64;E-Shangeraev · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -651,7 +660,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 104 of 410 discovered developers (306 awaiting measurement).
+- **Measured:** 110 of 410 discovered developers (300 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 89 in round 1.

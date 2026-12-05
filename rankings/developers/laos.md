@@ -79,17 +79,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/os555"><img src="https://avatars.githubusercontent.com/u/4261168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/os555"><b>Outhai SAIOUDOM</b></a><br><sub>&#64;os555</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">111</td>
-<td><sub>Laos</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/khatthaphone"><img src="https://avatars.githubusercontent.com/u/8247636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khatthaphone"><b>Khatthaphone Sengvilai</b></a><br><sub>&#64;khatthaphone</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">46</td>
 <td><sub>Vientiane, Laos</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/os555"><img src="https://avatars.githubusercontent.com/u/4261168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/os555"><b>Outhai SAIOUDOM</b></a><br><sub>&#64;os555</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">111</td>
+<td><sub>Laos</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

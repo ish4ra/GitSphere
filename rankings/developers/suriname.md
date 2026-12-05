@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><a href="https://github.com/ragnarok22"><img src="https://avatars.githubusercontent.com/u/8838803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ragnarok22"><b>Reinier Hernández</b></a><br><sub>&#64;ragnarok22</sub></td>
 <td align="right"><b>120</b></td>
-<td align="right">122</td>
+<td align="right">124</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/JustinDouglas16"><img src="https://avatars.githubusercontent.com/u/74329413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustinDouglas16"><b>Justin Douglas</b></a><br><sub>&#64;JustinDouglas16</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><sub>Paramaribo</sub></td>
 </tr>
 <tr>

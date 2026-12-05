@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Nehal-Bhautoo"><img src="https://avatars.githubusercontent.com/u/66138528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nehal-Bhautoo"><b>Nehal Bhautoo</b></a><br><sub>&#64;Nehal-Bhautoo</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">18</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -1474,7 +1474,7 @@
 <td align="right">208</td>
 <td><a href="https://github.com/TheNonFungibleHuman"><img src="https://avatars.githubusercontent.com/u/110940109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNonFungibleHuman"><b>Hanif Olayiwola</b></a><br><sub>&#64;TheNonFungibleHuman</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>

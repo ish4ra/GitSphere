@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 02 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **28** | 02 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -203,6 +203,20 @@
 <td align="right">55</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/RaafatTurki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaafatTurki/corn.nvim"><b>RaafatTurki/corn.nvim</b></a><br><sub>LSP diagnostics at your corner</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">7</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/Osama96gi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osama96gi/FLEX-Download-Manager"><b>Osama96gi/FLEX-Download-Manager</b></a><br><sub>A modern download manager built with C++ and Qt Widgets</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">38</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,8 +225,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 137 stars; 26 attributed candidates are tracked.
-- 84 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 124 stars; 28 attributed candidates are tracked.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

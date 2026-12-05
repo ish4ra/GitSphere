@@ -5,7 +5,7 @@
 "country": {"code":"PR","name":"Puerto Rico","slug":"puerto-rico"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":137,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":57,"candidates":54,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":84,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":137,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":47,"candidates":54,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":84,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNDE3MzE3Ng==","name":"kryo","nameWithOwner":"EsotericSoftware/kryo","url":"https://github.com/EsotericSoftware/kryo","description":"Java binary serialization and cloning: fast, efficient, automatic","stars":6552,"forks":849,"primaryLanguage":"HTML","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2013-11-06T13:24:03Z","pushedAt":"2026-12-01T16:43:24Z","archived":false,"owner":{"login":"EsotericSoftware","name":"Esoteric Software","type":"Organization","url":"https://github.com/EsotericSoftware","location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk4MzAyMTgx","name":"spine-runtimes","nameWithOwner":"EsotericSoftware/spine-runtimes","url":"https://github.com/EsotericSoftware/spine-runtimes","description":"2D skeletal animation runtimes for Spine.","stars":5391,"forks":3155,"primaryLanguage":"C++","license":{"spdxId":"NOASSERTION"},"createdAt":"2013-02-19T23:49:37Z","pushedAt":"2026-12-01T19:54:44Z","archived":false,"owner":{"login":"EsotericSoftware","name":"Esoteric Software","type":"Organization","url":"https://github.com/EsotericSoftware","location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
@@ -62,8 +62,8 @@
   {"rank":53,"id":"MDEwOlJlcG9zaXRvcnkyODUzODU3ODQ=","name":"dotfiles","nameWithOwner":"FrenzyExists/dotfiles","url":"https://github.com/FrenzyExists/dotfiles","description":"My chaotic dotfiles, it ain't much, but its honest work","stars":140,"forks":4,"primaryLanguage":"CSS","license":{"spdxId":"LGPL-2.1"},"createdAt":"2020-08-05T19:31:24Z","pushedAt":"2021-11-26T15:45:29Z","archived":false,"owner":{"login":"FrenzyExists","name":"Detective Pikachu","type":"User","url":"https://github.com/FrenzyExists","location":"Aguadilla, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":54,"id":"MDEwOlJlcG9zaXRvcnkxNTg0MzU4NTY=","name":"vscode-language-aggressor","nameWithOwner":"darkoperator/vscode-language-aggressor","url":"https://github.com/darkoperator/vscode-language-aggressor","description":"Cobalt Strike Aggressor extension for Visual Studio Code","stars":137,"forks":23,"primaryLanguage":null,"license":{"spdxId":"BSD-3-Clause"},"createdAt":"2018-11-20T18:43:57Z","pushedAt":"2024-06-20T12:52:15Z","archived":false,"owner":{"login":"darkoperator","name":"Carlos Perez","type":"User","url":"https://github.com/darkoperator","location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "9ab5fd73be5ce901",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "e38e348105b1521e",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

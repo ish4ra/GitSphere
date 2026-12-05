@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **89** | 22 Nov 2026 | <a href="../../data/contributors/AM.json">JSON</a> |
+| 🟡 Provisional | **92** | 22 Nov 2026 | <a href="../../data/contributors/AM.json">JSON</a> |
 
 </div>
 
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/risenxxx"><img src="https://avatars.githubusercontent.com/u/35740512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/risenxxx"><b>Evgenii Zakharov</b></a><br><sub>&#64;risenxxx · 125 followers</sub></td>
+<td><a href="https://github.com/risenxxx"><img src="https://avatars.githubusercontent.com/u/35740512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/risenxxx"><b>Evgenii Zakharov</b></a><br><sub>&#64;risenxxx · 124 followers</sub></td>
 <td align="right"><b>655</b></td>
 <td align="right">503</td>
 <td align="right">46</td>
@@ -682,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/DavMovsesyan2002"><img src="https://avatars.githubusercontent.com/u/51234151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavMovsesyan2002"><b>DavMovsesyan2002</b></a><br><sub>&#64;DavMovsesyan2002 · 119 followers</sub></td>
+<td><a href="https://github.com/DavMovsesyan2002"><img src="https://avatars.githubusercontent.com/u/51234151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavMovsesyan2002"><b>DavMovsesyan2002</b></a><br><sub>&#64;DavMovsesyan2002 · 120 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
@@ -763,7 +763,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/Artur199523"><img src="https://avatars.githubusercontent.com/u/67482322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artur199523"><b>Artur</b></a><br><sub>&#64;Artur199523 · 0 followers</sub></td>
+<td><a href="https://github.com/Andrew-Deep-AI"><img src="https://avatars.githubusercontent.com/u/78077925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrew-Deep-AI"><b>Andrei Derkasov</b></a><br><sub>&#64;Andrew-Deep-AI · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -772,6 +772,15 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/Artur199523"><img src="https://avatars.githubusercontent.com/u/67482322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artur199523"><b>Artur</b></a><br><sub>&#64;Artur199523 · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/armcha"><img src="https://avatars.githubusercontent.com/u/15573237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armcha"><b>Arman</b></a><br><sub>&#64;armcha · 428 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -780,7 +789,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/armine-yepremyan"><img src="https://avatars.githubusercontent.com/u/109129658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armine-yepremyan"><b>Armine Yepremyan</b></a><br><sub>&#64;armine-yepremyan · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -789,7 +798,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/DavidAbgaryan"><img src="https://avatars.githubusercontent.com/u/17760433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidAbgaryan"><b>Davit Abgaryan</b></a><br><sub>&#64;DavidAbgaryan · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -798,7 +807,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/MkrtichSargsyan"><img src="https://avatars.githubusercontent.com/u/31889642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MkrtichSargsyan"><b>Mkrtich Sargsyan</b></a><br><sub>&#64;MkrtichSargsyan · 133 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -807,7 +816,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/And-Koch"><img src="https://avatars.githubusercontent.com/u/198569254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/And-Koch"><b>Andranik Kocharyan</b></a><br><sub>&#64;And-Koch · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -816,11 +825,29 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/holikyan"><img src="https://avatars.githubusercontent.com/u/111994421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holikyan"><b>Taron</b></a><br><sub>&#64;holikyan · 114 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/AnaChupina"><img src="https://avatars.githubusercontent.com/u/103960806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnaChupina"><b>Anastasia Chupina</b></a><br><sub>&#64;AnaChupina · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/anna7461"><img src="https://avatars.githubusercontent.com/u/10797259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anna7461"><b>Anna Chilingaryan</b></a><br><sub>&#64;anna7461 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -831,7 +858,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 117 of 480 discovered developers (363 awaiting measurement).
+- **Measured:** 123 of 482 discovered developers (359 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

@@ -5,7 +5,7 @@
 "country": {"code":"NG","name":"Nigeria","slug":"nigeria"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":174,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":138,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":174,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0MDMwMjA1MzE=","name":"colima","nameWithOwner":"abiosoft/colima","url":"https://github.com/abiosoft/colima","description":"Container runtimes on macOS (and Linux) with minimal setup","stars":31905,"forks":648,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2021-09-04T09:52:22Z","pushedAt":"2026-10-13T21:49:45Z","archived":false,"owner":{"login":"abiosoft","name":"Abiola Ibrahim","type":"User","url":"https://github.com/abiosoft","location":"Nigeria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOVgVHyQ","name":"kiri","nameWithOwner":"libracoder/kiri","url":"https://github.com/libracoder/kiri","description":"A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative","stars":15440,"forks":755,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-11-02T16:11:30Z","pushedAt":"2026-12-02T11:44:31Z","archived":false,"owner":{"login":"libracoder","name":"Precious Okwu","type":"User","url":"https://github.com/libracoder","location":"Abuja, Nigeria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-02"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMzgzOTA4NzY=","name":"Flutter-Ecommerce-App","nameWithOwner":"mtellect/Flutter-Ecommerce-App","url":"https://github.com/mtellect/Flutter-Ecommerce-App","description":null,"stars":176,"forks":112,"primaryLanguage":"Dart","license":null,"createdAt":"2018-06-23T10:06:35Z","pushedAt":"2018-09-17T05:50:12Z","archived":false,"owner":{"login":"mtellect","name":"Maugost (MG)","type":"User","url":"https://github.com/mtellect","location":"Nigeria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":100,"id":"R_kgDOQ73zAA","name":"envii","nameWithOwner":"xt42io/envii","url":"https://github.com/xt42io/envii","description":"Backup and restore environment variables across machines in seconds","stars":174,"forks":12,"primaryLanguage":"TypeScript","license":null,"createdAt":"2026-01-17T20:56:18Z","pushedAt":"2026-08-23T12:22:54Z","archived":false,"owner":{"login":"xt42io","name":"Akinkunmi","type":"User","url":"https://github.com/xt42io","location":"Nigeria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "80cf402eb484c313",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "0adb2ecc856a7e84",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

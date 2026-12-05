@@ -5,7 +5,7 @@
 "country": {"code":"YE","name":"Yemen","slug":"yemen"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":140,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":32,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":131,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":140,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":16,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":131,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKBTtdw","name":"NibrasShell","nameWithOwner":"AhmedSaadi0/NibrasShell","url":"https://github.com/AhmedSaadi0/NibrasShell","description":"AI‑integrated shell.","stars":781,"forks":43,"primaryLanguage":"QML","license":{"spdxId":"MIT"},"createdAt":"2023-07-30T06:49:16Z","pushedAt":"2026-11-27T02:06:28Z","archived":false,"owner":{"login":"AhmedSaadi0","name":"Ahmed Alsaadi","type":"User","url":"https://github.com/AhmedSaadi0","location":"Sanaa, Yemen","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":2,"id":"R_kgDOJMbWjw","name":"filament-page-with-sidebar","nameWithOwner":"aymanalhattami/filament-page-with-sidebar","url":"https://github.com/aymanalhattami/filament-page-with-sidebar","description":"Organize pages in the sidebar in order to make navigation between pages more comfortable.","stars":273,"forks":33,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2023-03-21T14:24:48Z","pushedAt":"2026-06-22T02:32:57Z","archived":false,"owner":{"login":"aymanalhattami","name":"Ayman Alhattami","type":"User","url":"https://github.com/aymanalhattami","location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -13,8 +13,8 @@
   {"rank":4,"id":"R_kgDOMA2r7g","name":"Gpdf","nameWithOwner":"omaralalwi/Gpdf","url":"https://github.com/omaralalwi/Gpdf","description":"Gpdf: PHP PDF Generator - HTML to PDF Converter for Laravel & PHP with native Arabic/RTL support, with built-in 17 fonts, and S3 storage. Extends DomPDF to fix…","stars":158,"forks":17,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2024-05-26T16:54:12Z","pushedAt":"2026-08-27T22:51:00Z","archived":false,"owner":{"login":"omaralalwi","name":"Omar Alalwi","type":"User","url":"https://github.com/omaralalwi","location":"sana'a Yemen","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-02"},
   {"rank":5,"id":"R_kgDOMJc6Hg","name":"portfolio","nameWithOwner":"hetari/portfolio","url":"https://github.com/hetari/portfolio","description":"My portfolio website, I clone the UI/UX from Huy Nguyen, awwwards","stars":140,"forks":29,"primaryLanguage":"Vue","license":null,"createdAt":"2024-06-14T15:55:12Z","pushedAt":"2026-02-28T03:26:14Z","archived":false,"owner":{"login":"hetari","name":"Ebraheem Alhetari","type":"User","url":"https://github.com/hetari","location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "478b7b7ee9cd737a",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "7e65ee0116bd72f1",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"SO","name":"Somalia","slug":"somalia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":134,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":1,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":99,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":134,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":99,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTI5MzA3Njk=","name":"pish","nameWithOwner":"Cabdulahi/pish","url":"https://github.com/Cabdulahi/pish","description":null,"stars":262,"forks":76,"primaryLanguage":"Python","license":null,"createdAt":"2019-06-20T14:04:07Z","pushedAt":"2023-11-17T03:21:58Z","archived":false,"owner":{"login":"Cabdulahi","name":"Cabdulahi Sharif","type":"User","url":"https://github.com/Cabdulahi","location":"Mogadishu","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzM4ODE1Nw==","name":"mage2_vagrant","nameWithOwner":"rgranadino/mage2_vagrant","url":"https://github.com/rgranadino/mage2_vagrant","description":"Simple Magento 2 Vagrant Box","stars":249,"forks":68,"primaryLanguage":"PHP","license":null,"createdAt":"2013-10-07T15:53:39Z","pushedAt":"2017-05-31T23:16:12Z","archived":false,"owner":{"login":"rgranadino","name":"beeplogic","type":"User","url":"https://github.com/rgranadino","location":"So. Cal","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-02"},
@@ -17,8 +17,8 @@
   {"rank":8,"id":"R_kgDOG8Bkjw","name":"Expense-Tracker-App","nameWithOwner":"abdorizak/Expense-Tracker-App","url":"https://github.com/abdorizak/Expense-Tracker-App","description":"Expense Tracker 🫰 is a financial app that used to track daily Expense from you Income","stars":170,"forks":26,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2022-03-03T06:19:47Z","pushedAt":"2024-02-22T09:00:08Z","archived":false,"owner":{"login":"abdorizak","name":"Abdirizak Abdalla ","type":"User","url":"https://github.com/abdorizak","location":"Mogadisho,Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":9,"id":"MDEwOlJlcG9zaXRvcnkzODI5NTMzMTc=","name":"NullHooks","nameWithOwner":"NullHooks/NullHooks","url":"https://github.com/NullHooks/NullHooks","description":"Based CS:GO internal cheat","stars":134,"forks":28,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-07-04T21:40:46Z","pushedAt":"2023-07-15T22:47:43Z","archived":true,"owner":{"login":"NullHooks","name":"NullHooks","type":"Organization","url":"https://github.com/NullHooks","location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "a25c77ac81c3804c",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "09b2060ec84561ba",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **46** | 22 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
+| 🟡 Provisional | **47** | 22 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
 
 </div>
 
@@ -412,6 +412,15 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/burgerdrunken"><img src="https://avatars.githubusercontent.com/u/293079077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burgerdrunken"><b>Drunken Burger</b></a><br><sub>&#64;burgerdrunken · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/cdcaruba"><img src="https://avatars.githubusercontent.com/u/35869208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdcaruba"><b>Caribbean Data Challengers - Toon</b></a><br><sub>&#64;cdcaruba · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -420,7 +429,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/djkuyp"><img src="https://avatars.githubusercontent.com/u/87380858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djkuyp"><b>Daniel vd Kuyp</b></a><br><sub>&#64;djkuyp · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -429,7 +438,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/erwinras"><img src="https://avatars.githubusercontent.com/u/13416634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erwinras"><b>Erwin Ras</b></a><br><sub>&#64;erwinras · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -444,7 +453,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 117 of 156 discovered developers (39 awaiting measurement).
+- **Measured:** 123 of 156 discovered developers (33 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 13 of 20 in round 1.

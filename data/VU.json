@@ -5,10 +5,10 @@
 "country": {"code":"VU","name":"Vanuatu","slug":"vanuatu"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":52,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":52,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "2d543afbd01a2cfe",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "c4425f61b10cfba8",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

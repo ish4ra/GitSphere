@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **667** | 25 Nov 2026 | <a href="../../data/developers/ML.json">JSON</a> |
+| 🟡 Provisional | **667** | 26 Nov 2026 | <a href="../../data/developers/ML.json">JSON</a> |
 
 </div>
 
@@ -219,17 +219,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/alkaou"><img src="https://avatars.githubusercontent.com/u/50831171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alkaou"><b>Alkaou Dit Baba Dembele</b></a><br><sub>&#64;alkaou</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">70</td>
-<td><sub>Mali (san)</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/Ifiboys"><img src="https://avatars.githubusercontent.com/u/148552025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ifiboys"><b>Ephraim D Oladokun</b></a><br><sub>&#64;Ifiboys</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">11</td>
 <td><sub>Bamako, Mali</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/alkaou"><img src="https://avatars.githubusercontent.com/u/50831171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alkaou"><b>Alkaou Dit Baba Dembele</b></a><br><sub>&#64;alkaou</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">70</td>
+<td><sub>Mali (san)</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>

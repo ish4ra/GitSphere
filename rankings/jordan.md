@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **46** | 02 Dec 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **48** | 02 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -343,6 +343,20 @@
 <td align="right">39</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/rknastenka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rknastenka/obsidian-mini-notes"><b>rknastenka/obsidian-mini-notes</b></a><br><sub>Your quick thoughts, beautifully displayed, with a Google Keep-style colorful card-based view.</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">9</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database"><b>DefinetlyNotAI/Full&#95;Flipper&#95;Database</b></a> <sub>archived</sub><br><sub>The one and only flipper zero Database for all your pen-testing needs, includes everything.</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">8</td>
+<td>PowerShell</td>
+</tr>
 </tbody>
 </table>
 
@@ -351,7 +365,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 134 stars; 46 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 125 stars; 48 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

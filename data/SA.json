@@ -5,7 +5,7 @@
 "country": {"code":"SA","name":"Saudi Arabia","slug":"saudi-arabia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":153,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":119,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":153,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":122,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOL5yt_A","name":"walls-catppuccin-mocha","nameWithOwner":"orangci/walls-catppuccin-mocha","url":"https://github.com/orangci/walls-catppuccin-mocha","description":"orangc's catppuccin wallpaper repository.","stars":3002,"forks":122,"primaryLanguage":null,"license":null,"createdAt":"2024-05-10T13:47:59Z","pushedAt":"2025-11-12T08:49:41Z","archived":false,"owner":{"login":"orangci","name":null,"type":"User","url":"https://github.com/orangci","location":"Riyadh, Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODc4MjE2Njg=","name":"BHTwitter","nameWithOwner":"BandarHL/BHTwitter","url":"https://github.com/BandarHL/BHTwitter","description":"Awesome tweak for Twitter","stars":2607,"forks":848,"primaryLanguage":"C","license":null,"createdAt":"2020-08-15T20:40:13Z","pushedAt":"2026-07-06T20:14:18Z","archived":false,"owner":{"login":"BandarHL","name":"Bandar Alruwaili","type":"User","url":"https://github.com/BandarHL","location":"Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJkAXMg","name":"reflective-ui-kmm","nameWithOwner":"SEAbdulbasit/reflective-ui-kmm","url":"https://github.com/SEAbdulbasit/reflective-ui-kmm","description":"This is to create a reflective UI in Compose Multiplatform","stars":155,"forks":17,"primaryLanguage":"Kotlin","license":{"spdxId":"Apache-2.0"},"createdAt":"2023-05-17T04:05:11Z","pushedAt":"2023-12-20T04:13:00Z","archived":false,"owner":{"login":"SEAbdulbasit","name":"Abdul Basit","type":"User","url":"https://github.com/SEAbdulbasit","location":"Riyadh","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-02"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMTE2NDc3OTg=","name":"laravel-arabic-files","nameWithOwner":"awssat/laravel-arabic-files","url":"https://github.com/awssat/laravel-arabic-files","description":"🇸🇦 Arabic Translations/Config for Laravel 📿","stars":153,"forks":76,"primaryLanguage":"PHP","license":null,"createdAt":"2017-11-22T06:57:52Z","pushedAt":"2024-07-08T20:44:37Z","archived":false,"owner":{"login":"awssat","name":"Awssat","type":"Organization","url":"https://github.com/awssat","location":"Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"}
 ],
-"contentHash": "5e9c3dd69c23db54",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "6c626a092ed69fea",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

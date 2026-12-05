@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 28 Nov 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
+| 🟡 Provisional | **22** | 30 Nov 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
 
 </div>
 
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/VEGLOgabin"><img src="https://avatars.githubusercontent.com/u/103586405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VEGLOgabin"><b>Gabin Houetchenou VEGLO</b></a><br><sub>&#64;VEGLOgabin</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">70</td>
 <td><sub>Benin</sub></td>
 </tr>

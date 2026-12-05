@@ -5,7 +5,7 @@
 "country": {"code":"GI","name":"Gibraltar","slug":"gibraltar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":130,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":20,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":14,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":130,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":106,"candidates":20,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":14,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4NTYzNDE0NA==","name":"smart-contracts","nameWithOwner":"TokenMarketNet/smart-contracts","url":"https://github.com/TokenMarketNet/smart-contracts","description":"Ethereum smart contracts for security and utility tokens","stars":1319,"forks":555,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-03-20T22:36:58Z","pushedAt":"2022-12-08T00:41:24Z","archived":false,"owner":{"login":"TokenMarketNet","name":"TokenMarket","type":"Organization","url":"https://github.com/TokenMarketNet","location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDA2MDkxMDM=","name":"MultiSigWallet","nameWithOwner":"gnosis/MultiSigWallet","url":"https://github.com/gnosis/MultiSigWallet","description":"Allows multiple parties to agree on transactions before execution.","stars":1098,"forks":748,"primaryLanguage":"JavaScript","license":{"spdxId":"LGPL-3.0"},"createdAt":"2017-08-17T13:56:11Z","pushedAt":"2021-08-24T15:56:50Z","archived":true,"owner":{"login":"gnosis","name":"Gnosis","type":"Organization","url":"https://github.com/gnosis","location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
@@ -28,8 +28,8 @@
   {"rank":19,"id":"MDEwOlJlcG9zaXRvcnkxNTQzMTA4OTQ=","name":"GECO","nameWithOwner":"gnosis/GECO","url":"https://github.com/gnosis/GECO","description":"Gnosis Ecosystem Fund","stars":133,"forks":138,"primaryLanguage":null,"license":null,"createdAt":"2018-10-23T10:45:27Z","pushedAt":"2023-03-17T12:24:28Z","archived":true,"owner":{"login":"gnosis","name":"Gnosis","type":"Organization","url":"https://github.com/gnosis","location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":20,"id":"MDEwOlJlcG9zaXRvcnkzMjA5Mzk2MDE=","name":"ido-contracts","nameWithOwner":"gnosis/ido-contracts","url":"https://github.com/gnosis/ido-contracts","description":"Smart contracts for IDO usecase","stars":130,"forks":70,"primaryLanguage":"TypeScript","license":{"spdxId":"LGPL-3.0"},"createdAt":"2020-12-12T22:48:17Z","pushedAt":"2023-03-13T05:55:43Z","archived":false,"owner":{"login":"gnosis","name":"Gnosis","type":"Organization","url":"https://github.com/gnosis","location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "28753958c3f4af60",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "1c62a2084bc498dd",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

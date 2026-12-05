@@ -5,7 +5,7 @@
 "country": {"code":"UM","name":"U.S. Outlying Islands","slug":"u-s-outlying-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":29,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCArewA","login":"IiDxmon","name":"Isolated Island Demon 𓄋","url":"https://github.com/IiDxmon","avatarUrl":"https://avatars.githubusercontent.com/u/134930112?s=80&v=4","followers":90,"publicRepos":1,"location":"Wake Island","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-01"},
   {"rank":2,"id":"MDQ6VXNlcjcyNjE4ODg=","login":"OgJAkFy8","name":"Erik JA","url":"https://github.com/OgJAkFy8","avatarUrl":"https://avatars.githubusercontent.com/u/7261888?s=80&v=4","followers":4,"publicRepos":9,"location":"Navassa Island","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-11-30"},
@@ -23,8 +23,8 @@
   {"rank":14,"id":"MDQ6VXNlcjIyMzk4MjM5","login":"kaylie30","name":"Schmidt","url":"https://github.com/kaylie30","avatarUrl":"https://avatars.githubusercontent.com/u/22398239?s=80&v=4","followers":0,"publicRepos":0,"location":"United States Minor Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
   {"rank":15,"id":"U_kgDOBdv9yQ","login":"session96706","name":"Jordan S.","url":"https://github.com/session96706","avatarUrl":"https://avatars.githubusercontent.com/u/98303433?s=80&v=4","followers":0,"publicRepos":0,"location":"U.S. Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03"}
 ],
-"contentHash": "fc3dcd58c72795e9",
-"updatedAt": "2026-12-03T18:50:46.597Z",
+"contentHash": "ed69e1946ce488f6",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-03T18:50:46.597Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

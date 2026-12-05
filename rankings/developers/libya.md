@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/MohamedFarag6"><img src="https://avatars.githubusercontent.com/u/176765276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedFarag6"><b>Mohamed Farag</b></a><br><sub>&#64;MohamedFarag6</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">34</td>
 <td><sub>Benghazi, Libya</sub></td>
 </tr>
@@ -1761,7 +1761,7 @@
 <td align="right">249</td>
 <td><a href="https://github.com/AnasAdda"><img src="https://avatars.githubusercontent.com/u/87273482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnasAdda"><b>Anas Eddanfor</b></a><br><sub>&#64;AnasAdda</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">24</td>
+<td align="right">27</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>

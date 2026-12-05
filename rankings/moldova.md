@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **53** | 02 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **58** | 02 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -392,6 +392,41 @@
 <td align="right">17</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/vgaidarji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vgaidarji/ci-matters"><b>vgaidarji/ci-matters</b></a><br><sub>Integration (comparison) of different continuous integration services on Android project</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">30</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/gregurco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gregurco/jobeet-tutorial"><b>gregurco/jobeet-tutorial</b></a><br><sub>📖 Symfony 4.2 Jobeet Tutorial</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">34</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/hax11"><b>CyberShadow/hax11</b></a><br><sub>Hackbrary to Hook and Augment X11 protocol calls</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">10</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/fuck"><b>face-hh/fuck</b></a><br><sub>An actually good, heavily opinionated Linux distro.</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">3</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/ElForastero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElForastero/react-browser-extension-boilerplate"><b>ElForastero/react-browser-extension-boilerplate</b></a><br><sub>🎉 React / Preact X browser extension boilerplate for the most popular browsers (Chrome, Firefox, Opera, new Edge and o…</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">26</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -400,8 +435,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 140 stars; 53 attributed candidates are tracked.
-- 3 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 126 stars; 58 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

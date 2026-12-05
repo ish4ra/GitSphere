@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/JulienLebranchu"><img src="https://avatars.githubusercontent.com/u/41307311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JulienLebranchu"><b>Julien Lebranchu</b></a><br><sub>&#64;JulienLebranchu</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>

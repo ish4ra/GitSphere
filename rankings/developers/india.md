@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/hiteshchoudhary"><img src="https://avatars.githubusercontent.com/u/11613311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a><br><sub>&#64;hiteshchoudhary</sub></td>
-<td align="right"><b>61,845</b></td>
+<td align="right"><b>61,850</b></td>
 <td align="right">128</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/krishnaik06"><img src="https://avatars.githubusercontent.com/u/20041231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishnaik06"><b>Krish C Naik</b></a><br><sub>&#64;krishnaik06</sub></td>
-<td align="right"><b>43,499</b></td>
+<td align="right"><b>43,500</b></td>
 <td align="right">348</td>
 <td><sub>Bangalore</sub></td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/in28minutes"><img src="https://avatars.githubusercontent.com/u/14139137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/in28minutes"><b>in28minutes</b></a><br><sub>&#64;in28minutes</sub></td>
-<td align="right"><b>15,351</b></td>
+<td align="right"><b>15,350</b></td>
 <td align="right">105</td>
 <td><sub>Hyderabad, India</sub></td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/arpitbbhayani"><img src="https://avatars.githubusercontent.com/u/4745789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arpitbbhayani"><b>Arpit Bhayani</b></a><br><sub>&#64;arpitbbhayani</sub></td>
-<td align="right"><b>8,356</b></td>
+<td align="right"><b>8,357</b></td>
 <td align="right">210</td>
 <td><sub>Bangalore</sub></td>
 </tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/saarthack"><img src="https://avatars.githubusercontent.com/u/90328713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saarthack"><b>Sarthak Sharma</b></a><br><sub>&#64;saarthack</sub></td>
-<td align="right"><b>3,401</b></td>
+<td align="right"><b>3,407</b></td>
 <td align="right">88</td>
 <td><sub>Bhopal</sub></td>
 </tr>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/tanaypratap"><img src="https://avatars.githubusercontent.com/u/10216863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanaypratap"><b>Tanay Pratap</b></a><br><sub>&#64;tanaypratap</sub></td>
-<td align="right"><b>3,026</b></td>
+<td align="right"><b>3,023</b></td>
 <td align="right">40</td>
 <td><sub>Bangalore, India</sub></td>
 </tr>
@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/iammukeshm"><img src="https://avatars.githubusercontent.com/u/31455818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iammukeshm"><b>Mukesh Murugan</b></a><br><sub>&#64;iammukeshm</sub></td>
-<td align="right"><b>2,599</b></td>
+<td align="right"><b>2,601</b></td>
 <td align="right">190</td>
 <td><sub>Trivandrum, Kerala</sub></td>
 </tr>
@@ -836,7 +836,7 @@
 <tr>
 <td align="right">117</td>
 <td><a href="https://github.com/eazybytes"><img src="https://avatars.githubusercontent.com/u/79041235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eazybytes"><b>Eazy Bytes</b></a><br><sub>&#64;eazybytes</sub></td>
-<td align="right"><b>1,992</b></td>
+<td align="right"><b>1,993</b></td>
 <td align="right">22</td>
 <td><sub>India</sub></td>
 </tr>
@@ -1011,7 +1011,7 @@
 <tr>
 <td align="right">142</td>
 <td><a href="https://github.com/soumyajit4419"><img src="https://avatars.githubusercontent.com/u/46092576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soumyajit4419"><b>Soumyajit Behera</b></a><br><sub>&#64;soumyajit4419</sub></td>
-<td align="right"><b>1,751</b></td>
+<td align="right"><b>1,750</b></td>
 <td align="right">40</td>
 <td><sub>Bhubneswar,India</sub></td>
 </tr>
@@ -1172,7 +1172,7 @@
 <tr>
 <td align="right">165</td>
 <td><a href="https://github.com/amankharwal"><img src="https://avatars.githubusercontent.com/u/57987909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amankharwal"><b>Aman Kharwal</b></a><br><sub>&#64;amankharwal</sub></td>
-<td align="right"><b>1,540</b></td>
+<td align="right"><b>1,541</b></td>
 <td align="right">38</td>
 <td><sub>India</sub></td>
 </tr>
@@ -1536,7 +1536,7 @@
 <tr>
 <td align="right">217</td>
 <td><a href="https://github.com/kinghacker0"><img src="https://avatars.githubusercontent.com/u/48322980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinghacker0"><b>Mohit Kumar</b></a><br><sub>&#64;kinghacker0</sub></td>
-<td align="right"><b>1,283</b></td>
+<td align="right"><b>1,284</b></td>
 <td align="right">27</td>
 <td><sub>India</sub></td>
 </tr>
@@ -1823,7 +1823,7 @@
 <tr>
 <td align="right">258</td>
 <td><a href="https://github.com/fayazara"><img src="https://avatars.githubusercontent.com/u/15716057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fayazara"><b>Fayaz Ahmed</b></a><br><sub>&#64;fayazara</sub></td>
-<td align="right"><b>1,127</b></td>
+<td align="right"><b>1,128</b></td>
 <td align="right">221</td>
 <td><sub>Bengaluru, India</sub></td>
 </tr>
@@ -1948,52 +1948,52 @@
 </tr>
 <tr>
 <td align="right">276</td>
+<td><a href="https://github.com/SatishDhawale"><img src="https://avatars.githubusercontent.com/u/188546102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SatishDhawale"><b>Satish Dhawale</b></a><br><sub>&#64;SatishDhawale</sub></td>
+<td align="right"><b>1,075</b></td>
+<td align="right">20</td>
+<td><sub>Mumbai</sub></td>
+</tr>
+<tr>
+<td align="right">277</td>
 <td><a href="https://github.com/OmkarPathak"><img src="https://avatars.githubusercontent.com/u/17998893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmkarPathak"><b>Omkar Pathak</b></a><br><sub>&#64;OmkarPathak</sub></td>
 <td align="right"><b>1,074</b></td>
 <td align="right">58</td>
 <td><sub>Pune, Maharashtra, India</sub></td>
 </tr>
 <tr>
-<td align="right">277</td>
+<td align="right">278</td>
 <td><a href="https://github.com/Sachin2815"><img src="https://avatars.githubusercontent.com/u/100368589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sachin2815"><b>Sachin Singh</b></a><br><sub>&#64;Sachin2815</sub></td>
 <td align="right"><b>1,072</b></td>
 <td align="right">68</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">278</td>
+<td align="right">279</td>
 <td><a href="https://github.com/ftn-imran"><img src="https://avatars.githubusercontent.com/u/234747005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ftn-imran"><b>Imran Ali</b></a><br><sub>&#64;ftn-imran</sub></td>
 <td align="right"><b>1,072</b></td>
 <td align="right">15</td>
 <td><sub>Bhopal, India</sub></td>
 </tr>
 <tr>
-<td align="right">279</td>
+<td align="right">280</td>
+<td><a href="https://github.com/SpEcHiDe"><img src="https://avatars.githubusercontent.com/u/6317196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpEcHiDe"><b>Shrimadhav U K</b></a><br><sub>&#64;SpEcHiDe</sub></td>
+<td align="right"><b>1,070</b></td>
+<td align="right">65</td>
+<td><sub>Kerala, India</sub></td>
+</tr>
+<tr>
+<td align="right">281</td>
 <td><a href="https://github.com/sarthaksavvy"><img src="https://avatars.githubusercontent.com/u/41295276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarthaksavvy"><b>Sarthak Shrivastava</b></a><br><sub>&#64;sarthaksavvy</sub></td>
 <td align="right"><b>1,069</b></td>
 <td align="right">24</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">280</td>
-<td><a href="https://github.com/SatishDhawale"><img src="https://avatars.githubusercontent.com/u/188546102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SatishDhawale"><b>Satish Dhawale</b></a><br><sub>&#64;SatishDhawale</sub></td>
-<td align="right"><b>1,069</b></td>
-<td align="right">20</td>
-<td><sub>Mumbai</sub></td>
-</tr>
-<tr>
-<td align="right">281</td>
+<td align="right">282</td>
 <td><a href="https://github.com/Shabinder"><img src="https://avatars.githubusercontent.com/u/44765050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shabinder"><b>Shabinder Singh</b></a><br><sub>&#64;Shabinder</sub></td>
 <td align="right"><b>1,068</b></td>
 <td align="right">117</td>
 <td><sub>Kolkata, West Bengal</sub></td>
-</tr>
-<tr>
-<td align="right">282</td>
-<td><a href="https://github.com/SpEcHiDe"><img src="https://avatars.githubusercontent.com/u/6317196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpEcHiDe"><b>Shrimadhav U K</b></a><br><sub>&#64;SpEcHiDe</sub></td>
-<td align="right"><b>1,067</b></td>
-<td align="right">65</td>
-<td><sub>Kerala, India</sub></td>
 </tr>
 <tr>
 <td align="right">283</td>
@@ -2222,7 +2222,7 @@
 <tr>
 <td align="right">315</td>
 <td><a href="https://github.com/hegdepavankumar"><img src="https://avatars.githubusercontent.com/u/85627085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hegdepavankumar"><b>Pavankumar Hegde</b></a><br><sub>&#64;hegdepavankumar</sub></td>
-<td align="right"><b>978</b></td>
+<td align="right"><b>983</b></td>
 <td align="right">52</td>
 <td><sub>Bangalore, India</sub></td>
 </tr>
@@ -4643,17 +4643,17 @@
 </tr>
 <tr>
 <td align="right">661</td>
+<td><a href="https://github.com/MrPunyapal"><img src="https://avatars.githubusercontent.com/u/53343069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrPunyapal"><b>Punyapal Shah</b></a><br><sub>&#64;MrPunyapal</sub></td>
+<td align="right"><b>540</b></td>
+<td align="right">51</td>
+<td><sub>Ahmedabad, India.</sub></td>
+</tr>
+<tr>
+<td align="right">662</td>
 <td><a href="https://github.com/SoumyaSagnik"><img src="https://avatars.githubusercontent.com/u/80958235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoumyaSagnik"><b>Soumya Sagnik Khanda</b></a><br><sub>&#64;SoumyaSagnik</sub></td>
 <td align="right"><b>539</b></td>
 <td align="right">55</td>
 <td><sub>Bengaluru, India</sub></td>
-</tr>
-<tr>
-<td align="right">662</td>
-<td><a href="https://github.com/MrPunyapal"><img src="https://avatars.githubusercontent.com/u/53343069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrPunyapal"><b>Punyapal Shah</b></a><br><sub>&#64;MrPunyapal</sub></td>
-<td align="right"><b>539</b></td>
-<td align="right">51</td>
-<td><sub>Ahmedabad, India.</sub></td>
 </tr>
 <tr>
 <td align="right">663</td>
@@ -4951,66 +4951,66 @@
 </tr>
 <tr>
 <td align="right">705</td>
+<td><a href="https://github.com/Shrey113"><img src="https://avatars.githubusercontent.com/u/168445869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shrey113"><b>Shrey11&#95;</b></a><br><sub>&#64;Shrey113</sub></td>
+<td align="right"><b>508</b></td>
+<td align="right">10</td>
+<td><sub>Vadodara Gujarat India</sub></td>
+</tr>
+<tr>
+<td align="right">706</td>
 <td><a href="https://github.com/kunalg123"><img src="https://avatars.githubusercontent.com/u/29659517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kunalg123"><b>Kunal Ghosh</b></a><br><sub>&#64;kunalg123</sub></td>
 <td align="right"><b>506</b></td>
 <td align="right">18</td>
 <td><sub>Bangalore, India</sub></td>
 </tr>
 <tr>
-<td align="right">706</td>
+<td align="right">707</td>
 <td><a href="https://github.com/shifa123"><img src="https://avatars.githubusercontent.com/u/18241082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shifa123"><b>Rohit Gautam</b></a><br><sub>&#64;shifa123</sub></td>
 <td align="right"><b>505</b></td>
 <td align="right">97</td>
 <td><sub>Mumbai, India</sub></td>
 </tr>
 <tr>
-<td align="right">707</td>
+<td align="right">708</td>
 <td><a href="https://github.com/Sumanth077"><img src="https://avatars.githubusercontent.com/u/66694715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sumanth077"><b>Sumanth</b></a><br><sub>&#64;Sumanth077</sub></td>
 <td align="right"><b>505</b></td>
 <td align="right">80</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">708</td>
+<td align="right">709</td>
 <td><a href="https://github.com/prasadgujar"><img src="https://avatars.githubusercontent.com/u/12856921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prasadgujar"><b>Prasad Gujar</b></a><br><sub>&#64;prasadgujar</sub></td>
 <td align="right"><b>505</b></td>
 <td align="right">30</td>
 <td><sub>Mumbai,India</sub></td>
 </tr>
 <tr>
-<td align="right">709</td>
+<td align="right">710</td>
 <td><a href="https://github.com/srikanthpragada"><img src="https://avatars.githubusercontent.com/u/11234226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srikanthpragada"><b>Srikanth Pragada</b></a><br><sub>&#64;srikanthpragada</sub></td>
 <td align="right"><b>504</b></td>
 <td align="right">435</td>
 <td><sub>Visakhapatnam, Andhra Pradesh, India</sub></td>
 </tr>
 <tr>
-<td align="right">710</td>
+<td align="right">711</td>
 <td><a href="https://github.com/Manisha6284Gupta"><img src="https://avatars.githubusercontent.com/u/140302444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manisha6284Gupta"><b>Manisha Gupta</b></a><br><sub>&#64;Manisha6284Gupta</sub></td>
 <td align="right"><b>504</b></td>
 <td align="right">93</td>
 <td><sub>Ludhiana</sub></td>
 </tr>
 <tr>
-<td align="right">711</td>
+<td align="right">712</td>
 <td><a href="https://github.com/DHURJATI-JS"><img src="https://avatars.githubusercontent.com/u/77923926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DHURJATI-JS"><b>Dhurjati Sharma</b></a><br><sub>&#64;DHURJATI-JS</sub></td>
 <td align="right"><b>504</b></td>
 <td align="right">26</td>
 <td><sub>india, panvel</sub></td>
 </tr>
 <tr>
-<td align="right">712</td>
+<td align="right">713</td>
 <td><a href="https://github.com/Anupam-dagar"><img src="https://avatars.githubusercontent.com/u/21174572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anupam-dagar"><b>Anupam Dagar</b></a><br><sub>&#64;Anupam-dagar</sub></td>
 <td align="right"><b>503</b></td>
 <td align="right">82</td>
 <td><sub>India</sub></td>
-</tr>
-<tr>
-<td align="right">713</td>
-<td><a href="https://github.com/Shrey113"><img src="https://avatars.githubusercontent.com/u/168445869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shrey113"><b>Shrey11&#95;</b></a><br><sub>&#64;Shrey113</sub></td>
-<td align="right"><b>502</b></td>
-<td align="right">10</td>
-<td><sub>Vadodara Gujarat India</sub></td>
 </tr>
 <tr>
 <td align="right">714</td>
@@ -6344,682 +6344,682 @@
 </tr>
 <tr>
 <td align="right">904</td>
+<td><a href="https://github.com/darshi1337"><img src="https://avatars.githubusercontent.com/u/122383401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darshi1337"><b>Priyadarshi Annupam</b></a><br><sub>&#64;darshi1337</sub></td>
+<td align="right"><b>429</b></td>
+<td align="right">0</td>
+<td><sub>Gurugram, Harayana</sub></td>
+</tr>
+<tr>
+<td align="right">905</td>
 <td><a href="https://github.com/palnabarun"><img src="https://avatars.githubusercontent.com/u/10010419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/palnabarun"><b>Nabarun Pal</b></a><br><sub>&#64;palnabarun</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">251</td>
 <td><sub>BLR &#124; India</sub></td>
 </tr>
 <tr>
-<td align="right">905</td>
+<td align="right">906</td>
 <td><a href="https://github.com/nishnik"><img src="https://avatars.githubusercontent.com/u/9252491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nishnik"><b>Nishant Nikhil</b></a><br><sub>&#64;nishnik</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">99</td>
 <td><sub>Bangalore, India</sub></td>
 </tr>
 <tr>
-<td align="right">906</td>
+<td align="right">907</td>
 <td><a href="https://github.com/yashk2000"><img src="https://avatars.githubusercontent.com/u/41234408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yashk2000"><b>Yash Khare</b></a><br><sub>&#64;yashk2000</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">58</td>
 <td><sub>Dehradun, India</sub></td>
 </tr>
 <tr>
-<td align="right">907</td>
+<td align="right">908</td>
 <td><a href="https://github.com/Sourabh-hulloli"><img src="https://avatars.githubusercontent.com/u/107364409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sourabh-hulloli"><b>Sourabh&#95;Hulloli</b></a><br><sub>&#64;Sourabh-hulloli</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">23</td>
 <td><sub>Bangalore</sub></td>
 </tr>
 <tr>
-<td align="right">908</td>
+<td align="right">909</td>
 <td><a href="https://github.com/AmanGtm92"><img src="https://avatars.githubusercontent.com/u/183970775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmanGtm92"><b>Aman Gautam</b></a><br><sub>&#64;AmanGtm92</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">15</td>
 <td><sub>Delhi NCR</sub></td>
 </tr>
 <tr>
-<td align="right">909</td>
+<td align="right">910</td>
 <td><a href="https://github.com/wajeshubham"><img src="https://avatars.githubusercontent.com/u/62889697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wajeshubham"><b>Shubham Waje</b></a><br><sub>&#64;wajeshubham</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">133</td>
 <td><sub>Mumbai</sub></td>
 </tr>
 <tr>
-<td align="right">910</td>
+<td align="right">911</td>
 <td><a href="https://github.com/Kashyapghodasara"><img src="https://avatars.githubusercontent.com/u/173711250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kashyapghodasara"><b>Kashyap Patel</b></a><br><sub>&#64;Kashyapghodasara</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">23</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">911</td>
+<td align="right">912</td>
 <td><a href="https://github.com/sai-sondarkar"><img src="https://avatars.githubusercontent.com/u/20568736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sai-sondarkar"><b>Saikiran Sondarkar</b></a><br><sub>&#64;sai-sondarkar</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">76</td>
 <td><sub>Mumbai</sub></td>
 </tr>
 <tr>
-<td align="right">912</td>
+<td align="right">913</td>
 <td><a href="https://github.com/ashokdey"><img src="https://avatars.githubusercontent.com/u/4851057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashokdey"><b>AD</b></a><br><sub>&#64;ashokdey</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">42</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">913</td>
+<td align="right">914</td>
 <td><a href="https://github.com/arunkudiyal"><img src="https://avatars.githubusercontent.com/u/37402172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arunkudiyal"><b>Arun Kudiyal</b></a><br><sub>&#64;arunkudiyal</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">96</td>
 <td><sub>Mumbai</sub></td>
 </tr>
 <tr>
-<td align="right">914</td>
+<td align="right">915</td>
 <td><a href="https://github.com/AndrewBastin"><img src="https://avatars.githubusercontent.com/u/9131943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewBastin"><b>Andrew Bastin</b></a><br><sub>&#64;AndrewBastin</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">76</td>
 <td><sub>Kochi, Kerala, India</sub></td>
 </tr>
 <tr>
-<td align="right">915</td>
+<td align="right">916</td>
 <td><a href="https://github.com/anubhavanonymous"><img src="https://avatars.githubusercontent.com/u/61369802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anubhavanonymous"><b>Anubhav Kashyap</b></a><br><sub>&#64;anubhavanonymous</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">23</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">916</td>
+<td align="right">917</td>
 <td><a href="https://github.com/carrycooldude"><img src="https://avatars.githubusercontent.com/u/41143496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carrycooldude"><b>Kartikey Rawat</b></a><br><sub>&#64;carrycooldude</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">120</td>
 <td><sub>Bangalore</sub></td>
 </tr>
 <tr>
-<td align="right">917</td>
+<td align="right">918</td>
 <td><a href="https://github.com/Akarshjha03"><img src="https://avatars.githubusercontent.com/u/129477999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akarshjha03"><b>AKARSH JHA</b></a><br><sub>&#64;Akarshjha03</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">44</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">918</td>
+<td align="right">919</td>
 <td><a href="https://github.com/aravindraj777"><img src="https://avatars.githubusercontent.com/u/128024101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aravindraj777"><b>Aravindraj R S</b></a><br><sub>&#64;aravindraj777</sub></td>
 <td align="right"><b>422</b></td>
 <td align="right">87</td>
 <td><sub>Bengaluru</sub></td>
 </tr>
 <tr>
-<td align="right">919</td>
+<td align="right">920</td>
 <td><a href="https://github.com/anoopkunchukuttan"><img src="https://avatars.githubusercontent.com/u/2256602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anoopkunchukuttan"><b>Anoop Kunchukuttan</b></a><br><sub>&#64;anoopkunchukuttan</sub></td>
 <td align="right"><b>422</b></td>
 <td align="right">62</td>
 <td><sub>Hyderabad, India</sub></td>
 </tr>
 <tr>
-<td align="right">920</td>
+<td align="right">921</td>
 <td><a href="https://github.com/puspalalnewar"><img src="https://avatars.githubusercontent.com/u/124796377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puspalalnewar"><b>Puspalal Newar</b></a><br><sub>&#64;puspalalnewar</sub></td>
 <td align="right"><b>422</b></td>
 <td align="right">57</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">921</td>
+<td align="right">922</td>
 <td><a href="https://github.com/Pradeep-Pandey13"><img src="https://avatars.githubusercontent.com/u/102240695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pradeep-Pandey13"><b>Pradeep Pandey</b></a><br><sub>&#64;Pradeep-Pandey13</sub></td>
 <td align="right"><b>422</b></td>
 <td align="right">21</td>
 <td><sub>New Delhi, India</sub></td>
 </tr>
 <tr>
-<td align="right">922</td>
+<td align="right">923</td>
 <td><a href="https://github.com/T-Stephen"><img src="https://avatars.githubusercontent.com/u/184392836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T-Stephen"><b>T. Stephen Raj</b></a><br><sub>&#64;T-Stephen</sub></td>
 <td align="right"><b>422</b></td>
 <td align="right">15</td>
 <td><sub>Student, Tamil Nadu, India</sub></td>
 </tr>
 <tr>
-<td align="right">923</td>
+<td align="right">924</td>
 <td><a href="https://github.com/Subhampreet"><img src="https://avatars.githubusercontent.com/u/61475220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Subhampreet"><b>Subhampreet Mohanty</b></a><br><sub>&#64;Subhampreet</sub></td>
 <td align="right"><b>421</b></td>
 <td align="right">95</td>
 <td><sub>Bangalore, India</sub></td>
 </tr>
 <tr>
-<td align="right">924</td>
+<td align="right">925</td>
 <td><a href="https://github.com/adityathakurxd"><img src="https://avatars.githubusercontent.com/u/53579386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adityathakurxd"><b>Aditya Thakur</b></a><br><sub>&#64;adityathakurxd</sub></td>
 <td align="right"><b>421</b></td>
 <td align="right">85</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">925</td>
+<td align="right">926</td>
 <td><a href="https://github.com/iArunava"><img src="https://avatars.githubusercontent.com/u/26242097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iArunava"><b>Arunava</b></a><br><sub>&#64;iArunava</sub></td>
 <td align="right"><b>421</b></td>
 <td align="right">83</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">926</td>
+<td align="right">927</td>
 <td><a href="https://github.com/oianmol"><img src="https://avatars.githubusercontent.com/u/4393101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oianmol"><b>Anmol Verma</b></a><br><sub>&#64;oianmol</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">96</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">927</td>
+<td align="right">928</td>
 <td><a href="https://github.com/iamdeepak199"><img src="https://avatars.githubusercontent.com/u/80276722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamdeepak199"><b>Deepak Bhardwaj</b></a><br><sub>&#64;iamdeepak199</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">54</td>
 <td><sub>New Delhi</sub></td>
 </tr>
 <tr>
-<td align="right">928</td>
+<td align="right">929</td>
 <td><a href="https://github.com/mohittahiliani"><img src="https://avatars.githubusercontent.com/u/3018687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohittahiliani"><b>Mohit P. Tahiliani</b></a><br><sub>&#64;mohittahiliani</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">13</td>
 <td><sub>Surathkal, Mangalore</sub></td>
 </tr>
 <tr>
-<td align="right">929</td>
+<td align="right">930</td>
 <td><a href="https://github.com/deepanrajm"><img src="https://avatars.githubusercontent.com/u/20812375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deepanrajm"><b>Deepan Raj</b></a><br><sub>&#64;deepanrajm</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">12</td>
 <td><sub>Chennai</sub></td>
 </tr>
 <tr>
-<td align="right">930</td>
+<td align="right">931</td>
 <td><a href="https://github.com/akashc777"><img src="https://avatars.githubusercontent.com/u/32003795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akashc777"><b>Akash Hadagali</b></a><br><sub>&#64;akashc777</sub></td>
 <td align="right"><b>419</b></td>
 <td align="right">74</td>
 <td><sub>Bangalore, India</sub></td>
 </tr>
 <tr>
-<td align="right">931</td>
+<td align="right">932</td>
 <td><a href="https://github.com/aasemquazi"><img src="https://avatars.githubusercontent.com/u/17137868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aasemquazi"><b>Aasem Quazi</b></a><br><sub>&#64;aasemquazi</sub></td>
 <td align="right"><b>419</b></td>
 <td align="right">15</td>
 <td><sub>Aurangabad</sub></td>
 </tr>
 <tr>
-<td align="right">932</td>
+<td align="right">933</td>
 <td><a href="https://github.com/sanket-25"><img src="https://avatars.githubusercontent.com/u/49972214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanket-25"><b>Sanket Dhuri</b></a><br><sub>&#64;sanket-25</sub></td>
 <td align="right"><b>418</b></td>
 <td align="right">52</td>
 <td><sub>Mumbai, Maharastra</sub></td>
 </tr>
 <tr>
-<td align="right">933</td>
+<td align="right">934</td>
 <td><a href="https://github.com/alexcj10"><img src="https://avatars.githubusercontent.com/u/165362746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcj10"><b>Alex Joshva</b></a><br><sub>&#64;alexcj10</sub></td>
 <td align="right"><b>418</b></td>
 <td align="right">14</td>
 <td><sub>Mumbai, India</sub></td>
 </tr>
 <tr>
-<td align="right">934</td>
+<td align="right">935</td>
 <td><a href="https://github.com/geekysrm"><img src="https://avatars.githubusercontent.com/u/10224804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geekysrm"><b>Soumya Ranjan Mohanty</b></a><br><sub>&#64;geekysrm</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">150</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">935</td>
+<td align="right">936</td>
 <td><a href="https://github.com/techwithbhavya"><img src="https://avatars.githubusercontent.com/u/84725791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techwithbhavya"><b>Bhavya Sachdeva</b></a><br><sub>&#64;techwithbhavya</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">95</td>
 <td><sub>Bengaluru, India</sub></td>
 </tr>
 <tr>
-<td align="right">936</td>
+<td align="right">937</td>
 <td><a href="https://github.com/Ramraghul"><img src="https://avatars.githubusercontent.com/u/99129324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ramraghul"><b>Raghul</b></a><br><sub>&#64;Ramraghul</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">90</td>
 <td><sub>Bengaluru, Karnataka, India</sub></td>
 </tr>
 <tr>
-<td align="right">937</td>
+<td align="right">938</td>
 <td><a href="https://github.com/yogsec"><img src="https://avatars.githubusercontent.com/u/69685878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yogsec"><b>Abhinav Singwal</b></a><br><sub>&#64;yogsec</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">28</td>
 <td><sub>Meerut, Uttar Pradesh, India</sub></td>
 </tr>
 <tr>
-<td align="right">938</td>
+<td align="right">939</td>
 <td><a href="https://github.com/rairoshni2005"><img src="https://avatars.githubusercontent.com/u/154725729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rairoshni2005"><b>Roshni Rai</b></a><br><sub>&#64;rairoshni2005</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">16</td>
 <td><sub>Kharghar</sub></td>
 </tr>
 <tr>
-<td align="right">939</td>
+<td align="right">940</td>
 <td><a href="https://github.com/YashKumarVerma"><img src="https://avatars.githubusercontent.com/u/14032427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YashKumarVerma"><b>Yash Kumar Verma</b></a><br><sub>&#64;YashKumarVerma</sub></td>
 <td align="right"><b>416</b></td>
 <td align="right">253</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">940</td>
+<td align="right">941</td>
 <td><a href="https://github.com/rsamwilson2323-cloud"><img src="https://avatars.githubusercontent.com/u/242567173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rsamwilson2323-cloud"><b>Sam Wilson</b></a><br><sub>&#64;rsamwilson2323-cloud</sub></td>
 <td align="right"><b>416</b></td>
 <td align="right">217</td>
 <td><sub>coimbatore</sub></td>
 </tr>
 <tr>
-<td align="right">941</td>
+<td align="right">942</td>
 <td><a href="https://github.com/SunitRoy2703"><img src="https://avatars.githubusercontent.com/u/67560900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SunitRoy2703"><b>Sunit Roy</b></a><br><sub>&#64;SunitRoy2703</sub></td>
 <td align="right"><b>416</b></td>
 <td align="right">213</td>
 <td><sub>Kolkata, India</sub></td>
 </tr>
 <tr>
-<td align="right">942</td>
+<td align="right">943</td>
 <td><a href="https://github.com/adil-shabab"><img src="https://avatars.githubusercontent.com/u/101416092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adil-shabab"><b>Adil Shabab</b></a><br><sub>&#64;adil-shabab</sub></td>
 <td align="right"><b>416</b></td>
 <td align="right">91</td>
 <td><sub>Bangalore</sub></td>
 </tr>
 <tr>
-<td align="right">943</td>
+<td align="right">944</td>
 <td><a href="https://github.com/plibither8"><img src="https://avatars.githubusercontent.com/u/31861755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plibither8"><b>Mihir Chaturvedi</b></a><br><sub>&#64;plibither8</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">96</td>
 <td><sub>New Delhi, India</sub></td>
 </tr>
 <tr>
-<td align="right">944</td>
+<td align="right">945</td>
 <td><a href="https://github.com/tstreamDOTh"><img src="https://avatars.githubusercontent.com/u/11137394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tstreamDOTh"><b>T Thiyagaraj</b></a><br><sub>&#64;tstreamDOTh</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">90</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">945</td>
+<td align="right">946</td>
 <td><a href="https://github.com/jjnanthakumar"><img src="https://avatars.githubusercontent.com/u/46053893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjnanthakumar"><b>Nanthakumar J J</b></a><br><sub>&#64;jjnanthakumar</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">67</td>
 <td><sub>Chennai, TamilNadu</sub></td>
 </tr>
 <tr>
-<td align="right">946</td>
+<td align="right">947</td>
 <td><a href="https://github.com/Aakibgithuber"><img src="https://avatars.githubusercontent.com/u/101191261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aakibgithuber"><b>Aakib khan</b></a><br><sub>&#64;Aakibgithuber</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">51</td>
 <td><sub>Faridabad , India</sub></td>
 </tr>
 <tr>
-<td align="right">947</td>
+<td align="right">948</td>
 <td><a href="https://github.com/Jhakailash"><img src="https://avatars.githubusercontent.com/u/99971829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jhakailash"><b>kailash jha</b></a><br><sub>&#64;Jhakailash</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">37</td>
 <td><sub>Kolkata , India</sub></td>
 </tr>
 <tr>
-<td align="right">948</td>
+<td align="right">949</td>
 <td><a href="https://github.com/GURPREETKAURJETHRA"><img src="https://avatars.githubusercontent.com/u/100081334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GURPREETKAURJETHRA"><b>Gurpreet Kaur</b></a><br><sub>&#64;GURPREETKAURJETHRA</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">370</td>
 <td><sub>Ahmedabad, Gujarat</sub></td>
 </tr>
 <tr>
-<td align="right">949</td>
+<td align="right">950</td>
 <td><a href="https://github.com/himanshu-dixit"><img src="https://avatars.githubusercontent.com/u/6849438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/himanshu-dixit"><b>Himanshu Dixit</b></a><br><sub>&#64;himanshu-dixit</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">106</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">950</td>
+<td align="right">951</td>
 <td><a href="https://github.com/tusharnankani"><img src="https://avatars.githubusercontent.com/u/61280281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tusharnankani"><b>Tushar Nankani</b></a><br><sub>&#64;tusharnankani</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">70</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">951</td>
+<td align="right">952</td>
 <td><a href="https://github.com/erravimishracse1"><img src="https://avatars.githubusercontent.com/u/20433967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erravimishracse1"><b>RAVI MISHRA</b></a><br><sub>&#64;erravimishracse1</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">22</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">952</td>
+<td align="right">953</td>
 <td><a href="https://github.com/himanshu007-creator"><img src="https://avatars.githubusercontent.com/u/65963997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/himanshu007-creator"><b>Himanshu</b></a><br><sub>&#64;himanshu007-creator</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">143</td>
 <td><sub>Punjab &#91; INDIA &#93;</sub></td>
 </tr>
 <tr>
-<td align="right">953</td>
+<td align="right">954</td>
 <td><a href="https://github.com/divyanshu013"><img src="https://avatars.githubusercontent.com/u/6682655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divyanshu013"><b>Divyanshu Maithani</b></a><br><sub>&#64;divyanshu013</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">46</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">954</td>
+<td align="right">955</td>
 <td><a href="https://github.com/Tanishka-dev"><img src="https://avatars.githubusercontent.com/u/95072469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tanishka-dev"><b>Tanishka Yadav</b></a><br><sub>&#64;Tanishka-dev</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">36</td>
 <td><sub>Greater Noida</sub></td>
 </tr>
 <tr>
-<td align="right">955</td>
+<td align="right">956</td>
 <td><a href="https://github.com/yuvrajnode"><img src="https://avatars.githubusercontent.com/u/127673251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuvrajnode"><b>Yuvraj Singh</b></a><br><sub>&#64;yuvrajnode</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">32</td>
 <td><sub>Uttarakhand, India</sub></td>
 </tr>
 <tr>
-<td align="right">956</td>
+<td align="right">957</td>
 <td><a href="https://github.com/Akshayrane848"><img src="https://avatars.githubusercontent.com/u/105929244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akshayrane848"><b>AKSHAY RANE</b></a><br><sub>&#64;Akshayrane848</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">14</td>
 <td><sub>Mumbai , Maharashtra</sub></td>
 </tr>
 <tr>
-<td align="right">957</td>
+<td align="right">958</td>
 <td><a href="https://github.com/pksunkara"><img src="https://avatars.githubusercontent.com/u/174703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pksunkara"><b>Pavan K Sunkara</b></a><br><sub>&#64;pksunkara</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">13</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">958</td>
+<td align="right">959</td>
 <td><a href="https://github.com/sauryakapoor"><img src="https://avatars.githubusercontent.com/u/299828496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sauryakapoor"><b>Saurya Kapoor</b></a><br><sub>&#64;sauryakapoor</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">5</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">959</td>
+<td align="right">960</td>
 <td><a href="https://github.com/Mirzaazmath"><img src="https://avatars.githubusercontent.com/u/96089446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirzaazmath"><b>Mirza Azmathullah baig</b></a><br><sub>&#64;Mirzaazmath</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">239</td>
 <td><sub>hyderabad, India</sub></td>
 </tr>
 <tr>
-<td align="right">960</td>
+<td align="right">961</td>
 <td><a href="https://github.com/codingmastr"><img src="https://avatars.githubusercontent.com/u/63731974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codingmastr"><b>Tarun Kaushik</b></a><br><sub>&#64;codingmastr</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">92</td>
 <td><sub>Uttar Pradesh, India</sub></td>
 </tr>
 <tr>
-<td align="right">961</td>
+<td align="right">962</td>
 <td><a href="https://github.com/Abhayprince"><img src="https://avatars.githubusercontent.com/u/46496449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abhayprince"><b>Abhay Prince</b></a><br><sub>&#64;Abhayprince</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">88</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">962</td>
+<td align="right">963</td>
 <td><a href="https://github.com/sarwarbeing-ai"><img src="https://avatars.githubusercontent.com/u/59738573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarwarbeing-ai"><b>Sarwar Alam</b></a><br><sub>&#64;sarwarbeing-ai</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">50</td>
 <td><sub>Gurgaon,Haryana,India</sub></td>
 </tr>
 <tr>
-<td align="right">963</td>
+<td align="right">964</td>
 <td><a href="https://github.com/ARUNAGIRINATHAN-K"><img src="https://avatars.githubusercontent.com/u/167340745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ARUNAGIRINATHAN-K"><b>ARUNAGIRINATHAN&#95;K</b></a><br><sub>&#64;ARUNAGIRINATHAN-K</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">41</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">964</td>
+<td align="right">965</td>
 <td><a href="https://github.com/mitulgolakiya"><img src="https://avatars.githubusercontent.com/u/1908535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitulgolakiya"><b>Mitul Golakiya</b></a><br><sub>&#64;mitulgolakiya</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">24</td>
 <td><sub>Surat, India.</sub></td>
 </tr>
 <tr>
-<td align="right">965</td>
+<td align="right">966</td>
 <td><a href="https://github.com/souravkl11"><img src="https://avatars.githubusercontent.com/u/87891508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/souravkl11"><b>Sourav</b></a><br><sub>&#64;souravkl11</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">17</td>
 <td><sub>Kozhikode, Kerala, India</sub></td>
 </tr>
 <tr>
-<td align="right">966</td>
+<td align="right">967</td>
 <td><a href="https://github.com/mlpao500"><img src="https://avatars.githubusercontent.com/u/95065745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mlpao500"><b>Lungoupao Khongsai</b></a><br><sub>&#64;mlpao500</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">14</td>
 <td><sub>Churachandpur, Manipur, India</sub></td>
 </tr>
 <tr>
-<td align="right">967</td>
+<td align="right">968</td>
 <td><a href="https://github.com/ajayyadavexpo"><img src="https://avatars.githubusercontent.com/u/36995310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajayyadavexpo"><b>Ajay yadav</b></a><br><sub>&#64;ajayyadavexpo</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">99</td>
 <td><sub>New Delhi,India</sub></td>
 </tr>
 <tr>
-<td align="right">968</td>
+<td align="right">969</td>
 <td><a href="https://github.com/satu0king"><img src="https://avatars.githubusercontent.com/u/2092958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/satu0king"><b>Satvik Ramaprasad</b></a><br><sub>&#64;satu0king</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">46</td>
 <td><sub>Bangalore</sub></td>
 </tr>
 <tr>
-<td align="right">969</td>
+<td align="right">970</td>
 <td><a href="https://github.com/dheerajkotwani"><img src="https://avatars.githubusercontent.com/u/44086235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dheerajkotwani"><b>Dheeraj Kotwani</b></a><br><sub>&#64;dheerajkotwani</sub></td>
 <td align="right"><b>410</b></td>
 <td align="right">81</td>
 <td><sub>Noida, India</sub></td>
 </tr>
 <tr>
-<td align="right">970</td>
+<td align="right">971</td>
 <td><a href="https://github.com/Aoudumber-Bade"><img src="https://avatars.githubusercontent.com/u/105865111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aoudumber-Bade"><b>Aoudumber Bade</b></a><br><sub>&#64;Aoudumber-Bade</sub></td>
 <td align="right"><b>410</b></td>
 <td align="right">78</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">971</td>
+<td align="right">972</td>
 <td><a href="https://github.com/avipatilpro"><img src="https://avatars.githubusercontent.com/u/67785446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avipatilpro"><b>Avishkar Patil</b></a><br><sub>&#64;avipatilpro</sub></td>
 <td align="right"><b>410</b></td>
 <td align="right">8</td>
 <td><sub>Maharashtra, India</sub></td>
 </tr>
 <tr>
-<td align="right">972</td>
+<td align="right">973</td>
 <td><a href="https://github.com/vivmagarwal"><img src="https://avatars.githubusercontent.com/u/34507994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vivmagarwal"><b>Vivek M Agarwal</b></a><br><sub>&#64;vivmagarwal</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">248</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">973</td>
+<td align="right">974</td>
+<td><a href="https://github.com/rix4uni"><img src="https://avatars.githubusercontent.com/u/72344025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rix4uni"><b>Bhagirath Saxena</b></a><br><sub>&#64;rix4uni</sub></td>
+<td align="right"><b>408</b></td>
+<td align="right">183</td>
+<td><sub>India</sub></td>
+</tr>
+<tr>
+<td align="right">975</td>
 <td><a href="https://github.com/SachinCoder1"><img src="https://avatars.githubusercontent.com/u/98685642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SachinCoder1"><b>Sachin Gurjar</b></a><br><sub>&#64;SachinCoder1</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">103</td>
 <td><sub>INDIA</sub></td>
 </tr>
 <tr>
-<td align="right">974</td>
+<td align="right">976</td>
 <td><a href="https://github.com/keshav-exe"><img src="https://avatars.githubusercontent.com/u/66216666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keshav-exe"><b>Keshav Bagaade</b></a><br><sub>&#64;keshav-exe</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">31</td>
 <td><sub>Hyderabad, India</sub></td>
 </tr>
 <tr>
-<td align="right">975</td>
+<td align="right">977</td>
 <td><a href="https://github.com/ashitaprasad"><img src="https://avatars.githubusercontent.com/u/1382619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashitaprasad"><b>Ashita Prasad</b></a><br><sub>&#64;ashitaprasad</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">23</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
-<td align="right">976</td>
+<td align="right">978</td>
 <td><a href="https://github.com/ft-mammoo"><img src="https://avatars.githubusercontent.com/u/150529462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ft-mammoo"><b>Muhammed</b></a><br><sub>&#64;ft-mammoo</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">20</td>
 <td><sub>Kerala,India</sub></td>
 </tr>
 <tr>
-<td align="right">977</td>
+<td align="right">979</td>
 <td><a href="https://github.com/rohan-kulkarni-25"><img src="https://avatars.githubusercontent.com/u/76584243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohan-kulkarni-25"><b>Rohan Kulkarni</b></a><br><sub>&#64;rohan-kulkarni-25</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">219</td>
 <td><sub>Bengaluru, India</sub></td>
 </tr>
 <tr>
-<td align="right">978</td>
-<td><a href="https://github.com/rix4uni"><img src="https://avatars.githubusercontent.com/u/72344025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rix4uni"><b>Bhagirath Saxena</b></a><br><sub>&#64;rix4uni</sub></td>
-<td align="right"><b>407</b></td>
-<td align="right">183</td>
-<td><sub>India</sub></td>
-</tr>
-<tr>
-<td align="right">979</td>
+<td align="right">980</td>
 <td><a href="https://github.com/amitmerchant1990"><img src="https://avatars.githubusercontent.com/u/3647841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amitmerchant1990"><b>Amit Merchant</b></a><br><sub>&#64;amitmerchant1990</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">174</td>
 <td><sub>Surat, Gujarat, India.</sub></td>
 </tr>
 <tr>
-<td align="right">980</td>
+<td align="right">981</td>
 <td><a href="https://github.com/Abhishekmamidi123"><img src="https://avatars.githubusercontent.com/u/23002214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abhishekmamidi123"><b>Abhishekmamidi</b></a><br><sub>&#64;Abhishekmamidi123</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">71</td>
 <td><sub>Bengaluru</sub></td>
 </tr>
 <tr>
-<td align="right">981</td>
+<td align="right">982</td>
 <td><a href="https://github.com/alxn787"><img src="https://avatars.githubusercontent.com/u/123920676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alxn787"><b>Alen Abraham</b></a><br><sub>&#64;alxn787</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">71</td>
 <td><sub>Trivandrum, Kerala</sub></td>
 </tr>
 <tr>
-<td align="right">982</td>
+<td align="right">983</td>
 <td><a href="https://github.com/ramsrigouthamg"><img src="https://avatars.githubusercontent.com/u/1754080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramsrigouthamg"><b>Ramsri Goutham Golla</b></a><br><sub>&#64;ramsrigouthamg</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">66</td>
 <td><sub>Hyderabad, India</sub></td>
 </tr>
 <tr>
-<td align="right">983</td>
+<td align="right">984</td>
 <td><a href="https://github.com/GauravKesh"><img src="https://avatars.githubusercontent.com/u/98611148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GauravKesh"><b>Gaurav Kesh Roushan</b></a><br><sub>&#64;GauravKesh</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">56</td>
 <td><sub>Bengaluru, India</sub></td>
 </tr>
 <tr>
-<td align="right">984</td>
+<td align="right">985</td>
 <td><a href="https://github.com/whyorean"><img src="https://avatars.githubusercontent.com/u/21051221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whyorean"><b>Rahul Kumar Patel</b></a><br><sub>&#64;whyorean</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">17</td>
 <td><sub>Bengaluru</sub></td>
 </tr>
 <tr>
-<td align="right">985</td>
+<td align="right">986</td>
 <td><a href="https://github.com/nidhinjs"><img src="https://avatars.githubusercontent.com/u/254035488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nidhinjs"><b>Nidhin Joseph Nelson</b></a><br><sub>&#64;nidhinjs</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">7</td>
 <td><sub>Bangalore, India</sub></td>
 </tr>
 <tr>
-<td align="right">986</td>
+<td align="right">987</td>
 <td><a href="https://github.com/deeptesh-rout"><img src="https://avatars.githubusercontent.com/u/153610471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deeptesh-rout"><b>DEEPTESH ROUT</b></a><br><sub>&#64;deeptesh-rout</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">739</td>
 <td><sub>Odisha ,India</sub></td>
 </tr>
 <tr>
-<td align="right">987</td>
+<td align="right">988</td>
 <td><a href="https://github.com/chsasank"><img src="https://avatars.githubusercontent.com/u/9305875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chsasank"><b>Sasank Chilamkurthy</b></a><br><sub>&#64;chsasank</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">108</td>
 <td><sub>Bengaluru</sub></td>
 </tr>
 <tr>
-<td align="right">988</td>
+<td align="right">989</td>
 <td><a href="https://github.com/mdsaban"><img src="https://avatars.githubusercontent.com/u/45597394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdsaban"><b>Md Saban</b></a><br><sub>&#64;mdsaban</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">17</td>
 <td><sub>Bengaluru, India</sub></td>
 </tr>
 <tr>
-<td align="right">989</td>
+<td align="right">990</td>
 <td><a href="https://github.com/ShivamDatainSight"><img src="https://avatars.githubusercontent.com/u/110656266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShivamDatainSight"><b>✨Shivam Choudhary</b></a><br><sub>&#64;ShivamDatainSight</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">11</td>
 <td><sub>New Delhi, India</sub></td>
 </tr>
 <tr>
-<td align="right">990</td>
+<td align="right">991</td>
 <td><a href="https://github.com/pwlive"><img src="https://avatars.githubusercontent.com/u/123061119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwlive"><b>PW Skills</b></a><br><sub>&#64;pwlive</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">3</td>
 <td><sub>Bengaluru, Karnataka</sub></td>
 </tr>
 <tr>
-<td align="right">991</td>
+<td align="right">992</td>
 <td><a href="https://github.com/thatbeautifuldream"><img src="https://avatars.githubusercontent.com/u/28717686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thatbeautifuldream"><b>Milind Mishra</b></a><br><sub>&#64;thatbeautifuldream</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">413</td>
 <td><sub>Bangalore, India</sub></td>
 </tr>
 <tr>
-<td align="right">992</td>
+<td align="right">993</td>
 <td><a href="https://github.com/viperadnan-git"><img src="https://avatars.githubusercontent.com/u/60497650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viperadnan-git"><b>Adnan Ahmad</b></a><br><sub>&#64;viperadnan-git</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">77</td>
 <td><sub>New Delhi, India</sub></td>
 </tr>
 <tr>
-<td align="right">993</td>
+<td align="right">994</td>
 <td><a href="https://github.com/dev-aniketj"><img src="https://avatars.githubusercontent.com/u/81229551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-aniketj"><b>Aniket Jain</b></a><br><sub>&#64;dev-aniketj</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">72</td>
 <td><sub>Ajmer, Rajasthan, India</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
+<td align="right">995</td>
 <td><a href="https://github.com/ivin-titus"><img src="https://avatars.githubusercontent.com/u/134951414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivin-titus"><b>Ivin Titus</b></a><br><sub>&#64;ivin-titus</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">26</td>
 <td><sub>Kerala, India</sub></td>
 </tr>
 <tr>
-<td align="right">995</td>
+<td align="right">996</td>
 <td><a href="https://github.com/Jaish19"><img src="https://avatars.githubusercontent.com/u/30567106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jaish19"><b>Jai Ganesh Suresh</b></a><br><sub>&#64;Jaish19</sub></td>
 <td align="right"><b>404</b></td>
 <td align="right">44</td>
 <td><sub>Chennai</sub></td>
 </tr>
 <tr>
-<td align="right">996</td>
+<td align="right">997</td>
 <td><a href="https://github.com/khyatiagrawal-2025"><img src="https://avatars.githubusercontent.com/u/261451516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khyatiagrawal-2025"><b>Khyati Agrawal</b></a><br><sub>&#64;khyatiagrawal-2025</sub></td>
 <td align="right"><b>404</b></td>
 <td align="right">18</td>
 <td><sub>Uttar Pradesh, India 🇮🇳</sub></td>
 </tr>
 <tr>
-<td align="right">997</td>
+<td align="right">998</td>
 <td><a href="https://github.com/Anandgupta09070"><img src="https://avatars.githubusercontent.com/u/101396215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anandgupta09070"><b>Anand Kumar Gupta</b></a><br><sub>&#64;Anandgupta09070</sub></td>
 <td align="right"><b>403</b></td>
 <td align="right">23</td>
 <td><sub>Bengaluru</sub></td>
 </tr>
 <tr>
-<td align="right">998</td>
+<td align="right">999</td>
 <td><a href="https://github.com/kothariji"><img src="https://avatars.githubusercontent.com/u/60866749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kothariji"><b>Dhruv Kothari</b></a><br><sub>&#64;kothariji</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">183</td>
 <td><sub>Bengaluru</sub></td>
 </tr>
 <tr>
-<td align="right">999</td>
+<td align="right">1000</td>
 <td><a href="https://github.com/msasikanth"><img src="https://avatars.githubusercontent.com/u/6140516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msasikanth"><b>Sasikanth</b></a><br><sub>&#64;msasikanth</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">114</td>
 <td><sub>Vijayawada, India</sub></td>
-</tr>
-<tr>
-<td align="right">1000</td>
-<td><a href="https://github.com/suFi7867"><img src="https://avatars.githubusercontent.com/u/103633586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suFi7867"><b>Sufiyan Shaikh</b></a><br><sub>&#64;suFi7867</sub></td>
-<td align="right"><b>402</b></td>
-<td align="right">63</td>
-<td><sub>Sangamner, Maharashtra</sub></td>
 </tr>
 </tbody>
 </table>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,990 attributed developers are tracked; the cutoff is 402 followers.
+- Organizations are excluded. 1,995 attributed developers are tracked; the cutoff is 402 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

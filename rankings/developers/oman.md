@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/Arman170616"><img src="https://avatars.githubusercontent.com/u/64675035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arman170616"><b>Arman Hossain</b></a><br><sub>&#64;Arman170616</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">206</td>
+<td align="right">207</td>
 <td><sub>Salalah, Oman</sub></td>
 </tr>
 <tr>

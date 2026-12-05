@@ -774,7 +774,7 @@
 <td align="right">108</td>
 <td><a href="https://github.com/junjun567567"><img src="https://avatars.githubusercontent.com/u/86179353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/junjun567567"><b>Shona Schroeder</b></a><br><sub>&#64;junjun567567</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><sub>810 ,McDermott Neck ,Sonborough ,Missouri ,New…</sub></td>
 </tr>
 <tr>

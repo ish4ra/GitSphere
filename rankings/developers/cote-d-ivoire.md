@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **406** | 26 Nov 2026 | <a href="../../data/developers/CI.json">JSON</a> |
+| 🟡 Provisional | **406** | 27 Nov 2026 | <a href="../../data/developers/CI.json">JSON</a> |
 
 </div>
 
@@ -485,17 +485,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/cheznousdevgroup"><img src="https://avatars.githubusercontent.com/u/122475519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheznousdevgroup"><b>Othniel Gnimassou</b></a><br><sub>&#64;cheznousdevgroup</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">43</td>
-<td><sub>côte d&#39;ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/itsketii"><img src="https://avatars.githubusercontent.com/u/260279161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsketii"><b>Kouadio Ketsia Marie-Aude Affoua</b></a><br><sub>&#64;itsketii</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">29</td>
 <td><sub>Grand-Bassam, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/cheznousdevgroup"><img src="https://avatars.githubusercontent.com/u/122475519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheznousdevgroup"><b>Othniel Gnimassou</b></a><br><sub>&#64;cheznousdevgroup</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">24</td>
+<td><sub>côte d&#39;ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 02 Dec 2026 | <a href="../data/AL.json">JSON</a> |
+| 🟡 Provisional | **28** | 02 Dec 2026 | <a href="../data/AL.json">JSON</a> |
 
 </div>
 
@@ -210,6 +210,13 @@
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/tiktok-autouploader"><b>redianmarku/tiktok-autouploader</b></a><br><sub>A python script that can automatically upload in Tiktok.</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">46</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -218,8 +225,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 149 stars; 27 attributed candidates are tracked.
-- 5 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 126 stars; 28 attributed candidates are tracked.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

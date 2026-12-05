@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 02 Dec 2026 | <a href="../data/PA.json">JSON</a> |
+| 🟡 Provisional | **9** | 02 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
 
@@ -70,6 +70,20 @@
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/Mkv-Quicklook"><b>Oil3/Mkv-Quicklook</b></a><br><sub>Update November 3rd 2025: free macOS plugin to play mkv movies in Quick Look Preview.</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/rhenriquez28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhenriquez28/trpc-client-devtools"><b>rhenriquez28/trpc-client-devtools</b></a><br><sub>An unofficial browser extension for inspecting queries, mutations and subscriptions in your tRPC app</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -78,8 +92,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 157 stars; 7 attributed candidates are tracked.
-- 56 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 125 stars; 9 attributed candidates are tracked.
+- 54 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

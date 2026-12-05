@@ -228,7 +228,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/alekzandev"><img src="https://avatars.githubusercontent.com/u/35435216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alekzandev"><b>Aleksandr Vallejo-Sánchez</b></a><br><sub>&#64;alekzandev</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>

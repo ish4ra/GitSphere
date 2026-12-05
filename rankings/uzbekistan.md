@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **54** | 02 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **57** | 02 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -399,6 +399,27 @@
 <td align="right">14</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/selectel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selectel/yawndb"><b>selectel/yawndb</b></a><br><sub>In-memory circular array database</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">12</td>
+<td>Erlang</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/aislam23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aislam23/links"><b>aislam23/links</b></a><br><sub>Набор самых необходимых программ, сервисов и ссылок для работы. Вы можете дополнять репозиторий полезными ссылками чере…</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">106</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/sozo"><b>professorDeveloper/sozo</b></a><br><sub>Sozo focuses on a cinematic mobile experience: fast browsing, clean visuals, smooth playback, and a layout that feels m…</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">17</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -407,8 +428,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 130 stars; 54 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 129 stars; 57 attributed candidates are tracked.
+- 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

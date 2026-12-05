@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **83** | 02 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **87** | 02 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -602,6 +602,34 @@
 <td align="right">29</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/0x92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x92/G.A.T.E-Research"><b>0x92/G.A.T.E-Research</b></a><br><sub>a research study dedicated about the G.A.T.E program and its occult connections</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">10</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/walletsrecovery.org"><b>nvk/walletsrecovery.org</b></a><br><sub>Information about wallet defaults for external recovery</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">97</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/SevenworksDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SevenworksDev/stop-using-this"><b>SevenworksDev/stop-using-this</b></a><br><sub>🚀 tProxy &#124; Working unblocker for schools worldwide.</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">852</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/touero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/touero/opsariichthys-bidens"><b>touero/opsariichthys-bidens</b></a><br><sub>Building a Basic Information API for Chinese National Universities in the Handheld College Entrance Examination Based o…</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -610,7 +638,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 132 stars; 83 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 124 stars; 87 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

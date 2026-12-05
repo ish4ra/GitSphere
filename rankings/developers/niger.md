@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/AjayiMike"><img src="https://avatars.githubusercontent.com/u/48073701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AjayiMike"><b>Ajayi Adekunle Michael</b></a><br><sub>&#64;AjayiMike</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">100</td>
 <td><sub>Abuja, Federal Capital Territory, Nigera</sub></td>
 </tr>
@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akaletekoffilevis"><b>akaletekoffilevis</b></a><br><sub>&#64;akaletekoffilevis</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">83</td>
+<td align="right"><b>63</b></td>
+<td align="right">82</td>
 <td><sub>Niger / Niamey</sub></td>
 </tr>
 <tr>

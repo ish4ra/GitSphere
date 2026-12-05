@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **59** | 02 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **61** | 02 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -434,6 +434,20 @@
 <td align="right">237</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/buildcache-action"><b>mikehardy/buildcache-action</b></a> <sub>archived</sub><br><sub>GitHub Action to install and configure buildcache for faster compilation</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/jreyesr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jreyesr/n8n-nodes-tesseractjs"><b>jreyesr/n8n-nodes-tesseractjs</b></a><br><sub>A N8N node that exposes the Tesseract OCR engine for converting images to text</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">29</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -442,8 +456,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 134 stars; 59 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 126 stars; 61 attributed candidates are tracked.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

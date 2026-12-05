@@ -53,19 +53,19 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lenuswalker"><img src="https://avatars.githubusercontent.com/u/30915168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lenuswalker"><b>Lenus Walker</b></a><br><sub>&#64;lenuswalker · 2 followers</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">81</td>
 <td align="right">6</td>
 <td align="right">0</td>
-<td align="right">12</td>
+<td align="right">13</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/rubenlagus"><img src="https://avatars.githubusercontent.com/u/2874352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenlagus"><b>Ruben Bermudez</b></a><br><sub>&#64;rubenlagus · 667 followers</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">58</td>
-<td align="right">21</td>
-<td align="right">20</td>
+<td align="right">22</td>
+<td align="right">23</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -98,8 +98,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jpineroberbel"><img src="https://avatars.githubusercontent.com/u/8781623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpineroberbel"><b>Jose Piñero</b></a><br><sub>&#64;jpineroberbel · 214 followers</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">50</td>
+<td align="right"><b>63</b></td>
+<td align="right">52</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/al-latte"><img src="https://avatars.githubusercontent.com/u/90575629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al-latte"><b>Karlisha Roberts</b></a><br><sub>&#64;al-latte · 24 followers</sub></td>
+<td><a href="https://github.com/al-latte"><img src="https://avatars.githubusercontent.com/u/90575629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al-latte"><b>Karlisha Roberts</b></a><br><sub>&#64;al-latte · 23 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">20</td>
 <td align="right">1</td>

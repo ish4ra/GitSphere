@@ -157,8 +157,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/vzool"><img src="https://avatars.githubusercontent.com/u/4952736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vzool"><b>Abdelaziz Elrashed</b></a><br><sub>&#64;vzool</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">495</td>
+<td align="right"><b>62</b></td>
+<td align="right">494</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>

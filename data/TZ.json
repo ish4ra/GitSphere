@@ -5,7 +5,7 @@
 "country": {"code":"TZ","name":"Tanzania","slug":"tanzania"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":134,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":99,"candidates":36,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":145,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":134,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":36,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":145,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzcyNzI1NDQ=","name":"3DTilesRendererJS","nameWithOwner":"NASA-AMMOS/3DTilesRendererJS","url":"https://github.com/NASA-AMMOS/3DTilesRendererJS","description":"Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f","stars":2552,"forks":437,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2020-01-30T17:59:39Z","pushedAt":"2026-11-29T05:34:23Z","archived":false,"owner":{"login":"NASA-AMMOS","name":"NASA Advanced Multi-Mission Operations System","type":"Organization","url":"https://github.com/NASA-AMMOS","location":"NASA","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk0MjU3MzE3MA==","name":"utron","nameWithOwner":"gernest/utron","url":"https://github.com/gernest/utron","description":"A lightweight MVC framework for Go(Golang)","stars":2211,"forks":145,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2015-09-16T07:55:54Z","pushedAt":"2018-10-28T20:04:59Z","archived":true,"owner":{"login":"gernest","name":"Geofrey Ernest","type":"User","url":"https://github.com/gernest","location":"Arusha, Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-03"},
@@ -44,8 +44,8 @@
   {"rank":35,"id":"R_kgDOGbTLww","name":"plandev","nameWithOwner":"NASA-AMMOS/plandev","url":"https://github.com/NASA-AMMOS/plandev","description":"PlanDev - A software framework for modeling spacecraft.","stars":135,"forks":35,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2021-11-23T22:59:16Z","pushedAt":"2026-12-04T22:07:04Z","archived":false,"owner":{"login":"NASA-AMMOS","name":"NASA Advanced Multi-Mission Operations System","type":"Organization","url":"https://github.com/NASA-AMMOS","location":"NASA","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
   {"rank":36,"id":"MDEwOlJlcG9zaXRvcnk1MDc0OTkyNA==","name":"alien","nameWithOwner":"gernest/alien","url":"https://github.com/gernest/alien","description":"A lightweight and fast http router from outer space","stars":134,"forks":15,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2016-01-30T23:23:10Z","pushedAt":"2024-03-24T14:59:06Z","archived":false,"owner":{"login":"gernest","name":"Geofrey Ernest","type":"User","url":"https://github.com/gernest","location":"Arusha, Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "9dc0e80f85cce848",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "d9d1fb26a9673f37",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

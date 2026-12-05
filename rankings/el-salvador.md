@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 02 Dec 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **96** | 02 Dec 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -672,6 +672,27 @@
 <td align="right">39</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/immoonancient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/immoonancient/YTSubtitles"><b>immoonancient/YTSubtitles</b></a><br><sub>Contribute English subtitles for Chinese Youtubers</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">38</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/xposed-tool-app"><b>WindySha/xposed-tool-app</b></a><br><sub>This is the app based on Xpatch.</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">11</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/jesseward.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseward/discogs-oauth-example"><b>jesseward/discogs-oauth-example</b></a><br><sub>discogs-oauth-example was created to provide a very basic but functioning example of how a developer may utilize the py…</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">28</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -680,8 +701,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 131 stars; 93 attributed candidates are tracked.
-- 82 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 126 stars; 96 attributed candidates are tracked.
+- 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

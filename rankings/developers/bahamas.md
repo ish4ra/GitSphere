@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/lorant-one"><img src="https://avatars.githubusercontent.com/u/34750239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorant-one"><b>Lorant</b></a><br><sub>&#64;lorant-one</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">2</td>
 <td><sub>Bp</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/steveWDamesJr"><img src="https://avatars.githubusercontent.com/u/81635839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steveWDamesJr"><b>Steve</b></a><br><sub>&#64;steveWDamesJr</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">77</td>
 <td><sub>The Bahamas</sub></td>
 </tr>

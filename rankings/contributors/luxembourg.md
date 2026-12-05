@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **77** | 22 Nov 2026 | <a href="../../data/contributors/LU.json">JSON</a> |
+| 🟡 Provisional | **78** | 22 Nov 2026 | <a href="../../data/contributors/LU.json">JSON</a> |
 
 </div>
 
@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/umitkaanusta"><img src="https://avatars.githubusercontent.com/u/53405015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umitkaanusta"><b>Ümit Kaan Usta</b></a><br><sub>&#64;umitkaanusta · 125 followers</sub></td>
+<td><a href="https://github.com/umitkaanusta"><img src="https://avatars.githubusercontent.com/u/53405015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umitkaanusta"><b>Ümit Kaan Usta</b></a><br><sub>&#64;umitkaanusta · 126 followers</sub></td>
 <td align="right"><b>440</b></td>
 <td align="right">371</td>
 <td align="right">58</td>
@@ -700,7 +700,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/LesGayard"><img src="https://avatars.githubusercontent.com/u/38896383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LesGayard"><b>Leslie Gayard</b></a><br><sub>&#64;LesGayard · 0 followers</sub></td>
+<td><a href="https://github.com/bratjay01"><img src="https://avatars.githubusercontent.com/u/126517286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bratjay01"><b>Bharath Krishna</b></a><br><sub>&#64;bratjay01 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -709,6 +709,15 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/LesGayard"><img src="https://avatars.githubusercontent.com/u/38896383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LesGayard"><b>Leslie Gayard</b></a><br><sub>&#64;LesGayard · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/rodrigocmn"><img src="https://avatars.githubusercontent.com/u/22591995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigocmn"><b>Rodrigo Nascimento</b></a><br><sub>&#64;rodrigocmn · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -723,7 +732,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 101 of 439 discovered developers (338 awaiting measurement).
+- **Measured:** 107 of 440 discovered developers (333 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

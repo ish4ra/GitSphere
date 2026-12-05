@@ -198,17 +198,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/RaymondCoplin"><img src="https://avatars.githubusercontent.com/u/4911690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaymondCoplin"><b>Raymond Coplin</b></a><br><sub>&#64;RaymondCoplin</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">44</td>
+<td><sub>Dominican Republic, Santo Domingo</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/vacax"><img src="https://avatars.githubusercontent.com/u/4897458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vacax"><b>Carlos Camacho</b></a><br><sub>&#64;vacax</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">141</td>
 <td><sub>Santiago, República Dominicana</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/RaymondCoplin"><img src="https://avatars.githubusercontent.com/u/4911690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaymondCoplin"><b>Raymond Coplin</b></a><br><sub>&#64;RaymondCoplin</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">44</td>
-<td><sub>Dominican Republic, Santo Domingo</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

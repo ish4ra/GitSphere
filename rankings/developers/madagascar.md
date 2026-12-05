@@ -213,21 +213,21 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/FunnyVazoniaina"><img src="https://avatars.githubusercontent.com/u/144912456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FunnyVazoniaina"><b>Funny VAZONIAINA</b></a><br><sub>&#64;FunnyVazoniaina</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">41</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/AmigosKazz"><img src="https://avatars.githubusercontent.com/u/127631298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmigosKazz"><b>Kaznarah Andrinarivo</b></a><br><sub>&#64;AmigosKazz</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">59</td>
+<td align="right"><b>126</b></td>
+<td align="right">60</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/ANDRIANALISOA-sylvere"><img src="https://avatars.githubusercontent.com/u/119260104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ANDRIANALISOA-sylvere"><b>Joséphin Sylvère</b></a><br><sub>&#64;ANDRIANALISOA-sylvere</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">40</td>
 <td><sub>Fianarantsoa-Madagascar</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/krishna2206"><img src="https://avatars.githubusercontent.com/u/86867653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishna2206"><b>ANHY Krishna Narayana Fitiavana</b></a><br><sub>&#64;krishna2206</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">110</td>
+<td align="right">112</td>
 <td><sub>Fianarantsoa, Madagascar</sub></td>
 </tr>
 <tr>

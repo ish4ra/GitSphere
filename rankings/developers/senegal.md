@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 25 Nov 2026 | <a href="../../data/developers/SN.json">JSON</a> |
+| 🟡 Provisional | **410** | 26 Nov 2026 | <a href="../../data/developers/SN.json">JSON</a> |
 
 </div>
 
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/sibylassana95"><img src="https://avatars.githubusercontent.com/u/103085452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sibylassana95"><b>Lassana siby</b></a><br><sub>&#64;sibylassana95</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">284</td>
 <td><sub>Senegal</sub></td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Xnil0"><img src="https://avatars.githubusercontent.com/u/122977558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xnil0"><b>J4ck</b></a><br><sub>&#64;Xnil0</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">27</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
@@ -1376,7 +1376,7 @@
 <td align="right">194</td>
 <td><a href="https://github.com/khadetou"><img src="https://avatars.githubusercontent.com/u/67600641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadetou"><b>khadetou</b></a><br><sub>&#64;khadetou</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">259</td>
+<td align="right">260</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>

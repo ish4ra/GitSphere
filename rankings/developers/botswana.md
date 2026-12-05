@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/PrimordialOrigin"><img src="https://avatars.githubusercontent.com/u/88948789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrimordialOrigin"><b>Primordial</b></a><br><sub>&#64;PrimordialOrigin</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">16</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <td align="right">93</td>
 <td><a href="https://github.com/TheoMKgosi"><img src="https://avatars.githubusercontent.com/u/98807776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheoMKgosi"><b>TheoMKgosi</b></a><br><sub>&#64;TheoMKgosi</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Botswana</sub></td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <td align="right">98</td>
 <td><a href="https://github.com/AllenGMeti"><img src="https://avatars.githubusercontent.com/u/261495749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllenGMeti"><b>Allen G Meti</b></a><br><sub>&#64;AllenGMeti</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Palapye, Botswana</sub></td>
 </tr>
 <tr>
@@ -1327,7 +1327,7 @@
 <td align="right">187</td>
 <td><a href="https://github.com/arnold1990-cell"><img src="https://avatars.githubusercontent.com/u/194373956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnold1990-cell"><b>Arnold Tyvern Madamombe</b></a><br><sub>&#64;arnold1990-cell</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><sub>Gaborone Botswana</sub></td>
 </tr>
 <tr>

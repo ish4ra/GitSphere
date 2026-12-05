@@ -184,17 +184,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/hashimsaffarini"><img src="https://avatars.githubusercontent.com/u/124286269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hashimsaffarini"><b>Hashim Saffarini</b></a><br><sub>&#64;hashimsaffarini</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">60</td>
+<td><sub>Palestine-Tulkarm</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/dalia2323"><img src="https://avatars.githubusercontent.com/u/104034156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalia2323"><b>dalia2323</b></a><br><sub>&#64;dalia2323</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">25</td>
 <td><sub>Qalqilya, Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/hashimsaffarini"><img src="https://avatars.githubusercontent.com/u/124286269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hashimsaffarini"><b>Hashim Saffarini</b></a><br><sub>&#64;hashimsaffarini</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">60</td>
-<td><sub>Palestine-Tulkarm</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -338,17 +338,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/ahmadRagheb"><img src="https://avatars.githubusercontent.com/u/23044675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadRagheb"><b>ahmadRagheb</b></a><br><sub>&#64;ahmadRagheb</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">127</td>
-<td><sub>Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/DoaaOsamaK"><img src="https://avatars.githubusercontent.com/u/147305995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoaaOsamaK"><b>DoaaOsamaK</b></a><br><sub>&#64;DoaaOsamaK</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">41</td>
 <td><sub>Palestine-Tulkarm</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/ahmadRagheb"><img src="https://avatars.githubusercontent.com/u/23044675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadRagheb"><b>ahmadRagheb</b></a><br><sub>&#64;ahmadRagheb</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">127</td>
+<td><sub>Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 03 Dec 2026 | <a href="../data/CV.json">JSON</a> |
+| 🟡 Provisional | **15** | 03 Dec 2026 | <a href="../data/CV.json">JSON</a> |
 
 </div>
 
@@ -119,6 +119,13 @@
 <td align="right">52</td>
 <td>Dockerfile</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/Shipow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shipow/searchstone"><b>Shipow/searchstone</b></a><br><sub>:black&#95;joker: Hearthstone&#39;s cards search engine built with algolia instantsearch.</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">22</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 135 stars; 14 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 128 stars; 15 attributed candidates are tracked.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 11 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

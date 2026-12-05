@@ -5,10 +5,10 @@
 "country": {"code":"TF","name":"French Southern Territories","slug":"french-southern-territories"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":8,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":27,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":8,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":27,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "4b31ec0a0cdbf85d",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "068fc0c68c687143",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

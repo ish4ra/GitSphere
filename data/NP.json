@@ -5,7 +5,7 @@
 "country": {"code":"NP","name":"Nepal","slug":"nepal"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":155,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":130,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":69,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":155,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":133,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":69,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjIwMDU1OTI=","name":"flutter_ui_challenges","nameWithOwner":"lohanidamodar/flutter_ui_challenges","url":"https://github.com/lohanidamodar/flutter_ui_challenges","description":"Updated for Flutter 3.x ** 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux and Web","stars":4739,"forks":1377,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2018-12-16T13:48:38Z","pushedAt":"2024-08-18T09:41:16Z","archived":true,"owner":{"login":"lohanidamodar","name":"Damodar Lohani","type":"User","url":"https://github.com/lohanidamodar","location":"Kathmandu, Nepal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOGJxjCg","name":"waydroid_script","nameWithOwner":"casualsnek/waydroid_script","url":"https://github.com/casualsnek/waydroid_script","description":"Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !","stars":3927,"forks":288,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-10-02T20:13:49Z","pushedAt":"2026-11-14T12:09:32Z","archived":false,"owner":{"login":"casualsnek","name":"Casu Al Snek","type":"User","url":"https://github.com/casualsnek","location":"Nepal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJ5FOIw","name":"Prismify","nameWithOwner":"Sls0n/Prismify","url":"https://github.com/Sls0n/Prismify","description":"🔮 Quick shots, Timeless beauty!","stars":156,"forks":25,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2023-07-08T08:11:10Z","pushedAt":"2025-12-24T22:42:59Z","archived":false,"owner":{"login":"Sls0n","name":"Silson Sapkota","type":"User","url":"https://github.com/Sls0n","location":"Nepal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNjIyNTQyNzE=","name":"Anime-Zone","nameWithOwner":"spyderbibek/Anime-Zone","url":"https://github.com/spyderbibek/Anime-Zone","description":"Download & Stream your favorite anime using this clean and easy to use Android application","stars":155,"forks":6,"primaryLanguage":null,"license":null,"createdAt":"2020-05-08T07:18:55Z","pushedAt":"2021-04-15T14:40:27Z","archived":false,"owner":{"login":"spyderbibek","name":"KEBIB","type":"User","url":"https://github.com/spyderbibek","location":"Kathmandu, Nepal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-02"}
 ],
-"contentHash": "f422e03ca05f360f",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "7dc18db94e9afe76",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

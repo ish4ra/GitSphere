@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **89** | 02 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟡 Provisional | **93** | 02 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -644,6 +644,34 @@
 <td align="right">41</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/aimen08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aimen08/shotx"><b>aimen08/shotx</b></a><br><sub>Modern macOS screen capture for the menu bar.</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">6</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/slimani-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slimani-dev/muraqib"><b>slimani-dev/muraqib</b></a><br><sub>A unified, developer-first homelab dashboard. Monitor and orchestrate your infrastructure, containers, and media from a…</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">2</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/joker25000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joker25000/DZGEN"><b>joker25000/DZGEN</b></a><br><sub>🏗 DZGEN - Works with Kali Linux tools</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">41</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/strlrd-29.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/strlrd-29/shadcn-ui-form-builder"><b>strlrd-29/shadcn-ui-form-builder</b></a><br><sub>Shadcn/ui form builder.</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -652,8 +680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 130 stars; 89 attributed candidates are tracked.
-- 75 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 125 stars; 93 attributed candidates are tracked.
+- 72 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"AX","name":"Åland Islands","slug":"aland-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":144,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":6,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":144,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":81,"candidates":6,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":33,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMTM3MjYwNDQ=","name":"mynlp","nameWithOwner":"mayabot/mynlp","url":"https://github.com/mayabot/mynlp","description":"一个生产级、高性能、模块化、可扩展的中文NLP工具包。（中文分词、平均感知机、fastText、拼音、新词发现、分词纠错、BM25、人名识别、命名实体、自定义词典）","stars":686,"forks":86,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-12-10T05:35:01Z","pushedAt":"2025-09-14T03:52:47Z","archived":true,"owner":{"login":"mayabot","name":"m","type":"Organization","url":"https://github.com/mayabot","location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDOHV4xlw","name":"choc_keycaps","nameWithOwner":"namnlos-io/choc_keycaps","url":"https://github.com/namnlos-io/choc_keycaps","description":"Collected keycaps for Choc switches.","stars":359,"forks":29,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2022-05-16T06:37:44Z","pushedAt":"2024-01-30T11:05:57Z","archived":false,"owner":{"login":"namnlos-io","name":"Namnlos Custom Electronics","type":"Organization","url":"https://github.com/namnlos-io","location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
@@ -14,8 +14,8 @@
   {"rank":5,"id":"MDEwOlJlcG9zaXRvcnkxMzgwNTM0NzE=","name":"fastText4j","nameWithOwner":"mayabot/fastText4j","url":"https://github.com/mayabot/fastText4j","description":"Implementing Facebook's FastText with java","stars":157,"forks":23,"primaryLanguage":null,"license":null,"createdAt":"2018-06-20T15:43:40Z","pushedAt":"2020-04-23T00:59:34Z","archived":false,"owner":{"login":"mayabot","name":"m","type":"Organization","url":"https://github.com/mayabot","location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":6,"id":"MDEwOlJlcG9zaXRvcnkzODM5MTU2NjY=","name":"vs-code","nameWithOwner":"Serendipity-Theme/vs-code","url":"https://github.com/Serendipity-Theme/vs-code","description":"Relaxed, gentle and modern.","stars":144,"forks":9,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2021-07-07T20:20:08Z","pushedAt":"2026-05-25T14:46:50Z","archived":false,"owner":{"login":"Serendipity-Theme","name":"Serendipity","type":"Organization","url":"https://github.com/Serendipity-Theme","location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "6109182c1fb5a4fd",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "7cdfe3494a221f2c",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

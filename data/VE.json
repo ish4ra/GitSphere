@@ -5,7 +5,7 @@
 "country": {"code":"VE","name":"Venezuela","slug":"venezuela"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":41,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":127,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":41,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":127,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMTk2MDk1ODM=","name":"vuesax","nameWithOwner":"lusaxweb/vuesax","url":"https://github.com/lusaxweb/vuesax","description":"New Framework Components for Vue.js 2","stars":5565,"forks":711,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2018-01-30T23:53:19Z","pushedAt":"2024-08-03T22:51:51Z","archived":false,"owner":{"login":"lusaxweb","name":"Lusaxweb","type":"Organization","url":"https://github.com/lusaxweb","location":"venezuela","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOG3_YGg","name":"lsp-zero.nvim","nameWithOwner":"VonHeikemen/lsp-zero.nvim","url":"https://github.com/VonHeikemen/lsp-zero.nvim","description":"A starting point to setup some lsp related features in neovim.","stars":3959,"forks":88,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2022-02-20T02:19:37Z","pushedAt":"2025-07-11T12:12:32Z","archived":false,"owner":{"login":"VonHeikemen","name":"Heiker","type":"User","url":"https://github.com/VonHeikemen","location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
@@ -49,8 +49,8 @@
   {"rank":40,"id":"R_kgDOGkJZWA","name":"remix-auth-auth0","nameWithOwner":"danestves/remix-auth-auth0","url":"https://github.com/danestves/remix-auth-auth0","description":"An Auth0Strategy for Remix Auth, based on the OAuth2Strategy","stars":131,"forks":31,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2021-12-21T15:02:38Z","pushedAt":"2026-11-30T16:44:05Z","archived":false,"owner":{"login":"danestves","name":"Daniel Esteves","type":"User","url":"https://github.com/danestves","location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":41,"id":"MDEwOlJlcG9zaXRvcnk3MTAwOTEx","name":"flask-bootstrap-skel","nameWithOwner":"albertogg/flask-bootstrap-skel","url":"https://github.com/albertogg/flask-bootstrap-skel","description":"A Flask skeleton application (simple package structured) with Twitter Bootstrap integration, SQLAlchemy, Gunicorn, Fabric, Sqlite and Postgresql. Heroku Ready!","stars":131,"forks":19,"primaryLanguage":"Python","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2012-12-10T21:16:01Z","pushedAt":"2014-12-20T16:16:06Z","archived":true,"owner":{"login":"albertogg","name":"Alberto Grespan","type":"User","url":"https://github.com/albertogg","location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "582d666b09718a7b",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "1bdb91215463e8c6",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **84** | 26 Nov 2026 | <a href="../../data/developers/CW.json">JSON</a> |
+| 🟡 Provisional | **84** | 27 Nov 2026 | <a href="../../data/developers/CW.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/plopezbarbosa"><img src="https://avatars.githubusercontent.com/u/779183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plopezbarbosa"><b>Pierre López Barbosa</b></a><br><sub>&#64;plopezbarbosa</sub></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">1</td>
 <td><sub>Curaçao</sub></td>
 </tr>

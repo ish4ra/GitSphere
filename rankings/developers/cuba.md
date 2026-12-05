@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **396** | 26 Nov 2026 | <a href="../../data/developers/CU.json">JSON</a> |
+| 🟡 Provisional | **395** | 26 Nov 2026 | <a href="../../data/developers/CU.json">JSON</a> |
 
 </div>
 
@@ -1684,7 +1684,7 @@
 <td align="right">238</td>
 <td><a href="https://github.com/roorjoan"><img src="https://avatars.githubusercontent.com/u/93391952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roorjoan"><b>José Antonio Rodríguez Ortega</b></a><br><sub>&#64;roorjoan</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
@@ -2697,97 +2697,90 @@
 </tr>
 <tr>
 <td align="right">383</td>
-<td><a href="https://github.com/Adrianoxzzz"><img src="https://avatars.githubusercontent.com/u/118141438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adrianoxzzz"><b>Adriano Alberto Spinola Olivares</b></a><br><sub>&#64;Adrianoxzzz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>La Habana,Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">384</td>
 <td><a href="https://github.com/Davsempai"><img src="https://avatars.githubusercontent.com/u/114848640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davsempai"><b>DavBinary</b></a><br><sub>&#64;Davsempai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Cuba,Habana</sub></td>
 </tr>
 <tr>
-<td align="right">385</td>
+<td align="right">384</td>
 <td><a href="https://github.com/Dragoland"><img src="https://avatars.githubusercontent.com/u/173500342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dragoland"><b>Dragoland</b></a><br><sub>&#64;Dragoland</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">386</td>
+<td align="right">385</td>
 <td><a href="https://github.com/mmmilione"><img src="https://avatars.githubusercontent.com/u/33721268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmmilione"><b>Mario</b></a><br><sub>&#64;mmmilione</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">387</td>
+<td align="right">386</td>
 <td><a href="https://github.com/L4zh"><img src="https://avatars.githubusercontent.com/u/22674736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/L4zh"><b>YeahYeahYeah</b></a><br><sub>&#64;L4zh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">388</td>
+<td align="right">387</td>
 <td><a href="https://github.com/leo20826"><img src="https://avatars.githubusercontent.com/u/53244679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leo20826"><b>Leonides</b></a><br><sub>&#64;leo20826</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Habana Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">389</td>
+<td align="right">388</td>
 <td><a href="https://github.com/dfedez920912"><img src="https://avatars.githubusercontent.com/u/71832032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dfedez920912"><b>Daniel Fernandez Sotolongo</b></a><br><sub>&#64;dfedez920912</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">390</td>
+<td align="right">389</td>
 <td><a href="https://github.com/Dnnis26"><img src="https://avatars.githubusercontent.com/u/134014419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dnnis26"><b>Denis</b></a><br><sub>&#64;Dnnis26</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">391</td>
+<td align="right">390</td>
 <td><a href="https://github.com/JuankFullStak"><img src="https://avatars.githubusercontent.com/u/130245418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuankFullStak"><b>Juan Carlos Oropesa</b></a><br><sub>&#64;JuankFullStak</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">392</td>
+<td align="right">391</td>
 <td><a href="https://github.com/ASliMe45"><img src="https://avatars.githubusercontent.com/u/139651062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASliMe45"><b>Andrés Alejandro Cárdenas Chávez</b></a><br><sub>&#64;ASliMe45</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">393</td>
+<td align="right">392</td>
 <td><a href="https://github.com/ErnesticoPrograming"><img src="https://avatars.githubusercontent.com/u/228564026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErnesticoPrograming"><b>Nexara Studios</b></a><br><sub>&#64;ErnesticoPrograming</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">394</td>
+<td align="right">393</td>
 <td><a href="https://github.com/dailymilanes"><img src="https://avatars.githubusercontent.com/u/65421251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dailymilanes"><b>Daily Milanes Hermosilla</b></a><br><sub>&#64;dailymilanes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Santiago de Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">395</td>
+<td align="right">394</td>
 <td><a href="https://github.com/leomedevil"><img src="https://avatars.githubusercontent.com/u/154007337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leomedevil"><b>LeoDev</b></a><br><sub>&#64;leomedevil</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>cuba</sub></td>
 </tr>
 <tr>
-<td align="right">396</td>
+<td align="right">395</td>
 <td><a href="https://github.com/CarlSDWare"><img src="https://avatars.githubusercontent.com/u/219342842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlSDWare"><b>Carl</b></a><br><sub>&#64;CarlSDWare</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
@@ -2801,7 +2794,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 396 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 395 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

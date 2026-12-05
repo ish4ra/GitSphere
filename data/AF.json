@@ -5,7 +5,7 @@
 "country": {"code":"AF","name":"Afghanistan","slug":"afghanistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":31,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":171,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":31,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":171,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOR558jA","name":"olcrtc","nameWithOwner":"openlibrecommunity/olcrtc","url":"https://github.com/openlibrecommunity/olcrtc","description":"using meet services to access web","stars":2004,"forks":182,"primaryLanguage":"Go","license":{"spdxId":"WTFPL"},"createdAt":"2026-04-04T21:18:39Z","pushedAt":"2026-09-30T09:38:34Z","archived":true,"owner":{"login":"openlibrecommunity","name":"openlibrecommunity","type":"Organization","url":"https://github.com/openlibrecommunity","location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNDY2NDE1NDM=","name":"meteor-rejects","nameWithOwner":"AntiCope/meteor-rejects","url":"https://github.com/AntiCope/meteor-rejects","description":"An addon to Meteor Client with features that won't be added to Meteor. Because they were either rejected or are ports from other clients.","stars":697,"forks":227,"primaryLanguage":"Java","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-03-11T09:08:21Z","pushedAt":"2026-11-29T13:12:28Z","archived":false,"owner":{"login":"AntiCope","name":"Anti Cope","type":"Organization","url":"https://github.com/AntiCope","location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -39,8 +39,8 @@
   {"rank":30,"id":"R_kgDOGMEuww","name":"Flutter-wallet-app","nameWithOwner":"afgprogrammer/Flutter-wallet-app","url":"https://github.com/afgprogrammer/Flutter-wallet-app","description":"Flutter Wallet Application Example - Day 40","stars":141,"forks":54,"primaryLanguage":"Dart","license":{"spdxId":"Apache-2.0"},"createdAt":"2021-10-09T13:14:21Z","pushedAt":"2025-03-01T15:09:06Z","archived":false,"owner":{"login":"afgprogrammer","name":"Mohammad Rahmani","type":"User","url":"https://github.com/afgprogrammer","location":"Kabul, Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":31,"id":"R_kgDOIg21Ig","name":"rubika","nameWithOwner":"shayanheidari01/rubika","url":"https://github.com/shayanheidari01/rubika","description":"A beautiful, modern, asynchronous Rubika API framework in Python for users and bots","stars":131,"forks":23,"primaryLanguage":"HTML","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-11-27T21:16:51Z","pushedAt":"2026-07-02T21:28:54Z","archived":true,"owner":{"login":"shayanheidari01","name":"Shayan Heidari","type":"User","url":"https://github.com/shayanheidari01","location":"Afghanistan/Kabul","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "ed9d1a46e03a70dc",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "f027f2795a8968b4",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

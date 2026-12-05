@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/NailTechLtd"><img src="https://avatars.githubusercontent.com/u/117844250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NailTechLtd"><b>Nail Tech Ltd</b></a><br><sub>&#64;NailTechLtd</sub></td>
-<td align="right"><b>1,594</b></td>
+<td align="right"><b>1,592</b></td>
 <td align="right">4</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>
@@ -443,17 +443,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/Isaac-1-lang"><img src="https://avatars.githubusercontent.com/u/192364068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Isaac-1-lang"><b>NIYOBYOSE Isaac Precieux</b></a><br><sub>&#64;Isaac-1-lang</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">172</td>
+<td><sub>Kigali-Kimironko</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/rukundo-kevin"><img src="https://avatars.githubusercontent.com/u/38954786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rukundo-kevin"><b>Rukundo Kevin</b></a><br><sub>&#64;rukundo-kevin</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">21</td>
 <td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/Isaac-1-lang"><img src="https://avatars.githubusercontent.com/u/192364068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Isaac-1-lang"><b>NIYOBYOSE Isaac Precieux</b></a><br><sub>&#64;Isaac-1-lang</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">172</td>
-<td><sub>Kigali-Kimironko</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>

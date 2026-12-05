@@ -5,7 +5,7 @@
 "country": {"code":"MN","name":"Mongolia","slug":"mongolia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":150,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":71,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":152,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":150,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":66,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":152,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMDE3NzA4ODM=","name":"open-apps","nameWithOwner":"tortuvshin/open-apps","url":"https://github.com/tortuvshin/open-apps","description":"A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn from production apps and find projects…","stars":4515,"forks":870,"primaryLanguage":"Astro","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-08-29T14:32:13Z","pushedAt":"2026-12-02T16:10:21Z","archived":false,"owner":{"login":"tortuvshin","name":"Turtuvshin Byambaa","type":"User","url":"https://github.com/tortuvshin","location":"Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOLBuTUQ","name":"flow","nameWithOwner":"flow-mn/flow","url":"https://github.com/flow-mn/flow","description":"A personal finance tracker app built with love, and Flutter","stars":526,"forks":77,"primaryLanguage":"Dart","license":{"spdxId":"GPL-3.0"},"createdAt":"2024-01-07T08:08:19Z","pushedAt":"2026-11-15T05:09:39Z","archived":false,"owner":{"login":"flow-mn","name":"Flow","type":"Organization","url":"https://github.com/flow-mn","location":"Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
@@ -19,8 +19,8 @@
   {"rank":10,"id":"MDEwOlJlcG9zaXRvcnkxMDc2NDE0Nzg=","name":"neuro","nameWithOwner":"tortuvshin/neuro","url":"https://github.com/tortuvshin/neuro","description":"🔮 Neuro.js is machine learning library for building AI assistants and chat-bots.","stars":205,"forks":32,"primaryLanguage":"JavaScript","license":{"spdxId":"LGPL-3.0"},"createdAt":"2017-10-20T06:40:38Z","pushedAt":"2026-05-21T15:39:12Z","archived":true,"owner":{"login":"tortuvshin","name":"Turtuvshin Byambaa","type":"User","url":"https://github.com/tortuvshin","location":"Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":11,"id":"MDEwOlJlcG9zaXRvcnkxNzIxNjY2NjM=","name":"Common-CTF-Challenges","nameWithOwner":"ByamB4/Common-CTF-Challenges","url":"https://github.com/ByamB4/Common-CTF-Challenges","description":"Common CTF Challenges is a collection of tools and resources to help individuals improve their Capture the Flag (CTF) skills. Cover a wide range of challenges,…","stars":150,"forks":20,"primaryLanguage":"Python","license":null,"createdAt":"2019-02-23T03:28:48Z","pushedAt":"2026-01-26T08:23:18Z","archived":false,"owner":{"login":"ByamB4","name":"Byambadalai Sumiya","type":"User","url":"https://github.com/ByamB4","location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-03"}
 ],
-"contentHash": "10f9ed840b214d31",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "cc4390b7f1942da4",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

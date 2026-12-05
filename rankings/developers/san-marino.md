@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/lmacchiavelli"><img src="https://avatars.githubusercontent.com/u/1948896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmacchiavelli"><b>Lorenzo Macchiavelli</b></a><br><sub>&#64;lmacchiavelli</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>

@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/cryptodeposit"><img src="https://avatars.githubusercontent.com/u/272075982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cryptodeposit"><b>CryptoDeposit</b></a><br><sub>&#64;cryptodeposit · 0 followers</sub></td>
+<td><a href="https://github.com/PatcharaGun"><img src="https://avatars.githubusercontent.com/u/51184745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PatcharaGun"><b>Little</b></a><br><sub>&#64;PatcharaGun · 3 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/PatcharaGun"><img src="https://avatars.githubusercontent.com/u/51184745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PatcharaGun"><b>Little</b></a><br><sub>&#64;PatcharaGun · 0 followers</sub></td>
+<td><a href="https://github.com/cryptodeposit"><img src="https://avatars.githubusercontent.com/u/272075982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cryptodeposit"><b>CryptoDeposit</b></a><br><sub>&#64;cryptodeposit · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td align="right">0</td>

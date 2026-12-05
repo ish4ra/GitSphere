@@ -130,14 +130,14 @@
 <td align="right">16</td>
 <td><a href="https://github.com/abdinasir-Tman"><img src="https://avatars.githubusercontent.com/u/115280340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdinasir-Tman"><b>Abdinasir Mursal</b></a><br><sub>&#64;abdinasir-Tman</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/engabdullah-2024"><img src="https://avatars.githubusercontent.com/u/173546517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engabdullah-2024"><b>Abdullah Ali</b></a><br><sub>&#64;engabdullah-2024</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">167</td>
+<td align="right"><b>124</b></td>
+<td align="right">168</td>
 <td><sub>Somalia</sub></td>
 </tr>
 <tr>

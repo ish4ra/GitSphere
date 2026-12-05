@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **79** | 26 Nov 2026 | <a href="../../data/developers/VU.json">JSON</a> |
+| 🟡 Provisional | **80** | 27 Nov 2026 | <a href="../../data/developers/VU.json">JSON</a> |
 
 </div>
 
@@ -485,90 +485,97 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/JeanRegis"><img src="https://avatars.githubusercontent.com/u/18180610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanRegis"><b>Jean Regis Delaveau</b></a><br><sub>&#64;JeanRegis</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Port-Vila</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/NBVvanuatu"><img src="https://avatars.githubusercontent.com/u/20497512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NBVvanuatu"><b>NBV Vanuatu</b></a><br><sub>&#64;NBVvanuatu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Vila, Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Nemtarken"><img src="https://avatars.githubusercontent.com/u/88872364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nemtarken"><b>Nemtarken</b></a><br><sub>&#64;Nemtarken</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sanma Province</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/nijela"><img src="https://avatars.githubusercontent.com/u/282078422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nijela"><b>Nijela</b></a><br><sub>&#64;nijela</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Ninajennery"><img src="https://avatars.githubusercontent.com/u/166500315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ninajennery"><b>Angelina</b></a><br><sub>&#64;Ninajennery</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/oceanbluefins"><img src="https://avatars.githubusercontent.com/u/23637563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oceanbluefins"><b>Ocean Blue</b></a><br><sub>&#64;oceanbluefins</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Polinarium"><img src="https://avatars.githubusercontent.com/u/8412004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Polinarium"><b>Polina</b></a><br><sub>&#64;Polinarium</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ronvinock"><img src="https://avatars.githubusercontent.com/u/114112508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronvinock"><b>Rex Meten</b></a><br><sub>&#64;ronvinock</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Sakishi"><img src="https://avatars.githubusercontent.com/u/65696816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sakishi"><b>Sakishi</b></a><br><sub>&#64;Sakishi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/saorobert"><img src="https://avatars.githubusercontent.com/u/87678848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saorobert"><b>Esau Kalorie</b></a><br><sub>&#64;saorobert</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Vila Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/ThaumaturgeMog"><img src="https://avatars.githubusercontent.com/u/154360712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThaumaturgeMog"><b>ThaumaturgeMog</b></a><br><sub>&#64;ThaumaturgeMog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/treesfishes"><img src="https://avatars.githubusercontent.com/u/24284120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/treesfishes"><b>Trees&amp;Fishes</b></a><br><sub>&#64;treesfishes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/valeriefernandez"><img src="https://avatars.githubusercontent.com/u/14233256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valeriefernandez"><b>wedding photographer Vanuatu</b></a><br><sub>&#64;valeriefernandez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/yzs-1"><img src="https://avatars.githubusercontent.com/u/123754660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yzs-1"><b>yzs</b></a><br><sub>&#64;yzs-1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -582,8 +589,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 79 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 11 of 21 in round 1.
+- Organizations are excluded. 80 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 14 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

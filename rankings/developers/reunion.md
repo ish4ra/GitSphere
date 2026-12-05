@@ -58,17 +58,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/zduputel"><img src="https://avatars.githubusercontent.com/u/5542937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zduputel"><b>Zacharie Duputel</b></a><br><sub>&#64;zduputel</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">12</td>
-<td><sub>Ile de la Réunion</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/alwyn974"><img src="https://avatars.githubusercontent.com/u/47529956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alwyn974"><b>Alwyn974</b></a><br><sub>&#64;alwyn974</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">54</td>
 <td><sub>La Réunion</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/zduputel"><img src="https://avatars.githubusercontent.com/u/5542937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zduputel"><b>Zacharie Duputel</b></a><br><sub>&#64;zduputel</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">12</td>
+<td><sub>Ile de la Réunion</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>

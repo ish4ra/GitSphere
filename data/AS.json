@@ -5,7 +5,7 @@
 "country": {"code":"AS","name":"American Samoa","slug":"american-samoa"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":130,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":37,"candidates":32,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":130,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":36,"candidates":32,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":34,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMzE3NzA0MjI=","name":"coc.nvim","nameWithOwner":"neoclide/coc.nvim","url":"https://github.com/neoclide/coc.nvim","description":"Nodejs extension host for vim & neovim, load extensions like VSCode and host language servers.","stars":25132,"forks":946,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2018-05-01T22:39:02Z","pushedAt":"2026-12-02T16:05:59Z","archived":false,"owner":{"login":"neoclide","name":"Neoclide","type":"Organization","url":"https://github.com/neoclide","location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOQARMJQ","name":"fulling","nameWithOwner":"FullAgent/fulling","url":"https://github.com/FullAgent/fulling","description":"Fulling is an AI-powered Full-stack Engineer Agent. Built with Next.js, Claude, shadcn/ui, and PostgreSQL. Use kubernetes as infra.","stars":2445,"forks":233,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-10-11T02:31:07Z","pushedAt":"2026-08-17T01:11:41Z","archived":false,"owner":{"login":"FullAgent","name":"fulling","type":"Organization","url":"https://github.com/FullAgent","location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
@@ -40,8 +40,8 @@
   {"rank":31,"id":"MDEwOlJlcG9zaXRvcnkxNzIwNDE4Nzg=","name":"coc-vimtex","nameWithOwner":"neoclide/coc-vimtex","url":"https://github.com/neoclide/coc-vimtex","description":"vimtex integration for coc.nvim","stars":134,"forks":4,"primaryLanguage":"JavaScript","license":null,"createdAt":"2019-02-22T10:01:06Z","pushedAt":"2026-03-02T12:36:00Z","archived":false,"owner":{"login":"neoclide","name":"Neoclide","type":"Organization","url":"https://github.com/neoclide","location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":32,"id":"R_kgDOPamp4Q","name":"codeforge","nameWithOwner":"devlive-community/codeforge","url":"https://github.com/devlive-community/codeforge","description":"CodeForge is a lightweight, high-performance desktop code executor designed for developers, students, and programming enthusiasts—an AI-powered, feature-rich I…","stars":130,"forks":17,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2025-08-08T14:35:53Z","pushedAt":"2026-12-04T01:25:04Z","archived":false,"owner":{"login":"devlive-community","name":"The Devlive Software Foundation","type":"Organization","url":"https://github.com/devlive-community","location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "8148ae231e17c732",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "9869565eacf22616",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><a href="https://github.com/MaycollJaramillo01"><img src="https://avatars.githubusercontent.com/u/92221110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaycollJaramillo01"><b>Maycoll Jaramillo</b></a><br><sub>&#64;MaycollJaramillo01</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
@@ -865,7 +865,7 @@
 <td align="right">121</td>
 <td><a href="https://github.com/Juxn89"><img src="https://avatars.githubusercontent.com/u/27323032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juxn89"><b>Juan Gómez</b></a><br><sub>&#64;Juxn89</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
@@ -1297,451 +1297,451 @@
 </tr>
 <tr>
 <td align="right">183</td>
-<td><a href="https://github.com/davidsandovalmarenco"><img src="https://avatars.githubusercontent.com/u/116454546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidsandovalmarenco"><b>David Sandoval M</b></a><br><sub>&#64;davidsandovalmarenco</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">30</td>
-<td><sub>Nicaragua, Chinandega, El Viejo</sub></td>
-</tr>
-<tr>
-<td align="right">184</td>
 <td><a href="https://github.com/lem01"><img src="https://avatars.githubusercontent.com/u/54652419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lem01"><b>Lennox Monge</b></a><br><sub>&#64;lem01</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">28</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">184</td>
 <td><a href="https://github.com/AndroAndrei"><img src="https://avatars.githubusercontent.com/u/7240975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndroAndrei"><b>Lenin Rojas</b></a><br><sub>&#64;AndroAndrei</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">26</td>
 <td><sub>Leon/NIcaragua</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">185</td>
 <td><a href="https://github.com/MROMERO2100"><img src="https://avatars.githubusercontent.com/u/40069878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MROMERO2100"><b>Moises Abraham Romero Mojica</b></a><br><sub>&#64;MROMERO2100</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">26</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">186</td>
 <td><a href="https://github.com/AlexM505"><img src="https://avatars.githubusercontent.com/u/28968489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexM505"><b>Alexander</b></a><br><sub>&#64;AlexM505</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">25</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">187</td>
 <td><a href="https://github.com/JaderObando22"><img src="https://avatars.githubusercontent.com/u/119084886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaderObando22"><b>Jader Obando</b></a><br><sub>&#64;JaderObando22</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">25</td>
 <td><sub>Nueva Guinea, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
+<td align="right">188</td>
 <td><a href="https://github.com/KennethT2014"><img src="https://avatars.githubusercontent.com/u/54214846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KennethT2014"><b>Kenneth Teller</b></a><br><sub>&#64;KennethT2014</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">25</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">190</td>
+<td align="right">189</td>
 <td><a href="https://github.com/Rubio45"><img src="https://avatars.githubusercontent.com/u/141590445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rubio45"><b>Alex Yanez</b></a><br><sub>&#64;Rubio45</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">25</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">191</td>
+<td align="right">190</td>
 <td><a href="https://github.com/JosueProgrammer"><img src="https://avatars.githubusercontent.com/u/110009822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosueProgrammer"><b>Josué Bermúdez</b></a><br><sub>&#64;JosueProgrammer</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">24</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">192</td>
+<td align="right">191</td>
 <td><a href="https://github.com/Jose20XX"><img src="https://avatars.githubusercontent.com/u/114071468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jose20XX"><b>Ernesto Jose Gamez Ortiz</b></a><br><sub>&#64;Jose20XX</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">23</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">193</td>
+<td align="right">192</td>
 <td><a href="https://github.com/juanu96"><img src="https://avatars.githubusercontent.com/u/44846057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanu96"><b>Juan Ubau</b></a><br><sub>&#64;juanu96</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">23</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">194</td>
+<td align="right">193</td>
 <td><a href="https://github.com/StraightUpCode"><img src="https://avatars.githubusercontent.com/u/28929736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StraightUpCode"><b>Roberto Sanchez</b></a><br><sub>&#64;StraightUpCode</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">23</td>
 <td><sub>Masaya, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">195</td>
+<td align="right">194</td>
 <td><a href="https://github.com/EFJB"><img src="https://avatars.githubusercontent.com/u/44103107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EFJB"><b>Engelbert Juárez</b></a><br><sub>&#64;EFJB</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">22</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">196</td>
+<td align="right">195</td>
 <td><a href="https://github.com/Alexis-Alvarez-R"><img src="https://avatars.githubusercontent.com/u/143042736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexis-Alvarez-R"><b>Alexis Alvarez</b></a><br><sub>&#64;Alexis-Alvarez-R</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">21</td>
 <td><sub>Nicaragua/Managua</sub></td>
 </tr>
 <tr>
-<td align="right">197</td>
+<td align="right">196</td>
 <td><a href="https://github.com/germanrs"><img src="https://avatars.githubusercontent.com/u/875915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/germanrs"><b>German</b></a><br><sub>&#64;germanrs</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">21</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">198</td>
+<td align="right">197</td>
 <td><a href="https://github.com/lvelasquezm"><img src="https://avatars.githubusercontent.com/u/25459327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lvelasquezm"><b>Lawrence Velasquez</b></a><br><sub>&#64;lvelasquezm</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">21</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">198</td>
 <td><a href="https://github.com/marcosjom"><img src="https://avatars.githubusercontent.com/u/6433970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosjom"><b>Marcos Ortega Morales</b></a><br><sub>&#64;marcosjom</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">21</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">199</td>
 <td><a href="https://github.com/D-Kale"><img src="https://avatars.githubusercontent.com/u/159635640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D-Kale"><b>Andres Sanchez</b></a><br><sub>&#64;D-Kale</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">20</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">200</td>
 <td><a href="https://github.com/glacayo"><img src="https://avatars.githubusercontent.com/u/5605982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glacayo"><b>Geovanny Lacayo</b></a><br><sub>&#64;glacayo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">20</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">201</td>
 <td><a href="https://github.com/jerrycano37"><img src="https://avatars.githubusercontent.com/u/59850902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerrycano37"><b>Jerry Cano</b></a><br><sub>&#64;jerrycano37</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">202</td>
 <td><a href="https://github.com/NoelMiranda1"><img src="https://avatars.githubusercontent.com/u/55200516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoelMiranda1"><b>Noel Miranda</b></a><br><sub>&#64;NoelMiranda1</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">203</td>
 <td><a href="https://github.com/Joorkar"><img src="https://avatars.githubusercontent.com/u/81782005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joorkar"><b>Joorkar Rocha</b></a><br><sub>&#64;Joorkar</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">18</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">204</td>
 <td><a href="https://github.com/kevinmunguia31"><img src="https://avatars.githubusercontent.com/u/79023436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinmunguia31"><b>kevinmunguia31</b></a><br><sub>&#64;kevinmunguia31</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">18</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">205</td>
 <td><a href="https://github.com/colomer510-netizen"><img src="https://avatars.githubusercontent.com/u/245951520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colomer510-netizen"><b>colomer</b></a><br><sub>&#64;colomer510-netizen</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">207</td>
+<td align="right">206</td>
 <td><a href="https://github.com/Helmut128"><img src="https://avatars.githubusercontent.com/u/65142656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helmut128"><b>Helmut Martinez</b></a><br><sub>&#64;Helmut128</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">208</td>
+<td align="right">207</td>
 <td><a href="https://github.com/Alwallo"><img src="https://avatars.githubusercontent.com/u/48070805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alwallo"><b>Alvaro Gonzalez B.</b></a><br><sub>&#64;Alwallo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
+<td align="right">208</td>
 <td><a href="https://github.com/ErickNic"><img src="https://avatars.githubusercontent.com/u/70892767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickNic"><b>Erick Martin Meza Alonso</b></a><br><sub>&#64;ErickNic</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">210</td>
+<td align="right">209</td>
 <td><a href="https://github.com/danieljosue1233"><img src="https://avatars.githubusercontent.com/u/133284953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieljosue1233"><b>Daniel Martinez</b></a><br><sub>&#64;danieljosue1233</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Managua/Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">210</td>
 <td><a href="https://github.com/Gerard-170"><img src="https://avatars.githubusercontent.com/u/28499001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gerard-170"><b>Gerardo Huerta Robles</b></a><br><sub>&#64;Gerard-170</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">211</td>
 <td><a href="https://github.com/MoraMartin99"><img src="https://avatars.githubusercontent.com/u/95828792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoraMartin99"><b>Oscar Martin Mora</b></a><br><sub>&#64;MoraMartin99</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">212</td>
 <td><a href="https://github.com/AlejandroCisnero"><img src="https://avatars.githubusercontent.com/u/47674073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejandroCisnero"><b>Manuel Alejandro Davila Cisnero</b></a><br><sub>&#64;AlejandroCisnero</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">213</td>
 <td><a href="https://github.com/Alexander2514"><img src="https://avatars.githubusercontent.com/u/120622886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexander2514"><b>Alexander</b></a><br><sub>&#64;Alexander2514</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td><sub>nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">214</td>
 <td><a href="https://github.com/jclanuza"><img src="https://avatars.githubusercontent.com/u/13169599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jclanuza"><b>Juan Lanuza</b></a><br><sub>&#64;jclanuza</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td><sub>Managua, NIcaragua</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">215</td>
 <td><a href="https://github.com/lcd97"><img src="https://avatars.githubusercontent.com/u/33385198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lcd97"><b>lcd97</b></a><br><sub>&#64;lcd97</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">216</td>
 <td><a href="https://github.com/massicollado"><img src="https://avatars.githubusercontent.com/u/22938607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/massicollado"><b>Massiel Collado</b></a><br><sub>&#64;massicollado</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">217</td>
 <td><a href="https://github.com/henry-guido"><img src="https://avatars.githubusercontent.com/u/21255792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henry-guido"><b>Henry Guido Báez</b></a><br><sub>&#64;henry-guido</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Managua - Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">219</td>
+<td align="right">218</td>
 <td><a href="https://github.com/obed-herrera"><img src="https://avatars.githubusercontent.com/u/56169489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obed-herrera"><b>Obed Herrera</b></a><br><sub>&#64;obed-herrera</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">220</td>
+<td align="right">219</td>
 <td><a href="https://github.com/JeffMejia"><img src="https://avatars.githubusercontent.com/u/38802260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeffMejia"><b>Jeffry Mejia</b></a><br><sub>&#64;JeffMejia</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">221</td>
+<td align="right">220</td>
 <td><a href="https://github.com/jocsanmj"><img src="https://avatars.githubusercontent.com/u/104531606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jocsanmj"><b>Jocsan Mejía</b></a><br><sub>&#64;jocsanmj</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">221</td>
 <td><a href="https://github.com/PedroMG2023"><img src="https://avatars.githubusercontent.com/u/123590994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PedroMG2023"><b>PedroMG2023</b></a><br><sub>&#64;PedroMG2023</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">222</td>
 <td><a href="https://github.com/sbarkerzamora"><img src="https://avatars.githubusercontent.com/u/3976256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbarkerzamora"><b>Stephan Barker</b></a><br><sub>&#64;sbarkerzamora</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">223</td>
 <td><a href="https://github.com/sirbismarckk"><img src="https://avatars.githubusercontent.com/u/88695142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirbismarckk"><b>Bismarck Vanegas</b></a><br><sub>&#64;sirbismarckk</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Mangua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">224</td>
 <td><a href="https://github.com/Articmi"><img src="https://avatars.githubusercontent.com/u/100037006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Articmi"><b>Alvaro Noel Ocampo Zeledon</b></a><br><sub>&#64;Articmi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">226</td>
+<td align="right">225</td>
 <td><a href="https://github.com/axelvalle"><img src="https://avatars.githubusercontent.com/u/42851539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axelvalle"><b>Axel Valle</b></a><br><sub>&#64;axelvalle</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">227</td>
+<td align="right">226</td>
 <td><a href="https://github.com/Engel-167"><img src="https://avatars.githubusercontent.com/u/184320551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Engel-167"><b>Engel Mendoza</b></a><br><sub>&#64;Engel-167</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">228</td>
+<td align="right">227</td>
 <td><a href="https://github.com/xangmuve"><img src="https://avatars.githubusercontent.com/u/9029620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xangmuve"><b>Cesar Abel</b></a><br><sub>&#64;xangmuve</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">229</td>
+<td align="right">228</td>
 <td><a href="https://github.com/YefranGuzman"><img src="https://avatars.githubusercontent.com/u/111929059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YefranGuzman"><b>Yefran Guzman</b></a><br><sub>&#64;YefranGuzman</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">230</td>
+<td align="right">229</td>
 <td><a href="https://github.com/Crismont05"><img src="https://avatars.githubusercontent.com/u/112658185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crismont05"><b>Cristopher Javier Montalván Sánchez</b></a><br><sub>&#64;Crismont05</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">231</td>
+<td align="right">230</td>
 <td><a href="https://github.com/DanielTCc"><img src="https://avatars.githubusercontent.com/u/147454850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielTCc"><b>Daniel Tijerino</b></a><br><sub>&#64;DanielTCc</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">232</td>
+<td align="right">231</td>
 <td><a href="https://github.com/edaspb"><img src="https://avatars.githubusercontent.com/u/46284043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edaspb"><b>Dmitry Erankevich</b></a><br><sub>&#64;edaspb</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">233</td>
+<td align="right">232</td>
 <td><a href="https://github.com/MargelCastro"><img src="https://avatars.githubusercontent.com/u/38992241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MargelCastro"><b>MargelCastro</b></a><br><sub>&#64;MargelCastro</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Managua-Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">234</td>
+<td align="right">233</td>
 <td><a href="https://github.com/Natt-Oconor"><img src="https://avatars.githubusercontent.com/u/98107027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Natt-Oconor"><b>Natalie Oconor</b></a><br><sub>&#64;Natt-Oconor</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">235</td>
+<td align="right">234</td>
 <td><a href="https://github.com/crisurbina0404"><img src="https://avatars.githubusercontent.com/u/174214328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crisurbina0404"><b>Cristhian Urbina Cano</b></a><br><sub>&#64;crisurbina0404</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">236</td>
+<td align="right">235</td>
 <td><a href="https://github.com/eoteroe"><img src="https://avatars.githubusercontent.com/u/61669267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eoteroe"><b>Eliezer Otero Espinoza</b></a><br><sub>&#64;eoteroe</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">237</td>
+<td align="right">236</td>
 <td><a href="https://github.com/joseNic23"><img src="https://avatars.githubusercontent.com/u/140272666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joseNic23"><b>Jose Angel Calero Herrera</b></a><br><sub>&#64;joseNic23</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Leon, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">238</td>
+<td align="right">237</td>
 <td><a href="https://github.com/netojav"><img src="https://avatars.githubusercontent.com/u/1149936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netojav"><b>Ernesto Javier Arana</b></a><br><sub>&#64;netojav</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">239</td>
+<td align="right">238</td>
 <td><a href="https://github.com/rafcast79"><img src="https://avatars.githubusercontent.com/u/279293853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafcast79"><b>Junior Olivas</b></a><br><sub>&#64;rafcast79</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">240</td>
+<td align="right">239</td>
 <td><a href="https://github.com/adavilag"><img src="https://avatars.githubusercontent.com/u/145894642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adavilag"><b>adavilag</b></a><br><sub>&#64;adavilag</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">241</td>
+<td align="right">240</td>
 <td><a href="https://github.com/Bayarditoo"><img src="https://avatars.githubusercontent.com/u/149845429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bayarditoo"><b>Bayardo Largaespada</b></a><br><sub>&#64;Bayarditoo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">242</td>
+<td align="right">241</td>
 <td><a href="https://github.com/janbatres"><img src="https://avatars.githubusercontent.com/u/12699969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janbatres"><b>Jan Batres</b></a><br><sub>&#64;janbatres</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">242</td>
 <td><a href="https://github.com/jarlest"><img src="https://avatars.githubusercontent.com/u/1308038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarlest"><b>Léster Jarquin</b></a><br><sub>&#64;jarlest</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">243</td>
 <td><a href="https://github.com/cmoralesmani"><img src="https://avatars.githubusercontent.com/u/1781286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmoralesmani"><b>Cesar Augusto Morales Diaz</b></a><br><sub>&#64;cmoralesmani</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">58</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">244</td>
 <td><a href="https://github.com/Walter-Gaitan"><img src="https://avatars.githubusercontent.com/u/66103278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Walter-Gaitan"><b>Walter Gaitan</b></a><br><sub>&#64;Walter-Gaitan</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">43</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">245</td>
 <td><a href="https://github.com/kairias97"><img src="https://avatars.githubusercontent.com/u/11896145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kairias97"><b>Kevin Irías</b></a><br><sub>&#64;kairias97</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">32</td>
 <td><sub>Managua, Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">246</td>
+<td><a href="https://github.com/davidsandovalmarenco"><img src="https://avatars.githubusercontent.com/u/116454546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidsandovalmarenco"><b>David Sandoval M</b></a><br><sub>&#64;davidsandovalmarenco</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">30</td>
+<td><sub>Nicaragua, Chinandega, El Viejo</sub></td>
 </tr>
 <tr>
 <td align="right">247</td>

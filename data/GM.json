@@ -5,10 +5,10 @@
 "country": {"code":"GM","name":"Gambia","slug":"gambia"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":114,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":108,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "dd722e724e455ab3",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "56837e8f4474843a",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

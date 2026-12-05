@@ -394,143 +394,143 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/mpumelelo810"><img src="https://avatars.githubusercontent.com/u/85456549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mpumelelo810"><b>Mpumelelo Mancoba Dlamini</b></a><br><sub>&#64;mpumelelo810</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">31</td>
+<td><sub>Manzini-eSwatini</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/mayo23-06-02"><img src="https://avatars.githubusercontent.com/u/81683339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayo23-06-02"><b>Mayo</b></a><br><sub>&#64;mayo23-06-02</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">26</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/nathoe"><img src="https://avatars.githubusercontent.com/u/34287378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathoe"><b>Nathoe</b></a><br><sub>&#64;nathoe</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">26</td>
 <td><sub>eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/kingMasombuka"><img src="https://avatars.githubusercontent.com/u/26737952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingMasombuka"><b>Senzo Ncongwane</b></a><br><sub>&#64;kingMasombuka</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">25</td>
 <td><sub>Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Msandory"><img src="https://avatars.githubusercontent.com/u/82835777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Msandory"><b>Sandile Nkambule</b></a><br><sub>&#64;Msandory</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">20</td>
 <td><sub>Matsapha, Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Zweli-Sa"><img src="https://avatars.githubusercontent.com/u/78607664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zweli-Sa"><b>Zweli</b></a><br><sub>&#64;Zweli-Sa</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">18</td>
 <td><sub>Mbabane eSwatini</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Khuks"><img src="https://avatars.githubusercontent.com/u/67390835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khuks"><b>Khulekani Matsebula</b></a><br><sub>&#64;Khuks</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Siteki, Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/nigeljohnson73"><img src="https://avatars.githubusercontent.com/u/6493525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nigeljohnson73"><b>Nigel Johnson</b></a><br><sub>&#64;nigeljohnson73</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Malkerns, Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/tzitondza"><img src="https://avatars.githubusercontent.com/u/94832432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tzitondza"><b>Lindelwa Hlawe</b></a><br><sub>&#64;tzitondza</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/iamTwisted"><img src="https://avatars.githubusercontent.com/u/48750329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamTwisted"><b>Carlos Magagula</b></a><br><sub>&#64;iamTwisted</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Swaziland (Eswatini)</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Gubevu"><img src="https://avatars.githubusercontent.com/u/60118649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gubevu"><b>Kona</b></a><br><sub>&#64;Gubevu</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Liso123"><img src="https://avatars.githubusercontent.com/u/132002540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Liso123"><b>Saneliso Surtee</b></a><br><sub>&#64;Liso123</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Mthe01"><img src="https://avatars.githubusercontent.com/u/48223390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mthe01"><b>Mthembeni Mdluli</b></a><br><sub>&#64;Mthe01</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Flaggern8"><img src="https://avatars.githubusercontent.com/u/54132655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Flaggern8"><b>Mlungisi Manyatsi</b></a><br><sub>&#64;Flaggern8</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/Celumusa91"><img src="https://avatars.githubusercontent.com/u/122416958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celumusa91"><b>Celumusa Fakudze</b></a><br><sub>&#64;Celumusa91</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/malondi920"><img src="https://avatars.githubusercontent.com/u/16819188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malondi920"><b>Pamela Nhlengethwa</b></a><br><sub>&#64;malondi920</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Lunga-N"><img src="https://avatars.githubusercontent.com/u/81176126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lunga-N"><b>Lunga Ndzimandze</b></a><br><sub>&#64;Lunga-N</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>eSwatini</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Theo-Banx"><img src="https://avatars.githubusercontent.com/u/32622382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theo-Banx"><b>Banx</b></a><br><sub>&#64;Theo-Banx</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Manzini, Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/JohnCenaistaken"><img src="https://avatars.githubusercontent.com/u/105533022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnCenaistaken"><b>Sibahle Mnisi</b></a><br><sub>&#64;JohnCenaistaken</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/thandosim"><img src="https://avatars.githubusercontent.com/u/155850789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thandosim"><b>Thandokuhle Simelane</b></a><br><sub>&#64;thandosim</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">37</td>
 <td><sub>Swaziland</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/mpumelelo810"><img src="https://avatars.githubusercontent.com/u/85456549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mpumelelo810"><b>Mpumelelo Mancoba Dlamini</b></a><br><sub>&#64;mpumelelo810</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">31</td>
-<td><sub>Manzini-eSwatini</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -2501,7 +2501,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 353 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 7 of 36 in round 1.
+- **Location discovery:** term 10 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

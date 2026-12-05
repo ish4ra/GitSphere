@@ -5,7 +5,7 @@
 "country": {"code":"IM","name":"Isle of Man","slug":"isle-of-man"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":160,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":7,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":39,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":160,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":7,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":39,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0OTAwOTk1MA==","name":"HowToBeAProgrammer","nameWithOwner":"braydie/HowToBeAProgrammer","url":"https://github.com/braydie/HowToBeAProgrammer","description":"A guide on how to be a Programmer - originally published by Robert L Read","stars":16321,"forks":1348,"primaryLanguage":null,"license":null,"createdAt":"2016-01-04T16:47:54Z","pushedAt":"2025-09-28T17:08:19Z","archived":false,"owner":{"login":"braydie","name":"Braydie Grove","type":"User","url":"https://github.com/braydie","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzIxNzYx","name":"autosize","nameWithOwner":"jackmoore/autosize","url":"https://github.com/jackmoore/autosize","description":"Autosize is a small, stand-alone script to automatically adjust textarea height to fit text.","stars":5078,"forks":689,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2011-11-06T19:21:21Z","pushedAt":"2023-02-15T07:30:24Z","archived":true,"owner":{"login":"jackmoore","name":"Jack Moore","type":"User","url":"https://github.com/jackmoore","location":"Florida, man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
@@ -15,8 +15,8 @@
   {"rank":6,"id":"R_kgDONkofkQ","name":"usb-dos","nameWithOwner":"lproven/usb-dos","url":"https://github.com/lproven/usb-dos","description":"Usable DOS-based live USB media","stars":220,"forks":3,"primaryLanguage":"Batchfile","license":null,"createdAt":"2025-01-01T14:56:27Z","pushedAt":"2025-05-16T13:21:05Z","archived":false,"owner":{"login":"lproven","name":"Liam Proven","type":"User","url":"https://github.com/lproven","location":"Douglas, Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-03"},
   {"rank":7,"id":"MDEwOlJlcG9zaXRvcnkyNjYzNzIxOTY=","name":"expo-image-editor","nameWithOwner":"thomas-coldwell/expo-image-editor","url":"https://github.com/thomas-coldwell/expo-image-editor","description":"A super simple image cropping and rotation tool for Expo that runs on iOS, Android and Web!","stars":160,"forks":32,"primaryLanguage":"TypeScript","license":null,"createdAt":"2020-05-23T16:08:51Z","pushedAt":"2024-05-10T14:10:51Z","archived":true,"owner":{"login":"thomas-coldwell","name":"Thomas Coldwell","type":"User","url":"https://github.com/thomas-coldwell","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "58e9114d04680324",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "c7111a35a8521dce",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

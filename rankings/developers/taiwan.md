@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/topjohnwu"><img src="https://avatars.githubusercontent.com/u/7337301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/topjohnwu"><b>John Wu</b></a><br><sub>&#64;topjohnwu</sub></td>
-<td align="right"><b>12,385</b></td>
-<td align="right">50</td>
+<td align="right"><b>12,391</b></td>
+<td align="right">51</td>
 <td><sub>US / Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinta"><b>Vinta Chen</b></a><br><sub>&#64;vinta</sub></td>
-<td align="right"><b>9,942</b></td>
+<td align="right"><b>9,944</b></td>
 <td align="right">30</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/audreyt"><b>唐鳳</b></a><br><sub>&#64;audreyt</sub></td>
-<td align="right"><b>9,003</b></td>
-<td align="right">422</td>
+<td align="right"><b>9,004</b></td>
+<td align="right">423</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
@@ -52,8 +52,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggy8088"><b>Will 保哥</b></a><br><sub>&#64;doggy8088</sub></td>
-<td align="right"><b>4,634</b></td>
-<td align="right">864</td>
+<td align="right"><b>4,637</b></td>
+<td align="right">868</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ikatyang"><img src="https://avatars.githubusercontent.com/u/8341033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikatyang"><b>Ika</b></a><br><sub>&#64;ikatyang</sub></td>
-<td align="right"><b>3,582</b></td>
+<td align="right"><b>3,583</b></td>
 <td align="right">70</td>
 <td><sub>Hsinchu, Taiwan</sub></td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/FongMi"><img src="https://avatars.githubusercontent.com/u/3471963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FongMi"><b>FongMi</b></a><br><sub>&#64;FongMi</sub></td>
-<td align="right"><b>2,666</b></td>
+<td align="right"><b>2,673</b></td>
 <td align="right">26</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/PeterDaveHello"><img src="https://avatars.githubusercontent.com/u/3691490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterDaveHello"><b>Peter Dave Hello</b></a><br><sub>&#64;PeterDaveHello</sub></td>
-<td align="right"><b>1,900</b></td>
+<td align="right"><b>1,899</b></td>
 <td align="right">716</td>
 <td><sub>Taiwan, R.O.C</sub></td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaochenlong"><b>Eddie Kao 高見龍</b></a><br><sub>&#64;kaochenlong</sub></td>
-<td align="right"><b>1,685</b></td>
+<td align="right"><b>1,687</b></td>
 <td align="right">240</td>
 <td><sub>Taiwan, Taipei</sub></td>
 </tr>
@@ -2363,7 +2363,7 @@
 <td align="right">335</td>
 <td><a href="https://github.com/Cuda-Chen"><img src="https://avatars.githubusercontent.com/u/10296554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cuda-Chen"><b>Cuda Chen</b></a><br><sub>&#64;Cuda-Chen</sub></td>
 <td align="right"><b>191</b></td>
-<td align="right">202</td>
+<td align="right">204</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
@@ -3684,80 +3684,80 @@
 </tr>
 <tr>
 <td align="right">524</td>
+<td><a href="https://github.com/evshary"><img src="https://avatars.githubusercontent.com/u/456210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evshary"><b>ChenYing Kuo (CY)</b></a><br><sub>&#64;evshary</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">141</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">525</td>
 <td><a href="https://github.com/iamblue"><img src="https://avatars.githubusercontent.com/u/1887942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamblue"><b>Blue Chen</b></a><br><sub>&#64;iamblue</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">124</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">525</td>
+<td align="right">526</td>
 <td><a href="https://github.com/patw0929"><img src="https://avatars.githubusercontent.com/u/3055294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patw0929"><b>Patrick Wang</b></a><br><sub>&#64;patw0929</sub></td>
 <td align="right"><b>127</b></td>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">526</td>
+<td align="right">527</td>
 <td><a href="https://github.com/davidyslu"><img src="https://avatars.githubusercontent.com/u/11289171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidyslu"><b>David Lu</b></a><br><sub>&#64;davidyslu</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">99</td>
 <td><sub>Taipei City, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">527</td>
+<td align="right">528</td>
 <td><a href="https://github.com/kpman"><img src="https://avatars.githubusercontent.com/u/2382594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpman"><b>Daniel Tseng</b></a><br><sub>&#64;kpman</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">70</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">528</td>
+<td align="right">529</td>
 <td><a href="https://github.com/pofulu"><img src="https://avatars.githubusercontent.com/u/34123848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pofulu"><b>Pofu</b></a><br><sub>&#64;pofulu</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">47</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">529</td>
+<td align="right">530</td>
 <td><a href="https://github.com/yistLin"><img src="https://avatars.githubusercontent.com/u/8793364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yistLin"><b>Yist</b></a><br><sub>&#64;yistLin</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">46</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">530</td>
+<td align="right">531</td>
 <td><a href="https://github.com/tsechingho"><img src="https://avatars.githubusercontent.com/u/12554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsechingho"><b>Tse-Ching Ho</b></a><br><sub>&#64;tsechingho</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">38</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">531</td>
-<td><a href="https://github.com/evshary"><img src="https://avatars.githubusercontent.com/u/456210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evshary"><b>ChenYing Kuo (CY)</b></a><br><sub>&#64;evshary</sub></td>
+<td align="right">532</td>
+<td><a href="https://github.com/wpsteak"><img src="https://avatars.githubusercontent.com/u/890079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wpsteak"><b>Wang Pin Shih</b></a><br><sub>&#64;wpsteak</sub></td>
 <td align="right"><b>126</b></td>
-<td align="right">141</td>
-<td><sub>Taiwan</sub></td>
+<td align="right">156</td>
+<td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">532</td>
+<td align="right">533</td>
 <td><a href="https://github.com/douglasmakey"><img src="https://avatars.githubusercontent.com/u/8400576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/douglasmakey"><b>Douglas Makey Mendez Molero</b></a><br><sub>&#64;douglasmakey</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">113</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">533</td>
+<td align="right">534</td>
 <td><a href="https://github.com/innobead"><img src="https://avatars.githubusercontent.com/u/899492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innobead"><b>David Ko</b></a><br><sub>&#64;innobead</sub></td>
 <td align="right"><b>126</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">534</td>
-<td><a href="https://github.com/wpsteak"><img src="https://avatars.githubusercontent.com/u/890079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wpsteak"><b>Wang Pin Shih</b></a><br><sub>&#64;wpsteak</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">156</td>
-<td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">535</td>
@@ -3768,72 +3768,72 @@
 </tr>
 <tr>
 <td align="right">536</td>
-<td><a href="https://github.com/DanSnow"><img src="https://avatars.githubusercontent.com/u/5575082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanSnow"><b>David Peng</b></a><br><sub>&#64;DanSnow</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">136</td>
-<td><sub>Taiwan</sub></td>
+<td><a href="https://github.com/mant0u0"><img src="https://avatars.githubusercontent.com/u/66624001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mant0u0"><b>Mant0u</b></a><br><sub>&#64;mant0u0</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">12</td>
+<td><sub>Taiwan, Kaohsiung</sub></td>
 </tr>
 <tr>
 <td align="right">537</td>
+<td><a href="https://github.com/DanSnow"><img src="https://avatars.githubusercontent.com/u/5575082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanSnow"><b>David Peng</b></a><br><sub>&#64;DanSnow</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">137</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">538</td>
 <td><a href="https://github.com/GaoDalie"><img src="https://avatars.githubusercontent.com/u/53352801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaoDalie"><b>Gao Dalie (高達烈)</b></a><br><sub>&#64;GaoDalie</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">45</td>
 <td><sub>taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">538</td>
+<td align="right">539</td>
 <td><a href="https://github.com/CSY54"><img src="https://avatars.githubusercontent.com/u/18496305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CSY54"><b>CSY54</b></a><br><sub>&#64;CSY54</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">18</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">539</td>
+<td align="right">540</td>
 <td><a href="https://github.com/maojui"><img src="https://avatars.githubusercontent.com/u/20562316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maojui"><b>Maojui</b></a><br><sub>&#64;maojui</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">15</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">540</td>
-<td><a href="https://github.com/mant0u0"><img src="https://avatars.githubusercontent.com/u/66624001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mant0u0"><b>Mant0u</b></a><br><sub>&#64;mant0u0</sub></td>
+<td align="right">541</td>
+<td><a href="https://github.com/jonathanyeh0723"><img src="https://avatars.githubusercontent.com/u/54269872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanyeh0723"><b>Jonathan Yeh</b></a><br><sub>&#64;jonathanyeh0723</sub></td>
 <td align="right"><b>124</b></td>
-<td align="right">12</td>
-<td><sub>Taiwan, Kaohsiung</sub></td>
+<td align="right">9</td>
+<td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">541</td>
+<td align="right">542</td>
 <td><a href="https://github.com/WeiWeiK"><img src="https://avatars.githubusercontent.com/u/112749907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WeiWeiK"><b>Wayne Chen</b></a><br><sub>&#64;WeiWeiK</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">1</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">542</td>
-<td><a href="https://github.com/jonathanyeh0723"><img src="https://avatars.githubusercontent.com/u/54269872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanyeh0723"><b>Jonathan Yeh</b></a><br><sub>&#64;jonathanyeh0723</sub></td>
+<td align="right">543</td>
+<td><a href="https://github.com/Ice1187"><img src="https://avatars.githubusercontent.com/u/38059464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ice1187"><b>Ice1187</b></a><br><sub>&#64;Ice1187</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">11</td>
-<td><sub>Taipei, Taiwan</sub></td>
+<td align="right">61</td>
+<td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">543</td>
+<td align="right">544</td>
 <td><a href="https://github.com/Mosoc"><img src="https://avatars.githubusercontent.com/u/11909428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mosoc"><b>Bruno Antinomio</b></a><br><sub>&#64;Mosoc</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">202</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">544</td>
+<td align="right">545</td>
 <td><a href="https://github.com/LiuYuWei"><img src="https://avatars.githubusercontent.com/u/17766976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiuYuWei"><b>劉育維 Simon Liu</b></a><br><sub>&#64;LiuYuWei</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">143</td>
-<td><sub>Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">545</td>
-<td><a href="https://github.com/Ice1187"><img src="https://avatars.githubusercontent.com/u/38059464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ice1187"><b>Ice1187</b></a><br><sub>&#64;Ice1187</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">61</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
@@ -3845,122 +3845,122 @@
 </tr>
 <tr>
 <td align="right">547</td>
+<td><a href="https://github.com/ChenTim1011"><img src="https://avatars.githubusercontent.com/u/136954078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenTim1011"><b>TimChen1011</b></a><br><sub>&#64;ChenTim1011</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">10</td>
+<td><sub>Taipei Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">548</td>
 <td><a href="https://github.com/allenk"><img src="https://avatars.githubusercontent.com/u/1035004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allenk"><b>AllenK (kwyshell)</b></a><br><sub>&#64;allenk</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">1,517</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">548</td>
+<td align="right">549</td>
 <td><a href="https://github.com/amowu"><img src="https://avatars.githubusercontent.com/u/559351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amowu"><b>Amo Wu</b></a><br><sub>&#64;amowu</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">103</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">549</td>
+<td align="right">550</td>
 <td><a href="https://github.com/c1ydehhx"><img src="https://avatars.githubusercontent.com/u/69747731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c1ydehhx"><b>Clyde Huang (黃漢軒)</b></a><br><sub>&#64;c1ydehhx</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">90</td>
 <td><sub>Taiwan, Hsinchu</sub></td>
 </tr>
 <tr>
-<td align="right">550</td>
+<td align="right">551</td>
 <td><a href="https://github.com/fuenwang"><img src="https://avatars.githubusercontent.com/u/13130716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fuenwang"><b>Fu-En Wang</b></a><br><sub>&#64;fuenwang</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">63</td>
 <td><sub>Hsinchu, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">551</td>
+<td align="right">552</td>
 <td><a href="https://github.com/frozenkp"><img src="https://avatars.githubusercontent.com/u/17706351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frozenkp"><b>Yi-Hsien Chen</b></a><br><sub>&#64;frozenkp</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">42</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">552</td>
+<td align="right">553</td>
 <td><a href="https://github.com/juincc0"><img src="https://avatars.githubusercontent.com/u/8275168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juincc0"><b>juincc</b></a><br><sub>&#64;juincc0</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">41</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">553</td>
+<td align="right">554</td>
 <td><a href="https://github.com/hubert0527"><img src="https://avatars.githubusercontent.com/u/17472642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hubert0527"><b>Chieh Hubert Lin</b></a><br><sub>&#64;hubert0527</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">26</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">554</td>
+<td align="right">555</td>
 <td><a href="https://github.com/timfanda35"><img src="https://avatars.githubusercontent.com/u/1924700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timfanda35"><b>Bear Su</b></a><br><sub>&#64;timfanda35</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">112</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">555</td>
+<td align="right">556</td>
+<td><a href="https://github.com/SiriusKoan"><img src="https://avatars.githubusercontent.com/u/26023540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiriusKoan"><b>SiriusKoan</b></a><br><sub>&#64;SiriusKoan</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">81</td>
+<td><sub>Taipei, Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">557</td>
 <td><a href="https://github.com/ssavi-ict"><img src="https://avatars.githubusercontent.com/u/14172268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssavi-ict"><b>Avik Sarkar</b></a><br><sub>&#64;ssavi-ict</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">67</td>
 <td><sub>New Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">556</td>
+<td align="right">558</td>
 <td><a href="https://github.com/ryudoawaru"><img src="https://avatars.githubusercontent.com/u/212290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryudoawaru"><b>Ryudo Awaru</b></a><br><sub>&#64;ryudoawaru</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">57</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">557</td>
+<td align="right">559</td>
 <td><a href="https://github.com/OmniXRI"><img src="https://avatars.githubusercontent.com/u/32646688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmniXRI"><b>OmniXRI</b></a><br><sub>&#64;OmniXRI</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">51</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">558</td>
-<td><a href="https://github.com/ChenTim1011"><img src="https://avatars.githubusercontent.com/u/136954078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenTim1011"><b>TimChen1011</b></a><br><sub>&#64;ChenTim1011</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">10</td>
-<td><sub>Taipei Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">559</td>
+<td align="right">560</td>
 <td><a href="https://github.com/jackliaoall"><img src="https://avatars.githubusercontent.com/u/16846878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackliaoall"><b>jackliaoall</b></a><br><sub>&#64;jackliaoall</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">244</td>
 <td><sub>Taichung</sub></td>
 </tr>
 <tr>
-<td align="right">560</td>
+<td align="right">561</td>
 <td><a href="https://github.com/life1347"><img src="https://avatars.githubusercontent.com/u/202578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/life1347"><b>Ta-Ching Chen</b></a><br><sub>&#64;life1347</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">224</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">561</td>
+<td align="right">562</td>
 <td><a href="https://github.com/johnlinvc"><img src="https://avatars.githubusercontent.com/u/529248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnlinvc"><b>John Lin</b></a><br><sub>&#64;johnlinvc</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">179</td>
 <td><sub>taipei</sub></td>
 </tr>
 <tr>
-<td align="right">562</td>
+<td align="right">563</td>
 <td><a href="https://github.com/youchenlee"><img src="https://avatars.githubusercontent.com/u/181350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youchenlee"><b>Youchen Lee (isacl)</b></a><br><sub>&#64;youchenlee</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">85</td>
 <td><sub>Taiwan （臺灣）</sub></td>
-</tr>
-<tr>
-<td align="right">563</td>
-<td><a href="https://github.com/SiriusKoan"><img src="https://avatars.githubusercontent.com/u/26023540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiriusKoan"><b>SiriusKoan</b></a><br><sub>&#64;SiriusKoan</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">81</td>
-<td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">564</td>
@@ -4020,51 +4020,51 @@
 </tr>
 <tr>
 <td align="right">572</td>
+<td><a href="https://github.com/charliie-dev"><img src="https://avatars.githubusercontent.com/u/32497323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charliie-dev"><b>Charles Chiu</b></a><br><sub>&#64;charliie-dev</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">43</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">573</td>
 <td><a href="https://github.com/jsliang"><img src="https://avatars.githubusercontent.com/u/681110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsliang"><b>Jui-Shan Liang (Jenny)</b></a><br><sub>&#64;jsliang</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">34</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">573</td>
+<td align="right">574</td>
 <td><a href="https://github.com/liuderchi"><img src="https://avatars.githubusercontent.com/u/4994705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liuderchi"><b>TC Liu</b></a><br><sub>&#64;liuderchi</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">374</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">574</td>
+<td align="right">575</td>
 <td><a href="https://github.com/roth1002"><img src="https://avatars.githubusercontent.com/u/8485590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roth1002"><b>roth</b></a><br><sub>&#64;roth1002</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">348</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">575</td>
+<td align="right">576</td>
 <td><a href="https://github.com/Superbil"><img src="https://avatars.githubusercontent.com/u/59567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Superbil"><b>Superbil</b></a><br><sub>&#64;Superbil</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">183</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">576</td>
+<td align="right">577</td>
 <td><a href="https://github.com/skyhong2002"><img src="https://avatars.githubusercontent.com/u/29522167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyhong2002"><b>Sky Hong</b></a><br><sub>&#64;skyhong2002</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">80</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">577</td>
+<td align="right">578</td>
 <td><a href="https://github.com/TommyHuang821"><img src="https://avatars.githubusercontent.com/u/25295252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TommyHuang821"><b>Chih-Sheng (Tommy) Huang</b></a><br><sub>&#64;TommyHuang821</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">44</td>
-<td><sub>Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">578</td>
-<td><a href="https://github.com/charliie-dev"><img src="https://avatars.githubusercontent.com/u/32497323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charliie-dev"><b>Charles Chiu</b></a><br><sub>&#64;charliie-dev</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">43</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
@@ -5121,7 +5121,7 @@
 <td align="right">729</td>
 <td><a href="https://github.com/Droidtown"><img src="https://avatars.githubusercontent.com/u/4735230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Droidtown"><b>Droidtown Linguistic. Tech. Co., Ltd.</b></a><br><sub>&#64;Droidtown</sub></td>
 <td align="right"><b>79</b></td>
-<td align="right">0</td>
+<td align="right">31</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
@@ -5302,8 +5302,8 @@
 <tr>
 <td align="right">755</td>
 <td><a href="https://github.com/randylien"><img src="https://avatars.githubusercontent.com/u/40940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/randylien"><b>Randy</b></a><br><sub>&#64;randylien</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">0</td>
+<td align="right"><b>71</b></td>
+<td align="right">578</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
@@ -5721,59 +5721,59 @@
 </tr>
 <tr>
 <td align="right">815</td>
+<td><a href="https://github.com/Thomas-Tsai"><img src="https://avatars.githubusercontent.com/u/1317121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thomas-Tsai"><b>Thomas Tsai</b></a><br><sub>&#64;Thomas-Tsai</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">31</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">816</td>
 <td><a href="https://github.com/8bit2qubit"><img src="https://avatars.githubusercontent.com/u/234958103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/8bit2qubit"><b>野理</b></a><br><sub>&#64;8bit2qubit</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">816</td>
+<td align="right">817</td>
 <td><a href="https://github.com/hgalytoby"><img src="https://avatars.githubusercontent.com/u/50397689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hgalytoby"><b>duduru</b></a><br><sub>&#64;hgalytoby</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">817</td>
+<td align="right">818</td>
 <td><a href="https://github.com/maou-shonen"><img src="https://avatars.githubusercontent.com/u/22576780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maou-shonen"><b>魔王少年(maou shonen)</b></a><br><sub>&#64;maou-shonen</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">818</td>
+<td align="right">819</td>
 <td><a href="https://github.com/pm25"><img src="https://avatars.githubusercontent.com/u/33774054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pm25"><b>Pin-Yen Huang</b></a><br><sub>&#64;pm25</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Taichung, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">819</td>
+<td align="right">820</td>
 <td><a href="https://github.com/pykao"><img src="https://avatars.githubusercontent.com/u/26263963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pykao"><b>Po-Yu Kao</b></a><br><sub>&#64;pykao</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>New Taipei City, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">820</td>
+<td align="right">821</td>
 <td><a href="https://github.com/REIJI007"><img src="https://avatars.githubusercontent.com/u/176358580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/REIJI007"><b>REIJI007</b></a><br><sub>&#64;REIJI007</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">821</td>
+<td align="right">822</td>
 <td><a href="https://github.com/sd0xdev"><img src="https://avatars.githubusercontent.com/u/107539203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sd0xdev"><b>SD0</b></a><br><sub>&#64;sd0xdev</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">822</td>
-<td><a href="https://github.com/Thomas-Tsai"><img src="https://avatars.githubusercontent.com/u/1317121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thomas-Tsai"><b>Thomas Tsai</b></a><br><sub>&#64;Thomas-Tsai</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">0</td>
-<td><sub>Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">823</td>
@@ -5952,14 +5952,14 @@
 </tr>
 <tr>
 <td align="right">848</td>
-<td><a href="https://github.com/chenhunghan"><img src="https://avatars.githubusercontent.com/u/1474479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenhunghan"><b>Henry Chen</b></a><br><sub>&#64;chenhunghan</sub></td>
+<td><a href="https://github.com/YenYuHsuan"><img src="https://avatars.githubusercontent.com/u/12641639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YenYuHsuan"><b>Yu Hsuan Yen</b></a><br><sub>&#64;YenYuHsuan</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">0</td>
+<td align="right">24</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">849</td>
-<td><a href="https://github.com/YenYuHsuan"><img src="https://avatars.githubusercontent.com/u/12641639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YenYuHsuan"><b>Yu Hsuan Yen</b></a><br><sub>&#64;YenYuHsuan</sub></td>
+<td><a href="https://github.com/chenhunghan"><img src="https://avatars.githubusercontent.com/u/1474479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenhunghan"><b>Henry Chen</b></a><br><sub>&#64;chenhunghan</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
@@ -6008,1016 +6008,1016 @@
 </tr>
 <tr>
 <td align="right">856</td>
-<td><a href="https://github.com/wd-David"><img src="https://avatars.githubusercontent.com/u/7219045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wd-David"><b>David Peng</b></a><br><sub>&#64;wd-David</sub></td>
+<td><a href="https://github.com/lianghsun"><img src="https://avatars.githubusercontent.com/u/25081193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lianghsun"><b>Liang</b></a><br><sub>&#64;lianghsun</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">857</td>
-<td><a href="https://github.com/xareelee"><img src="https://avatars.githubusercontent.com/u/804308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xareelee"><b>Xaree Lee</b></a><br><sub>&#64;xareelee</sub></td>
+<td><a href="https://github.com/wd-David"><img src="https://avatars.githubusercontent.com/u/7219045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wd-David"><b>David Peng</b></a><br><sub>&#64;wd-David</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">858</td>
+<td><a href="https://github.com/xareelee"><img src="https://avatars.githubusercontent.com/u/804308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xareelee"><b>Xaree Lee</b></a><br><sub>&#64;xareelee</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">0</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">859</td>
+<td><a href="https://github.com/jeanpan"><img src="https://avatars.githubusercontent.com/u/1307026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanpan"><b>Jean Pan</b></a><br><sub>&#64;jeanpan</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">68</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">860</td>
 <td><a href="https://github.com/evan361425"><img src="https://avatars.githubusercontent.com/u/14554683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evan361425"><b>Lu Shueh Chou</b></a><br><sub>&#64;evan361425</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">67</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">859</td>
+<td align="right">861</td>
 <td><a href="https://github.com/GlacierW"><img src="https://avatars.githubusercontent.com/u/9245070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GlacierW"><b>Chia-Wei Wang</b></a><br><sub>&#64;GlacierW</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">860</td>
+<td align="right">862</td>
 <td><a href="https://github.com/hmes98318"><img src="https://avatars.githubusercontent.com/u/52697423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmes98318"><b>hmes98318</b></a><br><sub>&#64;hmes98318</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">861</td>
-<td><a href="https://github.com/jeanpan"><img src="https://avatars.githubusercontent.com/u/1307026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanpan"><b>Jean Pan</b></a><br><sub>&#64;jeanpan</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">0</td>
-<td><sub>Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">862</td>
+<td align="right">863</td>
 <td><a href="https://github.com/pH200"><img src="https://avatars.githubusercontent.com/u/1430310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pH200"><b>pH</b></a><br><sub>&#64;pH200</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">863</td>
+<td align="right">864</td>
 <td><a href="https://github.com/pinetum"><img src="https://avatars.githubusercontent.com/u/6130874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinetum"><b>qtlinTW</b></a><br><sub>&#64;pinetum</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">864</td>
+<td align="right">865</td>
 <td><a href="https://github.com/sao-coding"><img src="https://avatars.githubusercontent.com/u/58339015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sao-coding"><b>sao-coding</b></a><br><sub>&#64;sao-coding</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">865</td>
+<td align="right">866</td>
 <td><a href="https://github.com/tsenghungchen"><img src="https://avatars.githubusercontent.com/u/10451133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsenghungchen"><b>Paul Chen</b></a><br><sub>&#64;tsenghungchen</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">866</td>
+<td align="right">867</td>
+<td><a href="https://github.com/haunchen"><img src="https://avatars.githubusercontent.com/u/35416167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haunchen"><b>Frank</b></a><br><sub>&#64;haunchen</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">35</td>
+<td><sub>Tainan, Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">868</td>
 <td><a href="https://github.com/ShawnLin013"><img src="https://avatars.githubusercontent.com/u/1764205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShawnLin013"><b>Shawn</b></a><br><sub>&#64;ShawnLin013</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">5</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">867</td>
+<td align="right">869</td>
 <td><a href="https://github.com/AndyAWD"><img src="https://avatars.githubusercontent.com/u/22685999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndyAWD"><b>AndyAWD</b></a><br><sub>&#64;AndyAWD</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">868</td>
-<td><a href="https://github.com/haunchen"><img src="https://avatars.githubusercontent.com/u/35416167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haunchen"><b>Frank</b></a><br><sub>&#64;haunchen</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">0</td>
-<td><sub>Tainan, Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">869</td>
+<td align="right">870</td>
 <td><a href="https://github.com/tedchen0001"><img src="https://avatars.githubusercontent.com/u/8998412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tedchen0001"><b>TedChen</b></a><br><sub>&#64;tedchen0001</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">870</td>
+<td align="right">871</td>
 <td><a href="https://github.com/jumpingchu"><img src="https://avatars.githubusercontent.com/u/31629593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jumpingchu"><b>Jia-Ping Chu</b></a><br><sub>&#64;jumpingchu</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">871</td>
+<td align="right">872</td>
 <td><a href="https://github.com/echoulen"><img src="https://avatars.githubusercontent.com/u/6993621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/echoulen"><b>Carlos</b></a><br><sub>&#64;echoulen</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">872</td>
+<td align="right">873</td>
 <td><a href="https://github.com/chihfanhsu"><img src="https://avatars.githubusercontent.com/u/11674677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chihfanhsu"><b>Chih-Fan Hsu</b></a><br><sub>&#64;chihfanhsu</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">873</td>
+<td align="right">874</td>
 <td><a href="https://github.com/huijunchen9260"><img src="https://avatars.githubusercontent.com/u/54217138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huijunchen9260"><b>Hui-Jun Chen</b></a><br><sub>&#64;huijunchen9260</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td><sub>Hsinchu</sub></td>
 </tr>
 <tr>
-<td align="right">874</td>
+<td align="right">875</td>
 <td><a href="https://github.com/ninedter"><img src="https://avatars.githubusercontent.com/u/19329382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ninedter"><b>Henry Hu</b></a><br><sub>&#64;ninedter</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">875</td>
+<td align="right">876</td>
 <td><a href="https://github.com/29988122"><img src="https://avatars.githubusercontent.com/u/5474709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/29988122"><b>Jerry Ho</b></a><br><sub>&#64;29988122</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">876</td>
+<td align="right">877</td>
 <td><a href="https://github.com/cjo4m06"><img src="https://avatars.githubusercontent.com/u/5926203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjo4m06"><b>Siage</b></a><br><sub>&#64;cjo4m06</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">877</td>
+<td align="right">878</td>
 <td><a href="https://github.com/dennykuo"><img src="https://avatars.githubusercontent.com/u/2378195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennykuo"><b>Denny</b></a><br><sub>&#64;dennykuo</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">878</td>
+<td align="right">879</td>
 <td><a href="https://github.com/kywk"><img src="https://avatars.githubusercontent.com/u/714630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kywk"><b>Yu-Zhi Chen</b></a><br><sub>&#64;kywk</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">879</td>
+<td align="right">880</td>
 <td><a href="https://github.com/lionelmessi6410"><img src="https://avatars.githubusercontent.com/u/41853543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lionelmessi6410"><b>Chia-Hung Yuan</b></a><br><sub>&#64;lionelmessi6410</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">880</td>
+<td align="right">881</td>
 <td><a href="https://github.com/lochenchou"><img src="https://avatars.githubusercontent.com/u/13568457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lochenchou"><b>Lo, Chen-Chou</b></a><br><sub>&#64;lochenchou</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Taoyuan, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">881</td>
+<td align="right">882</td>
 <td><a href="https://github.com/nhchiu"><img src="https://avatars.githubusercontent.com/u/14959712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nhchiu"><b>Nathan</b></a><br><sub>&#64;nhchiu</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">882</td>
+<td align="right">883</td>
+<td><a href="https://github.com/liaojack8"><img src="https://avatars.githubusercontent.com/u/23449425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liaojack8"><b>EiC</b></a><br><sub>&#64;liaojack8</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">69</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">884</td>
 <td><a href="https://github.com/alexivaner"><img src="https://avatars.githubusercontent.com/u/57290644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexivaner"><b>Ivan Surya Hutomo</b></a><br><sub>&#64;alexivaner</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan (Originally from Indonesia)</sub></td>
 </tr>
 <tr>
-<td align="right">883</td>
-<td><a href="https://github.com/liaojack8"><img src="https://avatars.githubusercontent.com/u/23449425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liaojack8"><b>EiC</b></a><br><sub>&#64;liaojack8</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td><sub>Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">884</td>
+<td align="right">885</td>
 <td><a href="https://github.com/qaz9517532846"><img src="https://avatars.githubusercontent.com/u/48936051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qaz9517532846"><b>Zhe-Ming, Zhang</b></a><br><sub>&#64;qaz9517532846</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">885</td>
+<td align="right">886</td>
 <td><a href="https://github.com/TerryHuangHD"><img src="https://avatars.githubusercontent.com/u/574599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TerryHuangHD"><b>Terry Huang</b></a><br><sub>&#64;TerryHuangHD</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">886</td>
+<td align="right">887</td>
 <td><a href="https://github.com/ZALin"><img src="https://avatars.githubusercontent.com/u/5166721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZALin"><b>Zhe-An Lin</b></a><br><sub>&#64;ZALin</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">15</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">887</td>
+<td align="right">888</td>
 <td><a href="https://github.com/chsiang426"><img src="https://avatars.githubusercontent.com/u/102202671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chsiang426"><b>Hsiang Chang</b></a><br><sub>&#64;chsiang426</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">8</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">888</td>
+<td align="right">889</td>
 <td><a href="https://github.com/henrychuangtw"><img src="https://avatars.githubusercontent.com/u/5611125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrychuangtw"><b>Henry Chuang</b></a><br><sub>&#64;henrychuangtw</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">889</td>
+<td align="right">890</td>
 <td><a href="https://github.com/momodalo"><img src="https://avatars.githubusercontent.com/u/227308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/momodalo"><b>David Tao</b></a><br><sub>&#64;momodalo</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">890</td>
+<td align="right">891</td>
 <td><a href="https://github.com/powerwolf543"><img src="https://avatars.githubusercontent.com/u/16394562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/powerwolf543"><b>Nixon.S</b></a><br><sub>&#64;powerwolf543</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">891</td>
+<td align="right">892</td>
+<td><a href="https://github.com/samttoo22-MewCat"><img src="https://avatars.githubusercontent.com/u/118702773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samttoo22-MewCat"><b>Rui991718</b></a><br><sub>&#64;samttoo22-MewCat</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">0</td>
+<td><sub>台灣</sub></td>
+</tr>
+<tr>
+<td align="right">893</td>
 <td><a href="https://github.com/Sinono3"><img src="https://avatars.githubusercontent.com/u/8389938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sinono3"><b>Aldo Acevedo</b></a><br><sub>&#64;Sinono3</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">892</td>
+<td align="right">894</td>
 <td><a href="https://github.com/QbsuranAlang"><img src="https://avatars.githubusercontent.com/u/8250940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QbsuranAlang"><b>TUTU</b></a><br><sub>&#64;QbsuranAlang</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">893</td>
+<td align="right">895</td>
 <td><a href="https://github.com/RayanWang"><img src="https://avatars.githubusercontent.com/u/9794826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RayanWang"><b>Rayan</b></a><br><sub>&#64;RayanWang</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">894</td>
+<td align="right">896</td>
 <td><a href="https://github.com/yao-jason"><img src="https://avatars.githubusercontent.com/u/31233752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yao-jason"><b>Jason Yao</b></a><br><sub>&#64;yao-jason</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">895</td>
+<td align="right">897</td>
 <td><a href="https://github.com/mnjul"><img src="https://avatars.githubusercontent.com/u/5014150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnjul"><b>Min-Zhong &quot;John&quot; Lu</b></a><br><sub>&#64;mnjul</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">17</td>
 <td><sub>Seattle, WA &amp; Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">896</td>
+<td align="right">898</td>
 <td><a href="https://github.com/bigheadG"><img src="https://avatars.githubusercontent.com/u/2010446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bigheadG"><b>Joybien</b></a><br><sub>&#64;bigheadG</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">897</td>
+<td align="right">899</td>
 <td><a href="https://github.com/carsontung666"><img src="https://avatars.githubusercontent.com/u/63491629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carsontung666"><b>Junyao</b></a><br><sub>&#64;carsontung666</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">898</td>
+<td align="right">900</td>
 <td><a href="https://github.com/derekli66"><img src="https://avatars.githubusercontent.com/u/934373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/derekli66"><b>Chien-Ming (Derek) Lee</b></a><br><sub>&#64;derekli66</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">899</td>
+<td align="right">901</td>
 <td><a href="https://github.com/hzchirs"><img src="https://avatars.githubusercontent.com/u/4735528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hzchirs"><b>洪梓凱</b></a><br><sub>&#64;hzchirs</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">900</td>
+<td align="right">902</td>
+<td><a href="https://github.com/julixian"><img src="https://avatars.githubusercontent.com/u/69948116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julixian"><b>julixian</b></a><br><sub>&#64;julixian</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">0</td>
+<td><sub>🇹🇼 &#124; Saint Aria</sub></td>
+</tr>
+<tr>
+<td align="right">903</td>
 <td><a href="https://github.com/ming900518"><img src="https://avatars.githubusercontent.com/u/15919723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ming900518"><b>Ming Chang</b></a><br><sub>&#64;ming900518</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td><sub>New Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">901</td>
+<td align="right">904</td>
 <td><a href="https://github.com/redfish64"><img src="https://avatars.githubusercontent.com/u/1922770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redfish64"><b>Tim Engler</b></a><br><sub>&#64;redfish64</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">902</td>
+<td align="right">905</td>
 <td><a href="https://github.com/viney-shih"><img src="https://avatars.githubusercontent.com/u/6994109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viney-shih"><b>Tai-Li Shih</b></a><br><sub>&#64;viney-shih</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">903</td>
+<td align="right">906</td>
 <td><a href="https://github.com/Brandon-HY-Lin"><img src="https://avatars.githubusercontent.com/u/9316076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brandon-HY-Lin"><b>Brandon Lin</b></a><br><sub>&#64;Brandon-HY-Lin</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Hsinchu, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">904</td>
+<td align="right">907</td>
 <td><a href="https://github.com/eoleedi"><img src="https://avatars.githubusercontent.com/u/49146608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eoleedi"><b>蔡鳳駿</b></a><br><sub>&#64;eoleedi</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">905</td>
+<td align="right">908</td>
 <td><a href="https://github.com/FinleyLi"><img src="https://avatars.githubusercontent.com/u/11416212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FinleyLi"><b>李帆</b></a><br><sub>&#64;FinleyLi</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">906</td>
+<td align="right">909</td>
 <td><a href="https://github.com/rainchi"><img src="https://avatars.githubusercontent.com/u/35858349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rainchi"><b>Rain (Guan-Yu Ji)</b></a><br><sub>&#64;rainchi</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">907</td>
+<td align="right">910</td>
 <td><a href="https://github.com/SN-Koarashi"><img src="https://avatars.githubusercontent.com/u/40320172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SN-Koarashi"><b>5026</b></a><br><sub>&#64;SN-Koarashi</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">908</td>
+<td align="right">911</td>
 <td><a href="https://github.com/yuyang-huang"><img src="https://avatars.githubusercontent.com/u/3875581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuyang-huang"><b>Yu-Yang Huang</b></a><br><sub>&#64;yuyang-huang</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">909</td>
+<td align="right">912</td>
 <td><a href="https://github.com/JustLikeCheese"><img src="https://avatars.githubusercontent.com/u/102844701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustLikeCheese"><b>Cheese</b></a><br><sub>&#64;JustLikeCheese</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">59</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">910</td>
+<td align="right">913</td>
 <td><a href="https://github.com/HenrisonTao"><img src="https://avatars.githubusercontent.com/u/17466501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HenrisonTao"><b>HenrisonTao</b></a><br><sub>&#64;HenrisonTao</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td><sub>Taipei,Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">911</td>
+<td align="right">914</td>
 <td><a href="https://github.com/kuopinghsu"><img src="https://avatars.githubusercontent.com/u/28172706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuopinghsu"><b>Kuoping Hsu</b></a><br><sub>&#64;kuopinghsu</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">912</td>
+<td align="right">915</td>
 <td><a href="https://github.com/MarvinChung"><img src="https://avatars.githubusercontent.com/u/22186310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarvinChung"><b>MarvinChung</b></a><br><sub>&#64;MarvinChung</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">913</td>
+<td align="right">916</td>
 <td><a href="https://github.com/tanshuai"><img src="https://avatars.githubusercontent.com/u/3947852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanshuai"><b>Tan Shuai</b></a><br><sub>&#64;tanshuai</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">91</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">914</td>
+<td align="right">917</td>
 <td><a href="https://github.com/awkman"><img src="https://avatars.githubusercontent.com/u/772487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awkman"><b>Awk</b></a><br><sub>&#64;awkman</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">915</td>
+<td align="right">918</td>
 <td><a href="https://github.com/Zaious"><img src="https://avatars.githubusercontent.com/u/128442444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zaious"><b>Zaious (&#64;ChronicleCore)</b></a><br><sub>&#64;Zaious</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">916</td>
+<td align="right">919</td>
 <td><a href="https://github.com/flier268"><img src="https://avatars.githubusercontent.com/u/19989232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flier268"><b>flier268</b></a><br><sub>&#64;flier268</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">103</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">917</td>
+<td align="right">920</td>
 <td><a href="https://github.com/vampirewalk"><img src="https://avatars.githubusercontent.com/u/1276947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vampirewalk"><b>Kevin Shen</b></a><br><sub>&#64;vampirewalk</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">26</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">918</td>
+<td align="right">921</td>
 <td><a href="https://github.com/g21589"><img src="https://avatars.githubusercontent.com/u/7560287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/g21589"><b>g21589</b></a><br><sub>&#64;g21589</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">17</td>
 <td><sub>Tainan, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">919</td>
+<td align="right">922</td>
 <td><a href="https://github.com/chenelias"><img src="https://avatars.githubusercontent.com/u/76611085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenelias"><b>EliasChen</b></a><br><sub>&#64;chenelias</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">920</td>
+<td align="right">923</td>
 <td><a href="https://github.com/finfin"><img src="https://avatars.githubusercontent.com/u/2639232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finfin"><b>Fin Chen</b></a><br><sub>&#64;finfin</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan, Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">921</td>
+<td align="right">924</td>
 <td><a href="https://github.com/Rich627"><img src="https://avatars.githubusercontent.com/u/103445968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rich627"><b>Richie Liu</b></a><br><sub>&#64;Rich627</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">922</td>
+<td align="right">925</td>
 <td><a href="https://github.com/VictorCazanave"><img src="https://avatars.githubusercontent.com/u/8233304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VictorCazanave"><b>Victor Cazanave</b></a><br><sub>&#64;VictorCazanave</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td><sub>Hsinchu, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">923</td>
+<td align="right">926</td>
 <td><a href="https://github.com/hugocen"><img src="https://avatars.githubusercontent.com/u/12289423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugocen"><b>Hugo Chen</b></a><br><sub>&#64;hugocen</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan, Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">924</td>
+<td align="right">927</td>
 <td><a href="https://github.com/kiddos"><img src="https://avatars.githubusercontent.com/u/9444583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiddos"><b>Joseph</b></a><br><sub>&#64;kiddos</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">925</td>
+<td align="right">928</td>
 <td><a href="https://github.com/sanyu1225"><img src="https://avatars.githubusercontent.com/u/36758238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanyu1225"><b>jimmy.pan</b></a><br><sub>&#64;sanyu1225</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">926</td>
+<td align="right">929</td>
 <td><a href="https://github.com/wazenmai"><img src="https://avatars.githubusercontent.com/u/51938055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wazenmai"><b>wazenmai</b></a><br><sub>&#64;wazenmai</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">927</td>
+<td align="right">930</td>
 <td><a href="https://github.com/zxcvbnius"><img src="https://avatars.githubusercontent.com/u/931681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zxcvbnius"><b>zxcvbnius</b></a><br><sub>&#64;zxcvbnius</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">928</td>
+<td align="right">931</td>
 <td><a href="https://github.com/albert100121"><img src="https://avatars.githubusercontent.com/u/31953589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albert100121"><b>Ning-Hsu Albert Wang</b></a><br><sub>&#64;albert100121</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">929</td>
+<td align="right">932</td>
 <td><a href="https://github.com/andrewwutw"><img src="https://avatars.githubusercontent.com/u/4443713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewwutw"><b>Andrew Wu</b></a><br><sub>&#64;andrewwutw</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">930</td>
+<td align="right">933</td>
 <td><a href="https://github.com/chengche6230"><img src="https://avatars.githubusercontent.com/u/80047589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chengche6230"><b>Cheng-Che, Cheng</b></a><br><sub>&#64;chengche6230</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td><sub>Hshinchu, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">931</td>
+<td align="right">934</td>
 <td><a href="https://github.com/dereklee0310"><img src="https://avatars.githubusercontent.com/u/76050708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dereklee0310"><b>Derek Lee</b></a><br><sub>&#64;dereklee0310</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">932</td>
+<td align="right">935</td>
 <td><a href="https://github.com/JungHsuan"><img src="https://avatars.githubusercontent.com/u/10951814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JungHsuan"><b>junghsuan</b></a><br><sub>&#64;JungHsuan</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">933</td>
+<td align="right">936</td>
 <td><a href="https://github.com/s950329"><img src="https://avatars.githubusercontent.com/u/13188254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s950329"><b>Leo</b></a><br><sub>&#64;s950329</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">934</td>
+<td align="right">937</td>
 <td><a href="https://github.com/benjamin658"><img src="https://avatars.githubusercontent.com/u/4233028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjamin658"><b>Ben Who</b></a><br><sub>&#64;benjamin658</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td><sub>Taipei,Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">935</td>
+<td align="right">938</td>
 <td><a href="https://github.com/Chang-Chia-Chi"><img src="https://avatars.githubusercontent.com/u/61031622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chang-Chia-Chi"><b>Max Chang</b></a><br><sub>&#64;Chang-Chia-Chi</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">936</td>
+<td align="right">939</td>
 <td><a href="https://github.com/danie1Lin"><img src="https://avatars.githubusercontent.com/u/13273358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danie1Lin"><b>Daniel Lin</b></a><br><sub>&#64;danie1Lin</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">937</td>
+<td align="right">940</td>
 <td><a href="https://github.com/jiowcl"><img src="https://avatars.githubusercontent.com/u/36667855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiowcl"><b>Jiowcl</b></a><br><sub>&#64;jiowcl</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">938</td>
+<td align="right">941</td>
 <td><a href="https://github.com/jrywu"><img src="https://avatars.githubusercontent.com/u/700992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrywu"><b>Jeremy Wu</b></a><br><sub>&#64;jrywu</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">939</td>
+<td align="right">942</td>
 <td><a href="https://github.com/lnugraha"><img src="https://avatars.githubusercontent.com/u/32232486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lnugraha"><b>Leo Nugraha</b></a><br><sub>&#64;lnugraha</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td><sub>台灣</sub></td>
 </tr>
 <tr>
-<td align="right">940</td>
+<td align="right">943</td>
+<td><a href="https://github.com/SteveKChiu"><img src="https://avatars.githubusercontent.com/u/1586220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SteveKChiu"><b>Steve K. Chiu</b></a><br><sub>&#64;SteveKChiu</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">10</td>
+<td><sub>Taipei, Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">944</td>
+<td><a href="https://github.com/0x59616e"><img src="https://avatars.githubusercontent.com/u/16044188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x59616e"><b>Sheng Yan Chen</b></a><br><sub>&#64;0x59616e</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">0</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">945</td>
 <td><a href="https://github.com/chou141253"><img src="https://avatars.githubusercontent.com/u/57288858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chou141253"><b>ChouPoYung</b></a><br><sub>&#64;chou141253</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">941</td>
-<td><a href="https://github.com/SteveKChiu"><img src="https://avatars.githubusercontent.com/u/1586220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SteveKChiu"><b>Steve K. Chiu</b></a><br><sub>&#64;SteveKChiu</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">0</td>
-<td><sub>Taipei, Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">942</td>
+<td align="right">946</td>
 <td><a href="https://github.com/bs10081"><img src="https://avatars.githubusercontent.com/u/38148679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bs10081"><b>Reg Chien</b></a><br><sub>&#64;bs10081</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">943</td>
+<td align="right">947</td>
 <td><a href="https://github.com/chenjackle45"><img src="https://avatars.githubusercontent.com/u/7791306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenjackle45"><b>Jackle</b></a><br><sub>&#64;chenjackle45</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">944</td>
+<td align="right">948</td>
 <td><a href="https://github.com/JasperSui"><img src="https://avatars.githubusercontent.com/u/20389114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasperSui"><b>Sui Yang</b></a><br><sub>&#64;JasperSui</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">945</td>
+<td align="right">949</td>
 <td><a href="https://github.com/JonesChi"><img src="https://avatars.githubusercontent.com/u/6037520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonesChi"><b>Jones Chi</b></a><br><sub>&#64;JonesChi</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">946</td>
+<td align="right">950</td>
 <td><a href="https://github.com/mrfatworm"><img src="https://avatars.githubusercontent.com/u/45654142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfatworm"><b>Lance</b></a><br><sub>&#64;mrfatworm</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">947</td>
+<td align="right">951</td>
 <td><a href="https://github.com/andywang0607"><img src="https://avatars.githubusercontent.com/u/51164333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andywang0607"><b>andywang0607</b></a><br><sub>&#64;andywang0607</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">948</td>
+<td align="right">952</td>
 <td><a href="https://github.com/FalconLee1011"><img src="https://avatars.githubusercontent.com/u/7689285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FalconLee1011"><b>Andrew Lee aka XTLi</b></a><br><sub>&#64;FalconLee1011</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">949</td>
+<td align="right">953</td>
+<td><a href="https://github.com/Highflyer"><img src="https://avatars.githubusercontent.com/u/614030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Highflyer"><b>Ray Arrakis</b></a><br><sub>&#64;Highflyer</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">0</td>
+<td><sub>Taipei, Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">954</td>
 <td><a href="https://github.com/AndyHuang1995"><img src="https://avatars.githubusercontent.com/u/22861633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndyHuang1995"><b>Andy Huang</b></a><br><sub>&#64;AndyHuang1995</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">950</td>
+<td align="right">955</td>
 <td><a href="https://github.com/dnplus"><img src="https://avatars.githubusercontent.com/u/2977735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnplus"><b>Dylan Lu</b></a><br><sub>&#64;dnplus</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">951</td>
+<td align="right">956</td>
 <td><a href="https://github.com/gatelynch"><img src="https://avatars.githubusercontent.com/u/7425893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatelynch"><b>高地人</b></a><br><sub>&#64;gatelynch</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">952</td>
+<td align="right">957</td>
 <td><a href="https://github.com/GimmyHchs"><img src="https://avatars.githubusercontent.com/u/11835351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GimmyHchs"><b>Gimmy</b></a><br><sub>&#64;GimmyHchs</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">953</td>
+<td align="right">958</td>
 <td><a href="https://github.com/Kuan-Lun"><img src="https://avatars.githubusercontent.com/u/33048725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuan-Lun"><b>Kuan-Lun Wang</b></a><br><sub>&#64;Kuan-Lun</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">954</td>
+<td align="right">959</td>
 <td><a href="https://github.com/L706077"><img src="https://avatars.githubusercontent.com/u/28131824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/L706077"><b>Gary Hung</b></a><br><sub>&#64;L706077</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>TAIWAN</sub></td>
 </tr>
 <tr>
-<td align="right">955</td>
+<td align="right">960</td>
 <td><a href="https://github.com/twjackysu"><img src="https://avatars.githubusercontent.com/u/29649008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twjackysu"><b>Jacky Su</b></a><br><sub>&#64;twjackysu</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">956</td>
+<td align="right">961</td>
 <td><a href="https://github.com/imnz730"><img src="https://avatars.githubusercontent.com/u/4003188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imnz730"><b>Enzo</b></a><br><sub>&#64;imnz730</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">957</td>
+<td align="right">962</td>
 <td><a href="https://github.com/jerry800416"><img src="https://avatars.githubusercontent.com/u/39479411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerry800416"><b>Shiu Ruei-Chang</b></a><br><sub>&#64;jerry800416</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Taipei City 115,Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">958</td>
+<td align="right">963</td>
 <td><a href="https://github.com/jwchen119"><img src="https://avatars.githubusercontent.com/u/10509360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jwchen119"><b>jwchen119</b></a><br><sub>&#64;jwchen119</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">959</td>
+<td align="right">964</td>
 <td><a href="https://github.com/lychengrex"><img src="https://avatars.githubusercontent.com/u/36285101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lychengrex"><b>Rex Cheng</b></a><br><sub>&#64;lychengrex</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">960</td>
+<td align="right">965</td>
 <td><a href="https://github.com/ruyut"><img src="https://avatars.githubusercontent.com/u/48990452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruyut"><b>Ruyut</b></a><br><sub>&#64;ruyut</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">961</td>
+<td align="right">966</td>
 <td><a href="https://github.com/chuckyglitch"><img src="https://avatars.githubusercontent.com/u/3283992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chuckyglitch"><b>Chuck Chang</b></a><br><sub>&#64;chuckyglitch</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">962</td>
+<td align="right">967</td>
 <td><a href="https://github.com/jjyao88"><img src="https://avatars.githubusercontent.com/u/11062997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjyao88"><b>Tony Yao</b></a><br><sub>&#64;jjyao88</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">963</td>
+<td align="right">968</td>
 <td><a href="https://github.com/KbWen"><img src="https://avatars.githubusercontent.com/u/27332643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KbWen"><b>Ian Wen</b></a><br><sub>&#64;KbWen</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">964</td>
+<td align="right">969</td>
 <td><a href="https://github.com/lavi135246"><img src="https://avatars.githubusercontent.com/u/12998667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavi135246"><b>Lavi22</b></a><br><sub>&#64;lavi135246</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">965</td>
+<td align="right">970</td>
 <td><a href="https://github.com/pai4451"><img src="https://avatars.githubusercontent.com/u/48813810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pai4451"><b>pai4451</b></a><br><sub>&#64;pai4451</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">966</td>
+<td align="right">971</td>
 <td><a href="https://github.com/ericboy0224"><img src="https://avatars.githubusercontent.com/u/26176879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericboy0224"><b>Jia-Hao Lin</b></a><br><sub>&#64;ericboy0224</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">54</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">967</td>
+<td align="right">972</td>
 <td><a href="https://github.com/ysde"><img src="https://avatars.githubusercontent.com/u/4714260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ysde"><b>ArthurYueh</b></a><br><sub>&#64;ysde</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">33</td>
 <td><sub>Taiwan/Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">968</td>
+<td align="right">973</td>
 <td><a href="https://github.com/shanyungyang"><img src="https://avatars.githubusercontent.com/u/240984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shanyungyang"><b>Shan-Yung Yang</b></a><br><sub>&#64;shanyungyang</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">9</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">969</td>
+<td align="right">974</td>
 <td><a href="https://github.com/acaibowlz"><img src="https://avatars.githubusercontent.com/u/73909726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acaibowlz"><b>Hank</b></a><br><sub>&#64;acaibowlz</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">970</td>
+<td align="right">975</td>
+<td><a href="https://github.com/bbchung"><img src="https://avatars.githubusercontent.com/u/3892170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbchung"><b>BB Chung</b></a><br><sub>&#64;bbchung</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">0</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">976</td>
 <td><a href="https://github.com/ergs0204"><img src="https://avatars.githubusercontent.com/u/69901697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergs0204"><b>Eric-Yeh</b></a><br><sub>&#64;ergs0204</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">971</td>
+<td align="right">977</td>
 <td><a href="https://github.com/essoduke"><img src="https://avatars.githubusercontent.com/u/866465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/essoduke"><b>essoduke</b></a><br><sub>&#64;essoduke</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Kaohsiung City, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">972</td>
+<td align="right">978</td>
+<td><a href="https://github.com/fshiori"><img src="https://avatars.githubusercontent.com/u/2025746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fshiori"><b>Eric Chen</b></a><br><sub>&#64;fshiori</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">0</td>
+<td><sub>New Taipei City, Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">979</td>
 <td><a href="https://github.com/jackie840129"><img src="https://avatars.githubusercontent.com/u/16732981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackie840129"><b>Chih-Ting Liu (劉致廷)</b></a><br><sub>&#64;jackie840129</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Taipei,Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">973</td>
+<td align="right">980</td>
 <td><a href="https://github.com/RyuuMeow"><img src="https://avatars.githubusercontent.com/u/107468548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyuuMeow"><b>RyuuMeow</b></a><br><sub>&#64;RyuuMeow</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">974</td>
+<td align="right">981</td>
 <td><a href="https://github.com/tomroy"><img src="https://avatars.githubusercontent.com/u/6628057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomroy"><b>Tom Lin</b></a><br><sub>&#64;tomroy</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">975</td>
+<td align="right">982</td>
 <td><a href="https://github.com/blairlee227"><img src="https://avatars.githubusercontent.com/u/31032281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blairlee227"><b>Blair</b></a><br><sub>&#64;blairlee227</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">976</td>
+<td align="right">983</td>
 <td><a href="https://github.com/devjoe"><img src="https://avatars.githubusercontent.com/u/1658389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devjoe"><b>excusemejoe</b></a><br><sub>&#64;devjoe</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Taipei</sub></td>
 </tr>
 <tr>
-<td align="right">977</td>
+<td align="right">984</td>
 <td><a href="https://github.com/HsiehYiChia"><img src="https://avatars.githubusercontent.com/u/13434801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HsiehYiChia"><b>HSIEH, YI CHIA</b></a><br><sub>&#64;HsiehYiChia</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">978</td>
+<td align="right">985</td>
+<td><a href="https://github.com/luisleo526"><img src="https://avatars.githubusercontent.com/u/20812494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisleo526"><b>Hao-Liang Wen</b></a><br><sub>&#64;luisleo526</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">986</td>
+<td><a href="https://github.com/matishsiao"><img src="https://avatars.githubusercontent.com/u/3690248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matishsiao"><b>Matis Hsiao</b></a><br><sub>&#64;matishsiao</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td><sub>Taipei</sub></td>
+</tr>
+<tr>
+<td align="right">987</td>
 <td><a href="https://github.com/abc9070410"><img src="https://avatars.githubusercontent.com/u/2183861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abc9070410"><b>surveyorK</b></a><br><sub>&#64;abc9070410</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">979</td>
+<td align="right">988</td>
 <td><a href="https://github.com/cdddg"><img src="https://avatars.githubusercontent.com/u/39718445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdddg"><b>Lin Wei Yu</b></a><br><sub>&#64;cdddg</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">980</td>
+<td align="right">989</td>
 <td><a href="https://github.com/js4jiang5"><img src="https://avatars.githubusercontent.com/u/89449908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/js4jiang5"><b>JS Jiang</b></a><br><sub>&#64;js4jiang5</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">981</td>
+<td align="right">990</td>
 <td><a href="https://github.com/ricky40403"><img src="https://avatars.githubusercontent.com/u/5608280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricky40403"><b>Chia-Tse Chang</b></a><br><sub>&#64;ricky40403</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">982</td>
+<td align="right">991</td>
+<td><a href="https://github.com/softpak"><img src="https://avatars.githubusercontent.com/u/7600881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softpak"><b>softpak</b></a><br><sub>&#64;softpak</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">992</td>
 <td><a href="https://github.com/timtnleeProject"><img src="https://avatars.githubusercontent.com/u/33143314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timtnleeProject"><b>Timothy Lee</b></a><br><sub>&#64;timtnleeProject</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">983</td>
+<td align="right">993</td>
 <td><a href="https://github.com/y252328"><img src="https://avatars.githubusercontent.com/u/24591692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/y252328"><b>CY﹒H﹒</b></a><br><sub>&#64;y252328</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">984</td>
+<td align="right">994</td>
+<td><a href="https://github.com/johnnyhwu"><img src="https://avatars.githubusercontent.com/u/44256275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnnyhwu"><b>Hong Wei</b></a><br><sub>&#64;johnnyhwu</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">43</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">995</td>
 <td><a href="https://github.com/chisomobanzi"><img src="https://avatars.githubusercontent.com/u/15389030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chisomobanzi"><b>Chisomo Banzi</b></a><br><sub>&#64;chisomobanzi</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">985</td>
-<td><a href="https://github.com/johnnyhwu"><img src="https://avatars.githubusercontent.com/u/44256275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnnyhwu"><b>Hong Wei</b></a><br><sub>&#64;johnnyhwu</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td><sub>Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">986</td>
+<td align="right">996</td>
 <td><a href="https://github.com/man572142"><img src="https://avatars.githubusercontent.com/u/87473853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/man572142"><b>Ami</b></a><br><sub>&#64;man572142</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">987</td>
+<td align="right">997</td>
 <td><a href="https://github.com/metaiintw"><img src="https://avatars.githubusercontent.com/u/104120636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/metaiintw"><b>MetAI</b></a><br><sub>&#64;metaiintw</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">988</td>
+<td align="right">998</td>
 <td><a href="https://github.com/n6333373"><img src="https://avatars.githubusercontent.com/u/31242196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n6333373"><b>n6333373</b></a><br><sub>&#64;n6333373</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
-<td align="right">989</td>
+<td align="right">999</td>
 <td><a href="https://github.com/alenzenx"><img src="https://avatars.githubusercontent.com/u/81801687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alenzenx"><b>Alen Zenx</b></a><br><sub>&#64;alenzenx</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Taichung</sub></td>
 </tr>
 <tr>
-<td align="right">990</td>
+<td align="right">1000</td>
 <td><a href="https://github.com/fei6409"><img src="https://avatars.githubusercontent.com/u/6943703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fei6409"><b>Fei Shao</b></a><br><sub>&#64;fei6409</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td><sub>Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">991</td>
-<td><a href="https://github.com/fingerk28"><img src="https://avatars.githubusercontent.com/u/55986739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fingerk28"><b>Alex Huang</b></a><br><sub>&#64;fingerk28</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td><sub>Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">992</td>
-<td><a href="https://github.com/sableangle"><img src="https://avatars.githubusercontent.com/u/9050450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sableangle"><b>Miki Huang</b></a><br><sub>&#64;sableangle</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td><sub>Taipei</sub></td>
-</tr>
-<tr>
-<td align="right">993</td>
-<td><a href="https://github.com/samlu"><img src="https://avatars.githubusercontent.com/u/1866938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samlu"><b>Sam Lu</b></a><br><sub>&#64;samlu</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td><sub>Hsinchu, Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">994</td>
-<td><a href="https://github.com/shangtse"><img src="https://avatars.githubusercontent.com/u/8450266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shangtse"><b>Shang-Tse Chen</b></a><br><sub>&#64;shangtse</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td><sub>Taipei, Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">995</td>
-<td><a href="https://github.com/CHANG-JUI-LIN"><img src="https://avatars.githubusercontent.com/u/176551512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CHANG-JUI-LIN"><b>JUILINCHANG</b></a><br><sub>&#64;CHANG-JUI-LIN</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td><sub>Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">996</td>
-<td><a href="https://github.com/rChinnnn"><img src="https://avatars.githubusercontent.com/u/14135228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rChinnnn"><b>rChin</b></a><br><sub>&#64;rChinnnn</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td><sub>Taichung, Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">997</td>
-<td><a href="https://github.com/xamjiang"><img src="https://avatars.githubusercontent.com/u/46080624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xamjiang"><b>SamJiang</b></a><br><sub>&#64;xamjiang</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td><sub>Taiwan,Yunlin</sub></td>
-</tr>
-<tr>
-<td align="right">998</td>
-<td><a href="https://github.com/Yubo0826"><img src="https://avatars.githubusercontent.com/u/43400890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yubo0826"><b>周柏諭 BO-YU CHOU</b></a><br><sub>&#64;Yubo0826</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td><sub>New Taipei City, Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">999</td>
-<td><a href="https://github.com/Zhen-Bo"><img src="https://avatars.githubusercontent.com/u/30999421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zhen-Bo"><b>KevinSun</b></a><br><sub>&#64;Zhen-Bo</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td><sub>Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">1000</td>
-<td><a href="https://github.com/joeyuping"><img src="https://avatars.githubusercontent.com/u/75552068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeyuping"><b>joeyuping</b></a><br><sub>&#64;joeyuping</sub></td>
-<td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **415** | 26 Nov 2026 | <a href="../../data/developers/PR.json">JSON</a> |
+| 🟡 Provisional | **415** | 27 Nov 2026 | <a href="../../data/developers/PR.json">JSON</a> |
 
 </div>
 
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/thdelmas"><img src="https://avatars.githubusercontent.com/u/49293011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thdelmas"><b>Théophile Delmas</b></a><br><sub>&#64;thdelmas</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">69</td>
 <td><sub>Paris / Barcelona</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/Jaxelr"><img src="https://avatars.githubusercontent.com/u/5913008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jaxelr"><b>Jaxel Rojas Lopez</b></a><br><sub>&#64;Jaxelr</sub></td>
 <td align="right"><b>59</b></td>
-<td align="right">146</td>
+<td align="right">147</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>

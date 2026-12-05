@@ -65,16 +65,16 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/codebadolo"><img src="https://avatars.githubusercontent.com/u/122725139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codebadolo"><b>Badolo Geofroy</b></a><br><sub>&#64;codebadolo</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">165</td>
+<td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">61</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777</sub></td>
+<td><a href="https://github.com/codebadolo"><img src="https://avatars.githubusercontent.com/u/122725139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codebadolo"><b>Badolo Geofroy</b></a><br><sub>&#64;codebadolo</sub></td>
 <td align="right"><b>120</b></td>
-<td align="right">59</td>
+<td align="right">165</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
@@ -177,16 +177,16 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/PANK4SS"><img src="https://avatars.githubusercontent.com/u/187225425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PANK4SS"><b>Pankassi Jean-Louis Rayane BICABA</b></a><br><sub>&#64;PANK4SS</sub></td>
+<td><a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NICE-DEV226"><b>Azaël Wend-panga SAWADOGO</b></a><br><sub>&#64;NICE-DEV226</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">11</td>
+<td align="right">60</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NICE-DEV226"><b>Azaël Wend-panga SAWADOGO</b></a><br><sub>&#64;NICE-DEV226</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">60</td>
+<td><a href="https://github.com/PANK4SS"><img src="https://avatars.githubusercontent.com/u/187225425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PANK4SS"><b>Pankassi Jean-Louis Rayane BICABA</b></a><br><sub>&#64;PANK4SS</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">11</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>

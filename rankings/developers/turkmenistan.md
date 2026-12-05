@@ -86,17 +86,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/hypergadam"><img src="https://avatars.githubusercontent.com/u/165657997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hypergadam"><b>Gadam Jumayev</b></a><br><sub>&#64;hypergadam</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">82</td>
+<td><sub>Ashgabat, Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/Atamyrat2005"><img src="https://avatars.githubusercontent.com/u/111558815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atamyrat2005"><b>ᴀᴛᴀᴍʏʀᴀᴛ</b></a><br><sub>&#64;Atamyrat2005</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">16</td>
 <td><sub>Ashgabat/Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/hypergadam"><img src="https://avatars.githubusercontent.com/u/165657997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hypergadam"><b>Gadam Jumayev</b></a><br><sub>&#64;hypergadam</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">82</td>
-<td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -114,17 +114,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/realmeylisdev"><img src="https://avatars.githubusercontent.com/u/53417906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realmeylisdev"><b>Meylis</b></a><br><sub>&#64;realmeylisdev</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">107</td>
-<td><sub>Ashgabat</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/ArthurAtamuradov"><img src="https://avatars.githubusercontent.com/u/59565277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurAtamuradov"><b>Artur Atamuradov</b></a><br><sub>&#64;ArthurAtamuradov</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">25</td>
 <td><sub>Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/realmeylisdev"><img src="https://avatars.githubusercontent.com/u/53417906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realmeylisdev"><b>Meylis</b></a><br><sub>&#64;realmeylisdev</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">107</td>
+<td><sub>Ashgabat</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -760,7 +760,7 @@
 <td align="right">106</td>
 <td><a href="https://github.com/azatmuhammetamanov01"><img src="https://avatars.githubusercontent.com/u/222208092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azatmuhammetamanov01"><b>Azat Muhammetamanov</b></a><br><sub>&#64;azatmuhammetamanov01</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>Turkmenistan, Ashgabat</sub></td>
 </tr>
 <tr>
@@ -4335,7 +4335,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 615 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 5 of 131 in round 1.
+- **Location discovery:** term 8 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

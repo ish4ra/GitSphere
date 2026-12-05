@@ -5,7 +5,7 @@
 "country": {"code":"CM","name":"Cameroon","slug":"cameroon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":59,"candidates":29,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":50,"candidates":29,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOODWSNw","name":"circle","nameWithOwner":"ln-dev7/circle","url":"https://github.com/ln-dev7/circle","description":"UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows tracking of issues, projects and teams.","stars":4776,"forks":507,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-03-05T04:21:49Z","pushedAt":"2026-09-04T13:42:14Z","archived":false,"owner":{"login":"ln-dev7","name":"LN","type":"User","url":"https://github.com/ln-dev7","location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzQ5NDA0ODk=","name":"NexoPOS","nameWithOwner":"Blair2004/NexoPOS","url":"https://github.com/Blair2004/NexoPOS","description":"Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, reports, and modular extension support.","stars":1312,"forks":588,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-06-25T14:40:59Z","pushedAt":"2026-12-02T08:48:28Z","archived":false,"owner":{"login":"Blair2004","name":"Blair Jersyer","type":"User","url":"https://github.com/Blair2004","location":"Cameroon. Yaoundé","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
@@ -37,8 +37,8 @@
   {"rank":28,"id":"MDEwOlJlcG9zaXRvcnkzMjIzNDcwMTg=","name":"ViewPager2_Transformers","nameWithOwner":"CodeBoy722/ViewPager2_Transformers","url":"https://github.com/CodeBoy722/ViewPager2_Transformers","description":"ViewPager2 transformers and examples for your android projects","stars":131,"forks":17,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2020-12-17T16:11:54Z","pushedAt":"2023-06-18T16:57:21Z","archived":false,"owner":{"login":"CodeBoy722","name":"Mofor Emmanuel","type":"User","url":"https://github.com/CodeBoy722","location":"Douala/Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":29,"id":"R_kgDOK8SK5g","name":"rasenganjs","nameWithOwner":"rasengan-dev/rasenganjs","url":"https://github.com/rasengan-dev/rasenganjs","description":"Rasengan.js is a full-stack meta-framework for React — SSR, SSG, and a built-in backend, running anywhere from Node.js to the edge, without compromising on per…","stars":131,"forks":9,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-12-21T10:48:32Z","pushedAt":"2026-11-15T22:02:49Z","archived":false,"owner":{"login":"rasengan-dev","name":"Rasengan Labs","type":"Organization","url":"https://github.com/rasengan-dev","location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "4b22af90ddc69360",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "00bfa44fb385b5f4",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

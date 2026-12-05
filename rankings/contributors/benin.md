@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 28 Nov 2026 | <a href="../../data/contributors/BJ.json">JSON</a> |
+| 🟡 Provisional | **18** | 29 Nov 2026 | <a href="../../data/contributors/BJ.json">JSON</a> |
 
 </div>
 
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/VEGLOgabin"><img src="https://avatars.githubusercontent.com/u/103586405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VEGLOgabin"><b>Gabin Houetchenou VEGLO</b></a><br><sub>&#64;VEGLOgabin · 109 followers</sub></td>
+<td><a href="https://github.com/VEGLOgabin"><img src="https://avatars.githubusercontent.com/u/103586405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VEGLOgabin"><b>Gabin Houetchenou VEGLO</b></a><br><sub>&#64;VEGLOgabin · 108 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">15</td>
 <td align="right">0</td>

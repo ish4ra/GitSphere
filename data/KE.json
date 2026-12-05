@@ -5,7 +5,7 @@
 "country": {"code":"KE","name":"Kenya","slug":"kenya"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":182,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":141,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":182,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":145,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTc1NzkxNw==","name":"vivus","nameWithOwner":"maxwellito/vivus","url":"https://github.com/maxwellito/vivus","description":"JavaScript library to make drawing animation on SVG","stars":15500,"forks":1124,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2014-05-13T22:22:18Z","pushedAt":"2022-07-06T22:16:59Z","archived":false,"owner":{"login":"maxwellito","name":"maxwellito","type":"User","url":"https://github.com/maxwellito","location":"Kuku Lama","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOMaHYuw","name":"FREE-openai-api-keys","nameWithOwner":"dan1471/FREE-openai-api-keys","url":"https://github.com/dan1471/FREE-openai-api-keys","description":"collection for free openai keys to use in your projects","stars":5952,"forks":602,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2024-07-23T14:23:54Z","pushedAt":"2024-07-23T14:32:10Z","archived":false,"owner":{"login":"dan1471","name":"Dancan","type":"User","url":"https://github.com/dan1471","location":"Nairobi","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-02"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk3NzY1MTUwOA==","name":"todos-api","nameWithOwner":"akabiru/todos-api","url":"https://github.com/akabiru/todos-api","description":"🍻 🍾 @scotch-io tutorial \"Build a RESTful JSON API with Rails 5\" codebase.","stars":184,"forks":96,"primaryLanguage":"Ruby","license":{"spdxId":"MIT"},"createdAt":"2016-12-30T01:45:14Z","pushedAt":"2019-10-11T13:58:50Z","archived":true,"owner":{"login":"akabiru","name":"Kabiru Mwenja","type":"User","url":"https://github.com/akabiru","location":"Nairobi, Kenya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzMDk0MTY1OA==","name":"social-share","nameWithOwner":"prodeveloper/social-share","url":"https://github.com/prodeveloper/social-share","description":"Sharing to Social Networks for Laravel 5","stars":182,"forks":66,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2015-02-17T22:40:06Z","pushedAt":"2023-03-14T01:08:55Z","archived":false,"owner":{"login":"prodeveloper","name":"Jacob Chencha","type":"User","url":"https://github.com/prodeveloper","location":"Nairobi Kenya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "36a2aea120caef7e",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "57ed7390787b2f62",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

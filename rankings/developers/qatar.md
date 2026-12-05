@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/mbrksntrk"><img src="https://avatars.githubusercontent.com/u/32896514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbrksntrk"><b>M Burak Şentürk</b></a><br><sub>&#64;mbrksntrk</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">26</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/mhassanxglx"><img src="https://avatars.githubusercontent.com/u/321388482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhassanxglx"><b>Mohammed A.</b></a><br><sub>&#64;mhassanxglx</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">30</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>

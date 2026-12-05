@@ -160,6 +160,15 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/Diegoc32"><img src="https://avatars.githubusercontent.com/u/331827949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diegoc32"><b>Tobias Berger</b></a><br><sub>&#64;Diegoc32 · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/mgilkes"><img src="https://avatars.githubusercontent.com/u/6433533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgilkes"><b>Michael Gilkes</b></a><br><sub>&#64;mgilkes · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -168,7 +177,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/sixEightSeven"><img src="https://avatars.githubusercontent.com/u/7935897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sixEightSeven"><b>sixEightSeven</b></a><br><sub>&#64;sixEightSeven · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -177,22 +186,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/danausx"><img src="https://avatars.githubusercontent.com/u/13859824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danausx"><b>Denis Sandalini</b></a><br><sub>&#64;danausx · 6 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/Diegoc32"><img src="https://avatars.githubusercontent.com/u/331827949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diegoc32"><b>Diego</b></a><br><sub>&#64;Diegoc32 · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>

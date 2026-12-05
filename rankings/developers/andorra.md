@@ -177,16 +177,16 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/sgirones"><img src="https://avatars.githubusercontent.com/u/597063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgirones"><b>Salvador Gironès Gil</b></a><br><sub>&#64;sgirones</sub></td>
+<td><a href="https://github.com/alexcastano"><img src="https://avatars.githubusercontent.com/u/1745859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcastano"><b>Alex Castaño</b></a><br><sub>&#64;alexcastano</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">69</td>
+<td align="right">34</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/alexcastano"><img src="https://avatars.githubusercontent.com/u/1745859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcastano"><b>Alex Castaño</b></a><br><sub>&#64;alexcastano</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">34</td>
+<td><a href="https://github.com/sgirones"><img src="https://avatars.githubusercontent.com/u/597063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgirones"><b>Salvador Gironès Gil</b></a><br><sub>&#64;sgirones</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">69</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

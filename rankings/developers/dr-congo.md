@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/marcellintacite"><img src="https://avatars.githubusercontent.com/u/71480535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcellintacite"><b>Aksanti Bahiga</b></a><br><sub>&#64;marcellintacite</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">64</td>
 <td><sub>Bukavu</sub></td>
 </tr>
@@ -2314,7 +2314,7 @@
 <td align="right">328</td>
 <td><a href="https://github.com/10Glo"><img src="https://avatars.githubusercontent.com/u/75325678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/10Glo"><b>10Glo</b></a><br><sub>&#64;10Glo</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><sub>Kinshasa - DRC</sub></td>
 </tr>
 <tr>

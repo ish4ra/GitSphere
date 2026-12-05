@@ -5,10 +5,10 @@
 "country": {"code":"KI","name":"Kiribati","slug":"kiribati"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":28,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":30,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":27,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":30,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "aa5ecc4fdc524b75",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "e6324e1c47dddee1",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

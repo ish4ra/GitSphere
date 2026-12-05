@@ -5,7 +5,7 @@
 "country": {"code":"KP","name":"North Korea","slug":"north-korea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":157,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":130,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":157,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":130,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOJSHucg","name":"awesome-open-gpt","nameWithOwner":"EwingYangs/awesome-open-gpt","url":"https://github.com/EwingYangs/awesome-open-gpt","description":"Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥","stars":6077,"forks":543,"primaryLanguage":"Python","license":null,"createdAt":"2023-04-03T13:05:07Z","pushedAt":"2025-05-16T10:55:24Z","archived":false,"owner":{"login":"EwingYangs","name":"Ewing","type":"User","url":"https://github.com/EwingYangs","location":"Guang Dong","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOMq2RnQ","name":"go-emby2openlist","nameWithOwner":"AmbitiousJun/go-emby2openlist","url":"https://github.com/AmbitiousJun/go-emby2openlist","description":"Go 语言编写的 Emby + OpenList (Alist) 网盘直链反向代理服务，深度适配阿里云盘转码播放，支持 OpenList 本地目录树生成，配置简单，DockerCompose 一键部署","stars":674,"forks":71,"primaryLanguage":"Go","license":{"spdxId":"GPL-3.0"},"createdAt":"2024-08-31T08:15:43Z","pushedAt":"2026-09-29T12:30:49Z","archived":false,"owner":{"login":"AmbitiousJun","name":"小陈","type":"User","url":"https://github.com/AmbitiousJun","location":"Guang Dong","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
@@ -18,8 +18,8 @@
   {"rank":9,"id":"R_kgDOK-Gnaw","name":"Blind-Motion-Deblurring-Survey","nameWithOwner":"VisionVerse/Blind-Motion-Deblurring-Survey","url":"https://github.com/VisionVerse/Blind-Motion-Deblurring-Survey","description":"Deep learning in motion deblurring: current status, benchmarks and future prospects[J], The Visual Computer, 2024.","stars":222,"forks":4,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2023-12-27T09:23:02Z","pushedAt":"2025-08-11T07:53:46Z","archived":false,"owner":{"login":"VisionVerse","name":"Vision Verse","type":"User","url":"https://github.com/VisionVerse","location":"North Korea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":10,"id":"MDEwOlJlcG9zaXRvcnk4NDE1MjcxOQ==","name":"weixin-order","nameWithOwner":"EwingYangs/weixin-order","url":"https://github.com/EwingYangs/weixin-order","description":"基于微信公众号的点餐系统","stars":157,"forks":67,"primaryLanguage":"PHP","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-03-07T03:58:57Z","pushedAt":"2019-02-14T15:09:18Z","archived":false,"owner":{"login":"EwingYangs","name":"Ewing","type":"User","url":"https://github.com/EwingYangs","location":"Guang Dong","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-02"}
 ],
-"contentHash": "96303f0ad02a9bd3",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "9b8a734a71f566ec",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }

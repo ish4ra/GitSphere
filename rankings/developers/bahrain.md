@@ -1208,7 +1208,7 @@
 <td align="right">170</td>
 <td><a href="https://github.com/afkhan-fardeen"><img src="https://avatars.githubusercontent.com/u/141129566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afkhan-fardeen"><b>Afkhan Fardeen Khan</b></a><br><sub>&#64;afkhan-fardeen</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>

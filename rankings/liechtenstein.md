@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 03 Dec 2026 | <a href="../data/LI.json">JSON</a> |
+| 🟡 Provisional | **15** | 03 Dec 2026 | <a href="../data/LI.json">JSON</a> |
 
 </div>
 
@@ -119,6 +119,13 @@
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/IDNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDNI/TML"><b>IDNI/TML</b></a><br><sub>Tau Meta-Language</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">26</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 144 stars; 14 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 126 stars; 15 attributed candidates are tracked.
+- 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 11 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

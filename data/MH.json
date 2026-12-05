@@ -5,7 +5,7 @@
 "country": {"code":"MH","name":"Marshall Islands","slug":"marshall-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":168,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":42,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":62,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":168,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":40,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":62,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORy3CbQ","name":"awesome-codex-plugins","nameWithOwner":"hashgraph-online/awesome-codex-plugins","url":"https://github.com/hashgraph-online/awesome-codex-plugins","description":"A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See live plugins at: https://hol.org/plugins/best-co…","stars":1641,"forks":583,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-03-28T02:38:44Z","pushedAt":"2026-12-03T09:16:43Z","archived":false,"owner":{"login":"hashgraph-online","name":"HOL (Hashgraph Online)","type":"Organization","url":"https://github.com/hashgraph-online","location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"R_kgDOODFGLg","name":"standards-sdk","nameWithOwner":"hashgraph-online/standards-sdk","url":"https://github.com/hashgraph-online/standards-sdk","description":"The official HOL Standards SDK, implementing the standards found in https://hol.org/docs/standards","stars":1287,"forks":25,"primaryLanguage":"TypeScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-03-04T16:08:39Z","pushedAt":"2026-10-19T14:57:06Z","archived":false,"owner":{"login":"hashgraph-online","name":"HOL (Hashgraph Online)","type":"Organization","url":"https://github.com/hashgraph-online","location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
@@ -19,8 +19,8 @@
   {"rank":10,"id":"R_kgDOSAJ9jA","name":"portable-lce","nameWithOwner":"portable-lce/portable-lce","url":"https://github.com/portable-lce/portable-lce","description":"Portable version of your favorite block game.","stars":168,"forks":39,"primaryLanguage":"C++","license":null,"createdAt":"2026-04-11T21:10:11Z","pushedAt":"2026-08-02T18:13:16Z","archived":false,"owner":{"login":"portable-lce","name":"Portable LCE","type":"Organization","url":"https://github.com/portable-lce","location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":11,"id":"R_kgDORRpKMA","name":"skill-publish","nameWithOwner":"hashgraph-online/skill-publish","url":"https://github.com/hashgraph-online/skill-publish","description":"GitHub Action and CLI to validate, monitor, and publish verifiable skills (SKILL.md) via Registry Broker","stars":168,"forks":2,"primaryLanguage":"JavaScript","license":null,"createdAt":"2026-02-16T16:16:58Z","pushedAt":"2026-04-13T00:58:58Z","archived":false,"owner":{"login":"hashgraph-online","name":"HOL (Hashgraph Online)","type":"Organization","url":"https://github.com/hashgraph-online","location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "b68b47a43ff26f1d",
-"updatedAt": "2026-12-05T02:27:24.740Z",
+"contentHash": "994b4eaa85b38ed0",
+"updatedAt": "2026-12-05T11:17:53.659Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T02:27:24.740Z"
+"generatedAt": "2026-12-05T11:17:53.659Z"
 }
