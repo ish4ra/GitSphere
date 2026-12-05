@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 02 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **32** | 03 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/ecs"><b>spiritLHLS/ecs</b></a><br><sub>VPS 融合怪服务器测评脚本 —— 更推荐使用无环境依赖的 Go 版本：https://github.com/oneclickvirt/ecs VPS Fusion Monster Server Test Script — we now…</sub></td>
-<td align="right"><b>7,363</b></td>
-<td align="right">559</td>
+<td align="right"><b>7,377</b></td>
+<td align="right">560</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/clinplayer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clinplayer/Point2Skeleton"><b>clinplayer/Point2Skeleton</b></a><br><sub>Point2Skeleton: Learning Skeletal Representations from Point Clouds (CVPR2021)</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>
@@ -224,6 +224,27 @@
 <td align="right">0</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/Lico124378.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lico124378/macau-hidden-bites"><b>Lico124378/macau-hidden-bites</b></a><br><sub>A Macau food recommendation Agent built on Thompson Sampling + StackedPareto weight fusion, with a full evaluation pipe…</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/zzz3bbb3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zzz3bbb3/yolov7-pose"><b>zzz3bbb3/yolov7-pose</b></a><br><sub>pose detection base on yolov7</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">20</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/greatzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/greatzh/Image-Forgery-Datasets-List"><b>greatzh/Image-Forgery-Datasets-List</b></a><br><sub>Available datasets for training and testing the method about Image Forgery Detection and Localization</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">7</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,7 +253,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 126 stars; 29 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 119 stars; 32 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

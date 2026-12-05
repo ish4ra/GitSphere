@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/Ludovic-martinien"><img src="https://avatars.githubusercontent.com/u/151626356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ludovic-martinien"><b>Mr Dev&#95;Web&#95;&amp;&#95;Mobile</b></a><br><sub>&#64;Ludovic-martinien</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Libreville/Gabon</sub></td>
 </tr>
 <tr>

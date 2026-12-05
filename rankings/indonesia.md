@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/ID.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/ID.json">JSON</a> |
 
 </div>
 
@@ -24,50 +24,50 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/HunxByts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HunxByts/GhostTrack"><b>HunxByts/GhostTrack</b></a><br><sub>Useful tool to track location or mobile number</sub></td>
-<td align="right"><b>21,021</b></td>
-<td align="right">2,844</td>
+<td align="right"><b>21,063</b></td>
+<td align="right">2,847</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/OpenWA"><b>rmyndharis/OpenWA</b></a><br><sub>Free, Open Source, Self-Hosted WhatsApp API Gateway</sub></td>
-<td align="right"><b>17,617</b></td>
-<td align="right">4,111</td>
+<td align="right"><b>17,694</b></td>
+<td align="right">4,140</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Kristories.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kristories/awesome-guidelines"><b>Kristories/awesome-guidelines</b></a><br><sub>Programming style, best practices, and coding conventions.</sub></td>
-<td align="right"><b>11,304</b></td>
-<td align="right">615</td>
+<td align="right"><b>11,313</b></td>
+<td align="right">616</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/infosecn1nja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecn1nja/Red-Teaming-Toolkit"><b>infosecn1nja/Red-Teaming-Toolkit</b></a><br><sub>This repository contains cutting-edge open-source security tools (OST) for a red teamer and threat hunter.</sub></td>
-<td align="right"><b>10,924</b></td>
-<td align="right">2,400</td>
+<td align="right"><b>10,934</b></td>
+<td align="right">2,401</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/miqdadbadjuber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miqdadbadjuber/anti-slop"><b>miqdadbadjuber/anti-slop</b></a><br><sub>Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.</sub></td>
-<td align="right"><b>10,674</b></td>
-<td align="right">719</td>
+<td align="right"><b>10,884</b></td>
+<td align="right">733</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/faisalman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faisalman/ua-parser-js"><b>faisalman/ua-parser-js</b></a><br><sub>UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI…</sub></td>
-<td align="right"><b>10,223</b></td>
+<td align="right"><b>10,222</b></td>
 <td align="right">1,219</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/alsyundawy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS"><b>alsyundawy/Microsoft-Office-For-MacOS</b></a> <sub>archived</sub><br><sub>Installer Microsoft Office For MacOS</sub></td>
-<td align="right"><b>8,598</b></td>
-<td align="right">1,141</td>
+<td align="right"><b>8,593</b></td>
+<td align="right">1,146</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -80,29 +80,29 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/daffainfo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daffainfo/AllAboutBugBounty"><b>daffainfo/AllAboutBugBounty</b></a><br><sub>All about bug bounty (bypasses, payloads, and etc)</sub></td>
-<td align="right"><b>6,981</b></td>
-<td align="right">1,274</td>
+<td align="right"><b>7,036</b></td>
+<td align="right">1,279</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/apkleaks"><b>dwisiswant0/apkleaks</b></a><br><sub>Scanning APK file for URIs, endpoints &amp; secrets.</sub></td>
-<td align="right"><b>6,409</b></td>
-<td align="right">605</td>
+<td align="right"><b>6,412</b></td>
+<td align="right">606</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/farizdotid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farizdotid/DAFTAR-API-LOKAL-INDONESIA"><b>farizdotid/DAFTAR-API-LOKAL-INDONESIA</b></a><br><sub>Berisi API tentang Data Indonesia ataupun API yang dibuat oleh developer Indonesia &lt;3</sub></td>
-<td align="right"><b>5,405</b></td>
-<td align="right">1,529</td>
+<td align="right"><b>5,407</b></td>
+<td align="right">1,528</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/aldinokemal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice"><b>aldinokemal/go-whatsapp-web-multidevice</b></a><br><sub>GOWA - WhatsApp REST API with support for UI, Multi Account, Webhooks, and MCP, and Chatwoot. Built with Golang for eff…</sub></td>
-<td align="right"><b>5,134</b></td>
-<td align="right">1,258</td>
+<td align="right"><b>5,155</b></td>
+<td align="right">1,261</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -115,8 +115,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/infosecn1nja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecn1nja/AD-Attack-Defense"><b>infosecn1nja/AD-Attack-Defense</b></a><br><sub>Attack and defend active directory using modern post exploitation adversary tradecraft activity</sub></td>
-<td align="right"><b>4,892</b></td>
-<td align="right">1,082</td>
+<td align="right"><b>4,893</b></td>
+<td align="right">1,083</td>
 <td>—</td>
 </tr>
 <tr>

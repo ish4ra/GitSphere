@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/allejo"><img src="https://avatars.githubusercontent.com/u/1246453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allejo"><b>Vladimir Jimenez</b></a><br><sub>&#64;allejo</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">178</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/leosuncin"><img src="https://avatars.githubusercontent.com/u/4307697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leosuncin"><b>Jaime Leonardo Suncin Cruz</b></a><br><sub>&#64;leosuncin</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">0</td>
 <td><sub>San Salvador, El Salvador</sub></td>
 </tr>

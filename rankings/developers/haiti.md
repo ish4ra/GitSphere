@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/uael"><img src="https://avatars.githubusercontent.com/u/22837557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uael"><b>Abel Lucas</b></a><br><sub>&#64;uael</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">119</td>
 <td><sub>Provence</sub></td>
 </tr>
@@ -942,7 +942,7 @@
 <td align="right">132</td>
 <td><a href="https://github.com/wisnercelucus"><img src="https://avatars.githubusercontent.com/u/26372332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisnercelucus"><b>wisnercelucus</b></a><br><sub>&#64;wisnercelucus</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>

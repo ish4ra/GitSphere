@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **48** | 22 Nov 2026 | <a href="../../data/contributors/SM.json">JSON</a> |
+| 🟡 Provisional | **51** | 22 Nov 2026 | <a href="../../data/contributors/SM.json">JSON</a> |
 
 </div>
 
@@ -448,6 +448,33 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/gh-idb-dev"><img src="https://avatars.githubusercontent.com/u/267055307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gh-idb-dev"><b>IDB Dev</b></a><br><sub>&#64;gh-idb-dev · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/Giuseppe-lo-russo"><img src="https://avatars.githubusercontent.com/u/258239255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giuseppe-lo-russo"><b>Giuseppe-lo-russo</b></a><br><sub>&#64;Giuseppe-lo-russo · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/infinitai-srl"><img src="https://avatars.githubusercontent.com/u/278913444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infinitai-srl"><b>Infinit AI</b></a><br><sub>&#64;infinitai-srl · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/Uff182"><img src="https://avatars.githubusercontent.com/u/11455502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uff182"><b>Andrea Candini</b></a><br><sub>&#64;Uff182 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -462,7 +489,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 99 of 129 discovered developers (30 awaiting measurement).
+- **Measured:** 105 of 129 discovered developers (24 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 13 of 21 in round 1.

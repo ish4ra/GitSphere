@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nopSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nopSolutions/nopCommerce"><b>nopSolutions/nopCommerce</b></a><br><sub>ASP.NET Core eCommerce software. nopCommerce is a free and open-source shopping cart.</sub></td>
-<td align="right"><b>10,191</b></td>
-<td align="right">6,054</td>
+<td align="right"><b>10,189</b></td>
+<td align="right">6,053</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/monaco-react"><b>suren-atoyan/monaco-react</b></a><br><sub>Monaco Editor for React - use the monaco-editor in any React application without needing to use webpack (or rollup/parc…</sub></td>
-<td align="right"><b>4,765</b></td>
+<td align="right"><b>4,766</b></td>
 <td align="right">336</td>
 <td>TypeScript</td>
 </tr>
@@ -283,30 +283,30 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/alexeyco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyco/simpletable"><b>alexeyco/simpletable</b></a><br><sub>Simple tables in terminal with Go</sub></td>
-<td align="right"><b>553</b></td>
+<td align="right"><b>554</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/maloyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maloyan/manim-web"><b>maloyan/manim-web</b></a><br><sub>Mathematical animations for the web — Manim in TypeScript</sub></td>
+<td align="right"><b>532</b></td>
+<td align="right">42</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/Forichok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forichok/TelegramOnlineSpy"><b>Forichok/TelegramOnlineSpy</b></a><br><sub>Simple telegram online spy logger bot</sub></td>
 <td align="right"><b>531</b></td>
 <td align="right">99</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/AlexGoOn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexGoOn/the-most-vulnerable-dotnet-app"><b>AlexGoOn/the-most-vulnerable-dotnet-app</b></a><br><sub>This educational repository showcases the most common vulnerabilities found in .NET applications</sub></td>
 <td align="right"><b>531</b></td>
-<td align="right">77</td>
+<td align="right">78</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/maloyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maloyan/manim-web"><b>maloyan/manim-web</b></a><br><sub>Mathematical animations for the web — Manim in TypeScript</sub></td>
-<td align="right"><b>531</b></td>
-<td align="right">42</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/MohammedRashad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohammedRashad/Crypto-Copy-Trader"><b>MohammedRashad/Crypto-Copy-Trader</b></a><br><sub>A copy trading tool for cryptocurrencies - Binance Exchange</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">81</td>
 <td>Python</td>
 </tr>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/YerevaNN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YerevaNN/Spoken-language-identification"><b>YerevaNN/Spoken-language-identification</b></a><br><sub>Spoken language identification with deep learning</sub></td>
-<td align="right"><b>233</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">66</td>
 <td>Python</td>
 </tr>

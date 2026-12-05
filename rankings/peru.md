@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/hpneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hpneo/gmaps"><b>hpneo/gmaps</b></a> <sub>archived</sub><br><sub>the easiest way to use Google Maps</sub></td>
-<td align="right"><b>6,963</b></td>
-<td align="right">1,233</td>
+<td align="right"><b>6,961</b></td>
+<td align="right">1,232</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/planify"><b>alainm23/planify</b></a><br><sub>Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME</sub></td>
-<td align="right"><b>5,833</b></td>
+<td align="right"><b>5,836</b></td>
 <td align="right">354</td>
 <td>Vala</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dcajasn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcajasn/Riskfolio-Lib"><b>dcajasn/Riskfolio-Lib</b></a><br><sub>Portfolio Optimization in Python</sub></td>
-<td align="right"><b>4,635</b></td>
-<td align="right">746</td>
+<td align="right"><b>4,645</b></td>
+<td align="right">745</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
-<td align="right"><b>557</b></td>
+<td align="right"><b>558</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Special_Configurations"><b>mriscoc/Special&#95;Configurations</b></a><br><sub>In this repository there are the configuration files and releases for the Professional firmware with several features e…</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">101</td>
 <td>C</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 139 stars; 119 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 139 stars; 125 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

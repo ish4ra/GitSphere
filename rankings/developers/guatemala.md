@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/tian2992"><img src="https://avatars.githubusercontent.com/u/203330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tian2992"><b>Sebastian Oliva</b></a><br><sub>&#64;tian2992</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">136</td>
 <td><sub>Guatemala</sub></td>
 </tr>

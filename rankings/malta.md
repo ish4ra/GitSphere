@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **62** | 02 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **63** | 03 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/free-for-dev"><b>ripienaar/free-for-dev</b></a><br><sub>A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev</sub></td>
-<td align="right"><b>144,661</b></td>
-<td align="right">15,660</td>
+<td align="right"><b>144,865</b></td>
+<td align="right">15,692</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/cargo-packager"><b>crabnebula-dev/cargo-packager</b></a><br><sub>Rust executable packager, bundler and updater.</sub></td>
-<td align="right"><b>516</b></td>
-<td align="right">53</td>
+<td align="right"><b>517</b></td>
+<td align="right">54</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/mccxiv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mccxiv/torrent-web"><b>mccxiv/torrent-web</b></a><br><sub>Stream and download torrents directly over http with a web UI</sub></td>
 <td align="right"><b>247</b></td>
-<td align="right">265</td>
+<td align="right">264</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/sandorTuranszky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandorTuranszky/production-ready-expressjs-server"><b>sandorTuranszky/production-ready-expressjs-server</b></a><br><sub>Express.js server that implements production-ready error handling and logging following latest best practices.</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
@@ -455,6 +455,13 @@
 <td align="right">13</td>
 <td>Nix</td>
 </tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/drag-rs"><b>crabnebula-dev/drag-rs</b></a><br><sub>Draggable for GUI apps</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">35</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -463,7 +470,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 125 stars; 62 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 121 stars; 63 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

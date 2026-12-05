@@ -24,85 +24,85 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nextlevelbuilder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"><b>nextlevelbuilder/ui-ux-pro-max-skill</b></a><br><sub>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</sub></td>
-<td align="right"><b>157,402</b></td>
-<td align="right">16,586</td>
+<td align="right"><b>159,319</b></td>
+<td align="right">16,773</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ZuzooVn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZuzooVn/machine-learning-for-software-engineers"><b>ZuzooVn/machine-learning-for-software-engineers</b></a><br><sub>A complete daily plan for studying to become a machine learning engineer.</sub></td>
-<td align="right"><b>28,886</b></td>
-<td align="right">6,134</td>
+<td align="right"><b>28,887</b></td>
+<td align="right">6,133</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/thangchung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thangchung/awesome-dotnet-core"><b>thangchung/awesome-dotnet-core</b></a><br><sub>:honeybee: A collection of awesome .NET core libraries, tools, frameworks and software</sub></td>
-<td align="right"><b>21,470</b></td>
-<td align="right">2,945</td>
+<td align="right"><b>21,473</b></td>
+<td align="right">2,946</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/maxrave-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxrave-dev/SimpMusic"><b>maxrave-dev/SimpMusic</b></a><br><sub>A cross-platform music app using YouTube Music for backend</sub></td>
-<td align="right"><b>14,154</b></td>
-<td align="right">836</td>
+<td align="right"><b>14,310</b></td>
+<td align="right">844</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/itsfatduck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsfatduck/optimizerDuck"><b>itsfatduck/optimizerDuck</b></a><br><sub>Free, open-source Windows optimization tool for performance, privacy, and simplicity.</sub></td>
-<td align="right"><b>13,796</b></td>
-<td align="right">614</td>
+<td align="right"><b>13,959</b></td>
+<td align="right">618</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/tuhdo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuhdo/os01"><b>tuhdo/os01</b></a><br><sub>Bootstrap yourself to write an OS from scratch. A book for self-learner.</sub></td>
-<td align="right"><b>13,789</b></td>
+<td align="right"><b>13,793</b></td>
 <td align="right">797</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/evolus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evolus/pencil"><b>evolus/pencil</b></a><br><sub>The Pencil Project&#39;s unique mission is to build a free and opensource tool for making diagrams and GUI prototyping that…</sub></td>
-<td align="right"><b>9,932</b></td>
+<td align="right"><b>9,935</b></td>
 <td align="right">797</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/nhivp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nhivp/Awesome-Embedded"><b>nhivp/Awesome-Embedded</b></a><br><sub>A curated list of awesome embedded programming.</sub></td>
-<td align="right"><b>9,385</b></td>
-<td align="right">1,260</td>
+<td align="right"><b>9,394</b></td>
+<td align="right">1,263</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/lzhoang2801.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lzhoang2801/OpCore-Simplify"><b>lzhoang2801/OpCore-Simplify</b></a><br><sub>A tool designed to simplify the creation of OpenCore EFI</sub></td>
-<td align="right"><b>7,855</b></td>
-<td align="right">753</td>
+<td align="right"><b>7,876</b></td>
+<td align="right">755</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/thangchung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thangchung/clean-code-dotnet"><b>thangchung/clean-code-dotnet</b></a><br><sub>:bathtub: Clean Code concepts and tools adapted for .NET</sub></td>
 <td align="right"><b>7,764</b></td>
-<td align="right">1,127</td>
+<td align="right">1,126</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/trungdq88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday"><b>trungdq88/Awesome-Black-Friday-Cyber-Monday</b></a><br><sub>Awesome apps, software, and SaaS deals on Black Friday.</sub></td>
-<td align="right"><b>7,717</b></td>
-<td align="right">2,263</td>
+<td align="right"><b>7,714</b></td>
+<td align="right">2,260</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/hathach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hathach/tinyusb"><b>hathach/tinyusb</b></a><br><sub>An open source cross-platform USB stack for embedded system</sub></td>
-<td align="right"><b>7,315</b></td>
-<td align="right">1,593</td>
+<td align="right"><b>7,324</b></td>
+<td align="right">1,595</td>
 <td>C</td>
 </tr>
 <tr>
@@ -115,29 +115,29 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/rey5137.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rey5137/material"><b>rey5137/material</b></a> <sub>archived</sub><br><sub>A library to bring fully animated Material Design components to pre-Lolipop Android.</sub></td>
-<td align="right"><b>5,933</b></td>
+<td align="right"><b>5,932</b></td>
 <td align="right">1,288</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/nomi-san.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nomi-san/parsec-vdd"><b>nomi-san/parsec-vdd</b></a><br><sub>✨ Perfect virtual display for game streaming</sub></td>
-<td align="right"><b>5,787</b></td>
-<td align="right">323</td>
+<td align="right"><b>5,796</b></td>
+<td align="right">324</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/pokeapi"><b>PokeAPI/pokeapi</b></a><br><sub>The Pokémon API</sub></td>
-<td align="right"><b>5,498</b></td>
-<td align="right">1,194</td>
+<td align="right"><b>5,504</b></td>
+<td align="right">1,193</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/nguyenphutrong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nguyenphutrong/quotio"><b>nguyenphutrong/quotio</b></a><br><sub>Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qw…</sub></td>
 <td align="right"><b>4,921</b></td>
-<td align="right">333</td>
+<td align="right">334</td>
 <td>Rust</td>
 </tr>
 <tr>

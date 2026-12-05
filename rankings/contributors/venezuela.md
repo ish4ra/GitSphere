@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **59** | 22 Nov 2026 | <a href="../../data/contributors/VE.json">JSON</a> |
+| 🟡 Provisional | **61** | 22 Nov 2026 | <a href="../../data/contributors/VE.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/DtxdF"><img src="https://avatars.githubusercontent.com/u/40880686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DtxdF"><b>DtxdF</b></a><br><sub>&#64;DtxdF · 96 followers</sub></td>
+<td><a href="https://github.com/DtxdF"><img src="https://avatars.githubusercontent.com/u/40880686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DtxdF"><b>DtxdF</b></a><br><sub>&#64;DtxdF · 97 followers</sub></td>
 <td align="right"><b>4,034</b></td>
 <td align="right">3,974</td>
 <td align="right">29</td>
@@ -403,7 +403,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/joenpaco"><img src="https://avatars.githubusercontent.com/u/14839666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joenpaco"><b>Jose Parico</b></a><br><sub>&#64;joenpaco · 111 followers</sub></td>
+<td><a href="https://github.com/joenpaco"><img src="https://avatars.githubusercontent.com/u/14839666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joenpaco"><b>Jose Parico</b></a><br><sub>&#64;joenpaco · 113 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -554,6 +554,24 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/jobasabe"><img src="https://avatars.githubusercontent.com/u/1259084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jobasabe"><b>José Luis Basabe Villalobos</b></a><br><sub>&#64;jobasabe · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/luisfernandoperez"><img src="https://avatars.githubusercontent.com/u/53319530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisfernandoperez"><b>Luis Fernando Pérez</b></a><br><sub>&#64;luisfernandoperez · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -561,7 +579,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 93 of 427 discovered developers (334 awaiting measurement).
+- **Measured:** 98 of 428 discovered developers (330 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 127 in round 1.

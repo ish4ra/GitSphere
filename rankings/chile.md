@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -325,22 +325,22 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/iiroak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iiroak/Kindle-Filler-Disk"><b>iiroak/Kindle-Filler-Disk</b></a></td>
-<td align="right"><b>547</b></td>
+<td align="right"><b>552</b></td>
 <td align="right">39</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/richonguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richonguzman/LoRa_APRS_iGate"><b>richonguzman/LoRa&#95;APRS&#95;iGate</b></a><br><sub>LoRa APRS iGATE for ESP32 Based Board with Rx + Tx capabilities</sub></td>
-<td align="right"><b>539</b></td>
-<td align="right">163</td>
+<td align="right"><b>541</b></td>
+<td align="right">164</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/richonguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richonguzman/LoRa_APRS_Tracker"><b>richonguzman/LoRa&#95;APRS&#95;Tracker</b></a><br><sub>LoRa APRS Tracker with Tx and Rx capabilities, Messages, Wx, Winlink and more...</sub></td>
 <td align="right"><b>531</b></td>
-<td align="right">154</td>
+<td align="right">155</td>
 <td>C++</td>
 </tr>
 <tr>

@@ -268,17 +268,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/mavka1207"><img src="https://avatars.githubusercontent.com/u/199073154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mavka1207"><b>Kateryna Ovsiienko</b></a><br><sub>&#64;mavka1207</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">42</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/xrisc"><img src="https://avatars.githubusercontent.com/u/127022693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xrisc"><b>Dick Carstens</b></a><br><sub>&#64;xrisc</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Åland</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/mavka1207"><img src="https://avatars.githubusercontent.com/u/199073154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mavka1207"><b>Kateryna Ovsiienko</b></a><br><sub>&#64;mavka1207</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">42</td>
+<td><sub>Mariehamn</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/Madlumi"><img src="https://avatars.githubusercontent.com/u/61489225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Madlumi"><b>Madanie</b></a><br><sub>&#64;Madlumi</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>Åland</sub></td>
 </tr>
 <tr>
@@ -807,7 +807,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 111 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 13 of 33 in round 1.
+- **Location discovery:** term 16 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

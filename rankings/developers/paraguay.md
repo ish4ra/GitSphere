@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/leodufer"><img src="https://avatars.githubusercontent.com/u/1529986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leodufer"><b>Oscar Duarte</b></a><br><sub>&#64;leodufer</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">360</td>
 <td><sub>Ciudad del Este, Paraguay</sub></td>
 </tr>

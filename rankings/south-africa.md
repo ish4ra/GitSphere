@@ -24,42 +24,42 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/cobusgreyling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cobusgreyling/loop-engineering"><b>cobusgreyling/loop-engineering</b></a><br><sub>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orc…</sub></td>
-<td align="right"><b>11,866</b></td>
+<td align="right"><b>11,876</b></td>
 <td align="right">1,585</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/olivernn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olivernn/lunr.js"><b>olivernn/lunr.js</b></a><br><sub>A bit like Solr, but much smaller and not as bright</sub></td>
-<td align="right"><b>9,200</b></td>
+<td align="right"><b>9,198</b></td>
 <td align="right">554</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Paolujichang"><b>limbopro/Paolujichang</b></a><br><sub>科学上网🕸️之跑路机场名单收集（2020-2026），欢迎投稿。💡&#91;72小时内&#93;遇到问题建议先查看机场公告，尝试联系机场客服或提交工单；客观描述，保持友善；首选月付，随用随续，用得更安心；Ad 🔗 🈲🙅❌</sub></td>
-<td align="right"><b>8,151</b></td>
+<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Paolujichang"><b>limbopro/Paolujichang</b></a><br><sub>科学上网🕸️之跑路机场名单收集（2020-2026），欢迎投稿。💡遇到问题&#91;72小时内&#93;建议先查看机场公告，尝试联系机场客服或提交工单排查；客观描述(遇到的问题)，保持友善，冷静，理智；购买任何机场，首选月付，随用随续，用得更安心；A…</sub></td>
+<td align="right"><b>8,196</b></td>
 <td align="right">109</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/Notepad3"><b>rizonesoft/Notepad3</b></a><br><sub>Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code…</sub></td>
-<td align="right"><b>6,821</b></td>
+<td align="right"><b>6,825</b></td>
 <td align="right">421</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker"><b>mitchellkrogza/nginx-ultimate-bad-bot-blocker</b></a><br><sub>Nginx Block Bad Bots, Spam Referrer Blocker, Vulnerability Scanners, User-Agents, Malware, Adware, Ransomware, Maliciou…</sub></td>
-<td align="right"><b>4,847</b></td>
-<td align="right">527</td>
+<td align="right"><b>4,850</b></td>
+<td align="right">529</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/flutter-tutorials"><b>FilledStacks/flutter-tutorials</b></a><br><sub>The repo contains the source code for all the tutorials on the FilledStacks Youtube channel.</sub></td>
-<td align="right"><b>4,767</b></td>
+<td align="right"><b>4,766</b></td>
 <td align="right">1,689</td>
 <td>Dart</td>
 </tr>
@@ -415,17 +415,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/ruanbekker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruanbekker/cheatsheets"><b>ruanbekker/cheatsheets</b></a><br><sub>My Cheatsheet Repository</sub></td>
-<td align="right"><b>536</b></td>
-<td align="right">154</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><img src="https://github.com/danini-the-panini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danini-the-panini/mittsu"><b>danini-the-panini/mittsu</b></a><br><sub>3D Graphics Library for Ruby.</sub></td>
 <td align="right"><b>536</b></td>
 <td align="right">30</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/ruanbekker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruanbekker/cheatsheets"><b>ruanbekker/cheatsheets</b></a><br><sub>My Cheatsheet Repository</sub></td>
+<td align="right"><b>535</b></td>
+<td align="right">154</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -436,22 +436,22 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/ThaumRystra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaumRystra/DiceCloud"><b>ThaumRystra/DiceCloud</b></a><br><sub>D&amp;D 5e digital character manager</sub></td>
+<td align="right"><b>522</b></td>
+<td align="right">136</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/responsive_builder"><b>FilledStacks/responsive&#95;builder</b></a><br><sub>A set of widgets to make responsive UI building in flutter more readable</sub></td>
 <td align="right"><b>522</b></td>
 <td align="right">93</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><img src="https://github.com/ThaumRystra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaumRystra/DiceCloud"><b>ThaumRystra/DiceCloud</b></a><br><sub>D&amp;D 5e digital character manager</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">136</td>
-<td>Vue</td>
-</tr>
-<tr>
 <td align="right">62</td>
 <td><img src="https://github.com/eliasjudin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliasjudin/oai-skills"><b>eliasjudin/oai-skills</b></a> <sub>archived</sub><br><sub>The contents of /home/oai/skills in ChatGPT&#39;s code interpreter environment</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">108</td>
 <td>Python</td>
 </tr>

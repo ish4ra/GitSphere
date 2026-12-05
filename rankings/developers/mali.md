@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **667** | 26 Nov 2026 | <a href="../../data/developers/ML.json">JSON</a> |
+| 🟡 Provisional | **667** | 27 Nov 2026 | <a href="../../data/developers/ML.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/mkantem"><img src="https://avatars.githubusercontent.com/u/17012616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkantem"><b>Kante Mahamadou</b></a><br><sub>&#64;mkantem</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">51</td>
 <td><sub>Mali</sub></td>
 </tr>
@@ -163,17 +163,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/yacouba01"><img src="https://avatars.githubusercontent.com/u/77977689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yacouba01"><b>Yacouba Doumbia</b></a><br><sub>&#64;yacouba01</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">64</td>
+<td><sub>Mali</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/diarray-hub"><img src="https://avatars.githubusercontent.com/u/114512099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diarray-hub"><b>Diarra Yacouba</b></a><br><sub>&#64;diarray-hub</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">24</td>
 <td><sub>Bamako, Mali</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/yacouba01"><img src="https://avatars.githubusercontent.com/u/77977689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yacouba01"><b>Yacouba Doumbia</b></a><br><sub>&#64;yacouba01</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">63</td>
-<td><sub>Mali</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>

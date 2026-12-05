@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 28 Nov 2026 | <a href="../../data/contributors/VC.json">JSON</a> |
+| 🟡 Provisional | **14** | 28 Nov 2026 | <a href="../../data/contributors/VC.json">JSON</a> |
 
 </div>
 
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/knathwani-hue"><img src="https://avatars.githubusercontent.com/u/298909069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knathwani-hue"><b>Krisha Nathwani</b></a><br><sub>&#64;knathwani-hue · 0 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">6</td>
+<td align="right"><b>10</b></td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -142,15 +142,6 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/FCILLC"><img src="https://avatars.githubusercontent.com/u/247166325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FCILLC"><b>Libertex</b></a><br><sub>&#64;FCILLC · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/m5os1owemt2e"><img src="https://avatars.githubusercontent.com/u/321617006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m5os1owemt2e"><b>Eric Lopez</b></a><br><sub>&#64;m5os1owemt2e · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

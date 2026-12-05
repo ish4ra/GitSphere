@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/oliverlaz"><img src="https://avatars.githubusercontent.com/u/843172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oliverlaz"><b>Oliver Lazoroski</b></a><br><sub>&#64;oliverlaz</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">14</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>

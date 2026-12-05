@@ -5,7 +5,7 @@
 "country": {"code":"AG","name":"Antigua & Barbuda","slug":"antigua-barbuda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":60,"measuredAccounts":60,"measurementBacklog":0,"window":{"from":"2025-12-03T18:00:00Z","to":"2026-12-03T18:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":34,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":60,"measuredAccounts":60,"measurementBacklog":0,"window":{"from":"2025-12-03T18:00:00Z","to":"2026-12-03T18:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":34,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOCCsksQ","login":"FaraPatton","name":"Citizen_97","url":"https://github.com/FaraPatton","avatarUrl":"https://avatars.githubusercontent.com/u/137045169?s=80&v=4","followers":0,"publicRepos":6,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03","contributions":{"public":372,"commits":352,"pullRequests":14,"reviews":0,"issues":0,"repositories":6,"windowFrom":"2025-12-03T18:00:00Z","windowTo":"2026-12-03T18:00:00Z","measuredOn":"2026-12-03"}},
   {"rank":2,"id":"U_kgDOBiJCFQ","login":"jeantkg","name":"Jean","url":"https://github.com/jeantkg","avatarUrl":"https://avatars.githubusercontent.com/u/102908437?s=80&v=4","followers":11,"publicRepos":4,"location":"Antigua & Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03","contributions":{"public":262,"commits":247,"pullRequests":8,"reviews":2,"issues":0,"repositories":4,"windowFrom":"2025-12-03T18:00:00Z","windowTo":"2026-12-03T18:00:00Z","measuredOn":"2026-12-03"}},
@@ -31,8 +31,8 @@
   {"rank":22,"id":"U_kgDOFAInfQ","login":"brandon-liatair","name":"Brandon Reifer","url":"https://github.com/brandon-liatair","avatarUrl":"https://avatars.githubusercontent.com/u/335685501?s=80&v=4","followers":0,"publicRepos":0,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-28","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-11-28T20:00:00Z","windowTo":"2026-11-28T20:00:00Z","measuredOn":"2026-11-28"}},
   {"rank":23,"id":"U_kgDOEM-1Dg","login":"mjackson952019-blip","name":"Michael Jackson","url":"https://github.com/mjackson952019-blip","avatarUrl":"https://avatars.githubusercontent.com/u/282047758?s=80&v=4","followers":0,"publicRepos":0,"location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-11-29T01:00:00Z","windowTo":"2026-11-29T01:00:00Z","measuredOn":"2026-11-29"}}
 ],
-"contentHash": "e7ecc37c193983ee",
-"updatedAt": "2026-12-05T11:17:53.659Z",
+"contentHash": "3ab83f9dfd95b48b",
+"updatedAt": "2026-12-05T19:56:25.711Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-12-05T11:17:53.659Z"
+"generatedAt": "2026-12-05T19:56:25.711Z"
 }

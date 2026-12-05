@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 02 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟡 Provisional | **97** | 03 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Manisso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manisso/fsociety"><b>Manisso/fsociety</b></a><br><sub>fsociety Hacking Tools Pack – A Penetration Testing Framework</sub></td>
-<td align="right"><b>12,464</b></td>
+<td align="right"><b>12,472</b></td>
 <td align="right">2,101</td>
 <td>Python</td>
 </tr>
@@ -143,22 +143,22 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/01walid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01walid/awesome-arabic"><b>01walid/awesome-arabic</b></a><br><sub>A curated list of awesome projects and dev/design resources for supporting Arabic computational needs.</sub></td>
-<td align="right"><b>564</b></td>
-<td align="right">143</td>
+<td align="right"><b>565</b></td>
+<td align="right">145</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/stackrender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stackrender/stackrender"><b>stackrender/stackrender</b></a><br><sub>StackRender is the next-gen database schema design and generation tool.</sub></td>
-<td align="right"><b>561</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/aimen08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aimen08/noty"><b>aimen08/noty</b></a><br><sub>Sticky notes that live at the edge of your screen. Native macOS, SwiftUI + AppKit, local-only with encrypted note bodie…</sub></td>
-<td align="right"><b>524</b></td>
-<td align="right">77</td>
+<td align="right"><b>532</b></td>
+<td align="right">78</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Khiro95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Khiro95/Awqat-Salaat"><b>Khiro95/Awqat-Salaat</b></a><br><sub>A simple Windows widget to show the time of the next prayer alongside a countdown on the taskbar.</sub></td>
-<td align="right"><b>245</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">26</td>
 <td>C#</td>
 </tr>
@@ -672,6 +672,34 @@
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/NouNouDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NouNouDz/Discord-Bot-Web-Template"><b>NouNouDz/Discord-Bot-Web-Template</b></a><br><sub>Modern website design UI / UX without any frameworks HTML, CSS, JS Supports all language</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">70</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/nadir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadir/adobe-rpc"><b>nadir/adobe-rpc</b></a> <sub>archived</sub><br><sub>Discord Rich Presence for all of your Adobe apps. 🎨</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/ScientificClubofESI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ScientificClubofESI/LaraHack"><b>ScientificClubofESI/LaraHack</b></a><br><sub>Administration system for Hackathons :chart&#95;with&#95;upwards&#95;trend: !</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">35</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/amineboutarfi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amineboutarfi/google_maps_scraper"><b>amineboutarfi/google&#95;maps&#95;scraper</b></a></td>
+<td align="right"><b>120</b></td>
+<td align="right">71</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -680,8 +708,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 125 stars; 93 attributed candidates are tracked.
-- 72 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 120 stars; 97 attributed candidates are tracked.
+- 68 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

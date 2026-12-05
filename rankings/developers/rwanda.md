@@ -458,42 +458,42 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/Kubanabaraka"><img src="https://avatars.githubusercontent.com/u/175207846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kubanabaraka"><b>Baraka Pascal Byukusenge Kubana</b></a><br><sub>&#64;Kubanabaraka</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">41</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/Celia-joy"><img src="https://avatars.githubusercontent.com/u/238556803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celia-joy"><b>Celia Joy</b></a><br><sub>&#64;Celia-joy</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">34</td>
 <td><sub>Huye/Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/elyse502"><img src="https://avatars.githubusercontent.com/u/125453474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elyse502"><b>Elysée NIYIBIZI</b></a><br><sub>&#64;elyse502</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">145</td>
-<td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/Mubaraklouis"><img src="https://avatars.githubusercontent.com/u/65467434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubaraklouis"><b>Mobarak Kuol Louis</b></a><br><sub>&#64;Mubaraklouis</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">24</td>
-<td><sub>Kigali Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/ndungtse"><img src="https://avatars.githubusercontent.com/u/95475354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndungtse"><b>Ndungutse Charles</b></a><br><sub>&#64;ndungtse</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">111</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
+<td align="right">66</td>
+<td><a href="https://github.com/elyse502"><img src="https://avatars.githubusercontent.com/u/125453474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elyse502"><b>Elysée NIYIBIZI</b></a><br><sub>&#64;elyse502</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">145</td>
+<td><sub>Kigali, Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/Mubaraklouis"><img src="https://avatars.githubusercontent.com/u/65467434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubaraklouis"><b>Mobarak Kuol Louis</b></a><br><sub>&#64;Mubaraklouis</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">24</td>
+<td><sub>Kigali Rwanda</sub></td>
+</tr>
+<tr>
 <td align="right">68</td>
 <td><a href="https://github.com/hirwajeaneric"><img src="https://avatars.githubusercontent.com/u/59798231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hirwajeaneric"><b>HIRWA Jean Eric</b></a><br><sub>&#64;hirwajeaneric</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">189</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>

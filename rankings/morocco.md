@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/NawfalMotii79.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NawfalMotii79/PLFM_RADAR"><b>NawfalMotii79/PLFM&#95;RADAR</b></a><br><sub>Open-source, low-cost 10.5 GHz PLFM phased array RADAR system</sub></td>
-<td align="right"><b>27,581</b></td>
+<td align="right"><b>27,599</b></td>
 <td align="right">6,172</td>
 <td>PLSQL</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/benweet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benweet/stackedit"><b>benweet/stackedit</b></a><br><sub>In-browser Markdown editor</sub></td>
-<td align="right"><b>23,108</b></td>
-<td align="right">2,811</td>
+<td align="right"><b>23,109</b></td>
+<td align="right">2,812</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Abdenasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdenasser/neohtop"><b>Abdenasser/neohtop</b></a><br><sub>💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri &amp; Svelte)</sub></td>
-<td align="right"><b>9,570</b></td>
-<td align="right">322</td>
+<td align="right"><b>9,604</b></td>
+<td align="right">323</td>
 <td>Svelte</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
-<td align="right"><b>572</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/said-ohamouddou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/said-ohamouddou/LIDARLearn"><b>said-ohamouddou/LIDARLearn</b></a><br><sub>LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Repres…</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">30</td>
 <td>Python</td>
 </tr>
@@ -611,17 +611,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/devaslanphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaslanphp/help-desk"><b>devaslanphp/help-desk</b></a><br><sub>An open source Help desk based on Laravel</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">89</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><img src="https://github.com/Forstman1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forstman1/inception-42"><b>Forstman1/inception-42</b></a><br><sub>🖥️ Docker images with services such as MariaDB, Nginx, WordPress, Redis, FTP-server, Adminer and cadvisor in virtual…</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">9</td>
 <td>CSS</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/devaslanphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaslanphp/help-desk"><b>devaslanphp/help-desk</b></a><br><sub>An open source Help desk based on Laravel</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">89</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">87</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 02 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **30** | 03 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/al1abb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al1abb/invoify"><b>al1abb/invoify</b></a><br><sub>An invoice generator app built using Next.js, Typescript, and Shadcn</sub></td>
-<td align="right"><b>6,401</b></td>
+<td align="right"><b>6,410</b></td>
 <td align="right">757</td>
 <td>TypeScript</td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/r14dd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r14dd/patent"><b>r14dd/patent</b></a><br><sub>A prior-art search for your code ideas — has this dev tool already been shipped?</sub></td>
-<td align="right"><b>570</b></td>
+<td align="right"><b>571</b></td>
 <td align="right">24</td>
 <td>Rust</td>
 </tr>
@@ -210,6 +210,27 @@
 <td align="right">12</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/Nijat-Hamid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater"><b>Nijat-Hamid/Debloatfy-Android&#95;App&#95;Debloater</b></a><br><sub>A minimalist macOS app built with SwiftUI for file transfers and app management between macOS and Android devices via A…</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">0</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/BiAtoms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BiAtoms/Http.swift"><b>BiAtoms/Http.swift</b></a><br><sub>A tiny HTTP server engine written in swift.</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">8</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/OpenStove"><b>mearashadowfax/OpenStove</b></a><br><sub>A free, community-driven platform for sharing and discovering recipes. No ads, just good food!</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">24</td>
+<td>Astro</td>
+</tr>
 </tbody>
 </table>
 
@@ -218,8 +239,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 135 stars; 27 attributed candidates are tracked.
-- 85 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 120 stars; 30 attributed candidates are tracked.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

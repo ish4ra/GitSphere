@@ -346,7 +346,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">33</td>
 <td><sub>Uruguay</sub></td>
 </tr>

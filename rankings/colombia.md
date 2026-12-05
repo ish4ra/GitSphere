@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/CO.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/CO.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/distributions"><b>nodesource/distributions</b></a><br><sub>NodeSource Node.js Binary Distributions</sub></td>
-<td align="right"><b>13,862</b></td>
-<td align="right">3,090</td>
+<td align="right"><b>13,859</b></td>
+<td align="right">3,088</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/prevalentWare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prevalentWare/opencode-goal-plugin"><b>prevalentWare/opencode-goal-plugin</b></a><br><sub>OpenCode goal plugin for Codex-style goal mode, /goal slash commands, persistent objectives, and AI coding agent focus.</sub></td>
-<td align="right"><b>534</b></td>
+<td align="right"><b>535</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -303,17 +303,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/judero01col.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judero01col/GMap.NET"><b>judero01col/GMap.NET</b></a><br><sub>GMap.NET Windows Forms &amp; Presentation is an excellent open source, powerful, free and cross-platform .NET control. Allo…</sub></td>
-<td align="right"><b>517</b></td>
-<td align="right">220</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><img src="https://github.com/botero-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botero-dev/bl_datasmith"><b>botero-dev/bl&#95;datasmith</b></a><br><sub>UE Datasmith importer/exporter for Blender</sub></td>
 <td align="right"><b>517</b></td>
 <td align="right">70</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/judero01col.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judero01col/GMap.NET"><b>judero01col/GMap.NET</b></a><br><sub>GMap.NET Windows Forms &amp; Presentation is an excellent open source, powerful, free and cross-platform .NET control. Allo…</sub></td>
+<td align="right"><b>516</b></td>
+<td align="right">220</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">43</td>

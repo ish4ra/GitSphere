@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 02 Dec 2026 | <a href="../data/TT.json">JSON</a> |
+| 🟡 Provisional | **29** | 03 Dec 2026 | <a href="../data/TT.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echo"><b>labstack/echo</b></a><br><sub>High performance, minimalist Go web framework</sub></td>
-<td align="right"><b>32,872</b></td>
-<td align="right">2,897</td>
+<td align="right"><b>32,910</b></td>
+<td align="right">2,878</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/toniblyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools"><b>toniblyx/my-arsenal-of-aws-security-tools</b></a><br><sub>List of open source tools for AWS security: defensive, offensive, auditing, DFIR, etc.</sub></td>
-<td align="right"><b>9,544</b></td>
-<td align="right">1,585</td>
+<td align="right"><b>9,543</b></td>
+<td align="right">1,586</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -233,7 +233,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 125 stars; 29 attributed candidates are tracked.
-- 55 multi-repository owners are queued for expansion.
+- 51 multi-repository owners are queued for expansion.
 - **Location discovery:** term 6 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/daboujohan-hub"><img src="https://avatars.githubusercontent.com/u/243510535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daboujohan-hub"><b>Diomandé Abou johan</b></a><br><sub>&#64;daboujohan-hub</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">42</td>
+<td align="right"><b>57</b></td>
+<td align="right">43</td>
 <td><sub>San Pedro, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
@@ -2116,17 +2116,17 @@
 </tr>
 <tr>
 <td align="right">300</td>
+<td><a href="https://github.com/Bambino48"><img src="https://avatars.githubusercontent.com/u/167375021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bambino48"><b>Ibrahim Bamba</b></a><br><sub>&#64;Bambino48</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">45</td>
+<td><sub>San-Pedro, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">301</td>
 <td><a href="https://github.com/rolandserge"><img src="https://avatars.githubusercontent.com/u/95217516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolandserge"><b>Komenan Koffi Serge-Roland</b></a><br><sub>&#64;rolandserge</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">45</td>
 <td><sub>Côte d&#39;ivoire, Abidjan</sub></td>
-</tr>
-<tr>
-<td align="right">301</td>
-<td><a href="https://github.com/Bambino48"><img src="https://avatars.githubusercontent.com/u/167375021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bambino48"><b>Bamba</b></a><br><sub>&#64;Bambino48</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">43</td>
-<td><sub>San-Pedro, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">302</td>

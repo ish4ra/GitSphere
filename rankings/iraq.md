@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 02 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **29** | 03 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/OpenCursor"><b>PawanOsman/OpenCursor</b></a><br><sub>Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), se…</sub></td>
 <td align="right"><b>6,050</b></td>
-<td align="right">1,032</td>
+<td align="right">1,031</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sa4hnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sa4hnd/YouDash"><b>sa4hnd/YouDash</b></a><br><sub>YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard.…</sub></td>
-<td align="right"><b>635</b></td>
-<td align="right">67</td>
+<td align="right"><b>655</b></td>
+<td align="right">69</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/chatify-demo"><b>munafio/chatify-demo</b></a><br><sub>Chatify Laravel Package Demo application</sub></td>
-<td align="right"><b>519</b></td>
+<td align="right"><b>518</b></td>
 <td align="right">196</td>
 <td>PHP</td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Lu3ky13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-"><b>Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-</b></a><br><sub>Search for all leaked keys/secrets using one regex! bugbounty</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">43</td>
 <td>—</td>
 </tr>
@@ -217,6 +217,13 @@
 <td align="right">38</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/hussein4alaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussein4alaa/laravel-g4t-swagger-auto-generate"><b>hussein4alaa/laravel-g4t-swagger-auto-generate</b></a><br><sub>auto generate swagger in laravel</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">15</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -225,8 +232,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 124 stars; 28 attributed candidates are tracked.
-- 82 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 124 stars; 29 attributed candidates are tracked.
+- 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

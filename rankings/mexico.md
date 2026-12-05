@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/MX.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/MX.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/FavioVazquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FavioVazquez/ds-cheatsheets"><b>FavioVazquez/ds-cheatsheets</b></a><br><sub>List of Data Science Cheatsheets to rule the world</sub></td>
-<td align="right"><b>16,390</b></td>
+<td align="right"><b>16,389</b></td>
 <td align="right">4,016</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/sstephenson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sstephenson/bats"><b>sstephenson/bats</b></a> <sub>archived</sub><br><sub>Bash Automated Testing System</sub></td>
-<td align="right"><b>7,094</b></td>
-<td align="right">505</td>
+<td align="right"><b>7,093</b></td>
+<td align="right">504</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/JuanCrg90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuanCrg90/Clean-Code-Notes"><b>JuanCrg90/Clean-Code-Notes</b></a><br><sub>My notes of Clean Code book</sub></td>
 <td align="right"><b>6,133</b></td>
-<td align="right">832</td>
+<td align="right">833</td>
 <td>—</td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gh0stzk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gh0stzk/dotfiles"><b>gh0stzk/dotfiles</b></a><br><sub>BSPWM environment with 18 themes. With a theme selector to change on the fly.</sub></td>
-<td align="right"><b>4,800</b></td>
+<td align="right"><b>4,804</b></td>
 <td align="right">316</td>
 <td>Shell</td>
 </tr>
@@ -528,15 +528,15 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/estebanpdl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/estebanpdl/osintgpt"><b>estebanpdl/osintgpt</b></a><br><sub>An open-source intelligence (OSINT) analysis tool leveraging GPT-powered embeddings and vector search engines for effic…</sub></td>
-<td align="right"><b>538</b></td>
-<td align="right">82</td>
+<td align="right"><b>540</b></td>
+<td align="right">83</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/luiscarlosjayk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luiscarlosjayk/angular-facebook"><b>luiscarlosjayk/angular-facebook</b></a><br><sub>An Angularjs module to take approach of Facebook javascript sdk.</sub></td>
 <td align="right"><b>531</b></td>
-<td align="right">119</td>
+<td align="right">120</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -548,17 +548,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/QROkes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QROkes/webinoly"><b>QROkes/webinoly</b></a><br><sub>Production NGINX made simple: secure defaults, terminal‑first, performance‑obsessed. The production standard for modern…</sub></td>
-<td align="right"><b>520</b></td>
-<td align="right">94</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><img src="https://github.com/jokenox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jokenox/Goopt"><b>jokenox/Goopt</b></a><br><sub>🔍 Search Engine for a Procedural Simulation of the Web with GPT-3.</sub></td>
 <td align="right"><b>520</b></td>
 <td align="right">37</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/QROkes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QROkes/webinoly"><b>QROkes/webinoly</b></a><br><sub>Production NGINX made simple: secure defaults, terminal‑first, performance‑obsessed. The production standard for modern…</sub></td>
+<td align="right"><b>519</b></td>
+<td align="right">94</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">78</td>

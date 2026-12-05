@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Mickey0001"><img src="https://avatars.githubusercontent.com/u/23509920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mickey0001"><b>Mirza Sisic</b></a><br><sub>&#64;Mickey0001</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">47</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>

@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/KhunHtetzNaing"><img src="https://avatars.githubusercontent.com/u/12862097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhunHtetzNaing"><b>Khun Htetz Naing</b></a><br><sub>&#64;KhunHtetzNaing</sub></td>
-<td align="right"><b>418</b></td>
+<td align="right"><b>420</b></td>
 <td align="right">152</td>
 <td><sub>HsiHseng, Myanmar</sub></td>
 </tr>

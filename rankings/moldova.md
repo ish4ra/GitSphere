@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | 02 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **60** | 02 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -249,7 +249,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/gophertuts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gophertuts/go-basics"><b>gophertuts/go-basics</b></a><br><sub>Go Basics</sub></td>
 <td align="right"><b>245</b></td>
-<td align="right">79</td>
+<td align="right">78</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -427,6 +427,20 @@
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/dimatrubca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimatrubca/book-exchange-app"><b>dimatrubca/book-exchange-app</b></a><br><sub>ASP.NET Core Web API with React, Entity Framework, Elasticsearch, Paypal integration</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">15</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/vasile-novatchii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasile-novatchii/nextjs-portfolio"><b>vasile-novatchii/nextjs-portfolio</b></a><br><sub>My Portfolio Website</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">35</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -435,7 +449,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 126 stars; 58 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 122 stars; 60 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

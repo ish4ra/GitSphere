@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri</sub></td>
-<td align="right"><b>722</b></td>
+<td align="right"><b>724</b></td>
 <td align="right">17</td>
 <td><sub>Oman</sub></td>
 </tr>
@@ -205,17 +205,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/parisa-ahmadi"><img src="https://avatars.githubusercontent.com/u/63796733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parisa-ahmadi"><b>Parisan Ahmadi</b></a><br><sub>&#64;parisa-ahmadi</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">92</td>
-<td><sub>Oman</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/123usef"><img src="https://avatars.githubusercontent.com/u/37602197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/123usef"><b>Yousif Mohamed</b></a><br><sub>&#64;123usef</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">25</td>
 <td><sub>Muscat , Oman</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/parisa-ahmadi"><img src="https://avatars.githubusercontent.com/u/63796733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parisa-ahmadi"><b>Parisan Ahmadi</b></a><br><sub>&#64;parisa-ahmadi</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">92</td>
+<td><sub>Oman</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

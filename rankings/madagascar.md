@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 02 Dec 2026 | <a href="../data/MG.json">JSON</a> |
+| 🟡 Provisional | **10** | 03 Dec 2026 | <a href="../data/MG.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/music-player"><b>tsirysndr/music-player</b></a><br><sub>An extensible music server written in Rust , single binary, zero dependency 🚀🎵✨</sub></td>
 <td align="right"><b>534</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -77,6 +77,20 @@
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/netZoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netZoo/netZooR"><b>netZoo/netZooR</b></a><br><sub>netZooR is a network biology package implemented in R.</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">43</td>
+<td>R</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/netpr1s0ner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netpr1s0ner/RuishuBypass"><b>netpr1s0ner/RuishuBypass</b></a><br><sub>瑞数 bypass all</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">24</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -85,8 +99,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 127 stars; 8 attributed candidates are tracked.
-- 29 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 120 stars; 10 attributed candidates are tracked.
+- 22 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

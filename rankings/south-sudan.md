@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 02 Dec 2026 | <a href="../data/SS.json">JSON</a> |
+| 🟡 Provisional | **12** | 03 Dec 2026 | <a href="../data/SS.json">JSON</a> |
 
 </div>
 
@@ -91,6 +91,20 @@
 <td align="right">320</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/samccone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samccone/scrollin"><b>samccone/scrollin</b></a><br><sub>:scroll: A leak free performance focused scroll util</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">8</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/naurissteins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naurissteins/Kwybars"><b>naurissteins/Kwybars</b></a><br><sub>Audio visualizer that renders real-time audio bars on your screen</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">7</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 132 stars; 10 attributed candidates are tracked.
-- 132 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 119 stars; 12 attributed candidates are tracked.
+- 129 multi-repository owners are queued for expansion.
 - **Location discovery:** term 11 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

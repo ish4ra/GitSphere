@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 02 Dec 2026 | <a href="../data/BO.json">JSON</a> |
+| 🟡 Provisional | **15** | 03 Dec 2026 | <a href="../data/BO.json">JSON</a> |
 
 </div>
 
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/alphaonex86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alphaonex86/Ultracopier"><b>alphaonex86/Ultracopier</b></a><br><sub>Ultracopier acts as a replacement for files copy dialogs. Features: play/pause, speed limitation, on-error resume, erro…</sub></td>
-<td align="right"><b>519</b></td>
-<td align="right">95</td>
+<td align="right"><b>520</b></td>
+<td align="right">96</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Pericena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pericena/Droidjack"><b>Pericena/Droidjack</b></a><br><sub>Educational Android RAT - Authorized use only in controlled environments.</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">55</td>
+<td align="right"><b>155</b></td>
+<td align="right">56</td>
 <td>Smali</td>
 </tr>
 <tr>
@@ -135,7 +135,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 130 stars; 15 attributed candidates are tracked.
-- 85 multi-repository owners are queued for expansion.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

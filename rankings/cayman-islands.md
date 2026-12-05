@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 02 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **23** | 03 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -161,6 +161,27 @@
 <td align="right">35</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/smart_contracts"><b>gitcoinco/smart&#95;contracts</b></a> <sub>archived</sub><br><sub>Push Open Source Forward.</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">36</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/worldwide-asset-exchange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worldwide-asset-exchange/waxjs"><b>worldwide-asset-exchange/waxjs</b></a><br><sub>Javascript API for integration with the WAX Cloud Wallet.</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">93</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/worldwide-asset-exchange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worldwide-asset-exchange/wax-blockchain-legacy"><b>worldwide-asset-exchange/wax-blockchain-legacy</b></a><br><sub>Worldwide Asset eXchange (WAX/wax.io) is an eos compatible blockchain and protocol token designed to make e-commerce tr…</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">44</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,7 +190,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 140 stars; 20 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 122 stars; 23 attributed candidates are tracked.
 - 65 multi-repository owners are queued for expansion.
 - **Location discovery:** term 10 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

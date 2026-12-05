@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/yonana-sahile"><img src="https://avatars.githubusercontent.com/u/196822720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yonana-sahile"><b>Yonas Sahile</b></a><br><sub>&#64;yonana-sahile</sub></td>
-<td align="right"><b>3,491</b></td>
+<td align="right"><b>3,484</b></td>
 <td align="right">14</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/abduadem"><img src="https://avatars.githubusercontent.com/u/117734414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abduadem"><b>C U D A</b></a><br><sub>&#64;abduadem</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">15</td>
 <td><sub>ETHIOPIA</sub></td>
 </tr>
@@ -779,17 +779,17 @@
 </tr>
 <tr>
 <td align="right">109</td>
+<td><a href="https://github.com/NebeyouMusie"><img src="https://avatars.githubusercontent.com/u/120266392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NebeyouMusie"><b>Nebeyou Musie</b></a><br><sub>&#64;NebeyouMusie</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">150</td>
+<td><sub>Addis Ababa, Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">110</td>
 <td><a href="https://github.com/cipher-attack"><img src="https://avatars.githubusercontent.com/u/190141977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cipher-attack"><b>ＣＩＰＨΞＲ</b></a><br><sub>&#64;cipher-attack</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">36</td>
 <td><sub>Addis Ababa (ethiopia)</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/NebeyouMusie"><img src="https://avatars.githubusercontent.com/u/120266392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NebeyouMusie"><b>Nebeyou Musie</b></a><br><sub>&#64;NebeyouMusie</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">150</td>
-<td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">111</td>
@@ -807,17 +807,17 @@
 </tr>
 <tr>
 <td align="right">113</td>
-<td><a href="https://github.com/sifenfisaha"><img src="https://avatars.githubusercontent.com/u/190786260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sifenfisaha"><b>Sifen Fisaha</b></a><br><sub>&#64;sifenfisaha</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">108</td>
-<td><sub>Ethiopia</sub></td>
+<td><a href="https://github.com/kaleb2343"><img src="https://avatars.githubusercontent.com/u/132392721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaleb2343"><b>KALEB DAWIT</b></a><br><sub>&#64;kaleb2343</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">5</td>
+<td><sub>ETHIOPIA , ADDIS ABABA</sub></td>
 </tr>
 <tr>
 <td align="right">114</td>
-<td><a href="https://github.com/kaleb2343"><img src="https://avatars.githubusercontent.com/u/132392721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaleb2343"><b>KALEB DAWIT</b></a><br><sub>&#64;kaleb2343</sub></td>
+<td><a href="https://github.com/sifenfisaha"><img src="https://avatars.githubusercontent.com/u/190786260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sifenfisaha"><b>Sifen Fisaha</b></a><br><sub>&#64;sifenfisaha</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">5</td>
-<td><sub>ETHIOPIA , ADDIS ABABA</sub></td>
+<td align="right">111</td>
+<td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">115</td>

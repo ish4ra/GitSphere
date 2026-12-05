@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -24,29 +24,29 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/RunaCapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunaCapital/awesome-oss-alternatives"><b>RunaCapital/awesome-oss-alternatives</b></a><br><sub>Awesome list of open-source startup alternatives to well-known SaaS products 🚀</sub></td>
-<td align="right"><b>19,918</b></td>
-<td align="right">1,130</td>
+<td align="right"><b>19,924</b></td>
+<td align="right">1,132</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/255kb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/255kb/stack-on-a-budget"><b>255kb/stack-on-a-budget</b></a><br><sub>A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the best mock API tool…</sub></td>
 <td align="right"><b>12,499</b></td>
-<td align="right">627</td>
+<td align="right">632</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/jesse"><b>jesse-ai/jesse</b></a><br><sub>An advanced trading bot written in Python</sub></td>
-<td align="right"><b>8,859</b></td>
+<td align="right"><b>8,876</b></td>
 <td align="right">1,299</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mockoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mockoon/mockoon"><b>mockoon/mockoon</b></a><br><sub>Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open sourc…</sub></td>
-<td align="right"><b>8,509</b></td>
-<td align="right">495</td>
+<td align="right"><b>8,514</b></td>
+<td align="right">496</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Vedenin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vedenin/useful-java-links"><b>Vedenin/useful-java-links</b></a><br><sub>A list of useful Java frameworks, libraries, software and hello worlds examples</sub></td>
-<td align="right"><b>6,214</b></td>
+<td align="right"><b>6,215</b></td>
 <td align="right">1,195</td>
 <td>Java</td>
 </tr>
@@ -192,8 +192,8 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/sourcentis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sourcentis/mercator"><b>sourcentis/mercator</b></a><br><sub>Mapping the information system / Cartographie du système d&#39;information</sub></td>
-<td align="right"><b>566</b></td>
-<td align="right">81</td>
+<td align="right"><b>565</b></td>
+<td align="right">82</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/prowide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prowide/prowide-iso20022"><b>prowide/prowide-iso20022</b></a><br><sub>Comprehensive business model and parser for all ISO 20022 messages</sub></td>
 <td align="right"><b>240</b></td>
-<td align="right">99</td>
+<td align="right">100</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 124 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 127 attributed candidates are tracked.
 - 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

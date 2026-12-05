@@ -24,85 +24,85 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/vxcontrol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vxcontrol/pentagi"><b>vxcontrol/pentagi</b></a><br><sub>Fully autonomous AI Agents system capable of performing complex penetration testing tasks</sub></td>
-<td align="right"><b>35,527</b></td>
-<td align="right">5,778</td>
+<td align="right"><b>35,733</b></td>
+<td align="right">5,835</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/anefzaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anefzaoui/misterdownloadmanager"><b>anefzaoui/misterdownloadmanager</b></a><br><sub>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Wind…</sub></td>
-<td align="right"><b>20,648</b></td>
-<td align="right">1,766</td>
+<td align="right"><b>21,576</b></td>
+<td align="right">1,846</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/0x4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4m4/hexstrike-ai"><b>0x4m4/hexstrike-ai</b></a><br><sub>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150…</sub></td>
-<td align="right"><b>14,102</b></td>
-<td align="right">2,937</td>
+<td align="right"><b>14,171</b></td>
+<td align="right">2,965</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/arasatasaygin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arasatasaygin/is.js"><b>arasatasaygin/is.js</b></a><br><sub>Micro check library</sub></td>
-<td align="right"><b>9,053</b></td>
+<td align="right"><b>9,054</b></td>
 <td align="right">611</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Gaurav-Gosain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gaurav-Gosain/tuios"><b>Gaurav-Gosain/tuios</b></a><br><sub>A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restar…</sub></td>
-<td align="right"><b>6,877</b></td>
-<td align="right">351</td>
+<td align="right"><b>6,905</b></td>
+<td align="right">350</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/swisspol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swisspol/GCDWebServer"><b>swisspol/GCDWebServer</b></a> <sub>archived</sub><br><sub>The #1 HTTP server for iOS, macOS &amp; tvOS (also includes web based uploader &amp; WebDAV server)</sub></td>
-<td align="right"><b>6,612</b></td>
-<td align="right">1,320</td>
+<td align="right"><b>6,616</b></td>
+<td align="right">1,321</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/builderz-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/builderz-labs/mission-control"><b>builderz-labs/mission-control</b></a><br><sub>Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, C…</sub></td>
-<td align="right"><b>6,543</b></td>
-<td align="right">149</td>
+<td align="right"><b>6,553</b></td>
+<td align="right">153</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/jpuri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpuri/react-draft-wysiwyg"><b>jpuri/react-draft-wysiwyg</b></a><br><sub>A Wysiwyg editor build on top of ReactJS and DraftJS. https://jpuri.github.io/react-draft-wysiwyg</sub></td>
-<td align="right"><b>6,446</b></td>
+<td align="right"><b>6,445</b></td>
 <td align="right">1,141</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ombharatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions"><b>ombharatiya/FAANG-Coding-Interview-Questions</b></a><br><sub>A curated List of Coding Questions Asked in FAANG Interviews</sub></td>
-<td align="right"><b>6,183</b></td>
-<td align="right">1,465</td>
+<td align="right"><b>6,193</b></td>
+<td align="right">1,467</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/knqyf263.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knqyf263/pet"><b>knqyf263/pet</b></a><br><sub>Simple command-line snippet manager</sub></td>
-<td align="right"><b>5,399</b></td>
+<td align="right"><b>5,400</b></td>
 <td align="right">255</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Manavarya09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manavarya09/design-extract"><b>Manavarya09/design-extract</b></a><br><sub>Extract any website&#39;s complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server fo…</sub></td>
-<td align="right"><b>5,253</b></td>
-<td align="right">433</td>
+<td align="right"><b>5,274</b></td>
+<td align="right">437</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Ahmed-Ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmed-Ali/JSONExport"><b>Ahmed-Ali/JSONExport</b></a><br><sub>JSONExport is a desktop application for Mac OS X which enables you to export JSON objects as model classes with their a…</sub></td>
 <td align="right"><b>4,793</b></td>
-<td align="right">783</td>
+<td align="right">781</td>
 <td>Swift</td>
 </tr>
 <tr>

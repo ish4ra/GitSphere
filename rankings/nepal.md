@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/lohanidamodar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lohanidamodar/flutter_ui_challenges"><b>lohanidamodar/flutter&#95;ui&#95;challenges</b></a> <sub>archived</sub><br><sub>Updated for Flutter 3.x &#42;&#42; 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux…</sub></td>
 <td align="right"><b>4,739</b></td>
-<td align="right">1,377</td>
+<td align="right">1,379</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/NischalDawadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NischalDawadi/Hyprlust"><b>NischalDawadi/Hyprlust</b></a><br><sub>Hyprlust: Minimal hyprland setup</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>524</b></td>
 <td align="right">24</td>
 <td>HTML</td>
 </tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/rubiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubiin/tsumiki"><b>rubiin/tsumiki</b></a><br><sub>modular panel written on fabric</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
@@ -702,24 +702,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/bimsina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bimsina/reWalls"><b>bimsina/reWalls</b></a><br><sub>Fetch Wallpapers from your favorite subreddits.</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">36</td>
-<td>Dart</td>
+<td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">9</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/bimsina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bimsina/reWalls"><b>bimsina/reWalls</b></a><br><sub>Fetch Wallpapers from your favorite subreddits.</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">35</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/Sls0n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sls0n/Prismify"><b>Sls0n/Prismify</b></a><br><sub>🔮 Quick shots, Timeless beauty!</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/spyderbibek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spyderbibek/Anime-Zone"><b>spyderbibek/Anime-Zone</b></a><br><sub>Download &amp; Stream your favorite anime using this clean and easy to use Android application</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">6</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 155 stars; 133 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 156 stars; 140 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **57** | 02 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **58** | 03 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/keylase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keylase/nvidia-patch"><b>keylase/nvidia-patch</b></a><br><sub>This patch removes restriction on maximum number of simultaneous NVENC video encoding sessions imposed by Nvidia to con…</sub></td>
-<td align="right"><b>4,917</b></td>
+<td align="right"><b>4,922</b></td>
 <td align="right">392</td>
 <td>Python</td>
 </tr>
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/agent-second-brain"><b>smixs/agent-second-brain</b></a><br><sub>An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 2…</sub></td>
-<td align="right"><b>516</b></td>
-<td align="right">236</td>
+<td align="right"><b>517</b></td>
+<td align="right">238</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -420,6 +420,13 @@
 <td align="right">17</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/gbtb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gbtb/nix-stable-diffusion"><b>gbtb/nix-stable-diffusion</b></a><br><sub>Flake for running SD on NixOS</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">25</td>
+<td>Nix</td>
+</tr>
 </tbody>
 </table>
 
@@ -428,8 +435,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 129 stars; 57 attributed candidates are tracked.
-- 88 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 119 stars; 58 attributed candidates are tracked.
+- 80 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

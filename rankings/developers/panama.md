@@ -149,16 +149,16 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/hoolymama"><img src="https://avatars.githubusercontent.com/u/83855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoolymama"><b>Julian Mann</b></a><br><sub>&#64;hoolymama</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">17</td>
+<td><a href="https://github.com/gluneau"><img src="https://avatars.githubusercontent.com/u/2903505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gluneau"><b>Gregory Luneau</b></a><br><sub>&#64;gluneau</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">152</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/gluneau"><img src="https://avatars.githubusercontent.com/u/2903505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gluneau"><b>Gregory Luneau</b></a><br><sub>&#64;gluneau</sub></td>
+<td><a href="https://github.com/hoolymama"><img src="https://avatars.githubusercontent.com/u/83855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoolymama"><b>Julian Mann</b></a><br><sub>&#64;hoolymama</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">152</td>
+<td align="right">17</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>

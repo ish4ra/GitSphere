@@ -163,17 +163,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/cgoodridge"><img src="https://avatars.githubusercontent.com/u/15166856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cgoodridge"><b>cgoodridge</b></a><br><sub>&#64;cgoodridge</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">29</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/sramharack"><img src="https://avatars.githubusercontent.com/u/61942664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sramharack"><b>Shankar Ramharack</b></a><br><sub>&#64;sramharack</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">19</td>
 <td><sub>St. Phillips, Barbados, W.I.</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/cgoodridge"><img src="https://avatars.githubusercontent.com/u/15166856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cgoodridge"><b>cgoodridge</b></a><br><sub>&#64;cgoodridge</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">29</td>
+<td><sub>Barbados</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -2599,7 +2599,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 367 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 11 of 20 in round 1.
+- **Location discovery:** term 14 of 20 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

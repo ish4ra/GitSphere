@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralinojs"><b>neutralinojs/neutralinojs</b></a><br><sub>Portable and lightweight cross-platform desktop application development framework</sub></td>
-<td align="right"><b>8,703</b></td>
-<td align="right">557</td>
+<td align="right"><b>8,705</b></td>
+<td align="right">561</td>
 <td>C</td>
 </tr>
 <tr>

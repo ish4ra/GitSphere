@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 02 Dec 2026 | <a href="../data/MK.json">JSON</a> |
+| 🟡 Provisional | **28** | 03 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/usekaneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usekaneo/kaneo"><b>usekaneo/kaneo</b></a><br><sub>⚡ Project management that doesn&#39;t become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use…</sub></td>
-<td align="right"><b>9,953</b></td>
-<td align="right">996</td>
+<td align="right"><b>9,981</b></td>
+<td align="right">1,009</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -226,7 +226,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 126 stars; 28 attributed candidates are tracked.
-- 51 multi-repository owners are queued for expansion.
+- 44 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

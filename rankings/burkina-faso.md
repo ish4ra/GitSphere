@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 03 Dec 2026 | <a href="../data/BF.json">JSON</a> |
+| 🟡 Provisional | **5** | 03 Dec 2026 | <a href="../data/BF.json">JSON</a> |
 
 </div>
 
@@ -49,6 +49,13 @@
 <td align="right">28</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/Sopur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sopur/Discord-user-bots"><b>Sopur/Discord-user-bots</b></a><br><sub>Working discord user bots library.</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">40</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -57,9 +64,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 424 stars; 4 attributed candidates are tracked.
-- 74 multi-repository owners are queued for expansion.
-- **Location discovery:** term 7 of 115 in round 1.
+- **Cutoff:** the last listed repository has 120 stars; 5 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
+- **Location discovery:** term 10 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

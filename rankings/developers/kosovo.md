@@ -65,17 +65,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/alketii"><img src="https://avatars.githubusercontent.com/u/1737193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alketii"><b>Alket Rexhepi</b></a><br><sub>&#64;alketii</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">42</td>
+<td><sub>Republika e Kosovës</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/edongashi"><img src="https://avatars.githubusercontent.com/u/12145268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edongashi"><b>Edon Gashi</b></a><br><sub>&#64;edongashi</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">56</td>
 <td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/alketii"><img src="https://avatars.githubusercontent.com/u/1737193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alketii"><b>Alket Rexhepi</b></a><br><sub>&#64;alketii</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">43</td>
-<td><sub>Republika e Kosovës</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>

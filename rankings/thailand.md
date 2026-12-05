@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/TH.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/TH.json">JSON</a> |
 
 </div>
 
@@ -24,50 +24,50 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/elysiajs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elysiajs/elysia"><b>elysiajs/elysia</b></a><br><sub>Ergonomic Framework for Humans</sub></td>
-<td align="right"><b>19,462</b></td>
-<td align="right">621</td>
+<td align="right"><b>19,502</b></td>
+<td align="right">625</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/shadcn-admin"><b>satnaing/shadcn-admin</b></a><br><sub>Admin Dashboard UI built with Shadcn and Vite.</sub></td>
-<td align="right"><b>17,057</b></td>
-<td align="right">2,555</td>
+<td align="right"><b>17,141</b></td>
+<td align="right">2,560</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/StockSharp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StockSharp/StockSharp"><b>StockSharp/StockSharp</b></a><br><sub>Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, cryp…</sub></td>
-<td align="right"><b>11,188</b></td>
-<td align="right">2,322</td>
+<td align="right"><b>11,204</b></td>
+<td align="right">2,323</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/danyuchn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danyuchn/asd-ste100-skill"><b>danyuchn/asd-ste100-skill</b></a><br><sub>ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing E…</sub></td>
-<td align="right"><b>7,077</b></td>
-<td align="right">410</td>
+<td align="right"><b>7,172</b></td>
+<td align="right">415</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules"><b>Aethersailor/Custom&#95;OpenClash&#95;Rules</b></a><br><sub>Configuration resources for OpenClash on OpenWrt, including subscription conversion templates, YAML files, routing rule…</sub></td>
-<td align="right"><b>6,902</b></td>
-<td align="right">1,427</td>
+<td align="right"><b>6,912</b></td>
+<td align="right">1,430</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Aikoyori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aikoyori/ProgrammingVTuberLogos"><b>Aikoyori/ProgrammingVTuberLogos</b></a><br><sub>High-quality PNGs for logos I made for fun</sub></td>
-<td align="right"><b>6,244</b></td>
+<td align="right"><b>6,247</b></td>
 <td align="right">297</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/astro-paper"><b>satnaing/astro-paper</b></a><br><sub>A minimal, accessible and SEO-friendly Astro blog theme.</sub></td>
-<td align="right"><b>5,240</b></td>
-<td align="right">1,136</td>
+<td align="right"><b>5,245</b></td>
+<td align="right">1,141</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -625,80 +625,80 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
+<td align="right"><b>614</b></td>
+<td align="right">59</td>
+<td>Zig</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/vkruglikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vkruglikov/react-telegram-web-app"><b>vkruglikov/react-telegram-web-app</b></a> <sub>archived</sub><br><sub>React components for Telegram Mini Apps</sub></td>
 <td align="right"><b>612</b></td>
 <td align="right">73</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/wangkanai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wangkanai/wangkanai"><b>wangkanai/wangkanai</b></a><br><sub>Wangkanai is a collection of ASP.NET Core libraries that was developed internally over time and share common usage that…</sub></td>
 <td align="right"><b>593</b></td>
 <td align="right">82</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/zdk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zdk/lowfat"><b>zdk/lowfat</b></a><br><sub>lowfat - slim your command output. strips noise, saves tokens.</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/SaltyAom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaltyAom/elden-github"><b>SaltyAom/elden-github</b></a><br><sub>Elden Ring experience for GitHub</sub></td>
 <td align="right"><b>588</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/SaltyAom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaltyAom/bun-http-framework-benchmark"><b>SaltyAom/bun-http-framework-benchmark</b></a><br><sub>Compare throughput benchmark from various Bun HTTP framework</sub></td>
 <td align="right"><b>579</b></td>
 <td align="right">66</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/natural.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/natural/java2python"><b>natural/java2python</b></a><br><sub>Simple but effective library to translate Java source code to Python.</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">244</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/GoogleDirectionLibrary"><b>akexorcist/GoogleDirectionLibrary</b></a><br><sub>&#91;Android&#93; Library for Google Direction API for Google Maps Android API v2</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">172</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/jomei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomei/notionapi"><b>jomei/notionapi</b></a><br><sub>A Notion API SDK, written in Golang</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">85</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/afourmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afourmy/flask-gentelella"><b>afourmy/flask-gentelella</b></a><br><sub>Gentelella template powered by Flask</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">190</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/gifgen"><b>lukechilds/gifgen</b></a><br><sub>Simple high quality GIF encoding</sub></td>
 <td align="right"><b>567</b></td>
 <td align="right">28</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
-<td align="right"><b>563</b></td>
-<td align="right">51</td>
-<td>Zig</td>
 </tr>
 <tr>
 <td align="right">98</td>

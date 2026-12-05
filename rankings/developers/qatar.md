@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 26 Nov 2026 | <a href="../../data/developers/QA.json">JSON</a> |
+| 🟡 Provisional | **400** | 27 Nov 2026 | <a href="../../data/developers/QA.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/sahar-chatti"><img src="https://avatars.githubusercontent.com/u/109481343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahar-chatti"><b>Sahar Chatti</b></a><br><sub>&#64;sahar-chatti</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">12</td>
 <td><sub>Qatar</sub></td>
 </tr>

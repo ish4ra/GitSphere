@@ -2760,17 +2760,17 @@
 </tr>
 <tr>
 <td align="right">392</td>
+<td><a href="https://github.com/bstBizEra"><img src="https://avatars.githubusercontent.com/u/230689381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bstBizEra"><b>BizEra</b></a><br><sub>&#64;bstBizEra</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">19</td>
+<td><sub>Laos</sub></td>
+</tr>
+<tr>
+<td align="right">393</td>
 <td><a href="https://github.com/chansouk999"><img src="https://avatars.githubusercontent.com/u/47017395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chansouk999"><b>tay</b></a><br><sub>&#64;chansouk999</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>laos</sub></td>
-</tr>
-<tr>
-<td align="right">393</td>
-<td><a href="https://github.com/bstBizEra"><img src="https://avatars.githubusercontent.com/u/230689381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bstBizEra"><b>BizEra</b></a><br><sub>&#64;bstBizEra</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">17</td>
-<td><sub>Laos</sub></td>
 </tr>
 <tr>
 <td align="right">394</td>

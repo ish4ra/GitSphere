@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/LT.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/LT.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-admin"><b>epicmaxco/vuestic-admin</b></a><br><sub>Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, an…</sub></td>
-<td align="right"><b>10,954</b></td>
+<td align="right"><b>10,956</b></td>
 <td align="right">1,778</td>
 <td>Vue</td>
 </tr>
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><img src="https://github.com/DATA-DOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DATA-DOG/go-sqlmock"><b>DATA-DOG/go-sqlmock</b></a><br><sub>Sql mock driver for golang to test database interactions</sub></td>
 <td align="right"><b>6,575</b></td>
-<td align="right">424</td>
+<td align="right">425</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -339,23 +339,23 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/UgnisSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UgnisSoftware/react-spreadsheet-import"><b>UgnisSoftware/react-spreadsheet-import</b></a><br><sub>Import flow for Excel (.xlsx) and CSV file with automated column matching and validation.</sub></td>
-<td align="right"><b>560</b></td>
+<td align="right"><b>561</b></td>
 <td align="right">157</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/remrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/remrc/Self-Balancing-Cube"><b>remrc/Self-Balancing-Cube</b></a></td>
+<td align="right"><b>560</b></td>
+<td align="right">100</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/alexantr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexantr/filemanager"><b>alexantr/filemanager</b></a><br><sub>File manager in a single php file</sub></td>
 <td align="right"><b>559</b></td>
 <td align="right">331</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/remrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/remrc/Self-Balancing-Cube"><b>remrc/Self-Balancing-Cube</b></a></td>
-<td align="right"><b>556</b></td>
-<td align="right">99</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/TitasGailius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TitasGailius/terminal"><b>TitasGailius/terminal</b></a><br><sub>An Elegent wrapper around Symfony&#39;s Process component.</sub></td>
 <td align="right"><b>511</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td>PHP</td>
 </tr>
 <tr>

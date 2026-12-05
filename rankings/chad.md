@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 02 Dec 2026 | <a href="../data/TD.json">JSON</a> |
+| 🟡 Provisional | **5** | 03 Dec 2026 | <a href="../data/TD.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Trusted-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trusted-AI/adversarial-robustness-toolbox"><b>Trusted-AI/adversarial-robustness-toolbox</b></a><br><sub>Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, I…</sub></td>
-<td align="right"><b>6,336</b></td>
-<td align="right">1,360</td>
+<td align="right"><b>6,339</b></td>
+<td align="right">1,359</td>
 <td>Python</td>
 </tr>
 <tr>

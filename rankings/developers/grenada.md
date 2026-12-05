@@ -128,31 +128,31 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Edixlk"><img src="https://avatars.githubusercontent.com/u/114295187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edixlk"><b>jsh.dev</b></a><br><sub>&#64;Edixlk</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">13</td>
-<td><sub>Grenada</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/davethedevofficial"><img src="https://avatars.githubusercontent.com/u/7711749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davethedevofficial"><b>DaveTheDev</b></a><br><sub>&#64;davethedevofficial</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">10</td>
 <td><sub>Grenada</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/clevonnoel"><img src="https://avatars.githubusercontent.com/u/928639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clevonnoel"><b>Clevon Noel</b></a><br><sub>&#64;clevonnoel</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td><sub>Grenada</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/SeanPrice13"><img src="https://avatars.githubusercontent.com/u/82528086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeanPrice13"><b>Bentley Price</b></a><br><sub>&#64;SeanPrice13</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">16</td>
 <td><sub>Grand Anse, St. George&#39;s, Grenada</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/Edixlk"><img src="https://avatars.githubusercontent.com/u/114295187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edixlk"><b>jsh.dev</b></a><br><sub>&#64;Edixlk</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">13</td>
+<td><sub>Grenada</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>

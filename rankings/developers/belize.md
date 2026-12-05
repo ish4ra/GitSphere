@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **372** | 26 Nov 2026 | <a href="../../data/developers/BZ.json">JSON</a> |
+| 🟡 Provisional | **373** | 26 Nov 2026 | <a href="../../data/developers/BZ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/AlexDev404"><img src="https://avatars.githubusercontent.com/u/34188635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDev404"><b>Immanuel Daviel A. Garcia</b></a><br><sub>&#64;AlexDev404</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">433</td>
+<td align="right"><b>114</b></td>
+<td align="right">434</td>
 <td><sub>Belmopan, BZ</sub></td>
 </tr>
 <tr>
@@ -2158,468 +2158,475 @@
 </tr>
 <tr>
 <td align="right">306</td>
+<td><a href="https://github.com/griffcodenew"><img src="https://avatars.githubusercontent.com/u/13333967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/griffcodenew"><b>Griffith Gabourel</b></a><br><sub>&#64;griffcodenew</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Belmopan</sub></td>
+</tr>
+<tr>
+<td align="right">307</td>
 <td><a href="https://github.com/HectorBlanco22"><img src="https://avatars.githubusercontent.com/u/13261269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorBlanco22"><b>Hector Blanco</b></a><br><sub>&#64;HectorBlanco22</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">307</td>
+<td align="right">308</td>
 <td><a href="https://github.com/HIKARUnazami"><img src="https://avatars.githubusercontent.com/u/110001207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HIKARUnazami"><b>HIRAKU</b></a><br><sub>&#64;HIKARUnazami</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>BELICE</sub></td>
 </tr>
 <tr>
-<td align="right">308</td>
+<td align="right">309</td>
 <td><a href="https://github.com/Ian-Summers9"><img src="https://avatars.githubusercontent.com/u/66977656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ian-Summers9"><b>Ian</b></a><br><sub>&#64;Ian-Summers9</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">309</td>
+<td align="right">310</td>
 <td><a href="https://github.com/InflatableCloud"><img src="https://avatars.githubusercontent.com/u/20697749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InflatableCloud"><b>Inflatable Cloud</b></a><br><sub>&#64;InflatableCloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize City, BZ</sub></td>
 </tr>
 <tr>
-<td align="right">310</td>
+<td align="right">311</td>
 <td><a href="https://github.com/InsightsbyJuli"><img src="https://avatars.githubusercontent.com/u/218307889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InsightsbyJuli"><b>Julissa Trejo</b></a><br><sub>&#64;InsightsbyJuli</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">311</td>
+<td align="right">312</td>
 <td><a href="https://github.com/ivanxiety"><img src="https://avatars.githubusercontent.com/u/43627449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanxiety"><b>Ivan Levy</b></a><br><sub>&#64;ivanxiety</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">312</td>
+<td align="right">313</td>
 <td><a href="https://github.com/Jarihgm"><img src="https://avatars.githubusercontent.com/u/195802459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jarihgm"><b>Jarihgm</b></a><br><sub>&#64;Jarihgm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">313</td>
+<td align="right">314</td>
 <td><a href="https://github.com/jbradleybz"><img src="https://avatars.githubusercontent.com/u/156938250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbradleybz"><b>Jared R Bradley</b></a><br><sub>&#64;jbradleybz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">314</td>
+<td align="right">315</td>
 <td><a href="https://github.com/jcastillo-crncy"><img src="https://avatars.githubusercontent.com/u/257331296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcastillo-crncy"><b>Jadah Castillo</b></a><br><sub>&#64;jcastillo-crncy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">315</td>
+<td align="right">316</td>
 <td><a href="https://github.com/jellolag"><img src="https://avatars.githubusercontent.com/u/5653067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jellolag"><b>jellolag</b></a><br><sub>&#64;jellolag</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belmopan, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">316</td>
+<td align="right">317</td>
 <td><a href="https://github.com/Jermy-mal"><img src="https://avatars.githubusercontent.com/u/352847643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jermy-mal"><b>Jermy Maldonado</b></a><br><sub>&#64;Jermy-mal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">317</td>
+<td align="right">318</td>
 <td><a href="https://github.com/jhoareBTL"><img src="https://avatars.githubusercontent.com/u/42276601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhoareBTL"><b>Johann Hoare</b></a><br><sub>&#64;jhoareBTL</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">318</td>
+<td align="right">319</td>
 <td><a href="https://github.com/Jil29"><img src="https://avatars.githubusercontent.com/u/72649929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jil29"><b>Jiliany</b></a><br><sub>&#64;Jil29</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">319</td>
+<td align="right">320</td>
 <td><a href="https://github.com/Jody-Argus"><img src="https://avatars.githubusercontent.com/u/176539844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jody-Argus"><b>Jody Bevan</b></a><br><sub>&#64;Jody-Argus</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">320</td>
+<td align="right">321</td>
 <td><a href="https://github.com/JodyBevan"><img src="https://avatars.githubusercontent.com/u/30510578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JodyBevan"><b>JodyBevan</b></a><br><sub>&#64;JodyBevan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
+<td align="right">322</td>
 <td><a href="https://github.com/joeski42"><img src="https://avatars.githubusercontent.com/u/24483359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeski42"><b>Joe</b></a><br><sub>&#64;joeski42</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
+<td align="right">323</td>
 <td><a href="https://github.com/joseluavila"><img src="https://avatars.githubusercontent.com/u/14850956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joseluavila"><b>jose avila</b></a><br><sub>&#64;joseluavila</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>belize city</sub></td>
 </tr>
 <tr>
-<td align="right">323</td>
+<td align="right">324</td>
 <td><a href="https://github.com/JosephMohamedHabetJr"><img src="https://avatars.githubusercontent.com/u/140539783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosephMohamedHabetJr"><b>Joseph M. Habet Jr.</b></a><br><sub>&#64;JosephMohamedHabetJr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>27 Daly Street, Belize City, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">324</td>
+<td align="right">325</td>
 <td><a href="https://github.com/joshatwills"><img src="https://avatars.githubusercontent.com/u/138950917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshatwills"><b>Joshua Riverol</b></a><br><sub>&#64;joshatwills</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Corozal Town, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">325</td>
+<td align="right">326</td>
 <td><a href="https://github.com/jriverol-bwsl"><img src="https://avatars.githubusercontent.com/u/205813476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jriverol-bwsl"><b>Joshua Riverol</b></a><br><sub>&#64;jriverol-bwsl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize City</sub></td>
 </tr>
 <tr>
-<td align="right">326</td>
+<td align="right">327</td>
 <td><a href="https://github.com/k99rs"><img src="https://avatars.githubusercontent.com/u/15910736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k99rs"><b>Christian Martinez</b></a><br><sub>&#64;k99rs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">327</td>
+<td align="right">328</td>
 <td><a href="https://github.com/Kaitlyn2"><img src="https://avatars.githubusercontent.com/u/78377833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaitlyn2"><b>Kaitlyn2</b></a><br><sub>&#64;Kaitlyn2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">328</td>
+<td align="right">329</td>
 <td><a href="https://github.com/kamayabzimmigrationdev"><img src="https://avatars.githubusercontent.com/u/132689363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamayabzimmigrationdev"><b>kamayabzimmigrationdev</b></a><br><sub>&#64;kamayabzimmigrationdev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">329</td>
+<td align="right">330</td>
 <td><a href="https://github.com/karibelize"><img src="https://avatars.githubusercontent.com/u/83999650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karibelize"><b>Erikson</b></a><br><sub>&#64;karibelize</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">330</td>
+<td align="right">331</td>
 <td><a href="https://github.com/KelvinJGordon"><img src="https://avatars.githubusercontent.com/u/197845254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KelvinJGordon"><b>Kelvin J Gordon</b></a><br><sub>&#64;KelvinJGordon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belmopan, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">331</td>
+<td align="right">332</td>
 <td><a href="https://github.com/kenvinwhite"><img src="https://avatars.githubusercontent.com/u/70120296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenvinwhite"><b>kenvinwhite</b></a><br><sub>&#64;kenvinwhite</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize City</sub></td>
 </tr>
 <tr>
-<td align="right">332</td>
+<td align="right">333</td>
 <td><a href="https://github.com/Kgarciabz"><img src="https://avatars.githubusercontent.com/u/96924498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kgarciabz"><b>Kevin</b></a><br><sub>&#64;Kgarciabz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">333</td>
+<td align="right">334</td>
 <td><a href="https://github.com/lotusonpointit"><img src="https://avatars.githubusercontent.com/u/250866222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lotusonpointit"><b>Lotus Onpoint IT</b></a><br><sub>&#64;lotusonpointit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">334</td>
+<td align="right">335</td>
 <td><a href="https://github.com/luhgabes"><img src="https://avatars.githubusercontent.com/u/205562260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luhgabes"><b>Gabourel Jesiah Rodriguez</b></a><br><sub>&#64;luhgabes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">335</td>
+<td align="right">336</td>
 <td><a href="https://github.com/luiggyneyra"><img src="https://avatars.githubusercontent.com/u/18709039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luiggyneyra"><b>Luiggy Neyra</b></a><br><sub>&#64;luiggyneyra</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize, Belmopan City</sub></td>
 </tr>
 <tr>
-<td align="right">336</td>
+<td align="right">337</td>
 <td><a href="https://github.com/luismej"><img src="https://avatars.githubusercontent.com/u/14842718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luismej"><b>luis</b></a><br><sub>&#64;luismej</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>belize city</sub></td>
 </tr>
 <tr>
-<td align="right">337</td>
+<td align="right">338</td>
 <td><a href="https://github.com/lunarealtybelize"><img src="https://avatars.githubusercontent.com/u/229702006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lunarealtybelize"><b>Luna Realty Belize</b></a><br><sub>&#64;lunarealtybelize</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">338</td>
+<td align="right">339</td>
 <td><a href="https://github.com/manuski32"><img src="https://avatars.githubusercontent.com/u/128685926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuski32"><b>Martina Effertz</b></a><br><sub>&#64;manuski32</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>56854 ,Ferry Mountain ,Prohaskaville ,Washingto…</sub></td>
 </tr>
 <tr>
-<td align="right">339</td>
+<td align="right">340</td>
 <td><a href="https://github.com/masterbzchief"><img src="https://avatars.githubusercontent.com/u/139317193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masterbzchief"><b>masterbzchief</b></a><br><sub>&#64;masterbzchief</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">340</td>
+<td align="right">341</td>
 <td><a href="https://github.com/mgutierrez-afk"><img src="https://avatars.githubusercontent.com/u/246156802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgutierrez-afk"><b>Myjah Gutierrez</b></a><br><sub>&#64;mgutierrez-afk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">341</td>
+<td align="right">342</td>
 <td><a href="https://github.com/MiaLach"><img src="https://avatars.githubusercontent.com/u/39061668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiaLach"><b>MiaLach</b></a><br><sub>&#64;MiaLach</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">342</td>
+<td align="right">343</td>
 <td><a href="https://github.com/mmedz-jr-bz"><img src="https://avatars.githubusercontent.com/u/247283554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmedz-jr-bz"><b>Manuel Medina Jr</b></a><br><sub>&#64;mmedz-jr-bz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">343</td>
+<td align="right">344</td>
 <td><a href="https://github.com/montero94"><img src="https://avatars.githubusercontent.com/u/25852165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/montero94"><b>Yamil Montero</b></a><br><sub>&#64;montero94</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">344</td>
+<td align="right">345</td>
 <td><a href="https://github.com/mwahCali"><img src="https://avatars.githubusercontent.com/u/75365997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwahCali"><b>Cali</b></a><br><sub>&#64;mwahCali</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">345</td>
+<td align="right">346</td>
 <td><a href="https://github.com/niri-tech"><img src="https://avatars.githubusercontent.com/u/253398672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niri-tech"><b>Niri Centeno</b></a><br><sub>&#64;niri-tech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">346</td>
+<td align="right">347</td>
 <td><a href="https://github.com/Non-State"><img src="https://avatars.githubusercontent.com/u/37514385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Non-State"><b>Globcal Webmaster</b></a><br><sub>&#64;Non-State</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">347</td>
+<td align="right">348</td>
 <td><a href="https://github.com/noralezjz"><img src="https://avatars.githubusercontent.com/u/90883643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noralezjz"><b>Jaymar Noralez</b></a><br><sub>&#64;noralezjz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">348</td>
+<td align="right">349</td>
 <td><a href="https://github.com/pkkcore"><img src="https://avatars.githubusercontent.com/u/65087412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkkcore"><b>pkksmith</b></a><br><sub>&#64;pkkcore</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">349</td>
+<td align="right">350</td>
 <td><a href="https://github.com/reefhavenbelize"><img src="https://avatars.githubusercontent.com/u/282805097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reefhavenbelize"><b>Reef Haven Belize</b></a><br><sub>&#64;reefhavenbelize</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>13 Miles North Ambergris Caye, San Pedro, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">350</td>
+<td align="right">351</td>
 <td><a href="https://github.com/remaxbelizere"><img src="https://avatars.githubusercontent.com/u/151057844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/remaxbelizere"><b>RE/MAX Belize</b></a><br><sub>&#64;remaxbelizere</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mahogany Bay Village San Pedro, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">351</td>
+<td align="right">352</td>
 <td><a href="https://github.com/RinxCR"><img src="https://avatars.githubusercontent.com/u/63325956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RinxCR"><b>®Rinx™</b></a><br><sub>&#64;RinxCR</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">352</td>
+<td align="right">353</td>
 <td><a href="https://github.com/SAlAjba"><img src="https://avatars.githubusercontent.com/u/37558054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SAlAjba"><b>Sarah Al-Ajba</b></a><br><sub>&#64;SAlAjba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">353</td>
+<td align="right">354</td>
 <td><a href="https://github.com/scghit"><img src="https://avatars.githubusercontent.com/u/78199786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scghit"><b>Stann Creek Group</b></a><br><sub>&#64;scghit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">354</td>
+<td align="right">355</td>
 <td><a href="https://github.com/scorpio03"><img src="https://avatars.githubusercontent.com/u/22777229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scorpio03"><b>Allex</b></a><br><sub>&#64;scorpio03</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize City, Belize, Central America</sub></td>
 </tr>
 <tr>
-<td align="right">355</td>
+<td align="right">356</td>
 <td><a href="https://github.com/scottylad501"><img src="https://avatars.githubusercontent.com/u/91136637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scottylad501"><b>Dwayne Scott</b></a><br><sub>&#64;scottylad501</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">356</td>
+<td align="right">357</td>
 <td><a href="https://github.com/shaiibze"><img src="https://avatars.githubusercontent.com/u/44289488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaiibze"><b>orbigo.usa&#64;gmail.com</b></a><br><sub>&#64;shaiibze</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">357</td>
+<td align="right">358</td>
 <td><a href="https://github.com/shamarpatnett"><img src="https://avatars.githubusercontent.com/u/121184011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamarpatnett"><b>Shamar Tray Patnett</b></a><br><sub>&#64;shamarpatnett</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">358</td>
+<td align="right">359</td>
 <td><a href="https://github.com/SimplyYumi"><img src="https://avatars.githubusercontent.com/u/145899441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimplyYumi"><b>Dvrasin ✰</b></a><br><sub>&#64;SimplyYumi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">359</td>
+<td align="right">360</td>
 <td><a href="https://github.com/sinfulone"><img src="https://avatars.githubusercontent.com/u/13261575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinfulone"><b>Ornel Garcia</b></a><br><sub>&#64;sinfulone</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Santa Elena, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">360</td>
+<td align="right">361</td>
 <td><a href="https://github.com/SpartansBetting"><img src="https://avatars.githubusercontent.com/u/229326520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpartansBetting"><b>Spartans</b></a><br><sub>&#64;SpartansBetting</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>9 Barrack Road, Belize City, Belize.</sub></td>
 </tr>
 <tr>
-<td align="right">361</td>
+<td align="right">362</td>
 <td><a href="https://github.com/sunogard"><img src="https://avatars.githubusercontent.com/u/328068420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunogard"><b>Sunogard</b></a><br><sub>&#64;sunogard</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Corozal, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">362</td>
+<td align="right">363</td>
 <td><a href="https://github.com/terencesmith"><img src="https://avatars.githubusercontent.com/u/85586877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terencesmith"><b>terencesmith</b></a><br><sub>&#64;terencesmith</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">363</td>
+<td align="right">364</td>
 <td><a href="https://github.com/tonyjackzz"><img src="https://avatars.githubusercontent.com/u/196067926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonyjackzz"><b>Tony</b></a><br><sub>&#64;tonyjackzz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">364</td>
+<td align="right">365</td>
 <td><a href="https://github.com/UCore-Technologies"><img src="https://avatars.githubusercontent.com/u/252802594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UCore-Technologies"><b>UCore Technologies</b></a><br><sub>&#64;UCore-Technologies</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">365</td>
+<td align="right">366</td>
 <td><a href="https://github.com/VantageTech"><img src="https://avatars.githubusercontent.com/u/13222362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VantageTech"><b>VANTAGE</b></a><br><sub>&#64;VantageTech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>San Ignacio, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">366</td>
+<td align="right">367</td>
 <td><a href="https://github.com/vipex-co"><img src="https://avatars.githubusercontent.com/u/67128909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vipex-co"><b>VIP Exchange</b></a><br><sub>&#64;vipex-co</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>BELIZE</sub></td>
 </tr>
 <tr>
-<td align="right">367</td>
+<td align="right">368</td>
 <td><a href="https://github.com/Vlad5107"><img src="https://avatars.githubusercontent.com/u/46877324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vlad5107"><b>Vladimir Cowo</b></a><br><sub>&#64;Vlad5107</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize, C.A.</sub></td>
 </tr>
 <tr>
-<td align="right">368</td>
+<td align="right">369</td>
 <td><a href="https://github.com/willborack"><img src="https://avatars.githubusercontent.com/u/338368444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willborack"><b>willborack</b></a><br><sub>&#64;willborack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">369</td>
+<td align="right">370</td>
 <td><a href="https://github.com/winwithjon"><img src="https://avatars.githubusercontent.com/u/40306355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winwithjon"><b>Jonny Giesbrecht</b></a><br><sub>&#64;winwithjon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize, Central America</sub></td>
 </tr>
 <tr>
-<td align="right">370</td>
+<td align="right">371</td>
 <td><a href="https://github.com/worlpromo-jpg"><img src="https://avatars.githubusercontent.com/u/307511629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/worlpromo-jpg"><b>Cashe Digital</b></a><br><sub>&#64;worlpromo-jpg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize City, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">371</td>
+<td align="right">372</td>
 <td><a href="https://github.com/wsanches-crncy"><img src="https://avatars.githubusercontent.com/u/220750801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wsanches-crncy"><b>Willian Sanches</b></a><br><sub>&#64;wsanches-crncy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">372</td>
+<td align="right">373</td>
 <td><a href="https://github.com/Ximbalo"><img src="https://avatars.githubusercontent.com/u/7547956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ximbalo"><b>Ximbalo</b></a><br><sub>&#64;Ximbalo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -2633,8 +2640,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 372 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 11 of 48 in round 1.
+- Organizations are excluded. 373 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 14 of 48 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

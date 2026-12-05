@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **428** | 27 Nov 2026 | <a href="../../data/developers/JO.json">JSON</a> |
+| 🟡 Provisional | **428** | 28 Nov 2026 | <a href="../../data/developers/JO.json">JSON</a> |
 
 </div>
 
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/MohammadShehadeh"><img src="https://avatars.githubusercontent.com/u/60213956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammadShehadeh"><b>Mohammad Shehadeh</b></a><br><sub>&#64;MohammadShehadeh</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/skkuull"><img src="https://avatars.githubusercontent.com/u/86374920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skkuull"><b>skkuull</b></a><br><sub>&#64;skkuull</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">21</td>
 <td><sub>Hashemite Kingdom of Jordan</sub></td>
 </tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/ahmada3mar"><img src="https://avatars.githubusercontent.com/u/71763607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmada3mar"><b>Ahmad E&#39;mar</b></a><br><sub>&#64;ahmada3mar</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">0</td>
 <td><sub>Amman , jordan</sub></td>
 </tr>

@@ -27,7 +27,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>9,467 repositories ranked · 196 countries with results</sub>
+<sub>9,547 repositories ranked · 199 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/developers/README.md">
@@ -39,7 +39,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/developers/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>112,578 developers ranked · 250 countries with results</sub>
+<sub>112,754 developers ranked · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/contributors/README.md">
@@ -51,14 +51,14 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>16,904 contributors ranked · 250 countries with results</sub>
+<sub>17,680 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
 
 <div align="center">
 
-<sub>Last successful refresh <b>05 Dec 2026</b> · 250 countries and territories · Star scan verified to <b>125★</b> · Follower scan verified to <b>100</b></sub>
+<sub>Last successful refresh <b>05 Dec 2026</b> · 250 countries and territories · Star scan verified to <b>120★</b> · Follower scan verified to <b>100</b></sub>
 
 </div>
 
@@ -66,7 +66,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 | Ranking | 🟢 Published | 🟡 Provisional | 🔵 Building | 🟠 Stale | ⚪ No attributable results | 🔴 Blocked | Total |
 | :-- | --: | --: | --: | --: | --: | --: | --: |
-| Top Repositories | 74 | 122 | 49 | 0 | 5 | 0 | 250 |
+| Top Repositories | 75 | 124 | 46 | 0 | 5 | 0 | 250 |
 | Top Developers | 22 | 228 | 0 | 0 | 0 | 0 | 250 |
 | Top Contributors | 6 | 244 | 0 | 0 | 0 | 0 | 250 |
 

@@ -5,14 +5,14 @@
 "country": {"code":"PF","name":"French Polynesia","slug":"french-polynesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":137,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":71,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":55,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":137,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":70,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":55,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxODQwNzc4Njg=","name":"spring-addons","nameWithOwner":"ch4mpy/spring-addons","url":"https://github.com/ch4mpy/spring-addons","description":"OAuth2 / OIDC for Spring backends of SPAs and mobile apps: the Spring Security beans the official starters leave to you (authorities, CORS, 2xx/401 for fetch,…","stars":673,"forks":98,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2019-04-29T13:37:17Z","pushedAt":"2026-12-04T06:30:51Z","archived":false,"owner":{"login":"ch4mpy","name":"Jérôme Wacongne","type":"User","url":"https://github.com/ch4mpy","location":"Papeete, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDOKH8gNA","name":"bilbox-comfyui","nameWithOwner":"syllebra/bilbox-comfyui","url":"https://github.com/syllebra/bilbox-comfyui","description":"Various custom nodes for ComfyUI","stars":142,"forks":11,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2023-08-16T19:57:29Z","pushedAt":"2025-09-17T19:49:51Z","archived":false,"owner":{"login":"syllebra","name":"BilboX","type":"User","url":"https://github.com/syllebra","location":"French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":3,"id":"MDEwOlJlcG9zaXRvcnkxMzgwNjY3Nzc=","name":"SENPAI","nameWithOwner":"Chelsea486MHz/SENPAI","url":"https://github.com/Chelsea486MHz/SENPAI","description":"Molecular dynamics simulation software","stars":137,"forks":17,"primaryLanguage":"C","license":{"spdxId":"GPL-3.0"},"createdAt":"2018-06-20T17:46:51Z","pushedAt":"2023-06-25T11:12:32Z","archived":false,"owner":{"login":"Chelsea486MHz","name":"Chelsea Murgia","type":"User","url":"https://github.com/Chelsea486MHz","location":"Mo'orea, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "b26edb1a363e5caf",
-"updatedAt": "2026-12-05T11:17:53.659Z",
+"contentHash": "19c4b18b58b29376",
+"updatedAt": "2026-12-05T19:56:25.711Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-05T11:17:53.659Z"
+"generatedAt": "2026-12-05T19:56:25.711Z"
 }

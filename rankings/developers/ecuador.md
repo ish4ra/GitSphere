@@ -184,17 +184,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/andrasio"><img src="https://avatars.githubusercontent.com/u/951128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrasio"><b>Andrés N. Robalino</b></a><br><sub>&#64;andrasio</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">11</td>
-<td><sub>Guayaquil, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/Davichobits"><img src="https://avatars.githubusercontent.com/u/123121338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davichobits"><b>David Ruiz</b></a><br><sub>&#64;Davichobits</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">131</td>
 <td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/andrasio"><img src="https://avatars.githubusercontent.com/u/951128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrasio"><b>Andrés N. Robalino</b></a><br><sub>&#64;andrasio</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">11</td>
+<td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/LuisReinoso"><img src="https://avatars.githubusercontent.com/u/7484215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisReinoso"><b>Luis Reinoso</b></a><br><sub>&#64;LuisReinoso</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">90</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
@@ -534,427 +534,427 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/ronnyvillamar99"><img src="https://avatars.githubusercontent.com/u/30391508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronnyvillamar99"><b>Ronny Villamar</b></a><br><sub>&#64;ronnyvillamar99</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/Aleshuga1020"><img src="https://avatars.githubusercontent.com/u/93876870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aleshuga1020"><b>Alejandro Sebastian Delacruz Quinga</b></a><br><sub>&#64;Aleshuga1020</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/AlexisEsparza"><img src="https://avatars.githubusercontent.com/u/78991358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexisEsparza"><b>Alexis Esparza</b></a><br><sub>&#64;AlexisEsparza</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/DavidAlvaradoEspe"><img src="https://avatars.githubusercontent.com/u/30477423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidAlvaradoEspe"><b>David Alvarado</b></a><br><sub>&#64;DavidAlvaradoEspe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/javierubidia"><img src="https://avatars.githubusercontent.com/u/22501469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javierubidia"><b>Javier Ubidia</b></a><br><sub>&#64;javierubidia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Quito-Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/4kiras"><img src="https://avatars.githubusercontent.com/u/106174138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4kiras"><b>4kiras</b></a><br><sub>&#64;4kiras</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/4ntonioDiaz"><img src="https://avatars.githubusercontent.com/u/77941022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4ntonioDiaz"><b>Antonio Diaz</b></a><br><sub>&#64;4ntonioDiaz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Adri2106"><img src="https://avatars.githubusercontent.com/u/92327576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adri2106"><b>Adriana Salinas</b></a><br><sub>&#64;Adri2106</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/adrianMartin200"><img src="https://avatars.githubusercontent.com/u/93780644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianMartin200"><b>Adrian</b></a><br><sub>&#64;adrianMartin200</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/AdrianVasquez1-sl"><img src="https://avatars.githubusercontent.com/u/117604607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdrianVasquez1-sl"><b>JAdrianVasquez</b></a><br><sub>&#64;AdrianVasquez1-sl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Ahervas95"><img src="https://avatars.githubusercontent.com/u/63612778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahervas95"><b>Alejandro Hervas</b></a><br><sub>&#64;Ahervas95</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/AlejandroTonato"><img src="https://avatars.githubusercontent.com/u/74882155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejandroTonato"><b>Alejandro Tonato</b></a><br><sub>&#64;AlejandroTonato</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/AleJsCastro"><img src="https://avatars.githubusercontent.com/u/90162910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleJsCastro"><b>Alejandro Castro</b></a><br><sub>&#64;AleJsCastro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/alekusito"><img src="https://avatars.githubusercontent.com/u/41015441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alekusito"><b>Alejandro Villagran</b></a><br><sub>&#64;alekusito</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Alexander1ar"><img src="https://avatars.githubusercontent.com/u/93417239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexander1ar"><b>Jorge Alexander Achig Reinoso</b></a><br><sub>&#64;Alexander1ar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador - Quito</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/alexandrecalva"><img src="https://avatars.githubusercontent.com/u/35496618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandrecalva"><b>Alexander Calva</b></a><br><sub>&#64;alexandrecalva</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/alexbritotec"><img src="https://avatars.githubusercontent.com/u/31404086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexbritotec"><b>Alex Brito</b></a><br><sub>&#64;alexbritotec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Alexis011235"><img src="https://avatars.githubusercontent.com/u/100226349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexis011235"><b>Alexis Aguilar</b></a><br><sub>&#64;Alexis011235</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/AlexJAv103"><img src="https://avatars.githubusercontent.com/u/77179055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexJAv103"><b>Alexis Torres</b></a><br><sub>&#64;AlexJAv103</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/alextorres058"><img src="https://avatars.githubusercontent.com/u/68355355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alextorres058"><b>Alexis Stalin Torres Jr.</b></a><br><sub>&#64;alextorres058</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/alexzdaniel"><img src="https://avatars.githubusercontent.com/u/7065252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexzdaniel"><b>Daniel C</b></a><br><sub>&#64;alexzdaniel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>ECUADOR</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/AlfredoV21"><img src="https://avatars.githubusercontent.com/u/81106323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlfredoV21"><b>Alfredo Veintimilla</b></a><br><sub>&#64;AlfredoV21</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/amguanotoac"><img src="https://avatars.githubusercontent.com/u/49966785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amguanotoac"><b>Alexander Guanotoa</b></a><br><sub>&#64;amguanotoac</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Anddr3s"><img src="https://avatars.githubusercontent.com/u/71025801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anddr3s"><b>Andrés Sapatanga</b></a><br><sub>&#64;Anddr3s</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador, Cuenca</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Andrea2211"><img src="https://avatars.githubusercontent.com/u/67402721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrea2211"><b>Andrea Montero</b></a><br><sub>&#64;Andrea2211</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito-Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/andres88nj"><img src="https://avatars.githubusercontent.com/u/8386843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andres88nj"><b>Andres Navarrete</b></a><br><sub>&#64;andres88nj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito - Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/AndresT1996"><img src="https://avatars.githubusercontent.com/u/32103174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndresT1996"><b>ANDRES TOBAR</b></a><br><sub>&#64;AndresT1996</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>ECUADOR</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/angelusriobamba"><img src="https://avatars.githubusercontent.com/u/53051261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelusriobamba"><b>Angel Eduardo</b></a><br><sub>&#64;angelusriobamba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/AntonellaArcos"><img src="https://avatars.githubusercontent.com/u/96808666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntonellaArcos"><b>Antonella Arcos</b></a><br><sub>&#64;AntonellaArcos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito-Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/aquiescarcelen"><img src="https://avatars.githubusercontent.com/u/74610619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquiescarcelen"><b>Ing. Patricio Córdova Montesdeoca</b></a><br><sub>&#64;aquiescarcelen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/areyes2018"><img src="https://avatars.githubusercontent.com/u/38919348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/areyes2018"><b>Andres</b></a><br><sub>&#64;areyes2018</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/ariesluis"><img src="https://avatars.githubusercontent.com/u/13680352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ariesluis"><b>Luis Erney</b></a><br><sub>&#64;ariesluis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Loja - Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/ArmandoGabriel"><img src="https://avatars.githubusercontent.com/u/5768774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArmandoGabriel"><b>ArmandoGabriel</b></a><br><sub>&#64;ArmandoGabriel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito-Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><a href="https://github.com/avivanco"><img src="https://avatars.githubusercontent.com/u/5519886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avivanco"><b>Alexis Vivanco V.</b></a><br><sub>&#64;avivanco</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito-Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/BethingFlame"><img src="https://avatars.githubusercontent.com/u/44560198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BethingFlame"><b>Jorge Plua Alcantaro</b></a><br><sub>&#64;BethingFlame</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><a href="https://github.com/bobLeon1985"><img src="https://avatars.githubusercontent.com/u/5586838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobLeon1985"><b>Edwin Leon</b></a><br><sub>&#64;bobLeon1985</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador, El Oro, Machala</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><a href="https://github.com/borisjota"><img src="https://avatars.githubusercontent.com/u/98123398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borisjota"><b>Boris Cabrera</b></a><br><sub>&#64;borisjota</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Piñas - El Oro - Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">111</td>
 <td><a href="https://github.com/c-drk"><img src="https://avatars.githubusercontent.com/u/29734970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c-drk"><b>Carlos Drk</b></a><br><sub>&#64;c-drk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito,Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/C0deF3rn4nd0"><img src="https://avatars.githubusercontent.com/u/87446572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C0deF3rn4nd0"><b>Fernando - C0d3F34r</b></a><br><sub>&#64;C0deF3rn4nd0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/cafa1923"><img src="https://avatars.githubusercontent.com/u/49557207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cafa1923"><b>carlos fernandez</b></a><br><sub>&#64;cafa1923</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/chiviaceno"><img src="https://avatars.githubusercontent.com/u/41343046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chiviaceno"><b>DENNIS ORELLANA</b></a><br><sub>&#64;chiviaceno</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito-Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><a href="https://github.com/chrisloz-ec"><img src="https://avatars.githubusercontent.com/u/103969500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisloz-ec"><b>Christian Lozano</b></a><br><sub>&#64;chrisloz-ec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/CodesAgency"><img src="https://avatars.githubusercontent.com/u/52107547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodesAgency"><b>André Rivera</b></a><br><sub>&#64;CodesAgency</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><a href="https://github.com/EddiBrami"><img src="https://avatars.githubusercontent.com/u/92825667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EddiBrami"><b>Eddie Mora</b></a><br><sub>&#64;EddiBrami</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador, Guayaquil</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/gabrielajimpikit"><img src="https://avatars.githubusercontent.com/u/71735060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabrielajimpikit"><b>Lida Gabriela</b></a><br><sub>&#64;gabrielajimpikit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guayaquil-Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><a href="https://github.com/geova88"><img src="https://avatars.githubusercontent.com/u/52050239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geova88"><b>Geovanny R Correa Alverca</b></a><br><sub>&#64;geova88</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Loja, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/Jerarr"><img src="https://avatars.githubusercontent.com/u/84753110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerarr"><b>Jhonnatan</b></a><br><sub>&#64;Jerarr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>ECUADOR</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><a href="https://github.com/Jhabap91"><img src="https://avatars.githubusercontent.com/u/104582550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jhabap91"><b>Javier Hernández</b></a><br><sub>&#64;Jhabap91</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/JhonCarlos19"><img src="https://avatars.githubusercontent.com/u/114550168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JhonCarlos19"><b>Jhon Troya</b></a><br><sub>&#64;JhonCarlos19</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/Jila02"><img src="https://avatars.githubusercontent.com/u/110206110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jila02"><b>Javier Landin</b></a><br><sub>&#64;Jila02</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/Kevinfhu"><img src="https://avatars.githubusercontent.com/u/74988078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kevinfhu"><b>Kevin Fausto Haro</b></a><br><sub>&#64;Kevinfhu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito-Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/kimmickal"><img src="https://avatars.githubusercontent.com/u/65750233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimmickal"><b>Laura Kimmick</b></a><br><sub>&#64;kimmickal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Paute, Azuay, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><a href="https://github.com/klopezm"><img src="https://avatars.githubusercontent.com/u/83683023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klopezm"><b>Karol López M.</b></a><br><sub>&#64;klopezm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/LuisVicenteGuzmanFreire"><img src="https://avatars.githubusercontent.com/u/79119563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisVicenteGuzmanFreire"><b>Luis Vicente Guzman Freire</b></a><br><sub>&#64;LuisVicenteGuzmanFreire</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Loja - Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/Mateo101125"><img src="https://avatars.githubusercontent.com/u/104949461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mateo101125"><b>Mateo Andrei Fernández Valverde</b></a><br><sub>&#64;Mateo101125</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/Meiftie"><img src="https://avatars.githubusercontent.com/u/93517817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meiftie"><b>Katerina Mymrykova</b></a><br><sub>&#64;Meiftie</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Quito, Pichincha, Ecuador.</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/mgcjbprojects"><img src="https://avatars.githubusercontent.com/u/11932615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgcjbprojects"><b>Maria Colmenarez &amp; José Beltran</b></a><br><sub>&#64;mgcjbprojects</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/MishifuzLarty"><img src="https://avatars.githubusercontent.com/u/74932255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MishifuzLarty"><b>Leo A.R.T.</b></a><br><sub>&#64;MishifuzLarty</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/NeoGeo-16bits"><img src="https://avatars.githubusercontent.com/u/76502399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeoGeo-16bits"><b>Geovanny Garcia</b></a><br><sub>&#64;NeoGeo-16bits</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Cuenca, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><a href="https://github.com/Nira-Melany"><img src="https://avatars.githubusercontent.com/u/57603382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nira-Melany"><b>Nira-Holguin</b></a><br><sub>&#64;Nira-Melany</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador, Pedro Carbo</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
-<td><a href="https://github.com/rensotwo"><img src="https://avatars.githubusercontent.com/u/59677864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rensotwo"><b>Renso Bautista</b></a><br><sub>&#64;rensotwo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Ecuador</sub></td>
-</tr>
-<tr>
 <td align="right">134</td>
-<td><a href="https://github.com/ronnyvillamar99"><img src="https://avatars.githubusercontent.com/u/30391508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronnyvillamar99"><b>Ronny Villamar</b></a><br><sub>&#64;ronnyvillamar99</sub></td>
+<td><a href="https://github.com/rensotwo"><img src="https://avatars.githubusercontent.com/u/59677864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rensotwo"><b>Renso Bautista</b></a><br><sub>&#64;rensotwo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ecuador</sub></td>

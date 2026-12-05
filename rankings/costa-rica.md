@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 02 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **53** | 03 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/cafali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cafali/SnapKey"><b>cafali/SnapKey</b></a><br><sub>SnapKey provides a user-friendly Razer Snap Tap/Wooting SOCD alternative, making it accessible across all keyboards!</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">31</td>
 <td>C++</td>
 </tr>
@@ -192,8 +192,8 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/CRLibre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CRLibre/API_Hacienda"><b>CRLibre/API&#95;Hacienda</b></a><br><sub>API libre para Factura Electrónica en Costa Rica, interfaz para integrar sistemas con el Ministerio de Hacienda para la…</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">146</td>
+<td align="right"><b>244</b></td>
+<td align="right">145</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -378,6 +378,20 @@
 <td align="right">65</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/custom-hooks"><b>Klerith/custom-hooks</b></a><br><sub>Este es un pequeño repositorio con mis custom hooks</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">88</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/archivos-del-mes"><b>Klerith/archivos-del-mes</b></a><br><sub>Este es el repositorio donde están todos los archivos gratuitos que brindo en mi sitio web</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">48</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,8 +400,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 127 stars; 51 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 122 stars; 53 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **40** | 02 Dec 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **43** | 03 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -301,6 +301,27 @@
 <td align="right">11</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/alanhamlett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alanhamlett/readtime"><b>alanhamlett/readtime</b></a><br><sub>Calculates the time some text takes the average human to read, based on Medium&#39;s read time forumula.</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/Gr3gorywolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gr3gorywolf/Yamata-launcher"><b>Gr3gorywolf/Yamata-launcher</b></a><br><sub>Yamata Launcher is a multi-platform game launcher designed to unify game catalogs, downloads, and libraries from multip…</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">2</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/valentineg8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valentineg8/PlacesApp"><b>valentineg8/PlacesApp</b></a></td>
+<td align="right"><b>121</b></td>
+<td align="right">44</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -309,8 +330,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 125 stars; 40 attributed candidates are tracked.
-- 11 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 121 stars; 43 attributed candidates are tracked.
+- 1 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Frosmin"><img src="https://avatars.githubusercontent.com/u/97764798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frosmin"><b>Simon Abasto Martinis</b></a><br><sub>&#64;Frosmin</sub></td>
-<td align="right"><b>2,479</b></td>
+<td align="right"><b>2,484</b></td>
 <td align="right">110</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicobytes"><b>Nicolas Molina Monroy</b></a><br><sub>&#64;nicobytes</sub></td>
-<td align="right"><b>1,402</b></td>
+<td align="right"><b>1,404</b></td>
 <td align="right">192</td>
 <td><sub>Cochabamba, Bolivia</sub></td>
 </tr>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lizarragadev"><img src="https://avatars.githubusercontent.com/u/1924390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lizarragadev"><b>Gustavo Lizárraga</b></a><br><sub>&#64;lizarragadev</sub></td>
-<td align="right"><b>429</b></td>
-<td align="right">145</td>
+<td align="right"><b>430</b></td>
+<td align="right">146</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>
@@ -192,8 +192,8 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/mauforonda"><img src="https://avatars.githubusercontent.com/u/4010711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauforonda"><b>Mau Foronda</b></a><br><sub>&#64;mauforonda</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">123</td>
+<td align="right"><b>119</b></td>
+<td align="right">124</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>

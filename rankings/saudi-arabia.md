@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHInstagram"><b>BandarHL/BHInstagram</b></a><br><sub>An awesome tweak for Instagram!</sub></td>
 <td align="right"><b>566</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/alhazmy13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alhazmy13/Synology-NAS-monitoring"><b>alhazmy13/Synology-NAS-monitoring</b></a><br><sub>influxDB, Grafana, snmp and telegraf</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">29</td>
 <td>Shell</td>
 </tr>
@@ -717,8 +717,8 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/awssat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awssat/laravel-arabic-files"><b>awssat/laravel-arabic-files</b></a><br><sub>🇸🇦 Arabic Translations/Config for Laravel 📿</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">76</td>
+<td align="right"><b>154</b></td>
+<td align="right">75</td>
 <td>PHP</td>
 </tr>
 </tbody>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 122 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 127 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

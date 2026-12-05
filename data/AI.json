@@ -5,10 +5,10 @@
 "country": {"code":"AI","name":"Anguilla","slug":"anguilla"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":20,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":20,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":22,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "55c141d65df61b6b",
-"updatedAt": "2026-12-02T16:22:57.579Z",
+"contentHash": "de465fca1b4fb4f3",
+"updatedAt": "2026-12-05T19:56:25.711Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-02T16:22:57.579Z"
+"generatedAt": "2026-12-05T19:56:25.711Z"
 }

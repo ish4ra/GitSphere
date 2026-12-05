@@ -23,23 +23,23 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/Niko1221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br><sub>Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Ant…</sub></td>
-<td align="right"><b>50,024</b></td>
-<td align="right">5,686</td>
+<td><img src="https://github.com/Niko1221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br><sub>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports a…</sub></td>
+<td align="right"><b>51,843</b></td>
+<td align="right">5,977</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/gto76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gto76/python-cheatsheet"><b>gto76/python-cheatsheet</b></a><br><sub>Comprehensive Python Cheatsheet</sub></td>
-<td align="right"><b>39,049</b></td>
-<td align="right">6,684</td>
+<td align="right"><b>39,060</b></td>
+<td align="right">6,689</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/decap-cms"><b>decaporg/decap-cms</b></a><br><sub>A Git-based CMS for static site generators (formerly Netlify CMS)</sub></td>
-<td align="right"><b>19,514</b></td>
-<td align="right">3,144</td>
+<td align="right"><b>19,510</b></td>
+<td align="right">3,146</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -618,17 +618,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/titpetric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titpetric/netdata"><b>titpetric/netdata</b></a> <sub>archived</sub><br><sub>Dockerfile for building netdata</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">78</td>
-<td>Shell</td>
+<td><img src="https://github.com/damogranlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damogranlabs/classy_blocks"><b>damogranlabs/classy&#95;blocks</b></a><br><sub>Python classes for easier creation of OpenFOAM&#39;s blockMesh dictionaries.</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">56</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/damogranlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damogranlabs/classy_blocks"><b>damogranlabs/classy&#95;blocks</b></a><br><sub>Python classes for easier creation of OpenFOAM&#39;s blockMesh dictionaries.</sub></td>
+<td><img src="https://github.com/titpetric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titpetric/netdata"><b>titpetric/netdata</b></a> <sub>archived</sub><br><sub>Dockerfile for building netdata</sub></td>
 <td align="right"><b>238</b></td>
-<td align="right">56</td>
-<td>Python</td>
+<td align="right">77</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -648,7 +648,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/cufarvid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cufarvid/lazy-idea"><b>cufarvid/lazy-idea</b></a><br><sub>LazyVim key mappings for JetBrains IDEs. Making IdeaVim feel like home.</sub></td>
 <td align="right"><b>235</b></td>
-<td align="right">31</td>
+<td align="right">30</td>
 <td>Vim Script</td>
 </tr>
 <tr>

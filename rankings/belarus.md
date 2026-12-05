@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyPS5"><b>boykopovar/AnyPS5</b></a><br><sub>Tool for automatic PS5 executables porting to Linux and Windows</sub></td>
-<td align="right"><b>63,605</b></td>
-<td align="right">6,212</td>
+<td align="right"><b>63,757</b></td>
+<td align="right">6,231</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -220,14 +220,14 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/qrose"><b>alexzhirkevich/qrose</b></a><br><sub>A pure-Kotlin barcode generation library with a customizable graphical implementation for Compose Multiplatform</sub></td>
-<td align="right"><b>550</b></td>
+<td align="right"><b>551</b></td>
 <td align="right">32</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/sashakid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sashakid/ios-guide"><b>sashakid/ios-guide</b></a><br><sub>Список вопросов и ответов, а также базовая информация, необходимая в подготовке к интервью на iOS разработчика</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>547</b></td>
 <td align="right">140</td>
 <td>—</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 116 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 122 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

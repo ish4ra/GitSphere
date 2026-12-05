@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **46** | 22 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
+| 🟡 Provisional | **49** | 22 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
 
 </div>
 
@@ -412,7 +412,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/giobelo"><img src="https://avatars.githubusercontent.com/u/40188923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giobelo"><b>Gio</b></a><br><sub>&#64;giobelo · 0 followers</sub></td>
+<td><a href="https://github.com/borulilitimornews"><img src="https://avatars.githubusercontent.com/u/57937867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borulilitimornews"><b>Gabriel de Jesus</b></a><br><sub>&#64;borulilitimornews · 1 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -421,6 +421,33 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/giobelo"><img src="https://avatars.githubusercontent.com/u/40188923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giobelo"><b>Gio</b></a><br><sub>&#64;giobelo · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/adearanda"><img src="https://avatars.githubusercontent.com/u/52423178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adearanda"><b>Aderito Aranda</b></a><br><sub>&#64;adearanda · 3 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/fitun338"><img src="https://avatars.githubusercontent.com/u/129242993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitun338"><b>Fitun Sabbatany Pereira Aniceto</b></a><br><sub>&#64;fitun338 · 1 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/Gio030393"><img src="https://avatars.githubusercontent.com/u/211600474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gio030393"><b>Igildo Soares Brito</b></a><br><sub>&#64;Gio030393 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -429,7 +456,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">49</td>
 <td><a href="https://github.com/ajito89"><img src="https://avatars.githubusercontent.com/u/107695837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajito89"><b>Ajito Nelson</b></a><br><sub>&#64;ajito89 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -444,7 +471,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 97 of 215 discovered developers (118 awaiting measurement).
+- **Measured:** 103 of 215 discovered developers (112 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 13 of 49 in round 1.

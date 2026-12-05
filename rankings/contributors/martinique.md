@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **63** | 22 Nov 2026 | <a href="../../data/contributors/MQ.json">JSON</a> |
+| 🟡 Provisional | **65** | 22 Nov 2026 | <a href="../../data/contributors/MQ.json">JSON</a> |
 
 </div>
 
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/blazux"><img src="https://avatars.githubusercontent.com/u/16634590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blazux"><b>Vincent B.</b></a><br><sub>&#64;blazux · 25 followers</sub></td>
+<td><a href="https://github.com/blazux"><img src="https://avatars.githubusercontent.com/u/16634590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blazux"><b>Vincent B.</b></a><br><sub>&#64;blazux · 26 followers</sub></td>
 <td align="right"><b>494</b></td>
 <td align="right">490</td>
 <td align="right">0</td>
@@ -565,6 +565,15 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/addoc81"><img src="https://avatars.githubusercontent.com/u/158786206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addoc81"><b>Messaoudi Adel</b></a><br><sub>&#64;addoc81 · 1 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/saya972"><img src="https://avatars.githubusercontent.com/u/30759074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saya972"><b>SAYA972</b></a><br><sub>&#64;saya972 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -573,7 +582,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
+<td><a href="https://github.com/BrunoGarin"><img src="https://avatars.githubusercontent.com/u/92479543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrunoGarin"><b>puck972</b></a><br><sub>&#64;BrunoGarin · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/jbsselim972"><img src="https://avatars.githubusercontent.com/u/10562702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbsselim972"><b>Selim Jean-Baptiste-Simone</b></a><br><sub>&#64;jbsselim972 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -582,7 +600,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><a href="https://github.com/jrouvel"><img src="https://avatars.githubusercontent.com/u/4440394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrouvel"><b>Jerome Rouvel</b></a><br><sub>&#64;jrouvel · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -597,7 +615,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 105 of 179 discovered developers (74 awaiting measurement).
+- **Measured:** 111 of 179 discovered developers (68 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 13 of 23 in round 1.

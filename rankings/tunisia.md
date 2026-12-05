@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **87** | 02 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **88** | 03 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/rayenghanmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayenghanmi/RyTuneX"><b>rayenghanmi/RyTuneX</b></a><br><sub>RyTuneX is an advanced system tuning engine built with WinUI 3 and .NET, designed to debloat, optimize, and maximize pe…</sub></td>
-<td align="right"><b>5,667</b></td>
+<td align="right"><b>5,673</b></td>
 <td align="right">187</td>
 <td>C#</td>
 </tr>
@@ -630,6 +630,13 @@
 <td align="right">41</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/aliammari1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliammari1/awesome-ai-tools"><b>aliammari1/awesome-ai-tools</b></a><br><sub>Curated collection of 500+ AI tools designed to enhance productivity and creativity, featuring live demos and APIs for…</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">261</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -638,8 +645,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 132 stars; 87 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 120 stars; 88 attributed candidates are tracked.
+- 72 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

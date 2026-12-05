@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 02 Dec 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **36** | 02 Dec 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Crypter"><b>NYAN-x-CAT/Lime-Crypter</b></a><br><sub>Simple obfuscation tool</sub></td>
-<td align="right"><b>556</b></td>
+<td align="right"><b>557</b></td>
 <td align="right">196</td>
 <td>C#</td>
 </tr>
@@ -259,6 +259,20 @@
 <td align="right">40</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Downloader"><b>NYAN-x-CAT/Lime-Downloader</b></a><br><sub>Simple Malware Downloader</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">69</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/Mazyod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mazyod/MJAutoComplete"><b>Mazyod/MJAutoComplete</b></a> <sub>archived</sub><br><sub>Simple drop-in for using autocomplete component on iOS</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">12</td>
+<td>Objective-C</td>
+</tr>
 </tbody>
 </table>
 
@@ -267,8 +281,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 127 stars; 34 attributed candidates are tracked.
-- 44 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 121 stars; 36 attributed candidates are tracked.
+- 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,9 +6,9 @@
 "terms": {"count":156,"fingerprint":"156:dde5fd46"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Brazil","kind":"users","queue":[{"metric":[0,3051],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:52:31.588Z","stats":{"splits":15,"leaves":15,"pages":15}},
+"active": {"term":"Brazil","kind":"users","queue":[{"metric":[0,762],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:52:31.588Z","stats":{"splits":17,"leaves":17,"pages":19}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":30,"pages":15,"accounts":43},
+"stats": {"requests":36,"pages":19,"accounts":191},
 "updatedAt": "2026-11-22T10:52:31.588Z"
 }

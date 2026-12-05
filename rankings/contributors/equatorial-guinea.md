@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **41** | 28 Nov 2026 | <a href="../../data/contributors/GQ.json">JSON</a> |
+| 🟡 Provisional | **42** | 28 Nov 2026 | <a href="../../data/contributors/GQ.json">JSON</a> |
 
 </div>
 
@@ -331,6 +331,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/DanielNdong"><img src="https://avatars.githubusercontent.com/u/87017154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielNdong"><b>Daniel Aquilino Ndong</b></a><br><sub>&#64;DanielNdong · 5 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/clinton341"><img src="https://avatars.githubusercontent.com/u/46147913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clinton341"><b>Clinton Ezeronye</b></a><br><sub>&#64;clinton341 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -339,7 +348,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Calbert72"><img src="https://avatars.githubusercontent.com/u/282224462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Calbert72"><b>Calbert 72</b></a><br><sub>&#64;Calbert72 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -348,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/clementerivas11-glitch"><img src="https://avatars.githubusercontent.com/u/284662062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clementerivas11-glitch"><b>Brando Clemente Rivas</b></a><br><sub>&#64;clementerivas11-glitch · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -357,7 +366,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/mbilenakuo"><img src="https://avatars.githubusercontent.com/u/191989046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbilenakuo"><b>María Milagrosa Mbile Nakuo</b></a><br><sub>&#64;mbilenakuo · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -366,7 +375,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/mbomio89-blip"><img src="https://avatars.githubusercontent.com/u/264588224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbomio89-blip"><b>Clemente Mbomio Ebang</b></a><br><sub>&#64;mbomio89-blip · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -375,7 +384,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/micha-codePHP"><img src="https://avatars.githubusercontent.com/u/298350246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micha-codePHP"><b>Aarón Mariano Micha Micha Nfono</b></a><br><sub>&#64;micha-codePHP · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -384,7 +393,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/yohnsue"><img src="https://avatars.githubusercontent.com/u/352219658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yohnsue"><b>YoH-LaTHe</b></a><br><sub>&#64;yohnsue · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

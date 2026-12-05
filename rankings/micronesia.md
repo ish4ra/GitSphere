@@ -14,18 +14,29 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🔵 Building | **0** | — | <a href="../data/FM.json">JSON</a> |
+| 🟡 Provisional | **1** | 05 Dec 2026 | <a href="../data/FM.json">JSON</a> |
 
 </div>
 
-> Discovery for this country is still running. Results appear here automatically as soon as attributable entries are found and verified.
+<table>
+<thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
+<tbody>
+<tr>
+<td align="right">1</td>
+<td><img src="https://github.com/MotherSphere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MotherSphere/NIKKE-Launcher-Check"><b>MotherSphere/NIKKE-Launcher-Check</b></a><br><sub>Read-only check for traces of the November 2026 NIKKE PC launcher compromise. Windows, Linux (Proton, Steam Deck) and m…</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Building. 
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has — stars; 0 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 119 stars; 1 attributed candidates are tracked.
 - 17 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

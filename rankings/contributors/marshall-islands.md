@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 29 Nov 2026 | <a href="../../data/contributors/MH.json">JSON</a> |
+| 🟡 Provisional | **10** | 29 Nov 2026 | <a href="../../data/contributors/MH.json">JSON</a> |
 
 </div>
 
@@ -97,6 +97,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/kobe-bryant90"><img src="https://avatars.githubusercontent.com/u/227945153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobe-bryant90"><b>big fish</b></a><br><sub>&#64;kobe-bryant90 · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/jfhs"><img src="https://avatars.githubusercontent.com/u/778999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfhs"><b>Andrey</b></a><br><sub>&#64;jfhs · 21 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>

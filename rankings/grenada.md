@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 02 Dec 2026 | <a href="../data/GD.json">JSON</a> |
+| 🟡 Provisional | **13** | 03 Dec 2026 | <a href="../data/GD.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/rubenlagus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubenlagus/TelegramBots"><b>rubenlagus/TelegramBots</b></a><br><sub>Java library to create bots using Telegram Bots API</sub></td>
-<td align="right"><b>5,564</b></td>
-<td align="right">1,368</td>
+<td align="right"><b>5,566</b></td>
+<td align="right">1,367</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/bukosabino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bukosabino/ta"><b>bukosabino/ta</b></a><br><sub>Technical Analysis Library using Pandas and Numpy</sub></td>
-<td align="right"><b>5,270</b></td>
-<td align="right">1,160</td>
+<td align="right"><b>5,275</b></td>
+<td align="right">1,161</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

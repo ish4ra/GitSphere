@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 22 Nov 2026 | <a href="../../data/contributors/SK.json">JSON</a> |
+| 🟡 Provisional | **83** | 22 Nov 2026 | <a href="../../data/contributors/SK.json">JSON</a> |
 
 </div>
 
@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/janbodnar"><img src="https://avatars.githubusercontent.com/u/16985640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janbodnar"><b>Jan Bodnar</b></a><br><sub>&#64;janbodnar · 564 followers</sub></td>
+<td><a href="https://github.com/janbodnar"><img src="https://avatars.githubusercontent.com/u/16985640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janbodnar"><b>Jan Bodnar</b></a><br><sub>&#64;janbodnar · 565 followers</sub></td>
 <td align="right"><b>1,674</b></td>
 <td align="right">1,663</td>
 <td align="right">1</td>
@@ -196,7 +196,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Peter-L-SVK"><img src="https://avatars.githubusercontent.com/u/64000980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peter-L-SVK"><b>Peter Leukanič</b></a><br><sub>&#64;Peter-L-SVK · 119 followers</sub></td>
+<td><a href="https://github.com/Peter-L-SVK"><img src="https://avatars.githubusercontent.com/u/64000980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peter-L-SVK"><b>Peter Leukanič</b></a><br><sub>&#64;Peter-L-SVK · 116 followers</sub></td>
 <td align="right"><b>611</b></td>
 <td align="right">505</td>
 <td align="right">98</td>
@@ -322,7 +322,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/haad"><img src="https://avatars.githubusercontent.com/u/67790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haad"><b>Adam Hamsik</b></a><br><sub>&#64;haad · 261 followers</sub></td>
+<td><a href="https://github.com/haad"><img src="https://avatars.githubusercontent.com/u/67790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haad"><b>Adam Hamsik</b></a><br><sub>&#64;haad · 260 followers</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">335</td>
 <td align="right">1</td>
@@ -709,6 +709,15 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/detro1dqwe"><img src="https://avatars.githubusercontent.com/u/81087734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/detro1dqwe"><b>detro</b></a><br><sub>&#64;detro1dqwe · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td align="right">2</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/azure-06"><img src="https://avatars.githubusercontent.com/u/58358347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azure-06"><b>Marcel</b></a><br><sub>&#64;azure-06 · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -717,7 +726,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/michalmalik"><img src="https://avatars.githubusercontent.com/u/1903285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michalmalik"><b>Michal Malik</b></a><br><sub>&#64;michalmalik · 234 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -726,7 +735,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/LOM-instruments"><img src="https://avatars.githubusercontent.com/u/3316541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LOM-instruments"><b>LOM</b></a><br><sub>&#64;LOM-instruments · 228 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -735,7 +744,25 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
+<td><a href="https://github.com/DanilZzz"><img src="https://avatars.githubusercontent.com/u/21199775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanilZzz"><b>Danil Zyrianov</b></a><br><sub>&#64;DanilZzz · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/doliadu"><img src="https://avatars.githubusercontent.com/u/9719192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doliadu"><b>Dušan Doliak</b></a><br><sub>&#64;doliadu · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/ondrajz"><img src="https://avatars.githubusercontent.com/u/1229233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ondrajz"><b>Ondrej Fabry</b></a><br><sub>&#64;ondrajz · 158 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -750,7 +777,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 99 of 516 discovered developers (417 awaiting measurement).
+- **Measured:** 105 of 521 discovered developers (416 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

@@ -3,6 +3,6 @@
 "country": {"code":"SR","name":"Suriname","slug":"suriname"},
 "count": 1,
 "repositories": [
-  {"id":"R_kgDOTWrd4w","name":"giannisanni/pulsar","stars":240,"forks":30,"language":"Rust","license":"NOASSERTION","description":"SSD-streaming inference engine for giant MoE models (Rust + CUDA). GLM 5.2 743B at 2 tok/s and Hy3 295B at 7 tok/s on two consumer 16GB GPUs. Zero-config multi…","archived":false,"createdAt":"2026-07-13T04:08:14Z","pushedAt":"2026-09-01T17:59:13Z","owner":{"id":"U_kgDOBufKDA","login":"giannisanni","type":"User","name":"Gianni Sanrochman","location":"Paramaribo, Suriname"},"attribution":{"code":"SR","confidence":"high","evidence":"explicit-country-with-place"},"seenAt":"2026-12-02T16:08:42.600Z","verifiedAt":"2026-12-02T16:08:42.600Z","cycle":1,"revalidatedAt":"2026-12-02T16:08:42.600Z"}
+  {"id":"R_kgDOTWrd4w","name":"giannisanni/pulsar","stars":241,"forks":32,"language":"Rust","license":"NOASSERTION","description":"SSD-streaming inference engine for giant MoE models (Rust + CUDA). GLM 5.2 743B at 2 tok/s and Hy3 295B at 7 tok/s on two consumer 16GB GPUs. Zero-config multi…","archived":false,"createdAt":"2026-07-13T04:08:14Z","pushedAt":"2026-09-01T17:59:13Z","owner":{"id":"U_kgDOBufKDA","login":"giannisanni","type":"User","name":"Gianni Sanrochman","location":"Paramaribo, Suriname"},"attribution":{"code":"SR","confidence":"high","evidence":"explicit-country-with-place"},"seenAt":"2026-12-05T19:43:10.140Z","verifiedAt":"2026-12-05T19:43:10.140Z","cycle":1,"revalidatedAt":"2026-12-05T19:43:10.140Z"}
 ]
 }

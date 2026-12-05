@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 02 Dec 2026 | <a href="../data/JE.json">JSON</a> |
+| 🟡 Provisional | **10** | 03 Dec 2026 | <a href="../data/JE.json">JSON</a> |
 
 </div>
 
@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/structurizr"><b>structurizr/structurizr</b></a><br><sub>Structurizr is a &quot;models as code&quot; tool designed for the C4 model.</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">83</td>
+<td align="right"><b>595</b></td>
+<td align="right">84</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/cli"><b>structurizr/cli</b></a> <sub>archived</sub><br><sub>A command line utility for Structurizr.</sub></td>
 <td align="right"><b>564</b></td>
-<td align="right">90</td>
+<td align="right">91</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -84,6 +84,13 @@
 <td align="right">16</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/TafadzwaD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot"><b>TafadzwaD/artistaa-whatsapp-chatbot</b></a></td>
+<td align="right"><b>120</b></td>
+<td align="right">42</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -92,7 +99,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 165 stars; 9 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 120 stars; 10 attributed candidates are tracked.
 - 58 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 17 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

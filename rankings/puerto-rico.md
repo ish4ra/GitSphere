@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **54** | 02 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **56** | 03 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/kryo"><b>EsotericSoftware/kryo</b></a><br><sub>Java binary serialization and cloning: fast, efficient, automatic</sub></td>
-<td align="right"><b>6,552</b></td>
-<td align="right">849</td>
+<td align="right"><b>6,553</b></td>
+<td align="right">848</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-runtimes"><b>EsotericSoftware/spine-runtimes</b></a><br><sub>2D skeletal animation runtimes for Spine.</sub></td>
-<td align="right"><b>5,391</b></td>
-<td align="right">3,155</td>
+<td align="right"><b>5,390</b></td>
+<td align="right">3,158</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/yamlbeans"><b>EsotericSoftware/yamlbeans</b></a><br><sub>Java object graphs, to and from YAML automatically</sub></td>
 <td align="right"><b>567</b></td>
-<td align="right">145</td>
+<td align="right">144</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/sontek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sontek/homies"><b>sontek/homies</b></a><br><sub>My configuration files (.screenrc, .vimrc, .weechat, .bashrc, .gitconfig, etc)</sub></td>
 <td align="right"><b>539</b></td>
-<td align="right">229</td>
+<td align="right">228</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/shawntabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawntabrizi/substrate-collectables-workshop"><b>shawntabrizi/substrate-collectables-workshop</b></a><br><sub>A guided tutorial for building an NFT marketplace with the Polkadot SDK</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">111</td>
 <td>Rust</td>
 </tr>
@@ -399,6 +399,20 @@
 <td align="right">23</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/Incruises.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Incruises/autodiscover.xml"><b>Incruises/autodiscover.xml</b></a><br><sub>Provides Autodiscover capabilities for IMAP/SMTP services on Microsoft Outlook/Apple Mail and Autoconfig capabilities f…</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">31</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Posh-VirusTotal"><b>darkoperator/Posh-VirusTotal</b></a><br><sub>PowerShell Module to interact with VirusTotal</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">29</td>
+<td>PowerShell</td>
+</tr>
 </tbody>
 </table>
 
@@ -407,8 +421,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 137 stars; 54 attributed candidates are tracked.
-- 47 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 123 stars; 56 attributed candidates are tracked.
+- 43 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

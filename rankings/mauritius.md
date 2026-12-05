@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 02 Dec 2026 | <a href="../data/MU.json">JSON</a> |
+| 🟡 Provisional | **23** | 03 Dec 2026 | <a href="../data/MU.json">JSON</a> |
 
 </div>
 
@@ -175,6 +175,13 @@
 <td align="right">16</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Rife-Tensorrt"><b>yuvraj108c/ComfyUI-Rife-Tensorrt</b></a><br><sub>Ultra fast frame interpolation using Rife Tensorrt inside ComfyUI ⚡</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">31</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -183,7 +190,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 136 stars; 22 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 121 stars; 23 attributed candidates are tracked.
 - **Location discovery:** term 0 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

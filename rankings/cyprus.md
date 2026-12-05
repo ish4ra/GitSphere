@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/CY.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/CY.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardHome"><b>AdguardTeam/AdGuardHome</b></a><br><sub>Network-wide ads &amp; trackers blocking DNS server</sub></td>
-<td align="right"><b>39,012</b></td>
-<td align="right">2,646</td>
+<td align="right"><b>39,078</b></td>
+<td align="right">2,653</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/zloirock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zloirock/core-js"><b>zloirock/core-js</b></a><br><sub>Standard Library</sub></td>
-<td align="right"><b>25,514</b></td>
-<td align="right">1,671</td>
+<td align="right"><b>25,511</b></td>
+<td align="right">1,670</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -45,43 +45,43 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifugo"><b>centrifugal/centrifugo</b></a><br><sub>Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably, socket…</sub></td>
-<td align="right"><b>11,063</b></td>
-<td align="right">763</td>
+<td align="right"><b>11,074</b></td>
+<td align="right">765</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/pikvm"><b>pikvm/pikvm</b></a><br><sub>Open and inexpensive DIY IP-KVM based on Raspberry Pi</sub></td>
-<td align="right"><b>10,578</b></td>
-<td align="right">581</td>
+<td align="right"><b>10,593</b></td>
+<td align="right">582</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gosom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gosom/google-maps-scraper"><b>gosom/google-maps-scraper</b></a><br><sub>Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or J…</sub></td>
-<td align="right"><b>8,574</b></td>
-<td align="right">1,361</td>
+<td align="right"><b>8,634</b></td>
+<td align="right">1,376</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver"><b>semver/semver</b></a><br><sub>Semantic Versioning Specification</sub></td>
-<td align="right"><b>7,887</b></td>
+<td align="right"><b>7,891</b></td>
 <td align="right">789</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardFilters"><b>AdguardTeam/AdguardFilters</b></a><br><sub>AdGuard Content Blocking Filters</sub></td>
-<td align="right"><b>4,642</b></td>
-<td align="right">833</td>
+<td align="right"><b>4,651</b></td>
+<td align="right">866</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardBrowserExtension"><b>AdguardTeam/AdguardBrowserExtension</b></a><br><sub>AdGuard browser extension</sub></td>
-<td align="right"><b>4,599</b></td>
-<td align="right">461</td>
+<td align="right"><b>4,604</b></td>
+<td align="right">463</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -381,345 +381,345 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/chromealex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chromealex/ecs"><b>chromealex/ecs</b></a><br><sub>ECS for Unity with full game state automatic rollbacks</sub></td>
-<td align="right"><b>564</b></td>
+<td align="right"><b>565</b></td>
 <td align="right">51</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifuge-js"><b>centrifugal/centrifuge-js</b></a><br><sub>JavaScript client SDK to communicate with Centrifugo and Centrifuge-based server from browser, NodeJS and React Native.…</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>518</b></td>
 <td align="right">119</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/chromealex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chromealex/Unity3d.UI.Windows"><b>chromealex/Unity3d.UI.Windows</b></a><br><sub>Unity 3D UI (uGUI) Windows Extensions</sub></td>
-<td align="right"><b>512</b></td>
+<td align="right"><b>511</b></td>
 <td align="right">110</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/rsaryev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rsaryev/talk-codebase"><b>rsaryev/talk-codebase</b></a> <sub>archived</sub><br><sub>Tool for chatting with your codebase and docs using OpenAI, LlamaCpp, and GPT-4-All</sub></td>
-<td align="right"><b>509</b></td>
-<td align="right">37</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><img src="https://github.com/mavris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mavris/MMLanScan"><b>mavris/MMLanScan</b></a><br><sub>An iOS LAN Network Scanner library</sub></td>
 <td align="right"><b>501</b></td>
 <td align="right">124</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><img src="https://github.com/tony2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tony2001/pinba_engine"><b>tony2001/pinba&#95;engine</b></a><br><sub>Pinba - MySQL plugin and storage engine</sub></td>
 <td align="right"><b>480</b></td>
 <td align="right">51</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/5andr0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5andr0/PogoLocationFeeder"><b>5andr0/PogoLocationFeeder</b></a><br><sub>Json feed of pokemon location data</sub></td>
 <td align="right"><b>479</b></td>
 <td align="right">158</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/PopupBlocker"><b>AdguardTeam/PopupBlocker</b></a><br><sub>Popup blocking userscript</sub></td>
 <td align="right"><b>476</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/vladimir-kotikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimir-kotikov/clink-completions"><b>vladimir-kotikov/clink-completions</b></a><br><sub>Completion files to clink util</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">95</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/v4rl-ucy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/v4rl-ucy/covins"><b>v4rl-ucy/covins</b></a><br><sub>COVINS-(G) -- A (Generic) Framework for Collaborative Visual-Inertial SLAM and Multi-Agent 3D Mapping</sub></td>
 <td align="right"><b>466</b></td>
 <td align="right">73</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><img src="https://github.com/alexanderskulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts"><b>alexanderskulikov/discrete-math-python-scripts</b></a><br><sub>Python code snippets from Discrete Mathematics for Computer Science specialization at Coursera</sub></td>
 <td align="right"><b>464</b></td>
 <td align="right">175</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/DDoSlayer"><b>blackhatethicalhacking/DDoSlayer</b></a><br><sub>An Advanced Layer 7 DDoS tool, Able to bypass CF and offers various DoS Techniques</sub></td>
 <td align="right"><b>463</b></td>
 <td align="right">102</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><img src="https://github.com/lisachenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lisachenko/z-engine"><b>lisachenko/z-engine</b></a><br><sub>:zap: PHP Engine Direct API</sub></td>
 <td align="right"><b>463</b></td>
 <td align="right">24</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><img src="https://github.com/alekseylovchikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alekseylovchikov/ch-download"><b>alekseylovchikov/ch-download</b></a><br><sub>Download videos (course) from coursehunter.net</sub></td>
 <td align="right"><b>461</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Xiaohan-Chen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xiaohan-Chen/bear_fault_diagnosis"><b>Xiaohan-Chen/bear&#95;fault&#95;diagnosis</b></a><br><sub>Bearing fault diagnosis model based on MCNN-LSTM</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">53</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/debut-js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debut-js/Indicators"><b>debut-js/Indicators</b></a><br><sub>Technical indicators for cryptocurrencies, stocks and forex. To work with historical and real price data. One of the mo…</sub></td>
 <td align="right"><b>447</b></td>
 <td align="right">59</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/NikAshanin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NikAshanin/Solution-Architect-Road-Map"><b>NikAshanin/Solution-Architect-Road-Map</b></a></td>
 <td align="right"><b>437</b></td>
 <td align="right">95</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/cname-trackers"><b>AdguardTeam/cname-trackers</b></a><br><sub>This repository contains a list of popular CNAME trackers</sub></td>
 <td align="right"><b>436</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/adguardcert"><b>AdguardTeam/adguardcert</b></a><br><sub>Magisk module that allows using AdGuard&#39;s HTTPS filtering for all apps</sub></td>
 <td align="right"><b>431</b></td>
 <td align="right">36</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/HostlistsRegistry"><b>AdguardTeam/HostlistsRegistry</b></a><br><sub>Known hosts blocklists that are made available to the users of AdGuard products</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">115</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/frangoud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frangoud/ZoteroDuplicatesMerger"><b>frangoud/ZoteroDuplicatesMerger</b></a><br><sub>A zotero plugin to automatically merge duplicate items</sub></td>
 <td align="right"><b>416</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Bearle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bearle/django-private-chat"><b>Bearle/django-private-chat</b></a><br><sub>(Deprecated - Please check out https://github.com/Bearle/django&#95;private&#95;chat2) Django one-to-one Websocket-based Asynci…</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">130</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/rock88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rock88/moonlight-nx"><b>rock88/moonlight-nx</b></a><br><sub>Moonlight port for Horizon OS</sub></td>
 <td align="right"><b>410</b></td>
 <td align="right">42</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/sergejey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergejey/majordomo"><b>sergejey/majordomo</b></a><br><sub>Home automation platform</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">155</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/merikbest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/merikbest/twitter-spring-reactjs"><b>merikbest/twitter-spring-reactjs</b></a><br><sub>:bird: Twitter Clone with Microservice Architecture using Java 17, Spring Boot, Spring Cloud, PostgreSQL, S3 bucket, JW…</sub></td>
 <td align="right"><b>404</b></td>
 <td align="right">131</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/kyvg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyvg/vue3-notification"><b>kyvg/vue3-notification</b></a><br><sub>Vue 3 notification library 💬</sub></td>
 <td align="right"><b>401</b></td>
 <td align="right">75</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/merikbest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/merikbest/ecommerce-spring-reactjs"><b>merikbest/ecommerce-spring-reactjs</b></a><br><sub>🌺 eCommerce online shop. Using Java, Spring Boot, JWT, OAuth2.0, React.js, Redux Toolkit, Ant Design, REST API, GraphQL</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">211</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/tainicom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tainicom/Aether.Physics2D"><b>tainicom/Aether.Physics2D</b></a> <sub>archived</sub><br><sub>2D collision detection system.</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">72</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/osai-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osai-ai/tensor-stream"><b>osai-ai/tensor-stream</b></a><br><sub>A library for real-time video stream decoding to CUDA memory</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">44</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/jk1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jk1/Gradle-License-Report"><b>jk1/Gradle-License-Report</b></a><br><sub>A plugin for generating reports about the licenses of third party software using Gradle</sub></td>
 <td align="right"><b>383</b></td>
 <td align="right">110</td>
 <td>Groovy</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Johnsheng1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johnsheng1/cf-ai-TGbot"><b>Johnsheng1/cf-ai-TGbot</b></a><br><sub>CF-ai-TGbot is a customizable Telegram bot powered by Node.js, integrating Cloudflare AI Gateway for smart, context-awa…</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/aporetic"><b>protesilaos/aporetic</b></a><br><sub>Aporetic fonts are a custom build of Iosevka with different style and metrics than the default. This is the successor t…</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Xiaohan-Chen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xiaohan-Chen/transfer-learning-fault-diagnosis-pytorch"><b>Xiaohan-Chen/transfer-learning-fault-diagnosis-pytorch</b></a><br><sub>A transfer learning fault diagnosis repository covering popular algorithms</sub></td>
 <td align="right"><b>375</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/onegray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onegray/RadioButton-ios"><b>onegray/RadioButton-ios</b></a><br><sub>Lightweight RadioButton class for iOS</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">67</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/FiltersRegistry"><b>AdguardTeam/FiltersRegistry</b></a><br><sub>Known filters subscriptions transformed for better compatibility with AdGuard</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">75</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/onegray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onegray/UIViewController-BackButtonHandler"><b>onegray/UIViewController-BackButtonHandler</b></a><br><sub>The extension allows to handle UINavigationViewController&#39;s &#39;Back&#39; button action. Download sample app - https://github.…</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">67</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/divalue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divalue/Awesome-RealityKit"><b>divalue/Awesome-RealityKit</b></a><br><sub>Awesome projects and resources about RealityKit</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/morozovsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morozovsk/websocket"><b>morozovsk/websocket</b></a><br><sub>simple php websocket server + demos + yii/yii2 integration + php 7 support</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">73</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/dotfiles"><b>protesilaos/dotfiles</b></a><br><sub>Configuration files for Emacs, tiling window managers, and related for Linux. Managed with GNU Stow.</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">27</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/iosevka-comfy"><b>protesilaos/iosevka-comfy</b></a> <sub>archived</sub><br><sub>Custom build of Iosevka with different style and metrics than the default.</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/dgutov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgutov/mmm-mode"><b>dgutov/mmm-mode</b></a><br><sub>New official home for mmm-mode, fixed for Emacs &gt;= 23</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">35</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/gomitmproxy"><b>AdguardTeam/gomitmproxy</b></a><br><sub>Simple golang mitm proxy implementation</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">71</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/shahules786.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahules786/mayavoz"><b>shahules786/mayavoz</b></a><br><sub>Pytorch based speech enhancement toolkit.</sub></td>
 <td align="right"><b>337</b></td>
 <td align="right">28</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/vadimpronin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimpronin/guacamole-lite"><b>vadimpronin/guacamole-lite</b></a><br><sub>Node.js library for creating Guacamole-compatible servers. Guacamole is a RDP/VNC/SSH/Telnet client for HTML5 browsers.</sub></td>
 <td align="right"><b>336</b></td>
 <td align="right">94</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/nival.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nival/Blitzkrieg"><b>nival/Blitzkrieg</b></a><br><sub>Blitzkrieg is a 2003 real-time tactics video game based on the events of World War II and the first title in the Blitzk…</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">62</td>
 <td>Rich Text Format</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/TerminatorZ"><b>blackhatethicalhacking/TerminatorZ</b></a><br><sub>TerminatorZ is a highly sophisticated and efficient Offensive CVE Exploitation Framework that scans for top potential v…</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">47</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForMac"><b>AdguardTeam/AdguardForMac</b></a><br><sub>Open bug tracker for Mac version of AdGuard</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/arturpanteleev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturpanteleev/backendinterview"><b>arturpanteleev/backendinterview</b></a><br><sub>Памятка Backend разработчика по прохождению собеседованй</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">59</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/Bug_Bounty_Tools_and_Methodology"><b>blackhatethicalhacking/Bug&#95;Bounty&#95;Tools&#95;and&#95;Methodology</b></a><br><sub>Bug Bounty Tools used on Twitch - Recon</sub></td>
 <td align="right"><b>328</b></td>
 <td align="right">85</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/neoxic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoxic/ESCape32"><b>neoxic/ESCape32</b></a><br><sub>BLDC motor control firmware for 32-bit ESCs</sub></td>
+<td align="right"><b>324</b></td>
+<td align="right">149</td>
+<td>C</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 328 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 324 stars; 149 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

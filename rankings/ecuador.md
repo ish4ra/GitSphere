@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **61** | 02 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **64** | 03 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/eythaann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eythaann/Seelen-UI"><b>eythaann/Seelen-UI</b></a><br><sub>The Fully Customizable Desktop Environment for Windows 10/11.</sub></td>
-<td align="right"><b>18,767</b></td>
-<td align="right">703</td>
+<td align="right"><b>18,815</b></td>
+<td align="right">705</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/DevCoreXOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCoreXOfficial/core-termux"><b>DevCoreXOfficial/core-termux</b></a><br><sub>Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation,…</sub></td>
 <td align="right"><b>537</b></td>
-<td align="right">73</td>
+<td align="right">74</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/AngeloBarzolaVillamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloBarzolaVillamar/open-api-facturacion-sri"><b>AngeloBarzolaVillamar/open-api-facturacion-sri</b></a><br><sub>API REST open source NestJS para facturacion electronica Ecuador SRI. Facturas, NC, ND, Retenciones, Guias de Remision.…</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">77</td>
 <td>TypeScript</td>
 </tr>
@@ -448,6 +448,27 @@
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/allient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allient/create-fastapi-project"><b>allient/create-fastapi-project</b></a><br><sub>CLI to create Fastapi projects easily.</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">20</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/NgrokTH"><b>Darkmux/NgrokTH</b></a><br><sub>Instalación Correcta de Ngrok en Termux.</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">19</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/LuisReinoso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisReinoso/git-history-browser-extension"><b>LuisReinoso/git-history-browser-extension</b></a><br><sub>Agrega un botón a la interfáz de archivos de github para ver su historial / Add a button to the github file interface t…</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">12</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -456,8 +477,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 126 stars; 61 attributed candidates are tracked.
-- 89 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 120 stars; 64 attributed candidates are tracked.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

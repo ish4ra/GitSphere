@@ -241,8 +241,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/disini"><img src="https://avatars.githubusercontent.com/u/5233769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disini"><b>GiGi</b></a><br><sub>&#64;disini</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">1,627</td>
+<td align="right"><b>85</b></td>
+<td align="right">1,630</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>

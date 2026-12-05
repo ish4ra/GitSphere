@@ -44,17 +44,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandanpratt"><b>Brandan Pratt</b></a><br><sub>&#64;brandanpratt</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">28</td>
+<td><sub>The Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/Clearwood"><img src="https://avatars.githubusercontent.com/u/11144110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clearwood"><b>Clearwood</b></a><br><sub>&#64;Clearwood</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">40</td>
 <td><sub>Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandanpratt"><b>Brandan Pratt</b></a><br><sub>&#64;brandanpratt</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">28</td>
-<td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><a href="https://github.com/Hydrodone"><img src="https://avatars.githubusercontent.com/u/127539027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hydrodone"><b>Julia Kim</b></a><br><sub>&#64;Hydrodone</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
@@ -2865,7 +2865,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 405 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 10 of 61 in round 1.
+- **Location discovery:** term 13 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

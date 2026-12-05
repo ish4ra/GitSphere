@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/gantu"><img src="https://avatars.githubusercontent.com/u/122715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gantu"><b>Mirlan Ipasov</b></a><br><sub>&#64;gantu</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><sub>Bishkek/Kyrgyzstan</sub></td>
 </tr>
 <tr>
@@ -1794,17 +1794,17 @@
 </tr>
 <tr>
 <td align="right">254</td>
+<td><a href="https://github.com/Miramaruna"><img src="https://avatars.githubusercontent.com/u/178023736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miramaruna"><b>Miramar</b></a><br><sub>&#64;Miramaruna</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">27</td>
+<td><sub>Osh, Kyrgyzstan</sub></td>
+</tr>
+<tr>
+<td align="right">255</td>
 <td><a href="https://github.com/saparbekovvvv"><img src="https://avatars.githubusercontent.com/u/142672947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saparbekovvvv"><b>saparbekovvw</b></a><br><sub>&#64;saparbekovvvv</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">27</td>
 <td><sub>Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">255</td>
-<td><a href="https://github.com/Miramaruna"><img src="https://avatars.githubusercontent.com/u/178023736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miramaruna"><b>Miramar</b></a><br><sub>&#64;Miramaruna</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">26</td>
-<td><sub>Osh, Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">256</td>

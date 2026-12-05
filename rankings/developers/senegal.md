@@ -185,14 +185,14 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Xnil0"><img src="https://avatars.githubusercontent.com/u/122977558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xnil0"><b>J4ck</b></a><br><sub>&#64;Xnil0</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">27</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/modouaicha023"><img src="https://avatars.githubusercontent.com/u/86145486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/modouaicha023"><b>Modou Aicha Diop</b></a><br><sub>&#64;modouaicha023</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">16</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
@@ -359,17 +359,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/bmaxtar"><img src="https://avatars.githubusercontent.com/u/57157288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmaxtar"><b>Moctar Mamadou</b></a><br><sub>&#64;bmaxtar</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">208</td>
+<td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/abdouaziz"><img src="https://avatars.githubusercontent.com/u/39220574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdouaziz"><b>Abdou Aziz Diop</b></a><br><sub>&#64;abdouaziz</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">71</td>
 <td><sub>Dakar - Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/bmaxtar"><img src="https://avatars.githubusercontent.com/u/57157288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmaxtar"><b>Moctar Mamadou</b></a><br><sub>&#64;bmaxtar</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">208</td>
-<td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>

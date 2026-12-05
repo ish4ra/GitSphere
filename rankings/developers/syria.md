@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Sedraalsabagh"><img src="https://avatars.githubusercontent.com/u/153249469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sedraalsabagh"><b>sedra sbg</b></a><br><sub>&#64;Sedraalsabagh</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">14</td>
 <td><sub>Damascus... Syria</sub></td>
 </tr>

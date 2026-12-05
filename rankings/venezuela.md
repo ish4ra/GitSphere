@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **41** | 02 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **43** | 03 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuesax"><b>lusaxweb/vuesax</b></a><br><sub>New Framework Components for Vue.js 2</sub></td>
-<td align="right"><b>5,565</b></td>
-<td align="right">711</td>
+<td align="right"><b>5,563</b></td>
+<td align="right">710</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -308,6 +308,20 @@
 <td align="right">19</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/martinberlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinberlin/CalEPD"><b>martinberlin/CalEPD</b></a><br><sub>Epaper ESP-IDF component with GFX capabilities and multi SPI support</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">17</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/headshot2017.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/headshot2017/sm64-san-andreas"><b>headshot2017/sm64-san-andreas</b></a><br><sub>Super Mario 64 in GTA San Andreas</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">17</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -316,8 +330,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 131 stars; 41 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 122 stars; 43 attributed candidates are tracked.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

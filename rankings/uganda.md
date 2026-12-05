@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 02 Dec 2026 | <a href="../data/UG.json">JSON</a> |
+| 🟡 Provisional | **18** | 03 Dec 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plotnine"><b>has2k1/plotnine</b></a><br><sub>A Grammar of Graphics for Python</sub></td>
-<td align="right"><b>4,785</b></td>
-<td align="right">270</td>
+<td align="right"><b>4,787</b></td>
+<td align="right">273</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -140,6 +140,13 @@
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/open-ug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-ug/conveyor"><b>open-ug/conveyor</b></a><br><sub>Conveyor CI is a headless Workflow orchestration engine.</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">35</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +155,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 128 stars; 17 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 120 stars; 18 attributed candidates are tracked.
+- 97 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

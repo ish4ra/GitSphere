@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 02 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
+| 🟡 Provisional | **19** | 03 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
 
 </div>
 
@@ -147,6 +147,13 @@
 <td align="right">78</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/rich_editor"><b>JideGuru/rich&#95;editor</b></a><br><sub>WYSIWYG editor for Flutter with a rich set of supported formatting options. (WIP)</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">48</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,7 +162,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 150 stars; 18 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 124 stars; 19 attributed candidates are tracked.
 - **Location discovery:** term 0 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 02 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **35** | 03 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/Whisper"><b>Const-me/Whisper</b></a><br><sub>High-performance GPGPU inference of OpenAI&#39;s Whisper automatic speech recognition (ASR) model</sub></td>
-<td align="right"><b>10,716</b></td>
+<td align="right"><b>10,722</b></td>
 <td align="right">984</td>
 <td>C++</td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/IvanDrokin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IvanDrokin/torch-conv-kan"><b>IvanDrokin/torch-conv-kan</b></a><br><sub>This project is dedicated to the implementation and research of Kolmogorov-Arnold convolutional networks. The repositor…</sub></td>
-<td align="right"><b>532</b></td>
+<td align="right"><b>533</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 02 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **37** | 03 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Neurotech-HQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Neurotech-HQ/heyoo"><b>Neurotech-HQ/heyoo</b></a><br><sub>Opensource python wrapper to WhatsApp Cloud API</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>512</b></td>
 <td align="right">112</td>
 <td>Python</td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/yezyilomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezyilomo/odoo-rest-api"><b>yezyilomo/odoo-rest-api</b></a><br><sub>Module which expose Odoo as a REST API</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">182</td>
 <td>Python</td>
 </tr>
@@ -273,6 +273,13 @@
 <td align="right">15</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/mr-X-force.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-X-force/LUCKY-MD-XFORCE"><b>mr-X-force/LUCKY-MD-XFORCE</b></a><br><sub>💦 LUCKYMD X-FORCE 💨 Multi Device Is A Simple And Fast WhatsApp Bot Created By FrediEzra Powered By FredieTech &#64;Fred1e…</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">540</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -281,8 +288,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 134 stars; 36 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 122 stars; 37 attributed candidates are tracked.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

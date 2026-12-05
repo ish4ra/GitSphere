@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 02 Dec 2026 | <a href="../data/PA.json">JSON</a> |
+| 🟡 Provisional | **12** | 04 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/vAPI-Network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vAPI-Network/vapi-network"><b>vAPI-Network/vapi-network</b></a><br><sub>Buyer-controlled client for x402 API payments in USDC on Base.</sub></td>
-<td align="right"><b>6,067</b></td>
-<td align="right">197</td>
+<td align="right"><b>6,225</b></td>
+<td align="right">216</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -84,6 +84,27 @@
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/calvinfroedge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calvinfroedge/PHP-Payments"><b>calvinfroedge/PHP-Payments</b></a><br><sub>A uniform payments interface for PHP</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">33</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/Yizack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yizack/instagram-feed"><b>Yizack/instagram-feed</b></a><br><sub>PHP library to retrieve an Instagram Business or Creator account profile feed. Embed a simple Instagram feed of your au…</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">30</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/Dandush03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dandush03/pg_rls"><b>Dandush03/pg&#95;rls</b></a><br><sub>PostgreSQL Row Level Security, The Rails right way to do multitenancy</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">11</td>
+<td>Ruby</td>
+</tr>
 </tbody>
 </table>
 
@@ -92,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 125 stars; 9 attributed candidates are tracked.
-- 54 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 120 stars; 12 attributed candidates are tracked.
+- 49 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

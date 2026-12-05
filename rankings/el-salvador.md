@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **96** | 02 Dec 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -25,13 +25,13 @@
 <td align="right">1</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/pyspider"><b>binux/pyspider</b></a> <sub>archived</sub><br><sub>A Powerful Spider(Web Crawler) System in Python.</sub></td>
 <td align="right"><b>16,740</b></td>
-<td align="right">3,603</td>
+<td align="right">3,602</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/pgweb"><b>sosedoff/pgweb</b></a><br><sub>Cross-platform client for PostgreSQL databases</sub></td>
-<td align="right"><b>9,567</b></td>
+<td align="right"><b>9,568</b></td>
 <td align="right">878</td>
 <td>Go</td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/JCarterJohnson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JCarterJohnson/vibecoded-design-tells"><b>JCarterJohnson/vibecoded-design-tells</b></a><br><sub>Reddit-mined data ranking the visual tells of vibe-coded (AI-built) sites: 3.2M posts scanned across 47 subreddits, wit…</sub></td>
-<td align="right"><b>558</b></td>
+<td align="right"><b>559</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
@@ -693,15 +693,43 @@
 <td align="right">28</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/grooveshark"><b>sosedoff/grooveshark</b></a><br><sub>Grooveshark.com unofficial API library</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">24</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/dumpus-app"><b>Androz2091/dumpus-app</b></a><br><sub>Get detailed insights and stats for your Discord account</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/tarnfeld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarnfeld/PusherChat-Rails"><b>tarnfeld/PusherChat-Rails</b></a><br><sub>A simple implementation of PusherApp with Ruby on Rails</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">43</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/honghaoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/honghaoz/AutoKeyboardScrollView"><b>honghaoz/AutoKeyboardScrollView</b></a><br><sub>AutoKeyboardScrollView is an UIScrollView subclass which makes showing and dismissing keyboard for UITextFields much ea…</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">19</td>
+<td>Swift</td>
+</tr>
 </tbody>
 </table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 126 stars; 96 attributed candidates are tracked.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 122 stars; 100 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

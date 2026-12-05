@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 02 Dec 2026 | <a href="../data/XK.json">JSON</a> |
+| 🟡 Provisional | **14** | 03 Dec 2026 | <a href="../data/XK.json">JSON</a> |
 
 </div>
 
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/godd0t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godd0t/django-docker-quickstart"><b>godd0t/django-docker-quickstart</b></a><br><sub>Your all-in-one Django-Docker starter kit. Pre-configured services including PostgreSQL, Redis, Celery, with Nginx and…</sub></td>
 <td align="right"><b>247</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
