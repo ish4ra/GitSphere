@@ -6,9 +6,9 @@
 "terms": {"count":200,"fingerprint":"200:d0b4a2b7"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Russia","kind":"users","queue":[{"metric":[0,24414],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:08:57.218Z","stats":{"splits":12,"leaves":12,"pages":12}},
+"active": {"term":"Russia","kind":"users","queue":[{"metric":[0,3051],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:08:57.218Z","stats":{"splits":15,"leaves":15,"pages":15}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":24,"pages":12,"accounts":0},
+"stats": {"requests":30,"pages":15,"accounts":6},
 "updatedAt": "2026-11-24T01:08:57.218Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/MY.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/MY.json">JSON</a> |
 
 </div>
 
@@ -311,14 +311,14 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/NightFurySL2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightFurySL2001/CJK-character-count"><b>NightFurySL2001/CJK-character-count</b></a><br><sub>Program that counts the amount of CJK characters based on Unicode ranges and Chinese encoding standards 字体汉字计数软件</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>620</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/bluwy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluwy/create-vite-extra"><b>bluwy/create-vite-extra</b></a><br><sub>Extra Vite templates</sub></td>
-<td align="right"><b>605</b></td>
+<td align="right"><b>603</b></td>
 <td align="right">102</td>
 <td>CSS</td>
 </tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/bluwy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluwy/whyframe"><b>bluwy/whyframe</b></a><br><sub>Develop components in isolation with just an iframe</sub></td>
-<td align="right"><b>579</b></td>
+<td align="right"><b>578</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
@@ -604,24 +604,24 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS5PKGTool"><b>pearlxcore/PS5PKGTool</b></a><br><sub>A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.</sub></td>
+<td align="right"><b>308</b></td>
+<td align="right">27</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/junwen-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junwen-k/ui-x"><b>junwen-k/ui-x</b></a><br><sub>Additional beautifully designed components that you can copy and paste into your apps. Accessible. Customizable. Open S…</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/tmlee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tmlee/time_difference"><b>tmlee/time&#95;difference</b></a><br><sub>The missing Ruby method to print out time difference (duration) in year, month, week, day, hour, minute, and second.</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">85</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS5PKGTool"><b>pearlxcore/PS5PKGTool</b></a><br><sub>A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">27</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -640,14 +640,14 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/software-engineering"><b>drshahizan/software-engineering</b></a><br><sub>This course is designed to give students an introduction to an engineering approach in the development of high-quality…</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">84</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/rklyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rklyz/MyRice"><b>rklyz/MyRice</b></a><br><sub>:rice: Beras</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">24</td>
 <td>Lua</td>
 </tr>
@@ -669,7 +669,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/zernonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zernonia/madewithsupabase"><b>zernonia/madewithsupabase</b></a><br><sub>A collection of projects made with Supabase – Websites, Mobile Apps, SaaS, Plugins and more!</sub></td>
 <td align="right"><b>284</b></td>
-<td align="right">29</td>
+<td align="right">28</td>
 <td>Vue</td>
 </tr>
 <tr>

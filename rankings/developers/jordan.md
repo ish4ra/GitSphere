@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/AbdalazizQA"><img src="https://avatars.githubusercontent.com/u/99193943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdalazizQA"><b>Abdalaziz (AOT)</b></a><br><sub>&#64;AbdalazizQA</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">15</td>
 <td><sub>Jordan/Amman</sub></td>
 </tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/nawras92"><img src="https://avatars.githubusercontent.com/u/45876701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nawras92"><b>Nawras Ali</b></a><br><sub>&#64;nawras92</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">23</td>
 <td><sub>Jordan</sub></td>
 </tr>

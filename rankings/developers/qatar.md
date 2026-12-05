@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/nirzaf"><img src="https://avatars.githubusercontent.com/u/18024930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirzaf"><b>M.F.M Fazrin</b></a><br><sub>&#64;nirzaf</sub></td>
 <td align="right"><b>128</b></td>
-<td align="right">1,249</td>
+<td align="right">1,252</td>
 <td><sub>Doha - Qatar</sub></td>
 </tr>
 <tr>

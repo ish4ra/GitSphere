@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 01 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **83** | 02 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -157,14 +157,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/main"><b>ublue-os/main</b></a><br><sub>OCI base images of Fedora with batteries included</sub></td>
-<td align="right"><b>709</b></td>
+<td align="right"><b>707</b></td>
 <td align="right">87</td>
 <td>Just</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/ucore"><b>ublue-os/ucore</b></a><br><sub>An OCI base image of Fedora CoreOS with batteries included</sub></td>
-<td align="right"><b>707</b></td>
+<td align="right"><b>704</b></td>
 <td align="right">63</td>
 <td>Shell</td>
 </tr>
@@ -325,14 +325,14 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/BlueMystical.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlueMystical/EDHM_UI"><b>BlueMystical/EDHM&#95;UI</b></a><br><sub>User Interface for EDHM mod (Elite Dangerous)</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">25</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/thongtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thongtech/go-legacy-win7"><b>thongtech/go-legacy-win7</b></a><br><sub>Go programming language with Windows 7/8/8.1, early Windows 10 and Server 2008 R2/2012/2012 R2/2016/2019 support, plus…</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>280</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
@@ -346,8 +346,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/TheProjectLumina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheProjectLumina/LuminaClient"><b>TheProjectLumina/LuminaClient</b></a><br><sub>Lumina Client For Android With Cross Platform Proxy Support</sub></td>
-<td align="right"><b>263</b></td>
-<td align="right">76</td>
+<td align="right"><b>264</b></td>
+<td align="right">77</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -581,6 +581,27 @@
 <td align="right">17</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/touero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/touero/easier-docker"><b>touero/easier-docker</b></a><br><sub>A library that facilitates easier usage of Docker in Python.</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/touero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/touero/ctenopharyngodon-idella"><b>touero/ctenopharyngodon-idella</b></a><br><sub>Use the MapReduce&#39;s Java interface to distributed crawle the data of Chinese universities and learn basic knowledge of…</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/finpilot"><b>projectbluefin/finpilot</b></a><br><sub>Build your own custom Bluefin</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">29</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -589,7 +610,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 136 stars; 80 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 132 stars; 83 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

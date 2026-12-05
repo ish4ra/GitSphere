@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/stevyhacker"><img src="https://avatars.githubusercontent.com/u/6293174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevyhacker"><b>Stevan Bogosavljević</b></a><br><sub>&#64;stevyhacker</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">128</td>
 <td><sub>Montenegro</sub></td>
 </tr>
@@ -324,17 +324,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/VoVaVc"><img src="https://avatars.githubusercontent.com/u/680438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VoVaVc"><b>Vlad Pavlov</b></a><br><sub>&#64;VoVaVc</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">31</td>
+<td><sub>Herceg Novi, Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/petarvujovic98"><img src="https://avatars.githubusercontent.com/u/36507050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petarvujovic98"><b>Petar Vujović</b></a><br><sub>&#64;petarvujovic98</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">39</td>
 <td><sub>Podgorica, Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/VoVaVc"><img src="https://avatars.githubusercontent.com/u/680438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VoVaVc"><b>Vlad Pavlov</b></a><br><sub>&#64;VoVaVc</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">31</td>
-<td><sub>Herceg Novi, Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

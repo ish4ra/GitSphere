@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **57** | 01 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **57** | 02 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/esensar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esensar/nvim-dev-container"><b>esensar/nvim-dev-container</b></a> <sub>archived</sub><br><sub>Neovim dev container support - Mirror of https://codeberg.org/esensar/nvim-dev-container</sub></td>
-<td align="right"><b>742</b></td>
+<td align="right"><b>743</b></td>
 <td align="right">23</td>
 <td>Lua</td>
 </tr>
@@ -136,28 +136,28 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/MS-WEB-BN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MS-WEB-BN/h4rpy"><b>MS-WEB-BN/h4rpy</b></a><br><sub>Automated WPA/WPA2 PSK attack tool.</sub></td>
-<td align="right"><b>679</b></td>
+<td align="right"><b>678</b></td>
 <td align="right">91</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/AleksaMCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleksaMCode/WiFi-password-stealer"><b>AleksaMCode/WiFi-password-stealer</b></a><br><sub>Simple Windows and Linux keystroke injection tool that exfiltrates stored WiFi data (SSID and password).</sub></td>
-<td align="right"><b>612</b></td>
+<td align="right"><b>613</b></td>
 <td align="right">53</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nadirbad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadirbad/VerticalSliceArchitecture"><b>nadirbad/VerticalSliceArchitecture</b></a><br><sub>Vertical Slice Architecture solution template in .NET 10</sub></td>
-<td align="right"><b>605</b></td>
+<td align="right"><b>606</b></td>
 <td align="right">100</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/komljen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komljen/dockerfile-examples"><b>komljen/dockerfile-examples</b></a><br><sub>Dockerfile examples</sub></td>
-<td align="right"><b>587</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">492</td>
 <td>Shell</td>
 </tr>
@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Nbc66.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nbc66/source-sdk-2013-ce"><b>Nbc66/source-sdk-2013-ce</b></a><br><sub>Source SDK 2013 Community Edition is a fork of the 2013 sdk repo of the source engine which fixes most of the things th…</sub></td>
 <td align="right"><b>266</b></td>
-<td align="right">92</td>
+<td align="right">91</td>
 <td>C++</td>
 </tr>
 <tr>

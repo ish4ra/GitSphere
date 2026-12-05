@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | 01 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **59** | 02 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -108,15 +108,15 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBot-MD"><b>GataNina-Li/GataBot-MD</b></a><br><sub>🐈 Este es el Repositorio Oficial de GataBot-MD. Si te ha gustado lo que ves, ¡nos encantaría que nos apoyaras con una…</sub></td>
-<td align="right"><b>678</b></td>
+<td align="right"><b>679</b></td>
 <td align="right">1,972</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/lavat"><b>AngelJumbo/lavat</b></a><br><sub>Lava lamp simulation using metaballs in the terminal</sub></td>
-<td align="right"><b>645</b></td>
-<td align="right">17</td>
+<td align="right"><b>646</b></td>
+<td align="right">16</td>
 <td>C</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/TaurusOmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaurusOmar/psobf"><b>TaurusOmar/psobf</b></a><br><sub>PowerShell Obfuscator</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">35</td>
 <td>Go</td>
 </tr>
@@ -427,6 +427,13 @@
 <td align="right">49</td>
 <td>TeX</td>
 </tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBot-MD1"><b>GataNina-Li/GataBot-MD1</b></a><br><sub>¡𝙃𝙤𝙡𝙖! 😸 𝙏𝙚 𝙥𝙧𝙚𝙨𝙚𝙣𝙩𝙤 𝙚𝙡 𝙧𝙚𝙥𝙤𝙨𝙞𝙩𝙤𝙧𝙞𝙤 ✅ 𝙊𝙛𝙞𝙘𝙞𝙖𝙡 𝙙𝙚 𝙂𝙖𝙩𝙖𝘽𝙤𝙩-𝙈𝘿 💖 𝙖𝙦𝙪𝙞 �…</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">237</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -435,7 +442,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 139 stars; 58 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 134 stars; 59 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

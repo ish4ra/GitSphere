@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -310,29 +310,29 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/baudm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baudm/parseq"><b>baudm/parseq</b></a><br><sub>Scene Text Recognition with Permuted Autoregressive Sequence Models (ECCV 2022)</sub></td>
-<td align="right"><b>750</b></td>
-<td align="right">161</td>
-<td>Python</td>
+<td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
+<td align="right"><b>755</b></td>
+<td align="right">57</td>
+<td>QML</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
-<td align="right"><b>750</b></td>
-<td align="right">57</td>
-<td>QML</td>
+<td><img src="https://github.com/baudm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baudm/parseq"><b>baudm/parseq</b></a><br><sub>Scene Text Recognition with Permuted Autoregressive Sequence Models (ECCV 2022)</sub></td>
+<td align="right"><b>751</b></td>
+<td align="right">161</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/seroval"><b>lxsmnsyc/seroval</b></a><br><sub>Stringify JS values</sub></td>
 <td align="right"><b>743</b></td>
-<td align="right">21</td>
+<td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/bfintal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bfintal/Counter-Up"><b>bfintal/Counter-Up</b></a> <sub>archived</sub><br><sub>Counter-Up is a lightweight jQuery plugin that counts up to a targeted number when the number becomes visible.</sub></td>
-<td align="right"><b>737</b></td>
+<td align="right"><b>736</b></td>
 <td align="right">687</td>
 <td>JavaScript</td>
 </tr>
@@ -346,7 +346,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/terracotta"><b>lxsmnsyc/terracotta</b></a><br><sub>Headless UI for SolidJS</sub></td>
-<td align="right"><b>712</b></td>
+<td align="right"><b>711</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
@@ -367,8 +367,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/search-light"><b>icedman/search-light</b></a><br><sub>Gnome Extension to bring macOS&#39;s Spotlight functionality</sub></td>
-<td align="right"><b>693</b></td>
-<td align="right">88</td>
+<td align="right"><b>694</b></td>
+<td align="right">90</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/dhuertas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhuertas/AES"><b>dhuertas/AES</b></a><br><sub>AES algorithm implementation in C</sub></td>
 <td align="right"><b>659</b></td>
-<td align="right">317</td>
+<td align="right">316</td>
 <td>C</td>
 </tr>
 <tr>
@@ -416,14 +416,14 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/eromatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eromatiya/lightdm-webkit2-theme-glorious"><b>eromatiya/lightdm-webkit2-theme-glorious</b></a><br><sub>A sleek, modern and glorified LightDM webkit2 theme</sub></td>
-<td align="right"><b>646</b></td>
+<td align="right"><b>645</b></td>
 <td align="right">55</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/4regab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4regab/TaskSync"><b>4regab/TaskSync</b></a> <sub>archived</sub></td>
-<td align="right"><b>629</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
@@ -445,7 +445,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/alvincrisuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvincrisuy/clashX"><b>alvincrisuy/clashX</b></a><br><sub>A rule based shadowsocks proxy with GUI for Mac base on clash.</sub></td>
 <td align="right"><b>600</b></td>
-<td align="right">4,682</td>
+<td align="right">4,679</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/accntech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/accntech/shad-ui"><b>accntech/shad-ui</b></a><br><sub>Avalonia-based UI Library inspired by shadcn and Suki UI Library</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">58</td>
 <td>C#</td>
 </tr>

@@ -5,10 +5,10 @@
 "country": {"code":"PW","name":"Palau","slug":"palau"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":13,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":40,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":13,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":40,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "79f8b28a1822ed07",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "5fa03a0a3fbb81dd",
+"updatedAt": "2026-12-05T02:27:24.740Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-05T02:27:24.740Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/AE.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/AE.json">JSON</a> |
 
 </div>
 
@@ -612,7 +612,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/acmbpdc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acmbpdc/openlib.cs"><b>acmbpdc/openlib.cs</b></a><br><sub>📚 A Collection of Free &amp; Open Resources for University Coursework in Computer Science.</sub></td>
-<td align="right"><b>742</b></td>
+<td align="right"><b>743</b></td>
 <td align="right">130</td>
 <td>Python</td>
 </tr>
@@ -625,24 +625,24 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
+<td align="right"><b>737</b></td>
+<td align="right">273</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/knqyf263.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knqyf263/go-plugin"><b>knqyf263/go-plugin</b></a><br><sub>Go Plugin System over WebAssembly</sub></td>
 <td align="right"><b>735</b></td>
 <td align="right">40</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ironcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ironcev/awesome-roslyn"><b>ironcev/awesome-roslyn</b></a><br><sub>Curated list of awesome Roslyn books, tutorials, open-source projects, analyzers, code fixes, refactorings, and source…</sub></td>
-<td align="right"><b>734</b></td>
+<td align="right"><b>733</b></td>
 <td align="right">62</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
-<td align="right"><b>733</b></td>
-<td align="right">273</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -668,7 +668,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/DenizParlak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DenizParlak/Zeus"><b>DenizParlak/Zeus</b></a><br><sub>AWS Auditing &amp; Hardening Tool</sub></td>
-<td align="right"><b>716</b></td>
+<td align="right"><b>715</b></td>
 <td align="right">93</td>
 <td>Shell</td>
 </tr>
@@ -690,7 +690,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/anmol098.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anmol098/anmol098"><b>anmol098/anmol098</b></a><br><sub>If you are forking please do not forget to star the repo</sub></td>
 <td align="right"><b>696</b></td>
-<td align="right">814</td>
+<td align="right">813</td>
 <td>—</td>
 </tr>
 <tr>

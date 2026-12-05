@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **85** | 01 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **87** | 02 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -108,29 +108,29 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmedmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedmani/pairipfix"><b>ahmedmani/pairipfix</b></a><br><sub>A simple LSPosed module to bypass signature checks for apks installed from outside google play</sub></td>
-<td align="right"><b>726</b></td>
+<td align="right"><b>731</b></td>
 <td align="right">55</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/omarabid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarabid/rust-companies"><b>omarabid/rust-companies</b></a><br><sub>A list of companies using Rust in production.</sub></td>
-<td align="right"><b>721</b></td>
+<td align="right"><b>723</b></td>
 <td align="right">82</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/sigmaSd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaSd/IRust"><b>sigmaSd/IRust</b></a><br><sub>Cross Platform Rust Repl</sub></td>
-<td align="right"><b>715</b></td>
+<td align="right"><b>716</b></td>
 <td align="right">38</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Mino260806.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mino260806/KeyboardGPT"><b>Mino260806/KeyboardGPT</b></a><br><sub>LSPosed Module to integrate Generative AI like ChatGPT in keyboard.</sub></td>
-<td align="right"><b>704</b></td>
-<td align="right">36</td>
+<td align="right"><b>706</b></td>
+<td align="right">35</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -143,14 +143,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Mino260806.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mino260806/MessengerPro"><b>Mino260806/MessengerPro</b></a><br><sub>A mod that enhances Facebook Messenger with loads of powerful features !</sub></td>
-<td align="right"><b>601</b></td>
+<td align="right"><b>602</b></td>
 <td align="right">63</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/BetterViewer"><b>Ademking/BetterViewer</b></a><br><sub>A fast image viewer and editor for your browser and desktop</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">32</td>
 <td>TypeScript</td>
 </tr>
@@ -297,8 +297,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/TikTokStreamKeyGenerator"><b>Loukious/TikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">75</td>
+<td align="right"><b>295</b></td>
+<td align="right">76</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -616,6 +616,20 @@
 <td align="right">27</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/Goodnight77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goodnight77/Just-RAG"><b>Goodnight77/Just-RAG</b></a><br><sub>A collection of some RAG tutorials where i share what i learned in my own way.</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">16</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/node-api-postgres"><b>JawherKl/node-api-postgres</b></a><br><sub>This is a modern RESTful API built with Node.js and Express, designed to interact with a PostgreSQL database.</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">41</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -624,7 +638,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 136 stars; 85 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 132 stars; 87 attributed candidates are tracked.
 - 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

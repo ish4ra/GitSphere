@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **52** | 22 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
+| 🟡 Provisional | **53** | 22 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
 
 </div>
 
@@ -430,6 +430,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/dgdevops"><img src="https://avatars.githubusercontent.com/u/61938162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgdevops"><b>dgdevops</b></a><br><sub>&#64;dgdevops · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/mnunes01"><img src="https://avatars.githubusercontent.com/u/6908949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnunes01"><b>Mario Nunes</b></a><br><sub>&#64;mnunes01 · 5 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -438,7 +447,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/checkmobi"><img src="https://avatars.githubusercontent.com/u/11019757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/checkmobi"><b>checkmobi</b></a><br><sub>&#64;checkmobi · 4 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -447,7 +456,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/psamagal"><img src="https://avatars.githubusercontent.com/u/2006092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psamagal"><b>Paulo Sérgio Magalhães</b></a><br><sub>&#64;psamagal · 4 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -456,7 +465,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/adrimus"><img src="https://avatars.githubusercontent.com/u/37830358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrimus"><b>adrimus</b></a><br><sub>&#64;adrimus · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -465,7 +474,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/padreputativo"><img src="https://avatars.githubusercontent.com/u/495093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/padreputativo"><b>Padre Putativo</b></a><br><sub>&#64;padreputativo · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -474,7 +483,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/TomHowarth"><img src="https://avatars.githubusercontent.com/u/18209389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomHowarth"><b>Tom Howarth</b></a><br><sub>&#64;TomHowarth · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -483,7 +492,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/CSimpiFoN"><img src="https://avatars.githubusercontent.com/u/35144906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CSimpiFoN"><b>Tamas Juhasz</b></a><br><sub>&#64;CSimpiFoN · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -498,7 +507,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 98 of 272 discovered developers (174 awaiting measurement).
+- **Measured:** 105 of 272 discovered developers (167 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 12 of 14 in round 1.

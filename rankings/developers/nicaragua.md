@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Elmnik"><img src="https://avatars.githubusercontent.com/u/33378750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elmnik"><b>Elmer Aguilar</b></a><br><sub>&#64;Elmnik</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">10</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
@@ -121,24 +121,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/JezerM"><img src="https://avatars.githubusercontent.com/u/59768785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JezerM"><b>Jezer Mejía</b></a><br><sub>&#64;JezerM</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">50</td>
-<td><sub>Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/rcrodriguez89"><img src="https://avatars.githubusercontent.com/u/7888870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcrodriguez89"><b>Roberto Rodríguez</b></a><br><sub>&#64;rcrodriguez89</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">4</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/felixicaza"><img src="https://avatars.githubusercontent.com/u/38303370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixicaza"><b>Felix Icaza</b></a><br><sub>&#64;felixicaza</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">60</td>
 <td><sub>Estelí, Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/JezerM"><img src="https://avatars.githubusercontent.com/u/59768785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JezerM"><b>Jezer Mejía</b></a><br><sub>&#64;JezerM</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">50</td>
+<td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

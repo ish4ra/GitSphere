@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 01 Dec 2026 | <a href="../data/TT.json">JSON</a> |
+| 🟡 Provisional | **28** | 02 Dec 2026 | <a href="../data/TT.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/inket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inket/Autoclick"><b>inket/Autoclick</b></a> <sub>archived</sub><br><sub>A simple Mac app that simulates mouse clicks</sub></td>
-<td align="right"><b>620</b></td>
+<td align="right"><b>619</b></td>
 <td align="right">361</td>
 <td>Objective-C</td>
 </tr>
@@ -226,7 +226,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 159 stars; 28 attributed candidates are tracked.
-- 60 multi-repository owners are queued for expansion.
+- 58 multi-repository owners are queued for expansion.
 - **Location discovery:** term 3 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

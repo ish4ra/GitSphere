@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/CO.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/CO.json">JSON</a> |
 
 </div>
 
@@ -212,17 +212,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/AngelSanchezT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelSanchezT/books-1"><b>AngelSanchezT/books-1</b></a><br><sub>Books about Nodejs, Angular2, Agile, Clean Code, Docker, Golang, Microservices, REST, TDD, BDD, and Startups.</sub></td>
+<td align="right"><b>625</b></td>
+<td align="right">231</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/jonalxh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonalxh/Flask-Admin-Dashboard"><b>jonalxh/Flask-Admin-Dashboard</b></a><br><sub>Flask Admin customized using AdminLTE bootstrap template and flask security to offer a better Dashboard UX</sub></td>
 <td align="right"><b>625</b></td>
 <td align="right">195</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/AngelSanchezT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelSanchezT/books-1"><b>AngelSanchezT/books-1</b></a><br><sub>Books about Nodejs, Angular2, Agile, Clean Code, Docker, Golang, Microservices, REST, TDD, BDD, and Startups.</sub></td>
-<td align="right"><b>624</b></td>
-<td align="right">231</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/zarfadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zarfadev/Navicat_Patch_v18"><b>zarfadev/Navicat&#95;Patch&#95;v18</b></a><br><sub>This repository provides a simple and effective solution to unlock all premium features of Navicat Premium v18. Follow…</sub></td>
-<td align="right"><b>602</b></td>
+<td align="right"><b>604</b></td>
 <td align="right">108</td>
 <td>—</td>
 </tr>
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/DevCop95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCop95/bugbounty-lab101"><b>DevCop95/bugbounty-lab101</b></a><br><sub>A complete bug bounty workspace for HackerOne researchers. Includes scope enforcement, automated recon/vuln pipeline (4…</sub></td>
 <td align="right"><b>591</b></td>
-<td align="right">95</td>
+<td align="right">96</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -683,29 +683,29 @@
 <td align="right">95</td>
 <td><img src="https://github.com/Gothsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gothsec/dark-minimal"><b>Gothsec/dark-minimal</b></a><br><sub>Official Astro theme portfolio template built with React, TypeScript &amp; Tailwind CSS. Handcrafted with Figma.</sub></td>
 <td align="right"><b>276</b></td>
-<td align="right">155</td>
+<td align="right">156</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/npmsearch"><b>nodesource/npmsearch</b></a> <sub>archived</sub><br><sub>blazing fast npm search utility</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">29</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><img src="https://github.com/fugazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fugazi/test-automation-skills-agents"><b>fugazi/test-automation-skills-agents</b></a><br><sub>A practical library of agents, instructions, and skills designed specifically for QA Automation Engineers, focusing on…</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">54</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Tulpep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tulpep/SDelete-Gui"><b>Tulpep/SDelete-Gui</b></a><br><sub>Secure delete files with right click. GUI for Sysinternals SDelete tool</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">32</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/npmsearch"><b>nodesource/npmsearch</b></a> <sub>archived</sub><br><sub>blazing fast npm search utility</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">29</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">99</td>

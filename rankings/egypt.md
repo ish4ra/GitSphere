@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/EG.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/EG.json">JSON</a> |
 
 </div>
 
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/mnist_challenge"><b>MadryLab/mnist&#95;challenge</b></a><br><sub>A challenge to explore adversarial robustness of neural networks on MNIST.</sub></td>
-<td align="right"><b>759</b></td>
+<td align="right"><b>760</b></td>
 <td align="right">180</td>
 <td>Python</td>
 </tr>
@@ -514,14 +514,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/ahmedbna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedbna/ui"><b>ahmedbna/ui</b></a><br><sub>BNA UI - Expo, React Native components library</sub></td>
-<td align="right"><b>741</b></td>
+<td align="right"><b>740</b></td>
 <td align="right">58</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/ctf0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctf0/Seti_ST3"><b>ctf0/Seti&#95;ST3</b></a> <sub>archived</sub><br><sub>Seti&#95;UI Port for ST3.</sub></td>
-<td align="right"><b>738</b></td>
+<td align="right"><b>737</b></td>
 <td align="right">141</td>
 <td>—</td>
 </tr>
@@ -543,7 +543,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/MinaSamir11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MinaSamir11/react-native-in-app-review"><b>MinaSamir11/react-native-in-app-review</b></a><br><sub>The Google Play In-App Review API, App store rating API lets you prompt users to submit Play Store or App store ratings…</sub></td>
 <td align="right"><b>727</b></td>
-<td align="right">76</td>
+<td align="right">75</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/aashrafh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashrafh/Mozart"><b>aashrafh/Mozart</b></a><br><sub>An optical music recognition (OMR) system. Converts sheet music to a machine-readable version.</sub></td>
-<td align="right"><b>716</b></td>
+<td align="right"><b>715</b></td>
 <td align="right">105</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/Trending-Deep-Learning"><b>mbadry1/Trending-Deep-Learning</b></a><br><sub>Top 100 trending deep learning repositories sorted by the number of stars gained on a specific day.</sub></td>
 <td align="right"><b>711</b></td>
-<td align="right">218</td>
+<td align="right">217</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -604,17 +604,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/mabbas007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mabbas007/TagsEditText"><b>mabbas007/TagsEditText</b></a><br><sub>Android EditText for view tags or chips</sub></td>
-<td align="right"><b>687</b></td>
-<td align="right">122</td>
-<td>Java</td>
+<td><img src="https://github.com/MindPatch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MindPatch/scant3r"><b>MindPatch/scant3r</b></a><br><sub>ScanT3r - Module based Bug Bounty Automation Tool ( use Lotus instead github.com/bugBlocker/lotus )</sub></td>
+<td align="right"><b>686</b></td>
+<td align="right">149</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/MindPatch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MindPatch/scant3r"><b>MindPatch/scant3r</b></a><br><sub>ScanT3r - Module based Bug Bounty Automation Tool ( use Lotus instead github.com/bugBlocker/lotus )</sub></td>
-<td align="right"><b>685</b></td>
-<td align="right">149</td>
-<td>Rust</td>
+<td><img src="https://github.com/mabbas007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mabbas007/TagsEditText"><b>mabbas007/TagsEditText</b></a><br><sub>Android EditText for view tags or chips</sub></td>
+<td align="right"><b>686</b></td>
+<td align="right">122</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -626,7 +626,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/marcozakaria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcozakaria/URP-LWRP-Shaders"><b>marcozakaria/URP-LWRP-Shaders</b></a><br><sub>A Collection of Shader For URP(LWRP) Render Pipeline</sub></td>
-<td align="right"><b>655</b></td>
+<td align="right"><b>654</b></td>
 <td align="right">63</td>
 <td>ShaderLab</td>
 </tr>
@@ -661,7 +661,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/h9-tect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h9-tect/ML-DL_Roadmap."><b>h9-tect/ML-DL&#95;Roadmap.</b></a></td>
-<td align="right"><b>620</b></td>
+<td align="right"><b>619</b></td>
 <td align="right">74</td>
 <td>—</td>
 </tr>
@@ -689,7 +689,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/baianat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baianat/vuse"><b>baianat/vuse</b></a><br><sub>🚧 Build web pages with Vuse, the next-gen interactive page builder powered with Vue.js.</sub></td>
-<td align="right"><b>605</b></td>
+<td align="right"><b>604</b></td>
 <td align="right">135</td>
 <td>JavaScript</td>
 </tr>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/a7medev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a7medev/react-native-ml-kit"><b>a7medev/react-native-ml-kit</b></a><br><sub>React Native On-Device Machine Learning w/ Google ML Kit</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">87</td>
 <td>Java</td>
 </tr>
@@ -718,7 +718,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/abdumostafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdumostafa/awesome-in-arabic"><b>abdumostafa/awesome-in-arabic</b></a><br><sub>A collection of awesome developer accounts (Twitter, Facebook,...) 👨💻 that enrich Arabic content, podcasts, articles,…</sub></td>
 <td align="right"><b>578</b></td>
-<td align="right">97</td>
+<td align="right">98</td>
 <td>—</td>
 </tr>
 </tbody>

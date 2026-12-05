@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **111** | 25 Nov 2026 | <a href="../../data/developers/AX.json">JSON</a> |
+| 🟡 Provisional | **111** | 26 Nov 2026 | <a href="../../data/developers/AX.json">JSON</a> |
 
 </div>
 
@@ -100,17 +100,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/mareerray"><img src="https://avatars.githubusercontent.com/u/61106679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareerray"><b>Mayuree Reunsati</b></a><br><sub>&#64;mareerray</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">36</td>
-<td><sub>Mariehamn, Åland</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/janlindblom"><img src="https://avatars.githubusercontent.com/u/154438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janlindblom"><b>Jan Lindblom</b></a><br><sub>&#64;janlindblom</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">120</td>
 <td><sub>Åland</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/mareerray"><img src="https://avatars.githubusercontent.com/u/61106679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareerray"><b>Mayuree Reunsati</b></a><br><sub>&#64;mareerray</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">36</td>
+<td><sub>Mariehamn, Åland</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hosynS"><img src="https://avatars.githubusercontent.com/u/66473521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hosynS"><b>S.Hussain</b></a><br><sub>&#64;hosynS</sub></td>
-<td align="right"><b>15</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">50</td>
 <td><sub>Mariehamn, Åland</sub></td>
 </tr>

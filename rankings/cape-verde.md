@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 01 Dec 2026 | <a href="../data/CV.json">JSON</a> |
+| 🟡 Provisional | **14** | 03 Dec 2026 | <a href="../data/CV.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/amazingandyyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amazingandyyy/mern"><b>amazingandyyy/mern</b></a><br><sub>🌐 MERN stack 2.0 - MongoDB, Express, React/Redux, Node</sub></td>
 <td align="right"><b>572</b></td>
-<td align="right">310</td>
+<td align="right">311</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -112,6 +112,13 @@
 <td align="right">59</td>
 <td>Haskell</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/Gonzih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gonzih/docker-cs2-server"><b>Gonzih/docker-cs2-server</b></a><br><sub>Dockerfile for the CSGO server</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">52</td>
+<td>Dockerfile</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,8 +127,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 136 stars; 13 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 135 stars; 14 attributed candidates are tracked.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 11 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

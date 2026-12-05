@@ -5,12 +5,12 @@
 "country": {"code":"NU","name":"Niue","slug":"niue"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":15,"measuredAccounts":15,"measurementBacklog":0,"window":{"from":"2025-11-30T02:00:00Z","to":"2026-11-30T02:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":20,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":15,"measuredAccounts":15,"measurementBacklog":0,"window":{"from":"2025-11-30T02:00:00Z","to":"2026-11-30T02:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":20,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjkwNjEwNzk=","login":"Kasp42","name":"Vladislav Kasperov","url":"https://github.com/Kasp42","avatarUrl":"https://avatars.githubusercontent.com/u/9061079?s=80&v=4","followers":3,"publicRepos":20,"location":"Niue","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30","contributions":{"public":127,"commits":112,"pullRequests":7,"reviews":3,"issues":0,"repositories":5,"windowFrom":"2025-11-30T02:00:00Z","windowTo":"2026-11-30T02:00:00Z","measuredOn":"2026-11-30"}}
 ],
-"contentHash": "f74f496c2e14d282",
-"updatedAt": "2026-11-30T12:12:46.740Z",
+"contentHash": "30248bb573c69ae9",
+"updatedAt": "2026-12-05T02:27:24.740Z",
 "verifiedOn": "2026-11-30",
-"generatedAt": "2026-11-30T12:12:46.740Z"
+"generatedAt": "2026-12-05T02:27:24.740Z"
 }

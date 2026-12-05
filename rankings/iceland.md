@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/IS.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
 
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/driveway"><b>jh3y/driveway</b></a><br><sub>pure CSS masonry layouts</sub></td>
-<td align="right"><b>639</b></td>
+<td align="right"><b>637</b></td>
 <td align="right">85</td>
 <td>HTML</td>
 </tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/OpenClaw-PwnKit"><b>imbue-bit/OpenClaw-PwnKit</b></a><br><sub>Get shell to almost any OpenClaw host machine.</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 189 stars; 144 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 189 stars; 148 attributed candidates are tracked.
 - 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

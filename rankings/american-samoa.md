@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 01 Dec 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **32** | 02 Dec 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -136,14 +136,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/vim-jsx-improve"><b>neoclide/vim-jsx-improve</b></a><br><sub>Syntax and indent plugin for React jsx.</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">23</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-lists"><b>neoclide/coc-lists</b></a><br><sub>Common lists for coc.nvim</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
@@ -231,6 +231,20 @@
 <td align="right">26</td>
 <td>Vue</td>
 </tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-vimtex"><b>neoclide/coc-vimtex</b></a><br><sub>vimtex integration for coc.nvim</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">4</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/codeforge"><b>devlive-community/codeforge</b></a><br><sub>CodeForge is a lightweight, high-performance desktop code executor designed for developers, students, and programming e…</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">17</td>
+<td>Vue</td>
+</tr>
 </tbody>
 </table>
 
@@ -239,7 +253,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 173 stars; 30 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 130 stars; 32 attributed candidates are tracked.
 - 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

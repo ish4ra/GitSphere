@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/LV.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/LV.json">JSON</a> |
 
 </div>
 
@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/concept"><b>puikinsh/concept</b></a><br><sub>Free Bootstrap 5 admin dashboard template with Vite build process</sub></td>
 <td align="right"><b>731</b></td>
-<td align="right">378</td>
+<td align="right">377</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/SIA-IOTechnology.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIA-IOTechnology/Kittysploit-framework"><b>SIA-IOTechnology/Kittysploit-framework</b></a><br><sub>Python Exploitation Framework, V8 Engine Debugger, Proxy interceptor, marketplace, post-exploitation, backdoor generato…</sub></td>
-<td align="right"><b>634</b></td>
+<td align="right"><b>636</b></td>
 <td align="right">102</td>
 <td>Python</td>
 </tr>
@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/Docker-CommunityServer"><b>ONLYOFFICE/Docker-CommunityServer</b></a><br><sub>Collaborative system for managing documents, projects, customer relations and emails in one place</sub></td>
 <td align="right"><b>605</b></td>
-<td align="right">209</td>
+<td align="right">208</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/evanca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanca/quick-portfolio"><b>evanca/quick-portfolio</b></a><br><sub>&#91;DISCONTINUED&#93; Use this template if you need a quick developer / data science portfolio! Based on a Minimal Jekyll them…</sub></td>
 <td align="right"><b>598</b></td>
-<td align="right">5,698</td>
+<td align="right">5,697</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/rsim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rsim/oracle-enhanced"><b>rsim/oracle-enhanced</b></a><br><sub>Oracle enhaced adapter for ActiveRecord</sub></td>
-<td align="right"><b>570</b></td>
+<td align="right"><b>569</b></td>
 <td align="right">324</td>
 <td>Ruby</td>
 </tr>
@@ -599,22 +599,22 @@
 <td align="right">83</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DocSpace"><b>ONLYOFFICE/DocSpace</b></a><br><sub>ONLYOFFICE Apps are modular building blocks that extend ONLYOFFICE Docs: AI agents, Forms, Rooms, and Files. Apps and e…</sub></td>
 <td align="right"><b>284</b></td>
-<td align="right">124</td>
+<td align="right">123</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/agrism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agrism/books"><b>agrism/books</b></a><br><sub>must read</sub></td>
+<td align="right"><b>283</b></td>
+<td align="right">72</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/Marcisbee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marcisbee/exome"><b>Marcisbee/exome</b></a><br><sub>🔅 State manager for deeply nested states</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/agrism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agrism/books"><b>agrism/books</b></a><br><sub>must read</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">71</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -641,7 +641,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/server"><b>ONLYOFFICE/server</b></a><br><sub>The backend server software layer which is the part of ONLYOFFICE Document Server and is the base for all other compone…</sub></td>
 <td align="right"><b>278</b></td>
-<td align="right">372</td>
+<td align="right">371</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -654,63 +654,63 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice.github.io"><b>ONLYOFFICE/onlyoffice.github.io</b></a><br><sub>ONLYOFFICE plugins. Code, resources, and styling for the Plugin Marketplace and Plugins Manager.</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">512</td>
+<td align="right"><b>268</b></td>
+<td align="right">513</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/ruzrobert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruzrobert/ShowDesktopOneMonitor"><b>ruzrobert/ShowDesktopOneMonitor</b></a><br><sub>Win + D for One Monitor (Show Desktop only for One Monitor)</sub></td>
+<td><img src="https://github.com/desktop-commander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desktop-commander/remote-desktop-commander"><b>desktop-commander/remote-desktop-commander</b></a><br><sub>Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer ove…</sub></td>
 <td align="right"><b>268</b></td>
-<td align="right">26</td>
-<td>C#</td>
+<td align="right">44</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/ruzrobert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruzrobert/ShowDesktopOneMonitor"><b>ruzrobert/ShowDesktopOneMonitor</b></a><br><sub>Win + D for One Monitor (Show Desktop only for One Monitor)</sub></td>
+<td align="right"><b>268</b></td>
+<td align="right">27</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/skibish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skibish/ddns"><b>skibish/ddns</b></a><br><sub>Personal DDNS client with Digital Ocean Networking DNS as backend.</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">24</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/klesun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klesun/deep-assoc-completion"><b>klesun/deep-assoc-completion</b></a><br><sub>A phpstorm plugin for associative array key typing and completion</sub></td>
-<td align="right"><b>267</b></td>
-<td align="right">21</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">95</td>
 <td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>267</b></td>
 <td align="right">38</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/klesun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klesun/deep-assoc-completion"><b>klesun/deep-assoc-completion</b></a><br><sub>A phpstorm plugin for associative array key typing and completion</sub></td>
+<td align="right"><b>266</b></td>
+<td align="right">21</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/gsamat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamat/amanu"><b>gsamat/amanu</b></a><br><sub>Records and transcribes online meetings. Automatically</sub></td>
+<td align="right"><b>262</b></td>
+<td align="right">53</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/kj89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kj89/testnet_manuals"><b>kj89/testnet&#95;manuals</b></a></td>
 <td align="right"><b>261</b></td>
 <td align="right">521</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/desktop-commander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desktop-commander/remote-desktop-commander"><b>desktop-commander/remote-desktop-commander</b></a><br><sub>Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer ove…</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">44</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/gsamat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamat/amanu"><b>gsamat/amanu</b></a><br><sub>Records and transcribes online meetings. Automatically</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">55</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">99</td>
 <td><img src="https://github.com/lafriks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lafriks/go-tiled"><b>lafriks/go-tiled</b></a><br><sub>Go library to parse Tiled map editor file format (TMX) and render map to image</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">52</td>
 <td>Go</td>
 </tr>

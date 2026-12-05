@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/EE.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/EE.json">JSON</a> |
 
 </div>
 
@@ -415,24 +415,24 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
+<td align="right"><b>843</b></td>
+<td align="right">123</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/tonl-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonl-dev/tonl"><b>tonl-dev/tonl</b></a><br><sub>TONL (Token-Optimized Notation Language)</sub></td>
 <td align="right"><b>830</b></td>
 <td align="right">35</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/usetania.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usetania/tania-core"><b>usetania/tania-core</b></a><br><sub>Tania is a farm management software for the hobbyist and smallholder farmer.</sub></td>
 <td align="right"><b>827</b></td>
 <td align="right">170</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
-<td align="right"><b>813</b></td>
-<td align="right">121</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -472,15 +472,15 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/Braffolk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Braffolk/fable5-world-demo"><b>Braffolk/fable5-world-demo</b></a><br><sub>Laas: 3D world built by Claude Fable 5 to test its capabilities using three.js</sub></td>
-<td align="right"><b>747</b></td>
-<td align="right">119</td>
+<td align="right"><b>749</b></td>
+<td align="right">120</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/joshuaalpuerto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joshuaalpuerto/node-ddd-boilerplate"><b>joshuaalpuerto/node-ddd-boilerplate</b></a><br><sub>Node DDD Boilerplate</sub></td>
 <td align="right"><b>744</b></td>
-<td align="right">143</td>
+<td align="right">144</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -501,28 +501,28 @@
 <td align="right">69</td>
 <td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
 <td align="right"><b>682</b></td>
-<td align="right">109</td>
+<td align="right">110</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/zone-eu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zone-eu/zone-mta"><b>zone-eu/zone-mta</b></a><br><sub>📤 Modern outbound MTA cross platform and extendable server application</sub></td>
+<td align="right"><b>676</b></td>
+<td align="right">110</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/moll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moll/vim-bbye"><b>moll/vim-bbye</b></a><br><sub>Delete buffers and close files in Vim without closing your windows or messing up your layout. Like Bclose.vim, but rewr…</sub></td>
 <td align="right"><b>676</b></td>
 <td align="right">38</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/zone-eu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zone-eu/zone-mta"><b>zone-eu/zone-mta</b></a><br><sub>📤 Modern outbound MTA cross platform and extendable server application</sub></td>
-<td align="right"><b>675</b></td>
-<td align="right">110</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">72</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia.Templates"><b>AvaloniaUI/Avalonia.Templates</b></a><br><sub>Avalonia Templates for &#96;dotnet new&#96;</sub></td>
-<td align="right"><b>674</b></td>
-<td align="right">100</td>
+<td align="right"><b>675</b></td>
+<td align="right">99</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/daniilrobnikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daniilrobnikov/vits2"><b>daniilrobnikov/vits2</b></a><br><sub>VITS2: Improving Quality and Efficiency of Single-Stage Text-to-Speech with Adversarial Learning and Architecture Design</sub></td>
-<td align="right"><b>645</b></td>
+<td align="right"><b>644</b></td>
 <td align="right">75</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -577,23 +577,23 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/ali-zahedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ali-zahedi/az-iranian-bank-gateways"><b>ali-zahedi/az-iranian-bank-gateways</b></a><br><sub>درگاه اتصال به بانک های ایرانی ( درگاه پرداخت بانک ملی ایران،بانک سامان، بانک ملت، درگاه پرداخت زرین پال و ... ) با است…</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>620</b></td>
 <td align="right">115</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/teeotsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teeotsa/windows-11-debloat"><b>teeotsa/windows-11-debloat</b></a><br><sub>Script to optimize your installation of Windows 11.</sub></td>
-<td align="right"><b>616</b></td>
-<td align="right">57</td>
-<td>PowerShell</td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><img src="https://github.com/taivop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taivop/awesome-data-annotation"><b>taivop/awesome-data-annotation</b></a> <sub>archived</sub><br><sub>A list of tools for annotating data, managing annotations, etc.</sub></td>
 <td align="right"><b>615</b></td>
 <td align="right">68</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/teeotsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teeotsa/windows-11-debloat"><b>teeotsa/windows-11-debloat</b></a><br><sub>Script to optimize your installation of Windows 11.</sub></td>
+<td align="right"><b>615</b></td>
+<td align="right">57</td>
+<td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -611,17 +611,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/imapflow"><b>postalsys/imapflow</b></a><br><sub>IMAP Client library for EmailEngine Email API (https://emailengine.app)</sub></td>
+<td align="right"><b>588</b></td>
+<td align="right">89</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/openscoring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openscoring/openscoring"><b>openscoring/openscoring</b></a><br><sub>REST web service for the true real-time scoring (&lt;1 ms) of Scikit-Learn, R and Apache Spark models</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">174</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/imapflow"><b>postalsys/imapflow</b></a><br><sub>IMAP Client library for EmailEngine Email API (https://emailengine.app)</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">89</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">87</td>

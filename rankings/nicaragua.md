@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 01 Dec 2026 | <a href="../data/NI.json">JSON</a> |
+| 🟡 Provisional | **10** | 03 Dec 2026 | <a href="../data/NI.json">JSON</a> |
 
 </div>
 
@@ -77,6 +77,20 @@
 <td align="right">34</td>
 <td>GDScript</td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/AgileShift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgileShift/cargo_management"><b>AgileShift/cargo&#95;management</b></a><br><sub>ERPNext Cargo Management is a fully-fledged ERPNext solution designed for freight forwarding companies.</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">89</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/paulomcnally.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulomcnally/node-heroku-ssl-redirect"><b>paulomcnally/node-heroku-ssl-redirect</b></a><br><sub>Redirect users to the SSL version of your app. For ExpressJS running on Heroku</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">16</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -85,8 +99,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 138 stars; 8 attributed candidates are tracked.
-- 32 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 131 stars; 10 attributed candidates are tracked.
+- 26 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

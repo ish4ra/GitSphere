@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 01 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **27** | 02 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -122,93 +122,93 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/AfigAliyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AfigAliyev/Cinemax"><b>AfigAliyev/Cinemax</b></a><br><sub>Cinemax is a Movies &amp; TV Shows application for Android.</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>264</b></td>
 <td align="right">29</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/tislib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tislib/apibrew"><b>tislib/apibrew</b></a><br><sub>APIBrew is Low code software to automate building CRUDs from yaml files</sub></td>
-<td align="right"><b>255</b></td>
-<td align="right">8</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack"><b>Kenan2000/CDDA-Structured-Kenan-Modpack</b></a><br><sub>Kenan&#39;s personal modpack for Cataclysm - Dark Days Ahead</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">65</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><img src="https://github.com/EminYahyayev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EminYahyayev/udacity-popular-movies"><b>EminYahyayev/udacity-popular-movies</b></a><br><sub>Android developer nanodegree, Projects 1 &amp; 2: Popular Movies app</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">111</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/Otopack-Mods-Updates"><b>Kenan2000/Otopack-Mods-Updates</b></a><br><sub>The Otopack soundpack for Cataclysm - Dark Days Ahead that i will try to maintain from now on and make some new small u…</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><img src="https://github.com/telman03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telman03/gocraft"><b>telman03/gocraft</b></a><br><sub>Create Go projects faster → Auth, DB, gRPC, Docker, Swagger, and monitoring included.</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/vector"><b>theahmadov/vector</b></a><br><sub>Open source osint project.</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">30</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Devlaner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devlaner/devlane"><b>Devlaner/devlane</b></a><br><sub>Open-source Jira, Linear, Monday, ClickUp and Plane alternative. Devlane is a modern project management platform to man…</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">67</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/DataNova"><b>mearashadowfax/DataNova</b></a><br><sub>Open-source Astro website template with TailwindCSS, Keystatic CMS, and Astro DB support</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">29</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><img src="https://github.com/nicefaa6waa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicefaa6waa/genshin-sddm-theme"><b>nicefaa6waa/genshin-sddm-theme</b></a><br><sub>Animated Genshin Log in screen theme for SDMM</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">12</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/clevis"><b>nazarli-shabnam/clevis</b></a><br><sub>Self-hosted GitHub security dashboard — tracks org security checks (MFA, branch protection, scanning) with score trends…</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">141</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><img src="https://github.com/aghayeffemin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aghayeffemin/aspnetcore.ntier"><b>aghayeffemin/aspnetcore.ntier</b></a><br><sub>.NET Core N-Tier architecture Web Api sample project.</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/skills"><b>kamranbekirovyz/skills</b></a><br><sub>🤖 Agentic skills for building beautiful Flutter apps</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">5</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/RasulOs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RasulOs/deki"><b>RasulOs/deki</b></a><br><sub>ML model (or several models) to describe the contents of the UI screen</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">12</td>
+<td>Kotlin</td>
 </tr>
 </tbody>
 </table>
@@ -218,8 +218,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 141 stars; 27 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 135 stars; 27 attributed candidates are tracked.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

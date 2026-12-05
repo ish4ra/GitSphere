@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/IR.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/IR.json">JSON</a> |
 
 </div>
 
@@ -227,21 +227,21 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/webkiller"><b>ultrasecurity/webkiller</b></a><br><sub>agentic recon &amp; exploitation engine for bug bounty &amp; pentest.</sub></td>
-<td align="right"><b>755</b></td>
+<td align="right"><b>756</b></td>
 <td align="right">176</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/niyumard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niyumard/Doom-Emacs-Cheat-Sheet"><b>niyumard/Doom-Emacs-Cheat-Sheet</b></a><br><sub>This is a cheat sheet for doom emacs, mostly from the guides I see online.</sub></td>
-<td align="right"><b>746</b></td>
-<td align="right">72</td>
+<td align="right"><b>748</b></td>
+<td align="right">71</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/MatinGhanbari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatinGhanbari/v2ray-configs"><b>MatinGhanbari/v2ray-configs</b></a><br><sub>♾️ Free V2ray Configs, Updating Every 15 minutes.</sub></td>
-<td align="right"><b>724</b></td>
+<td align="right"><b>726</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/JalaliDatePicker"><b>majidh1/JalaliDatePicker</b></a><br><sub>A lightweight and simple jalali datepicker. powerful javascript datepicker with no dependencies</sub></td>
-<td align="right"><b>667</b></td>
+<td align="right"><b>668</b></td>
 <td align="right">90</td>
 <td>TypeScript</td>
 </tr>
@@ -283,14 +283,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/icubaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icubaby/SideRail"><b>icubaby/SideRail</b></a><br><sub>Bold control panel for your server, one-click deploy on Railway</sub></td>
-<td align="right"><b>598</b></td>
-<td align="right">1,589</td>
+<td align="right"><b>600</b></td>
+<td align="right">1,592</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/mavinoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mavinoo/laravelBatch"><b>mavinoo/laravelBatch</b></a><br><sub>insert batch and update batch in laravel</sub></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>593</b></td>
 <td align="right">124</td>
 <td>PHP</td>
 </tr>
@@ -304,14 +304,14 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/SiavashBamshadnia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SiavashBamshadnia/Laravel-Source-Encrypter"><b>SiavashBamshadnia/Laravel-Source-Encrypter</b></a><br><sub>Laravel and Lumen Source Code Encrypter</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">142</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/irbigdata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irbigdata/data-dockerfiles"><b>irbigdata/data-dockerfiles</b></a><br><sub>a curated list of docker-compose files prepared for testing data engineering tools, databases and open source libraries.</sub></td>
-<td align="right"><b>580</b></td>
+<td align="right"><b>581</b></td>
 <td align="right">58</td>
 <td>Jupyter Notebook</td>
 </tr>

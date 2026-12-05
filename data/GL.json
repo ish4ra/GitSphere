@@ -5,14 +5,14 @@
 "country": {"code":"GL","name":"Greenland","slug":"greenland"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":791,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":99,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":791,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0MTM0MjM1MQ==","name":"BetterDiscordApp","nameWithOwner":"Jiiks/BetterDiscordApp","url":"https://github.com/Jiiks/BetterDiscordApp","description":"Better Discord App enhances Discord desktop app with new features.","stars":1266,"forks":699,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2015-08-25T04:08:22Z","pushedAt":"2022-06-22T18:36:44Z","archived":true,"owner":{"login":"Jiiks","name":"Alexei Stukov","type":"User","url":"https://github.com/Jiiks","location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxODEwMjg0NzM=","name":"The_Lightmapper","nameWithOwner":"Naxela/The_Lightmapper","url":"https://github.com/Naxela/The_Lightmapper","description":"Fast and easy baked GI Lightmaps for Blender and Cycles","stars":826,"forks":67,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-04-12T14:51:28Z","pushedAt":"2026-09-24T18:54:46Z","archived":false,"owner":{"login":"Naxela","name":"Alexander Kleemann","type":"User","url":"https://github.com/Naxela","location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":3,"id":"R_kgDOOiSHYw","name":"MicroPythonOS","nameWithOwner":"MicroPythonOS/MicroPythonOS","url":"https://github.com/MicroPythonOS/MicroPythonOS","description":"A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.","stars":791,"forks":101,"primaryLanguage":"C","license":{"spdxId":"MIT"},"createdAt":"2025-04-30T11:20:07Z","pushedAt":"2026-12-04T10:03:56Z","archived":false,"owner":{"login":"MicroPythonOS","name":"MicroPythonOS","type":"Organization","url":"https://github.com/MicroPythonOS","location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "10606d30636656d0",
-"updatedAt": "2026-12-04T19:44:22.719Z",
+"contentHash": "45521738ab26cf4f",
+"updatedAt": "2026-12-05T02:27:24.740Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-04T19:44:22.719Z"
+"generatedAt": "2026-12-05T02:27:24.740Z"
 }

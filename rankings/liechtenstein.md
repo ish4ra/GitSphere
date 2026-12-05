@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 01 Dec 2026 | <a href="../data/LI.json">JSON</a> |
+| 🟡 Provisional | **14** | 03 Dec 2026 | <a href="../data/LI.json">JSON</a> |
 
 </div>
 

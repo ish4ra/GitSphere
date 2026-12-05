@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **530** | 25 Nov 2026 | <a href="../../data/developers/LS.json">JSON</a> |
+| 🟡 Provisional | **529** | 26 Nov 2026 | <a href="../../data/developers/LS.json">JSON</a> |
 
 </div>
 
@@ -2109,168 +2109,168 @@
 </tr>
 <tr>
 <td align="right">299</td>
+<td><a href="https://github.com/CODE-alt333"><img src="https://avatars.githubusercontent.com/u/83846791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CODE-alt333"><b>Mohau Alfred Ntlhola</b></a><br><sub>&#64;CODE-alt333</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Lesotho</sub></td>
+</tr>
+<tr>
+<td align="right">300</td>
 <td><a href="https://github.com/Dianah22"><img src="https://avatars.githubusercontent.com/u/284325137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dianah22"><b>Macambule Molatsa</b></a><br><sub>&#64;Dianah22</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">300</td>
+<td align="right">301</td>
 <td><a href="https://github.com/Forvix-boop"><img src="https://avatars.githubusercontent.com/u/219883461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Forvix-boop"><b>ForVix X10.5 PRO-ULTRA</b></a><br><sub>&#64;Forvix-boop</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">301</td>
+<td align="right">302</td>
 <td><a href="https://github.com/KananeloMasilo"><img src="https://avatars.githubusercontent.com/u/104831626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KananeloMasilo"><b>Kananelo Masilo</b></a><br><sub>&#64;KananeloMasilo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">302</td>
+<td align="right">303</td>
 <td><a href="https://github.com/molefiMolefi"><img src="https://avatars.githubusercontent.com/u/91979234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molefiMolefi"><b>Molefi Molefi</b></a><br><sub>&#64;molefiMolefi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">303</td>
+<td align="right">304</td>
 <td><a href="https://github.com/napo-marou"><img src="https://avatars.githubusercontent.com/u/31316157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/napo-marou"><b>Napo</b></a><br><sub>&#64;napo-marou</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">304</td>
+<td align="right">305</td>
 <td><a href="https://github.com/nonstop13"><img src="https://avatars.githubusercontent.com/u/79063680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nonstop13"><b>m0r4p3l1</b></a><br><sub>&#64;nonstop13</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">305</td>
+<td align="right">306</td>
 <td><a href="https://github.com/nonyana"><img src="https://avatars.githubusercontent.com/u/104624900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nonyana"><b>Tefo nonyana</b></a><br><sub>&#64;nonyana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru, Thetsane</sub></td>
 </tr>
 <tr>
-<td align="right">306</td>
+<td align="right">307</td>
 <td><a href="https://github.com/nthabisen"><img src="https://avatars.githubusercontent.com/u/60071168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nthabisen"><b>nthabiseng</b></a><br><sub>&#64;nthabisen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lesotho berea</sub></td>
 </tr>
 <tr>
-<td align="right">307</td>
+<td align="right">308</td>
 <td><a href="https://github.com/Pabatso1"><img src="https://avatars.githubusercontent.com/u/106257802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pabatso1"><b>Pabatso Morojele</b></a><br><sub>&#64;Pabatso1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Butha-Buthe, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">308</td>
+<td align="right">309</td>
 <td><a href="https://github.com/Pholoana"><img src="https://avatars.githubusercontent.com/u/117821796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pholoana"><b>Nkopane Pholoana</b></a><br><sub>&#64;Pholoana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">309</td>
+<td align="right">310</td>
 <td><a href="https://github.com/Pinkie-Hanese"><img src="https://avatars.githubusercontent.com/u/187636002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pinkie-Hanese"><b>Pinkie Hanese</b></a><br><sub>&#64;Pinkie-Hanese</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lesotho, Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">310</td>
+<td align="right">311</td>
 <td><a href="https://github.com/RAMAKESANA"><img src="https://avatars.githubusercontent.com/u/130743727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RAMAKESANA"><b>RAMAKESANA</b></a><br><sub>&#64;RAMAKESANA</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">311</td>
+<td align="right">312</td>
 <td><a href="https://github.com/Riity"><img src="https://avatars.githubusercontent.com/u/271804458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riity"><b>riity.101</b></a><br><sub>&#64;Riity</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">312</td>
+<td align="right">313</td>
 <td><a href="https://github.com/secretomadanga"><img src="https://avatars.githubusercontent.com/u/40197344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/secretomadanga"><b>Mpho Takalimane</b></a><br><sub>&#64;secretomadanga</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">313</td>
+<td align="right">314</td>
 <td><a href="https://github.com/sekake"><img src="https://avatars.githubusercontent.com/u/39152992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sekake"><b>Sekake Lenka</b></a><br><sub>&#64;sekake</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">314</td>
+<td align="right">315</td>
 <td><a href="https://github.com/ThaboXiaomi"><img src="https://avatars.githubusercontent.com/u/213894818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThaboXiaomi"><b>Thabo Lekoba</b></a><br><sub>&#64;ThaboXiaomi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">315</td>
+<td align="right">316</td>
 <td><a href="https://github.com/tloks"><img src="https://avatars.githubusercontent.com/u/39542425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tloks"><b>Tlotliso Tsotetsi</b></a><br><sub>&#64;tloks</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">316</td>
+<td align="right">317</td>
 <td><a href="https://github.com/TsepoNtelane"><img src="https://avatars.githubusercontent.com/u/39305585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsepoNtelane"><b>tsepo</b></a><br><sub>&#64;TsepoNtelane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Game room, Corner Workstation, Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">317</td>
+<td align="right">318</td>
 <td><a href="https://github.com/TsepoPUT"><img src="https://avatars.githubusercontent.com/u/134692518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsepoPUT"><b>Tsepo Putsoane</b></a><br><sub>&#64;TsepoPUT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">318</td>
+<td align="right">319</td>
 <td><a href="https://github.com/ttlelima"><img src="https://avatars.githubusercontent.com/u/60513633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttlelima"><b>Tanka</b></a><br><sub>&#64;ttlelima</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">319</td>
+<td align="right">320</td>
 <td><a href="https://github.com/zupz5"><img src="https://avatars.githubusercontent.com/u/82694322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zupz5"><b>Masopha Christopher Nkhahle</b></a><br><sub>&#64;zupz5</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Butha Buthe</sub></td>
 </tr>
 <tr>
-<td align="right">320</td>
+<td align="right">321</td>
 <td><a href="https://github.com/bossnkoko"><img src="https://avatars.githubusercontent.com/u/51598359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bossnkoko"><b>Thabang Nkoko</b></a><br><sub>&#64;bossnkoko</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Lesotho , Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
-<td><a href="https://github.com/bwbeest"><img src="https://avatars.githubusercontent.com/u/48696378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwbeest"><b>Black Wildebeest</b></a><br><sub>&#64;bwbeest</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Lesotho</sub></td>
-</tr>
-<tr>
 <td align="right">322</td>
-<td><a href="https://github.com/CODE-alt333"><img src="https://avatars.githubusercontent.com/u/83846791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CODE-alt333"><b>Mohau Alfred Ntlhola</b></a><br><sub>&#64;CODE-alt333</sub></td>
+<td><a href="https://github.com/bwbeest"><img src="https://avatars.githubusercontent.com/u/48696378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwbeest"><b>Black Wildebeest</b></a><br><sub>&#64;bwbeest</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Lesotho</sub></td>
@@ -3103,629 +3103,622 @@
 </tr>
 <tr>
 <td align="right">441</td>
-<td><a href="https://github.com/aAktas1474"><img src="https://avatars.githubusercontent.com/u/326637353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aAktas1474"><b>Carla Abrego</b></a><br><sub>&#64;aAktas1474</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Nueva Lesotho</sub></td>
-</tr>
-<tr>
-<td align="right">442</td>
 <td><a href="https://github.com/afridine"><img src="https://avatars.githubusercontent.com/u/262958198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afridine"><b>Afridine</b></a><br><sub>&#64;afridine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">443</td>
+<td align="right">442</td>
 <td><a href="https://github.com/AlexinaLiphoto"><img src="https://avatars.githubusercontent.com/u/334284150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexinaLiphoto"><b>MahlapeAlexinaLiphoto</b></a><br><sub>&#64;AlexinaLiphoto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">444</td>
+<td align="right">443</td>
 <td><a href="https://github.com/bafokengBaffy"><img src="https://avatars.githubusercontent.com/u/190832803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bafokengBaffy"><b>Bafokeng Khoali</b></a><br><sub>&#64;bafokengBaffy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho ,Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">445</td>
+<td align="right">444</td>
 <td><a href="https://github.com/BakoenaS"><img src="https://avatars.githubusercontent.com/u/56862962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BakoenaS"><b>Bakoena Seboka</b></a><br><sub>&#64;BakoenaS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">446</td>
+<td align="right">445</td>
 <td><a href="https://github.com/BILLYEYELISH"><img src="https://avatars.githubusercontent.com/u/143242965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BILLYEYELISH"><b>Kananelo Tsehla</b></a><br><sub>&#64;BILLYEYELISH</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">447</td>
+<td align="right">446</td>
 <td><a href="https://github.com/bionicman8456-cell"><img src="https://avatars.githubusercontent.com/u/260061835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bionicman8456-cell"><b>Timmy</b></a><br><sub>&#64;bionicman8456-cell</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">448</td>
+<td align="right">447</td>
 <td><a href="https://github.com/Buu5959943563125745"><img src="https://avatars.githubusercontent.com/u/116367827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buu5959943563125745"><b>Nobohle Bonene</b></a><br><sub>&#64;Buu5959943563125745</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">449</td>
+<td align="right">448</td>
 <td><a href="https://github.com/chalamoeketsi"><img src="https://avatars.githubusercontent.com/u/329658386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chalamoeketsi"><b>moeketsi chala</b></a><br><sub>&#64;chalamoeketsi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>MASERU,LESOTHO</sub></td>
 </tr>
 <tr>
-<td align="right">450</td>
+<td align="right">449</td>
 <td><a href="https://github.com/christ1000"><img src="https://avatars.githubusercontent.com/u/75665530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christ1000"><b>Chris T.</b></a><br><sub>&#64;christ1000</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>LESOTHO</sub></td>
 </tr>
 <tr>
-<td align="right">451</td>
+<td align="right">450</td>
 <td><a href="https://github.com/Clark011"><img src="https://avatars.githubusercontent.com/u/29866994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clark011"><b>Ntsikelelo Tyhali</b></a><br><sub>&#64;Clark011</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">452</td>
+<td align="right">451</td>
 <td><a href="https://github.com/CWKeketsoketa"><img src="https://avatars.githubusercontent.com/u/87016882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CWKeketsoketa"><b>CWKeketsoketa</b></a><br><sub>&#64;CWKeketsoketa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">453</td>
+<td align="right">452</td>
 <td><a href="https://github.com/DerimVex"><img src="https://avatars.githubusercontent.com/u/92290104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerimVex"><b>Chris</b></a><br><sub>&#64;DerimVex</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">454</td>
+<td align="right">453</td>
 <td><a href="https://github.com/Destrols"><img src="https://avatars.githubusercontent.com/u/69625268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Destrols"><b>Thabo Mafisa</b></a><br><sub>&#64;Destrols</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">455</td>
+<td align="right">454</td>
 <td><a href="https://github.com/Dlamsj-21"><img src="https://avatars.githubusercontent.com/u/180982169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dlamsj-21"><b>Dlamini</b></a><br><sub>&#64;Dlamsj-21</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">456</td>
+<td align="right">455</td>
 <td><a href="https://github.com/docradiance"><img src="https://avatars.githubusercontent.com/u/124673236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/docradiance"><b>Radiance Ogundipe</b></a><br><sub>&#64;docradiance</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">457</td>
+<td align="right">456</td>
 <td><a href="https://github.com/EmmanuelSamo"><img src="https://avatars.githubusercontent.com/u/95342972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmmanuelSamo"><b>Lekhele Samo</b></a><br><sub>&#64;EmmanuelSamo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">458</td>
+<td align="right">457</td>
 <td><a href="https://github.com/essier69-tech"><img src="https://avatars.githubusercontent.com/u/226832854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/essier69-tech"><b>soyplierson</b></a><br><sub>&#64;essier69-tech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">459</td>
+<td align="right">458</td>
 <td><a href="https://github.com/fusiratalane"><img src="https://avatars.githubusercontent.com/u/164782208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fusiratalane"><b>Fusi Ratalane</b></a><br><sub>&#64;fusiratalane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">460</td>
+<td align="right">459</td>
 <td><a href="https://github.com/Gelatosc"><img src="https://avatars.githubusercontent.com/u/176303164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gelatosc"><b>Gelato</b></a><br><sub>&#64;Gelatosc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">461</td>
+<td align="right">460</td>
 <td><a href="https://github.com/gold4her"><img src="https://avatars.githubusercontent.com/u/23297520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gold4her"><b>Khauta Matona</b></a><br><sub>&#64;gold4her</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">462</td>
+<td align="right">461</td>
 <td><a href="https://github.com/grindyboy7"><img src="https://avatars.githubusercontent.com/u/223858930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grindyboy7"><b>grindyboy7</b></a><br><sub>&#64;grindyboy7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">463</td>
+<td align="right">462</td>
 <td><a href="https://github.com/Hlompho-Map"><img src="https://avatars.githubusercontent.com/u/195077999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hlompho-Map"><b>Hlompho</b></a><br><sub>&#64;Hlompho-Map</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">464</td>
+<td align="right">463</td>
 <td><a href="https://github.com/hlomphophenduka"><img src="https://avatars.githubusercontent.com/u/33761815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hlomphophenduka"><b>Hlompho Phenduka</b></a><br><sub>&#64;hlomphophenduka</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">465</td>
+<td align="right">464</td>
 <td><a href="https://github.com/jale-maker"><img src="https://avatars.githubusercontent.com/u/225876968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jale-maker"><b>jale-maker</b></a><br><sub>&#64;jale-maker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">466</td>
+<td align="right">465</td>
 <td><a href="https://github.com/joalane-dev"><img src="https://avatars.githubusercontent.com/u/289282288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joalane-dev"><b>Joalane Makaka</b></a><br><sub>&#64;joalane-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">467</td>
+<td align="right">466</td>
 <td><a href="https://github.com/Kabeli"><img src="https://avatars.githubusercontent.com/u/7112766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kabeli"><b>Kabeli Mefane</b></a><br><sub>&#64;Kabeli</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">468</td>
+<td align="right">467</td>
 <td><a href="https://github.com/khothatsochaka12345-max"><img src="https://avatars.githubusercontent.com/u/256356919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khothatsochaka12345-max"><b>Khothatso Chaka</b></a><br><sub>&#64;khothatsochaka12345-max</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">469</td>
+<td align="right">468</td>
 <td><a href="https://github.com/khotso-moji"><img src="https://avatars.githubusercontent.com/u/8057573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khotso-moji"><b>Khotso Moji</b></a><br><sub>&#64;khotso-moji</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">470</td>
+<td align="right">469</td>
 <td><a href="https://github.com/kthaane"><img src="https://avatars.githubusercontent.com/u/185670221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kthaane"><b>Kali Thaane</b></a><br><sub>&#64;kthaane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">471</td>
+<td align="right">470</td>
 <td><a href="https://github.com/lechentepe"><img src="https://avatars.githubusercontent.com/u/137166096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lechentepe"><b>Leche Ntepe</b></a><br><sub>&#64;lechentepe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">472</td>
+<td align="right">471</td>
 <td><a href="https://github.com/leoservers"><img src="https://avatars.githubusercontent.com/u/71742196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoservers"><b>leoservers</b></a><br><sub>&#64;leoservers</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">473</td>
+<td align="right">472</td>
 <td><a href="https://github.com/letsoakol"><img src="https://avatars.githubusercontent.com/u/17271820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/letsoakol"><b>Letsoako Lekoro</b></a><br><sub>&#64;letsoakol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">474</td>
+<td align="right">473</td>
 <td><a href="https://github.com/looptheother"><img src="https://avatars.githubusercontent.com/u/212161689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/looptheother"><b>Loop</b></a><br><sub>&#64;looptheother</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">475</td>
+<td align="right">474</td>
 <td><a href="https://github.com/mabeisimafata-a11y"><img src="https://avatars.githubusercontent.com/u/257742001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabeisimafata-a11y"><b>Mabeisi Mafata</b></a><br><sub>&#64;mabeisimafata-a11y</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">476</td>
+<td align="right">475</td>
 <td><a href="https://github.com/Machema"><img src="https://avatars.githubusercontent.com/u/19745300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Machema"><b>Ratjomose Machema</b></a><br><sub>&#64;Machema</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">477</td>
+<td align="right">476</td>
 <td><a href="https://github.com/MakhabaS"><img src="https://avatars.githubusercontent.com/u/275241351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MakhabaS"><b>Makhaba Sennane</b></a><br><sub>&#64;MakhabaS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">478</td>
+<td align="right">477</td>
 <td><a href="https://github.com/makhaola-nizz"><img src="https://avatars.githubusercontent.com/u/8057623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makhaola-nizz"><b>Makhaola Tsilo</b></a><br><sub>&#64;makhaola-nizz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">479</td>
+<td align="right">478</td>
 <td><a href="https://github.com/makhotsoakhosi-bit"><img src="https://avatars.githubusercontent.com/u/304339984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makhotsoakhosi-bit"><b>Makhotso Akhosi</b></a><br><sub>&#64;makhotsoakhosi-bit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">480</td>
+<td align="right">479</td>
 <td><a href="https://github.com/malizy142-gif"><img src="https://avatars.githubusercontent.com/u/244335315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malizy142-gif"><b>Rosina Lephole Mpakanyane</b></a><br><sub>&#64;malizy142-gif</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>MORIJA, LESOTHO</sub></td>
 </tr>
 <tr>
-<td align="right">481</td>
+<td align="right">480</td>
 <td><a href="https://github.com/Malotiverse"><img src="https://avatars.githubusercontent.com/u/206467223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Malotiverse"><b>Malotiverse</b></a><br><sub>&#64;Malotiverse</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">482</td>
+<td align="right">481</td>
 <td><a href="https://github.com/Manonhla"><img src="https://avatars.githubusercontent.com/u/134402704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manonhla"><b>Katleho</b></a><br><sub>&#64;Manonhla</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">483</td>
+<td align="right">482</td>
 <td><a href="https://github.com/martinkhasane"><img src="https://avatars.githubusercontent.com/u/48324724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinkhasane"><b>Martin Khasane</b></a><br><sub>&#64;martinkhasane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">484</td>
+<td align="right">483</td>
 <td><a href="https://github.com/Mathemohapi"><img src="https://avatars.githubusercontent.com/u/52077987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathemohapi"><b>Mathemohapi</b></a><br><sub>&#64;Mathemohapi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">485</td>
+<td align="right">484</td>
 <td><a href="https://github.com/Matsepo"><img src="https://avatars.githubusercontent.com/u/64492344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matsepo"><b>Matsepo Hlanyane</b></a><br><sub>&#64;Matsepo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">486</td>
+<td align="right">485</td>
 <td><a href="https://github.com/MKABABA"><img src="https://avatars.githubusercontent.com/u/98027731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKABABA"><b>Lethata Tsephe</b></a><br><sub>&#64;MKABABA</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">487</td>
+<td align="right">486</td>
 <td><a href="https://github.com/MmekeLs"><img src="https://avatars.githubusercontent.com/u/221742850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MmekeLs"><b>Maphale Thulo</b></a><br><sub>&#64;MmekeLs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">488</td>
+<td align="right">487</td>
 <td><a href="https://github.com/Mojakisane1"><img src="https://avatars.githubusercontent.com/u/78946531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mojakisane1"><b>Mojakisane1</b></a><br><sub>&#64;Mojakisane1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">489</td>
+<td align="right">488</td>
 <td><a href="https://github.com/mole2mole"><img src="https://avatars.githubusercontent.com/u/276960093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mole2mole"><b>Lefa</b></a><br><sub>&#64;mole2mole</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">490</td>
+<td align="right">489</td>
 <td><a href="https://github.com/Monoane2020"><img src="https://avatars.githubusercontent.com/u/104312894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Monoane2020"><b>Sello&#95;David</b></a><br><sub>&#64;Monoane2020</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">491</td>
+<td align="right">490</td>
 <td><a href="https://github.com/Moorosimpho6"><img src="https://avatars.githubusercontent.com/u/218789498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moorosimpho6"><b>Mpho Cecilia Moorosi</b></a><br><sub>&#64;Moorosimpho6</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">492</td>
+<td align="right">491</td>
 <td><a href="https://github.com/MorganMat"><img src="https://avatars.githubusercontent.com/u/12175061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MorganMat"><b>MorganMat</b></a><br><sub>&#64;MorganMat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">493</td>
+<td align="right">492</td>
 <td><a href="https://github.com/morongoe"><img src="https://avatars.githubusercontent.com/u/50234828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morongoe"><b>MORONGOE RAKOBELI</b></a><br><sub>&#64;morongoe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">494</td>
+<td align="right">493</td>
 <td><a href="https://github.com/mosebo"><img src="https://avatars.githubusercontent.com/u/65606967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mosebo"><b>Mosebo khomari</b></a><br><sub>&#64;mosebo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mafeteng Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">495</td>
+<td align="right">494</td>
 <td><a href="https://github.com/Mpinane0901"><img src="https://avatars.githubusercontent.com/u/142808110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mpinane0901"><b>Mpinane Lehloenya</b></a><br><sub>&#64;Mpinane0901</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Ha-Thetsane, Lesia, Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">496</td>
+<td align="right">495</td>
 <td><a href="https://github.com/Mr-Chefane"><img src="https://avatars.githubusercontent.com/u/151137518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Chefane"><b>Nosi Chefane</b></a><br><sub>&#64;Mr-Chefane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">497</td>
+<td align="right">496</td>
 <td><a href="https://github.com/mtoloane"><img src="https://avatars.githubusercontent.com/u/9104232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtoloane"><b>Maboletsi</b></a><br><sub>&#64;mtoloane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">498</td>
+<td align="right">497</td>
 <td><a href="https://github.com/NaeoreiaNteso"><img src="https://avatars.githubusercontent.com/u/56740447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NaeoreiaNteso"><b>Naeoreia Nteso</b></a><br><sub>&#64;NaeoreiaNteso</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">499</td>
+<td align="right">498</td>
 <td><a href="https://github.com/neoramohlabi"><img src="https://avatars.githubusercontent.com/u/105650062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neoramohlabi"><b>Neo Ramohlabi</b></a><br><sub>&#64;neoramohlabi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">500</td>
+<td align="right">499</td>
 <td><a href="https://github.com/Nthatha"><img src="https://avatars.githubusercontent.com/u/105209896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nthatha"><b>Nthabiseng Matjama</b></a><br><sub>&#64;Nthatha</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho, Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">501</td>
+<td align="right">500</td>
 <td><a href="https://github.com/Obaidch"><img src="https://avatars.githubusercontent.com/u/8301740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Obaidch"><b>Obaid Chaudhry</b></a><br><sub>&#64;Obaidch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho, Southern Africa</sub></td>
 </tr>
 <tr>
-<td align="right">502</td>
+<td align="right">501</td>
 <td><a href="https://github.com/PearlCodes88"><img src="https://avatars.githubusercontent.com/u/262373232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PearlCodes88"><b>Pearl Codes</b></a><br><sub>&#64;PearlCodes88</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">503</td>
+<td align="right">502</td>
 <td><a href="https://github.com/PitsoTsepo"><img src="https://avatars.githubusercontent.com/u/52855020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PitsoTsepo"><b>PitsoTsepo</b></a><br><sub>&#64;PitsoTsepo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">504</td>
+<td align="right">503</td>
 <td><a href="https://github.com/polane2024"><img src="https://avatars.githubusercontent.com/u/179202467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polane2024"><b>Rapelang Polane</b></a><br><sub>&#64;polane2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">505</td>
+<td align="right">504</td>
 <td><a href="https://github.com/ra1234567890"><img src="https://avatars.githubusercontent.com/u/9319665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ra1234567890"><b>Matela Ramakhula</b></a><br><sub>&#64;ra1234567890</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">506</td>
+<td align="right">505</td>
 <td><a href="https://github.com/Rabohlale"><img src="https://avatars.githubusercontent.com/u/88054848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rabohlale"><b>Motlatsi Motebang</b></a><br><sub>&#64;Rabohlale</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">507</td>
+<td align="right">506</td>
 <td><a href="https://github.com/Ralejoe"><img src="https://avatars.githubusercontent.com/u/105015965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ralejoe"><b>Ralejoe</b></a><br><sub>&#64;Ralejoe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">508</td>
+<td align="right">507</td>
 <td><a href="https://github.com/Rorisang-Lesaoana"><img src="https://avatars.githubusercontent.com/u/101677440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rorisang-Lesaoana"><b>Rorisang-Lesaoana</b></a><br><sub>&#64;Rorisang-Lesaoana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">509</td>
+<td align="right">508</td>
 <td><a href="https://github.com/SebabatsoMohapi"><img src="https://avatars.githubusercontent.com/u/101505718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebabatsoMohapi"><b>Sebabatso Mohapi</b></a><br><sub>&#64;SebabatsoMohapi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">510</td>
+<td align="right">509</td>
 <td><a href="https://github.com/Seisa"><img src="https://avatars.githubusercontent.com/u/17270485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seisa"><b>Seisa</b></a><br><sub>&#64;Seisa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">511</td>
+<td align="right">510</td>
 <td><a href="https://github.com/Sekcee"><img src="https://avatars.githubusercontent.com/u/212369798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sekcee"><b>Tsotetsi lebetloane</b></a><br><sub>&#64;Sekcee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">512</td>
+<td align="right">511</td>
 <td><a href="https://github.com/shaki-rah"><img src="https://avatars.githubusercontent.com/u/228578417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaki-rah"><b>shaki-rah</b></a><br><sub>&#64;shaki-rah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">513</td>
+<td align="right">512</td>
 <td><a href="https://github.com/shweshwed"><img src="https://avatars.githubusercontent.com/u/15101182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shweshwed"><b>Lineo Moshoeshoe</b></a><br><sub>&#64;shweshwed</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">514</td>
+<td align="right">513</td>
 <td><a href="https://github.com/soun-co"><img src="https://avatars.githubusercontent.com/u/217081397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soun-co"><b>soun-co</b></a><br><sub>&#64;soun-co</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">515</td>
+<td align="right">514</td>
 <td><a href="https://github.com/sperg5000"><img src="https://avatars.githubusercontent.com/u/274879787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sperg5000"><b>hypersperg5000</b></a><br><sub>&#64;sperg5000</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">516</td>
+<td align="right">515</td>
 <td><a href="https://github.com/Stephen-thab"><img src="https://avatars.githubusercontent.com/u/210340596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephen-thab"><b>Stephen Thabantsho</b></a><br><sub>&#64;Stephen-thab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">517</td>
+<td align="right">516</td>
 <td><a href="https://github.com/stephenramalingoana-cloud"><img src="https://avatars.githubusercontent.com/u/288112940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenramalingoana-cloud"><b>Stephen&#95;code</b></a><br><sub>&#64;stephenramalingoana-cloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru,Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">518</td>
+<td align="right">517</td>
 <td><a href="https://github.com/tcrabele"><img src="https://avatars.githubusercontent.com/u/44209597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tcrabele"><b>tcrabele</b></a><br><sub>&#64;tcrabele</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">519</td>
+<td align="right">518</td>
 <td><a href="https://github.com/teboho-lhl"><img src="https://avatars.githubusercontent.com/u/71260348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teboho-lhl"><b>Teboho Leholi</b></a><br><sub>&#64;teboho-lhl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru - Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">520</td>
+<td align="right">519</td>
 <td><a href="https://github.com/ThabangSeola"><img src="https://avatars.githubusercontent.com/u/15607594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThabangSeola"><b>Thabang</b></a><br><sub>&#64;ThabangSeola</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">521</td>
+<td align="right">520</td>
 <td><a href="https://github.com/ThabisoLehloka"><img src="https://avatars.githubusercontent.com/u/166859328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThabisoLehloka"><b>Thabiso Lehloka</b></a><br><sub>&#64;ThabisoLehloka</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">522</td>
+<td align="right">521</td>
 <td><a href="https://github.com/TheMadala"><img src="https://avatars.githubusercontent.com/u/3524761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheMadala"><b>Relebohile Sebeso</b></a><br><sub>&#64;TheMadala</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mafeteng, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">523</td>
+<td align="right">522</td>
 <td><a href="https://github.com/Thembile8"><img src="https://avatars.githubusercontent.com/u/85041920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thembile8"><b>Thembile8</b></a><br><sub>&#64;Thembile8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">524</td>
+<td align="right">523</td>
 <td><a href="https://github.com/tholoana017"><img src="https://avatars.githubusercontent.com/u/204751285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tholoana017"><b>Tholoana017</b></a><br><sub>&#64;tholoana017</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">525</td>
+<td align="right">524</td>
 <td><a href="https://github.com/tokelofoso"><img src="https://avatars.githubusercontent.com/u/180263894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokelofoso"><b>Tokelo Foso</b></a><br><sub>&#64;tokelofoso</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">526</td>
+<td align="right">525</td>
 <td><a href="https://github.com/TRamainoane"><img src="https://avatars.githubusercontent.com/u/85021876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRamainoane"><b>T.Ramainoane</b></a><br><sub>&#64;TRamainoane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">527</td>
+<td align="right">526</td>
 <td><a href="https://github.com/tranganai"><img src="https://avatars.githubusercontent.com/u/16242840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tranganai"><b>Ranganai Turugare</b></a><br><sub>&#64;tranganai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">528</td>
+<td align="right">527</td>
 <td><a href="https://github.com/Tsepzas"><img src="https://avatars.githubusercontent.com/u/3015107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsepzas"><b>Tsepang Tlali</b></a><br><sub>&#64;Tsepzas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">529</td>
+<td align="right">528</td>
 <td><a href="https://github.com/tshepo-lang"><img src="https://avatars.githubusercontent.com/u/226079374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tshepo-lang"><b>Tsepo Leponesa</b></a><br><sub>&#64;tshepo-lang</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">530</td>
+<td align="right">529</td>
 <td><a href="https://github.com/Yvonne563"><img src="https://avatars.githubusercontent.com/u/81965934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yvonne563"><b>Yvonne</b></a><br><sub>&#64;Yvonne563</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -3739,7 +3732,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 530 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 529 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 10 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

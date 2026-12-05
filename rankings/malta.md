@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | 01 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **60** | 02 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -427,6 +427,20 @@
 <td align="right">16</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/amidos2006.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amidos2006/gym-pcgrl"><b>amidos2006/gym-pcgrl</b></a><br><sub>A package for &quot;Procedural Content Generation via Reinforcement Learning&quot; OpenAI Gym interface.</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">32</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/zeelog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeelog/android_device_xiaomi_mido"><b>zeelog/android&#95;device&#95;xiaomi&#95;mido</b></a><br><sub>Xiaomi Mido - Device Tree</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">100</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -435,7 +449,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 137 stars; 58 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 130 stars; 60 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

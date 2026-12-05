@@ -5,12 +5,12 @@
 "country": {"code":"AG","name":"Antigua & Barbuda","slug":"antigua-barbuda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":572,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":48,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":571,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":48,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":34,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNzU4Nzk5NTY=","name":"diktat","nameWithOwner":"saveourtool/diktat","url":"https://github.com/saveourtool/diktat","description":"Strict coding standard for Kotlin and a custom set of rules for detecting code smells, code style issues and bugs","stars":572,"forks":40,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2020-06-29T17:14:54Z","pushedAt":"2026-06-03T09:05:01Z","archived":false,"owner":{"login":"saveourtool","name":"Save Our Tool!","type":"Organization","url":"https://github.com/saveourtool","location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-01"}
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNzU4Nzk5NTY=","name":"diktat","nameWithOwner":"saveourtool/diktat","url":"https://github.com/saveourtool/diktat","description":"Strict coding standard for Kotlin and a custom set of rules for detecting code smells, code style issues and bugs","stars":571,"forks":40,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2020-06-29T17:14:54Z","pushedAt":"2026-06-03T09:05:01Z","archived":false,"owner":{"login":"saveourtool","name":"Save Our Tool!","type":"Organization","url":"https://github.com/saveourtool","location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "d9b22c94411671ac",
-"updatedAt": "2026-12-04T10:21:13.127Z",
-"verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"contentHash": "44ab2a88f26de2e2",
+"updatedAt": "2026-12-05T02:27:24.740Z",
+"verifiedOn": "2026-12-05",
+"generatedAt": "2026-12-05T02:27:24.740Z"
 }

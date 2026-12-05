@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 01 Dec 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **23** | 02 Dec 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-harness"><b>ericrisco/rsc-harness</b></a><br><sub>Your agent invents things because it has no memory, and can&#39;t touch your database because it has no arms. rsc is the me…</sub></td>
-<td align="right"><b>695</b></td>
-<td align="right">95</td>
+<td align="right"><b>707</b></td>
+<td align="right">97</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/jorge07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorge07/ddd-playground"><b>jorge07/ddd-playground</b></a><br><sub>Domain-Driven Design in a PHP project using Symfony</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>588</b></td>
 <td align="right">83</td>
 <td>PHP</td>
 </tr>
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
-<td align="right"><b>279</b></td>
-<td align="right">37</td>
+<td align="right"><b>288</b></td>
+<td align="right">38</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -175,6 +175,13 @@
 <td align="right">3</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/jorge07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorge07/alpine-php"><b>jorge07/alpine-php</b></a><br><sub>Multi Arch Alpine PHP Docker images. 5.6, 7{0,1,2,3,4}, 8.{1,2,3}</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">55</td>
+<td>Dockerfile</td>
+</tr>
 </tbody>
 </table>
 
@@ -183,8 +190,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 140 stars; 22 attributed candidates are tracked.
-- 45 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 131 stars; 23 attributed candidates are tracked.
+- 44 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

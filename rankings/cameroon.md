@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 01 Dec 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **29** | 02 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -52,15 +52,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/RMPR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RMPR/atbswp"><b>RMPR/atbswp</b></a><br><sub>A minimalist macro recorder</sub></td>
-<td align="right"><b>749</b></td>
+<td align="right"><b>752</b></td>
 <td align="right">91</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/dekusms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dekusms/DekuSMS-Android"><b>dekusms/DekuSMS-Android</b></a><br><sub>Android SMS app ~ Featuring E2EE, Cloud Forwarding, RMQ integrations</sub></td>
-<td align="right"><b>604</b></td>
-<td align="right">41</td>
+<td align="right"><b>606</b></td>
+<td align="right">40</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/logos-apps"><b>ln-dev7/logos-apps</b></a><br><sub>🎨 A free, open collection of 15,000+ clean SVG logos for apps, tools &amp; tech brands.</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">31</td>
+<td align="right"><b>294</b></td>
+<td align="right">32</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -203,6 +203,27 @@
 <td align="right">9</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/baimamboukar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baimamboukar/voting_system_app"><b>baimamboukar/voting&#95;system&#95;app</b></a><br><sub>E-voting system based on blockchain technology, with ethereum, flutter/dart</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">49</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/CodeBoy722.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeBoy722/ViewPager2_Transformers"><b>CodeBoy722/ViewPager2&#95;Transformers</b></a><br><sub>ViewPager2 transformers and examples for your android projects</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">17</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/rasengan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasengan-dev/rasenganjs"><b>rasengan-dev/rasenganjs</b></a><br><sub>Rasengan.js is a full-stack meta-framework for React — SSR, SSG, and a built-in backend, running anywhere from Node.js…</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">9</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,8 +232,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 141 stars; 26 attributed candidates are tracked.
-- 65 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 131 stars; 29 attributed candidates are tracked.
+- 59 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

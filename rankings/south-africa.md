@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
 
 </div>
 
@@ -275,22 +275,22 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
+<td align="right"><b>748</b></td>
+<td align="right">29</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/mvniekerk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvniekerk/tokio-cron-scheduler"><b>mvniekerk/tokio-cron-scheduler</b></a><br><sub>Schedule tasks on Tokio using cron-like annotation</sub></td>
-<td align="right"><b>744</b></td>
+<td align="right"><b>745</b></td>
 <td align="right">84</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
-<td align="right"><b>731</b></td>
-<td align="right">28</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">39</td>
 <td><img src="https://github.com/smarzban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarzban/herdr-file-viewer"><b>smarzban/herdr-file-viewer</b></a><br><sub>A git-aware, read-only file viewer for herdr. Mouse friendly, keyboard-driven TUI: tree + content pane with diffs, rend…</sub></td>
-<td align="right"><b>727</b></td>
+<td align="right"><b>731</b></td>
 <td align="right">68</td>
 <td>Rust</td>
 </tr>
@@ -312,7 +312,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/davidfraser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidfraser/pyan"><b>davidfraser/pyan</b></a> <sub>archived</sub><br><sub>pyan is a Python module that performs static analysis of Python code to determine a call dependency graph between funct…</sub></td>
 <td align="right"><b>708</b></td>
-<td align="right">128</td>
+<td align="right">127</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/tiaanduplessis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiaanduplessis/wenk"><b>tiaanduplessis/wenk</b></a><br><sub>:wink: Lightweight pure CSS tooltip for the greater good</sub></td>
-<td align="right"><b>683</b></td>
+<td align="right"><b>681</b></td>
 <td align="right">41</td>
 <td>JavaScript</td>
 </tr>
@@ -367,15 +367,15 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/darrenjacoby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darrenjacoby/intervention"><b>darrenjacoby/intervention</b></a><br><sub>WordPress plugin to configure wp-admin and application state using a single config file.</sub></td>
-<td align="right"><b>640</b></td>
+<td align="right"><b>639</b></td>
 <td align="right">47</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/ZubeidHendricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZubeidHendricks/youtube-mcp-server"><b>ZubeidHendricks/youtube-mcp-server</b></a><br><sub>MCP Server for YouTube API, enabling video management, Shorts creation, and advanced analytics</sub></td>
-<td align="right"><b>615</b></td>
-<td align="right">150</td>
+<td align="right"><b>617</b></td>
+<td align="right">149</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/tiaanduplessis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiaanduplessis/kill-port"><b>tiaanduplessis/kill-port</b></a><br><sub>❌ Kill the process running on given port</sub></td>
-<td align="right"><b>573</b></td>
+<td align="right"><b>574</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>

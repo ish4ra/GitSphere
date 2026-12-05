@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -171,14 +171,14 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/fmind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fmind/mlops-coding-course"><b>fmind/mlops-coding-course</b></a><br><sub>Learn how to create, develop, and maintain a state-of-the-art MLOps code base</sub></td>
-<td align="right"><b>749</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">131</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/AplaProject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AplaProject/go-apla"><b>AplaProject/go-apla</b></a><br><sub>A blockchain platform with a simplified programming language</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>618</b></td>
 <td align="right">89</td>
 <td>Go</td>
 </tr>
@@ -374,8 +374,8 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/pandora-analysis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pandora-analysis/pandora"><b>pandora-analysis/pandora</b></a><br><sub>Pandora is an analysis framework to discover if a file is suspicious and conveniently show the results</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">48</td>
+<td align="right"><b>290</b></td>
+<td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/TokenySolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenySolutions/T-REX"><b>TokenySolutions/T-REX</b></a> <sub>archived</sub><br><sub>T-REX is a suite of smart contracts implementing the EIP 3643 and developed by Tokeny to manage and transfer financial…</sub></td>
 <td align="right"><b>270</b></td>
-<td align="right">244</td>
+<td align="right">247</td>
 <td>Solidity</td>
 </tr>
 <tr>
@@ -437,8 +437,8 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/eurostat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eurostat/searoute"><b>eurostat/searoute</b></a><br><sub>Compute shortest maritime routes between ports</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">46</td>
+<td align="right"><b>255</b></td>
+<td align="right">47</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 116 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 122 attributed candidates are tracked.
 - 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **367** | 25 Nov 2026 | <a href="../../data/developers/BB.json">JSON</a> |
+| 🟡 Provisional | **367** | 26 Nov 2026 | <a href="../../data/developers/BB.json">JSON</a> |
 
 </div>
 
@@ -632,17 +632,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/Taggs"><img src="https://avatars.githubusercontent.com/u/477924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taggs"><b>Neil Taggart</b></a><br><sub>&#64;Taggs</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">8</td>
+<td><sub>(London &#124;&#124; Barbados) &amp;&amp; Cloud</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/JazzDev26"><img src="https://avatars.githubusercontent.com/u/93969576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JazzDev26"><b>Jasmine Greene</b></a><br><sub>&#64;JazzDev26</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/Taggs"><img src="https://avatars.githubusercontent.com/u/477924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taggs"><b>Neil Taggart</b></a><br><sub>&#64;Taggs</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>(London &#124;&#124; Barbados) &amp;&amp; Cloud</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>

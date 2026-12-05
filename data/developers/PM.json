@@ -5,7 +5,7 @@
 "country": {"code":"PM","name":"St. Pierre & Miquelon","slug":"st-pierre-miquelon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":24,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":24,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":22,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjY2Mzg1ODM3","login":"Sduruty","name":"Sandie DURUTY","url":"https://github.com/Sduruty","avatarUrl":"https://avatars.githubusercontent.com/u/66385837?s=80&v=4","followers":0,"publicRepos":15,"location":"Saint-Pierre, Saint-Pierre & Miquelon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"MDQ6VXNlcjEwNDkzMzI2","login":"netviolet","name":null,"url":"https://github.com/netviolet","avatarUrl":"https://avatars.githubusercontent.com/u/10493326?s=80&v=4","followers":0,"publicRepos":14,"location":"Saint-Pierre-et-Miquelon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
@@ -32,8 +32,8 @@
   {"rank":23,"id":"MDQ6VXNlcjgyNDUzNzg3","login":"Yann-BC","name":null,"url":"https://github.com/Yann-BC","avatarUrl":"https://avatars.githubusercontent.com/u/82453787?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Pierre et Miquelon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-28"},
   {"rank":24,"id":"MDQ6VXNlcjkxMTY5Mzk5","login":"Zax975","name":"✘avier DETCHEVERRY","url":"https://github.com/Zax975","avatarUrl":"https://avatars.githubusercontent.com/u/91169399?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Pierre et Miquelon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-28"}
 ],
-"contentHash": "68137e0bcff5895e",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "c366b761b3f87417",
+"updatedAt": "2026-12-05T02:27:24.740Z",
 "verifiedOn": "2026-11-28",
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-05T02:27:24.740Z"
 }

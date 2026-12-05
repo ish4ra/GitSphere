@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleksaMCode"><b>Aleksa Majkić</b></a><br><sub>&#64;AleksaMCode</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">50</td>
 <td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
 </tr>
@@ -1059,45 +1059,45 @@
 </tr>
 <tr>
 <td align="right">149</td>
+<td><a href="https://github.com/SafetImamovic"><img src="https://avatars.githubusercontent.com/u/115734903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SafetImamovic"><b>Safet</b></a><br><sub>&#64;SafetImamovic</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">29</td>
+<td><sub>Bosnia &amp; Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">150</td>
 <td><a href="https://github.com/HarunD"><img src="https://avatars.githubusercontent.com/u/1745359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HarunD"><b>Harun Đulić</b></a><br><sub>&#64;HarunD</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">24</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">151</td>
 <td><a href="https://github.com/AdnanCutura"><img src="https://avatars.githubusercontent.com/u/32223063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdnanCutura"><b>Adnan Čutura</b></a><br><sub>&#64;AdnanCutura</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">10</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><a href="https://github.com/drlatech"><img src="https://avatars.githubusercontent.com/u/2741641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drlatech"><b>Drazen Lazarevic</b></a><br><sub>&#64;drlatech</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">58</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/mapokapo"><img src="https://avatars.githubusercontent.com/u/47316453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mapokapo"><b>Leo Petrović</b></a><br><sub>&#64;mapokapo</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">44</td>
 <td><sub>Mostar, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/kiselitza"><img src="https://avatars.githubusercontent.com/u/7204201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiselitza"><b>Aldin Kiselica</b></a><br><sub>&#64;kiselitza</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">35</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">154</td>
-<td><a href="https://github.com/SafetImamovic"><img src="https://avatars.githubusercontent.com/u/115734903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SafetImamovic"><b>Safet</b></a><br><sub>&#64;SafetImamovic</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">29</td>
-<td><sub>Bosnia &amp; Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">155</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -100,17 +100,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/visualkeras"><b>paulgavrikov/visualkeras</b></a><br><sub>Visualkeras is a Python package to help visualize Keras (either standalone or included in TensorFlow) neural network ar…</sub></td>
-<td align="right"><b>663</b></td>
-<td align="right">77</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><img src="https://github.com/zaidalyafeai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaidalyafeai/ml-projects"><b>zaidalyafeai/ml-projects</b></a><br><sub>Implementation of web friendly ML models using TensorFlow.js. pix2pix, face segmentation, fast style transfer and many…</sub></td>
 <td align="right"><b>662</b></td>
 <td align="right">252</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/visualkeras"><b>paulgavrikov/visualkeras</b></a><br><sub>Visualkeras is a Python package to help visualize Keras (either standalone or included in TensorFlow) neural network ar…</sub></td>
+<td align="right"><b>662</b></td>
+<td align="right">77</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -129,14 +129,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/xlmnxp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xlmnxp/blue-recorder"><b>xlmnxp/blue-recorder</b></a><br><sub>Simple Screen Recorder written in Rust based on Green Recorder</sub></td>
-<td align="right"><b>600</b></td>
+<td align="right"><b>599</b></td>
 <td align="right">31</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/KarimEbrahemAbdelaziz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu"><b>KarimEbrahemAbdelaziz/SwiftyMenu</b></a><br><sub>Simple and Elegant Drop down menu for iOS 🔥💥</sub></td>
-<td align="right"><b>579</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">57</td>
 <td>Swift</td>
 </tr>
@@ -338,24 +338,24 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/Mosaibah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mosaibah/oreilly-ingest"><b>Mosaibah/oreilly-ingest</b></a><br><sub>Oreilly Downloader (PDF, EPUB, Markdown, JSON, Text)</sub></td>
+<td align="right"><b>294</b></td>
+<td align="right">71</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/drmakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drmakerr/DrPasswords"><b>drmakerr/DrPasswords</b></a><br><sub>Open-source physical password manager built with ESP32-S3 with HID typing and TOTP support.</sub></td>
-<td align="right"><b>292</b></td>
+<td align="right"><b>293</b></td>
 <td align="right">48</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/AzizAK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzizAK/react-native-detector"><b>AzizAK/react-native-detector</b></a><br><sub>a screenshot detector for react native</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/Mosaibah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mosaibah/oreilly-ingest"><b>Mosaibah/oreilly-ingest</b></a><br><sub>Oreilly Downloader (PDF, EPUB, Markdown, JSON, Text)</sub></td>
-<td align="right"><b>290</b></td>
-<td align="right">72</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 112 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 153 stars; 119 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

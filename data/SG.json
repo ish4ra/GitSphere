@@ -5,7 +5,7 @@
 "country": {"code":"SG","name":"Singapore","slug":"singapore"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":6209,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":131,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":109,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":6209,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":130,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":109,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyOTkzNTQyMDc=","name":"rustdesk","nameWithOwner":"rustdesk/rustdesk","url":"https://github.com/rustdesk/rustdesk","description":"An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.","stars":132760,"forks":21593,"primaryLanguage":"Rust","license":{"spdxId":"AGPL-3.0"},"createdAt":"2020-09-28T15:36:08Z","pushedAt":"2026-12-02T14:30:53Z","archived":false,"owner":{"login":"rustdesk","name":"RustDesk","type":"User","url":"https://github.com/rustdesk","location":"Singapore","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOL5OWWw","name":"crawl4ai","nameWithOwner":"unclecode/crawl4ai","url":"https://github.com/unclecode/crawl4ai","description":"Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this…","stars":88382,"forks":9233,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2024-05-09T09:48:50Z","pushedAt":"2026-11-30T11:27:36Z","archived":false,"owner":{"login":"unclecode","name":"UncleCode","type":"User","url":"https://github.com/unclecode","location":"Singapore","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOKQtbxA","name":"node-ws","nameWithOwner":"eooce/node-ws","url":"https://github.com/eooce/node-ws","description":"基于serverless实现的vless+trojan+shadowsocks+vmess四协议 + Telegram webproxy，无内核，node环境通用项目","stars":6244,"forks":10086,"primaryLanguage":"HTML","license":{"spdxId":"GPL-3.0"},"createdAt":"2023-09-07T17:57:56Z","pushedAt":"2026-10-11T10:51:37Z","archived":false,"owner":{"login":"eooce","name":"老王","type":"User","url":"https://github.com/eooce","location":"Singapore","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":100,"id":"R_kgDONxkjBA","name":"agents","nameWithOwner":"cloudflare/agents","url":"https://github.com/cloudflare/agents","description":"Build and deploy AI Agents on Cloudflare","stars":6209,"forks":886,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-01-29T23:14:04Z","pushedAt":"2026-12-02T16:09:33Z","archived":false,"owner":{"login":"cloudflare","name":"Cloudflare","type":"Organization","url":"https://github.com/cloudflare","location":"San Francisco, London, Austin, Lisbon, Singapore","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"}
 ],
-"contentHash": "d7096da63d94ed2b",
-"updatedAt": "2026-12-02T16:22:57.579Z",
+"contentHash": "adebab694075d9ad",
+"updatedAt": "2026-12-05T02:27:24.740Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-02T16:22:57.579Z"
+"generatedAt": "2026-12-05T02:27:24.740Z"
 }

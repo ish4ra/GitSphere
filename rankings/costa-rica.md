@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 01 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **49** | 02 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/crsolver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crsolver/claude-pxl"><b>crsolver/claude-pxl</b></a></td>
-<td align="right"><b>753</b></td>
-<td align="right">100</td>
+<td align="right"><b>761</b></td>
+<td align="right">102</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/mas-talento"><b>Klerith/mas-talento</b></a><br><sub>Repositorio con las hojas de atajo y presentaciones de mis cursos</sub></td>
-<td align="right"><b>750</b></td>
+<td align="right"><b>751</b></td>
 <td align="right">206</td>
 <td>JavaScript</td>
 </tr>
@@ -164,14 +164,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/skylartaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skylartaylor/gbos-vm"><b>skylartaylor/gbos-vm</b></a><br><sub>Run Googlebook OS in a GPU-accelerated VM on Apple Silicon Macs</sub></td>
-<td align="right"><b>271</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/nest-heroes-backend"><b>Klerith/nest-heroes-backend</b></a></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>260</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -336,6 +336,34 @@
 <td align="right">25</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/maikol-solis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maikol-solis/trajectory_distance"><b>maikol-solis/trajectory&#95;distance</b></a></td>
+<td align="right"><b>136</b></td>
+<td align="right">40</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/vscode-course"><b>Klerith/vscode-course</b></a><br><sub>Este es el repositorio para el curso de VSCode</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">100</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/dart-introduccion"><b>Klerith/dart-introduccion</b></a></td>
+<td align="right"><b>130</b></td>
+<td align="right">92</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/vugar005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vugar005/ngx-awesome-uploader"><b>vugar005/ngx-awesome-uploader</b></a> <sub>archived</sub><br><sub>Angular Library for uploading files with many features</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">34</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -344,7 +372,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 137 stars; 45 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 130 stars; 49 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

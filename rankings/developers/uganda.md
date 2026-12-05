@@ -303,17 +303,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/SekibaalaMark"><img src="https://avatars.githubusercontent.com/u/183920047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SekibaalaMark"><b>Sekibaala Mark</b></a><br><sub>&#64;SekibaalaMark</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">74</td>
-<td><sub>Kampala</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/Ronlin1"><img src="https://avatars.githubusercontent.com/u/66623378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ronlin1"><b>Ronnie Atuhaire</b></a><br><sub>&#64;Ronlin1</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">518</td>
 <td><sub>Kampala, Uganda &gt;&gt;&gt;&gt; Virtual World</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/SekibaalaMark"><img src="https://avatars.githubusercontent.com/u/183920047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SekibaalaMark"><b>Sekibaala Mark</b></a><br><sub>&#64;SekibaalaMark</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">74</td>
+<td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -324,17 +324,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/Hussseinkizz"><img src="https://avatars.githubusercontent.com/u/59565430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hussseinkizz"><b>Hussein Kizz ★</b></a><br><sub>&#64;Hussseinkizz</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">196</td>
+<td><sub>Kampala Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/jokamjohn"><img src="https://avatars.githubusercontent.com/u/8848097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jokamjohn"><b>John Kagga</b></a><br><sub>&#64;jokamjohn</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">291</td>
 <td><sub>Kampala, Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/Hussseinkizz"><img src="https://avatars.githubusercontent.com/u/59565430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hussseinkizz"><b>Hussein Kizz ★</b></a><br><sub>&#64;Hussseinkizz</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">196</td>
-<td><sub>Kampala Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

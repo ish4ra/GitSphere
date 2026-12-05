@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 27 Nov 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
+| 🟢 Published | **28** | 28 Nov 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
 
 </div>
 
@@ -62,8 +62,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Saatine"><img src="https://avatars.githubusercontent.com/u/186585855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saatine"><b>Satine</b></a><br><sub>&#64;Saatine · 0 followers</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">156</td>
+<td align="right"><b>209</b></td>
+<td align="right">205</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -281,11 +281,11 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Measured:** 61 of 61 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 11 of 13 in round 1.
+- **Location discovery:** round completed 05 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

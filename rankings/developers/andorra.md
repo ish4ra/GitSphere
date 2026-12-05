@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **496** | 25 Nov 2026 | <a href="../../data/developers/AD.json">JSON</a> |
+| 🟡 Provisional | **496** | 26 Nov 2026 | <a href="../../data/developers/AD.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>275</b></td>
 <td align="right">52</td>
 <td><sub>Andorra</sub></td>
 </tr>

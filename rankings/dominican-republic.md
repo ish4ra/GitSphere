@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 01 Dec 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **39** | 02 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -280,6 +280,20 @@
 <td align="right">15</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/thacuber2a03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thacuber2a03/BlockDate"><b>thacuber2a03/BlockDate</b></a> <sub>archived</sub><br><sub>A random tetrimino game made for the Playdate console.</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">11</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/checkboxes.js"><b>rmariuzzo/checkboxes.js</b></a><br><sub>☑️ A jQuery plugin that gives you nice powers over your checkboxes.</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">21</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -288,8 +302,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 137 stars; 37 attributed candidates are tracked.
-- 27 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 133 stars; 39 attributed candidates are tracked.
+- 18 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

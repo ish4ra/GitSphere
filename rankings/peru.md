@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/elliotgaramendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elliotgaramendi/learning-git"><b>elliotgaramendi/learning-git</b></a><br><sub>Linea de aprendizaje de Git desde 0.</sub></td>
-<td align="right"><b>678</b></td>
+<td align="right"><b>679</b></td>
 <td align="right">156</td>
 <td>HTML</td>
 </tr>
@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/DeluxeAlonso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeluxeAlonso/UpcomingMovies"><b>DeluxeAlonso/UpcomingMovies</b></a><br><sub>Movies app written in Swift 5 using the TMDb API and demonstrating Clean Architecture, Dependency Injection, MVVM and C…</sub></td>
 <td align="right"><b>595</b></td>
-<td align="right">70</td>
+<td align="right">69</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -366,17 +366,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 9-billion-parameter language model running on a PS4 GPU. Offline.</sub></td>
+<td align="right"><b>294</b></td>
+<td align="right">43</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/csaybar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csaybar/EEwPython"><b>csaybar/EEwPython</b></a><br><sub>A series of Jupyter notebook to learn Google Earth Engine with Python</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">125</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 9-billion-parameter language model running on a PS4 GPU. Offline.</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">42</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/escueladigital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/escueladigital/EDgrid"><b>escueladigital/EDgrid</b></a><br><sub>CSS/Sass library for responsive layouts &#124; Libreria CSS/Sass para construir layouts responsive</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">165</td>
 <td>CSS</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 139 stars; 101 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 139 stars; 110 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

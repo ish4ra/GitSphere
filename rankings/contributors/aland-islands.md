@@ -34,33 +34,42 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/mareerray"><img src="https://avatars.githubusercontent.com/u/61106679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareerray"><b>Mayuree Reunsati</b></a><br><sub>&#64;mareerray · 17 followers</sub></td>
-<td align="right"><b>1,116</b></td>
-<td align="right">967</td>
-<td align="right">125</td>
+<td><a href="https://github.com/DanielssonThomas"><img src="https://avatars.githubusercontent.com/u/69715206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielssonThomas"><b>Thomas Danielsson</b></a><br><sub>&#64;DanielssonThomas · 6 followers</sub></td>
+<td align="right"><b>1,339</b></td>
+<td align="right">675</td>
+<td align="right">320</td>
+<td align="right">14</td>
+<td align="right">325</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td><a href="https://github.com/mareerray"><img src="https://avatars.githubusercontent.com/u/61106679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareerray"><b>Mayuree Reunsati</b></a><br><sub>&#64;mareerray · 16 followers</sub></td>
+<td align="right"><b>1,195</b></td>
+<td align="right">1,043</td>
+<td align="right">127</td>
 <td align="right">7</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
-<td><a href="https://github.com/hosynS"><img src="https://avatars.githubusercontent.com/u/66473521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hosynS"><b>S.Hussain</b></a><br><sub>&#64;hosynS · 15 followers</sub></td>
-<td align="right"><b>887</b></td>
-<td align="right">857</td>
+<td align="right">4</td>
+<td><a href="https://github.com/hosynS"><img src="https://avatars.githubusercontent.com/u/66473521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hosynS"><b>S.Hussain</b></a><br><sub>&#64;hosynS · 14 followers</sub></td>
+<td align="right"><b>867</b></td>
+<td align="right">837</td>
 <td align="right">2</td>
 <td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/JerryMalmstrom"><img src="https://avatars.githubusercontent.com/u/22030707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerryMalmstrom"><b>Jerry Malmström</b></a><br><sub>&#64;JerryMalmstrom · 3 followers</sub></td>
-<td align="right"><b>615</b></td>
-<td align="right">311</td>
-<td align="right">87</td>
-<td align="right">81</td>
+<td align="right"><b>626</b></td>
+<td align="right">315</td>
+<td align="right">90</td>
+<td align="right">85</td>
 <td align="right">132</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/rutinerad"><img src="https://avatars.githubusercontent.com/u/2293981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rutinerad"><b>Samuel Lindblom</b></a><br><sub>&#64;rutinerad · 0 followers</sub></td>
 <td align="right"><b>600</b></td>
 <td align="right">308</td>
@@ -69,7 +78,7 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/kejpa"><img src="https://avatars.githubusercontent.com/u/70717865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kejpa"><b>Kjell Hansen</b></a><br><sub>&#64;kejpa · 1 followers</sub></td>
 <td align="right"><b>558</b></td>
 <td align="right">461</td>
@@ -78,40 +87,31 @@
 <td align="right">22</td>
 </tr>
 <tr>
-<td align="right">7</td>
-<td><a href="https://github.com/DanielssonThomas"><img src="https://avatars.githubusercontent.com/u/69715206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielssonThomas"><b>Thomas Danielsson</b></a><br><sub>&#64;DanielssonThomas · 6 followers</sub></td>
-<td align="right"><b>503</b></td>
-<td align="right">49</td>
-<td align="right">205</td>
-<td align="right">7</td>
-<td align="right">237</td>
-</tr>
-<tr>
 <td align="right">8</td>
-<td><a href="https://github.com/karusmari"><img src="https://avatars.githubusercontent.com/u/180261400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karusmari"><b>Maris Karu</b></a><br><sub>&#64;karusmari · 9 followers</sub></td>
-<td align="right"><b>392</b></td>
-<td align="right">339</td>
-<td align="right">16</td>
-<td align="right">17</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/fannielf"><img src="https://avatars.githubusercontent.com/u/180291451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fannielf"><b>Fanni Vesanen</b></a><br><sub>&#64;fannielf · 9 followers</sub></td>
-<td align="right"><b>381</b></td>
-<td align="right">262</td>
-<td align="right">43</td>
-<td align="right">22</td>
+<td align="right"><b>350</b></td>
+<td align="right">243</td>
+<td align="right">38</td>
+<td align="right">20</td>
 <td align="right">47</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/pheimdah"><img src="https://avatars.githubusercontent.com/u/10982192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pheimdah"><b>Patrik Heimdahl</b></a><br><sub>&#64;pheimdah · 3 followers</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">347</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/karusmari"><img src="https://avatars.githubusercontent.com/u/180261400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karusmari"><b>Maris Karu</b></a><br><sub>&#64;karusmari · 9 followers</sub></td>
+<td align="right"><b>251</b></td>
+<td align="right">210</td>
+<td align="right">9</td>
+<td align="right">15</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -525,7 +525,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 110 of 111 discovered developers (1 awaiting measurement).
+- **Measured:** 111 of 111 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 13 of 33 in round 1.

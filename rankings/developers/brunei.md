@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **350** | 25 Nov 2026 | <a href="../../data/developers/BN.json">JSON</a> |
+| 🟡 Provisional | **350** | 26 Nov 2026 | <a href="../../data/developers/BN.json">JSON</a> |
 
 </div>
 
@@ -1866,7 +1866,7 @@
 <td align="right">264</td>
 <td><a href="https://github.com/chriswalker-afk"><img src="https://avatars.githubusercontent.com/u/260836996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chriswalker-afk"><b>Christopher Stephen Walker</b></a><br><sub>&#64;chriswalker-afk</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">27</td>
+<td align="right">32</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>

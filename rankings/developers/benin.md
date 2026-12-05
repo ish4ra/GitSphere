@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 27 Nov 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
+| 🟡 Provisional | **22** | 28 Nov 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
 
 </div>
 
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><a href="https://github.com/ChafikHadjAbdouRazack"><img src="https://avatars.githubusercontent.com/u/24951221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChafikHadjAbdouRazack"><b>Chafik HADJ ABDOU RAZACK</b></a><br><sub>&#64;ChafikHadjAbdouRazack</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>

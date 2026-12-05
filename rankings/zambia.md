@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 01 Dec 2026 | <a href="../data/ZM.json">JSON</a> |
+| 🟡 Provisional | **6** | 03 Dec 2026 | <a href="../data/ZM.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/ritchiemwewa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ritchiemwewa/thedevilseye"><b>ritchiemwewa/thedevilseye</b></a><br><sub>An osint tool that uses Ahmia.fi to get hidden services and descriptions that match with the users query.</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">34</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ritchiemwewa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ritchiemwewa/oxdork"><b>ritchiemwewa/oxdork</b></a> <sub>archived</sub><br><sub>Google dorking tool</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">30</td>
 <td>Python</td>
 </tr>
@@ -72,7 +72,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 151 stars; 6 attributed candidates are tracked.
-- 68 multi-repository owners are queued for expansion.
+- 60 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

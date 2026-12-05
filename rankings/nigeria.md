@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -213,14 +213,14 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/davidakpele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidakpele/wifi-densepose"><b>davidakpele/wifi-densepose</b></a><br><sub>Production-ready implementation of InvisPose - a revolutionary WiFi-based dense human pose estimation system that enabl…</sub></td>
-<td align="right"><b>714</b></td>
+<td align="right"><b>718</b></td>
 <td align="right">215</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/amirsanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirsanni/Video-Call-App-NodeJS"><b>amirsanni/Video-Call-App-NodeJS</b></a><br><sub>A conference call implementation using WebRTC, Socket.io and Node.js</sub></td>
-<td align="right"><b>699</b></td>
+<td align="right"><b>700</b></td>
 <td align="right">360</td>
 <td>JavaScript</td>
 </tr>
@@ -228,7 +228,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/CommunityPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CommunityPro/portfolio-html"><b>CommunityPro/portfolio-html</b></a><br><sub>🌍 Open source portfolio template built with plain Html, CSS and JavaScript for developers to create their portfolio we…</sub></td>
 <td align="right"><b>672</b></td>
-<td align="right">300</td>
+<td align="right">301</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -240,23 +240,23 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/thecodearcher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodearcher/limen"><b>thecodearcher/limen</b></a><br><sub>Modern, composable authentication for Go</sub></td>
+<td align="right"><b>598</b></td>
+<td align="right">29</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/eadwinCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eadwinCode/django-ninja-extra"><b>eadwinCode/django-ninja-extra</b></a><br><sub>Django Ninja Extra - Class-Based Utility and more for Django Ninja(Fast Django REST framework)</sub></td>
 <td align="right"><b>596</b></td>
 <td align="right">60</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><img src="https://github.com/thecodearcher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodearcher/limen"><b>thecodearcher/limen</b></a><br><sub>Modern, composable authentication for Go</sub></td>
-<td align="right"><b>592</b></td>
-<td align="right">29</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">34</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V4"><b>DavidCyrilTech/Anita-V4</b></a><br><sub>Powered by David Cyril Tech</sub></td>
 <td align="right"><b>586</b></td>
-<td align="right">1,800</td>
+<td align="right">1,799</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -486,7 +486,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/davepartner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davepartner/pmanager"><b>davepartner/pmanager</b></a><br><sub>A project management system built using laravel. Watch full video here</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">101</td>
 <td>PHP</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 174 stars; 127 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 174 stars; 138 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

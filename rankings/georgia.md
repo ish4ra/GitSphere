@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/DuckDB.NET"><b>Giorgi/DuckDB.NET</b></a><br><sub>Bindings and ADO.NET Provider for DuckDB</sub></td>
-<td align="right"><b>730</b></td>
+<td align="right"><b>732</b></td>
 <td align="right">97</td>
 <td>C#</td>
 </tr>
@@ -199,14 +199,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/RtlZeroMemory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RtlZeroMemory/Rezi"><b>RtlZeroMemory/Rezi</b></a><br><sub>Build TypeScript TUI backed by fast native rendering engine</sub></td>
-<td align="right"><b>678</b></td>
+<td align="right"><b>676</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/watscho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watscho/express-mongodb-rest-api-boilerplate"><b>watscho/express-mongodb-rest-api-boilerplate</b></a><br><sub>A boilerplate for Node.js apps / Rest API / Authentication from scratch - express, mongodb (mongoose). Typescript</sub></td>
-<td align="right"><b>650</b></td>
+<td align="right"><b>651</b></td>
 <td align="right">87</td>
 <td>TypeScript</td>
 </tr>
@@ -220,36 +220,36 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Nikita-Filonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nikita-Filonov/ai-review"><b>Nikita-Filonov/ai-review</b></a><br><sub>🚀 AI-powered code review tool for GitHub, GitLab, Bitbucket Cloud, Bitbucket Server, Azure DevOps and Gitea — built wi…</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>621</b></td>
 <td align="right">105</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/Talkify"><b>tornikegomareli/Talkify</b></a><br><sub>Lightning-fast, free, local first voice dictation for macOS with on-device transcription</sub></td>
+<td align="right"><b>601</b></td>
+<td align="right">41</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/create-react-library"><b>DimiMikadze/create-react-library</b></a><br><sub>React NPM library starter kit based on Facebook&#39;s create react app</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/Talkify"><b>tornikegomareli/Talkify</b></a><br><sub>Lightning-fast, free, local first voice dictation for macOS with on-device transcription</sub></td>
-<td align="right"><b>599</b></td>
-<td align="right">41</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">32</td>
 <td><img src="https://github.com/awarebayes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awarebayes/RecNN"><b>awarebayes/RecNN</b></a><br><sub>Reinforced Recommendation toolkit built around pytorch 1.7</sub></td>
-<td align="right"><b>590</b></td>
-<td align="right">112</td>
+<td align="right"><b>589</b></td>
+<td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-server"><b>h-mdm/hmdm-server</b></a><br><sub>Mobile Device Management System for Android: web control panel. Manage Android devices, install and update apps, get de…</sub></td>
 <td align="right"><b>574</b></td>
-<td align="right">276</td>
+<td align="right">277</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 188 stars; 127 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 188 stars; 133 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElijahMwambazi"><b>Elijahhhh</b></a><br><sub>&#64;ElijahMwambazi</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">26</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
@@ -338,23 +338,23 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/Joebbrien"><img src="https://avatars.githubusercontent.com/u/17196342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joebbrien"><b>Joebbrien</b></a><br><sub>&#64;Joebbrien</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">25</td>
+<td><sub>Lusaka, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/JacobChikwanda"><img src="https://avatars.githubusercontent.com/u/92438604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacobChikwanda"><b>Jacob Chikwanda</b></a><br><sub>&#64;JacobChikwanda</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">14</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Chizzoz"><img src="https://avatars.githubusercontent.com/u/17289498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chizzoz"><b>Chizzo Cheese</b></a><br><sub>&#64;Chizzoz</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">52</td>
-<td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/Joebbrien"><img src="https://avatars.githubusercontent.com/u/17196342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joebbrien"><b>Joebbrien</b></a><br><sub>&#64;Joebbrien</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">25</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
@@ -1768,7 +1768,7 @@
 <td align="right">250</td>
 <td><a href="https://github.com/Obito324HX"><img src="https://avatars.githubusercontent.com/u/213754325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Obito324HX"><b>Cletus Bwalya</b></a><br><sub>&#64;Obito324HX</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>

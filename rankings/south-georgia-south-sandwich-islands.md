@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 01 Dec 2026 | <a href="../data/GS.json">JSON</a> |
+| 🟡 Provisional | **2** | 03 Dec 2026 | <a href="../data/GS.json">JSON</a> |
 
 </div>
 

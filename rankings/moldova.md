@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **53** | 01 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **53** | 02 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/bussin"><b>face-hh/bussin</b></a><br><sub>An esolang in TypeScript, for heaven&#39;s sake.</sub></td>
-<td align="right"><b>603</b></td>
+<td align="right"><b>604</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
@@ -219,24 +219,24 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/fextify"><b>face-hh/fextify</b></a><br><sub>A simple text editor written in Rust using Tauri, inspired by Obsidian.</sub></td>
+<td align="right"><b>252</b></td>
+<td align="right">23</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/ebs-integrator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebs-integrator/ebs-design"><b>ebs-integrator/ebs-design</b></a><br><sub>A React-based UI toolkit for enterprise grade applications</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/lyntr"><b>face-hh/lyntr</b></a> <sub>archived</sub><br><sub>Micro-blogging social media - with an IQ test. https://lyntr.com</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">63</td>
 <td>Svelte</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/fextify"><b>face-hh/fextify</b></a><br><sub>A simple text editor written in Rust using Tauri, inspired by Obsidian.</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">22</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -401,7 +401,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 140 stars; 53 attributed candidates are tracked.
-- 8 multi-repository owners are queued for expansion.
+- 3 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

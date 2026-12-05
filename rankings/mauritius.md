@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 01 Dec 2026 | <a href="../data/MU.json">JSON</a> |
+| 🟡 Provisional | **22** | 02 Dec 2026 | <a href="../data/MU.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Cybersecurity-Roadmap"><b>thatstraw/Cybersecurity-Roadmap</b></a></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>740</b></td>
 <td align="right">67</td>
 <td>—</td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Upscaler-Tensorrt"><b>yuvraj108c/ComfyUI-Upscaler-Tensorrt</b></a><br><sub>2-4x faster ComfyUI Image Upscaling using Tensorrt ⚡</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>

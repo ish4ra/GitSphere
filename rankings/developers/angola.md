@@ -178,14 +178,14 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/eliezerantonio"><img src="https://avatars.githubusercontent.com/u/47981638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliezerantonio"><b>Eliezer António</b></a><br><sub>&#64;eliezerantonio</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">199</td>
+<td align="right"><b>133</b></td>
+<td align="right">201</td>
 <td><sub>Angola-Huíla</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Margarida-Andre"><img src="https://avatars.githubusercontent.com/u/49066735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Margarida-Andre"><b>Margarida André</b></a><br><sub>&#64;Margarida-Andre</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">33</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>

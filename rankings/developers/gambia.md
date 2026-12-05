@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **421** | 25 Nov 2026 | <a href="../../data/developers/GM.json">JSON</a> |
+| 🟡 Provisional | **421** | 26 Nov 2026 | <a href="../../data/developers/GM.json">JSON</a> |
 
 </div>
 
@@ -1264,7 +1264,7 @@
 <td align="right">178</td>
 <td><a href="https://github.com/silkysingz94-oss"><img src="https://avatars.githubusercontent.com/u/345361927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silkysingz94-oss"><b>Ansu Singhateh</b></a><br><sub>&#64;silkysingz94-oss</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">118</td>
+<td align="right">132</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>

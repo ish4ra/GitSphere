@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **590** | 25 Nov 2026 | <a href="../../data/developers/BT.json">JSON</a> |
+| 🟡 Provisional | **590** | 26 Nov 2026 | <a href="../../data/developers/BT.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Joi"><img src="https://avatars.githubusercontent.com/u/19930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joi"><b>Joi Ito</b></a><br><sub>&#64;Joi</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">49</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
@@ -226,24 +226,24 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Ugyenjigmerangdrel"><img src="https://avatars.githubusercontent.com/u/53612211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ugyenjigmerangdrel"><b>Ugyen Jigme Rangdrel</b></a><br><sub>&#64;Ugyenjigmerangdrel</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">44</td>
+<td><sub>Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/sangaywangchuk"><img src="https://avatars.githubusercontent.com/u/63005074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangaywangchuk"><b>Sangay Wangchuk</b></a><br><sub>&#64;sangaywangchuk</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">23</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/tshewang-rinzin"><img src="https://avatars.githubusercontent.com/u/6223163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tshewang-rinzin"><b>Tshewang Rinzin</b></a><br><sub>&#64;tshewang-rinzin</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">19</td>
 <td><sub>Thimphu, Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/Ugyenjigmerangdrel"><img src="https://avatars.githubusercontent.com/u/53612211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ugyenjigmerangdrel"><b>Ugyen Jigme Rangdrel</b></a><br><sub>&#64;Ugyenjigmerangdrel</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">44</td>
-<td><sub>Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

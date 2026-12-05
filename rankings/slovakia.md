@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/SK.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/SK.json">JSON</a> |
 
 </div>
 
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/Kin69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kin69/Athena"><b>Kin69/Athena</b></a><br><sub>Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devic…</sub></td>
-<td align="right"><b>754</b></td>
+<td align="right"><b>756</b></td>
 <td align="right">45</td>
 <td>Kotlin</td>
 </tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Dialer"><b>SimpleMobileTools/Simple-Dialer</b></a><br><sub>A handy phone call manager with phonebook, number blocking and multi-SIM support</sub></td>
-<td align="right"><b>700</b></td>
+<td align="right"><b>701</b></td>
 <td align="right">276</td>
 <td>Kotlin</td>
 </tr>
@@ -318,14 +318,14 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/NightMean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightMean/OlliteRT"><b>NightMean/OlliteRT</b></a><br><sub>Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source</sub></td>
-<td align="right"><b>663</b></td>
-<td align="right">100</td>
+<td align="right"><b>665</b></td>
+<td align="right">101</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/kinetics"><b>ckissi/kinetics</b></a><br><sub>A library of interface animations built on spring physics instead of fixed-duration easing.</sub></td>
-<td align="right"><b>650</b></td>
+<td align="right"><b>651</b></td>
 <td align="right">63</td>
 <td>HTML</td>
 </tr>
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Clock"><b>SimpleMobileTools/Simple-Clock</b></a><br><sub>Combination of a beautiful clock with widget, alarm, stopwatch &amp; timer, no ads</sub></td>
 <td align="right"><b>626</b></td>
-<td align="right">228</td>
+<td align="right">227</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -374,22 +374,22 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/mrshu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrshu/github-statuses"><b>mrshu/github-statuses</b></a><br><sub>The &quot;Missing GitHub Status Page&quot; -- a Flat Data attempt at historically documenting GitHub statuses</sub></td>
-<td align="right"><b>580</b></td>
+<td align="right"><b>581</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/oliver-kriska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliver-kriska/claude-elixir-phoenix"><b>oliver-kriska/claude-elixir-phoenix</b></a><br><sub>Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integrat…</sub></td>
-<td align="right"><b>579</b></td>
-<td align="right">45</td>
+<td align="right"><b>580</b></td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/scholtzm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scholtzm/awesome-steam"><b>scholtzm/awesome-steam</b></a><br><sub>😎 A curated list of packages and resources regarding Steam development</sub></td>
 <td align="right"><b>576</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td>—</td>
 </tr>
 <tr>

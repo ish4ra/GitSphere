@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 01 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **41** | 02 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/maxsteeel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxsteeel/nomount"><b>maxsteeel/nomount</b></a><br><sub>NoMount is a VFS (Virtual File System) path redirection framework for Android kernels.</sub></td>
-<td align="right"><b>778</b></td>
+<td align="right"><b>791</b></td>
 <td align="right">102</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mardous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mardous/BoomingMusic"><b>mardous/BoomingMusic</b></a><br><sub>Clean, fast, and Material-driven Android music player with powerful features.</sub></td>
-<td align="right"><b>641</b></td>
+<td align="right"><b>643</b></td>
 <td align="right">64</td>
 <td>Kotlin</td>
 </tr>
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/engeldlgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engeldlgado/toshllm"><b>engeldlgado/toshllm</b></a><br><sub>Run large language models locally on Intel Macs with AMD GPUs - native macOS app with Metal acceleration</sub></td>
-<td align="right"><b>286</b></td>
-<td align="right">32</td>
+<td align="right"><b>289</b></td>
+<td align="right">31</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -283,9 +283,30 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/OnelineProton"><b>newmanls/OnelineProton</b></a><br><sub>An oneline userChrome.css theme for Firefox, which aims to keep the Proton experience</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">17</td>
 <td>CSS</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/levelasquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/levelasquez/react-native-android-open-settings"><b>levelasquez/react-native-android-open-settings</b></a><br><sub>Open android settings from your react native app</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">49</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/danestves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danestves/remix-auth-auth0"><b>danestves/remix-auth-auth0</b></a><br><sub>An Auth0Strategy for Remix Auth, based on the OAuth2Strategy</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">31</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/albertogg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/albertogg/flask-bootstrap-skel"><b>albertogg/flask-bootstrap-skel</b></a> <sub>archived</sub><br><sub>A Flask skeleton application (simple package structured) with Twitter Bootstrap integration, SQLAlchemy, Gunicorn, Fabr…</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">19</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -295,7 +316,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 136 stars; 38 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 131 stars; 41 attributed candidates are tracked.
 - 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

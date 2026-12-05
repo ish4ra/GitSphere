@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 25 Nov 2026 | <a href="../../data/developers/BS.json">JSON</a> |
+| 🟡 Provisional | **405** | 26 Nov 2026 | <a href="../../data/developers/BS.json">JSON</a> |
 
 </div>
 
@@ -191,17 +191,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/darringtonricardo"><img src="https://avatars.githubusercontent.com/u/62665863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darringtonricardo"><b>darringtonricardo</b></a><br><sub>&#64;darringtonricardo</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">4</td>
+<td><sub>The Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/ryaustin"><img src="https://avatars.githubusercontent.com/u/4359874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryaustin"><b>Ryan</b></a><br><sub>&#64;ryaustin</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">35</td>
 <td><sub>Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/darringtonricardo"><img src="https://avatars.githubusercontent.com/u/62665863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darringtonricardo"><b>darringtonricardo</b></a><br><sub>&#64;darringtonricardo</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">4</td>
-<td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

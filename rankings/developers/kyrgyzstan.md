@@ -87,14 +87,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/songhee24"><img src="https://avatars.githubusercontent.com/u/44497623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/songhee24"><b>Azamat</b></a><br><sub>&#64;songhee24</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">126</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/YaiLung"><img src="https://avatars.githubusercontent.com/u/124432226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaiLung"><b>Олег Владимирович</b></a><br><sub>&#64;YaiLung</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">21</td>
 <td><sub>Bishkek</sub></td>
 </tr>
@@ -508,7 +508,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/Dasakami"><img src="https://avatars.githubusercontent.com/u/185661299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dasakami"><b>Dan</b></a><br><sub>&#64;Dasakami</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Kyrgyzstan \Bishkek</sub></td>
 </tr>
 <tr>

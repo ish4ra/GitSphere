@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 01 Dec 2026 | <a href="../data/GD.json">JSON</a> |
+| 🟡 Provisional | **13** | 02 Dec 2026 | <a href="../data/GD.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/lupidan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lupidan/apple-signin-unity"><b>lupidan/apple-signin-unity</b></a><br><sub>Unity plugin to support Sign In With Apple Id</sub></td>
-<td align="right"><b>751</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">104</td>
 <td>C#</td>
 </tr>

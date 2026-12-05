@@ -1444,17 +1444,17 @@
 </tr>
 <tr>
 <td align="right">204</td>
+<td><a href="https://github.com/Ingeniir"><img src="https://avatars.githubusercontent.com/u/60319664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ingeniir"><b>Hoareau Cédric</b></a><br><sub>&#64;Ingeniir</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">17</td>
+<td><sub>Saint-Benoît, La Réunion</sub></td>
+</tr>
+<tr>
+<td align="right">205</td>
 <td><a href="https://github.com/SohamHUG"><img src="https://avatars.githubusercontent.com/u/153825747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SohamHUG"><b>Soham</b></a><br><sub>&#64;SohamHUG</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Réunion</sub></td>
-</tr>
-<tr>
-<td align="right">205</td>
-<td><a href="https://github.com/Ingeniir"><img src="https://avatars.githubusercontent.com/u/60319664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ingeniir"><b>Hoareau Cédric</b></a><br><sub>&#64;Ingeniir</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">15</td>
-<td><sub>Saint-Benoît, La Réunion</sub></td>
 </tr>
 <tr>
 <td align="right">206</td>
@@ -3026,7 +3026,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 428 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 7 of 24 in round 1.
+- **Location discovery:** term 10 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

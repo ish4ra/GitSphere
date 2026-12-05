@@ -1087,66 +1087,66 @@
 </tr>
 <tr>
 <td align="right">153</td>
+<td><a href="https://github.com/anarhiangoodman"><img src="https://avatars.githubusercontent.com/u/182719646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anarhiangoodman"><b>anarhiangoodman</b></a><br><sub>&#64;anarhiangoodman</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">8</td>
+<td><sub>Eswatini (SZ)</sub></td>
+</tr>
+<tr>
+<td align="right">154</td>
 <td><a href="https://github.com/Buhlebethu-Mkhonta"><img src="https://avatars.githubusercontent.com/u/42354841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buhlebethu-Mkhonta"><b>Buhlebethu Mkhonta</b></a><br><sub>&#64;Buhlebethu-Mkhonta</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/Lungelo-cloud"><img src="https://avatars.githubusercontent.com/u/80462398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lungelo-cloud"><b>Lungelo Mamba</b></a><br><sub>&#64;Lungelo-cloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><a href="https://github.com/Nonthle"><img src="https://avatars.githubusercontent.com/u/184068489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nonthle"><b>Samkelisiwe Dlamini</b></a><br><sub>&#64;Nonthle</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Matsapha, Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">157</td>
 <td><a href="https://github.com/sibongumuzitsabedze-collab"><img src="https://avatars.githubusercontent.com/u/292287050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sibongumuzitsabedze-collab"><b>Sibongumuzi Tsabedze &#124;Full-Stack Developer</b></a><br><sub>&#64;sibongumuzitsabedze-collab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Manzini,Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">158</td>
 <td><a href="https://github.com/vusimb313"><img src="https://avatars.githubusercontent.com/u/57591276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vusimb313"><b>Vusi</b></a><br><sub>&#64;vusimb313</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Mbabane, Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">159</td>
 <td><a href="https://github.com/jorisvdl"><img src="https://avatars.githubusercontent.com/u/7489113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorisvdl"><b>Joris Vandelanotte</b></a><br><sub>&#64;jorisvdl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Mbabane, Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">160</td>
 <td><a href="https://github.com/Nompumelelo-Sithole"><img src="https://avatars.githubusercontent.com/u/287236946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nompumelelo-Sithole"><b>Nompumelelo Sithole</b></a><br><sub>&#64;Nompumelelo-Sithole</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Manzini, Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">161</td>
 <td><a href="https://github.com/Revertcoder"><img src="https://avatars.githubusercontent.com/u/104051362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Revertcoder"><b>Revertcoder</b></a><br><sub>&#64;Revertcoder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Eswatini</sub></td>
-</tr>
-<tr>
-<td align="right">161</td>
-<td><a href="https://github.com/anarhiangoodman"><img src="https://avatars.githubusercontent.com/u/182719646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anarhiangoodman"><b>anarhiangoodman</b></a><br><sub>&#64;anarhiangoodman</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Eswatini (SZ)</sub></td>
 </tr>
 <tr>
 <td align="right">162</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/AM.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
 
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/react-pwa"><b>suren-atoyan/react-pwa</b></a><br><sub>Starter kit for modern web applications</sub></td>
-<td align="right"><b>718</b></td>
+<td align="right"><b>717</b></td>
 <td align="right">154</td>
 <td>TypeScript</td>
 </tr>
@@ -235,27 +235,27 @@
 <td align="right">31</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/Real-ESRGAN"><b>ai-forever/Real-ESRGAN</b></a><br><sub>PyTorch implementation of Real-ESRGAN model</sub></td>
 <td align="right"><b>657</b></td>
-<td align="right">225</td>
+<td align="right">224</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/UStore"><b>unum-cloud/UStore</b></a><br><sub>Embedded transactional database for blobs, documents &amp; graphs, with kernel-bypass NVMe through io&#95;uring &amp; SPDK, GPU com…</sub></td>
+<td align="right"><b>655</b></td>
+<td align="right">37</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/vpashkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vpashkov/awesome-nim"><b>vpashkov/awesome-nim</b></a> <sub>archived</sub><br><sub>A curated list of awesome Nim frameworks, libraries and software. Inspired by other awesome lists.</sub></td>
 <td align="right"><b>652</b></td>
 <td align="right">38</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/UStore"><b>unum-cloud/UStore</b></a><br><sub>Embedded transactional database for blobs, documents &amp; graphs, with kernel-bypass NVMe through io&#95;uring &amp; SPDK, GPU com…</sub></td>
-<td align="right"><b>651</b></td>
-<td align="right">36</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">34</td>
 <td><img src="https://github.com/nerdyslacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nerdyslacker/desktop-web-browsers"><b>nerdyslacker/desktop-web-browsers</b></a><br><sub>Almost full list of all desktop web browsers</sub></td>
-<td align="right"><b>637</b></td>
+<td align="right"><b>638</b></td>
 <td align="right">63</td>
 <td>HTML</td>
 </tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/nubick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nubick/unity-utils"><b>nubick/unity-utils</b></a><br><sub>Different help scripts for Unity engine.</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">63</td>
 <td>C#</td>
 </tr>
@@ -611,17 +611,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/plainrussian"><b>infoculture/plainrussian</b></a><br><sub>Plain Russian Language / Понятный (простой) русский язык.</sub></td>
+<td align="right"><b>254</b></td>
+<td align="right">60</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/lotsoftick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lotsoftick/openclaw_client"><b>lotsoftick/openclaw&#95;client</b></a><br><sub>OpenClaw web client</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/plainrussian"><b>infoculture/plainrussian</b></a><br><sub>Plain Russian Language / Понятный (простой) русский язык.</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">60</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -633,7 +633,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/EngineerSpock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EngineerSpock/postgres-course-ru"><b>EngineerSpock/postgres-course-ru</b></a></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">209</td>
 <td>PLpgSQL</td>
 </tr>

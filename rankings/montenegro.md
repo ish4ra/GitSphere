@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 01 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **35** | 02 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/qf-studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qf-studio/pilot"><b>qf-studio/pilot</b></a><br><sub>AI that ships your tickets.</sub></td>
-<td align="right"><b>745</b></td>
+<td align="right"><b>746</b></td>
 <td align="right">61</td>
 <td>Go</td>
 </tr>
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/gornostay25.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gornostay25/svelte-adapter-bun"><b>gornostay25/svelte-adapter-bun</b></a> <sub>archived</sub><br><sub>A SvelteKit adapter for Bun</sub></td>
 <td align="right"><b>658</b></td>
-<td align="right">62</td>
+<td align="right">61</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -238,6 +238,34 @@
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">20</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/ArthurGareginyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArthurGareginyan/privacy-policy-template"><b>ArthurGareginyan/privacy-policy-template</b></a><br><sub>Privacy Policy Template for website or app</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">603</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/histrio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/histrio/py-couchdb"><b>histrio/py-couchdb</b></a><br><sub>Modern pure python CouchDB Client.</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">44</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/Vrmac"><b>Const-me/Vrmac</b></a><br><sub>Vrmac Graphics, a cross-platform graphics library for .NET. Supports 3D, 2D, and accelerated video playback. Works on W…</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">10</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,7 +274,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 138 stars; 31 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 130 stars; 35 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

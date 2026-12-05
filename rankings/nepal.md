@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/Dovakiin0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dovakiin0/Kitsune"><b>Dovakiin0/Kitsune</b></a><br><sub>Stream anime with no Ads</sub></td>
 <td align="right"><b>590</b></td>
-<td align="right">248</td>
+<td align="right">246</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/SajidAnTechie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SajidAnTechie/ShopPoint"><b>SajidAnTechie/ShopPoint</b></a><br><sub>:loudspeaker: A mern stack e-commerce app</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">93</td>
 <td>JavaScript</td>
 </tr>
@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/lohanidamodar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lohanidamodar/flutter_opentrivia"><b>lohanidamodar/flutter&#95;opentrivia</b></a><br><sub>&#42;&#42;Updated to Flutter 3&#42;&#42; OpenTrivia-A quiz app made with flutter</sub></td>
 <td align="right"><b>284</b></td>
-<td align="right">101</td>
+<td align="right">102</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -443,17 +443,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/neplexlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplexlabs/canvacord"><b>neplexlabs/canvacord</b></a> <sub>archived</sub><br><sub>Easily generate images using react-like components in nodejs. Canvacord is suitable for creating dynamic images such as…</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">71</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><img src="https://github.com/programiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/programiz/python-course"><b>programiz/python-course</b></a></td>
 <td align="right"><b>253</b></td>
 <td align="right">188</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/neplexlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplexlabs/canvacord"><b>neplexlabs/canvacord</b></a> <sub>archived</sub><br><sub>Easily generate images using react-like components in nodejs. Canvacord is suitable for creating dynamic images such as…</sub></td>
+<td align="right"><b>253</b></td>
+<td align="right">71</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 155 stars; 126 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 155 stars; 130 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

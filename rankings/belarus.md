@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -177,43 +177,43 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
+<td align="right"><b>714</b></td>
+<td align="right">60</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/oleg-py.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oleg-py/better-monadic-for"><b>oleg-py/better-monadic-for</b></a><br><sub>Desugaring scala &#96;for&#96; without implicit &#96;withFilter&#96;s</sub></td>
 <td align="right"><b>710</b></td>
 <td align="right">30</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/Bayselonarrend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayselonarrend/OpenIntegrations"><b>Bayselonarrend/OpenIntegrations</b></a><br><sub>Набор инструментов интеграции с популярными сервисами и технологиями для 1С:Предприятие, OneScript и CLI+MCP (Telegram,…</sub></td>
 <td align="right"><b>703</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td>1C Enterprise</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/compottie"><b>alexzhirkevich/compottie</b></a><br><sub>Compose Multiplatform library for rendering Lottie animations with a custom pure Kotlin renderer</sub></td>
-<td align="right"><b>701</b></td>
+<td align="right"><b>703</b></td>
 <td align="right">27</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
-<td align="right"><b>694</b></td>
-<td align="right">59</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Mixaill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mixaill/FakePDB"><b>Mixaill/FakePDB</b></a><br><sub>Tool for PDB generation from IDA Pro database</sub></td>
-<td align="right"><b>657</b></td>
+<td align="right"><b>659</b></td>
 <td align="right">98</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Stiffstream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiffstream/sobjectizer"><b>Stiffstream/sobjectizer</b></a><br><sub>An implementation of Actor, Publish-Subscribe, and CSP models in one rather small C++ framework. With performance, qual…</sub></td>
-<td align="right"><b>627</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">60</td>
 <td>C++</td>
 </tr>
@@ -368,13 +368,13 @@
 <td align="right">50</td>
 <td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/beatportdl"><b>unspok3n/beatportdl</b></a><br><sub>Beatport &amp; Beatsource downloader (FLAC, AAC)</sub></td>
 <td align="right"><b>277</b></td>
-<td align="right">64</td>
+<td align="right">65</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/github-contributions"><b>BEPb/github-contributions</b></a><br><sub>If you want to beautify your GitHub activity history</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">33</td>
 <td>HTML</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 110 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 114 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

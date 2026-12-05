@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 27 Nov 2026 | <a href="../../data/contributors/GF.json">JSON</a> |
+| 🟡 Provisional | **32** | 28 Nov 2026 | <a href="../../data/contributors/GF.json">JSON</a> |
 
 </div>
 
@@ -151,15 +151,6 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/romainthierry973"><img src="https://avatars.githubusercontent.com/u/247171694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romainthierry973"><b>Thierry ROMAIN</b></a><br><sub>&#64;romainthierry973 · 0 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/Saint-Paulin"><img src="https://avatars.githubusercontent.com/u/56250140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saint-Paulin"><b>Saint-Paulin</b></a><br><sub>&#64;Saint-Paulin · 7 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">13</td>
@@ -168,10 +159,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/darklink973"><img src="https://avatars.githubusercontent.com/u/125704185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darklink973"><b>darkvox</b></a><br><sub>&#64;darklink973 · 1 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/romainthierry973"><img src="https://avatars.githubusercontent.com/u/247171694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romainthierry973"><b>Thierry ROMAIN</b></a><br><sub>&#64;romainthierry973 · 0 followers</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

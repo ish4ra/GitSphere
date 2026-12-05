@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **92** | 01 Dec 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟡 Provisional | **93** | 02 Dec 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/pomoday-v2"><b>huytd/pomoday-v2</b></a><br><sub>A keyboard only task management web app</sub></td>
 <td align="right"><b>600</b></td>
-<td align="right">69</td>
+<td align="right">68</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/goxkey"><b>huytd/goxkey</b></a><br><sub>Bộ gõ tiếng Việt không có chức năng gì ngoài gõ tiếng Việt...</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">35</td>
 <td>Rust</td>
 </tr>
@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/rnag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rnag/dataclass-wizard"><b>rnag/dataclass-wizard</b></a><br><sub>Simple, elegant, wizarding tools for interacting with Python&#39;s dataclasses.</sub></td>
 <td align="right"><b>250</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -665,6 +665,13 @@
 <td align="right">9</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/microservice-monitoring"><b>xeraa/microservice-monitoring</b></a> <sub>archived</sub><br><sub>Monitor your Spring Boot application with the Elastic Stack all around</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">39</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -673,8 +680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 136 stars; 92 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 131 stars; 93 attributed candidates are tracked.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

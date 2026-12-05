@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **274** | 25 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
+| 🟡 Provisional | **274** | 26 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/DesktopECHO"><img src="https://avatars.githubusercontent.com/u/33142753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DesktopECHO"><b>DesktopECHO</b></a><br><sub>&#64;DesktopECHO</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">45</td>
 <td><sub>Hamilton, Bermuda</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **406** | 25 Nov 2026 | <a href="../../data/developers/CI.json">JSON</a> |
+| 🟡 Provisional | **406** | 26 Nov 2026 | <a href="../../data/developers/CI.json">JSON</a> |
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/edyxem"><img src="https://avatars.githubusercontent.com/u/201569224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edyxem"><b>Emmanuel Tossou</b></a><br><sub>&#64;edyxem</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">20</td>
+<td align="right"><b>196</b></td>
+<td align="right">27</td>
 <td><sub>Bonoua, Cote d&#39;Ivoire</sub></td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/AngeTia"><img src="https://avatars.githubusercontent.com/u/35264040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngeTia"><b>M. Gompou Tia Ange</b></a><br><sub>&#64;AngeTia</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">130</td>
 <td><sub>Ivory Coast, Abidjan</sub></td>
 </tr>
@@ -100,17 +100,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Yaya12085"><img src="https://avatars.githubusercontent.com/u/63175231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yaya12085"><b>Yaya Mohamed</b></a><br><sub>&#64;Yaya12085</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">45</td>
-<td><sub>Côte d&#39;Ivoire, Abidjan</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/Sedrickgael"><img src="https://avatars.githubusercontent.com/u/36696703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sedrickgael"><b>Sédrick Gael KOUAGNI</b></a><br><sub>&#64;Sedrickgael</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">92</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/Yaya12085"><img src="https://avatars.githubusercontent.com/u/63175231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yaya12085"><b>Yaya Mohamed</b></a><br><sub>&#64;Yaya12085</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">45</td>
+<td><sub>Côte d&#39;Ivoire, Abidjan</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1838,7 +1838,7 @@
 <td align="right">260</td>
 <td><a href="https://github.com/angyK-dev"><img src="https://avatars.githubusercontent.com/u/6215471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angyK-dev"><b>Ange Kouakou</b></a><br><sub>&#64;angyK-dev</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Abidjan - Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>

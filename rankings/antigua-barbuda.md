@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 01 Dec 2026 | <a href="../data/AG.json">JSON</a> |
+| 🟡 Provisional | **1** | 05 Dec 2026 | <a href="../data/AG.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/saveourtool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saveourtool/diktat"><b>saveourtool/diktat</b></a><br><sub>Strict coding standard for Kotlin and a custom set of rules for detecting code smells, code style issues and bugs</sub></td>
-<td align="right"><b>572</b></td>
+<td align="right"><b>571</b></td>
 <td align="right">40</td>
 <td>Kotlin</td>
 </tr>
@@ -36,7 +36,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 572 stars; 1 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 571 stars; 1 attributed candidates are tracked.
 - 48 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

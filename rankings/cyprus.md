@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/CY.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/CY.json">JSON</a> |
 
 </div>
 
@@ -290,8 +290,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/stachenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stachenov/quazip"><b>stachenov/quazip</b></a><br><sub>Qt/C++ wrapper over minizip</sub></td>
-<td align="right"><b>700</b></td>
-<td align="right">251</td>
+<td align="right"><b>701</b></td>
+<td align="right">250</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/gpt-go"><b>zakirullin/gpt-go</b></a><br><sub>Tiny GPT implemented from scratch in pure Go. Optimized for understanding. Trained on Jules Verne books.</sub></td>
-<td align="right"><b>645</b></td>
+<td align="right"><b>644</b></td>
 <td align="right">42</td>
 <td>Go</td>
 </tr>
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/hypnoglow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hypnoglow/helm-s3"><b>hypnoglow/helm-s3</b></a><br><sub>⎈ Helm plugin that adds support for AWS S3 as a chart repository.</sub></td>
 <td align="right"><b>614</b></td>
-<td align="right">171</td>
+<td align="right">172</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -346,14 +346,14 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/opencobra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opencobra/cobrapy"><b>opencobra/cobrapy</b></a><br><sub>COBRApy is a package for constraint-based modeling of metabolic networks.</sub></td>
-<td align="right"><b>601</b></td>
-<td align="right">247</td>
+<td align="right"><b>602</b></td>
+<td align="right">248</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/ef-themes"><b>protesilaos/ef-themes</b></a><br><sub>Colourful and legible themes for GNU Emacs</sub></td>
-<td align="right"><b>600</b></td>
+<td align="right"><b>601</b></td>
 <td align="right">34</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver.org"><b>semver/semver.org</b></a><br><sub>Semantic Versioning spec and website</sub></td>
-<td align="right"><b>578</b></td>
+<td align="right"><b>579</b></td>
 <td align="right">318</td>
 <td>SCSS</td>
 </tr>

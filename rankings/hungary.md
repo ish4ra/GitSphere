@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/HU.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/HU.json">JSON</a> |
 
 </div>
 
@@ -570,78 +570,78 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/Roverr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roverr/rtsp-stream"><b>Roverr/rtsp-stream</b></a> <sub>archived</sub><br><sub>Out of box solution for RTSP - HLS live stream transcoding. Makes RTSP easy to play in browsers.</sub></td>
-<td align="right"><b>721</b></td>
+<td align="right"><b>722</b></td>
 <td align="right">168</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/pinterf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pinterf/xy-VSFilter"><b>pinterf/xy-VSFilter</b></a><br><sub>xy-VSFilter</sub></td>
+<td align="right"><b>704</b></td>
+<td align="right">29</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/RobertoBenjami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertoBenjami/stm32_graphics_display_drivers"><b>RobertoBenjami/stm32&#95;graphics&#95;display&#95;drivers</b></a><br><sub>STM32 LCD drivers (currently: spi(dma), gpio, fsmc(dma), st7735, st7783, ili9325, ili9328, ili9341, ili9486, ili9488, h…</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">123</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/softwaretailoring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/softwaretailoring/wheelnav"><b>softwaretailoring/wheelnav</b></a><br><sub>Animated wheel navigation JavaScript library based on Raphaël.js (SVG/VML). It can be a pie menu (radial menu, circular…</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">98</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><img src="https://github.com/pinterf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pinterf/xy-VSFilter"><b>pinterf/xy-VSFilter</b></a><br><sub>xy-VSFilter</sub></td>
-<td align="right"><b>703</b></td>
-<td align="right">29</td>
-<td>C++</td>
+<td align="right">83</td>
+<td><img src="https://github.com/adamtheone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamtheone/canDrive"><b>adamtheone/canDrive</b></a><br><sub>Tools for hacking your car</sub></td>
+<td align="right"><b>698</b></td>
+<td align="right">178</td>
+<td>C</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/vbence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbence/stream-m"><b>vbence/stream-m</b></a><br><sub>An HTML5-compatible live streaming server supporting the WebM and H.264 formats.</sub></td>
 <td align="right"><b>698</b></td>
 <td align="right">139</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/adamtheone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamtheone/canDrive"><b>adamtheone/canDrive</b></a><br><sub>Tools for hacking your car</sub></td>
-<td align="right"><b>697</b></td>
-<td align="right">179</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">85</td>
 <td><img src="https://github.com/balzss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balzss/luxbar"><b>balzss/luxbar</b></a> <sub>archived</sub><br><sub>:cocktail: Featherweight, Responsive, CSS Only Navigation Bar</sub></td>
-<td align="right"><b>693</b></td>
+<td align="right"><b>691</b></td>
 <td align="right">56</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/ZeeCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeeCoder/use-resize-observer"><b>ZeeCoder/use-resize-observer</b></a><br><sub>A React hook that allows you to use a ResizeObserver to measure an element&#39;s size.</sub></td>
-<td align="right"><b>681</b></td>
+<td align="right"><b>683</b></td>
 <td align="right">43</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
+<td align="right"><b>682</b></td>
+<td align="right">33</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/akarnokd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akarnokd/RxJavaExtensions"><b>akarnokd/RxJavaExtensions</b></a><br><sub>RxJava 4.x extra sources, operators and components and ports of many 1.x companion libraries.</sub></td>
 <td align="right"><b>680</b></td>
 <td align="right">50</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
-<td align="right"><b>674</b></td>
-<td align="right">33</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">89</td>
 <td><img src="https://github.com/mirzemehdi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirzemehdi/KMPNotifier"><b>mirzemehdi/KMPNotifier</b></a><br><sub>Kotlin Multiplatform Push Notification Library targetting android, iOS, Desktop and Web (JS and Wasm)</sub></td>
 <td align="right"><b>673</b></td>
-<td align="right">48</td>
+<td align="right">47</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -668,7 +668,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/balintkissdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balintkissdev/awesome-dos"><b>balintkissdev/awesome-dos</b></a><br><sub>Curated list of references for development of DOS applications.</sub></td>
-<td align="right"><b>649</b></td>
+<td align="right"><b>650</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
@@ -689,14 +689,14 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/kripod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kripod/otion"><b>kripod/otion</b></a><br><sub>Atomic CSS-in-JS with a featherweight runtime</sub></td>
-<td align="right"><b>623</b></td>
+<td align="right"><b>624</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/VoidXH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VoidXH/Cavern"><b>VoidXH/Cavern</b></a><br><sub>Object-based audio engine and codec pack with Dolby Atmos rendering, room correction, HRTF, one-click Unity audio takeo…</sub></td>
-<td align="right"><b>618</b></td>
+<td align="right"><b>619</b></td>
 <td align="right">49</td>
 <td>C#</td>
 </tr>

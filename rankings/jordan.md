@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 01 Dec 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **46** | 02 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Santander"><b>NSAntoine/Santander</b></a><br><sub>Unsandboxed File System manager for iOS devices</sub></td>
-<td align="right"><b>572</b></td>
+<td align="right"><b>573</b></td>
 <td align="right">189</td>
 <td>Swift</td>
 </tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/SaifAqqad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaifAqqad/AHK_MicMute"><b>SaifAqqad/AHK&#95;MicMute</b></a><br><sub>Super simple mic control with all the tweaks you could ever want</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">23</td>
+<td align="right"><b>289</b></td>
+<td align="right">24</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
@@ -336,6 +336,13 @@
 <td align="right">45</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/ialbluwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ialbluwi/psut-data-structures"><b>ialbluwi/psut-data-structures</b></a></td>
+<td align="right"><b>134</b></td>
+<td align="right">39</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -344,7 +351,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 139 stars; 45 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 134 stars; 46 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

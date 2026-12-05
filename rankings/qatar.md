@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 01 Dec 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **22** | 02 Dec 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/ShadowDumper"><b>Offensive-Panda/ShadowDumper</b></a><br><sub>Shadow Dumper is a powerful tool used to dump LSASS memory, often needed in penetration testing and red teaming. It use…</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>595</b></td>
 <td align="right">90</td>
 <td>C++</td>
 </tr>
@@ -184,7 +184,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 143 stars; 22 attributed candidates are tracked.
-- 35 multi-repository owners are queued for expansion.
+- 30 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

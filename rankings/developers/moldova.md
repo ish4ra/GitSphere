@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/face-hh"><img src="https://avatars.githubusercontent.com/u/69168154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/face-hh"><b>Face</b></a><br><sub>&#64;face-hh</sub></td>
-<td align="right"><b>2,302</b></td>
+<td align="right"><b>2,303</b></td>
 <td align="right">40</td>
 <td><sub>Moldova</sub></td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/ygorigor"><img src="https://avatars.githubusercontent.com/u/1684359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ygorigor"><b>Igor</b></a><br><sub>&#64;ygorigor</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">13</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>

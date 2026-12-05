@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 01 Dec 2026 | <a href="../data/AX.json">JSON</a> |
+| 🟡 Provisional | **6** | 02 Dec 2026 | <a href="../data/AX.json">JSON</a> |
 
 </div>
 

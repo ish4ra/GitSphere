@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/LT.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/LT.json">JSON</a> |
 
 </div>
 
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
-<td align="right"><b>736</b></td>
+<td align="right"><b>743</b></td>
 <td align="right">55</td>
 <td>C</td>
 </tr>
@@ -297,14 +297,14 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/kibertoad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kibertoad/toad-scheduler"><b>kibertoad/toad-scheduler</b></a><br><sub>In-memory Node.js and browser job scheduler</sub></td>
-<td align="right"><b>612</b></td>
+<td align="right"><b>611</b></td>
 <td align="right">30</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/ekvedaras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ekvedaras/redis-gui"><b>ekvedaras/redis-gui</b></a><br><sub>🔬 Modern graphical user interface to peek into redis database</sub></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>591</b></td>
 <td align="right">39</td>
 <td>Vue</td>
 </tr>
@@ -660,38 +660,38 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/jvitkauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvitkauskas/m-flasher"><b>jvitkauskas/m-flasher</b></a></td>
+<td align="right"><b>312</b></td>
+<td align="right">12</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/bring-shrubbery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bring-shrubbery/ml-sharp-web"><b>bring-shrubbery/ml-sharp-web</b></a><br><sub>Web playground to create Gaussian Splats using Apple&#39;s SHARP model</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/walmis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walmis/blackmagic-espidf"><b>walmis/blackmagic-espidf</b></a><br><sub>Blackmagic Wireless SWD Debug probe hosted on esp-idf SDK (for ESP8266) with UART on Telnet port and HTTP using xterm.js</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">60</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/viliusle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viliusle/Hermite-resize"><b>viliusle/Hermite-resize</b></a><br><sub>Canvas image resize/resample using Hermite filter with JavaScript.</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/qgindi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qgindi/LibreAutomate"><b>qgindi/LibreAutomate</b></a><br><sub>C# script editor and automation library for Windows</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">36</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/jvitkauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvitkauskas/m-flasher"><b>jvitkauskas/m-flasher</b></a></td>
-<td align="right"><b>294</b></td>
-<td align="right">11</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">97</td>

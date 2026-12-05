@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **144** | 25 Nov 2026 | <a href="../../data/developers/PF.json">JSON</a> |
+| 🟡 Provisional | **144** | 26 Nov 2026 | <a href="../../data/developers/PF.json">JSON</a> |
 
 </div>
 
@@ -345,129 +345,129 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/VipaPR2"><img src="https://avatars.githubusercontent.com/u/35780484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VipaPR2"><b>Vipa</b></a><br><sub>&#64;VipaPR2</sub></td>
+<td><a href="https://github.com/JDaviso1"><img src="https://avatars.githubusercontent.com/u/160026859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JDaviso1"><b>John Davison</b></a><br><sub>&#64;JDaviso1</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/VipaPR2"><img src="https://avatars.githubusercontent.com/u/35780484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VipaPR2"><b>Vipa</b></a><br><sub>&#64;VipaPR2</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td><sub>French Polynesia</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/Apollo987"><img src="https://avatars.githubusercontent.com/u/64499208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Apollo987"><b>Jerome B</b></a><br><sub>&#64;Apollo987</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/ono7"><img src="https://avatars.githubusercontent.com/u/20385388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ono7"><b>ono7</b></a><br><sub>&#64;ono7</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">41</td>
 <td><sub>bora bora</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/sysnux"><img src="https://avatars.githubusercontent.com/u/6288570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sysnux"><b>Jean-Denis Girard</b></a><br><sub>&#64;sysnux</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">11</td>
 <td><sub>Tahiti, French Polynesia, Polynésie française</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/ViolaineDo"><img src="https://avatars.githubusercontent.com/u/12017078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ViolaineDo"><b>ViolaineDo</b></a><br><sub>&#64;ViolaineDo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Papeete, french Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/wedesign-pf"><img src="https://avatars.githubusercontent.com/u/16567837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wedesign-pf"><b>Wedesign</b></a><br><sub>&#64;wedesign-pf</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Tahiti, French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/professeurburp"><img src="https://avatars.githubusercontent.com/u/31843548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/professeurburp"><b>Rémi Corbineau</b></a><br><sub>&#64;professeurburp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Moorea, French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/arahm"><img src="https://avatars.githubusercontent.com/u/29459192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arahm"><b>Alexander D. Rahm</b></a><br><sub>&#64;arahm</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/kavehei-lang"><img src="https://avatars.githubusercontent.com/u/248089967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kavehei-lang"><b>Anastasia - HIKUTINI</b></a><br><sub>&#64;kavehei-lang</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Polynésie Française</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/slkrck85"><img src="https://avatars.githubusercontent.com/u/66744378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slkrck85"><b>Philippe Richard (Slovak)</b></a><br><sub>&#64;slkrck85</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/stagehackingtahiti"><img src="https://avatars.githubusercontent.com/u/106212658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stagehackingtahiti"><b>Stage Hacking Tahiti</b></a><br><sub>&#64;stagehackingtahiti</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Polynésie Française</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/tfabrice987"><img src="https://avatars.githubusercontent.com/u/60195857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfabrice987"><b>Tirolien Fabrice</b></a><br><sub>&#64;tfabrice987</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/iRCSx"><img src="https://avatars.githubusercontent.com/u/25965975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iRCSx"><b>CHAN Jason</b></a><br><sub>&#64;iRCSx</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>French Polynesia, Tahiti</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/phardouin"><img src="https://avatars.githubusercontent.com/u/4731135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phardouin"><b>Bionet</b></a><br><sub>&#64;phardouin</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Polynésie française</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/vittoria-io"><img src="https://avatars.githubusercontent.com/u/23106292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vittoria-io"><b>Vittoria</b></a><br><sub>&#64;vittoria-io</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Polynésie Française</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/69-kyle-69"><img src="https://avatars.githubusercontent.com/u/78053987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/69-kyle-69"><b>kyle&#95;69</b></a><br><sub>&#64;69-kyle-69</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Tahiti, French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Agence-Ariitea"><img src="https://avatars.githubusercontent.com/u/98079195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agence-Ariitea"><b>Ariitea</b></a><br><sub>&#64;Agence-Ariitea</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Moorea - Polynésie française</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/JDaviso1"><img src="https://avatars.githubusercontent.com/u/160026859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JDaviso1"><b>John Davison</b></a><br><sub>&#64;JDaviso1</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1038,7 +1038,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 144 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 11 of 55 in round 1.
+- **Location discovery:** term 14 of 55 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

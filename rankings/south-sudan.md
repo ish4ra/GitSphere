@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 02 Dec 2026 | <a href="../data/SS.json">JSON</a> |
+| 🟡 Provisional | **10** | 02 Dec 2026 | <a href="../data/SS.json">JSON</a> |
 
 </div>
 
@@ -84,6 +84,13 @@
 <td align="right">327</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/TamilanBotsZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TamilanBotsZ/PremiumFilter"><b>TamilanBotsZ/PremiumFilter</b></a><br><sub>💎 An Advanced Auto Filter Bot Repo ♥️ With Epic Features 🧨 Try Now ! Coded By &#64;Tamilan&#95;BotsZ</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">320</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -92,8 +99,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 149 stars; 9 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 132 stars; 10 attributed candidates are tracked.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 8 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

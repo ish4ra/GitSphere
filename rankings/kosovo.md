@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 01 Dec 2026 | <a href="../data/XK.json">JSON</a> |
+| 🟡 Provisional | **12** | 02 Dec 2026 | <a href="../data/XK.json">JSON</a> |
 
 </div>
 

@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/iefuzzer"><img src="https://avatars.githubusercontent.com/u/4547237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iefuzzer"><b>iefuzzer</b></a><br><sub>&#64;iefuzzer</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">3</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Boom5426"><img src="https://avatars.githubusercontent.com/u/83391363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boom5426"><b>Bo li (李波)</b></a><br><sub>&#64;Boom5426</sub></td>
-<td align="right"><b>74</b></td>
+<td align="right"><b>75</b></td>
 <td align="right">24</td>
 <td><sub>Macau</sub></td>
 </tr>

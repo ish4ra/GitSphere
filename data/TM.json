@@ -5,13 +5,13 @@
 "country": {"code":"TM","name":"Turkmenistan","slug":"turkmenistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":227,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":61,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":5,"terms":131,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":227,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":50,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":5,"terms":131,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk3NjQ1NTQ2Mw==","name":"mpb","nameWithOwner":"vbauerster/mpb","url":"https://github.com/vbauerster/mpb","description":"multi progress bar for Go cli applications","stars":2513,"forks":132,"primaryLanguage":"Go","license":{"spdxId":"Unlicense"},"createdAt":"2016-12-14T11:56:29Z","pushedAt":"2026-12-03T17:44:59Z","archived":false,"owner":{"login":"vbauerster","name":"Vladimir Bauer","type":"User","url":"https://github.com/vbauerster","location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"R_kgDOPPtthA","name":"my-best-resources","nameWithOwner":"Shatlyk1011/my-best-resources","url":"https://github.com/Shatlyk1011/my-best-resources","description":"A curated set of design resources, component libraries, stock images, and tools to simplify workflows for frontend developers and designers.","stars":227,"forks":37,"primaryLanguage":null,"license":null,"createdAt":"2025-07-20T14:49:23Z","pushedAt":"2026-11-03T04:30:27Z","archived":false,"owner":{"login":"Shatlyk1011","name":"Shatlyk","type":"User","url":"https://github.com/Shatlyk1011","location":"Turkmenabat","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-03"}
 ],
-"contentHash": "7bfb7282bb3d3b4d",
-"updatedAt": "2026-12-04T19:44:22.719Z",
+"contentHash": "39ace0a22d20ce5a",
+"updatedAt": "2026-12-05T02:27:24.740Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-04T19:44:22.719Z"
+"generatedAt": "2026-12-05T02:27:24.740Z"
 }

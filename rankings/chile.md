@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/RRUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RRUZ/delphi-ide-theme-editor"><b>RRUZ/delphi-ide-theme-editor</b></a><br><sub>Custom color highlighting for Object Pascal IDE&#39;s</sub></td>
-<td align="right"><b>698</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">90</td>
 <td>Pascal</td>
 </tr>
@@ -304,8 +304,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/darkxex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkxex/ProsperoStore"><b>darkxex/ProsperoStore</b></a><br><sub>Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B</sub></td>
-<td align="right"><b>593</b></td>
-<td align="right">33</td>
+<td align="right"><b>603</b></td>
+<td align="right">34</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -639,24 +639,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/bidah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bidah/skill-set"><b>bidah/skill-set</b></a><br><sub>Collection of Claude Code skills</sub></td>
-<td align="right"><b>279</b></td>
-<td align="right">33</td>
-<td>—</td>
+<td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
+<td align="right"><b>281</b></td>
+<td align="right">61</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/bidah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bidah/skill-set"><b>bidah/skill-set</b></a><br><sub>Collection of Claude Code skills</sub></td>
+<td align="right"><b>279</b></td>
+<td align="right">33</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/EstebanFuentealba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero"><b>EstebanFuentealba/MALVEKE-Flipper-Zero</b></a><br><sub>GAME BOY Tools for Flipper Zero. The perfect companion for your Flipper Zero. Equipped with ESP32-S2 for WiFi. MALVEKE…</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">8</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
-<td align="right"><b>277</b></td>
-<td align="right">60</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">92</td>

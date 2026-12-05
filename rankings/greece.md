@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/GR.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/GR.json">JSON</a> |
 
 </div>
 
@@ -633,7 +633,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/d3vilh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d3vilh/openvpn-ui"><b>d3vilh/openvpn-ui</b></a><br><sub>Web User Interface for OpenVPN</sub></td>
-<td align="right"><b>757</b></td>
+<td align="right"><b>758</b></td>
 <td align="right">167</td>
 <td>JavaScript</td>
 </tr>
@@ -647,43 +647,43 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/Ilias1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ilias1988/Hacking-Cheatsheets"><b>Ilias1988/Hacking-Cheatsheets</b></a><br><sub>A comprehensive collection of penetration testing cheatsheets, guides, and tools.</sub></td>
-<td align="right"><b>750</b></td>
-<td align="right">100</td>
+<td align="right"><b>752</b></td>
+<td align="right">102</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/malwarepad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malwarepad/cavOS"><b>malwarepad/cavOS</b></a><br><sub>💾 Amd64 operating system in C. Trying to make a full OS, with a simple and readable codebase!</sub></td>
-<td align="right"><b>736</b></td>
-<td align="right">52</td>
+<td align="right"><b>737</b></td>
+<td align="right">53</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/abatsakidis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abatsakidis/PDFDeSecure"><b>abatsakidis/PDFDeSecure</b></a><br><sub>An easy-to-use PDF Unlocker. Remove copy-protection from PDF files.</sub></td>
-<td align="right"><b>733</b></td>
+<td align="right"><b>732</b></td>
 <td align="right">68</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/onioff"><b>k4m4/onioff</b></a><br><sub>🌰 An onion url inspector for inspecting deep web links.</sub></td>
-<td align="right"><b>725</b></td>
+<td align="right"><b>726</b></td>
 <td align="right">130</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/AmmarkoV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarkoV/SAM3DBody-cpp"><b>AmmarkoV/SAM3DBody-cpp</b></a><br><sub>Real-time 3D full-body reconstruction from a single camera, Multiperson BVH output, Pure C++ runtime, ONNX + ggml, 70-j…</sub></td>
-<td align="right"><b>724</b></td>
+<td align="right"><b>725</b></td>
 <td align="right">102</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/OFFTKP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OFFTKP/felix86"><b>OFFTKP/felix86</b></a><br><sub>Run x86 and x86-64 games on RISC‑V Linux</sub></td>
-<td align="right"><b>719</b></td>
-<td align="right">37</td>
+<td align="right"><b>723</b></td>
+<td align="right">38</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -695,17 +695,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/orfeasel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orfeasel/UE4-Cpp-Tutorials"><b>orfeasel/UE4-Cpp-Tutorials</b></a><br><sub>This repository contains all the code I&#39;ve written in my website tutorials regarding the implementation of Game Systems…</sub></td>
-<td align="right"><b>703</b></td>
-<td align="right">200</td>
-<td>C++</td>
+<td><img src="https://github.com/3ct0s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3ct0s/dystopia-c2"><b>3ct0s/dystopia-c2</b></a><br><sub>Windows Remote Administration Tool that uses Discord, Telegram and GitHub as C2s</sub></td>
+<td align="right"><b>705</b></td>
+<td align="right">159</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/3ct0s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3ct0s/dystopia-c2"><b>3ct0s/dystopia-c2</b></a><br><sub>Windows Remote Administration Tool that uses Discord, Telegram and GitHub as C2s</sub></td>
-<td align="right"><b>703</b></td>
-<td align="right">159</td>
-<td>Python</td>
+<td><img src="https://github.com/orfeasel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orfeasel/UE4-Cpp-Tutorials"><b>orfeasel/UE4-Cpp-Tutorials</b></a><br><sub>This repository contains all the code I&#39;ve written in my website tutorials regarding the implementation of Game Systems…</sub></td>
+<td align="right"><b>702</b></td>
+<td align="right">200</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">99</td>

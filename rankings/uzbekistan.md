@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **52** | 01 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **54** | 02 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/visual-skills"><b>smixs/visual-skills</b></a><br><sub>AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance…</sub></td>
-<td align="right"><b>800</b></td>
-<td align="right">91</td>
+<td align="right"><b>829</b></td>
+<td align="right">97</td>
 <td>—</td>
 </tr>
 <tr>
@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ramziddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramziddin/solid-skills"><b>ramziddin/solid-skills</b></a><br><sub>AI agent skill for writing senior-engineer quality code through SOLID principles, TDD, and clean architecture</sub></td>
-<td align="right"><b>649</b></td>
-<td align="right">75</td>
+<td align="right"><b>650</b></td>
+<td align="right">76</td>
 <td>—</td>
 </tr>
 <tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/nixos-config-reborn"><b>Andrey0189/nixos-config-reborn</b></a><br><sub>❄️ Ampersand&#39;s redesigned NixOS Config</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">30</td>
 <td>Nix</td>
 </tr>
@@ -385,6 +385,20 @@
 <td align="right">2</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/nickisnotgaara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickisnotgaara/ozon-parser"><b>nickisnotgaara/ozon-parser</b></a><br><sub>Ozon Parser - мощный инструмент для парсинга товаров с Ozon.ru. Извлекает данные о товарах, ценах и продавцах через API…</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">26</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/dilshod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilshod/36-choc-key-ortholinear-split"><b>dilshod/36-choc-key-ortholinear-split</b></a><br><sub>36 (choc/kailhx) key ortholinear split keyboard</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">14</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -393,7 +407,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 136 stars; 52 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 130 stars; 54 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

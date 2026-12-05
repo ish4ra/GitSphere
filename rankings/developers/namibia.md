@@ -39,13 +39,13 @@
 <td align="right">3</td>
 <td><a href="https://github.com/longsizhuo"><img src="https://avatars.githubusercontent.com/u/114939201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longsizhuo"><b>Siz Long</b></a><br><sub>&#64;longsizhuo</sub></td>
 <td align="right"><b>136</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><sub>Aus</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/anthonytenna"><img src="https://avatars.githubusercontent.com/u/182427410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonytenna"><b>Იᰍ ant</b></a><br><sub>&#64;anthonytenna</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">1</td>
 <td><sub>bakery/utdr/aus</sub></td>
 </tr>

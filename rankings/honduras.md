@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 03 Dec 2026 | <a href="../data/HN.json">JSON</a> |
+| 🟡 Provisional | **6** | 03 Dec 2026 | <a href="../data/HN.json">JSON</a> |
 
 </div>
 
@@ -56,6 +56,13 @@
 <td align="right">38</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/angeldev96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angeldev96/tailwind-aspdotnet"><b>angeldev96/tailwind-aspdotnet</b></a><br><sub>Adding Tailwind in ASP.NET 6 MVC</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">19</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -64,8 +71,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 189 stars; 5 attributed candidates are tracked.
-- 58 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 135 stars; 6 attributed candidates are tracked.
+- 53 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

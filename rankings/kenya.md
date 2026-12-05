@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/su-sid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/su-sid/Microsoft-Office-2021"><b>su-sid/Microsoft-Office-2021</b></a><br><sub>Download and Activate Microsoft Office 2021 (Latest) for free. (Legal)</sub></td>
-<td align="right"><b>714</b></td>
-<td align="right">414</td>
+<td align="right"><b>718</b></td>
+<td align="right">415</td>
 <td>—</td>
 </tr>
 <tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/xtiankisutsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtiankisutsa/MARA_Framework"><b>xtiankisutsa/MARA&#95;Framework</b></a><br><sub>MARA is a Mobile Application Reverse engineering and Analysis Framework. It is a toolkit that puts together commonly us…</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>674</b></td>
 <td align="right">177</td>
 <td>Python</td>
 </tr>
@@ -164,8 +164,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/jama5262.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jama5262/jiffy"><b>jama5262/jiffy</b></a><br><sub>Jiffy is a Flutter (Android, IOS and Web) date time package for parsing, manipulating, querying and formatting dates</sub></td>
-<td align="right"><b>631</b></td>
-<td align="right">139</td>
+<td align="right"><b>632</b></td>
+<td align="right">137</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/peter-kimanzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peter-kimanzi/food-ecommerce"><b>peter-kimanzi/food-ecommerce</b></a><br><sub>a website to sell food products</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>267</b></td>
 <td align="right">49</td>
 <td>HTML</td>
 </tr>
@@ -472,8 +472,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">923</td>
+<td align="right"><b>255</b></td>
+<td align="right">936</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 182 stars; 134 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 182 stars; 141 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

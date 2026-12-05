@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 01 Dec 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **31** | 02 Dec 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 
@@ -79,22 +79,22 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/Ahurein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahurein/rein_player"><b>Ahurein/rein&#95;player</b></a><br><sub>A fast and intuitive video player with a clean UI, inspired by PotPlayer, designed for Linux and macOS.</sub></td>
+<td align="right"><b>280</b></td>
+<td align="right">16</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/finixbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finixbit/elf-parser"><b>finixbit/elf-parser</b></a><br><sub>Lightweight elf binary parser with no external dependencies - Sections, Symbols, Relocations, Segments</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">45</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><img src="https://github.com/Ahurein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahurein/rein_player"><b>Ahurein/rein&#95;player</b></a><br><sub>A fast and intuitive video player with a clean UI, inspired by PotPlayer, designed for Linux and macOS.</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">15</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">11</td>
 <td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr"><b>MusheAbdulHakim/Laravel-Smarthr</b></a><br><sub>A complete hr management system developed with the laravel framework.</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">123</td>
 <td>PHP</td>
 </tr>
@@ -231,6 +231,13 @@
 <td align="right">34</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/frankodoom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankodoom/CountryData.Net"><b>frankodoom/CountryData.Net</b></a><br><sub>An offline crossplatform .NET library for getting Global Country , iso3166 Short-code and Region Data</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">34</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -239,8 +246,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 150 stars; 30 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 133 stars; 31 attributed candidates are tracked.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

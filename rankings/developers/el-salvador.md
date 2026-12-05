@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Alejandroq12"><img src="https://avatars.githubusercontent.com/u/95459740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alejandroq12"><b>Julio Quezada</b></a><br><sub>&#64;Alejandroq12</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">12</td>
 <td><sub>El Salvador</sub></td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Anonymous-Roys"><img src="https://avatars.githubusercontent.com/u/123913432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anonymous-Roys"><b>Arhin David Kwabena</b></a><br><sub>&#64;Anonymous-Roys</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">99</td>
 <td><sub>Virginia, US</sub></td>
 </tr>
@@ -640,7 +640,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/beihaili"><img src="https://avatars.githubusercontent.com/u/90946134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beihaili"><b>bhbtc1337</b></a><br><sub>&#64;beihaili</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>El Salvador</sub></td>
 </tr>
@@ -870,108 +870,108 @@
 </tr>
 <tr>
 <td align="right">122</td>
+<td><a href="https://github.com/EmiValdeCobo"><img src="https://avatars.githubusercontent.com/u/186348121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmiValdeCobo"><b>Josué Emiliano Valdés Jacobo</b></a><br><sub>&#64;EmiValdeCobo</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">19</td>
+<td><sub>El Salvador</sub></td>
+</tr>
+<tr>
+<td align="right">123</td>
 <td><a href="https://github.com/FEM12"><img src="https://avatars.githubusercontent.com/u/113811742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FEM12"><b>Victor Marroquin</b></a><br><sub>&#64;FEM12</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>San Salvador, El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/ernestoz1"><img src="https://avatars.githubusercontent.com/u/74416270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestoz1"><b>Ernesto José Medrano Zamora</b></a><br><sub>&#64;ernestoz1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>El Salvador - San Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/ia-MarvinRios"><img src="https://avatars.githubusercontent.com/u/169842816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ia-MarvinRios"><b>Marvin Rios</b></a><br><sub>&#64;ia-MarvinRios</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>La Libertad, El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><a href="https://github.com/josuebushmaster"><img src="https://avatars.githubusercontent.com/u/103458837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuebushmaster"><b>JOSUE EMANUEL PASTIL SANDOVAL</b></a><br><sub>&#64;josuebushmaster</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/DanielBarrera001"><img src="https://avatars.githubusercontent.com/u/155493306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielBarrera001"><b>Daniel Barrera</b></a><br><sub>&#64;DanielBarrera001</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/isde"><img src="https://avatars.githubusercontent.com/u/37187658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isde"><b>Iván Díaz</b></a><br><sub>&#64;isde</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/LudoDwig"><img src="https://avatars.githubusercontent.com/u/125160770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LudoDwig"><b>Ludwig Stanley</b></a><br><sub>&#64;LudoDwig</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>San Salvador, El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/swiftgoraks"><img src="https://avatars.githubusercontent.com/u/44147153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swiftgoraks"><b>Jonathan Munguía</b></a><br><sub>&#64;swiftgoraks</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Santa Ana,El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/alvin-dev-stack"><img src="https://avatars.githubusercontent.com/u/42225924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvin-dev-stack"><b>Alvin Isaac Merino Batres</b></a><br><sub>&#64;alvin-dev-stack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>San Salvador, El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/evelasco93"><img src="https://avatars.githubusercontent.com/u/56982469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evelasco93"><b>Edgar Velasco</b></a><br><sub>&#64;evelasco93</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><a href="https://github.com/JavierGarcia2727"><img src="https://avatars.githubusercontent.com/u/123441488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JavierGarcia2727"><b>Javi Garcia</b></a><br><sub>&#64;JavierGarcia2727</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>El salvador</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">134</td>
 <td><a href="https://github.com/rbkins"><img src="https://avatars.githubusercontent.com/u/118492061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbkins"><b>Daniel Antonio Peraza</b></a><br><sub>&#64;rbkins</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">135</td>
 <td><a href="https://github.com/schv09"><img src="https://avatars.githubusercontent.com/u/26261793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schv09"><b>Stephanie Ch.</b></a><br><sub>&#64;schv09</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">136</td>
 <td><a href="https://github.com/Alfaro-dev"><img src="https://avatars.githubusercontent.com/u/58275724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfaro-dev"><b>Carlos Alfaro</b></a><br><sub>&#64;Alfaro-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>San Salvador, El Salvador</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/EmiValdeCobo"><img src="https://avatars.githubusercontent.com/u/186348121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmiValdeCobo"><b>Josué Emiliano Valdés Jacobo</b></a><br><sub>&#64;EmiValdeCobo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">15</td>
-<td><sub>El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">137</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/LK.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/LK.json">JSON</a> |
 
 </div>
 
@@ -220,21 +220,21 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/nimsandu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nimsandu/spicetify-bloom"><b>nimsandu/spicetify-bloom</b></a><br><sub>Spicetify theme inspired by Microsoft&#39;s Fluent Design, Always up-to-date!, A Powerful Theme to Calm your Eyes While Lis…</sub></td>
-<td align="right"><b>682</b></td>
+<td align="right"><b>681</b></td>
 <td align="right">54</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/IsuruMaduranga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IsuruMaduranga/harness-engineering-101"><b>IsuruMaduranga/harness-engineering-101</b></a><br><sub>Harness Engineering 101 — building AI agents from first principles. The LLM is the brain; the harness is the body.</sub></td>
-<td align="right"><b>671</b></td>
-<td align="right">70</td>
+<td align="right"><b>673</b></td>
+<td align="right">72</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/khr898.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khr898/ntfsmac"><b>khr898/ntfsmac</b></a><br><sub>NTFS read/write on Apple Silicon macOS — no kernel extension, no SIP modification.</sub></td>
-<td align="right"><b>660</b></td>
+<td align="right"><b>661</b></td>
 <td align="right">22</td>
 <td>Swift</td>
 </tr>
@@ -247,16 +247,16 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/yoosuf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoosuf/Messenger"><b>yoosuf/Messenger</b></a><br><sub>Relational messaging database schema for one-to-one and group chat apps with attachments and MySQL Workbench model.</sub></td>
+<td><img src="https://github.com/nisalgunawardhana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nisalgunawardhana/Github-for-beginners"><b>nisalgunawardhana/Github-for-beginners</b></a><br><sub>Welcome to the GitHub for Beginners practice repository! This repo is designed to help you learn and practice essential…</sub></td>
 <td align="right"><b>608</b></td>
-<td align="right">151</td>
+<td align="right">1,058</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/nisalgunawardhana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nisalgunawardhana/Github-for-beginners"><b>nisalgunawardhana/Github-for-beginners</b></a><br><sub>Welcome to the GitHub for Beginners practice repository! This repo is designed to help you learn and practice essential…</sub></td>
-<td align="right"><b>607</b></td>
-<td align="right">1,057</td>
+<td><img src="https://github.com/yoosuf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoosuf/Messenger"><b>yoosuf/Messenger</b></a><br><sub>Relational messaging database schema for one-to-one and group chat apps with attachments and MySQL Workbench model.</sub></td>
+<td align="right"><b>608</b></td>
+<td align="right">151</td>
 <td>—</td>
 </tr>
 <tr>
@@ -591,8 +591,8 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">126</td>
+<td align="right"><b>283</b></td>
+<td align="right">131</td>
 <td>—</td>
 </tr>
 <tr>
@@ -605,7 +605,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/miyurudassanayake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miyurudassanayake/sni-injector"><b>miyurudassanayake/sni-injector</b></a><br><sub>SNI Injecting tool for free internet (HTTP Injector)</sub></td>
-<td align="right"><b>277</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">91</td>
 <td>Python</td>
 </tr>
@@ -633,14 +633,14 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralinojs.github.io"><b>neutralinojs/neutralinojs.github.io</b></a><br><sub>The official website and documentation of Neutralinojs</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">194</td>
+<td align="right"><b>258</b></td>
+<td align="right">195</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/upekshaip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/upekshaip/tg-ytdlp-bot"><b>upekshaip/tg-ytdlp-bot</b></a><br><sub>This is a telegram deployable bot for downloading any private video files from any site (Intergrated with yt-dlp). Also…</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">129</td>
 <td>Python</td>
 </tr>
@@ -648,7 +648,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/prabhasha2006.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prabhasha2006/Red-Dragon"><b>prabhasha2006/Red-Dragon</b></a><br><sub>Welcome To ☬𝗥𝗘𝗗༒𝗗𝗥𝗔𝗚𝗢𝗡-𝗕𝗢𝗧࿐</sub></td>
 <td align="right"><b>255</b></td>
-<td align="right">4,110</td>
+<td align="right">4,109</td>
 <td>JavaScript</td>
 </tr>
 <tr>

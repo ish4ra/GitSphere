@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **267** | 25 Nov 2026 | <a href="../../data/developers/GP.json">JSON</a> |
+| 🟡 Provisional | **267** | 26 Nov 2026 | <a href="../../data/developers/GP.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 01 Dec 2026 | <a href="../data/OM.json">JSON</a> |
+| 🟡 Provisional | **15** | 02 Dec 2026 | <a href="../data/OM.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/DiAuto"><b>shihabal3amri/DiAuto</b></a><br><sub>Wireless and USB Android Auto receiver for BYD DiLink. No extra phone app or dongle.</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>596</b></td>
 <td align="right">80</td>
 <td>Kotlin</td>
 </tr>
@@ -119,6 +119,13 @@
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/habibalmawali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibalmawali/UI-Challenges"><b>habibalmawali/UI-Challenges</b></a><br><sub>IONIC Framework, Angular Framework UI Challenges, and Collections.</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">80</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 140 stars; 14 attributed candidates are tracked.
-- 46 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 134 stars; 15 attributed candidates are tracked.
+- 39 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

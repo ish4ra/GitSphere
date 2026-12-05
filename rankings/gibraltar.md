@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 01 Dec 2026 | <a href="../data/GI.json">JSON</a> |
+| 🟡 Provisional | **20** | 02 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/ios-app"><b>ivpn/ios-app</b></a><br><sub>Official IVPN iOS app</sub></td>
-<td align="right"><b>576</b></td>
+<td align="right"><b>577</b></td>
 <td align="right">114</td>
 <td>Swift</td>
 </tr>
@@ -140,6 +140,27 @@
 <td align="right">48</td>
 <td>Vue</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/conditional-tokens-market-makers"><b>gnosis/conditional-tokens-market-makers</b></a><br><sub>Automated Market Maker (AMM) smart contracts for Conditional Tokens Markets.</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">58</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/GECO"><b>gnosis/GECO</b></a> <sub>archived</sub><br><sub>Gnosis Ecosystem Fund</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">138</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/ido-contracts"><b>gnosis/ido-contracts</b></a><br><sub>Smart contracts for IDO usecase</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">70</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +169,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 143 stars; 17 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 130 stars; 20 attributed candidates are tracked.
+- 110 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

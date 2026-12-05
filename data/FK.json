@@ -5,10 +5,10 @@
 "country": {"code":"FK","name":"Falkland Islands","slug":"falkland-islands"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":14,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":20,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":13,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":20,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "3bb47261374ac5c0",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "46ee12353d465062",
+"updatedAt": "2026-12-05T02:27:24.740Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-05T02:27:24.740Z"
 }

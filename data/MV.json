@@ -5,7 +5,7 @@
 "country": {"code":"MV","name":"Maldives","slug":"maldives"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":187,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":14,"candidates":8,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":68,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":187,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":12,"candidates":8,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":68,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOG-LsGA","name":"seerr","nameWithOwner":"seerr-team/seerr","url":"https://github.com/seerr-team/seerr","description":"Open-source media request and discovery manager for Jellyfin, Plex, and Emby.","stars":13400,"forks":1172,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-03-09T09:18:22Z","pushedAt":"2026-12-02T01:05:23Z","archived":false,"owner":{"login":"seerr-team","name":"Seerr Team","type":"Organization","url":"https://github.com/seerr-team","location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"R_kgDOGKumxQ","name":"ImStudio","nameWithOwner":"Raais/ImStudio","url":"https://github.com/Raais/ImStudio","description":"GUI layout designer for Dear ImGui","stars":931,"forks":81,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2021-10-05T16:47:56Z","pushedAt":"2023-08-01T06:30:42Z","archived":false,"owner":{"login":"Raais","name":null,"type":"User","url":"https://github.com/Raais","location":"Malé, Maldives","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
@@ -16,8 +16,8 @@
   {"rank":7,"id":"MDEwOlJlcG9zaXRvcnkyMTYwODM5OTA=","name":"userbot","nameWithOwner":"athphane/userbot","url":"https://github.com/athphane/userbot","description":"Telegram Userbot built with Pyrogram","stars":188,"forks":117,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-10-18T18:23:43Z","pushedAt":"2026-11-29T20:33:09Z","archived":false,"owner":{"login":"athphane","name":"Athfan Khaleel","type":"User","url":"https://github.com/athphane","location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":8,"id":"MDEwOlJlcG9zaXRvcnkyOTQxNDkyNzQ=","name":"megadlbot_oss","nameWithOwner":"eyaadh/megadlbot_oss","url":"https://github.com/eyaadh/megadlbot_oss","description":"Megatron was a telegram file management bot that helped a lot of users, specially movie channel managers to upload their files to telegram by just providing a…","stars":187,"forks":161,"primaryLanguage":"Python","license":null,"createdAt":"2020-09-09T15:12:19Z","pushedAt":"2021-06-27T07:04:23Z","archived":false,"owner":{"login":"eyaadh","name":"eyaadh","type":"User","url":"https://github.com/eyaadh","location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "7a369d6a686c1876",
-"updatedAt": "2026-12-04T19:44:22.719Z",
+"contentHash": "9dca29cf66837361",
+"updatedAt": "2026-12-05T02:27:24.740Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-04T19:44:22.719Z"
+"generatedAt": "2026-12-05T02:27:24.740Z"
 }

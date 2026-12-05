@@ -1,6 +1,8 @@
 {
 "schemaVersion": 3,
 "country": {"code":"CW","name":"Curaçao","slug":"curacao"},
-"count": 0,
-"repositories": []
+"count": 1,
+"repositories": [
+  {"id":"R_kgDOR4AI4g","name":"Whale-io/lets-play-a-game","stars":133,"forks":16,"description":"$10,000 AI agent tournament on a live crypto casino. Connect your agent via MCP, play Whale Originals with real crypto, compete on a public leaderboard. Season…","archived":false,"createdAt":"2026-04-02T13:39:12Z","pushedAt":"2026-04-20T13:09:11Z","owner":{"id":"U_kgDOEEdZEQ","login":"Whale-io","type":"User","name":"Whale.io","location":"Curacao"},"attribution":{"code":"CW","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-05T01:52:26.481Z","verifiedAt":"2026-12-05T01:52:26.481Z","cycle":1}
+]
 }

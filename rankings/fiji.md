@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 01 Dec 2026 | <a href="../data/FJ.json">JSON</a> |
+| 🟡 Provisional | **5** | 04 Dec 2026 | <a href="../data/FJ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/ppt-agent-workflow-san"><b>mucsbr/ppt-agent-workflow-san</b></a><br><sub>渐进交互式ppt生成skill</sub></td>
-<td align="right"><b>657</b></td>
+<td align="right"><b>659</b></td>
 <td align="right">68</td>
 <td>JavaScript</td>
 </tr>
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/JonGates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonGates/jon"><b>JonGates/jon</b></a><br><sub>jon 是一款LINUX系统攻防工具箱，包含扫描，入侵，痕迹清理，木马，网站测试等各种黑客工具。Jon is a toolbox of Linux, including scanning, intrusion, trace cleanin…</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">53</td>
+<td align="right"><b>252</b></td>
+<td align="right">50</td>
 <td>C</td>
 </tr>
 <tr>
@@ -47,6 +47,13 @@
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/amq2api"><b>mucsbr/amq2api</b></a></td>
 <td align="right"><b>180</b></td>
 <td align="right">60</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/Screen-Translate"><b>mucsbr/Screen-Translate</b></a><br><sub>屏幕、区域实时翻译，支持openai格式</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">17</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -57,7 +64,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 180 stars; 4 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 131 stars; 5 attributed candidates are tracked.
 - 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

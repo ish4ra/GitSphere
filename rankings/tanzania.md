@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 01 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **36** | 02 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -136,14 +136,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/MegaJoctan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MegaJoctan/ML5"><b>MegaJoctan/ML5</b></a><br><sub>Machine Learning repository for MQL5</sub></td>
-<td align="right"><b>277</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">92</td>
 <td>MQL5</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/Unity3DTiles"><b>NASA-AMMOS/Unity3DTiles</b></a><br><sub>A 3D Tiles implementation in Unity</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">64</td>
 <td>C#</td>
 </tr>
@@ -259,6 +259,20 @@
 <td align="right">429</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/plandev"><b>NASA-AMMOS/plandev</b></a><br><sub>PlanDev - A software framework for modeling spacecraft.</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">35</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/alien"><b>gernest/alien</b></a><br><sub>A lightweight and fast http router from outer space</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">15</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -267,8 +281,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 136 stars; 34 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 134 stars; 36 attributed candidates are tracked.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

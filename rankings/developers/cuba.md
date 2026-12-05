@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **396** | 25 Nov 2026 | <a href="../../data/developers/CU.json">JSON</a> |
+| 🟡 Provisional | **396** | 26 Nov 2026 | <a href="../../data/developers/CU.json">JSON</a> |
 
 </div>
 
@@ -73,15 +73,15 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/herbertDev12"><img src="https://avatars.githubusercontent.com/u/168047070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/herbertDev12"><b>Herbert L. Navarro</b></a><br><sub>&#64;herbertDev12</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">22</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/rodnye"><img src="https://avatars.githubusercontent.com/u/89946391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodnye"><b>Rodny Estrada León</b></a><br><sub>&#64;rodnye</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">106</td>
+<td align="right"><b>131</b></td>
+<td align="right">107</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/z-cub"><img src="https://avatars.githubusercontent.com/u/34189450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z-cub"><b>z-cub</b></a><br><sub>&#64;z-cub</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">30</td>
 <td><sub>Cuba</sub></td>
 </tr>
@@ -1439,7 +1439,7 @@
 <td align="right">203</td>
 <td><a href="https://github.com/similCode"><img src="https://avatars.githubusercontent.com/u/109242706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/similCode"><b>Leandro Simil</b></a><br><sub>&#64;similCode</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">31</td>
+<td align="right">34</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
@@ -2244,7 +2244,7 @@
 <td align="right">318</td>
 <td><a href="https://github.com/davidalejandrochentes"><img src="https://avatars.githubusercontent.com/u/144616820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidalejandrochentes"><b>David Alejandro Chentes</b></a><br><sub>&#64;davidalejandrochentes</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>

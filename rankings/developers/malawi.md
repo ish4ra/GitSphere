@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/RodgerCodes"><img src="https://avatars.githubusercontent.com/u/51970312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodgerCodes"><b>Rodger Kumwanje</b></a><br><sub>&#64;RodgerCodes</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">53</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Mcnores-Samuel"><img src="https://avatars.githubusercontent.com/u/85863627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mcnores-Samuel"><b>Mcnores-Samuel</b></a><br><sub>&#64;Mcnores-Samuel</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">25</td>
 <td><sub>malawi</sub></td>
 </tr>

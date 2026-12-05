@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 27 Nov 2026 | <a href="../../data/contributors/JE.json">JSON</a> |
+| 🟡 Provisional | **18** | 28 Nov 2026 | <a href="../../data/contributors/JE.json">JSON</a> |
 
 </div>
 
@@ -89,8 +89,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/LenardDaVinche"><img src="https://avatars.githubusercontent.com/u/57567141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LenardDaVinche"><b>Leandro J. Gomes Baroca</b></a><br><sub>&#64;LenardDaVinche · 0 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">15</td>
+<td align="right"><b>17</b></td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

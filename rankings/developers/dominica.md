@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **91** | 25 Nov 2026 | <a href="../../data/developers/DM.json">JSON</a> |
+| 🟡 Provisional | **91** | 26 Nov 2026 | <a href="../../data/developers/DM.json">JSON</a> |
 
 </div>
 
@@ -261,31 +261,31 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/dpnmw"><img src="https://avatars.githubusercontent.com/u/207509156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpnmw"><b>DPN MW</b></a><br><sub>&#64;dpnmw</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Dominica</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/ripkizarugrand"><img src="https://avatars.githubusercontent.com/u/183319658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripkizarugrand"><b>ripkizarugrand</b></a><br><sub>&#64;ripkizarugrand</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Dominica (DM)</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/sh-a-a"><img src="https://avatars.githubusercontent.com/u/3399689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sh-a-a"><b>Shaa</b></a><br><sub>&#64;sh-a-a</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/wimsupernitro"><img src="https://avatars.githubusercontent.com/u/183212485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wimsupernitro"><b>wimsupernitro</b></a><br><sub>&#64;wimsupernitro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Dominica (DM)</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/dpnmw"><img src="https://avatars.githubusercontent.com/u/207509156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpnmw"><b>DPN MW</b></a><br><sub>&#64;dpnmw</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Dominica</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>

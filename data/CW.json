@@ -3,12 +3,14 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"CW","name":"Curaçao","slug":"curacao"},
-"status": "building",
+"status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":66,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":16,"unresolved":0},"exhaustive":false},
-"repositories": [],
-"contentHash": "fb540b3e5f0f57d8",
-"updatedAt": "2026-12-04T10:21:13.127Z",
-"verifiedOn": null,
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"coverage": {"basis":"partial","cutoffStars":133,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":66,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":16,"unresolved":0},"exhaustive":false},
+"repositories": [
+  {"rank":1,"id":"R_kgDOR4AI4g","name":"lets-play-a-game","nameWithOwner":"Whale-io/lets-play-a-game","url":"https://github.com/Whale-io/lets-play-a-game","description":"$10,000 AI agent tournament on a live crypto casino. Connect your agent via MCP, play Whale Originals with real crypto, compete on a public leaderboard. Season…","stars":133,"forks":16,"primaryLanguage":null,"license":null,"createdAt":"2026-04-02T13:39:12Z","pushedAt":"2026-04-20T13:09:11Z","archived":false,"owner":{"login":"Whale-io","name":"Whale.io","type":"User","url":"https://github.com/Whale-io","location":"Curacao","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
+],
+"contentHash": "08683f36def28cd3",
+"updatedAt": "2026-12-05T02:27:24.740Z",
+"verifiedOn": "2026-12-05",
+"generatedAt": "2026-12-05T02:27:24.740Z"
 }

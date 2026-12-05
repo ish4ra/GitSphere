@@ -5,12 +5,12 @@
 "country": {"code":"LS","name":"Lesotho","slug":"lesotho"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":378,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":126,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":378,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":125,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzMjkzOTA5NjY=","name":"bat","nameWithOwner":"tshakalekholoane/bat","url":"https://github.com/tshakalekholoane/bat","description":"Battery management utility for Linux laptops.","stars":378,"forks":29,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2021-01-13T18:02:46Z","pushedAt":"2026-09-14T03:15:27Z","archived":false,"owner":{"login":"tshakalekholoane","name":"Tshaka Lekholoane","type":"User","url":"https://github.com/tshakalekholoane","location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "df0b1d78fcd03387",
-"updatedAt": "2026-12-04T19:44:22.719Z",
+"contentHash": "56189090f03c1852",
+"updatedAt": "2026-12-05T02:27:24.740Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-04T19:44:22.719Z"
+"generatedAt": "2026-12-05T02:27:24.740Z"
 }

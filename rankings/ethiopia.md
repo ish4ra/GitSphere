@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 01 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **26** | 02 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/SkyCascade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SkyCascade/SkyLearn"><b>SkyCascade/SkyLearn</b></a><br><sub>The world’s lightweight learning management system. Using django web framework. Basic staff like course add and drop, g…</sub></td>
-<td align="right"><b>668</b></td>
-<td align="right">216</td>
+<td align="right"><b>669</b></td>
+<td align="right">218</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/noahabe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noahabe/database_system_concepts_answers"><b>noahabe/database&#95;system&#95;concepts&#95;answers</b></a><br><sub>🗄️ Solutions to Database System Concepts Seventh Edition</sub></td>
 <td align="right"><b>597</b></td>
-<td align="right">127</td>
+<td align="right">126</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -94,8 +94,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/yohannesgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yohannesgk/blacksmith"><b>yohannesgk/blacksmith</b></a><br><sub>BlacksmithAI is an OPEN-SOURCE advanced penetration testing framework that leverages multiple AI agents to automate sec…</sub></td>
-<td align="right"><b>270</b></td>
-<td align="right">47</td>
+<td align="right"><b>271</b></td>
+<td align="right">48</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -196,6 +196,13 @@
 <td align="right">119</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/Muller9596.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muller9596/foxigrow"><b>Muller9596/foxigrow</b></a><br><sub>http://github.com/pacifio/atlas</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,8 +211,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 25 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 131 stars; 26 attributed candidates are tracked.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

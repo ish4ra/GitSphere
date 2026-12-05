@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 01 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **28** | 02 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -51,17 +51,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Nature-Paper-Skills"><b>Boom5426/Nature-Paper-Skills</b></a><br><sub>An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style…</sub></td>
+<td align="right"><b>715</b></td>
+<td align="right">58</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/gpt-aggregated-edition"><b>1595901624/gpt-aggregated-edition</b></a><br><sub>聚合ChatGPT官方版、ChatGPT免费版、文心一言、Poe、chatchat等多平台，支持自定义导入平台</sub></td>
 <td align="right"><b>712</b></td>
 <td align="right">53</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Nature-Paper-Skills"><b>Boom5426/Nature-Paper-Skills</b></a><br><sub>An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style…</sub></td>
-<td align="right"><b>709</b></td>
-<td align="right">57</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/greatzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/greatzh/Papers"><b>greatzh/Papers</b></a><br><sub>Image Forgery Detection and Localization (and related) Papers List</sub></td>
 <td align="right"><b>574</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -203,6 +203,20 @@
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/lyz05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lyz05/danmaku"><b>lyz05/danmaku</b></a><br><sub>在线视频网站弹幕解析工具，支持 B站， 芒果TV， 腾讯视频， 优酷， 爱奇艺， 巴哈姆特動畫瘋</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">41</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/clinplayer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clinplayer/3DModelingRL"><b>clinplayer/3DModelingRL</b></a><br><sub>Modeling 3D Shapes by Reinforcement Learning (ECCV2020)</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">24</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,7 +225,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 137 stars; 26 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 131 stars; 28 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -324,24 +324,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
+<td align="right"><b>295</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/WordCount"><b>titoBouzout/WordCount</b></a> <sub>archived</sub><br><sub>Real-time Word, Char, Line and Page counter, in the status-bar for the document, line or selection. Sublime Text</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/skydiver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skydiver/ewelink-api"><b>skydiver/ewelink-api</b></a><br><sub>eWeLink API for JavaScript</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">105</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -387,17 +387,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/spastorino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spastorino/dynosaur"><b>spastorino/dynosaur</b></a></td>
+<td align="right"><b>258</b></td>
+<td align="right">14</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/httpdss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/httpdss/collectd-web"><b>httpdss/collectd-web</b></a><br><sub>Modern, customizable web frontend for Collectd. Visualize system metrics through a responsive dashboard, deploy in minu…</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">73</td>
 <td>Perl</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/spastorino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spastorino/dynosaur"><b>spastorino/dynosaur</b></a></td>
-<td align="right"><b>257</b></td>
-<td align="right">14</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 110 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 153 stars; 112 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

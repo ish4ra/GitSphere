@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 01 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
+| 🟡 Provisional | **18** | 02 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/paroi-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paroi-tech/direct-vuex"><b>paroi-tech/direct-vuex</b></a> <sub>archived</sub><br><sub>Use and implement your Vuex store with TypeScript types. Compatible with the Vue 3 composition API.</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **825** | 25 Nov 2026 | <a href="../../data/developers/TT.json">JSON</a> |
+| 🟡 Provisional | **825** | 26 Nov 2026 | <a href="../../data/developers/TT.json">JSON</a> |
 
 </div>
 
@@ -520,45 +520,45 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/peteryeungtt"><img src="https://avatars.githubusercontent.com/u/66895564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peteryeungtt"><b>Peter Yeung</b></a><br><sub>&#64;peteryeungtt</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">28</td>
+<td><sub>Trinidad &amp; Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/Zetvue"><img src="https://avatars.githubusercontent.com/u/87939327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zetvue"><b>Zetvue</b></a><br><sub>&#64;Zetvue</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">20</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Pioneer2BE"><img src="https://avatars.githubusercontent.com/u/6239524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pioneer2BE"><b>Brandon Edgehill</b></a><br><sub>&#64;Pioneer2BE</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Randy-Ram"><img src="https://avatars.githubusercontent.com/u/5942303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Randy-Ram"><b>Randy Ram</b></a><br><sub>&#64;Randy-Ram</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">71</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/xkevan19"><img src="https://avatars.githubusercontent.com/u/79379336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xkevan19"><b>Kevan</b></a><br><sub>&#64;xkevan19</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">37</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/trinicoder"><img src="https://avatars.githubusercontent.com/u/5761117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trinicoder"><b>Varoon Silochan</b></a><br><sub>&#64;trinicoder</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">29</td>
 <td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/peteryeungtt"><img src="https://avatars.githubusercontent.com/u/66895564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peteryeungtt"><b>Peter Yeung</b></a><br><sub>&#64;peteryeungtt</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">28</td>
-<td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>

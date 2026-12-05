@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/MX.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/MX.json">JSON</a> |
 
 </div>
 
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/foobar404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foobar404/wave.js"><b>foobar404/wave.js</b></a><br><sub>Audio visualizer library for javascript. Create dynamic animations that react to an audio file or audio stream.</sub></td>
-<td align="right"><b>738</b></td>
+<td align="right"><b>739</b></td>
 <td align="right">100</td>
 <td>HTML</td>
 </tr>
@@ -382,14 +382,14 @@
 <td align="right">52</td>
 <td><img src="https://github.com/marcosrivasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosrivasr/Curso-PHP-MySQL"><b>marcosrivasr/Curso-PHP-MySQL</b></a><br><sub>Archivos de los tutoriales del curso de programación del canal de Youtube</sub></td>
 <td align="right"><b>701</b></td>
-<td align="right">584</td>
+<td align="right">583</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/andresaraujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresaraujo/timeago.dart"><b>andresaraujo/timeago.dart</b></a><br><sub>A library useful for creating fuzzy timestamps. (e.g. &quot;5 minutes ago&quot;)</sub></td>
 <td align="right"><b>675</b></td>
-<td align="right">231</td>
+<td align="right">232</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -401,31 +401,31 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/kosme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosme/arduinoFFT"><b>kosme/arduinoFFT</b></a><br><sub>Fast Fourier Transform for Arduino</sub></td>
-<td align="right"><b>665</b></td>
-<td align="right">181</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/i-Haklab"><b>ivam3/i-Haklab</b></a><br><sub>i-Haklab is a hacking laboratory for Termux that contains open source tools for pentesting, scan/find vulnerabilities,…</sub></td>
-<td align="right"><b>661</b></td>
+<td align="right"><b>667</b></td>
 <td align="right">70</td>
 <td>JavaScript</td>
 </tr>
 <tr>
+<td align="right">56</td>
+<td><img src="https://github.com/kosme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosme/arduinoFFT"><b>kosme/arduinoFFT</b></a><br><sub>Fast Fourier Transform for Arduino</sub></td>
+<td align="right"><b>666</b></td>
+<td align="right">182</td>
+<td>C++</td>
+</tr>
+<tr>
 <td align="right">57</td>
+<td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn"><b>luisbocanegra/plasma-smart-video-wallpaper-reborn</b></a><br><sub>Plasma 6 wallpaper plugin to play videos on your Desktop/Lock Screen.</sub></td>
+<td align="right"><b>648</b></td>
+<td align="right">45</td>
+<td>QML</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/vicenteguerra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vicenteguerra/git-deploy"><b>vicenteguerra/git-deploy</b></a><br><sub>Php Script for Auto-Pull in server (Using WebHook from GitLab, GitHub and Bitbucket)</sub></td>
 <td align="right"><b>644</b></td>
 <td align="right">229</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn"><b>luisbocanegra/plasma-smart-video-wallpaper-reborn</b></a><br><sub>Plasma 6 wallpaper plugin to play videos on your Desktop/Lock Screen.</sub></td>
-<td align="right"><b>643</b></td>
-<td align="right">45</td>
-<td>QML</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ONElua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONElua/AutoPlugin2"><b>ONElua/AutoPlugin2</b></a><br><sub>Next AutoPlugin 2</sub></td>
-<td align="right"><b>596</b></td>
+<td align="right"><b>597</b></td>
 <td align="right">53</td>
 <td>Lua</td>
 </tr>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/Tmeister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tmeister/wp-api-jwt-auth"><b>Tmeister/wp-api-jwt-auth</b></a><br><sub>A simple plugin to add JSON Web Token (JWT) Authentication to WP REST API</sub></td>
 <td align="right"><b>589</b></td>
-<td align="right">155</td>
+<td align="right">156</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/maquina-app.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maquina-app/rails-mcp-server"><b>maquina-app/rails-mcp-server</b></a><br><sub>A Ruby gem implementation of a Model Context Protocol (MCP) server for Rails projects. This server allows LLMs (Large L…</sub></td>
 <td align="right"><b>574</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>Ruby</td>
 </tr>
 <tr>

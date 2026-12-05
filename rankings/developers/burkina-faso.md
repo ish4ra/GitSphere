@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **711** | 25 Nov 2026 | <a href="../../data/developers/BF.json">JSON</a> |
+| 🟡 Provisional | **711** | 26 Nov 2026 | <a href="../../data/developers/BF.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/theobosomtwe"><img src="https://avatars.githubusercontent.com/u/92045955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theobosomtwe"><b>Theophilus&#95;Bosomtwe</b></a><br><sub>&#64;theobosomtwe</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">18</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/nanaelie"><img src="https://avatars.githubusercontent.com/u/91574567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nanaelie"><b>Nana Elie</b></a><br><sub>&#64;nanaelie</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>Burkina Faso / Bobo Dioulasso</sub></td>
 </tr>
 <tr>

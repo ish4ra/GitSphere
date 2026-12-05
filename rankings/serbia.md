@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 01 Dec 2026 | <a href="../data/RS.json">JSON</a> |
+| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/RS.json">JSON</a> |
 
 </div>
 
@@ -444,8 +444,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
-<td align="right"><b>713</b></td>
-<td align="right">103</td>
+<td align="right"><b>716</b></td>
+<td align="right">105</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -471,17 +471,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/sevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sevdokimov/log-viewer"><b>sevdokimov/log-viewer</b></a><br><sub>Web UI for viewing logs</sub></td>
+<td align="right"><b>703</b></td>
+<td align="right">139</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/stojanovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stojanovic/scottyjs"><b>stojanovic/scottyjs</b></a> <sub>archived</sub><br><sub>Deploy static websites and single page apps to AWS S3 and CloudFront with a single command</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">33</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/sevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sevdokimov/log-viewer"><b>sevdokimov/log-viewer</b></a><br><sub>Web UI for viewing logs</sub></td>
-<td align="right"><b>702</b></td>
-<td align="right">139</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -501,55 +501,55 @@
 <td align="right">69</td>
 <td><img src="https://github.com/bobangajicsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobangajicsm/react-portfolio-website"><b>bobangajicsm/react-portfolio-website</b></a></td>
 <td align="right"><b>650</b></td>
-<td align="right">774</td>
+<td align="right">773</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/go-fitz"><b>gen2brain/go-fitz</b></a><br><sub>Golang wrapper for the MuPDF Fitz library</sub></td>
-<td align="right"><b>647</b></td>
+<td align="right"><b>648</b></td>
 <td align="right">138</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/open-bamboo-networking"><b>ClusterM/open-bamboo-networking</b></a><br><sub>Open-source drop-in replacement for Bambu Studio&#39;s proprietary &#96;bambu&#95;networking&#96; plugin.</sub></td>
+<td align="right"><b>646</b></td>
+<td align="right">153</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/Vivify-Ideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vivify-Ideas/nestjs-boilerplate"><b>Vivify-Ideas/nestjs-boilerplate</b></a><br><sub>NestJS Boilerplate 😻(Authentication, TypeORM, Configuration, Swagger)</sub></td>
 <td align="right"><b>646</b></td>
 <td align="right">92</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/bojanz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bojanz/currency"><b>bojanz/currency</b></a><br><sub>Currency handling for Go.</sub></td>
 <td align="right"><b>643</b></td>
-<td align="right">57</td>
+<td align="right">59</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">73</td>
-<td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/open-bamboo-networking"><b>ClusterM/open-bamboo-networking</b></a><br><sub>Open-source drop-in replacement for Bambu Studio&#39;s proprietary &#96;bambu&#95;networking&#96; plugin.</sub></td>
-<td align="right"><b>639</b></td>
-<td align="right">154</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">74</td>
-<td><img src="https://github.com/mohamed-taman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamed-taman/Springy-Store-Microservices"><b>mohamed-taman/Springy-Store-Microservices</b></a><br><sub>Springy Store is a conceptual simple μServices-based project using the latest cutting-edge technologies, to demonstrate…</sub></td>
-<td align="right"><b>636</b></td>
-<td align="right">199</td>
-<td>Java</td>
+<td><img src="https://github.com/itechmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itechmeat/open-second-brain"><b>itechmeat/open-second-brain</b></a><br><sub>Local-first 🧠 memory for Hermes Agent that lives in your Obsidian vault and remembers project context. Nightly 😴 drea…</sub></td>
+<td align="right"><b>639</b></td>
+<td align="right">89</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/itechmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itechmeat/open-second-brain"><b>itechmeat/open-second-brain</b></a><br><sub>Local-first 🧠 memory for Hermes Agent that lives in your Obsidian vault and remembers project context. Nightly 😴 drea…</sub></td>
+<td><img src="https://github.com/mohamed-taman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamed-taman/Springy-Store-Microservices"><b>mohamed-taman/Springy-Store-Microservices</b></a><br><sub>Springy Store is a conceptual simple μServices-based project using the latest cutting-edge technologies, to demonstrate…</sub></td>
 <td align="right"><b>636</b></td>
-<td align="right">88</td>
-<td>TypeScript</td>
+<td align="right">198</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/slevithan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevithan/regex"><b>slevithan/regex</b></a><br><sub>JS regexes ➕ future. A template tag for readable, high-performance, native JS regexes with extended syntax, context-awa…</sub></td>
-<td align="right"><b>635</b></td>
+<td align="right"><b>636</b></td>
 <td align="right">16</td>
 <td>JavaScript</td>
 </tr>
@@ -563,8 +563,8 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/Tenderly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tenderly/tenderly-cli"><b>Tenderly/tenderly-cli</b></a><br><sub>CLI tool for Smart Contract error tracking, monitoring and alerting.</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">185</td>
+<td align="right"><b>588</b></td>
+<td align="right">184</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 465 stars; 150 attributed candidates are tracked.
-- 1 multi-repository owners are queued for expansion.
+- 4 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
