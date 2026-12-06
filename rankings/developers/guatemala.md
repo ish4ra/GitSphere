@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **411** | 26 Nov 2026 | <a href="../../data/developers/GT.json">JSON</a> |
+| 🟡 Provisional | **411** | 27 Nov 2026 | <a href="../../data/developers/GT.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykro"><b>Adrián Catalán</b></a><br><sub>&#64;ykro</sub></td>
 <td align="right"><b>437</b></td>
-<td align="right">193</td>
+<td align="right">194</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/llealgt"><img src="https://avatars.githubusercontent.com/u/10162801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llealgt"><b>Luis Fernando Leal</b></a><br><sub>&#64;llealgt</sub></td>
 <td align="right"><b>91</b></td>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/acwilan"><img src="https://avatars.githubusercontent.com/u/317590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acwilan"><b>Andres Rovira</b></a><br><sub>&#64;acwilan</sub></td>
 <td align="right"><b>82</b></td>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>

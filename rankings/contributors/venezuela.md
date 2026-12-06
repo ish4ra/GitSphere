@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **62** | 22 Nov 2026 | <a href="../../data/contributors/VE.json">JSON</a> |
+| 🟡 Provisional | **63** | 22 Nov 2026 | <a href="../../data/contributors/VE.json">JSON</a> |
 
 </div>
 
@@ -493,6 +493,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/abeljosueg"><img src="https://avatars.githubusercontent.com/u/148670523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abeljosueg"><b>Abel Giménez</b></a><br><sub>&#64;abeljosueg · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/kevin-dev71"><img src="https://avatars.githubusercontent.com/u/39138605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin-dev71"><b>Kevin Dev</b></a><br><sub>&#64;kevin-dev71 · 103 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -501,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/ch1nux"><img src="https://avatars.githubusercontent.com/u/8890124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ch1nux"><b>El Aguacate 🥑</b></a><br><sub>&#64;ch1nux · 124 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -510,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/fcoagz"><img src="https://avatars.githubusercontent.com/u/103836660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoagz"><b>Francisco Griman</b></a><br><sub>&#64;fcoagz · 123 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -519,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/jestevez"><img src="https://avatars.githubusercontent.com/u/775669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jestevez"><b>Jose Luis Estevez</b></a><br><sub>&#64;jestevez · 321 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -528,7 +537,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/aaguillon"><img src="https://avatars.githubusercontent.com/u/5348356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaguillon"><b>Antonio Aguillón Castillo</b></a><br><sub>&#64;aaguillon · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -537,7 +546,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/alexisistemas"><img src="https://avatars.githubusercontent.com/u/8430444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexisistemas"><b>Alexis Ramos</b></a><br><sub>&#64;alexisistemas · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -546,7 +555,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/danielsinc"><img src="https://avatars.githubusercontent.com/u/17956801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielsinc"><b>Erikson</b></a><br><sub>&#64;danielsinc · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -555,7 +564,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/jobasabe"><img src="https://avatars.githubusercontent.com/u/1259084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jobasabe"><b>José Luis Basabe Villalobos</b></a><br><sub>&#64;jobasabe · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -564,7 +573,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/luisfernandoperez"><img src="https://avatars.githubusercontent.com/u/53319530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisfernandoperez"><b>Luis Fernando Pérez</b></a><br><sub>&#64;luisfernandoperez · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -573,7 +582,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/zoomzonewifi"><img src="https://avatars.githubusercontent.com/u/12725005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoomzonewifi"><b>Zoomzone</b></a><br><sub>&#64;zoomzonewifi · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -588,7 +597,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 103 of 430 discovered developers (327 awaiting measurement).
+- **Measured:** 107 of 431 discovered developers (324 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 127 in round 1.

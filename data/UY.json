@@ -5,7 +5,7 @@
 "country": {"code":"UY","name":"Uruguay","slug":"uruguay"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":153,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":120,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":80,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":153,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":124,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":80,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk3MTI5MzMyMQ==","name":"react-pdf","nameWithOwner":"diegomura/react-pdf","url":"https://github.com/diegomura/react-pdf","description":"📄 Create PDF files using React","stars":16873,"forks":1363,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2016-10-18T21:33:58Z","pushedAt":"2026-12-03T02:31:01Z","archived":false,"owner":{"login":"diegomura","name":"Diego Muracciole","type":"User","url":"https://github.com/diegomura","location":"Montevideo, Uruguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDORdxt5w","name":"velxio","nameWithOwner":"davidmonterocrespo24/velxio","url":"https://github.com/davidmonterocrespo24/velxio","description":"Emulate Arduino, ESP32 & Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards — Arduino Uno, ESP32, ESP32-C3, Raspberry Pi Pico, Raspb…","stars":4186,"forks":460,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-03-03T23:12:53Z","pushedAt":"2026-12-03T16:57:30Z","archived":false,"owner":{"login":"davidmonterocrespo24","name":"David Montero Crespo","type":"User","url":"https://github.com/davidmonterocrespo24","location":"Uruguay","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMjU0MDY4MDc=","name":"terraform-with-circleci-example","nameWithOwner":"fedekau/terraform-with-circleci-example","url":"https://github.com/fedekau/terraform-with-circleci-example","description":"This is an example of automatic deployments of your infrastructure using terraform and CircleCI 2.0 workflows","stars":154,"forks":58,"primaryLanguage":"HCL","license":{"spdxId":"MIT"},"createdAt":"2018-03-15T17:59:31Z","pushedAt":"2022-03-19T16:31:54Z","archived":false,"owner":{"login":"fedekau","name":"Federico Kauffman","type":"User","url":"https://github.com/fedekau","location":"Montevideo, UY","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-05"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMTAwMjYzMDY=","name":"vanilla-spa","nameWithOwner":"SantiagoGdaR/vanilla-spa","url":"https://github.com/SantiagoGdaR/vanilla-spa","description":null,"stars":153,"forks":66,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-11-08T20:23:13Z","pushedAt":"2019-02-26T10:10:44Z","archived":false,"owner":{"login":"SantiagoGdaR","name":"Santiago García da Rosa","type":"User","url":"https://github.com/SantiagoGdaR","location":"Montevideo","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "6ae4edb9f23fe75e",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "172b13c802e0c048",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

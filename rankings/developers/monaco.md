@@ -233,30 +233,30 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Nikodeam"><img src="https://avatars.githubusercontent.com/u/71086863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nikodeam"><b>ALYTV</b></a><br><sub>&#64;Nikodeam</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">41</td>
-<td><sub>Monaco</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/giraudremi92"><img src="https://avatars.githubusercontent.com/u/61706260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giraudremi92"><b>Rémi</b></a><br><sub>&#64;giraudremi92</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">15</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/linux-ur"><img src="https://avatars.githubusercontent.com/u/189643558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linux-ur"><b>Linux.user</b></a><br><sub>&#64;linux-ur</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/MDVsoft"><img src="https://avatars.githubusercontent.com/u/32441330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MDVsoft"><b>Andreas Beranek</b></a><br><sub>&#64;MDVsoft</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
+<td><sub>Monaco</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/Nikodeam"><img src="https://avatars.githubusercontent.com/u/71086863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nikodeam"><b>ALYTV</b></a><br><sub>&#64;Nikodeam</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">41</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>

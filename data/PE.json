@@ -5,7 +5,7 @@
 "country": {"code":"PE","name":"Peru","slug":"peru"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":139,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":129,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":118,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":139,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":135,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":118,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNTM2Njk3","name":"gmaps","nameWithOwner":"hpneo/gmaps","url":"https://github.com/hpneo/gmaps","description":"the easiest way to use Google Maps","stars":6961,"forks":1232,"primaryLanguage":"JavaScript","license":null,"createdAt":"2011-10-08T03:55:37Z","pushedAt":"2020-09-22T03:40:53Z","archived":true,"owner":{"login":"hpneo","name":"Gustavo Leon","type":"User","url":"https://github.com/hpneo","location":"Lima - Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTQxNzM1MzY=","name":"planify","nameWithOwner":"alainm23/planify","url":"https://github.com/alainm23/planify","description":"Task manager with Todoist, Nextcloud & CalDAV support designed for GNOME","stars":5836,"forks":354,"primaryLanguage":"Vala","license":{"spdxId":"GPL-3.0"},"createdAt":"2018-10-22T16:02:34Z","pushedAt":"2026-12-05T15:56:27Z","archived":false,"owner":{"login":"alainm23","name":"Alain","type":"User","url":"https://github.com/alainm23","location":"Cusco, Cusco, Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNDE3MzAzOTc=","name":"nodejs-hexagonal-architecture-and-unit-test","nameWithOwner":"javierlecca/nodejs-hexagonal-architecture-and-unit-test","url":"https://github.com/javierlecca/nodejs-hexagonal-architecture-and-unit-test","description":"This is a project to explain hexagonal architecture and unit tests in node.js","stars":139,"forks":33,"primaryLanguage":"JavaScript","license":null,"createdAt":"2020-02-19T21:29:45Z","pushedAt":"2020-10-06T23:03:32Z","archived":false,"owner":{"login":"javierlecca","name":"Javier Lecca","type":"User","url":"https://github.com/javierlecca","location":"Perú","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNjQyNTA5NTk=","name":"webfont-kit-generator","nameWithOwner":"rafaelmardojai/webfont-kit-generator","url":"https://github.com/rafaelmardojai/webfont-kit-generator","description":"Create @ font-face kits easily","stars":139,"forks":22,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-05-15T17:01:01Z","pushedAt":"2026-08-19T12:12:24Z","archived":false,"owner":{"login":"rafaelmardojai","name":"Rafael Mardojai CM","type":"User","url":"https://github.com/rafaelmardojai","location":"Perú","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "dd914c014e8e1dfd",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "43baf868b5995964",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

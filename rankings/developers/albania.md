@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgito1015"><b>PR0F3550R1</b></a><br><sub>&#64;orgito1015</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">103</td>
+<td align="right"><b>82</b></td>
+<td align="right">104</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>

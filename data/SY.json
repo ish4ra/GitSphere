@@ -5,7 +5,7 @@
 "country": {"code":"SY","name":"Syria","slug":"syria"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":117,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":69,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":136,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":117,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":67,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":136,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOPz62BQ","name":"Agentic-Design-Patterns","nameWithOwner":"evoiz/Agentic-Design-Patterns","url":"https://github.com/evoiz/Agentic-Design-Patterns","description":null,"stars":4215,"forks":648,"primaryLanguage":"Jupyter Notebook","license":null,"createdAt":"2025-09-21T07:22:50Z","pushedAt":"2026-07-24T14:23:04Z","archived":false,"owner":{"login":"evoiz","name":"Elias Al-bittar","type":"User","url":"https://github.com/evoiz","location":"Homs, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNjE3NTA1MDg=","name":"mkv-muxing-batch-gui","nameWithOwner":"yaser01/mkv-muxing-batch-gui","url":"https://github.com/yaser01/mkv-muxing-batch-gui","description":"App to muxing videos with audios/subtitles with so many options!","stars":666,"forks":46,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2021-04-26T12:57:26Z","pushedAt":"2024-01-17T09:20:10Z","archived":false,"owner":{"login":"yaser01","name":"Yasser Milato","type":"User","url":"https://github.com/yaser01","location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -19,8 +19,8 @@
   {"rank":10,"id":"MDEwOlJlcG9zaXRvcnkyNzI5MzY5Njg=","name":"mussel","nameWithOwner":"firasuke/mussel","url":"https://github.com/firasuke/mussel","description":"The shortest and fastest script to build working cross compilers targeting musl libc","stars":127,"forks":18,"primaryLanguage":"Shell","license":{"spdxId":"ISC"},"createdAt":"2020-06-17T09:48:40Z","pushedAt":"2026-10-30T15:28:25Z","archived":false,"owner":{"login":"firasuke","name":"Firas Khana","type":"User","url":"https://github.com/firasuke","location":"Aleppo, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":11,"id":"R_kgDOGjkCnA","name":"learning-studio","nameWithOwner":"Syrian-Open-Source/learning-studio","url":"https://github.com/Syrian-Open-Source/learning-studio","description":"A huge collection of educational channels in the field of programming and learning paths to build software applications in various languages around the world","stars":117,"forks":15,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2021-12-19T18:55:49Z","pushedAt":"2023-01-18T11:27:43Z","archived":false,"owner":{"login":"Syrian-Open-Source","name":"Syrian Open Source","type":"Organization","url":"https://github.com/Syrian-Open-Source","location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "55c009044f97c1a5",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "6e24a0218bf0ca10",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

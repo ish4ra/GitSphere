@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **163** | 26 Nov 2026 | <a href="../../data/developers/GL.json">JSON</a> |
+| 🟡 Provisional | **163** | 27 Nov 2026 | <a href="../../data/developers/GL.json">JSON</a> |
 
 </div>
 
@@ -254,227 +254,227 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/ibdj"><img src="https://avatars.githubusercontent.com/u/33222877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibdj"><b>ibdj</b></a><br><sub>&#64;ibdj</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">17</td>
-<td><sub>Nuuk, Greenland</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/zenull"><img src="https://avatars.githubusercontent.com/u/61303254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zenull"><b>zenull</b></a><br><sub>&#64;zenull</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Narsaq, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/maxfyne"><img src="https://avatars.githubusercontent.com/u/180296422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxfyne"><b>maxfyne</b></a><br><sub>&#64;maxfyne</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Groenland</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/valdsullyvan"><img src="https://avatars.githubusercontent.com/u/20298409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valdsullyvan"><b>kyps</b></a><br><sub>&#64;valdsullyvan</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Earth, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/albertdumas"><img src="https://avatars.githubusercontent.com/u/20297726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertdumas"><b>AB</b></a><br><sub>&#64;albertdumas</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Earth, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/leeleepad"><img src="https://avatars.githubusercontent.com/u/18709614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leeleepad"><b>leeleepad</b></a><br><sub>&#64;leeleepad</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Earth, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/AllanFinnich"><img src="https://avatars.githubusercontent.com/u/10040553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllanFinnich"><b>Allan Finnich</b></a><br><sub>&#64;AllanFinnich</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/beeduq"><img src="https://avatars.githubusercontent.com/u/142745282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeduq"><b>beeduq</b></a><br><sub>&#64;beeduq</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/CodingLover2000"><img src="https://avatars.githubusercontent.com/u/199096928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodingLover2000"><b>CodingLover2000</b></a><br><sub>&#64;CodingLover2000</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>WX63+FW2, Piniartut Aqq, Narsaq, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Lorenzmeire"><img src="https://avatars.githubusercontent.com/u/36693184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lorenzmeire"><b>Lorenz</b></a><br><sub>&#64;Lorenzmeire</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/AlBasBon"><img src="https://avatars.githubusercontent.com/u/280810783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlBasBon"><b>Alfredo Basurto Bon</b></a><br><sub>&#64;AlBasBon</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Kalaallit Nunaat</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Arko-93"><img src="https://avatars.githubusercontent.com/u/204643912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arko-93"><b>Ole Olsvig</b></a><br><sub>&#64;Arko-93</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Mumbasms"><img src="https://avatars.githubusercontent.com/u/18429524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mumbasms"><b>Prashant Jr</b></a><br><sub>&#64;Mumbasms</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/hecmec"><img src="https://avatars.githubusercontent.com/u/3709827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hecmec"><b>hecmec</b></a><br><sub>&#64;hecmec</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">52</td>
 <td><sub>groenland</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/lupiic"><img src="https://avatars.githubusercontent.com/u/113922521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lupiic"><b>Takayuki Horikawa</b></a><br><sub>&#64;lupiic</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">23</td>
 <td><sub>Kangerlussuaq</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/h-crypto-z"><img src="https://avatars.githubusercontent.com/u/7062551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h-crypto-z"><b>HCryptoZ</b></a><br><sub>&#64;h-crypto-z</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">20</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/tmuncks"><img src="https://avatars.githubusercontent.com/u/9822186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmuncks"><b>Thomas M Steenholdt</b></a><br><sub>&#64;tmuncks</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Lamtipul"><img src="https://avatars.githubusercontent.com/u/196826531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamtipul"><b>Lâm</b></a><br><sub>&#64;Lamtipul</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/eowen007"><img src="https://avatars.githubusercontent.com/u/38041844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eowen007"><b>Eowen</b></a><br><sub>&#64;eowen007</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Mango-pomelo-sago"><img src="https://avatars.githubusercontent.com/u/231398346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mango-pomelo-sago"><b>Mango-pomelo-sago</b></a><br><sub>&#64;Mango-pomelo-sago</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Tobivnnhm"><img src="https://avatars.githubusercontent.com/u/17063162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tobivnnhm"><b>Tobias Vonnahme</b></a><br><sub>&#64;Tobivnnhm</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Angut1983"><img src="https://avatars.githubusercontent.com/u/13824609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angut1983"><b>Angut1983</b></a><br><sub>&#64;Angut1983</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Nuuk</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/spencer02"><img src="https://avatars.githubusercontent.com/u/33126137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spencer02"><b>Dr. PFizzel</b></a><br><sub>&#64;spencer02</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Nuuk, Greenland or Satern</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/dvtx-u"><img src="https://avatars.githubusercontent.com/u/66683943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvtx-u"><b>DVTXu</b></a><br><sub>&#64;dvtx-u</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Fancy-web3"><img src="https://avatars.githubusercontent.com/u/208144070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fancy-web3"><b>fancy web3</b></a><br><sub>&#64;Fancy-web3</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>greenland</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Guccided96"><img src="https://avatars.githubusercontent.com/u/137987264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Guccided96"><b>Smoryla</b></a><br><sub>&#64;Guccided96</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/RasmusLarsen"><img src="https://avatars.githubusercontent.com/u/755008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RasmusLarsen"><b>Rasmus W. Larsen</b></a><br><sub>&#64;RasmusLarsen</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/stratender"><img src="https://avatars.githubusercontent.com/u/172200177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stratender"><b>Stratender</b></a><br><sub>&#64;stratender</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Groenland</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/timothyrey"><img src="https://avatars.githubusercontent.com/u/48454529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timothyrey"><b>Timothy Rey</b></a><br><sub>&#64;timothyrey</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/VincentDale"><img src="https://avatars.githubusercontent.com/u/16167711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentDale"><b>VincentDale</b></a><br><sub>&#64;VincentDale</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>GreenLand</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/zjkAndra"><img src="https://avatars.githubusercontent.com/u/224637403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zjkAndra"><b>Andra</b></a><br><sub>&#64;zjkAndra</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/parsamd1"><img src="https://avatars.githubusercontent.com/u/123897802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parsamd1"><b>Parsa</b></a><br><sub>&#64;parsamd1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">30</td>
 <td><sub>Greenland</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/ibdj"><img src="https://avatars.githubusercontent.com/u/33222877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibdj"><b>ibdj</b></a><br><sub>&#64;ibdj</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">17</td>
+<td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -1171,7 +1171,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 163 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 13 of 36 in round 1.
+- **Location discovery:** term 16 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

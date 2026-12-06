@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ethicnology"><img src="https://avatars.githubusercontent.com/u/25751709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethicnology"><b>Azad</b></a><br><sub>&#64;ethicnology</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">108</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -431,7 +431,7 @@
 <td align="right">59</td>
 <td><a href="https://github.com/MntRushmore"><img src="https://avatars.githubusercontent.com/u/83889502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MntRushmore"><b>Rushil</b></a><br><sub>&#64;MntRushmore</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">214</td>
+<td align="right">215</td>
 <td><sub>A Secret Place In Antarctica</sub></td>
 </tr>
 <tr>

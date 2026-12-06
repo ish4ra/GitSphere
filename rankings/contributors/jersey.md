@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje · 765 followers</sub></td>
+<td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje · 766 followers</sub></td>
 <td align="right"><b>707</b></td>
 <td align="right">692</td>
 <td align="right">0</td>
@@ -169,7 +169,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/digitalbuddha"><img src="https://avatars.githubusercontent.com/u/4528092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalbuddha"><b>Mike Nakhimovich</b></a><br><sub>&#64;digitalbuddha · 791 followers</sub></td>
+<td><a href="https://github.com/digitalbuddha"><img src="https://avatars.githubusercontent.com/u/4528092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalbuddha"><b>Mike Nakhimovich</b></a><br><sub>&#64;digitalbuddha · 792 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

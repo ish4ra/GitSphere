@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **431** | 26 Nov 2026 | <a href="../../data/developers/CV.json">JSON</a> |
+| 🟡 Provisional | **431** | 27 Nov 2026 | <a href="../../data/developers/CV.json">JSON</a> |
 
 </div>
 
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><a href="https://github.com/arthurhenrique"><img src="https://avatars.githubusercontent.com/u/3329711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurhenrique"><b>Arthur Henrique</b></a><br><sub>&#64;arthurhenrique</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><sub>são paulo, br</sub></td>
 </tr>
 <tr>

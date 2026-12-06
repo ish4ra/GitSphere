@@ -5,7 +5,7 @@
 "country": {"code":"BF","name":"Burkina Faso","slug":"burkina-faso"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":120,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":69,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":120,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":68,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2MTU3ODI2","name":"Jumper","nameWithOwner":"Yonaba/Jumper","url":"https://github.com/Yonaba/Jumper","description":"Fast, lightweight and easy-to-use pathfinding library for grid-based games","stars":653,"forks":129,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2012-10-10T13:34:13Z","pushedAt":"2022-10-21T09:02:33Z","archived":false,"owner":{"login":"Yonaba","name":"Roland","type":"User","url":"https://github.com/Yonaba","location":"Ouagadougou (Burkina Faso)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk1MTYzMTgw","name":"Moses","nameWithOwner":"Yonaba/Moses","url":"https://github.com/Yonaba/Moses","description":"Utility library for functional programming in Lua","stars":652,"forks":102,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2012-07-24T08:42:19Z","pushedAt":"2019-12-18T02:39:18Z","archived":false,"owner":{"login":"Yonaba","name":"Roland","type":"User","url":"https://github.com/Yonaba","location":"Ouagadougou (Burkina Faso)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -13,8 +13,8 @@
   {"rank":4,"id":"MDEwOlJlcG9zaXRvcnk4ODYwMDg3OA==","name":"awesome-one-person-games","nameWithOwner":"Yonaba/awesome-one-person-games","url":"https://github.com/Yonaba/awesome-one-person-games","description":":video_game: A curated list of successul games, made (quite) entirely by a lone gamedev.","stars":424,"forks":28,"primaryLanguage":null,"license":{"spdxId":"CC0-1.0"},"createdAt":"2017-04-18T08:27:09Z","pushedAt":"2026-10-27T15:52:52Z","archived":false,"owner":{"login":"Yonaba","name":"Roland","type":"User","url":"https://github.com/Yonaba","location":"Ouagadougou (Burkina Faso)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-03"},
   {"rank":5,"id":"MDEwOlJlcG9zaXRvcnkzMzY0MjY0MTc=","name":"Discord-user-bots","nameWithOwner":"Sopur/Discord-user-bots","url":"https://github.com/Sopur/Discord-user-bots","description":"Working discord user bots library.","stars":120,"forks":40,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2021-02-06T01:03:08Z","pushedAt":"2025-03-17T04:30:59Z","archived":false,"owner":{"login":"Sopur","name":"Sopur","type":"User","url":"https://github.com/Sopur","location":"Near you","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "ecb74250cff92730",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "5ffa562eed7ff95a",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

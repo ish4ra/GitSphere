@@ -5,7 +5,7 @@
 "country": {"code":"KN","name":"St. Kitts & Nevis","slug":"st-kitts-nevis"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":128,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":39,"candidates":6,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":128,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":39,"candidates":6,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzE4MTY5MTQ=","name":"cake_wallet","nameWithOwner":"cake-tech/cake_wallet","url":"https://github.com/cake-tech/cake_wallet","description":"The open source repository for Cake Wallet, a noncustodial multi-currency wallet, and Monero.com, a noncustodial Monero-only wallet. Need help? Check out https…","stars":2050,"forks":420,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2020-01-04T19:26:17Z","pushedAt":"2026-12-03T17:55:14Z","archived":false,"owner":{"login":"cake-tech","name":"Cake Labs","type":"Organization","url":"https://github.com/cake-tech","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODMzNDc5MTI=","name":"bittensor","nameWithOwner":"RaoFoundation/bittensor","url":"https://github.com/RaoFoundation/bittensor","description":"Internet-scale Neural Networks","stars":1465,"forks":468,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2020-07-28T23:12:38Z","pushedAt":"2026-07-10T17:43:54Z","archived":true,"owner":{"login":"RaoFoundation","name":"RaoFoundation","type":"Organization","url":"https://github.com/RaoFoundation","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
@@ -14,8 +14,8 @@
   {"rank":5,"id":"R_kgDOMYPShQ","name":"btcli","nameWithOwner":"RaoFoundation/btcli","url":"https://github.com/RaoFoundation/btcli","description":"Bittensor command line tool","stars":139,"forks":94,"primaryLanguage":"Python","license":null,"createdAt":"2024-07-18T21:13:13Z","pushedAt":"2026-07-12T18:10:41Z","archived":true,"owner":{"login":"RaoFoundation","name":"RaoFoundation","type":"Organization","url":"https://github.com/RaoFoundation","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":6,"id":"R_kgDOKE1SOw","name":"bittensor-subnet-template","nameWithOwner":"RaoFoundation/bittensor-subnet-template","url":"https://github.com/RaoFoundation/bittensor-subnet-template","description":"Template Design for a Bittensor subnetwork","stars":128,"forks":202,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2023-08-08T14:54:30Z","pushedAt":"2026-07-10T17:34:51Z","archived":true,"owner":{"login":"RaoFoundation","name":"RaoFoundation","type":"Organization","url":"https://github.com/RaoFoundation","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "9067d9c381dbb52e",
-"updatedAt": "2026-12-05T11:17:53.659Z",
+"contentHash": "c441b9ee112f6b4f",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T11:17:53.659Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

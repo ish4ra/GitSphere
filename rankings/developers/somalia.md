@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/AbdifatahYasin1"><img src="https://avatars.githubusercontent.com/u/41564330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdifatahYasin1"><b>Abdifatah Yasin Yusuf</b></a><br><sub>&#64;AbdifatahYasin1</sub></td>
 <td align="right"><b>94</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><sub>Somalia, Hargeisa</sub></td>
 </tr>
 <tr>

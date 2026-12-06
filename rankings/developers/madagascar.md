@@ -262,14 +262,14 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/andostronaut"><img src="https://avatars.githubusercontent.com/u/65276708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andostronaut"><b>Ando</b></a><br><sub>&#64;andostronaut</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">205</td>
 <td><sub>Antananarivo, MG</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/MarcHerilala"><img src="https://avatars.githubusercontent.com/u/127602616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcHerilala"><b>Marc RAZANAJATOVO</b></a><br><sub>&#64;MarcHerilala</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">70</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -415,16 +415,16 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/fetrafaneva"><img src="https://avatars.githubusercontent.com/u/114089063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fetrafaneva"><b>Fetra Faneva</b></a><br><sub>&#64;fetrafaneva</sub></td>
+<td><a href="https://github.com/rivo2302"><img src="https://avatars.githubusercontent.com/u/59861055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rivo2302"><b>Rivo Lalaina</b></a><br><sub>&#64;rivo2302</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">23</td>
+<td align="right">16</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/rivo2302"><img src="https://avatars.githubusercontent.com/u/59861055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rivo2302"><b>Rivo Lalaina</b></a><br><sub>&#64;rivo2302</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/fetrafaneva"><img src="https://avatars.githubusercontent.com/u/114089063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fetrafaneva"><b>Fetra Faneva</b></a><br><sub>&#64;fetrafaneva</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">23</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>

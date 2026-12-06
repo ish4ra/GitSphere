@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **463** | 27 Nov 2026 | <a href="../../data/developers/LV.json">JSON</a> |
+| 🟡 Provisional | **462** | 27 Nov 2026 | <a href="../../data/developers/LV.json">JSON</a> |
 
 </div>
 
@@ -366,17 +366,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/reinismx"><img src="https://avatars.githubusercontent.com/u/11248241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reinismx"><b>Reinis</b></a><br><sub>&#64;reinismx</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">10</td>
-<td><sub>Riga</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/lafriks"><img src="https://avatars.githubusercontent.com/u/165205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lafriks"><b>Lauris B</b></a><br><sub>&#64;lafriks</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">52</td>
 <td><sub>Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/reinismx"><img src="https://avatars.githubusercontent.com/u/11248241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reinismx"><b>Reinis</b></a><br><sub>&#64;reinismx</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">10</td>
+<td><sub>Riga</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -3255,13 +3255,6 @@
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
-<tr>
-<td align="right">463</td>
-<td><a href="https://github.com/Ludmb3nn5"><img src="https://avatars.githubusercontent.com/u/359690148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ludmb3nn5"><b>Ludmb3nn5</b></a><br><sub>&#64;Ludmb3nn5</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Riga</sub></td>
-</tr>
 </tbody>
 </table>
 
@@ -3270,7 +3263,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 463 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 462 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

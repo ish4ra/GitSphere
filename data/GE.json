@@ -5,7 +5,7 @@
 "country": {"code":"GE","name":"Georgia","slug":"georgia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":188,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":124,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":167,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":188,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":124,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":167,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOO2m7cw","name":"databasus","nameWithOwner":"databasus/databasus","url":"https://github.com/databasus/databasus","description":"PostgreSQL backup tool with Point-In-Time-Recovery and restore verification","stars":9384,"forks":626,"primaryLanguage":"TypeScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-06-05T13:10:03Z","pushedAt":"2026-12-05T18:16:43Z","archived":false,"owner":{"login":"databasus","name":"Databasus","type":"User","url":"https://github.com/databasus","location":"Tbilisi, Georgin","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDIxNDU0MA==","name":"sinopia","nameWithOwner":"rlidwka/sinopia","url":"https://github.com/rlidwka/sinopia","description":"Private npm repository server","stars":5466,"forks":627,"primaryLanguage":"JavaScript","license":null,"createdAt":"2013-05-22T07:41:29Z","pushedAt":"2024-02-25T06:23:49Z","archived":false,"owner":{"login":"rlidwka","name":"Alex Kocharin","type":"User","url":"https://github.com/rlidwka","location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk5OTk3MTIzMQ==","name":"Python-Synopsis","nameWithOwner":"entGriff/Python-Synopsis","url":"https://github.com/entGriff/Python-Synopsis","description":"Python Study Guide","stars":190,"forks":13,"primaryLanguage":"HTML","license":null,"createdAt":"2017-08-10T22:59:26Z","pushedAt":"2023-01-16T15:42:51Z","archived":false,"owner":{"login":"entGriff","name":"Goga Patarkatsishvili","type":"User","url":"https://github.com/entGriff","location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-04"},
   {"rank":100,"id":"R_kgDOR2Mw-Q","name":"swift-pretextkit","nameWithOwner":"tornikegomareli/swift-pretextkit","url":"https://github.com/tornikegomareli/swift-pretextkit","description":"Swift port of chenglou/pretext, arithmetic text measurement for Apple platforms","stars":188,"forks":10,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2026-03-31T19:41:09Z","pushedAt":"2026-04-03T08:31:35Z","archived":false,"owner":{"login":"tornikegomareli","name":"Tornike Gomareli","type":"User","url":"https://github.com/tornikegomareli","location":"Tbilisi","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "2b8aaf0e8e95586c",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "1f176b679a8917f8",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

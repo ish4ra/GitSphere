@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/laochonlam"><img src="https://avatars.githubusercontent.com/u/14297310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laochonlam"><b>Chon Lam Lao</b></a><br><sub>&#64;laochonlam</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">75</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -310,23 +310,23 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/disanda"><img src="https://avatars.githubusercontent.com/u/30787939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disanda"><b>DiAi</b></a><br><sub>&#64;disanda</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">95</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/simoniong"><img src="https://avatars.githubusercontent.com/u/131174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simoniong"><b>Simon Iong</b></a><br><sub>&#64;simoniong</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">35</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/LockedFlysher"><img src="https://avatars.githubusercontent.com/u/84385418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LockedFlysher"><b>SunnyPea</b></a><br><sub>&#64;LockedFlysher</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">22</td>
+<td><sub>Macau</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/disanda"><img src="https://avatars.githubusercontent.com/u/30787939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disanda"><b>DiAi</b></a><br><sub>&#64;disanda</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">95</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/DwHz"><img src="https://avatars.githubusercontent.com/u/65460144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DwHz"><b>HzDuo</b></a><br><sub>&#64;DwHz</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>

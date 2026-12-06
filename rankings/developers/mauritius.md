@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/kikislater"><img src="https://avatars.githubusercontent.com/u/13238064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kikislater"><b>Sylvain POULAIN</b></a><br><sub>&#64;kikislater</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">121</td>
 <td><sub>Mauritius</sub></td>
 </tr>

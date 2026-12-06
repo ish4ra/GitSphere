@@ -345,16 +345,16 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/avodonosov"><img src="https://avatars.githubusercontent.com/u/2444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avodonosov"><b>Anton Vodonosov</b></a><br><sub>&#64;avodonosov</sub></td>
+<td><a href="https://github.com/Jamim"><img src="https://avatars.githubusercontent.com/u/5607572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jamim"><b>Aliaksei Urbanski</b></a><br><sub>&#64;Jamim</sub></td>
 <td align="right"><b>103</b></td>
-<td align="right">40</td>
+<td align="right">230</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/Jamim"><img src="https://avatars.githubusercontent.com/u/5607572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jamim"><b>Aliaksei Urbanski</b></a><br><sub>&#64;Jamim</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">230</td>
+<td><a href="https://github.com/avodonosov"><img src="https://avatars.githubusercontent.com/u/2444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avodonosov"><b>Anton Vodonosov</b></a><br><sub>&#64;avodonosov</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">40</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>

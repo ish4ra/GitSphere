@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **516** | 27 Nov 2026 | <a href="../../data/developers/IS.json">JSON</a> |
+| 🟡 Provisional | **514** | 27 Nov 2026 | <a href="../../data/developers/IS.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
 <td align="right"><b>2,456</b></td>
-<td align="right">5</td>
+<td align="right">8</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>
@@ -93,17 +93,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/phunterlau"><img src="https://avatars.githubusercontent.com/u/1690881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phunterlau"><b>Hongliang Liu</b></a><br><sub>&#64;phunterlau</sub></td>
+<td align="right"><b>594</b></td>
+<td align="right">71</td>
+<td><sub>Iceland</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/Printerbattle"><img src="https://avatars.githubusercontent.com/u/165456425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Printerbattle"><b>Confetti / Apple</b></a><br><sub>&#64;Printerbattle</sub></td>
 <td align="right"><b>594</b></td>
 <td align="right">2</td>
 <td><sub>Near docks, party island (usually at Fashion Ro…</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/phunterlau"><img src="https://avatars.githubusercontent.com/u/1690881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phunterlau"><b>Hongliang Liu</b></a><br><sub>&#64;phunterlau</sub></td>
-<td align="right"><b>593</b></td>
-<td align="right">71</td>
-<td><sub>Iceland</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -3593,41 +3593,27 @@
 </tr>
 <tr>
 <td align="right">511</td>
-<td><a href="https://github.com/amina-singh"><img src="https://avatars.githubusercontent.com/u/359923993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amina-singh"><b>amina-singh</b></a><br><sub>&#64;amina-singh</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Reykjavik</sub></td>
-</tr>
-<tr>
-<td align="right">512</td>
 <td><a href="https://github.com/Cosmrix"><img src="https://avatars.githubusercontent.com/u/240772110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cosmrix"><b>Cosmrix</b></a><br><sub>&#64;Cosmrix</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>not Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">513</td>
+<td align="right">512</td>
 <td><a href="https://github.com/gaitatrukutu"><img src="https://avatars.githubusercontent.com/u/66246152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaitatrukutu"><b>manuel martinez</b></a><br><sub>&#64;gaitatrukutu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>aruba caribean island</sub></td>
 </tr>
 <tr>
-<td align="right">514</td>
-<td><a href="https://github.com/l1angmedia"><img src="https://avatars.githubusercontent.com/u/359920943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l1angmedia"><b>l1angmedia</b></a><br><sub>&#64;l1angmedia</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Reykjavik</sub></td>
-</tr>
-<tr>
-<td align="right">515</td>
+<td align="right">513</td>
 <td><a href="https://github.com/Nolovenodie"><img src="https://avatars.githubusercontent.com/u/18238152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nolovenodie"><b>Nolovenodie丶</b></a><br><sub>&#64;Nolovenodie</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lýðveldið Ísland</sub></td>
 </tr>
 <tr>
-<td align="right">516</td>
+<td align="right">514</td>
 <td><a href="https://github.com/technomancy"><img src="https://avatars.githubusercontent.com/u/141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/technomancy"><b>technomancy</b></a><br><sub>&#64;technomancy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -3641,7 +3627,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 516 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 514 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

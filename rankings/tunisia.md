@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **94** | 03 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -679,15 +679,57 @@
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/SLAYER-LEECHER"><b>X-SLAYER/SLAYER-LEECHER</b></a> <sub>archived</sub><br><sub>Slayer Leecher just Like any other Combo Leechers, it&#39;s a Combo Making Tool Coded By X-SLAYER. It&#39;s used to scrap and p…</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">81</td>
+<td>Visual Basic .NET</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/Fakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fakerr/goto"><b>Fakerr/goto</b></a><br><sub>Navigate long command lines using a minimalistic char-based decision tree.</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">3</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/zemmali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zemmali/DevSecOps-Toolchain"><b>zemmali/DevSecOps-Toolchain</b></a><br><sub>DevSecOps Toolchain</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">39</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/DVR-Exploiter"><b>Cyb0r9/DVR-Exploiter</b></a><br><sub>DVR-Exploiter a Bash Script Program Exploit The DVR&#39;s Based on CVE-2018-9995</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">35</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/ennouri0maak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ennouri0maak/forredditors"><b>ennouri0maak/forredditors</b></a><br><sub>the project that 1.9k redditors reclamed me to do, everything on the txt file</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">21</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/AliHichem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliHichem/AliDatatableBundle"><b>AliHichem/AliDatatableBundle</b></a> <sub>archived</sub><br><sub>Symfony2 Ajax Datagrid Bundle for doctrine2 entities</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">68</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 116 stars; 94 attributed candidates are tracked.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 111 stars; 100 attributed candidates are tracked.
 - 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

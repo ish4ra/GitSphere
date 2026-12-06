@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 03 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **38** | 03 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -280,6 +280,13 @@
 <td align="right">68</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/vladignatyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladignatyev/GBA4iOS"><b>vladignatyev/GBA4iOS</b></a><br><sub>GBA4iOS mirror working on iOS 8. It&#39;s an emulator of GameBoy Advance console for Apple iPhone gadget</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">39</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -288,7 +295,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 117 stars; 37 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 112 stars; 38 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

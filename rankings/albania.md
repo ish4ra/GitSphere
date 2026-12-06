@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 03 Dec 2026 | <a href="../data/AL.json">JSON</a> |
+| 🟡 Provisional | **29** | 03 Dec 2026 | <a href="../data/AL.json">JSON</a> |
 
 </div>
 
@@ -217,6 +217,13 @@
 <td align="right">46</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/Telegram-Autoforwarder"><b>redianmarku/Telegram-Autoforwarder</b></a><br><sub>A simple python script that can copy and send messages from one (group or channel) to another (group or channel).</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">100</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -225,7 +232,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 126 stars; 28 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 113 stars; 29 attributed candidates are tracked.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 22 Nov 2026 | <a href="../../data/contributors/GD.json">JSON</a> |
+| 🟡 Provisional | **33** | 29 Nov 2026 | <a href="../../data/contributors/GD.json">JSON</a> |
 
 </div>
 
@@ -259,15 +259,6 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/kranks40"><img src="https://avatars.githubusercontent.com/u/57330406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kranks40"><b>Oketo Peters</b></a><br><sub>&#64;kranks40 · 4 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/AlexS473"><img src="https://avatars.githubusercontent.com/u/46582048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexS473"><b>Shereece Victor</b></a><br><sub>&#64;AlexS473 · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -276,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/clevonnoel"><img src="https://avatars.githubusercontent.com/u/928639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clevonnoel"><b>Clevon Noel</b></a><br><sub>&#64;clevonnoel · 7 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -285,7 +276,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/RockimSaintBernard"><img src="https://avatars.githubusercontent.com/u/71096103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RockimSaintBernard"><b>Rockim St. Bernard</b></a><br><sub>&#64;RockimSaintBernard · 5 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -294,7 +285,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/apate108"><img src="https://avatars.githubusercontent.com/u/281296357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apate108"><b>Amish Patel</b></a><br><sub>&#64;apate108 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -303,7 +294,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/kevinjparke"><img src="https://avatars.githubusercontent.com/u/7966352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinjparke"><b>Kevin Parke</b></a><br><sub>&#64;kevinjparke · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -312,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/premiumautogrenada-bit"><img src="https://avatars.githubusercontent.com/u/339987248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/premiumautogrenada-bit"><b>premium autogrenada</b></a><br><sub>&#64;premiumautogrenada-bit · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -321,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/tropiqx9-svg"><img src="https://avatars.githubusercontent.com/u/348895741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tropiqx9-svg"><b>TropiqX</b></a><br><sub>&#64;tropiqx9-svg · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

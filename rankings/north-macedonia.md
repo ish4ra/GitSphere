@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 03 Dec 2026 | <a href="../data/MK.json">JSON</a> |
+| 🟡 Provisional | **31** | 03 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
 
@@ -224,6 +224,20 @@
 <td align="right">15</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/MTrajK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MTrajK/bouncing-balls"><b>MTrajK/bouncing-balls</b></a><br><sub>Bouncing balls simulation using plain JavaScript</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">11</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/SJ14Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SJ14Apps/JsonList"><b>SJ14Apps/JsonList</b></a><br><sub>Material You Android app for previewing JSON from a file or URL in a user-friendly list format</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">11</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,8 +246,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 118 stars; 29 attributed candidates are tracked.
-- 35 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 111 stars; 31 attributed candidates are tracked.
+- 29 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

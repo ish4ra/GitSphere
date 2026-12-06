@@ -1761,7 +1761,7 @@
 <td align="right">249</td>
 <td><a href="https://github.com/WalterSolorzano"><img src="https://avatars.githubusercontent.com/u/49598410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WalterSolorzano"><b>Walter Noel Solorzano Gaitan</b></a><br><sub>&#64;WalterSolorzano</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>

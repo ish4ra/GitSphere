@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/imperatormk"><img src="https://avatars.githubusercontent.com/u/23061008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imperatormk"><b>Darko</b></a><br><sub>&#64;imperatormk</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">74</td>
 <td><sub>Bitola, Macedonia</sub></td>
 </tr>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/omertairi04"><img src="https://avatars.githubusercontent.com/u/68015953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omertairi04"><b>Omer Tairi</b></a><br><sub>&#64;omertairi04</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">72</td>
 <td><sub>Kumanovo , North Macedonia</sub></td>
 </tr>

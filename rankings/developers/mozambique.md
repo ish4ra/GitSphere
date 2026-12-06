@@ -879,7 +879,7 @@
 <td align="right">123</td>
 <td><a href="https://github.com/gelsonmatavela"><img src="https://avatars.githubusercontent.com/u/151793134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gelsonmatavela"><b>gelsonmatavela</b></a><br><sub>&#64;gelsonmatavela</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><sub>Beira - Sofala: Mozambique</sub></td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"BO","name":"Bolivia","slug":"bolivia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":130,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":71,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":125,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":130,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":61,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":125,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGr3TSA","name":"sol","nameWithOwner":"ospfranco/sol","url":"https://github.com/ospfranco/sol","description":"MacOS launcher & command palette","stars":3238,"forks":199,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-01-16T19:08:40Z","pushedAt":"2026-12-01T10:31:49Z","archived":false,"owner":{"login":"ospfranco","name":"Oscar Franco","type":"User","url":"https://github.com/ospfranco","location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODYzMjgxODY=","name":"qobuz-dl","nameWithOwner":"vitiko98/qobuz-dl","url":"https://github.com/vitiko98/qobuz-dl","description":"A complete Lossless and Hi-Res music downloader for Qobuz","stars":2433,"forks":319,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-08-09T22:39:40Z","pushedAt":"2025-07-19T03:04:07Z","archived":false,"owner":{"login":"vitiko98","name":"Vitiko","type":"User","url":"https://github.com/vitiko98","location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
@@ -23,8 +23,8 @@
   {"rank":14,"id":"R_kgDOK3FxXA","name":"sss","nameWithOwner":"SergioRibera/sss","url":"https://github.com/SergioRibera/sss","description":"SSS (Super ScreenShot): CLI/Lib to take amazing screenshot of code or screen with selector ui and OCR built-in","stars":139,"forks":6,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2023-12-07T21:00:06Z","pushedAt":"2026-10-23T21:41:51Z","archived":false,"owner":{"login":"SergioRibera","name":"Sergio Alejandro Ribera Costa","type":"User","url":"https://github.com/SergioRibera","location":"Santa Cruz de la Sierra, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":15,"id":"R_kgDOJXtigA","name":"awesomewm-configuration","nameWithOwner":"pablonoya/awesomewm-configuration","url":"https://github.com/pablonoya/awesomewm-configuration","description":"My personal AwesomeWM configuration","stars":130,"forks":7,"primaryLanguage":"Lua","license":{"spdxId":"GPL-3.0"},"createdAt":"2023-04-17T05:13:39Z","pushedAt":"2026-03-01T01:54:55Z","archived":false,"owner":{"login":"pablonoya","name":"Pablo Noya","type":"User","url":"https://github.com/pablonoya","location":"Sucre, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "bd4e5d2ed2238020",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "fcbf23e7b8d102ac",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

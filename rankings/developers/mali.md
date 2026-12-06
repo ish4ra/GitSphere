@@ -1628,7 +1628,7 @@
 <td align="right">230</td>
 <td><a href="https://github.com/Noum684"><img src="https://avatars.githubusercontent.com/u/146142662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noum684"><b>Noumouténè Traoré</b></a><br><sub>&#64;Noum684</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>

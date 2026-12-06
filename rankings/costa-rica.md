@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **54** | 03 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **58** | 03 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -399,6 +399,34 @@
 <td align="right">5</td>
 <td>Lua</td>
 </tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/richin13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richin13/asdf-neovim"><b>richin13/asdf-neovim</b></a><br><sub>Neovim plugin for asdf version manager (https://github.com/asdf-vm/asdf) and mise (https://mise.jdx.dev/)</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">19</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/madprops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madprops/blog"><b>madprops/blog</b></a><br><sub>I might write stuff here sometimes</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/Solvosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Solvosoft/djreservation"><b>Solvosoft/djreservation</b></a><br><sub>Django reservation system</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/faritvidal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faritvidal/Config-Traefik-2.2.X"><b>faritvidal/Config-Traefik-2.2.X</b></a><br><sub>This is a repository that you create in order to have some scenarios in which you can use Traefik efficiently, it has a…</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">17</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -407,8 +435,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 115 stars; 54 attributed candidates are tracked.
-- 61 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 111 stars; 58 attributed candidates are tracked.
+- 50 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

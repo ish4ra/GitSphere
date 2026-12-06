@@ -5,7 +5,7 @@
 "country": {"code":"GS","name":"South Georgia & South Sandwich Islands","slug":"south-georgia-south-sandwich-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":22,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjkwMDMxNzY2","login":"PlewaHugo","name":"HugoPlewa","url":"https://github.com/PlewaHugo","avatarUrl":"https://avatars.githubusercontent.com/u/90031766?s=80&v=4","followers":11,"publicRepos":17,"location":"Georgia Południowa i Sandwich Południowy","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"},
   {"rank":2,"id":"U_kgDOBloAOg","login":"yuptune","name":null,"url":"https://github.com/yuptune","avatarUrl":"https://avatars.githubusercontent.com/u/106561594?s=80&v=4","followers":8,"publicRepos":26,"location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"},
@@ -23,8 +23,8 @@
   {"rank":14,"id":"MDQ6VXNlcjc5ODg4OTEy","login":"lpr-587","name":null,"url":"https://github.com/lpr-587","avatarUrl":"https://avatars.githubusercontent.com/u/79888912?s=80&v=4","followers":0,"publicRepos":0,"location":"South Georgia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
   {"rank":15,"id":"MDQ6VXNlcjExMzc4NzA5","login":"MrTennessee","name":"Robert","url":"https://github.com/MrTennessee","avatarUrl":"https://avatars.githubusercontent.com/u/11378709?s=80&v=4","followers":0,"publicRepos":0,"location":"South Georgia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"}
 ],
-"contentHash": "7bce4206f267a324",
-"updatedAt": "2026-12-04T10:21:13.127Z",
+"contentHash": "beba4205eba869a5",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-04T10:21:13.127Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

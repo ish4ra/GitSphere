@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Rajivhost"><img src="https://avatars.githubusercontent.com/u/3539984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rajivhost"><b>Rajiv Mounguengue</b></a><br><sub>&#64;Rajivhost</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">37</td>
 <td><sub>Brazzaville, Congo</sub></td>
 </tr>
@@ -247,17 +247,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/Degrace15"><img src="https://avatars.githubusercontent.com/u/244089503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Degrace15"><b>Degrace</b></a><br><sub>&#64;Degrace15</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">7</td>
+<td><sub>Congo, Brazzaville</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/manegabechris"><img src="https://avatars.githubusercontent.com/u/191008699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manegabechris"><b>manegabe chris</b></a><br><sub>&#64;manegabechris</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td><sub>Goma-DR Congo</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/Degrace15"><img src="https://avatars.githubusercontent.com/u/244089503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Degrace15"><b>Degrace</b></a><br><sub>&#64;Degrace15</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">7</td>
-<td><sub>Congo, Brazzaville</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>

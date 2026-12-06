@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 26 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
+| 🟡 Provisional | **410** | 27 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Toktorov"><img src="https://avatars.githubusercontent.com/u/80959454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Toktorov"><b>Toktorov Kurmanbek</b></a><br><sub>&#64;Toktorov</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">60</td>
 <td><sub>Kyrgyzstan, Bishkek</sub></td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/5ekastanx"><img src="https://avatars.githubusercontent.com/u/177409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5ekastanx"><b>bekastan</b></a><br><sub>&#64;5ekastanx</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">57</td>
 <td><sub>Osh &#124; Kyrgyzstan</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashu"><b>Basil Sh.</b></a><br><sub>&#64;bashu</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">64</td>
+<td align="right">71</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>

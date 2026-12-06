@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **62** | 03 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **64** | 03 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -455,6 +455,20 @@
 <td align="right">6</td>
 <td>Swift</td>
 </tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/thesayfulla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thesayfulla/pylings"><b>thesayfulla/pylings</b></a><br><sub>Learn Python by fixing code. Exercises from easy to hard level</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/Muhammadali-Akbarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muhammadali-Akbarov/payme-pkg"><b>Muhammadali-Akbarov/payme-pkg</b></a><br><sub>🟢 Payme integratsiya (Paycom) — Merchant API va Subscribe API, Python va Django uchun &#124; Payme Merchant API integration</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">16</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -463,7 +477,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 115 stars; 62 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 111 stars; 64 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

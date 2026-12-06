@@ -200,14 +200,14 @@
 <td align="right">26</td>
 <td><a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleksaMCode"><b>Aleksa Majkić</b></a><br><sub>&#64;AleksaMCode</sub></td>
 <td align="right"><b>106</b></td>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/mirzap"><img src="https://avatars.githubusercontent.com/u/991967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirzap"><b>Mirza Pasic</b></a><br><sub>&#64;mirzap</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">79</td>
+<td align="right"><b>105</b></td>
+<td align="right">80</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
 <tr>
@@ -1586,7 +1586,7 @@
 <td align="right">224</td>
 <td><a href="https://github.com/abjelosevic88"><img src="https://avatars.githubusercontent.com/u/9435800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abjelosevic88"><b>Aleksandar Bjelosevic</b></a><br><sub>&#64;abjelosevic88</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>

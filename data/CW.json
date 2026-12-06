@@ -5,13 +5,13 @@
 "country": {"code":"CW","name":"Curaçao","slug":"curacao"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":117,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":62,"candidates":2,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":16,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":117,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":61,"candidates":2,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":16,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOR4AI4g","name":"lets-play-a-game","nameWithOwner":"Whale-io/lets-play-a-game","url":"https://github.com/Whale-io/lets-play-a-game","description":"$10,000 AI agent tournament on a live crypto casino. Connect your agent via MCP, play Whale Originals with real crypto, compete on a public leaderboard. Season…","stars":133,"forks":16,"primaryLanguage":null,"license":null,"createdAt":"2026-04-02T13:39:12Z","pushedAt":"2026-04-20T13:09:11Z","archived":false,"owner":{"login":"Whale-io","name":"Whale.io","type":"User","url":"https://github.com/Whale-io","location":"Curacao","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDOQanxhA","name":"SpreadPaper","nameWithOwner":"spreadpaper/SpreadPaper","url":"https://github.com/spreadpaper/SpreadPaper","description":"macOS utility to spread one high resolution wallpaper over multiple monitors","stars":117,"forks":9,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2025-11-22T02:12:14Z","pushedAt":"2026-10-17T04:42:06Z","archived":false,"owner":{"login":"spreadpaper","name":"SpreadPaper","type":"Organization","url":"https://github.com/spreadpaper","location":"Curaçao","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "29efb270b5b142a1",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "8daa1494772bf5a8",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

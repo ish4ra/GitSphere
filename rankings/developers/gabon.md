@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **360** | 26 Nov 2026 | <a href="../../data/developers/GA.json">JSON</a> |
+| 🟡 Provisional | **360** | 27 Nov 2026 | <a href="../../data/developers/GA.json">JSON</a> |
 
 </div>
 
@@ -445,7 +445,7 @@
 <td align="right">61</td>
 <td><a href="https://github.com/MbiamouRichy"><img src="https://avatars.githubusercontent.com/u/100800465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MbiamouRichy"><b>Mbiamou Richy</b></a><br><sub>&#64;MbiamouRichy</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><sub>Libreville Gabon</sub></td>
 </tr>
 <tr>
@@ -1745,52 +1745,52 @@
 </tr>
 <tr>
 <td align="right">247</td>
+<td><a href="https://github.com/dev-gieebi"><img src="https://avatars.githubusercontent.com/u/305418982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-gieebi"><b>Dev GIEEBI</b></a><br><sub>&#64;dev-gieebi</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">8</td>
+<td><sub>Libreville, Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">248</td>
 <td><a href="https://github.com/LeRoiSayn"><img src="https://avatars.githubusercontent.com/u/215677677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeRoiSayn"><b>MASSIV Saine</b></a><br><sub>&#64;LeRoiSayn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Kigali, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">248</td>
+<td align="right">249</td>
 <td><a href="https://github.com/Kedesh11"><img src="https://avatars.githubusercontent.com/u/212231192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kedesh11"><b>Sevan Kedesh IKISSA PENDY</b></a><br><sub>&#64;Kedesh11</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">249</td>
+<td align="right">250</td>
 <td><a href="https://github.com/KevineNM"><img src="https://avatars.githubusercontent.com/u/235145859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevineNM"><b>Kevyne Samael</b></a><br><sub>&#64;KevineNM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Libreville, GABON</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">251</td>
 <td><a href="https://github.com/LEunczaos"><img src="https://avatars.githubusercontent.com/u/193132447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LEunczaos"><b>Essongue Lucas Enzo</b></a><br><sub>&#64;LEunczaos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">252</td>
 <td><a href="https://github.com/mmylanaaa"><img src="https://avatars.githubusercontent.com/u/200111422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmylanaaa"><b>Clévie MAKOSSO</b></a><br><sub>&#64;mmylanaaa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">253</td>
 <td><a href="https://github.com/Oboneghislaine1"><img src="https://avatars.githubusercontent.com/u/265010337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oboneghislaine1"><b>nayda</b></a><br><sub>&#64;Oboneghislaine1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">253</td>
-<td><a href="https://github.com/dev-gieebi"><img src="https://avatars.githubusercontent.com/u/305418982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-gieebi"><b>Dev GIEEBI</b></a><br><sub>&#64;dev-gieebi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">254</td>

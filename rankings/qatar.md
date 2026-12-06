@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 03 Dec 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **26** | 03 Dec 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -189,6 +189,20 @@
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/colourlovers"><b>andrewheiss/colourlovers</b></a><br><sub>🎨 📦 R Client for the COLOURlovers API</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">7</td>
+<td>R</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/Mohamed-Zeghlache.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script"><b>Mohamed-Zeghlache/AD-Assessment-PowerShell-Script</b></a><br><sub>PowerShell scripts that audit Active Directory and produce interactive, offline HTML reports: topology, DCs, accounts,…</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">24</td>
+<td>PowerShell</td>
+</tr>
 </tbody>
 </table>
 
@@ -197,8 +211,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 118 stars; 24 attributed candidates are tracked.
-- 14 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 111 stars; 26 attributed candidates are tracked.
+- 4 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"JE","name":"Jersey","slug":"jersey"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":120,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":58,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":120,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":57,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDY1NjAzMg==","name":"java","nameWithOwner":"structurizr/java","url":"https://github.com/structurizr/java","description":"Structurizr for Java","stars":1135,"forks":319,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-06-09T17:44:57Z","pushedAt":"2026-02-01T14:29:40Z","archived":true,"owner":{"login":"structurizr","name":"Structurizr","type":"Organization","url":"https://github.com/structurizr","location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":2,"id":"R_kgDOQfhiBQ","name":"structurizr","nameWithOwner":"structurizr/structurizr","url":"https://github.com/structurizr/structurizr","description":"Structurizr is a \"models as code\" tool designed for the C4 model.","stars":595,"forks":84,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-11-30T00:39:23Z","pushedAt":"2026-11-07T12:58:44Z","archived":false,"owner":{"login":"structurizr","name":"Structurizr","type":"Organization","url":"https://github.com/structurizr","location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -18,8 +18,8 @@
   {"rank":9,"id":"R_kgDORF2Ztg","name":"kei","nameWithOwner":"rhoopr/kei","url":"https://github.com/rhoopr/kei","description":"Fast, parallel backups for cloud-hosted photos and videos - one-time exports, local mirrors, and unattended Docker runs.","stars":165,"forks":16,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-02-01T01:59:53Z","pushedAt":"2026-12-04T18:14:37Z","archived":false,"owner":{"login":"rhoopr","name":"Rob Hooper","type":"User","url":"https://github.com/rhoopr","location":"South Jersey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":10,"id":"R_kgDOMxulIQ","name":"artistaa-whatsapp-chatbot","nameWithOwner":"TafadzwaD/artistaa-whatsapp-chatbot","url":"https://github.com/TafadzwaD/artistaa-whatsapp-chatbot","description":null,"stars":120,"forks":42,"primaryLanguage":"TypeScript","license":null,"createdAt":"2024-09-14T17:31:31Z","pushedAt":"2025-10-09T08:48:29Z","archived":false,"owner":{"login":"TafadzwaD","name":"Tafadzwa Demba","type":"User","url":"https://github.com/TafadzwaD","location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "3c7d70b5074f47cc",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "2a1b353fe8e4d58b",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

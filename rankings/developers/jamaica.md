@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **415** | 26 Nov 2026 | <a href="../../data/developers/JM.json">JSON</a> |
+| 🟡 Provisional | **415** | 27 Nov 2026 | <a href="../../data/developers/JM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/trevoirwilliams"><img src="https://avatars.githubusercontent.com/u/4762283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevoirwilliams"><b>Trevoir Williams</b></a><br><sub>&#64;trevoirwilliams</sub></td>
-<td align="right"><b>1,477</b></td>
+<td align="right"><b>1,478</b></td>
 <td align="right">96</td>
 <td><sub>Jamaica</sub></td>
 </tr>
@@ -520,59 +520,59 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/theonlychant"><img src="https://avatars.githubusercontent.com/u/126305902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theonlychant"><b>chant(ψαλμός)</b></a><br><sub>&#64;theonlychant</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">121</td>
-<td><sub>Jamaica, Kingston</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/caribbeanyute"><img src="https://avatars.githubusercontent.com/u/8247913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caribbeanyute"><b>caribbeanyute</b></a><br><sub>&#64;caribbeanyute</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">52</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/W-A-James"><img src="https://avatars.githubusercontent.com/u/28974128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/W-A-James"><b>Warren James</b></a><br><sub>&#64;W-A-James</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">50</td>
 <td><sub>Kingston,Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/JamarTG"><img src="https://avatars.githubusercontent.com/u/71823011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamarTG"><b>The Biscuit</b></a><br><sub>&#64;JamarTG</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">48</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/JSkally"><img src="https://avatars.githubusercontent.com/u/2359367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JSkally"><b>Jason Scott</b></a><br><sub>&#64;JSkally</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">23</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/A-L-Fearon"><img src="https://avatars.githubusercontent.com/u/5760365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-L-Fearon"><b>Antonio Fearon</b></a><br><sub>&#64;A-L-Fearon</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">20</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/harry-sm"><img src="https://avatars.githubusercontent.com/u/15040197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harry-sm"><b>Rojay Simpson</b></a><br><sub>&#64;harry-sm</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">15</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/dramalcolm"><img src="https://avatars.githubusercontent.com/u/5769109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dramalcolm"><b>Douglas A. Malcolm</b></a><br><sub>&#64;dramalcolm</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">230</td>
 <td><sub>Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/theonlychant"><img src="https://avatars.githubusercontent.com/u/126305902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theonlychant"><b>chant(ψαλμός)</b></a><br><sub>&#64;theonlychant</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">121</td>
+<td><sub>Jamaica, Kingston</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>

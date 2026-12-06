@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 03 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **24** | 03 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -182,6 +182,13 @@
 <td align="right">44</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/governance"><b>gitcoinco/governance</b></a><br><sub>✨ Gitcoin Community Governance Contracts</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">36</td>
+<td>Solidity</td>
+</tr>
 </tbody>
 </table>
 
@@ -190,8 +197,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 122 stars; 23 attributed candidates are tracked.
-- 62 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 114 stars; 24 attributed candidates are tracked.
+- 60 multi-repository owners are queued for expansion.
 - **Location discovery:** term 10 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

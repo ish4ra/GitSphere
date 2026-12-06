@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 03 Dec 2026 | <a href="../data/MM.json">JSON</a> |
+| 🟡 Provisional | **25** | 03 Dec 2026 | <a href="../data/MM.json">JSON</a> |
 
 </div>
 
@@ -189,6 +189,13 @@
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/sannlynnhtun-coding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannlynnhtun-coding/burma-project-ideas"><b>sannlynnhtun-coding/burma-project-ideas</b></a><br><sub>&quot;ဒီ 𝗣𝗿𝗼𝗷𝗲𝗰𝘁 တွေရဲ့ အဓိက ရည်ရွယ်ချက်က နောက်လာမယ့်သူတွေအတွက် လေ့လာလို့ရမယ် 𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎 အလိုက် 𝗣𝗿𝗼𝗷𝗲𝗰𝘁…</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">10</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -197,8 +204,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 117 stars; 24 attributed candidates are tracked.
-- 123 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 110 stars; 25 attributed candidates are tracked.
+- 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

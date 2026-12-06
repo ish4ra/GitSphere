@@ -6,9 +6,9 @@
 "terms": {"count":185,"fingerprint":"185:73465e3"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"India","kind":"users","queue":[{"metric":[0,3051],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:01:48.118Z","stats":{"splits":15,"leaves":15,"pages":15}},
+"active": {"term":"India","kind":"users","queue":[{"metric":[763,1525],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,762],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:01:48.118Z","stats":{"splits":17,"leaves":16,"pages":19}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":30,"pages":15,"accounts":36},
+"stats": {"requests":36,"pages":19,"accounts":225},
 "updatedAt": "2026-11-23T03:01:48.118Z"
 }

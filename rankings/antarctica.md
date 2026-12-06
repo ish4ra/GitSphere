@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **91** | 03 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **95** | 03 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -658,6 +658,34 @@
 <td align="right">120</td>
 <td>Solidity</td>
 </tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/homebrew-tap"><b>ublue-os/homebrew-tap</b></a></td>
+<td align="right"><b>113</b></td>
+<td align="right">29</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin-lts"><b>ublue-os/bluefin-lts</b></a><br><sub>Bluefin LTS, built on CentOS with bootc</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">39</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/RedCarlos26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedCarlos26/HIGTools"><b>RedCarlos26/HIGTools</b></a><br><sub>Highway Tools for Meteor Client.</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">20</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/cayo"><b>ublue-os/cayo</b></a> <sub>archived</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">4</td>
+<td>Just</td>
+</tr>
 </tbody>
 </table>
 
@@ -666,7 +694,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 115 stars; 91 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 110 stars; 95 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

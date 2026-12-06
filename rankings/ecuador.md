@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 03 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **67** | 03 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -476,6 +476,20 @@
 <td align="right">19</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite-ground-control"><b>jxlarrea/kiosk-satellite-ground-control</b></a><br><sub>Ground Control is a companion service for Kiosk Satellite. It runs on a computer or server in your home and handles the…</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/devsebastian44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devsebastian44/Conocimiento"><b>devsebastian44/Conocimiento</b></a><br><sub>Recopilación de apuntes en Obsidian sobre tecnología</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">14</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -484,8 +498,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 115 stars; 65 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 111 stars; 67 attributed candidates are tracked.
+- 64 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

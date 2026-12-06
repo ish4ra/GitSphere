@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **78** | 22 Nov 2026 | <a href="../../data/contributors/CR.json">JSON</a> |
+| 🟡 Provisional | **79** | 22 Nov 2026 | <a href="../../data/contributors/CR.json">JSON</a> |
 
 </div>
 
@@ -655,6 +655,15 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/acorderor"><img src="https://avatars.githubusercontent.com/u/5758266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acorderor"><b>Alvaro Cordero Retana</b></a><br><sub>&#64;acorderor · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/armandoBalladares"><img src="https://avatars.githubusercontent.com/u/162214224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armandoBalladares"><b>armandoSandino</b></a><br><sub>&#64;armandoBalladares · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -663,7 +672,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/MrAlex6204"><img src="https://avatars.githubusercontent.com/u/8126962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrAlex6204"><b>Alex Vera</b></a><br><sub>&#64;MrAlex6204 · 260 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -672,7 +681,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/itsmichaeldiego"><img src="https://avatars.githubusercontent.com/u/6419886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmichaeldiego"><b>Michael D</b></a><br><sub>&#64;itsmichaeldiego · 78 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -681,7 +690,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/acostajoma"><img src="https://avatars.githubusercontent.com/u/87622709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acostajoma"><b>Jose Martín Acosta</b></a><br><sub>&#64;acostajoma · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -690,7 +699,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/andresdalolio"><img src="https://avatars.githubusercontent.com/u/17995323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresdalolio"><b>Andres Dalolio</b></a><br><sub>&#64;andresdalolio · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -699,7 +708,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/assemble-dev"><img src="https://avatars.githubusercontent.com/u/83458253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assemble-dev"><b>Assemble Development Admin Account</b></a><br><sub>&#64;assemble-dev · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -708,7 +717,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/chandyalexcr"><img src="https://avatars.githubusercontent.com/u/10508937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chandyalexcr"><b>Alexander Chavarria</b></a><br><sub>&#64;chandyalexcr · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -717,7 +726,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/stevalsoto"><img src="https://avatars.githubusercontent.com/u/57242495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevalsoto"><b>Steven Soto</b></a><br><sub>&#64;stevalsoto · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -732,7 +741,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 131 of 439 discovered developers (308 awaiting measurement).
+- **Measured:** 136 of 442 discovered developers (306 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 58 in round 1.

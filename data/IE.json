@@ -5,7 +5,7 @@
 "country": {"code":"IE","name":"Ireland","slug":"ireland"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":1348,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":128,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":135,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":1348,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":135,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0NDg4MjIwMQ==","name":"awesome-for-beginners","nameWithOwner":"MunGell/awesome-for-beginners","url":"https://github.com/MunGell/awesome-for-beginners","description":"A list of awesome beginners-friendly projects.","stars":92139,"forks":8097,"primaryLanguage":null,"license":null,"createdAt":"2015-10-24T19:53:36Z","pushedAt":"2026-11-24T10:14:02Z","archived":false,"owner":{"login":"MunGell","name":"Shmavon Gazanchyan","type":"User","url":"https://github.com/MunGell","location":"Ireland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDOSIqPOQ","name":"freellmapi","nameWithOwner":"tashfeenahmed/freellmapi","url":"https://github.com/tashfeenahmed/freellmapi","description":"10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smar…","stars":62560,"forks":9204,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-04-21T13:38:59Z","pushedAt":"2026-12-05T11:15:07Z","archived":false,"owner":{"login":"tashfeenahmed","name":"Tashfeen","type":"User","url":"https://github.com/tashfeenahmed","location":"Dublin","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMTE3MzA4MzM=","name":"Waterways","nameWithOwner":"Arnklit/Waterways","url":"https://github.com/Arnklit/Waterways","description":"A tool to generate river meshes with flow and foam maps based on bezier curves.","stars":1357,"forks":93,"primaryLanguage":"GDScript","license":{"spdxId":"MIT"},"createdAt":"2020-11-10T17:11:11Z","pushedAt":"2025-12-17T03:14:45Z","archived":false,"owner":{"login":"Arnklit","name":"Kasper Arnklit Frandsen","type":"User","url":"https://github.com/Arnklit","location":"Ireland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":100,"id":"R_kgDOQETJqg","name":"ios-simulator-skill","nameWithOwner":"conorluddy/ios-simulator-skill","url":"https://github.com/conorluddy/ios-simulator-skill","description":"XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context & token use. Lets AI agents build, run sim & drive iOS apps without drowning i…","stars":1348,"forks":107,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2025-10-17T12:43:15Z","pushedAt":"2026-11-08T15:21:32Z","archived":false,"owner":{"login":"conorluddy","name":"Conor","type":"User","url":"https://github.com/conorluddy","location":"Dublin, Ireland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "ecabfe5bc67bf536",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "a719003e1d9acc56",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

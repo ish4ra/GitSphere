@@ -184,24 +184,24 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/ronna"><img src="https://avatars.githubusercontent.com/u/1917293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronna"><b>Ronald Munjoma</b></a><br><sub>&#64;ronna</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">38</td>
+<td><sub>Harare, Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/NyashaKays"><img src="https://avatars.githubusercontent.com/u/98623567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NyashaKays"><b>Nyashadzashe T Katsidzira</b></a><br><sub>&#64;NyashaKays</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">24</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/terrameijar"><img src="https://avatars.githubusercontent.com/u/3416132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terrameijar"><b>Vuyisile Ndlovu</b></a><br><sub>&#64;terrameijar</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">50</td>
 <td><sub>Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/ronna"><img src="https://avatars.githubusercontent.com/u/1917293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronna"><b>Ronald Munjoma</b></a><br><sub>&#64;ronna</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">38</td>
-<td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/xeroxzen"><img src="https://avatars.githubusercontent.com/u/40607507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeroxzen"><b>Andile Jaden Mbele</b></a><br><sub>&#64;xeroxzen</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">124</td>
+<td align="right"><b>98</b></td>
+<td align="right">126</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
@@ -317,17 +317,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewithkin"><b>Kin Leon Zinzombe</b></a><br><sub>&#64;codewithkin</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">140</td>
+<td><sub>Mutare, Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/RHavar"><img src="https://avatars.githubusercontent.com/u/9326759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RHavar"><b>Ryan Havar</b></a><br><sub>&#64;RHavar</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">19</td>
 <td><sub>Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewithkin"><b>Kin Leon Zinzombe</b></a><br><sub>&#64;codewithkin</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">141</td>
-<td><sub>Mutare, Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

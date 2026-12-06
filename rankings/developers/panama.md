@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/lfamorim"><img src="https://avatars.githubusercontent.com/u/195014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lfamorim"><b>Lucas Fernando Amorim</b></a><br><sub>&#64;lfamorim</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">12</td>
 <td><sub>San Blas, Panama</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/berryhill"><img src="https://avatars.githubusercontent.com/u/2887364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berryhill"><b>Matt Berryhill</b></a><br><sub>&#64;berryhill</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><sub>Los Santos, Panama</sub></td>
 </tr>
 <tr>

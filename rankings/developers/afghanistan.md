@@ -235,7 +235,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/Hussain-hamim"><img src="https://avatars.githubusercontent.com/u/94266855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hussain-hamim"><b>Hussain Hamim</b></a><br><sub>&#64;Hussain-hamim</sub></td>
 <td align="right"><b>101</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><sub>Khost, Afghanistan</sub></td>
 </tr>
 <tr>

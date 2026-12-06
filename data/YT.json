@@ -5,10 +5,10 @@
 "country": {"code":"YT","name":"Mayotte","slug":"mayotte"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":47,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":56,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":46,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":56,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "16c516e00f065f2c",
-"updatedAt": "2026-12-05T11:17:53.659Z",
+"contentHash": "4b2a8323d3e4487a",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-05T11:17:53.659Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

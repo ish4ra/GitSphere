@@ -27,7 +27,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>9,638 repositories ranked · 201 countries with results</sub>
+<sub>9,702 repositories ranked · 202 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/developers/README.md">
@@ -39,7 +39,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/developers/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>112,919 developers ranked · 250 countries with results</sub>
+<sub>113,021 developers ranked · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/contributors/README.md">
@@ -51,14 +51,14 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>18,424 contributors ranked · 250 countries with results</sub>
+<sub>19,044 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
 
 <div align="center">
 
-<sub>Last successful refresh <b>06 Dec 2026</b> · 250 countries and territories · Star scan verified to <b>115★</b> · Follower scan verified to <b>100</b></sub>
+<sub>Last successful refresh <b>06 Dec 2026</b> · ⚠️ latest run made no progress (health:repositories-cycle-overdue: cycle 1 has run 14 days without completing) · 250 countries and territories · Star scan verified to <b>111★</b> · Follower scan verified to <b>100</b></sub>
 
 </div>
 
@@ -66,7 +66,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 | Ranking | 🟢 Published | 🟡 Provisional | 🔵 Building | 🟠 Stale | ⚪ No attributable results | 🔴 Blocked | Total |
 | :-- | --: | --: | --: | --: | --: | --: | --: |
-| Top Repositories | 76 | 125 | 44 | 0 | 5 | 0 | 250 |
+| Top Repositories | 77 | 125 | 43 | 0 | 5 | 0 | 250 |
 | Top Developers | 23 | 227 | 0 | 0 | 0 | 0 | 250 |
 | Top Contributors | 7 | 243 | 0 | 0 | 0 | 0 | 250 |
 

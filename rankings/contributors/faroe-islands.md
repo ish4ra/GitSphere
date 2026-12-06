@@ -80,10 +80,10 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/jbiskur"><img src="https://avatars.githubusercontent.com/u/7002421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbiskur"><b>Julius á Rógvi Biskopstø</b></a><br><sub>&#64;jbiskur · 3 followers</sub></td>
-<td align="right"><b>483</b></td>
-<td align="right">273</td>
-<td align="right">171</td>
-<td align="right">35</td>
+<td align="right"><b>490</b></td>
+<td align="right">278</td>
+<td align="right">176</td>
+<td align="right">32</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -98,29 +98,29 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/suuunly"><img src="https://avatars.githubusercontent.com/u/3743913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suuunly"><b>Jóhann Østerø</b></a><br><sub>&#64;suuunly · 7 followers</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">254</td>
 <td align="right">94</td>
-<td align="right">36</td>
+<td align="right">34</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/olavurellefsen"><img src="https://avatars.githubusercontent.com/u/2902110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olavurellefsen"><b>Olavur Ellefsen</b></a><br><sub>&#64;olavurellefsen · 7 followers</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">224</td>
-<td align="right">64</td>
-<td align="right">4</td>
-<td align="right">0</td>
+<td><a href="https://github.com/ahjohannessen"><img src="https://avatars.githubusercontent.com/u/153607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahjohannessen"><b>Alex Henning Johannessen</b></a><br><sub>&#64;ahjohannessen · 45 followers</sub></td>
+<td align="right"><b>295</b></td>
+<td align="right">223</td>
+<td align="right">54</td>
+<td align="right">6</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/ahjohannessen"><img src="https://avatars.githubusercontent.com/u/153607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahjohannessen"><b>Alex Henning Johannessen</b></a><br><sub>&#64;ahjohannessen · 45 followers</sub></td>
-<td align="right"><b>277</b></td>
-<td align="right">215</td>
-<td align="right">46</td>
-<td align="right">6</td>
-<td align="right">7</td>
+<td><a href="https://github.com/olavurellefsen"><img src="https://avatars.githubusercontent.com/u/2902110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olavurellefsen"><b>Olavur Ellefsen</b></a><br><sub>&#64;olavurellefsen · 7 followers</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">218</td>
+<td align="right">64</td>
+<td align="right">3</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>

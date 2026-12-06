@@ -226,23 +226,23 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Antonio-Gabriel"><img src="https://avatars.githubusercontent.com/u/69061087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Gabriel"><b>Antonio Gabriel</b></a><br><sub>&#64;Antonio-Gabriel</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">173</td>
+<td><sub>Luanda-Angola</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">118</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><a href="https://github.com/Antonio-Gabriel"><img src="https://avatars.githubusercontent.com/u/69061087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Gabriel"><b>Antonio Gabriel</b></a><br><sub>&#64;Antonio-Gabriel</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">173</td>
-<td><sub>Luanda-Angola</sub></td>
-</tr>
-<tr>
 <td align="right">32</td>
 <td><a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noejunior299"><b>Noé Idagi</b></a><br><sub>&#64;noejunior299</sub></td>
 <td align="right"><b>102</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>
@@ -310,10 +310,10 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/goncalveshigino"><img src="https://avatars.githubusercontent.com/u/62660875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goncalveshigino"><b>Gonçalves Higino</b></a><br><sub>&#64;goncalveshigino</sub></td>
+<td><a href="https://github.com/france00mf"><img src="https://avatars.githubusercontent.com/u/45715924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/france00mf"><b>France!</b></a><br><sub>&#64;france00mf</sub></td>
 <td align="right"><b>87</b></td>
-<td align="right">111</td>
-<td><sub>Angola-Luanda</sub></td>
+<td align="right">77</td>
+<td><sub>Angola, África</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -324,10 +324,10 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/france00mf"><img src="https://avatars.githubusercontent.com/u/45715924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/france00mf"><b>France!</b></a><br><sub>&#64;france00mf</sub></td>
+<td><a href="https://github.com/goncalveshigino"><img src="https://avatars.githubusercontent.com/u/62660875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goncalveshigino"><b>Gonçalves Higino</b></a><br><sub>&#64;goncalveshigino</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">77</td>
-<td><sub>Angola, África</sub></td>
+<td align="right">111</td>
+<td><sub>Angola-Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

@@ -5,7 +5,7 @@
 "country": {"code":"CM","name":"Cameroon","slug":"cameroon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":118,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":37,"candidates":31,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":118,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":32,"candidates":31,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOODWSNw","name":"circle","nameWithOwner":"ln-dev7/circle","url":"https://github.com/ln-dev7/circle","description":"UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows tracking of issues, projects and teams.","stars":4784,"forks":506,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-03-05T04:21:49Z","pushedAt":"2026-09-04T13:42:14Z","archived":false,"owner":{"login":"ln-dev7","name":"LN","type":"User","url":"https://github.com/ln-dev7","location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzQ5NDA0ODk=","name":"NexoPOS","nameWithOwner":"Blair2004/NexoPOS","url":"https://github.com/Blair2004/NexoPOS","description":"Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, reports, and modular extension support.","stars":1312,"forks":588,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-06-25T14:40:59Z","pushedAt":"2026-12-02T08:48:28Z","archived":false,"owner":{"login":"Blair2004","name":"Blair Jersyer","type":"User","url":"https://github.com/Blair2004","location":"Cameroon. Yaoundé","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
@@ -39,8 +39,8 @@
   {"rank":30,"id":"MDEwOlJlcG9zaXRvcnkxODYxNDk5MzA=","name":"Android-Simple-Image-Gallery","nameWithOwner":"CodeBoy722/Android-Simple-Image-Gallery","url":"https://github.com/CodeBoy722/Android-Simple-Image-Gallery","description":"A simple implementation of an image gallery app in android","stars":119,"forks":62,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2019-05-11T15:29:22Z","pushedAt":"2023-06-18T16:50:32Z","archived":false,"owner":{"login":"CodeBoy722","name":"Mofor Emmanuel","type":"User","url":"https://github.com/CodeBoy722","location":"Douala/Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"},
   {"rank":31,"id":"R_kgDOGk7x1Q","name":"turborepo-tailwindcss","nameWithOwner":"cvrlnolan/turborepo-tailwindcss","url":"https://github.com/cvrlnolan/turborepo-tailwindcss","description":"Turborepo with Tailwind CSS setup for shared ui components.","stars":118,"forks":17,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2021-12-24T06:05:17Z","pushedAt":"2023-07-19T16:30:01Z","archived":false,"owner":{"login":"cvrlnolan","name":"George","type":"User","url":"https://github.com/cvrlnolan","location":"Douala, Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "f5fd189d59c336f9",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "02df7564e2a27580",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

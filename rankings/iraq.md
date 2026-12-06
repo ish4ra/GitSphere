@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 03 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **32** | 03 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -238,6 +238,13 @@
 <td align="right">81</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/drpshtiwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drpshtiwan/livewire-async-select"><b>drpshtiwan/livewire-async-select</b></a><br><sub>A powerful async select component for Laravel Livewire with Alpine.js - a modern, lightweight alternative to Select2.</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">10</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,8 +253,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 116 stars; 31 attributed candidates are tracked.
-- 72 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 112 stars; 32 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

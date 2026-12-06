@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/saeedhalabi"><img src="https://avatars.githubusercontent.com/u/104928197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saeedhalabi"><b>Saeed Halabi</b></a><br><sub>&#64;saeedhalabi</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">7</td>
 <td><sub>Lebanon 🇱🇧</sub></td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/rhamzeh"><img src="https://avatars.githubusercontent.com/u/536147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhamzeh"><b>Raghd Hamzeh</b></a><br><sub>&#64;rhamzeh</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">46</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>

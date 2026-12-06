@@ -5,7 +5,7 @@
 "country": {"code":"SS","name":"South Sudan","slug":"south-sudan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":118,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":129,"candidates":13,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":118,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":126,"candidates":13,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5NTMzMTI2Mw==","name":"bundle-buddy","nameWithOwner":"samccone/bundle-buddy","url":"https://github.com/samccone/bundle-buddy","description":"A tool to understand your bundle size and why files are in your bundle","stars":2874,"forks":58,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-06-25T01:15:25Z","pushedAt":"2024-01-09T00:14:27Z","archived":false,"owner":{"login":"samccone","name":"Sam Saccone","type":"User","url":"https://github.com/samccone","location":"∆∆∆<script>alert(prompt('why'))</script>","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzM4NzIwNzc=","name":"SanAndreasUnity","nameWithOwner":"in0finite/SanAndreasUnity","url":"https://github.com/in0finite/SanAndreasUnity","description":"Open source reimplementation of GTA San Andreas game engine in Unity","stars":2725,"forks":489,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2018-05-17T21:51:27Z","pushedAt":"2023-06-16T14:51:41Z","archived":false,"owner":{"login":"in0finite","name":null,"type":"User","url":"https://github.com/in0finite","location":"/opt/Unity/Editor/","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-03"},
@@ -21,8 +21,8 @@
   {"rank":12,"id":"R_kgDOReBzXw","name":"Kwybars","nameWithOwner":"naurissteins/Kwybars","url":"https://github.com/naurissteins/Kwybars","description":"Audio visualizer that renders real-time audio bars on your screen","stars":119,"forks":7,"primaryLanguage":"Rust","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-03-04T07:36:18Z","pushedAt":"2026-11-15T18:10:41Z","archived":false,"owner":{"login":"naurissteins","name":"Nauris Steins","type":"User","url":"https://github.com/naurissteins","location":"void, bool","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
   {"rank":13,"id":"R_kgDOKd6f7w","name":"build-edk2-gvtd","nameWithOwner":"cmd2001/build-edk2-gvtd","url":"https://github.com/cmd2001/build-edk2-gvtd","description":"Automatically Build GVT-d Ready OVMF and OpROM","stars":118,"forks":21,"primaryLanguage":"Shell","license":{"spdxId":"Unlicense"},"createdAt":"2023-10-09T10:55:51Z","pushedAt":"2023-11-09T14:32:09Z","archived":false,"owner":{"login":"cmd2001","name":"Amagi_Yukisaki","type":"User","url":"https://github.com/cmd2001","location":"Unity, Deneb","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "17fff70ba7eb73ea",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "706667e062753cec",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

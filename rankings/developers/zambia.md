@@ -310,17 +310,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/GiftBanda"><img src="https://avatars.githubusercontent.com/u/43656421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiftBanda"><b>Gift Banda</b></a><br><sub>&#64;GiftBanda</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">107</td>
-<td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/Emment-Yamikani"><img src="https://avatars.githubusercontent.com/u/42191820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emment-Yamikani"><b>Emment Yamikani Banda</b></a><br><sub>&#64;Emment-Yamikani</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">7</td>
 <td><sub>ZAMBEZI, ZAMBIA.</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/GiftBanda"><img src="https://avatars.githubusercontent.com/u/43656421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiftBanda"><b>Gift Banda</b></a><br><sub>&#64;GiftBanda</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">107</td>
+<td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><a href="https://github.com/kondwani0099"><img src="https://avatars.githubusercontent.com/u/101860589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondwani0099"><b>Kondwani Nyirenda</b></a><br><sub>&#64;kondwani0099</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>

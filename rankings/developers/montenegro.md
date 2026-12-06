@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><a href="https://github.com/D4rk4"><img src="https://avatars.githubusercontent.com/u/1151390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D4rk4"><b>Dmitry Galenko</b></a><br><sub>&#64;D4rk4</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
@@ -1040,7 +1040,7 @@
 <td align="right">146</td>
 <td><a href="https://github.com/Makogai"><img src="https://avatars.githubusercontent.com/u/13592797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makogai"><b>Marko</b></a><br><sub>&#64;Makogai</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">95</td>
+<td align="right">93</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>

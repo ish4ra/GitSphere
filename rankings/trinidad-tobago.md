@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 03 Dec 2026 | <a href="../data/TT.json">JSON</a> |
+| 🟡 Provisional | **31** | 03 Dec 2026 | <a href="../data/TT.json">JSON</a> |
 
 </div>
 
@@ -224,6 +224,20 @@
 <td align="right">14</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/inket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inket/MBPopup"><b>inket/MBPopup</b></a><br><sub>macOS status bar popups done right 😎</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">8</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/five-star-rating"><b>callmenick/five-star-rating</b></a><br><sub>Five star rating component</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">73</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,8 +246,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 125 stars; 29 attributed candidates are tracked.
-- 48 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 113 stars; 31 attributed candidates are tracked.
+- 41 multi-repository owners are queued for expansion.
 - **Location discovery:** term 6 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

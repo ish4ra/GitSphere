@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 04 Dec 2026 | <a href="../data/PA.json">JSON</a> |
+| 🟡 Provisional | **14** | 04 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
 
@@ -105,6 +105,20 @@
 <td align="right">11</td>
 <td>Ruby</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/Digital-Naturalism-Laboratories.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Digital-Naturalism-Laboratories/Mothbox"><b>Digital-Naturalism-Laboratories/Mothbox</b></a><br><sub>Developing an open source,low cost automated system for Moth-Lighting photography</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">30</td>
+<td>Perl</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/nomore"><b>globalmpc/nomore</b></a><br><sub>Finds the corrections you keep repeating to Claude Code and turns them into evidence-backed CLAUDE.md rules. Local CLI,…</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,8 +127,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 120 stars; 12 attributed candidates are tracked.
-- 41 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 110 stars; 14 attributed candidates are tracked.
+- 26 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

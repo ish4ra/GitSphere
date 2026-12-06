@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ErgeibiMed"><img src="https://avatars.githubusercontent.com/u/143260950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErgeibiMed"><b>ErgeibiMed</b></a><br><sub>&#64;ErgeibiMed</sub></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>46</b></td>
 <td align="right">10</td>
 <td><sub>Nouakchott - Mauritanie</sub></td>
 </tr>

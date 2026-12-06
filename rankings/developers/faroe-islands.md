@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **120** | 26 Nov 2026 | <a href="../../data/developers/FO.json">JSON</a> |
+| 🟡 Provisional | **120** | 27 Nov 2026 | <a href="../../data/developers/FO.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/ahjohannessen"><img src="https://avatars.githubusercontent.com/u/153607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahjohannessen"><b>Alex Henning Johannessen</b></a><br><sub>&#64;ahjohannessen</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">205</td>
+<td align="right">206</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>

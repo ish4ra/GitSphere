@@ -5,7 +5,7 @@
 "country": {"code":"NP","name":"Nepal","slug":"nepal"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":156,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":147,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":69,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":156,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":69,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjIwMDU1OTI=","name":"flutter_ui_challenges","nameWithOwner":"lohanidamodar/flutter_ui_challenges","url":"https://github.com/lohanidamodar/flutter_ui_challenges","description":"Updated for Flutter 3.x ** 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux and Web","stars":4739,"forks":1379,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2018-12-16T13:48:38Z","pushedAt":"2024-08-18T09:41:16Z","archived":true,"owner":{"login":"lohanidamodar","name":"Damodar Lohani","type":"User","url":"https://github.com/lohanidamodar","location":"Kathmandu, Nepal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDOGJxjCg","name":"waydroid_script","nameWithOwner":"casualsnek/waydroid_script","url":"https://github.com/casualsnek/waydroid_script","description":"Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !","stars":3927,"forks":288,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-10-02T20:13:49Z","pushedAt":"2026-11-14T12:09:32Z","archived":false,"owner":{"login":"casualsnek","name":"Casu Al Snek","type":"User","url":"https://github.com/casualsnek","location":"Nepal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMjk5NjU0MDg=","name":"reWalls","nameWithOwner":"bimsina/reWalls","url":"https://github.com/bimsina/reWalls","description":"Fetch Wallpapers from your favorite subreddits.","stars":157,"forks":35,"primaryLanguage":"Dart","license":{"spdxId":"Apache-2.0"},"createdAt":"2019-12-24T15:36:54Z","pushedAt":"2021-04-28T12:57:12Z","archived":false,"owner":{"login":"bimsina","name":"Bibek Timsina","type":"User","url":"https://github.com/bimsina","location":"Kathmandu, Nepal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":100,"id":"R_kgDOJ5FOIw","name":"Prismify","nameWithOwner":"Sls0n/Prismify","url":"https://github.com/Sls0n/Prismify","description":"🔮 Quick shots, Timeless beauty!","stars":156,"forks":25,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2023-07-08T08:11:10Z","pushedAt":"2025-12-24T22:42:59Z","archived":false,"owner":{"login":"Sls0n","name":"Silson Sapkota","type":"User","url":"https://github.com/Sls0n","location":"Nepal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "65678dde556318eb",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "86c4da05a1349e0b",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

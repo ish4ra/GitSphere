@@ -5,7 +5,7 @@
 "country": {"code":"CV","name":"Cape Verde","slug":"cape-verde"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":116,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":83,"candidates":17,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":120,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":116,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":81,"candidates":17,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":120,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNjI4ODUwOA==","name":"explorer","nameWithOwner":"blockcypher/explorer","url":"https://github.com/blockcypher/explorer","description":"Block explorer showcasing the BlockCypher APIs.","stars":1195,"forks":791,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-11-06T20:28:27Z","pushedAt":"2024-06-06T11:59:47Z","archived":false,"owner":{"login":"blockcypher","name":"BlockCypher","type":"Organization","url":"https://github.com/blockcypher","location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-04"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMzM0NjQwNDI=","name":"cookiecutter-fastapi","nameWithOwner":"arthurhenrique/cookiecutter-fastapi","url":"https://github.com/arthurhenrique/cookiecutter-fastapi","description":"Cookiecutter template for FastAPI projects using: Machine Learning, uv, Github Actions and Pytests","stars":712,"forks":75,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2020-01-12T21:51:22Z","pushedAt":"2025-08-25T15:58:56Z","archived":false,"owner":{"login":"arthurhenrique","name":"Arthur Henrique","type":"User","url":"https://github.com/arthurhenrique","location":"são paulo, br","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-05"},
@@ -25,8 +25,8 @@
   {"rank":16,"id":"MDEwOlJlcG9zaXRvcnkyMDQyMzU5OA==","name":"akka-zk-cluster-seed","nameWithOwner":"sclasen/akka-zk-cluster-seed","url":"https://github.com/sclasen/akka-zk-cluster-seed","description":null,"stars":121,"forks":37,"primaryLanguage":"Scala","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-06-02T23:44:47Z","pushedAt":"2019-06-18T17:37:24Z","archived":false,"owner":{"login":"sclasen","name":"Scott Clasen","type":"User","url":"https://github.com/sclasen","location":"SF CA","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-05"},
   {"rank":17,"id":"MDEwOlJlcG9zaXRvcnkzNjAzMzcwMDU=","name":"scout","nameWithOwner":"oskitone/scout","url":"https://github.com/oskitone/scout","description":"3D-printed, Arduino-compatible, 17-key mono synth. Squeeeee!","stars":116,"forks":13,"primaryLanguage":"OpenSCAD","license":{"spdxId":"NOASSERTION"},"createdAt":"2021-04-21T23:43:35Z","pushedAt":"2026-03-31T17:53:17Z","archived":false,"owner":{"login":"oskitone","name":"Oskitone","type":"Organization","url":"https://github.com/oskitone","location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "6004908b02ad8057",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "c713b69c0cb3edf6",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

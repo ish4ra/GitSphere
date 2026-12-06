@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **46** | 03 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **48** | 03 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -343,6 +343,20 @@
 <td align="right">3</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/Ezzz-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ezzz-dev/Nostalrius"><b>Ezzz-dev/Nostalrius</b></a> <sub>archived</sub><br><sub>Nostalrius is a 7.7 Tibia Clone Project based on The Forgotten Server 1.2 and CipSoft files.</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">81</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/NTBBloodbath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NTBBloodbath/sweetie.nvim"><b>NTBBloodbath/sweetie.nvim</b></a><br><sub>A clean, delightful and highly customizable Neovim colorscheme written in Lua</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">5</td>
+<td>Lua</td>
+</tr>
 </tbody>
 </table>
 
@@ -351,8 +365,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 115 stars; 46 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 110 stars; 48 attributed candidates are tracked.
+- 80 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

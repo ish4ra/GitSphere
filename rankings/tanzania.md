@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 03 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **39** | 03 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -287,6 +287,13 @@
 <td align="right">23</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/6alaile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/6alaile/MetaTrader5-to-Telegram"><b>6alaile/MetaTrader5-to-Telegram</b></a><br><sub>An expert advisor to help traders connect their MT5 account, via the terminal with a Telegram Bot to broadcast messages…</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">42</td>
+<td>MQL5</td>
+</tr>
 </tbody>
 </table>
 
@@ -295,8 +302,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 117 stars; 38 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 111 stars; 39 attributed candidates are tracked.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"FJ","name":"Fiji","slug":"fiji"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":57,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":32,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":53,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":32,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORrasTQ","name":"ppt-agent-workflow-san","nameWithOwner":"mucsbr/ppt-agent-workflow-san","url":"https://github.com/mucsbr/ppt-agent-workflow-san","description":"渐进交互式ppt生成skill","stars":659,"forks":68,"primaryLanguage":"JavaScript","license":null,"createdAt":"2026-03-19T15:03:16Z","pushedAt":"2026-09-02T15:14:03Z","archived":false,"owner":{"login":"mucsbr","name":"beingS","type":"User","url":"https://github.com/mucsbr","location":"0558 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDOG6nywg","name":"PrivacySpace","nameWithOwner":"GeekTR/PrivacySpace","url":"https://github.com/GeekTR/PrivacySpace","description":"隐秘空间/PrivacySpace","stars":272,"forks":35,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2022-02-27T11:54:25Z","pushedAt":"2022-05-18T08:39:22Z","archived":false,"owner":{"login":"GeekTR","name":"Rui Tang","type":"User","url":"https://github.com/GeekTR","location":"0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -13,8 +13,8 @@
   {"rank":4,"id":"R_kgDOQRwJlw","name":"amq2api","nameWithOwner":"mucsbr/amq2api","url":"https://github.com/mucsbr/amq2api","description":null,"stars":180,"forks":60,"primaryLanguage":"Python","license":null,"createdAt":"2025-11-08T13:31:13Z","pushedAt":"2026-02-02T09:15:38Z","archived":false,"owner":{"login":"mucsbr","name":"beingS","type":"User","url":"https://github.com/mucsbr","location":"0558 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":5,"id":"R_kgDOQMR5BA","name":"Screen-Translate","nameWithOwner":"mucsbr/Screen-Translate","url":"https://github.com/mucsbr/Screen-Translate","description":"屏幕、区域实时翻译，支持openai格式","stars":131,"forks":17,"primaryLanguage":"Python","license":null,"createdAt":"2025-10-30T17:01:01Z","pushedAt":"2025-11-30T16:34:23Z","archived":false,"owner":{"login":"mucsbr","name":"beingS","type":"User","url":"https://github.com/mucsbr","location":"0558 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "4c739ef6877406c2",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "675a267306929c74",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

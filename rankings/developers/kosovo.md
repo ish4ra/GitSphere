@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 26 Nov 2026 | <a href="../../data/developers/XK.json">JSON</a> |
+| 🟡 Provisional | **402** | 27 Nov 2026 | <a href="../../data/developers/XK.json">JSON</a> |
 
 </div>
 
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Johnson-Berisha"><img src="https://avatars.githubusercontent.com/u/66844751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johnson-Berisha"><b>Johnson</b></a><br><sub>&#64;Johnson-Berisha</sub></td>
-<td align="right"><b>39</b></td>
+<td align="right"><b>38</b></td>
 <td align="right">49</td>
 <td><sub>Kosovo, Kline</sub></td>
 </tr>

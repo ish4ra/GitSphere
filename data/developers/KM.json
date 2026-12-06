@@ -5,7 +5,7 @@
 "country": {"code":"KM","name":"Comoros","slug":"comoros"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":52,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":88,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":52,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":88,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQzNjA3ODk=","login":"linkhousni","name":"Housni Issouffa","url":"https://github.com/linkhousni","avatarUrl":"https://avatars.githubusercontent.com/u/4360789?s=80&v=4","followers":8,"publicRepos":8,"location":"Moroni - Comoros","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-01"},
   {"rank":2,"id":"MDQ6VXNlcjM5OTgxODg0","login":"faustfizz","name":"Youssouf Mbaé AS","url":"https://github.com/faustfizz","avatarUrl":"https://avatars.githubusercontent.com/u/39981884?s=80&v=4","followers":6,"publicRepos":245,"location":"Comoros","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
@@ -60,8 +60,8 @@
   {"rank":51,"id":"MDQ6VXNlcjYzMzAxMjU=","login":"kaderb","name":"Kader Irchad Barry","url":"https://github.com/kaderb","avatarUrl":"https://avatars.githubusercontent.com/u/6330125?s=80&v=4","followers":0,"publicRepos":0,"location":"Moroni, Comoros Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
   {"rank":52,"id":"U_kgDOEOObgg","login":"NovaKom-startup","name":"NovaKom","url":"https://github.com/NovaKom-startup","avatarUrl":"https://avatars.githubusercontent.com/u/283351938?s=80&v=4","followers":0,"publicRepos":0,"location":"Moroni, Comores","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "5135f16779844f70",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "7371f6c1c4594a0f",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

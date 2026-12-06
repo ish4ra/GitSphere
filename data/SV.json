@@ -5,7 +5,7 @@
 "country": {"code":"SV","name":"El Salvador","slug":"el-salvador"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":122,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":79,"candidates":103,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":71,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":122,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":79,"candidates":110,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":71,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNzA2Njg4NA==","name":"pyspider","nameWithOwner":"binux/pyspider","url":"https://github.com/binux/pyspider","description":"A Powerful Spider(Web Crawler) System in Python.","stars":16740,"forks":3602,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-02-21T19:18:47Z","pushedAt":"2024-04-30T19:43:29Z","archived":true,"owner":{"login":"binux","name":"Roy Binux","type":"User","url":"https://github.com/binux","location":"San Jose, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNDk2ODgyOA==","name":"pgweb","nameWithOwner":"sosedoff/pgweb","url":"https://github.com/sosedoff/pgweb","description":"Cross-platform client for PostgreSQL databases","stars":9568,"forks":878,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2014-10-09T01:41:32Z","pushedAt":"2026-07-26T22:30:33Z","archived":false,"owner":{"login":"sosedoff","name":"Dan Sosedoff","type":"User","url":"https://github.com/sosedoff","location":"California, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMjgxNDc2","name":"PusherChat-Rails","nameWithOwner":"tarnfeld/PusherChat-Rails","url":"https://github.com/tarnfeld/PusherChat-Rails","description":"A simple implementation of PusherApp with Ruby on Rails","stars":122,"forks":43,"primaryLanguage":"Ruby","license":null,"createdAt":"2011-01-22T10:21:17Z","pushedAt":"2022-07-21T22:30:56Z","archived":false,"owner":{"login":"tarnfeld","name":"Tom Arnfeld","type":"User","url":"https://github.com/tarnfeld","location":"San Francisco, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-05"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzMDE2ODU1Nw==","name":"AutoKeyboardScrollView","nameWithOwner":"honghaoz/AutoKeyboardScrollView","url":"https://github.com/honghaoz/AutoKeyboardScrollView","description":"AutoKeyboardScrollView is an UIScrollView subclass which makes showing and dismissing keyboard for UITextFields much easier. So called keyboard avoidance.","stars":122,"forks":19,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2015-02-02T02:53:29Z","pushedAt":"2024-08-28T16:45:34Z","archived":false,"owner":{"login":"honghaoz","name":"Honghao","type":"User","url":"https://github.com/honghaoz","location":"California, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "1e58ad97aa89ab20",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "8715f3a2c5a66242",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

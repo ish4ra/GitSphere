@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/xahy"><img src="https://avatars.githubusercontent.com/u/2995938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xahy"><b>Ismail Zahee</b></a><br><sub>&#64;xahy</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">80</td>
 <td><sub>Maldives</sub></td>
 </tr>
@@ -254,30 +254,30 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/musaid"><img src="https://avatars.githubusercontent.com/u/637461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musaid"><b>musaid</b></a><br><sub>&#64;musaid</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">89</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/shihaamabr"><img src="https://avatars.githubusercontent.com/u/14050675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihaamabr"><b>Shihaam Abdul Rahman</b></a><br><sub>&#64;shihaamabr</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">43</td>
 <td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Anjum9694"><img src="https://avatars.githubusercontent.com/u/31078090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anjum9694"><b>Anjum9694</b></a><br><sub>&#64;Anjum9694</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">38</td>
 <td><sub>Male&#39; Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/dash8x"><img src="https://avatars.githubusercontent.com/u/6671720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dash8x"><b>Arushad Ahmed</b></a><br><sub>&#64;dash8x</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">22</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/musaid"><img src="https://avatars.githubusercontent.com/u/637461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musaid"><b>musaid</b></a><br><sub>&#64;musaid</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">89</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

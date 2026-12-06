@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 28 Nov 2026 | <a href="../../data/developers/VG.json">JSON</a> |
+| 🟡 Provisional | **86** | 01 Dec 2026 | <a href="../../data/developers/VG.json">JSON</a> |
 
 </div>
 

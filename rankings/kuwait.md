@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 03 Dec 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **41** | 03 Dec 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -294,6 +294,20 @@
 <td align="right">42</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/SuFxGIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuFxGIT/scoutarr"><b>SuFxGIT/scoutarr</b></a><br><sub>Automate media upgrades in Radarr, Sonarr, Lidarr, and Readarr with smart filtering, scheduling, and a modern web UI.</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/iZaL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iZaL/insta-snap"><b>iZaL/insta-snap</b></a><br><sub>Instagram and Snapchat like React Native App</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">43</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -302,8 +316,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 115 stars; 39 attributed candidates are tracked.
-- 27 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 111 stars; 41 attributed candidates are tracked.
+- 19 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

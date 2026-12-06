@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/darlingson"><img src="https://avatars.githubusercontent.com/u/62630338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlingson"><b>Darlingson Makuwila</b></a><br><sub>&#64;darlingson</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">129</td>
+<td align="right"><b>104</b></td>
+<td align="right">131</td>
 <td><sub>Chilomoni, Blantyre</sub></td>
 </tr>
 <tr>
@@ -557,50 +557,50 @@
 <td align="right">77</td>
 <td><a href="https://github.com/kondwa"><img src="https://avatars.githubusercontent.com/u/70993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondwa"><b>Kondwani Hara</b></a><br><sub>&#64;kondwa</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/Metro13"><img src="https://avatars.githubusercontent.com/u/59763043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Metro13"><b>Noel Phiri</b></a><br><sub>&#64;Metro13</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">58</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/Kalondepatrick"><img src="https://avatars.githubusercontent.com/u/39599487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kalondepatrick"><b>Patrick Ken Kalonde</b></a><br><sub>&#64;Kalondepatrick</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">37</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Omikhe"><img src="https://avatars.githubusercontent.com/u/107726288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Omikhe"><b>Mike Andrew Msaka</b></a><br><sub>&#64;Omikhe</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">36</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/robomano-glitch"><img src="https://avatars.githubusercontent.com/u/52455548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robomano-glitch"><b>Robert Sageme</b></a><br><sub>&#64;robomano-glitch</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">21</td>
 <td><sub>lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/francisdrizzy"><img src="https://avatars.githubusercontent.com/u/123721439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisdrizzy"><b>Francis Makwinja</b></a><br><sub>&#64;francisdrizzy</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">2</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/codaMW"><img src="https://avatars.githubusercontent.com/u/138704677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codaMW"><b>codaMW</b></a><br><sub>&#64;codaMW</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">80</td>
 <td><sub>Lilongwe, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/Metro13"><img src="https://avatars.githubusercontent.com/u/59763043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Metro13"><b>Noel Phiri</b></a><br><sub>&#64;Metro13</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">58</td>
-<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1635,14 +1635,14 @@
 <td align="right">231</td>
 <td><a href="https://github.com/Andruid929"><img src="https://avatars.githubusercontent.com/u/151219858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andruid929"><b>Andrew Jones</b></a><br><sub>&#64;Andruid929</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">232</td>
 <td><a href="https://github.com/Forgata"><img src="https://avatars.githubusercontent.com/u/136242728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Forgata"><b>Forgata</b></a><br><sub>&#64;Forgata</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>

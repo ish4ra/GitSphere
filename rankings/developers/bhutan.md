@@ -249,7 +249,7 @@
 <td align="right">33</td>
 <td><a href="https://github.com/Puru54"><img src="https://avatars.githubusercontent.com/u/141397564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Puru54"><b>caffinecoder</b></a><br><sub>&#64;Puru54</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">41</td>
+<td align="right">55</td>
 <td><sub>Thimphu,Bhutan</sub></td>
 </tr>
 <tr>

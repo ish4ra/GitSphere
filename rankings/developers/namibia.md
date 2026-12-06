@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/afroGeM7"><img src="https://avatars.githubusercontent.com/u/27677155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afroGeM7"><b>Gemma Usiku</b></a><br><sub>&#64;afroGeM7</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">35</td>
 <td><sub>Namibia</sub></td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/sekhubede"><img src="https://avatars.githubusercontent.com/u/43635891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sekhubede"><b>Michael Sekhubede</b></a><br><sub>&#64;sekhubede</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>84</b></td>
 <td align="right">14</td>
 <td><sub>Namibia</sub></td>
 </tr>
@@ -142,16 +142,16 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Fox520"><img src="https://avatars.githubusercontent.com/u/36572168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fox520"><b>Thomas David</b></a><br><sub>&#64;Fox520</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">56</td>
+<td><a href="https://github.com/rigred"><img src="https://avatars.githubusercontent.com/u/5716332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rigred"><b>Rigo Reddig</b></a><br><sub>&#64;rigred</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">54</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/rigred"><img src="https://avatars.githubusercontent.com/u/5716332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rigred"><b>Rigo Reddig</b></a><br><sub>&#64;rigred</sub></td>
+<td><a href="https://github.com/Fox520"><img src="https://avatars.githubusercontent.com/u/36572168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fox520"><b>Thomas David</b></a><br><sub>&#64;Fox520</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>

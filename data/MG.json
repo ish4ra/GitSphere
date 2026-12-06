@@ -5,7 +5,7 @@
 "country": {"code":"MG","name":"Madagascar","slug":"madagascar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":115,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":18,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":115,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":9,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":174,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOR6wIEw","name":"leaf","nameWithOwner":"RivoLink/leaf","url":"https://github.com/RivoLink/leaf","description":"Terminal Markdown previewer — GUI-like experience.","stars":2523,"forks":130,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-04-06T03:31:32Z","pushedAt":"2026-12-02T16:10:40Z","archived":false,"owner":{"login":"RivoLink","name":"Rivo Link","type":"User","url":"https://github.com/RivoLink","location":"Antananarivo - Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"R_kgDOLhnxUg","name":"tailwind-tools.nvim","nameWithOwner":"luckasRanarison/tailwind-tools.nvim","url":"https://github.com/luckasRanarison/tailwind-tools.nvim","description":"An unofficial Tailwind CSS integration and tooling for Neovim","stars":585,"forks":56,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2024-03-17T17:43:07Z","pushedAt":"2025-05-23T05:27:55Z","archived":true,"owner":{"login":"luckasRanarison","name":"Luckas","type":"User","url":"https://github.com/luckasRanarison","location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -19,8 +19,8 @@
   {"rank":10,"id":"R_kgDOL8Wp0A","name":"RuishuBypass","nameWithOwner":"netpr1s0ner/RuishuBypass","url":"https://github.com/netpr1s0ner/RuishuBypass","description":"瑞数 bypass all","stars":120,"forks":24,"primaryLanguage":"Python","license":null,"createdAt":"2024-05-16T10:13:13Z","pushedAt":"2024-05-16T14:59:35Z","archived":false,"owner":{"login":"netpr1s0ner","name":"netpr1s0ner","type":"User","url":"https://github.com/netpr1s0ner","location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":11,"id":"R_kgDOJAfsMA","name":"tunein-cli","nameWithOwner":"tsirysndr/tunein-cli","url":"https://github.com/tsirysndr/tunein-cli","description":"Browse and listen to thousands of radio stations across the globe right from your terminal 🌎 📻 🎵✨","stars":115,"forks":9,"primaryLanguage":"PureScript","license":{"spdxId":"MIT"},"createdAt":"2023-02-21T07:27:16Z","pushedAt":"2026-11-13T13:27:27Z","archived":false,"owner":{"login":"tsirysndr","name":"Tsiry Sandratraina","type":"User","url":"https://github.com/tsirysndr","location":"Antananarivo / Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "9faabb714b327df6",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "e9c9bad6be6bb9e5",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 03 Dec 2026 | <a href="../data/CF.json">JSON</a> |
+| 🟡 Provisional | **5** | 03 Dec 2026 | <a href="../data/CF.json">JSON</a> |
 
 </div>
 
@@ -49,6 +49,13 @@
 <td align="right">104</td>
 <td>Jinja</td>
 </tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/vue-multiple-pages"><b>xusenlin/vue-multiple-pages</b></a><br><sub>:four&#95;leaf&#95;clover: 一个移动端多页面脚手架，使用vueCli v5.0.8 + Vue(&lt;script setup&gt;) v3.2 + vant v4.0+px2vw适配</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">43</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -57,7 +64,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 123 stars; 4 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 114 stars; 5 attributed candidates are tracked.
 - 24 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

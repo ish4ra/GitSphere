@@ -5,7 +5,7 @@
 "country": {"code":"KZ","name":"Kazakhstan","slug":"kazakhstan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":184,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":147,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":145,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":184,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":145,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyODc1MTYzMg==","name":"linux-insides","nameWithOwner":"0xAX/linux-insides","url":"https://github.com/0xAX/linux-insides","description":"A book-in-progress about the Linux kernel and its insides.","stars":33804,"forks":3579,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2015-01-03T18:44:57Z","pushedAt":"2026-12-03T13:07:28Z","archived":false,"owner":{"login":"0xAX","name":"Alex Kuleshov","type":"User","url":"https://github.com/0xAX","location":"Kazakhstan, Astana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODA1ODcxMw==","name":"memreduct","nameWithOwner":"henrypp/memreduct","url":"https://github.com/henrypp/memreduct","description":"Lightweight real-time memory management application to monitor and clean system memory on your computer.","stars":11468,"forks":651,"primaryLanguage":"C","license":{"spdxId":"GPL-3.0"},"createdAt":"2014-12-15T22:12:13Z","pushedAt":"2026-11-21T22:30:22Z","archived":false,"owner":{"login":"henrypp","name":"henrypp","type":"User","url":"https://github.com/henrypp","location":"Almaty, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzOTQ2MTU3NQ==","name":"go-i2c","nameWithOwner":"d2r2/go-i2c","url":"https://github.com/d2r2/go-i2c","description":"Implementation of I2C-bus written in Golang. Forked from davecheney/i2c.","stars":186,"forks":58,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2015-07-21T18:03:39Z","pushedAt":"2024-03-07T12:01:06Z","archived":false,"owner":{"login":"d2r2","name":"Denis Dyakov","type":"User","url":"https://github.com/d2r2","location":"Almaty, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":100,"id":"R_kgDOT5e7Rg","name":"morphnext","nameWithOwner":"KickNext/morphnext","url":"https://github.com/KickNext/morphnext","description":"Interruptible vector icon morphing for Flutter.","stars":184,"forks":6,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2026-08-15T19:07:40Z","pushedAt":"2026-12-04T09:56:18Z","archived":false,"owner":{"login":"KickNext","name":"Sergei Nikitin","type":"User","url":"https://github.com/KickNext","location":"Almaty","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "27f276e87e097085",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "0b793244cd6bb2ca",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

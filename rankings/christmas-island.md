@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 04 Dec 2026 | <a href="../data/CX.json">JSON</a> |
+| 🟡 Provisional | **4** | 04 Dec 2026 | <a href="../data/CX.json">JSON</a> |
 
 </div>
 
@@ -42,6 +42,13 @@
 <td align="right">34</td>
 <td>GDScript</td>
 </tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/j0nk0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/j0nk0/GetRoot-Android-DirtyCow"><b>j0nk0/GetRoot-Android-DirtyCow</b></a><br><sub>Get temporary root by exploiting the dirtycow vulnerability.</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">29</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -50,7 +57,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 247 stars; 3 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 111 stars; 4 attributed candidates are tracked.
 - 58 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -5,10 +5,10 @@
 "country": {"code":"NE","name":"Niger","slug":"niger"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":108,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":65,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":107,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":65,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "1aa0fead93c0bb81",
-"updatedAt": "2026-12-05T11:17:53.659Z",
+"contentHash": "62e75fdc26b70341",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-05T11:17:53.659Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

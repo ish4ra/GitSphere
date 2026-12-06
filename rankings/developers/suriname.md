@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/rowellfortune"><img src="https://avatars.githubusercontent.com/u/14199186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rowellfortune"><b>rowellfortune</b></a><br><sub>&#64;rowellfortune</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>

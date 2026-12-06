@@ -5,7 +5,7 @@
 "country": {"code":"LB","name":"Lebanon","slug":"lebanon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":115,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":28,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":61,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":115,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":86,"candidates":28,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":61,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGJv-1g","name":"mirror-leech-telegram-bot","nameWithOwner":"anasty17/mirror-leech-telegram-bot","url":"https://github.com/anasty17/mirror-leech-telegram-bot","description":"Official Repository: Telegram bot which can download direct links, torrents, nzb, google drive, telegram document, any file/folder from rclone supported clouds…","stars":4381,"forks":5135,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-10-02T18:12:12Z","pushedAt":"2026-11-24T21:16:52Z","archived":false,"owner":{"login":"anasty17","name":"Anas Tayyar","type":"User","url":"https://github.com/anasty17","location":"Saida, Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk5MzMyNDE0MQ==","name":"Watusi-for-WhatsApp","nameWithOwner":"FouadRaheb/Watusi-for-WhatsApp","url":"https://github.com/FouadRaheb/Watusi-for-WhatsApp","description":"Your all-in-one tweak for WhatsApp Messenger!","stars":2037,"forks":189,"primaryLanguage":null,"license":null,"createdAt":"2017-06-04T15:51:03Z","pushedAt":"2026-11-24T12:22:42Z","archived":false,"owner":{"login":"FouadRaheb","name":"Fouad Raheb","type":"User","url":"https://github.com/FouadRaheb","location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
@@ -36,8 +36,8 @@
   {"rank":27,"id":"R_kgDOLn3y-Q","name":"autogpt","nameWithOwner":"wiseaidotdev/autogpt","url":"https://github.com/wiseaidotdev/autogpt","description":"🦀 A Pure Rust Framework For Building AGI.","stars":117,"forks":18,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2024-03-31T12:33:41Z","pushedAt":"2026-11-14T12:41:05Z","archived":false,"owner":{"login":"wiseaidotdev","name":"Wise AI","type":"Organization","url":"https://github.com/wiseaidotdev","location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"},
   {"rank":28,"id":"R_kgDOIA7Y_g","name":"Offsec-Certification-Resources","nameWithOwner":"V-i-x-x/Offsec-Certification-Resources","url":"https://github.com/V-i-x-x/Offsec-Certification-Resources","description":"Learning resources and external resources to help you prepare for your offsec certifications","stars":115,"forks":16,"primaryLanguage":"PowerShell","license":null,"createdAt":"2022-09-17T15:07:00Z","pushedAt":"2024-11-01T12:09:20Z","archived":false,"owner":{"login":"V-i-x-x","name":"Vixx","type":"User","url":"https://github.com/V-i-x-x","location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "50e3649c17007ff2",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "d11b502d6aabb75d",
+"updatedAt": "2026-12-06T11:01:01.050Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-06T11:01:01.050Z"
 }

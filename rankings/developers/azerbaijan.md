@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **442** | 27 Nov 2026 | <a href="../../data/developers/AZ.json">JSON</a> |
+| 🟡 Provisional | **441** | 28 Nov 2026 | <a href="../../data/developers/AZ.json">JSON</a> |
 
 </div>
 
@@ -3103,13 +3103,6 @@
 </tr>
 <tr>
 <td align="right">441</td>
-<td><a href="https://github.com/dungkumar71"><img src="https://avatars.githubusercontent.com/u/359696911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dungkumar71"><b>dungkumar71</b></a><br><sub>&#64;dungkumar71</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Baku</sub></td>
-</tr>
-<tr>
-<td align="right">442</td>
 <td><a href="https://github.com/RuhiAlmammadli7"><img src="https://avatars.githubusercontent.com/u/258454801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuhiAlmammadli7"><b>Ruhi</b></a><br><sub>&#64;RuhiAlmammadli7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -3123,7 +3116,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 442 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 441 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

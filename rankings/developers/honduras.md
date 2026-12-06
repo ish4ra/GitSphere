@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 26 Nov 2026 | <a href="../../data/developers/HN.json">JSON</a> |
+| 🟡 Provisional | **399** | 27 Nov 2026 | <a href="../../data/developers/HN.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Siumauricio"><img src="https://avatars.githubusercontent.com/u/47042324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siumauricio"><b>Mauricio Siu</b></a><br><sub>&#64;Siumauricio</sub></td>
-<td align="right"><b>625</b></td>
+<td align="right"><b>627</b></td>
 <td align="right">94</td>
 <td><sub>Honduras, San Pedro Sula</sub></td>
 </tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/BryanAnariba"><img src="https://avatars.githubusercontent.com/u/43623601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BryanAnariba"><b>Bryan Anariba</b></a><br><sub>&#64;BryanAnariba</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">20</td>
 <td><sub>Honduras</sub></td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/abulnes16"><img src="https://avatars.githubusercontent.com/u/36180412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abulnes16"><b>Angel Bulnes</b></a><br><sub>&#64;abulnes16</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">82</td>
 <td><sub>Tegucigalpa, Honduras</sub></td>
 </tr>
@@ -331,17 +331,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/DanielDevHN"><img src="https://avatars.githubusercontent.com/u/86884359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielDevHN"><b>Daniel Reyes</b></a><br><sub>&#64;DanielDevHN</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">75</td>
+<td><sub>San Pedro Sula, Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/VIRN2005"><img src="https://avatars.githubusercontent.com/u/115842038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VIRN2005"><b>Víctor Romero</b></a><br><sub>&#64;VIRN2005</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">61</td>
 <td><sub>Tegucigalpa, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/DanielDevHN"><img src="https://avatars.githubusercontent.com/u/86884359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielDevHN"><b>Daniel Reyes</b></a><br><sub>&#64;DanielDevHN</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">75</td>
-<td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>

@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/wolf-mtwo"><img src="https://avatars.githubusercontent.com/u/7588258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wolf-mtwo"><b>Rolf Mtwo</b></a><br><sub>&#64;wolf-mtwo</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">69</td>
 <td><sub>Cbba, Bolivia</sub></td>
 </tr>
@@ -233,17 +233,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/QuantumCode2000"><img src="https://avatars.githubusercontent.com/u/64666591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuantumCode2000"><b>Jorge Luis Tancara Nina</b></a><br><sub>&#64;QuantumCode2000</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">119</td>
+<td><sub>Bolivia - La Paz</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/cartory"><img src="https://avatars.githubusercontent.com/u/48525396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cartory"><b>Pedro Caricari</b></a><br><sub>&#64;cartory</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">94</td>
 <td><sub>Bolivia, Santa Cruz</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/QuantumCode2000"><img src="https://avatars.githubusercontent.com/u/64666591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuantumCode2000"><b>Jorge Luis Tancara Nina</b></a><br><sub>&#64;QuantumCode2000</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">119</td>
-<td><sub>Bolivia - La Paz</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

@@ -219,17 +219,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/butagreeza"><img src="https://avatars.githubusercontent.com/u/10339068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/butagreeza"><b>Francis Bangura</b></a><br><sub>&#64;butagreeza</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">70</td>
-<td><sub>Freetown. Sierra Leone</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/solomonx-star"><img src="https://avatars.githubusercontent.com/u/105060839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomonx-star"><b>Solomon kanu</b></a><br><sub>&#64;solomonx-star</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">21</td>
 <td><sub>Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/butagreeza"><img src="https://avatars.githubusercontent.com/u/10339068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/butagreeza"><b>Francis Bangura</b></a><br><sub>&#64;butagreeza</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">71</td>
+<td><sub>Freetown. Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>

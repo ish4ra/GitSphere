@@ -227,44 +227,44 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/layanbuirat"><img src="https://avatars.githubusercontent.com/u/175045435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/layanbuirat"><b>Leyan Buirat</b></a><br><sub>&#64;layanbuirat</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">130</td>
 <td><sub>Ramallah, Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/salahamassi"><img src="https://avatars.githubusercontent.com/u/17902030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahamassi"><b>Salah Nahed</b></a><br><sub>&#64;salahamassi</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">56</td>
-<td><sub>Gaza Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/waleedafifi90"><img src="https://avatars.githubusercontent.com/u/57403758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waleedafifi90"><b>Waleed A. Afifi</b></a><br><sub>&#64;waleedafifi90</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">74</td>
 <td><sub>Gaza, Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/AsselAlAssel"><img src="https://avatars.githubusercontent.com/u/77459566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsselAlAssel"><b>AsselAlAssel</b></a><br><sub>&#64;AsselAlAssel</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">60</td>
 <td><sub>Jenin, Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><a href="https://github.com/ameendababat"><img src="https://avatars.githubusercontent.com/u/61556082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameendababat"><b>Ameen Dababat</b></a><br><sub>&#64;ameendababat</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">39</td>
-<td><sub>Tulkurm,Palestine</sub></td>
+<td align="right">33</td>
+<td><a href="https://github.com/salahamassi"><img src="https://avatars.githubusercontent.com/u/17902030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahamassi"><b>Salah Nahed</b></a><br><sub>&#64;salahamassi</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">56</td>
+<td><sub>Gaza Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/osama-maree"><img src="https://avatars.githubusercontent.com/u/108696087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osama-maree"><b>Osama Maree</b></a><br><sub>&#64;osama-maree</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">56</td>
 <td><sub>Salfit</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/ameendababat"><img src="https://avatars.githubusercontent.com/u/61556082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameendababat"><b>Ameen Dababat</b></a><br><sub>&#64;ameendababat</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">39</td>
+<td><sub>Tulkurm,Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
