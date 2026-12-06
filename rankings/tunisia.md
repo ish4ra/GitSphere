@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **88** | 03 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟡 Provisional | **94** | 03 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -637,6 +637,48 @@
 <td align="right">261</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/milestones"><b>turbopape/milestones</b></a><br><sub>The Automagic Project Planner</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">21</td>
+<td>Clojure</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/azizamari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azizamari/Ncodi"><b>azizamari/Ncodi</b></a><br><sub>Tunisian Programming Language, Ncodi - Code in your own words.</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">11</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/HoussemTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HoussemTN/Al-quran-Al-karim"><b>HoussemTN/Al-quran-Al-karim</b></a> <sub>archived</sub><br><sub>The Noble Qur’an - Hafs from Asim &#91;Arabic Edition&#93;</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">38</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/tikservices.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tikservices/html5-video-everywhere"><b>tikservices/html5-video-everywhere</b></a><br><sub>Higher performance and stable video watching experience on the web</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">23</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/youssefbennour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbennour/AspNetCore.Starter"><b>youssefbennour/AspNetCore.Starter</b></a><br><sub>A modular-monolith ASP.NET Core starter inspired by Evolutionary-architecture</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">13</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/cascader-shadcn"><b>Ademking/cascader-shadcn</b></a><br><sub>A cascading dropdown menu component for selecting hierarchical data like locations, categories, or organizational struc…</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -645,8 +687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 120 stars; 88 attributed candidates are tracked.
-- 72 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 116 stars; 94 attributed candidates are tracked.
+- 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

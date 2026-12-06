@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **409** | 26 Nov 2026 | <a href="../../data/developers/JM.json">JSON</a> |
+| 🟡 Provisional | **415** | 26 Nov 2026 | <a href="../../data/developers/JM.json">JSON</a> |
 
 </div>
 
@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/jondoescoding"><img src="https://avatars.githubusercontent.com/u/53925371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jondoescoding"><b>Jonathan White</b></a><br><sub>&#64;jondoescoding</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
@@ -1787,1102 +1787,1144 @@
 </tr>
 <tr>
 <td align="right">253</td>
+<td><a href="https://github.com/Mathew-Allen"><img src="https://avatars.githubusercontent.com/u/97322680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathew-Allen"><b>Mathew.CodeDev</b></a><br><sub>&#64;Mathew-Allen</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td><sub>Based in St. Andrew, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">254</td>
 <td><a href="https://github.com/ccwalkerjm"><img src="https://avatars.githubusercontent.com/u/844702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccwalkerjm"><b>Courtney Walker</b></a><br><sub>&#64;ccwalkerjm</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">152</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">254</td>
+<td align="right">255</td>
 <td><a href="https://github.com/Kieranator5050"><img src="https://avatars.githubusercontent.com/u/56856945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kieranator5050"><b>Kieran Jaggernauth</b></a><br><sub>&#64;Kieranator5050</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">38</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">255</td>
+<td align="right">256</td>
 <td><a href="https://github.com/Tajato"><img src="https://avatars.githubusercontent.com/u/42558974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tajato"><b>Tahj Gordon</b></a><br><sub>&#64;Tajato</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">37</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">256</td>
+<td align="right">257</td>
 <td><a href="https://github.com/DominicSykes2"><img src="https://avatars.githubusercontent.com/u/65317380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominicSykes2"><b>Mr. Sykes</b></a><br><sub>&#64;DominicSykes2</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">35</td>
 <td><sub>Currently somewhere in Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">257</td>
+<td align="right">258</td>
 <td><a href="https://github.com/tehjnito"><img src="https://avatars.githubusercontent.com/u/27317894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tehjnito"><b>teejae</b></a><br><sub>&#64;tehjnito</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">35</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">258</td>
+<td align="right">259</td>
 <td><a href="https://github.com/Rajahni"><img src="https://avatars.githubusercontent.com/u/63938621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rajahni"><b>Rajahni Cuningham</b></a><br><sub>&#64;Rajahni</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">32</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">260</td>
 <td><a href="https://github.com/cliftonamccook"><img src="https://avatars.githubusercontent.com/u/56374673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliftonamccook"><b>Clifton McCook</b></a><br><sub>&#64;cliftonamccook</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">31</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">261</td>
 <td><a href="https://github.com/forxnives"><img src="https://avatars.githubusercontent.com/u/53276787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forxnives"><b>Marc Robotham</b></a><br><sub>&#64;forxnives</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">31</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">261</td>
+<td align="right">262</td>
 <td><a href="https://github.com/Tevintaylor"><img src="https://avatars.githubusercontent.com/u/35780553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tevintaylor"><b>Tevin &#39;佟维‘ Taylor</b></a><br><sub>&#64;Tevintaylor</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">31</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">262</td>
+<td align="right">263</td>
 <td><a href="https://github.com/Aaliyah-Reid"><img src="https://avatars.githubusercontent.com/u/122208440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aaliyah-Reid"><b>Aaliyah Reid</b></a><br><sub>&#64;Aaliyah-Reid</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">30</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">263</td>
+<td align="right">264</td>
 <td><a href="https://github.com/j0hnc0d3s"><img src="https://avatars.githubusercontent.com/u/125117844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j0hnc0d3s"><b>John</b></a><br><sub>&#64;j0hnc0d3s</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">27</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">264</td>
+<td align="right">265</td>
 <td><a href="https://github.com/nove1398"><img src="https://avatars.githubusercontent.com/u/2650410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nove1398"><b>nove1398</b></a><br><sub>&#64;nove1398</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">26</td>
 <td><sub>jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">265</td>
+<td align="right">266</td>
 <td><a href="https://github.com/JeromeCameron"><img src="https://avatars.githubusercontent.com/u/18747528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeromeCameron"><b>Jerome Cameron</b></a><br><sub>&#64;JeromeCameron</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">24</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">266</td>
+<td align="right">267</td>
 <td><a href="https://github.com/Blaqwood"><img src="https://avatars.githubusercontent.com/u/68885343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blaqwood"><b>Jonathan Blackwood</b></a><br><sub>&#64;Blaqwood</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">21</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">267</td>
+<td align="right">268</td>
 <td><a href="https://github.com/Rajae-Robinson"><img src="https://avatars.githubusercontent.com/u/31189485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rajae-Robinson"><b>Rajae Robinson</b></a><br><sub>&#64;Rajae-Robinson</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">21</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">268</td>
+<td align="right">269</td>
 <td><a href="https://github.com/gevaun"><img src="https://avatars.githubusercontent.com/u/76973026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gevaun"><b>Gevaun Grant</b></a><br><sub>&#64;gevaun</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">269</td>
+<td align="right">270</td>
 <td><a href="https://github.com/kamronb"><img src="https://avatars.githubusercontent.com/u/4152522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamronb"><b>Kamron J. Bennett</b></a><br><sub>&#64;kamronb</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">271</td>
 <td><a href="https://github.com/shaman-tech"><img src="https://avatars.githubusercontent.com/u/23320074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaman-tech"><b>Peter Gordon</b></a><br><sub>&#64;shaman-tech</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Kingston Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">271</td>
+<td align="right">272</td>
 <td><a href="https://github.com/giannijahziel"><img src="https://avatars.githubusercontent.com/u/11247520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giannijahziel"><b>Gianni Jahziel</b></a><br><sub>&#64;giannijahziel</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">272</td>
+<td align="right">273</td>
 <td><a href="https://github.com/xerosai"><img src="https://avatars.githubusercontent.com/u/16163157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xerosai"><b>Simon Neufville</b></a><br><sub>&#64;xerosai</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">273</td>
+<td align="right">274</td>
 <td><a href="https://github.com/tommy788777"><img src="https://avatars.githubusercontent.com/u/60261612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommy788777"><b>Cramian Barnett</b></a><br><sub>&#64;tommy788777</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">274</td>
+<td align="right">275</td>
 <td><a href="https://github.com/Richkid"><img src="https://avatars.githubusercontent.com/u/6234716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richkid"><b>Richkid</b></a><br><sub>&#64;Richkid</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">275</td>
+<td align="right">276</td>
 <td><a href="https://github.com/JNTNewman"><img src="https://avatars.githubusercontent.com/u/48534454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JNTNewman"><b>Dr John Newman</b></a><br><sub>&#64;JNTNewman</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">276</td>
+<td align="right">277</td>
 <td><a href="https://github.com/MtZionCode"><img src="https://avatars.githubusercontent.com/u/23564291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MtZionCode"><b>Gebre Mesquitta</b></a><br><sub>&#64;MtZionCode</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Chicago/Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">277</td>
+<td align="right">278</td>
 <td><a href="https://github.com/ghostofnagasaki"><img src="https://avatars.githubusercontent.com/u/14355584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghostofnagasaki"><b>ghostofnagasaki</b></a><br><sub>&#64;ghostofnagasaki</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">278</td>
+<td align="right">279</td>
 <td><a href="https://github.com/AidenNeil"><img src="https://avatars.githubusercontent.com/u/179882323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AidenNeil"><b>Adien-Neil McLeod</b></a><br><sub>&#64;AidenNeil</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">279</td>
+<td align="right">280</td>
 <td><a href="https://github.com/jevaughnd"><img src="https://avatars.githubusercontent.com/u/93652759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jevaughnd"><b>Jevaughn Dyer</b></a><br><sub>&#64;jevaughnd</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">280</td>
+<td align="right">281</td>
 <td><a href="https://github.com/NyronW"><img src="https://avatars.githubusercontent.com/u/30527596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NyronW"><b>Nyron Williams</b></a><br><sub>&#64;NyronW</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">281</td>
+<td align="right">282</td>
 <td><a href="https://github.com/Berks"><img src="https://avatars.githubusercontent.com/u/2994370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berks"><b>Antonio Berthfield</b></a><br><sub>&#64;Berks</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">282</td>
+<td align="right">283</td>
 <td><a href="https://github.com/BriannaJRowe"><img src="https://avatars.githubusercontent.com/u/70824127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BriannaJRowe"><b>Brianna Rowe</b></a><br><sub>&#64;BriannaJRowe</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">283</td>
+<td align="right">284</td>
 <td><a href="https://github.com/Govine-Jarrett"><img src="https://avatars.githubusercontent.com/u/105304154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Govine-Jarrett"><b>CyraVelo</b></a><br><sub>&#64;Govine-Jarrett</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">284</td>
+<td align="right">285</td>
 <td><a href="https://github.com/Amandatash"><img src="https://avatars.githubusercontent.com/u/75872941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amandatash"><b>Amanda</b></a><br><sub>&#64;Amandatash</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">285</td>
+<td align="right">286</td>
 <td><a href="https://github.com/Lloydtechlead"><img src="https://avatars.githubusercontent.com/u/56708277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lloydtechlead"><b>Lloyd Crawford</b></a><br><sub>&#64;Lloydtechlead</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">286</td>
+<td align="right">287</td>
 <td><a href="https://github.com/lordblackwoodmayweatherpr"><img src="https://avatars.githubusercontent.com/u/109447766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordblackwoodmayweatherpr"><b>lord-blackwood-mayweather-pr</b></a><br><sub>&#64;lordblackwoodmayweatherpr</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">287</td>
+<td align="right">288</td>
 <td><a href="https://github.com/abayobi"><img src="https://avatars.githubusercontent.com/u/698544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abayobi"><b>Andrew Thomas</b></a><br><sub>&#64;abayobi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">288</td>
+<td align="right">289</td>
 <td><a href="https://github.com/CourtWatchJamaica"><img src="https://avatars.githubusercontent.com/u/281084962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CourtWatchJamaica"><b>CourtWatchJamaica</b></a><br><sub>&#64;CourtWatchJamaica</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">289</td>
+<td align="right">290</td>
 <td><a href="https://github.com/solarisdigital"><img src="https://avatars.githubusercontent.com/u/57950369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solarisdigital"><b>#SolarisEffect</b></a><br><sub>&#64;solarisdigital</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">53</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">290</td>
+<td align="right">291</td>
 <td><a href="https://github.com/Garwin4j"><img src="https://avatars.githubusercontent.com/u/579675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Garwin4j"><b>Garwin4j</b></a><br><sub>&#64;Garwin4j</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">41</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">291</td>
+<td align="right">292</td>
 <td><a href="https://github.com/badHax"><img src="https://avatars.githubusercontent.com/u/15861147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badHax"><b>Odain Chevannes</b></a><br><sub>&#64;badHax</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">38</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">292</td>
+<td align="right">293</td>
 <td><a href="https://github.com/kabton14"><img src="https://avatars.githubusercontent.com/u/3453696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kabton14"><b>Kevin</b></a><br><sub>&#64;kabton14</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">35</td>
 <td><sub>Mandeville, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">293</td>
+<td align="right">294</td>
 <td><a href="https://github.com/tafari-876"><img src="https://avatars.githubusercontent.com/u/63197930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tafari-876"><b>Tafari Beckford</b></a><br><sub>&#64;tafari-876</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">34</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">294</td>
+<td align="right">295</td>
 <td><a href="https://github.com/landocodes"><img src="https://avatars.githubusercontent.com/u/55598819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/landocodes"><b>Orlando Blagrove</b></a><br><sub>&#64;landocodes</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">30</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">295</td>
+<td align="right">296</td>
 <td><a href="https://github.com/AishaForrester"><img src="https://avatars.githubusercontent.com/u/131726496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AishaForrester"><b>Aisha Forrester</b></a><br><sub>&#64;AishaForrester</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">29</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">296</td>
+<td align="right">297</td>
 <td><a href="https://github.com/lemargray"><img src="https://avatars.githubusercontent.com/u/5560298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemargray"><b>Lemar Gray</b></a><br><sub>&#64;lemargray</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">27</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">297</td>
+<td align="right">298</td>
 <td><a href="https://github.com/amoonwaqas2"><img src="https://avatars.githubusercontent.com/u/248463436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoonwaqas2"><b>amoonwaqas2</b></a><br><sub>&#64;amoonwaqas2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">25</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">298</td>
+<td align="right">299</td>
 <td><a href="https://github.com/javon300"><img src="https://avatars.githubusercontent.com/u/43651156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javon300"><b>Matthew Maxwell</b></a><br><sub>&#64;javon300</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">24</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">299</td>
+<td align="right">300</td>
 <td><a href="https://github.com/Ronae243"><img src="https://avatars.githubusercontent.com/u/48844099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ronae243"><b>Ronae Johnson</b></a><br><sub>&#64;Ronae243</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">22</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">300</td>
+<td align="right">301</td>
 <td><a href="https://github.com/amalkong"><img src="https://avatars.githubusercontent.com/u/19286333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amalkong"><b>Andre Lewis</b></a><br><sub>&#64;amalkong</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">21</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">301</td>
+<td align="right">302</td>
 <td><a href="https://github.com/itsbelayet"><img src="https://avatars.githubusercontent.com/u/71228493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsbelayet"><b>Mohammed B Hossain</b></a><br><sub>&#64;itsbelayet</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">21</td>
 <td><sub>Jamaica, Queens, NY-11432</sub></td>
 </tr>
 <tr>
-<td align="right">302</td>
+<td align="right">303</td>
 <td><a href="https://github.com/A-SmallCoder"><img src="https://avatars.githubusercontent.com/u/45150489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-SmallCoder"><b>Andrew-Lloyd Small</b></a><br><sub>&#64;A-SmallCoder</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">20</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">303</td>
+<td align="right">304</td>
 <td><a href="https://github.com/JamieSWE"><img src="https://avatars.githubusercontent.com/u/32232003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamieSWE"><b>Jamie Shaw</b></a><br><sub>&#64;JamieSWE</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">19</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">304</td>
+<td align="right">305</td>
 <td><a href="https://github.com/kevinwiliams"><img src="https://avatars.githubusercontent.com/u/8141627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinwiliams"><b>Kevin Williams</b></a><br><sub>&#64;kevinwiliams</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">18</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">305</td>
+<td align="right">306</td>
 <td><a href="https://github.com/elixer-prince"><img src="https://avatars.githubusercontent.com/u/209830530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elixer-prince"><b>Daniel Leith</b></a><br><sub>&#64;elixer-prince</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">16</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">306</td>
+<td align="right">307</td>
 <td><a href="https://github.com/kidd-gosu"><img src="https://avatars.githubusercontent.com/u/30481739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidd-gosu"><b>Lashane Hall</b></a><br><sub>&#64;kidd-gosu</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">16</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">307</td>
+<td align="right">308</td>
 <td><a href="https://github.com/damoyskeene"><img src="https://avatars.githubusercontent.com/u/76825589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damoyskeene"><b>Damoy Skeene</b></a><br><sub>&#64;damoyskeene</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">308</td>
+<td align="right">309</td>
 <td><a href="https://github.com/jbogle28"><img src="https://avatars.githubusercontent.com/u/198487797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbogle28"><b>Jordan Bogle</b></a><br><sub>&#64;jbogle28</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">13</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">309</td>
+<td align="right">310</td>
 <td><a href="https://github.com/craole-cc"><img src="https://avatars.githubusercontent.com/u/134658831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craole-cc"><b>Craig &quot;Craole&#39; Cole</b></a><br><sub>&#64;craole-cc</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">12</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">310</td>
+<td align="right">311</td>
 <td><a href="https://github.com/mmckoy00"><img src="https://avatars.githubusercontent.com/u/47528508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmckoy00"><b>Mattania Mckoy</b></a><br><sub>&#64;mmckoy00</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">12</td>
 <td><sub>St. Catherine Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">311</td>
+<td align="right">312</td>
 <td><a href="https://github.com/Robztar"><img src="https://avatars.githubusercontent.com/u/71354535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Robztar"><b>Robert McFarlane</b></a><br><sub>&#64;Robztar</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">12</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">312</td>
+<td align="right">313</td>
 <td><a href="https://github.com/rmcodor"><img src="https://avatars.githubusercontent.com/u/53436325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmcodor"><b>Remario Richards</b></a><br><sub>&#64;rmcodor</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">11</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">313</td>
+<td align="right">314</td>
 <td><a href="https://github.com/goldenshake"><img src="https://avatars.githubusercontent.com/u/68254659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldenshake"><b>Jerome Brown</b></a><br><sub>&#64;goldenshake</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">314</td>
+<td align="right">315</td>
 <td><a href="https://github.com/kemel222"><img src="https://avatars.githubusercontent.com/u/51757340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kemel222"><b>Badtrip14/88</b></a><br><sub>&#64;kemel222</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">315</td>
+<td align="right">316</td>
 <td><a href="https://github.com/876zencode"><img src="https://avatars.githubusercontent.com/u/87391891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/876zencode"><b>Che-Andre Gordon</b></a><br><sub>&#64;876zencode</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">316</td>
+<td align="right">317</td>
 <td><a href="https://github.com/Don-Antonio18"><img src="https://avatars.githubusercontent.com/u/178353366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Don-Antonio18"><b>Antonio Kerr</b></a><br><sub>&#64;Don-Antonio18</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">317</td>
+<td align="right">318</td>
 <td><a href="https://github.com/noxiddd"><img src="https://avatars.githubusercontent.com/u/19712113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noxiddd"><b>entity</b></a><br><sub>&#64;noxiddd</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">318</td>
+<td align="right">319</td>
 <td><a href="https://github.com/Rolo88"><img src="https://avatars.githubusercontent.com/u/44046579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rolo88"><b>Rojre Byfield</b></a><br><sub>&#64;Rolo88</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">319</td>
+<td align="right">320</td>
 <td><a href="https://github.com/KadhiaPryce"><img src="https://avatars.githubusercontent.com/u/80923139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KadhiaPryce"><b>Kfe404</b></a><br><sub>&#64;KadhiaPryce</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">320</td>
+<td align="right">321</td>
 <td><a href="https://github.com/quantumedgesoft"><img src="https://avatars.githubusercontent.com/u/197461352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quantumedgesoft"><b>QuantumEdge Software INC</b></a><br><sub>&#64;quantumedgesoft</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>13925 88TH RD, Jamaica, NY 11435</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
+<td align="right">322</td>
 <td><a href="https://github.com/arthurhylton"><img src="https://avatars.githubusercontent.com/u/2871997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurhylton"><b>Arthur Hylton</b></a><br><sub>&#64;arthurhylton</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
+<td align="right">323</td>
 <td><a href="https://github.com/Dontaedev"><img src="https://avatars.githubusercontent.com/u/88913313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dontaedev"><b>Dontae.dev</b></a><br><sub>&#64;Dontaedev</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">323</td>
+<td align="right">324</td>
 <td><a href="https://github.com/cpu-gpu-ram"><img src="https://avatars.githubusercontent.com/u/235913007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpu-gpu-ram"><b>Bostonking</b></a><br><sub>&#64;cpu-gpu-ram</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">324</td>
+<td align="right">325</td>
 <td><a href="https://github.com/jamaicanyutie"><img src="https://avatars.githubusercontent.com/u/302626569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamaicanyutie"><b>curiousfool</b></a><br><sub>&#64;jamaicanyutie</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">325</td>
+<td align="right">326</td>
 <td><a href="https://github.com/opassley"><img src="https://avatars.githubusercontent.com/u/2429284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opassley"><b>ONeil Passley</b></a><br><sub>&#64;opassley</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">326</td>
+<td align="right">327</td>
 <td><a href="https://github.com/TheLooped"><img src="https://avatars.githubusercontent.com/u/95268961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheLooped"><b>TheLooped</b></a><br><sub>&#64;TheLooped</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">327</td>
+<td align="right">328</td>
 <td><a href="https://github.com/khemanipottinger2018-boop"><img src="https://avatars.githubusercontent.com/u/228093411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khemanipottinger2018-boop"><b>Khemani Pottinger</b></a><br><sub>&#64;khemanipottinger2018-boop</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">328</td>
+<td align="right">329</td>
 <td><a href="https://github.com/micahmchayle"><img src="https://avatars.githubusercontent.com/u/57835512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micahmchayle"><b>Micah McHayle</b></a><br><sub>&#64;micahmchayle</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">329</td>
+<td align="right">330</td>
 <td><a href="https://github.com/rasmicah"><img src="https://avatars.githubusercontent.com/u/979403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasmicah"><b>Garrett Stephenson</b></a><br><sub>&#64;rasmicah</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">330</td>
+<td align="right">331</td>
 <td><a href="https://github.com/AlexDavis100"><img src="https://avatars.githubusercontent.com/u/67870169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDavis100"><b>Alex Davis</b></a><br><sub>&#64;AlexDavis100</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">331</td>
+<td align="right">332</td>
 <td><a href="https://github.com/jipoonline"><img src="https://avatars.githubusercontent.com/u/71199857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jipoonline"><b>JIPO</b></a><br><sub>&#64;jipoonline</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">332</td>
+<td align="right">333</td>
 <td><a href="https://github.com/Kaydeen17"><img src="https://avatars.githubusercontent.com/u/128656681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaydeen17"><b>Kaydeen Walker</b></a><br><sub>&#64;Kaydeen17</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">333</td>
+<td align="right">334</td>
 <td><a href="https://github.com/roryb2"><img src="https://avatars.githubusercontent.com/u/53220076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roryb2"><b>Rory Barrett</b></a><br><sub>&#64;roryb2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">334</td>
+<td align="right">335</td>
 <td><a href="https://github.com/Bilmil"><img src="https://avatars.githubusercontent.com/u/57769342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bilmil"><b>Bilmil</b></a><br><sub>&#64;Bilmil</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">335</td>
+<td align="right">336</td>
 <td><a href="https://github.com/cloughax"><img src="https://avatars.githubusercontent.com/u/1504852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cloughax"><b>Warren Clough</b></a><br><sub>&#64;cloughax</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">336</td>
+<td align="right">337</td>
 <td><a href="https://github.com/cschristina03"><img src="https://avatars.githubusercontent.com/u/169043845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cschristina03"><b>Campbell Shaw Christina</b></a><br><sub>&#64;cschristina03</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">337</td>
+<td align="right">338</td>
 <td><a href="https://github.com/Dalt98"><img src="https://avatars.githubusercontent.com/u/35824263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dalt98"><b>Dejah Taylor</b></a><br><sub>&#64;Dalt98</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Kingston Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">338</td>
+<td align="right">339</td>
 <td><a href="https://github.com/kastewart"><img src="https://avatars.githubusercontent.com/u/1189403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kastewart"><b>Kerry-Ann Stewart</b></a><br><sub>&#64;kastewart</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">339</td>
+<td align="right">340</td>
 <td><a href="https://github.com/neechan"><img src="https://avatars.githubusercontent.com/u/6843128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neechan"><b>Sheldon Evans</b></a><br><sub>&#64;neechan</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">340</td>
+<td align="right">341</td>
 <td><a href="https://github.com/tantanb-dev"><img src="https://avatars.githubusercontent.com/u/292056877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tantanb-dev"><b>TanTan B</b></a><br><sub>&#64;tantanb-dev</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">341</td>
+<td align="right">342</td>
 <td><a href="https://github.com/kemar-christie"><img src="https://avatars.githubusercontent.com/u/75957251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kemar-christie"><b>Kemar O. Christie, BSc. (Hons.)</b></a><br><sub>&#64;kemar-christie</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">342</td>
+<td align="right">343</td>
 <td><a href="https://github.com/kingstonplayer"><img src="https://avatars.githubusercontent.com/u/1544679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingstonplayer"><b>Kingston Player</b></a><br><sub>&#64;kingstonplayer</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">343</td>
+<td align="right">344</td>
 <td><a href="https://github.com/mightyjarret"><img src="https://avatars.githubusercontent.com/u/93016920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mightyjarret"><b>Mighty Jarret</b></a><br><sub>&#64;mightyjarret</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Ocho Rios, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">344</td>
+<td align="right">345</td>
 <td><a href="https://github.com/PrayingMantis54"><img src="https://avatars.githubusercontent.com/u/68789570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrayingMantis54"><b>Claudette Hossack</b></a><br><sub>&#64;PrayingMantis54</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">345</td>
+<td align="right">346</td>
 <td><a href="https://github.com/sheldonn"><img src="https://avatars.githubusercontent.com/u/1638078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheldonn"><b>Sheldon Nelson</b></a><br><sub>&#64;sheldonn</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">346</td>
+<td align="right">347</td>
 <td><a href="https://github.com/HyLifeJM"><img src="https://avatars.githubusercontent.com/u/191074781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HyLifeJM"><b>Leon Hyman</b></a><br><sub>&#64;HyLifeJM</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">347</td>
+<td align="right">348</td>
 <td><a href="https://github.com/2pees"><img src="https://avatars.githubusercontent.com/u/29636121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2pees"><b>Ci Rok</b></a><br><sub>&#64;2pees</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">130</td>
 <td><sub>jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">348</td>
+<td align="right">349</td>
 <td><a href="https://github.com/Jakey1234"><img src="https://avatars.githubusercontent.com/u/100319692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jakey1234"><b>Tyrese</b></a><br><sub>&#64;Jakey1234</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">55</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">349</td>
+<td align="right">350</td>
 <td><a href="https://github.com/anitafchin"><img src="https://avatars.githubusercontent.com/u/65675059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anitafchin"><b>anitafchin</b></a><br><sub>&#64;anitafchin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">45</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">350</td>
+<td align="right">351</td>
 <td><a href="https://github.com/acselp"><img src="https://avatars.githubusercontent.com/u/32881227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acselp"><b>Virgiliu Plesca</b></a><br><sub>&#64;acselp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">38</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">351</td>
+<td align="right">352</td>
 <td><a href="https://github.com/joanclarke"><img src="https://avatars.githubusercontent.com/u/14171020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joanclarke"><b>Joan Clarke</b></a><br><sub>&#64;joanclarke</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">38</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">352</td>
+<td align="right">353</td>
 <td><a href="https://github.com/Cruelhelp"><img src="https://avatars.githubusercontent.com/u/157725990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cruelhelp"><b>Ruel</b></a><br><sub>&#64;Cruelhelp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">27</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">353</td>
+<td align="right">354</td>
 <td><a href="https://github.com/omarchristie"><img src="https://avatars.githubusercontent.com/u/32620074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarchristie"><b>Omar Oneil Christie</b></a><br><sub>&#64;omarchristie</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">21</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">354</td>
+<td align="right">355</td>
 <td><a href="https://github.com/akerr95"><img src="https://avatars.githubusercontent.com/u/9954664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akerr95"><b>Alec</b></a><br><sub>&#64;akerr95</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">355</td>
+<td align="right">356</td>
 <td><a href="https://github.com/1reemy"><img src="https://avatars.githubusercontent.com/u/66215320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1reemy"><b>Kareem Campbell</b></a><br><sub>&#64;1reemy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">356</td>
+<td align="right">357</td>
 <td><a href="https://github.com/jojo6550"><img src="https://avatars.githubusercontent.com/u/114425570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jojo6550"><b>Jámin Johnson</b></a><br><sub>&#64;jojo6550</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Mandeville, Manchester, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">357</td>
+<td align="right">358</td>
 <td><a href="https://github.com/Aarondevp"><img src="https://avatars.githubusercontent.com/u/88631894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aarondevp"><b>Toxicitydev</b></a><br><sub>&#64;Aarondevp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">358</td>
+<td align="right">359</td>
 <td><a href="https://github.com/Apollo1729"><img src="https://avatars.githubusercontent.com/u/94206579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Apollo1729"><b>Apollo1729</b></a><br><sub>&#64;Apollo1729</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">359</td>
+<td align="right">360</td>
 <td><a href="https://github.com/jordanhayles"><img src="https://avatars.githubusercontent.com/u/81529429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jordanhayles"><b>Jordan Hayles</b></a><br><sub>&#64;jordanhayles</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">360</td>
+<td align="right">361</td>
 <td><a href="https://github.com/popskully"><img src="https://avatars.githubusercontent.com/u/56766619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/popskully"><b>Davian Lounds</b></a><br><sub>&#64;popskully</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>St. Catherine, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">361</td>
+<td align="right">362</td>
 <td><a href="https://github.com/danedjackson"><img src="https://avatars.githubusercontent.com/u/39383664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danedjackson"><b>Dane Jackson</b></a><br><sub>&#64;danedjackson</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">362</td>
+<td align="right">363</td>
 <td><a href="https://github.com/justinikeako"><img src="https://avatars.githubusercontent.com/u/42796141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justinikeako"><b>Justin Ikeako</b></a><br><sub>&#64;justinikeako</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">363</td>
+<td align="right">364</td>
 <td><a href="https://github.com/Murphy-Facey"><img src="https://avatars.githubusercontent.com/u/55172328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Murphy-Facey"><b>Murphy D. Facey</b></a><br><sub>&#64;Murphy-Facey</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">364</td>
+<td align="right">365</td>
 <td><a href="https://github.com/J-will-code"><img src="https://avatars.githubusercontent.com/u/86215901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/J-will-code"><b>Javel Williamson</b></a><br><sub>&#64;J-will-code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">365</td>
+<td align="right">366</td>
+<td><a href="https://github.com/Ascxtt"><img src="https://avatars.githubusercontent.com/u/37010774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ascxtt"><b>Romaine Ascott</b></a><br><sub>&#64;Ascxtt</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">12</td>
+<td><sub>Kington &amp; St Andrew, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">367</td>
 <td><a href="https://github.com/Machell1"><img src="https://avatars.githubusercontent.com/u/204967223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Machell1"><b>Jobsy</b></a><br><sub>&#64;Machell1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Mandeville Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">366</td>
+<td align="right">368</td>
 <td><a href="https://github.com/Rheese-R"><img src="https://avatars.githubusercontent.com/u/63737506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rheese-R"><b>Rheese-Ashley Roman</b></a><br><sub>&#64;Rheese-R</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">367</td>
+<td align="right">369</td>
 <td><a href="https://github.com/RopaAscari"><img src="https://avatars.githubusercontent.com/u/66388189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RopaAscari"><b>Danyel Roper</b></a><br><sub>&#64;RopaAscari</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">368</td>
+<td align="right">370</td>
 <td><a href="https://github.com/Saraijah"><img src="https://avatars.githubusercontent.com/u/119819274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saraijah"><b>Saraijah Porth</b></a><br><sub>&#64;Saraijah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Jamaica 🇯🇲</sub></td>
 </tr>
 <tr>
-<td align="right">369</td>
+<td align="right">371</td>
 <td><a href="https://github.com/JMAJack"><img src="https://avatars.githubusercontent.com/u/113649613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JMAJack"><b>Jon Marc Jackson</b></a><br><sub>&#64;JMAJack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Portmore, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">370</td>
+<td align="right">372</td>
+<td><a href="https://github.com/fongbrandon"><img src="https://avatars.githubusercontent.com/u/68483559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fongbrandon"><b>Brandon Fong</b></a><br><sub>&#64;fongbrandon</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">9</td>
+<td><sub>St,. Andrew, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">373</td>
 <td><a href="https://github.com/JayQuan-McCleary"><img src="https://avatars.githubusercontent.com/u/72631474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JayQuan-McCleary"><b>Jay-Quan McCleary</b></a><br><sub>&#64;JayQuan-McCleary</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">371</td>
+<td align="right">374</td>
 <td><a href="https://github.com/NickgotGitHub"><img src="https://avatars.githubusercontent.com/u/164058963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickgotGitHub"><b>Nicholas Salmon</b></a><br><sub>&#64;NickgotGitHub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">372</td>
+<td align="right">375</td>
 <td><a href="https://github.com/ryandcole-sudo"><img src="https://avatars.githubusercontent.com/u/54024723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryandcole-sudo"><b>Ryan Cole</b></a><br><sub>&#64;ryandcole-sudo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">373</td>
+<td align="right">376</td>
 <td><a href="https://github.com/dreDeVApp"><img src="https://avatars.githubusercontent.com/u/194426072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreDeVApp"><b>dre</b></a><br><sub>&#64;dreDeVApp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">374</td>
+<td align="right">377</td>
 <td><a href="https://github.com/elixerprince"><img src="https://avatars.githubusercontent.com/u/144749241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elixerprince"><b>Daniel Leith</b></a><br><sub>&#64;elixerprince</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">375</td>
+<td align="right">378</td>
 <td><a href="https://github.com/grantmelissa92-gif"><img src="https://avatars.githubusercontent.com/u/232284076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grantmelissa92-gif"><b>Melissa Grant</b></a><br><sub>&#64;grantmelissa92-gif</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">376</td>
+<td align="right">379</td>
 <td><a href="https://github.com/IAMDEMEL"><img src="https://avatars.githubusercontent.com/u/144346232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IAMDEMEL"><b>IAMDEMEL</b></a><br><sub>&#64;IAMDEMEL</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">377</td>
+<td align="right">380</td>
 <td><a href="https://github.com/PushBoss"><img src="https://avatars.githubusercontent.com/u/58782005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PushBoss"><b>Push Technologies Limited</b></a><br><sub>&#64;PushBoss</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Kington, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">378</td>
+<td align="right">381</td>
 <td><a href="https://github.com/Spade6ix"><img src="https://avatars.githubusercontent.com/u/54018728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spade6ix"><b>Sonneil Wellington</b></a><br><sub>&#64;Spade6ix</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">379</td>
+<td align="right">382</td>
 <td><a href="https://github.com/Sydonnah"><img src="https://avatars.githubusercontent.com/u/78380141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sydonnah"><b>Carlisha Nicholson</b></a><br><sub>&#64;Sydonnah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">380</td>
+<td align="right">383</td>
 <td><a href="https://github.com/Astrollyth"><img src="https://avatars.githubusercontent.com/u/108958615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Astrollyth"><b>アストロ</b></a><br><sub>&#64;Astrollyth</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">381</td>
+<td align="right">384</td>
 <td><a href="https://github.com/dreDevOS"><img src="https://avatars.githubusercontent.com/u/20583330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreDevOS"><b>dreDev</b></a><br><sub>&#64;dreDevOS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">382</td>
+<td align="right">385</td>
 <td><a href="https://github.com/megakeemo"><img src="https://avatars.githubusercontent.com/u/10120572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/megakeemo"><b>Akeem Murray</b></a><br><sub>&#64;megakeemo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">383</td>
+<td align="right">386</td>
 <td><a href="https://github.com/OmaxJa"><img src="https://avatars.githubusercontent.com/u/7521048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmaxJa"><b>Akieno Gayle</b></a><br><sub>&#64;OmaxJa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>New Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">384</td>
+<td align="right">387</td>
 <td><a href="https://github.com/jaysonbal"><img src="https://avatars.githubusercontent.com/u/158615451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaysonbal"><b>Jason Ball</b></a><br><sub>&#64;jaysonbal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">385</td>
+<td align="right">388</td>
 <td><a href="https://github.com/r25s"><img src="https://avatars.githubusercontent.com/u/2918322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r25s"><b>Ron Wade-Megghross</b></a><br><sub>&#64;r25s</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">386</td>
+<td align="right">389</td>
 <td><a href="https://github.com/ram1583"><img src="https://avatars.githubusercontent.com/u/4563864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ram1583"><b>Ramiro Allen</b></a><br><sub>&#64;ram1583</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>10-12 Grenada Crescent, New Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">387</td>
+<td align="right">390</td>
 <td><a href="https://github.com/developer-kee"><img src="https://avatars.githubusercontent.com/u/52462862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer-kee"><b>developer-kee</b></a><br><sub>&#64;developer-kee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">388</td>
+<td align="right">391</td>
 <td><a href="https://github.com/dskeene"><img src="https://avatars.githubusercontent.com/u/77523356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dskeene"><b>Damoy Skeene</b></a><br><sub>&#64;dskeene</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">389</td>
+<td align="right">392</td>
 <td><a href="https://github.com/jamaicabestcoder"><img src="https://avatars.githubusercontent.com/u/210556670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamaicabestcoder"><b>omaine lewis</b></a><br><sub>&#64;jamaicabestcoder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montego Bay Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">390</td>
+<td align="right">393</td>
 <td><a href="https://github.com/James-stack-ui"><img src="https://avatars.githubusercontent.com/u/82861927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/James-stack-ui"><b>James Barrett</b></a><br><sub>&#64;James-stack-ui</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Montego Bay, St.James, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">391</td>
+<td align="right">394</td>
 <td><a href="https://github.com/ryandcole-student"><img src="https://avatars.githubusercontent.com/u/189762012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryandcole-student"><b>Ryan Cole</b></a><br><sub>&#64;ryandcole-student</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">392</td>
+<td align="right">395</td>
 <td><a href="https://github.com/aleishahylton1027-star"><img src="https://avatars.githubusercontent.com/u/268835864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleishahylton1027-star"><b>Aleisha K Hylton</b></a><br><sub>&#64;aleishahylton1027-star</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">393</td>
+<td align="right">396</td>
 <td><a href="https://github.com/Baboram"><img src="https://avatars.githubusercontent.com/u/124639532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baboram"><b>Tasheka Baboram</b></a><br><sub>&#64;Baboram</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">394</td>
+<td align="right">397</td>
+<td><a href="https://github.com/cali94542"><img src="https://avatars.githubusercontent.com/u/5420433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cali94542"><b>Rodger McKenzie</b></a><br><sub>&#64;cali94542</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>San Francisco / St. Andrew, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">398</td>
 <td><a href="https://github.com/Chankdb"><img src="https://avatars.githubusercontent.com/u/44387179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chankdb"><b>Chantelle Brady</b></a><br><sub>&#64;Chankdb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">395</td>
+<td align="right">399</td>
 <td><a href="https://github.com/iamraheem"><img src="https://avatars.githubusercontent.com/u/100965113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamraheem"><b>Raheem McDonald</b></a><br><sub>&#64;iamraheem</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">396</td>
+<td align="right">400</td>
 <td><a href="https://github.com/javel27"><img src="https://avatars.githubusercontent.com/u/70180235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javel27"><b>javel27</b></a><br><sub>&#64;javel27</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">397</td>
+<td align="right">401</td>
 <td><a href="https://github.com/jevaughnellis"><img src="https://avatars.githubusercontent.com/u/63328365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jevaughnellis"><b>Jevaughn Ellis</b></a><br><sub>&#64;jevaughnellis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">398</td>
+<td align="right">402</td>
 <td><a href="https://github.com/jvrdvn"><img src="https://avatars.githubusercontent.com/u/210195996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvrdvn"><b>Jordan</b></a><br><sub>&#64;jvrdvn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">399</td>
+<td align="right">403</td>
 <td><a href="https://github.com/o-namacode"><img src="https://avatars.githubusercontent.com/u/8162547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/o-namacode"><b>Kai</b></a><br><sub>&#64;o-namacode</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">400</td>
+<td align="right">404</td>
 <td><a href="https://github.com/OneManGang1"><img src="https://avatars.githubusercontent.com/u/154473873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OneManGang1"><b>Dr. Dharamdat Sumare</b></a><br><sub>&#64;OneManGang1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Montego Bay Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">401</td>
+<td align="right">405</td>
 <td><a href="https://github.com/Sherqwan-Taylor"><img src="https://avatars.githubusercontent.com/u/270560464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sherqwan-Taylor"><b>TDR/Taylor</b></a><br><sub>&#64;Sherqwan-Taylor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">402</td>
+<td align="right">406</td>
 <td><a href="https://github.com/101rrm"><img src="https://avatars.githubusercontent.com/u/21212167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/101rrm"><b>Raheem McDonald</b></a><br><sub>&#64;101rrm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">403</td>
+<td align="right">407</td>
 <td><a href="https://github.com/CodeReddie"><img src="https://avatars.githubusercontent.com/u/24623872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeReddie"><b>Andre Reddie</b></a><br><sub>&#64;CodeReddie</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">404</td>
+<td align="right">408</td>
 <td><a href="https://github.com/dare4487"><img src="https://avatars.githubusercontent.com/u/28426121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dare4487"><b>Bernita Dare</b></a><br><sub>&#64;dare4487</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">405</td>
+<td align="right">409</td>
 <td><a href="https://github.com/Denniscode1"><img src="https://avatars.githubusercontent.com/u/200170996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denniscode1"><b>Rhanaldi Dennis</b></a><br><sub>&#64;Denniscode1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">406</td>
+<td align="right">410</td>
 <td><a href="https://github.com/jamazure2021"><img src="https://avatars.githubusercontent.com/u/91768895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamazure2021"><b>Jamaica Azure User Group</b></a><br><sub>&#64;jamazure2021</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">407</td>
+<td align="right">411</td>
 <td><a href="https://github.com/mikeceedev"><img src="https://avatars.githubusercontent.com/u/52302188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeceedev"><b>Michael Cowan</b></a><br><sub>&#64;mikeceedev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Jamaica, W.I.</sub></td>
 </tr>
 <tr>
-<td align="right">408</td>
+<td align="right">412</td>
 <td><a href="https://github.com/NickySix3"><img src="https://avatars.githubusercontent.com/u/62083021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickySix3"><b>Nicholette Barrett</b></a><br><sub>&#64;NickySix3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">409</td>
+<td align="right">413</td>
 <td><a href="https://github.com/rgoubault"><img src="https://avatars.githubusercontent.com/u/68662641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rgoubault"><b>Rainy Goubault</b></a><br><sub>&#64;rgoubault</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kingston, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">414</td>
+<td><a href="https://github.com/NalydRekcut2095"><img src="https://avatars.githubusercontent.com/u/65863891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NalydRekcut2095"><b>Dylan Tucker</b></a><br><sub>&#64;NalydRekcut2095</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>St. Andrew, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">415</td>
+<td><a href="https://github.com/weareloboc-agency"><img src="https://avatars.githubusercontent.com/u/245996451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weareloboc-agency"><b>Loboc</b></a><br><sub>&#64;weareloboc-agency</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>3 Midand Drive, Kingston 10, St Andrew, Jamaica.</sub></td>
 </tr>
 </tbody>
 </table>
@@ -2892,7 +2934,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 409 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 415 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

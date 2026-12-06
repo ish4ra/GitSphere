@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **397** | 26 Nov 2026 | <a href="../../data/developers/BH.json">JSON</a> |
+| 🟡 Provisional | **397** | 27 Nov 2026 | <a href="../../data/developers/BH.json">JSON</a> |
 
 </div>
 
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/ExTBH"><img src="https://avatars.githubusercontent.com/u/84900328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExTBH"><b>Natheer Radhi</b></a><br><sub>&#64;ExTBH</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
@@ -1915,7 +1915,7 @@
 <td align="right">271</td>
 <td><a href="https://github.com/hussain-alsaibai"><img src="https://avatars.githubusercontent.com/u/261726991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hussain-alsaibai"><b>Hussain Alsaibai</b></a><br><sub>&#64;hussain-alsaibai</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">181</td>
+<td align="right">186</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>

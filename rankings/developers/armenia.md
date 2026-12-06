@@ -445,7 +445,7 @@
 <td align="right">61</td>
 <td><a href="https://github.com/dim-s"><img src="https://avatars.githubusercontent.com/u/1113915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dim-s"><b>Dmitrii Zaitsev</b></a><br><sub>&#64;dim-s</sub></td>
 <td align="right"><b>111</b></td>
-<td align="right">61</td>
+<td align="right">57</td>
 <td><sub>Armenia, Yerevan</sub></td>
 </tr>
 <tr>
@@ -723,24 +723,24 @@
 </tr>
 <tr>
 <td align="right">101</td>
-<td><a href="https://github.com/esceptico"><img src="https://avatars.githubusercontent.com/u/18726834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esceptico"><b>Tim Ganiev</b></a><br><sub>&#64;esceptico</sub></td>
+<td><a href="https://github.com/djmelik"><img src="https://avatars.githubusercontent.com/u/163707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djmelik"><b>Melik Manukyan</b></a><br><sub>&#64;djmelik</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">102</td>
+<td><a href="https://github.com/esceptico"><img src="https://avatars.githubusercontent.com/u/18726834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esceptico"><b>Tim Ganiev</b></a><br><sub>&#64;esceptico</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">0</td>
+<td><sub>Yerevan, Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">103</td>
 <td><a href="https://github.com/hossein8360"><img src="https://avatars.githubusercontent.com/u/81386896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hossein8360"><b>Hossein Ebrahimi</b></a><br><sub>&#64;hossein8360</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Yerevan,Armenia</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/djmelik"><img src="https://avatars.githubusercontent.com/u/163707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djmelik"><b>Melik Manukyan</b></a><br><sub>&#64;djmelik</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">0</td>
-<td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">104</td>

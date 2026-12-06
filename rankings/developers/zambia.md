@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 26 Nov 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
+| 🟡 Provisional | **402** | 27 Nov 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
 
 </div>
 
@@ -128,23 +128,23 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">60</td>
+<td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/Beardless-sheik"><img src="https://avatars.githubusercontent.com/u/44676055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beardless-sheik"><b>Alick Nyirenda</b></a><br><sub>&#64;Beardless-sheik</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">44</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/YambwaImwaka"><img src="https://avatars.githubusercontent.com/u/88658526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YambwaImwaka"><b>Yambwa Imwaka</b></a><br><sub>&#64;YambwaImwaka</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">24</td>
-<td><sub>Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">58</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>

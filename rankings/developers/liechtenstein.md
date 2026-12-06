@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **255** | 26 Nov 2026 | <a href="../../data/developers/LI.json">JSON</a> |
+| 🟡 Provisional | **255** | 27 Nov 2026 | <a href="../../data/developers/LI.json">JSON</a> |
 
 </div>
 
@@ -163,17 +163,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/IncredibleAaron"><img src="https://avatars.githubusercontent.com/u/13446113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IncredibleAaron"><b>Aaron</b></a><br><sub>&#64;IncredibleAaron</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">36</td>
+<td><sub>Vaduz</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/oscardvs"><img src="https://avatars.githubusercontent.com/u/59517821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscardvs"><b>Oscar Devos</b></a><br><sub>&#64;oscardvs</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">26</td>
 <td><sub>Liechtenstein</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/IncredibleAaron"><img src="https://avatars.githubusercontent.com/u/13446113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IncredibleAaron"><b>Aaron</b></a><br><sub>&#64;IncredibleAaron</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">36</td>
-<td><sub>Vaduz</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 02 Dec 2026 | <a href="../data/MN.json">JSON</a> |
+| 🟡 Provisional | **12** | 03 Dec 2026 | <a href="../data/MN.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/open-apps"><b>tortuvshin/open-apps</b></a><br><sub>A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn…</sub></td>
-<td align="right"><b>4,515</b></td>
-<td align="right">870</td>
+<td align="right"><b>4,516</b></td>
+<td align="right">878</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -98,6 +98,13 @@
 <td align="right">20</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/intelligo-node"><b>tortuvshin/intelligo-node</b></a> <sub>archived</sub><br><sub>Messenger chatbot builder for Node.js. https://intelligo.js.org</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">22</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -106,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 150 stars; 11 attributed candidates are tracked.
-- 59 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 119 stars; 12 attributed candidates are tracked.
+- 54 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

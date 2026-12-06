@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | 03 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **62** | 03 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -427,6 +427,34 @@
 <td align="right">25</td>
 <td>Nix</td>
 </tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/Shamsiddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shamsiddin/SHMultipleSelect"><b>Shamsiddin/SHMultipleSelect</b></a><br><sub>Multiple selection view for iOS 7.0+.</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">29</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/MIMAXUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MIMAXUZ/uzbekistan-regions-data"><b>MIMAXUZ/uzbekistan-regions-data</b></a><br><sub>Full Database of regions Uzbekistan available in JSON, SQL &amp; CSV Format All Regions, Districts &amp; Quarters with Latin, C…</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">71</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/FROWNINGdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FROWNINGdev/orm-lens"><b>FROWNINGdev/orm-lens</b></a><br><sub>ER diagrams, N+1 detection, schema drift &amp; migration-risk linting for Django and SQLAlchemy (Alembic) — VS Code, CLI an…</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">76</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">6</td>
+<td>Swift</td>
+</tr>
 </tbody>
 </table>
 
@@ -435,8 +463,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 119 stars; 58 attributed candidates are tracked.
-- 80 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 115 stars; 62 attributed candidates are tracked.
+- 78 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

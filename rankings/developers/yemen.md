@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 26 Nov 2026 | <a href="../../data/developers/YE.json">JSON</a> |
+| 🟡 Provisional | **401** | 27 Nov 2026 | <a href="../../data/developers/YE.json">JSON</a> |
 
 </div>
 
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/AladdinAlhazmi"><img src="https://avatars.githubusercontent.com/u/53558716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AladdinAlhazmi"><b>Aladdin Alhazmi</b></a><br><sub>&#64;AladdinAlhazmi</sub></td>
 <td align="right"><b>110</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -275,24 +275,24 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/EzzalddeenAli"><img src="https://avatars.githubusercontent.com/u/22683864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EzzalddeenAli"><b>Ezzalddeen Ali</b></a><br><sub>&#64;EzzalddeenAli</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">791</td>
+<td><sub>Yemen Sana&#39;a</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/Alaswadi"><img src="https://avatars.githubusercontent.com/u/2265722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alaswadi"><b>Fadi AL-Aswadi</b></a><br><sub>&#64;Alaswadi</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">64</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Mofuhidy"><img src="https://avatars.githubusercontent.com/u/45668614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mofuhidy"><b>Mohammed Al-Fuhidy</b></a><br><sub>&#64;Mofuhidy</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">62</td>
 <td><sub>Yemen, Sana&#39;a</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/EzzalddeenAli"><img src="https://avatars.githubusercontent.com/u/22683864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EzzalddeenAli"><b>Ezzalddeen Ali</b></a><br><sub>&#64;EzzalddeenAli</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">790</td>
-<td><sub>Yemen Sana&#39;a</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>

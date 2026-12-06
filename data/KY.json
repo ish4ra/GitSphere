@@ -5,7 +5,7 @@
 "country": {"code":"KY","name":"Cayman Islands","slug":"cayman-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":122,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":65,"candidates":23,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":67,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":122,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":62,"candidates":23,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":67,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5Njc2NzIwNg==","name":"web","nameWithOwner":"gitcoinco/web","url":"https://github.com/gitcoinco/web","description":"Grow Open Source","stars":1823,"forks":771,"primaryLanguage":"JavaScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-07-10T10:53:45Z","pushedAt":"2024-08-09T22:35:57Z","archived":false,"owner":{"login":"gitcoinco","name":"Gitcoin","type":"Organization","url":"https://github.com/gitcoinco","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"R_kgDOSVFaHw","name":"deeptide","nameWithOwner":"paean-ai/deeptide","url":"https://github.com/paean-ai/deeptide","description":"Built by DeepSeek, for DeepSeek — a Swift-native macOS coding agent","stars":1112,"forks":141,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-05-05T16:40:06Z","pushedAt":"2026-08-22T08:56:10Z","archived":false,"owner":{"login":"paean-ai","name":"Paean","type":"Organization","url":"https://github.com/paean-ai","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
@@ -31,8 +31,8 @@
   {"rank":22,"id":"MDEwOlJlcG9zaXRvcnkyMjA1NjIxMjY=","name":"waxjs","nameWithOwner":"worldwide-asset-exchange/waxjs","url":"https://github.com/worldwide-asset-exchange/waxjs","description":"Javascript API for integration with the WAX Cloud Wallet.","stars":123,"forks":93,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2019-11-08T23:12:31Z","pushedAt":"2025-05-07T08:30:25Z","archived":false,"owner":{"login":"worldwide-asset-exchange","name":"Worldwide Asset eXchange","type":"Organization","url":"https://github.com/worldwide-asset-exchange","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":23,"id":"MDEwOlJlcG9zaXRvcnkxOTE2MzA5ODc=","name":"wax-blockchain-legacy","nameWithOwner":"worldwide-asset-exchange/wax-blockchain-legacy","url":"https://github.com/worldwide-asset-exchange/wax-blockchain-legacy","description":"Worldwide Asset eXchange (WAX/wax.io) is an eos compatible blockchain and protocol token designed to make e-commerce transactions faster, easier, and safer.","stars":122,"forks":44,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2019-06-12T19:17:57Z","pushedAt":"2024-02-21T15:22:45Z","archived":false,"owner":{"login":"worldwide-asset-exchange","name":"Worldwide Asset eXchange","type":"Organization","url":"https://github.com/worldwide-asset-exchange","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "9d4927804ed3aca9",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "f8c217bd747a821e",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

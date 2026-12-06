@@ -5,7 +5,7 @@
 "country": {"code":"GH","name":"Ghana","slug":"ghana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":121,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":88,"candidates":34,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":107,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":121,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":83,"candidates":34,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":107,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4Mjk4MTA0Ng==","name":"QuickApp","nameWithOwner":"emonney/QuickApp","url":"https://github.com/emonney/QuickApp","description":"AI-ready reference architecture for Angular / ASP.NET Core projects. A hardened foundation with secure authentication, authorization, role and user management,…","stars":1353,"forks":619,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2017-02-23T23:22:36Z","pushedAt":"2026-09-01T00:54:46Z","archived":false,"owner":{"login":"emonney","name":"Ebenezer Monney","type":"User","url":"https://github.com/emonney","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":2,"id":"R_kgDORawAmA","name":"timber","nameWithOwner":"kossisoroyce/timber","url":"https://github.com/kossisoroyce/timber","description":"Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost & ONNX models into native C99 inference code. One command to…","stars":692,"forks":23,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-02-27T23:27:36Z","pushedAt":"2026-04-16T16:38:25Z","archived":false,"owner":{"login":"kossisoroyce","name":"Kossiso Udodi","type":"User","url":"https://github.com/kossisoroyce","location":"Accra","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
@@ -42,8 +42,8 @@
   {"rank":33,"id":"MDEwOlJlcG9zaXRvcnkxODM2Nzg4NTU=","name":"WalletUiApp","nameWithOwner":"iamEtornam/WalletUiApp","url":"https://github.com/iamEtornam/WalletUiApp","description":"This project is an implementation of a Design on Uplabs.com","stars":126,"forks":61,"primaryLanguage":"Dart","license":{"spdxId":"Apache-2.0"},"createdAt":"2019-04-26T18:47:31Z","pushedAt":"2020-01-07T23:23:21Z","archived":false,"owner":{"login":"iamEtornam","name":"Bright Etornam Sunu","type":"User","url":"https://github.com/iamEtornam","location":"Accra, Ghana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":34,"id":"MDEwOlJlcG9zaXRvcnkyOTgxNDI1NDU=","name":"Smarthr-hr-payroll-project-employee-management-System","nameWithOwner":"MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System","url":"https://github.com/MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System","description":"Smart HR Management system with php and mysql","stars":121,"forks":48,"primaryLanguage":"PHP","license":null,"createdAt":"2020-09-24T01:56:50Z","pushedAt":"2023-05-29T06:04:11Z","archived":true,"owner":{"login":"MusheAbdulHakim","name":"Mushe Abdul-Hakim","type":"User","url":"https://github.com/MusheAbdulHakim","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "fc2c27d0b58988bf",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "f9fbdf10231d7470",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

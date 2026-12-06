@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/AR.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/AR.json">JSON</a> |
 
 </div>
 
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/es6"><b>bevacqua/es6</b></a><br><sub>:star2: ES6 Overview in 350 Bullet Points</sub></td>
-<td align="right"><b>4,265</b></td>
+<td align="right"><b>4,264</b></td>
 <td align="right">254</td>
 <td>—</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 26 Nov 2026 | <a href="../../data/developers/AF.json">JSON</a> |
+| 🟡 Provisional | **407** | 27 Nov 2026 | <a href="../../data/developers/AF.json">JSON</a> |
 
 </div>
 
@@ -206,23 +206,23 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/MahsumaRezai"><img src="https://avatars.githubusercontent.com/u/110189253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahsumaRezai"><b>Masoumeh Rezai</b></a><br><sub>&#64;MahsumaRezai</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">123</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Asmatullah-Elham190"><img src="https://avatars.githubusercontent.com/u/246938415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asmatullah-Elham190"><b>AsmatullahElham</b></a><br><sub>&#64;Asmatullah-Elham190</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">25</td>
-<td><sub>Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/TheHadiAhmadi"><img src="https://avatars.githubusercontent.com/u/42554876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheHadiAhmadi"><b>Hadi Ahmadi</b></a><br><sub>&#64;TheHadiAhmadi</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">32</td>
 <td><sub>Kabul, Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/Asmatullah-Elham190"><img src="https://avatars.githubusercontent.com/u/246938415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asmatullah-Elham190"><b>AsmatullahElham</b></a><br><sub>&#64;Asmatullah-Elham190</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">25</td>
+<td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/AliShahSafdari"><img src="https://avatars.githubusercontent.com/u/102790107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliShahSafdari"><b>Alishah</b></a><br><sub>&#64;AliShahSafdari</sub></td>
-<td align="right"><b>78</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">86</td>
 <td><sub>Kabul Afghanistan</sub></td>
 </tr>

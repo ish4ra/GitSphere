@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 03 Dec 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **25** | 03 Dec 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -189,6 +189,13 @@
 <td align="right">27</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/XaviTorello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XaviTorello/mifare-classic-toolkit"><b>XaviTorello/mifare-classic-toolkit</b></a><br><sub>RFID / NFC :: Mifare Classic 1k info and tools</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">17</td>
+<td>Arduino</td>
+</tr>
 </tbody>
 </table>
 
@@ -197,8 +204,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 124 stars; 24 attributed candidates are tracked.
-- 39 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 117 stars; 25 attributed candidates are tracked.
+- 36 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

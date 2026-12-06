@@ -499,80 +499,80 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/Malamine-Diabira"><img src="https://avatars.githubusercontent.com/u/112198746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Malamine-Diabira"><b>Malamine Diabira</b></a><br><sub>&#64;Malamine-Diabira</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">18</td>
+<td><sub>Bamako (Mali)</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/crafto-dnk"><img src="https://avatars.githubusercontent.com/u/99532146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crafto-dnk"><b>Hamady Danioko</b></a><br><sub>&#64;crafto-dnk</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">11</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/alou"><img src="https://avatars.githubusercontent.com/u/353938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alou"><b>Alou</b></a><br><sub>&#64;alou</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/fantome2025"><img src="https://avatars.githubusercontent.com/u/217880331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fantome2025"><b>fantome</b></a><br><sub>&#64;fantome2025</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Zoubooy97"><img src="https://avatars.githubusercontent.com/u/72897169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zoubooy97"><b>Zoubooy97</b></a><br><sub>&#64;Zoubooy97</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td><sub>Bamako Mali</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/SekouSallah"><img src="https://avatars.githubusercontent.com/u/125995875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SekouSallah"><b>Sékou Sow</b></a><br><sub>&#64;SekouSallah</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">84</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/hamoudi223"><img src="https://avatars.githubusercontent.com/u/166921709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamoudi223"><b>Dream</b></a><br><sub>&#64;hamoudi223</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">62</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/ibrahim10sy"><img src="https://avatars.githubusercontent.com/u/98362531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahim10sy"><b>Ibrahim sy</b></a><br><sub>&#64;ibrahim10sy</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">62</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/macktb"><img src="https://avatars.githubusercontent.com/u/42482243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macktb"><b>Mamadou Makadji DIARRA</b></a><br><sub>&#64;macktb</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">41</td>
 <td><sub>Bamako - MALI</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/striderking9"><img src="https://avatars.githubusercontent.com/u/63275356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/striderking9"><b>striderking9</b></a><br><sub>&#64;striderking9</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">23</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/aSEMEGA"><img src="https://avatars.githubusercontent.com/u/105459490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aSEMEGA"><b>Aliou Semega</b></a><br><sub>&#64;aSEMEGA</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Bamako</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/Malamine-Diabira"><img src="https://avatars.githubusercontent.com/u/112198746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Malamine-Diabira"><b>Malamine Diabira</b></a><br><sub>&#64;Malamine-Diabira</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">18</td>
-<td><sub>Bamako (Mali)</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>

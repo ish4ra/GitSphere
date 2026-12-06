@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **398** | 26 Nov 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
+| 🟡 Provisional | **398** | 27 Nov 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
 
 </div>
 
@@ -177,17 +177,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/NETMETI"><img src="https://avatars.githubusercontent.com/u/97311698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NETMETI"><b>Hibtc</b></a><br><sub>&#64;NETMETI</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">77</td>
+<td><sub>Tajikistan</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/KhairiddinSakhiev"><img src="https://avatars.githubusercontent.com/u/93430063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhairiddinSakhiev"><b>Khairiddin Sakhiev</b></a><br><sub>&#64;KhairiddinSakhiev</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">34</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/NETMETI"><img src="https://avatars.githubusercontent.com/u/97311698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NETMETI"><b>Hibtc</b></a><br><sub>&#64;NETMETI</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">77</td>
-<td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>

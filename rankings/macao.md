@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 03 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **35** | 03 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -245,6 +245,27 @@
 <td align="right">7</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/henryRDlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henryRDlab/ElectricityTheftDetection"><b>henryRDlab/ElectricityTheftDetection</b></a><br><sub>Electricity-Theft Detection in Smart Grids</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">36</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/TroveKit"><b>1595901624/TroveKit</b></a><br><sub>An open-source, lightweight, fully offline, cross-platform toolbox.</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">12</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/makzan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/makzan/HTML5-Games-Examples"><b>makzan/HTML5-Games-Examples</b></a><br><sub>A collection of HTML5 games examples</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">88</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -253,7 +274,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 119 stars; 32 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 116 stars; 35 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

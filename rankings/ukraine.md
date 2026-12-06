@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/UA.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/UA.json">JSON</a> |
 
 </div>
 
@@ -255,8 +255,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/openapi-directory"><b>APIs-guru/openapi-directory</b></a><br><sub>🌐 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format</sub></td>
-<td align="right"><b>4,623</b></td>
-<td align="right">772</td>
+<td align="right"><b>4,626</b></td>
+<td align="right">776</td>
 <td>—</td>
 </tr>
 <tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/brocoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brocoders/nestjs-boilerplate"><b>brocoders/nestjs-boilerplate</b></a><br><sub>NestJS boilerplate. Auth, TypeORM, Mongoose, Postgres, MongoDB, Mailing, I18N, Docker.</sub></td>
-<td align="right"><b>4,430</b></td>
-<td align="right">959</td>
+<td align="right"><b>4,432</b></td>
+<td align="right">961</td>
 <td>TypeScript</td>
 </tr>
 <tr>

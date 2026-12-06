@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 03 Dec 2026 | <a href="../data/PY.json">JSON</a> |
+| 🟡 Provisional | **28** | 03 Dec 2026 | <a href="../data/PY.json">JSON</a> |
 
 </div>
 
@@ -196,6 +196,27 @@
 <td align="right">89</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/melizeche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melizeche/ayudapy"><b>melizeche/ayudapy</b></a><br><sub>Humanitarian platform to help people help people</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">59</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/betofleitass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/betofleitass/django_point_of_sale"><b>betofleitass/django&#95;point&#95;of&#95;sale</b></a><br><sub>Grocery Point of Sale (POS) System in Python Django</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">81</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/Karlheinzniebuhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karlheinzniebuhr/torshammer"><b>Karlheinzniebuhr/torshammer</b></a> <sub>archived</sub><br><sub>A DOS Attack Tool</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">32</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,8 +225,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 123 stars; 25 attributed candidates are tracked.
-- 58 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 116 stars; 28 attributed candidates are tracked.
+- 50 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

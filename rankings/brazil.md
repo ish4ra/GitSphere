@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/BR.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/BR.json">JSON</a> |
 
 </div>
 
@@ -563,8 +563,8 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/JoasASantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoasASantos/REA-Prompts"><b>JoasASantos/REA-Prompts</b></a><br><sub>REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any prog…</sub></td>
-<td align="right"><b>4,547</b></td>
-<td align="right">779</td>
+<td align="right"><b>4,594</b></td>
+<td align="right">793</td>
 <td>Batchfile</td>
 </tr>
 <tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/frontendbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frontendbr/forum"><b>frontendbr/forum</b></a><br><sub>Portando discussões para o GitHub Discussions</sub></td>
-<td align="right"><b>4,229</b></td>
+<td align="right"><b>4,228</b></td>
 <td align="right">223</td>
 <td>—</td>
 </tr>

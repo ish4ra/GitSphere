@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **55** | 22 Nov 2026 | <a href="../../data/contributors/AX.json">JSON</a> |
+| 🟡 Provisional | **55** | 23 Nov 2026 | <a href="../../data/contributors/AX.json">JSON</a> |
 
 </div>
 
@@ -98,8 +98,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/pheimdah"><img src="https://avatars.githubusercontent.com/u/10982192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pheimdah"><b>Patrik Heimdahl</b></a><br><sub>&#64;pheimdah · 3 followers</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">347</td>
+<td align="right"><b>346</b></td>
+<td align="right">346</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -224,8 +224,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/osjoholm"><img src="https://avatars.githubusercontent.com/u/26536962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osjoholm"><b>Oscar Sjöholm</b></a><br><sub>&#64;osjoholm · 0 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">31</td>
+<td align="right"><b>35</b></td>
+<td align="right">29</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -233,8 +233,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/joakim-ha"><img src="https://avatars.githubusercontent.com/u/68053006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakim-ha"><b>Joakim Isaksson</b></a><br><sub>&#64;joakim-ha · 18 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">18</td>
+<td align="right"><b>28</b></td>
+<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -242,9 +242,9 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/janlindblom"><img src="https://avatars.githubusercontent.com/u/154438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janlindblom"><b>Jan Lindblom</b></a><br><sub>&#64;janlindblom · 16 followers</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">14</td>
-<td align="right">1</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -277,15 +277,6 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/BeornG"><img src="https://avatars.githubusercontent.com/u/102183676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeornG"><b>Björn Granholm</b></a><br><sub>&#64;BeornG · 6 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/CraisoD"><img src="https://avatars.githubusercontent.com/u/257851031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CraisoD"><b>Christoffer Dahlström</b></a><br><sub>&#64;CraisoD · 1 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
@@ -294,10 +285,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/0xAdlerauge"><img src="https://avatars.githubusercontent.com/u/258333195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAdlerauge"><b>0xAdlerauge</b></a><br><sub>&#64;0xAdlerauge · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/BeornG"><img src="https://avatars.githubusercontent.com/u/102183676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeornG"><b>Björn Granholm</b></a><br><sub>&#64;BeornG · 6 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

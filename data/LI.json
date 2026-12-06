@@ -5,7 +5,7 @@
 "country": {"code":"LI","name":"Liechtenstein","slug":"liechtenstein"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":126,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":24,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":126,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":24,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQic9EQ","name":"CVE-2025-55182","nameWithOwner":"msanft/CVE-2025-55182","url":"https://github.com/msanft/CVE-2025-55182","description":"Explanation and full RCE PoC for CVE-2025-55182","stars":1438,"forks":198,"primaryLanguage":"Python","license":null,"createdAt":"2025-12-04T11:49:55Z","pushedAt":"2025-12-08T13:51:04Z","archived":false,"owner":{"login":"msanft","name":"Moritz Sanft","type":"User","url":"https://github.com/msanft","location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk5OTgwMjAzNg==","name":"aeternity","nameWithOwner":"aeternity/aeternity","url":"https://github.com/aeternity/aeternity","description":"æternity blockchain - scalable blockchain for the people - smart contracts, state channels, names, tokens","stars":1087,"forks":241,"primaryLanguage":"Erlang","license":{"spdxId":"ISC"},"createdAt":"2017-08-09T11:44:30Z","pushedAt":"2026-12-04T04:41:56Z","archived":false,"owner":{"login":"aeternity","name":"æternity","type":"Organization","url":"https://github.com/aeternity","location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
@@ -23,8 +23,8 @@
   {"rank":14,"id":"R_kgDOSH0ETw","name":"spark-dashboard","nameWithOwner":"niklasfrick/spark-dashboard","url":"https://github.com/niklasfrick/spark-dashboard","description":"Real-time hardware and LLM inference monitoring — GPU, CPU, memory, and vLLM metrics streamed to a dashboard.","stars":144,"forks":36,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-04-20T16:10:13Z","pushedAt":"2026-12-03T09:05:36Z","archived":false,"owner":{"login":"niklasfrick","name":"Niklas Frick","type":"User","url":"https://github.com/niklasfrick","location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":15,"id":"MDEwOlJlcG9zaXRvcnkxMDUyODU1Nzg=","name":"TML","nameWithOwner":"IDNI/TML","url":"https://github.com/IDNI/TML","description":"Tau Meta-Language","stars":126,"forks":26,"primaryLanguage":"C++","license":null,"createdAt":"2017-09-29T15:05:05Z","pushedAt":"2023-05-31T14:25:16Z","archived":false,"owner":{"login":"IDNI","name":"Tau","type":"Organization","url":"https://github.com/IDNI","location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "58e23bd2285e344a",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "914da1dc83aa7544",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

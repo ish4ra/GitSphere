@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/SE.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/SE.json">JSON</a> |
 
 </div>
 
@@ -598,8 +598,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/jonaslejon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonaslejon/malicious-pdf"><b>jonaslejon/malicious-pdf</b></a><br><sub>💀 Generate malicious PDF test files for testing phone-home callbacks, SSRF, XSS, NTLM credential theft, and data exfil…</sub></td>
-<td align="right"><b>4,554</b></td>
-<td align="right">599</td>
+<td align="right"><b>4,555</b></td>
+<td align="right">598</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -612,14 +612,14 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/ufrisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ufrisk/MemProcFS"><b>ufrisk/MemProcFS</b></a><br><sub>MemProcFS</sub></td>
-<td align="right"><b>4,435</b></td>
-<td align="right">525</td>
+<td align="right"><b>4,442</b></td>
+<td align="right">527</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/JWarmenhoven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JWarmenhoven/ISLR-python"><b>JWarmenhoven/ISLR-python</b></a><br><sub>An Introduction to Statistical Learning (James, Witten, Hastie, Tibshirani, 2013): Python code</sub></td>
-<td align="right"><b>4,412</b></td>
+<td align="right"><b>4,409</b></td>
 <td align="right">2,367</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -640,15 +640,15 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/ivanpaulovich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanpaulovich/clean-architecture-manga"><b>ivanpaulovich/clean-architecture-manga</b></a><br><sub>:cyclone: Clean Architecture with .NET6, C#10 and React+Redux. Use cases as central organizing structure, completely te…</sub></td>
-<td align="right"><b>4,388</b></td>
-<td align="right">751</td>
+<td align="right"><b>4,389</b></td>
+<td align="right">750</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/jimmywarting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jimmywarting/StreamSaver.js"><b>jimmywarting/StreamSaver.js</b></a><br><sub>StreamSaver writes stream to the filesystem directly asynchronous</sub></td>
-<td align="right"><b>4,378</b></td>
-<td align="right">444</td>
+<td align="right"><b>4,380</b></td>
+<td align="right">443</td>
 <td>JavaScript</td>
 </tr>
 <tr>

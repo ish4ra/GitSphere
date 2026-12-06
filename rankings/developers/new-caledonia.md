@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **247** | 26 Nov 2026 | <a href="../../data/developers/NC.json">JSON</a> |
+| 🟡 Provisional | **247** | 27 Nov 2026 | <a href="../../data/developers/NC.json">JSON</a> |
 
 </div>
 

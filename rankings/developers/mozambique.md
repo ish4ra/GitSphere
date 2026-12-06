@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 26 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
+| 🟡 Provisional | **402** | 27 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
 
 </div>
 
@@ -1761,7 +1761,7 @@
 <td align="right">249</td>
 <td><a href="https://github.com/echivambo"><img src="https://avatars.githubusercontent.com/u/31899027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/echivambo"><b>Edson Chivambo</b></a><br><sub>&#64;echivambo</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Mozambique/Maputo/Matola</sub></td>
 </tr>
 <tr>

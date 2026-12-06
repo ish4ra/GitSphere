@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/anasty17"><img src="https://avatars.githubusercontent.com/u/77075674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anasty17"><b>Anas Tayyar</b></a><br><sub>&#64;anasty17</sub></td>
-<td align="right"><b>685</b></td>
+<td align="right"><b>686</b></td>
 <td align="right">26</td>
 <td><sub>Saida, Lebanon</sub></td>
 </tr>

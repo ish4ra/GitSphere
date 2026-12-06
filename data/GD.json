@@ -5,7 +5,7 @@
 "country": {"code":"GD","name":"Grenada","slug":"grenada"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":142,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":66,"candidates":13,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":1,"terms":15,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":142,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":64,"candidates":13,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":1,"terms":15,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0OTYxMDc5OA==","name":"TelegramBots","nameWithOwner":"rubenlagus/TelegramBots","url":"https://github.com/rubenlagus/TelegramBots","description":"Java library to create bots using Telegram Bots API","stars":5566,"forks":1367,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2016-01-14T00:13:07Z","pushedAt":"2026-12-04T12:46:32Z","archived":false,"owner":{"login":"rubenlagus","name":"Ruben Bermudez","type":"User","url":"https://github.com/rubenlagus","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTYwNDMyMDY=","name":"ta","nameWithOwner":"bukosabino/ta","url":"https://github.com/bukosabino/ta","description":"Technical Analysis Library using Pandas and Numpy","stars":5275,"forks":1161,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"MIT"},"createdAt":"2018-01-02T18:08:48Z","pushedAt":"2026-03-18T13:04:55Z","archived":false,"owner":{"login":"bukosabino","name":"Darío López Padial","type":"User","url":"https://github.com/bukosabino","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-05"},
@@ -21,8 +21,8 @@
   {"rank":12,"id":"R_kgDOVcyLnA","name":"azure-lab","nameWithOwner":"SalmeronDevZone/azure-lab","url":"https://github.com/SalmeronDevZone/azure-lab","description":"Simulador de Azure para aprender DevOps sin cuenta ni costes: portal, Cloud Shell, Azure DevOps y una academia de 13 niveles con 47 laboratorios que se validan…","stars":146,"forks":45,"primaryLanguage":"TypeScript","license":null,"createdAt":"2026-10-30T08:31:29Z","pushedAt":"2026-10-30T08:31:48Z","archived":false,"owner":{"login":"SalmeronDevZone","name":"Jesús Salmeron","type":"User","url":"https://github.com/SalmeronDevZone","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-04"},
   {"rank":13,"id":"R_kgDOL4OHpQ","name":"KAN-benchmarking","nameWithOwner":"Jerry-Master/KAN-benchmarking","url":"https://github.com/Jerry-Master/KAN-benchmarking","description":"Benchmark for efficiency in memory and time of different KAN implementations.","stars":142,"forks":5,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2024-05-07T09:36:21Z","pushedAt":"2024-08-26T14:58:17Z","archived":false,"owner":{"login":"Jerry-Master","name":"Jose","type":"User","url":"https://github.com/Jerry-Master","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "5132b767ff407f6d",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "53f82377dc12716b",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

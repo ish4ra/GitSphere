@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/IT.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/IT.json">JSON</a> |
 
 </div>
 
@@ -493,8 +493,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/Lucksi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucksi/Mr.Holmes"><b>Lucksi/Mr.Holmes</b></a><br><sub>A Complete Osint Tool :mag:</sub></td>
-<td align="right"><b>4,461</b></td>
-<td align="right">664</td>
+<td align="right"><b>4,473</b></td>
+<td align="right">671</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -514,14 +514,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/GiovanniPasq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GiovanniPasq/agentic-rag-for-dummies"><b>GiovanniPasq/agentic-rag-for-dummies</b></a><br><sub>A modular Agentic RAG built with LangGraph — learn Retrieval-Augmented Generation Agents in minutes.</sub></td>
-<td align="right"><b>4,413</b></td>
-<td align="right">583</td>
+<td align="right"><b>4,417</b></td>
+<td align="right">584</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/antirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antirez/linenoise"><b>antirez/linenoise</b></a><br><sub>A small self-contained alternative to readline and libedit</sub></td>
-<td align="right"><b>4,386</b></td>
+<td align="right"><b>4,388</b></td>
 <td align="right">742</td>
 <td>C</td>
 </tr>

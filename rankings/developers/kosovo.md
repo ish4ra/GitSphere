@@ -121,17 +121,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/Leart2003"><img src="https://avatars.githubusercontent.com/u/113311081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leart2003"><b>Leart Maloku</b></a><br><sub>&#64;Leart2003</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">16</td>
+<td><sub>Republic of Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/lirimkrosa"><img src="https://avatars.githubusercontent.com/u/25111860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirimkrosa"><b>Lirim Krosa</b></a><br><sub>&#64;lirimkrosa</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">13</td>
 <td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/Leart2003"><img src="https://avatars.githubusercontent.com/u/113311081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leart2003"><b>Leart Maloku</b></a><br><sub>&#64;Leart2003</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">16</td>
-<td><sub>Republic of Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -2398,7 +2398,7 @@
 <td align="right">340</td>
 <td><a href="https://github.com/infinite667"><img src="https://avatars.githubusercontent.com/u/248519373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infinite667"><b>Murat Mehmeti</b></a><br><sub>&#64;infinite667</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">17</td>
+<td align="right">20</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>

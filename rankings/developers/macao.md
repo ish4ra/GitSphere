@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **533** | 26 Nov 2026 | <a href="../../data/developers/MO.json">JSON</a> |
+| 🟡 Provisional | **533** | 27 Nov 2026 | <a href="../../data/developers/MO.json">JSON</a> |
 
 </div>
 
@@ -1061,7 +1061,7 @@
 <td align="right">149</td>
 <td><a href="https://github.com/dennischang928"><img src="https://avatars.githubusercontent.com/u/35158752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennischang928"><b>Dennis</b></a><br><sub>&#64;dennischang928</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>

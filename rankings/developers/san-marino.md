@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **129** | 26 Nov 2026 | <a href="../../data/developers/SM.json">JSON</a> |
+| 🟡 Provisional | **129** | 27 Nov 2026 | <a href="../../data/developers/SM.json">JSON</a> |
 
 </div>
 
@@ -417,7 +417,7 @@
 <td align="right">57</td>
 <td><a href="https://github.com/Matt2309"><img src="https://avatars.githubusercontent.com/u/32431933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matt2309"><b>Mattia Mularoni</b></a><br><sub>&#64;Matt2309</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>

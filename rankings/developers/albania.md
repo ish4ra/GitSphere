@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **414** | 26 Nov 2026 | <a href="../../data/developers/AL.json">JSON</a> |
+| 🟡 Provisional | **414** | 27 Nov 2026 | <a href="../../data/developers/AL.json">JSON</a> |
 
 </div>
 
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/SxtBox"><img src="https://avatars.githubusercontent.com/u/60861585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SxtBox"><b>Albdroid.AL</b></a><br><sub>&#64;SxtBox</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>79</b></td>
 <td align="right">113</td>
 <td><sub>Albania</sub></td>
 </tr>

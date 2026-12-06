@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **91** | 22 Nov 2026 | <a href="../../data/contributors/RW.json">JSON</a> |
+| 🟡 Provisional | **92** | 22 Nov 2026 | <a href="../../data/contributors/RW.json">JSON</a> |
 
 </div>
 
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/mourice-dev"><img src="https://avatars.githubusercontent.com/u/145772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourice-dev"><b>Nshuti Maurice</b></a><br><sub>&#64;mourice-dev · 110 followers</sub></td>
+<td><a href="https://github.com/mourice-dev"><img src="https://avatars.githubusercontent.com/u/145772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourice-dev"><b>Nshuti Maurice</b></a><br><sub>&#64;mourice-dev · 111 followers</sub></td>
 <td align="right"><b>880</b></td>
 <td align="right">817</td>
 <td align="right">0</td>
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/leandreAlly"><img src="https://avatars.githubusercontent.com/u/78492995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandreAlly"><b>LEANDRE ALLY</b></a><br><sub>&#64;leandreAlly · 111 followers</sub></td>
+<td><a href="https://github.com/leandreAlly"><img src="https://avatars.githubusercontent.com/u/78492995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandreAlly"><b>LEANDRE ALLY</b></a><br><sub>&#64;leandreAlly · 110 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">328</td>
 <td align="right">41</td>
@@ -385,7 +385,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Timtech4u"><img src="https://avatars.githubusercontent.com/u/11256481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timtech4u"><b>Timothy Olaleke</b></a><br><sub>&#64;Timtech4u · 251 followers</sub></td>
+<td><a href="https://github.com/Timtech4u"><img src="https://avatars.githubusercontent.com/u/11256481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timtech4u"><b>Timothy Olaleke</b></a><br><sub>&#64;Timtech4u · 252 followers</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">138</td>
 <td align="right">25</td>
@@ -799,6 +799,15 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/Catchysmilee"><img src="https://avatars.githubusercontent.com/u/218287976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Catchysmilee"><b>Catchy smile</b></a><br><sub>&#64;Catchysmilee · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/Annet-23"><img src="https://avatars.githubusercontent.com/u/210163560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Annet-23"><b>annet KATUSIME</b></a><br><sub>&#64;Annet-23 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -807,7 +816,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Mugisha146"><img src="https://avatars.githubusercontent.com/u/84930421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mugisha146"><b>El MUGISHA</b></a><br><sub>&#64;Mugisha146 · 130 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -816,7 +825,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/thepiratehub"><img src="https://avatars.githubusercontent.com/u/166730728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thepiratehub"><b>home of source code</b></a><br><sub>&#64;thepiratehub · 1,490 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -825,7 +834,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/umutambyi-gad"><img src="https://avatars.githubusercontent.com/u/65312850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umutambyi-gad"><b>Gad</b></a><br><sub>&#64;umutambyi-gad · 652 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -834,7 +843,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/AtabonfackBernes"><img src="https://avatars.githubusercontent.com/u/92480180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtabonfackBernes"><b>Lorier Bernes Atabonfack</b></a><br><sub>&#64;AtabonfackBernes · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -849,7 +858,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 106 of 435 discovered developers (329 awaiting measurement).
+- **Measured:** 111 of 435 discovered developers (324 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 36 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **365** | 26 Nov 2026 | <a href="../../data/developers/MR.json">JSON</a> |
+| 🟡 Provisional | **365** | 27 Nov 2026 | <a href="../../data/developers/MR.json">JSON</a> |
 
 </div>
 
@@ -319,7 +319,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/SheikhElMoctarG"><img src="https://avatars.githubusercontent.com/u/80722891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SheikhElMoctarG"><b>Sheikh El-Moctar</b></a><br><sub>&#64;SheikhElMoctarG</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>

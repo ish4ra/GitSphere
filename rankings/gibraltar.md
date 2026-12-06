@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 03 Dec 2026 | <a href="../data/GI.json">JSON</a> |
+| 🟡 Provisional | **24** | 03 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
 
@@ -168,6 +168,27 @@
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/cowswap"><b>gnosis/cowswap</b></a> <sub>archived</sub><br><sub>🐮 CowSwap: First Gnosis Protocol v2 UI</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">51</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/sublime-helper"><b>miohtama/sublime-helper</b></a><br><sub>sublime-helper is a shell script collection to setup Sublime Text configuration files and command line aliases based on…</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">22</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/obfuscate.js"><b>miohtama/obfuscate.js</b></a><br><sub>Obfuscate sensitive text on web pages for demostration screenshots</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">14</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,7 +197,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 120 stars; 21 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 116 stars; 24 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

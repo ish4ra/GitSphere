@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 26 Nov 2026 | <a href="../../data/developers/NA.json">JSON</a> |
+| 🟡 Provisional | **401** | 27 Nov 2026 | <a href="../../data/developers/NA.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Eckhardt-D"><img src="https://avatars.githubusercontent.com/u/37825447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eckhardt-D"><b>Eckhardt Scheffer</b></a><br><sub>&#64;Eckhardt-D</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">154</td>
 <td><sub>Namibia</sub></td>
 </tr>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Ashivudhi"><img src="https://avatars.githubusercontent.com/u/35877509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashivudhi"><b>Erro Remaider</b></a><br><sub>&#64;Ashivudhi</sub></td>
+<td><a href="https://github.com/Ashivudhi"><img src="https://avatars.githubusercontent.com/u/35877509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashivudhi"><b>Erro Remaider Ashivudhi</b></a><br><sub>&#64;Ashivudhi</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">66</td>
 <td><sub>Windhoek, Namibia</sub></td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 02 Dec 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **28** | 03 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/anasty17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasty17/mirror-leech-telegram-bot"><b>anasty17/mirror-leech-telegram-bot</b></a><br><sub>Official Repository: Telegram bot which can download direct links, torrents, nzb, google drive, telegram document, any…</sub></td>
-<td align="right"><b>4,379</b></td>
+<td align="right"><b>4,381</b></td>
 <td align="right">5,135</td>
 <td>Python</td>
 </tr>
@@ -203,6 +203,20 @@
 <td align="right">51</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/wiseaidotdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiseaidotdev/autogpt"><b>wiseaidotdev/autogpt</b></a><br><sub>🦀 A Pure Rust Framework For Building AGI.</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">18</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/Offsec-Certification-Resources"><b>V-i-x-x/Offsec-Certification-Resources</b></a><br><sub>Learning resources and external resources to help you prepare for your offsec certifications</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">16</td>
+<td>PowerShell</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,8 +225,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 121 stars; 26 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 115 stars; 28 attributed candidates are tracked.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

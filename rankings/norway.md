@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/NO.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/NO.json">JSON</a> |
 
 </div>
 
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/khellang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khellang/Scrutor"><b>khellang/Scrutor</b></a><br><sub>Assembly scanning and decoration extensions for Microsoft.Extensions.DependencyInjection</sub></td>
-<td align="right"><b>4,358</b></td>
+<td align="right"><b>4,356</b></td>
 <td align="right">281</td>
 <td>C#</td>
 </tr>

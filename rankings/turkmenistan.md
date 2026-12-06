@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 03 Dec 2026 | <a href="../data/TM.json">JSON</a> |
+| 🟡 Provisional | **4** | 03 Dec 2026 | <a href="../data/TM.json">JSON</a> |
 
 </div>
 
@@ -35,6 +35,20 @@
 <td align="right">37</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">3</td>
+<td><img src="https://github.com/Shatlyk1011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shatlyk1011/agency-website"><b>Shatlyk1011/agency-website</b></a><br><sub>Agency landing page using react, tailwind, gsap and framer motion</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/vbauerster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbauerster/getparty"><b>vbauerster/getparty</b></a><br><sub>HTTP Download Manager with multi-parts</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">17</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -43,8 +57,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 227 stars; 2 attributed candidates are tracked.
-- 35 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 115 stars; 4 attributed candidates are tracked.
+- 31 multi-repository owners are queued for expansion.
 - **Location discovery:** term 8 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

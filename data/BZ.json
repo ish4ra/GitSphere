@@ -5,12 +5,12 @@
 "country": {"code":"BZ","name":"Belize","slug":"belize"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":112,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":48,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":109,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":48,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOJEgDVA","name":"Astri","nameWithOwner":"astros3x/Astri","url":"https://github.com/astros3x/Astri","description":"Astri is a multitool written in python, it contains tools with different applications and is an excellent resource to find reliable sites of different types.","stars":131,"forks":21,"primaryLanguage":null,"license":{"spdxId":"NOASSERTION"},"createdAt":"2023-03-02T15:01:02Z","pushedAt":"2025-06-18T16:16:35Z","archived":false,"owner":{"login":"astros3x","name":"astros3x","type":"User","url":"https://github.com/astros3x","location":"High","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "6d4e81236f338ae7",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "89ffc4ce196c292e",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

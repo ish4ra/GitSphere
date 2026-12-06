@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 03 Dec 2026 | <a href="../data/SY.json">JSON</a> |
+| 🟡 Provisional | **11** | 03 Dec 2026 | <a href="../data/SY.json">JSON</a> |
 
 </div>
 
@@ -91,6 +91,13 @@
 <td align="right">18</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/Syrian-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Syrian-Open-Source/learning-studio"><b>Syrian-Open-Source/learning-studio</b></a><br><sub>A huge collection of educational channels in the field of programming and learning paths to build software applications…</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">15</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +106,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 127 stars; 10 attributed candidates are tracked.
-- 71 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 117 stars; 11 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

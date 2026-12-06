@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/CH.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/CH.json">JSON</a> |
 
 </div>
 
@@ -451,21 +451,21 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/hestiacp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hestiacp/hestiacp"><b>hestiacp/hestiacp</b></a><br><sub>Hestia Control Panel &#124; A lightweight and powerful control panel for the modern web.</sub></td>
-<td align="right"><b>4,609</b></td>
-<td align="right">969</td>
+<td align="right"><b>4,610</b></td>
+<td align="right">973</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/vegasbrianc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vegasbrianc/prometheus"><b>vegasbrianc/prometheus</b></a><br><sub>A docker-compose stack for Prometheus monitoring</sub></td>
 <td align="right"><b>4,552</b></td>
-<td align="right">1,515</td>
+<td align="right">1,514</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/kubero-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubero-dev/kubero"><b>kubero-dev/kubero</b></a><br><sub>A free and self-hosted PaaS alternative to Heroku / Netlify / Coolify / Vercel / Dokku / Portainer running on Kubernetes</sub></td>
-<td align="right"><b>4,484</b></td>
+<td align="right"><b>4,486</b></td>
 <td align="right">215</td>
 <td>TypeScript</td>
 </tr>
@@ -480,7 +480,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/IDSIA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDSIA/sacred"><b>IDSIA/sacred</b></a><br><sub>Sacred is a tool to help you configure, organize, log and reproduce experiments developed at IDSIA.</sub></td>
 <td align="right"><b>4,381</b></td>
-<td align="right">409</td>
+<td align="right">410</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,122 stars; 150 attributed candidates are tracked.
-- 129 multi-repository owners are queued for expansion.
+- 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

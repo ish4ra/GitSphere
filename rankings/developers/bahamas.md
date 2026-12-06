@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 26 Nov 2026 | <a href="../../data/developers/BS.json">JSON</a> |
+| 🟡 Provisional | **405** | 27 Nov 2026 | <a href="../../data/developers/BS.json">JSON</a> |
 
 </div>
 
@@ -340,7 +340,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/Reheight"><img src="https://avatars.githubusercontent.com/u/49356068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reheight"><b>Reheight</b></a><br><sub>&#64;Reheight</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Hopefully somewhere in the Bahamas</sub></td>
 </tr>
 <tr>

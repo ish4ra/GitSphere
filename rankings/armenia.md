@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/AM.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/USearch"><b>unum-cloud/USearch</b></a><br><sub>One proximity graph for vector search, sparse products &amp; attention across RAM, VRAM &amp; NVMe, over dense vectors, sequenc…</sub></td>
-<td align="right"><b>4,399</b></td>
-<td align="right">383</td>
+<td align="right"><b>4,417</b></td>
+<td align="right">391</td>
 <td>C++</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 05 Dec 2026 | <a href="../data/CW.json">JSON</a> |
+| 🟡 Provisional | **2** | 05 Dec 2026 | <a href="../data/CW.json">JSON</a> |
 
 </div>
 
@@ -28,6 +28,13 @@
 <td align="right">16</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/spreadpaper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spreadpaper/SpreadPaper"><b>spreadpaper/SpreadPaper</b></a><br><sub>macOS utility to spread one high resolution wallpaper over multiple monitors</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">9</td>
+<td>Swift</td>
+</tr>
 </tbody>
 </table>
 
@@ -36,9 +43,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 133 stars; 1 attributed candidates are tracked.
-- 63 multi-repository owners are queued for expansion.
-- **Location discovery:** term 14 of 16 in round 1.
+- **Cutoff:** the last listed repository has 117 stars; 2 attributed candidates are tracked.
+- 62 multi-repository owners are queued for expansion.
+- **Location discovery:** round completed 06 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

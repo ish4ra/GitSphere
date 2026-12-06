@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/TR.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/TR.json">JSON</a> |
 
 </div>
 
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/seyhunak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seyhunak/twitter-bootstrap-rails"><b>seyhunak/twitter-bootstrap-rails</b></a><br><sub>Twitter Bootstrap for Rails 8</sub></td>
-<td align="right"><b>4,458</b></td>
+<td align="right"><b>4,457</b></td>
 <td align="right">968</td>
 <td>Ruby</td>
 </tr>

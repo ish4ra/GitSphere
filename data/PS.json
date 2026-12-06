@@ -5,7 +5,7 @@
 "country": {"code":"PS","name":"Palestine","slug":"palestine"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":143,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":60,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":143,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":55,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTkzMzc0Njg=","name":"responsive-viewer","nameWithOwner":"skmail/responsive-viewer","url":"https://github.com/skmail/responsive-viewer","description":"Responsive Viewer - chrome extension to show multiple screens in one view.","stars":848,"forks":94,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2019-07-28T21:09:40Z","pushedAt":"2025-10-12T08:46:47Z","archived":false,"owner":{"login":"skmail","name":null,"type":"User","url":"https://github.com/skmail","location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODk1NTYyMjY=","name":"headers-css","nameWithOwner":"shadeed/headers-css","url":"https://github.com/shadeed/headers-css","description":"The blueprint HTML and CSS for 17+ website headers","stars":517,"forks":80,"primaryLanguage":"HTML","license":null,"createdAt":"2020-08-22T19:47:35Z","pushedAt":"2020-11-01T10:01:01Z","archived":false,"owner":{"login":"shadeed","name":"Ahmad Shadeed","type":"User","url":"https://github.com/shadeed","location":"Tulkarm, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -23,8 +23,8 @@
   {"rank":14,"id":"R_kgDOKx_XFA","name":"CRLJ","nameWithOwner":"MrM8BRH/CRLJ","url":"https://github.com/MrM8BRH/CRLJ","description":"The repository is a valuable resource for individuals looking to enhance their knowledge and skills in cybersecurity. It provides in-depth materials and guides…","stars":146,"forks":20,"primaryLanguage":null,"license":{"spdxId":"MPL-2.0"},"createdAt":"2023-11-25T22:06:35Z","pushedAt":"2026-11-25T09:47:30Z","archived":false,"owner":{"login":"MrM8BRH","name":null,"type":"User","url":"https://github.com/MrM8BRH","location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":15,"id":"R_kgDOJ_jAhQ","name":"flutter_grocery_app","nameWithOwner":"aqsharef/flutter_grocery_app","url":"https://github.com/aqsharef/flutter_grocery_app","description":"A Grocery App made with Flutter.","stars":143,"forks":43,"primaryLanguage":"Dart","license":null,"createdAt":"2023-07-25T12:50:44Z","pushedAt":"2026-08-01T06:24:37Z","archived":false,"owner":{"login":"aqsharef","name":"AbdalQader Shareef","type":"User","url":"https://github.com/aqsharef","location":"Gaza, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "810f003157e4b650",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "a37b11297638441d",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

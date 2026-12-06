@@ -5,7 +5,7 @@
 "country": {"code":"EG","name":"Egypt","slug":"egypt"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":578,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":120,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":578,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOM_t66Q","name":"Scrapling","nameWithOwner":"D4Vinci/Scrapling","url":"https://github.com/D4Vinci/Scrapling","description":"🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ…","stars":108163,"forks":11395,"primaryLanguage":"Python","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2024-10-13T20:29:53Z","pushedAt":"2026-12-05T19:28:00Z","archived":false,"owner":{"login":"D4Vinci","name":"Karim shoair","type":"User","url":"https://github.com/D4Vinci","location":"Egypt","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk0ODAxMDY3Nw==","name":"Sublist3r","nameWithOwner":"aboul3la/Sublist3r","url":"https://github.com/aboul3la/Sublist3r","description":"Fast subdomains enumeration tool for penetration testers","stars":11108,"forks":2207,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2015-12-15T00:55:25Z","pushedAt":"2024-08-02T00:00:30Z","archived":false,"owner":{"login":"aboul3la","name":"Ahmed Aboul-Ela","type":"User","url":"https://github.com/aboul3la","location":"Egypt","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMDgwNDg3NjE=","name":"References_Books","nameWithOwner":"mkassm/References_Books","url":"https://github.com/mkassm/References_Books","description":"My awseome reference books library","stars":585,"forks":27,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2019-09-12T12:42:27Z","pushedAt":"2026-01-30T16:35:41Z","archived":false,"owner":{"login":"mkassm","name":"Mohamed Kassem","type":"User","url":"https://github.com/mkassm","location":"Egypt, Cairo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNDcyNjEyMzA=","name":"awesome-in-arabic","nameWithOwner":"abdumostafa/awesome-in-arabic","url":"https://github.com/abdumostafa/awesome-in-arabic","description":"A collection of awesome developer accounts (Twitter, Facebook,...) 👨💻 that enrich Arabic content, podcasts, articles, Youtube channels and Some advises and g…","stars":578,"forks":98,"primaryLanguage":null,"license":null,"createdAt":"2020-03-14T11:10:38Z","pushedAt":"2024-01-09T08:50:08Z","archived":false,"owner":{"login":"abdumostafa","name":"Abdelmneim Hussein","type":"User","url":"https://github.com/abdumostafa","location":"Cairo, Egypt","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "5e00e68bc0e6f519",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "88deca03eddc1697",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

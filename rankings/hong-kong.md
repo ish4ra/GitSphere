@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/HK.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/HK.json">JSON</a> |
 
 </div>
 
@@ -410,13 +410,13 @@
 <td align="right">56</td>
 <td><img src="https://github.com/hunkim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunkim/DeepLearningZeroToAll"><b>hunkim/DeepLearningZeroToAll</b></a><br><sub>TensorFlow Basic Tutorial Labs</sub></td>
 <td align="right"><b>4,477</b></td>
-<td align="right">2,585</td>
+<td align="right">2,584</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/konsheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/konsheng/Sensitive-lexicon"><b>konsheng/Sensitive-lexicon</b></a><br><sub>一个持续更新的中文敏感词库，帮助开发者和内容审核者快速识别并过滤不当文本，即将迎来重大更新</sub></td>
-<td align="right"><b>4,422</b></td>
+<td align="right"><b>4,432</b></td>
 <td align="right">453</td>
 <td>—</td>
 </tr>

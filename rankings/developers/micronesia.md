@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 29 Nov 2026 | <a href="../../data/developers/FM.json">JSON</a> |
+| 🟡 Provisional | **27** | 29 Nov 2026 | <a href="../../data/developers/FM.json">JSON</a> |
 
 </div>
 
@@ -135,69 +135,76 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/MossCrow7"><img src="https://avatars.githubusercontent.com/u/168098102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MossCrow7"><b>Mitchell</b></a><br><sub>&#64;MossCrow7</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Pohnpei</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/gh0stkilla4"><img src="https://avatars.githubusercontent.com/u/141429568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gh0stkilla4"><b>gabinho poggers :0</b></a><br><sub>&#64;gh0stkilla4</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>micronesia</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/RyanQuwan"><img src="https://avatars.githubusercontent.com/u/29557411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanQuwan"><b>Ryan Quwan</b></a><br><sub>&#64;RyanQuwan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Yap, Federated States Of Micronesia</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/soldebug"><img src="https://avatars.githubusercontent.com/u/206414840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soldebug"><b>soldebug</b></a><br><sub>&#64;soldebug</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Micronesia</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/ahb31z76g34ukr2"><img src="https://avatars.githubusercontent.com/u/179991978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahb31z76g34ukr2"><b>ahb31z76g34ukr2</b></a><br><sub>&#64;ahb31z76g34ukr2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Micronesia</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/chris96941"><img src="https://avatars.githubusercontent.com/u/11745991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chris96941"><b>Christopher Johnson</b></a><br><sub>&#64;chris96941</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Micronesia</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/feidexkk"><img src="https://avatars.githubusercontent.com/u/128500312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feidexkk"><b>Curtis Schneider</b></a><br><sub>&#64;feidexkk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>9127 ,Christiansen Union ,Lake Bradtown ,Colora…</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/K3rryY9teM0"><img src="https://avatars.githubusercontent.com/u/269935216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K3rryY9teM0"><b>K3rry&#95;Y9te&#95;M0</b></a><br><sub>&#64;K3rryY9teM0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Federated States of Micronesia</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/MacchiatoMan"><img src="https://avatars.githubusercontent.com/u/26654450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MacchiatoMan"><b>MacchiatoMan</b></a><br><sub>&#64;MacchiatoMan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Ngoof, Yap, Federated States of Micronesia</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/mhaney10"><img src="https://avatars.githubusercontent.com/u/160799850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhaney10"><b>Melanie Haney</b></a><br><sub>&#64;mhaney10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Micronesia</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/SadGirl2"><img src="https://avatars.githubusercontent.com/u/228371684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SadGirl2"><b>Alisa</b></a><br><sub>&#64;SadGirl2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -211,8 +218,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 26 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 15 of 59 in round 1.
+- Organizations are excluded. 27 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 18 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

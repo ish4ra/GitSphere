@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/ES.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/ES.json">JSON</a> |
 
 </div>
 
@@ -472,14 +472,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/joxeankoret.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joxeankoret/diaphora"><b>joxeankoret/diaphora</b></a><br><sub>Diaphora, the most advanced Free and Open Source program diffing tool.</sub></td>
-<td align="right"><b>4,483</b></td>
-<td align="right">427</td>
+<td align="right"><b>4,485</b></td>
+<td align="right">428</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/schenkd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schenkd/nginx-ui"><b>schenkd/nginx-ui</b></a><br><sub>Nginx UI allows you to access and modify the nginx configurations files without cli.</sub></td>
-<td align="right"><b>4,458</b></td>
+<td align="right"><b>4,459</b></td>
 <td align="right">269</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,204 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- 128 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

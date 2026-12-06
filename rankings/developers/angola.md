@@ -219,16 +219,16 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">118</td>
+<td><a href="https://github.com/Goreth-Manuel"><img src="https://avatars.githubusercontent.com/u/70892358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goreth-Manuel"><b>Goreth-Manuel</b></a><br><sub>&#64;Goreth-Manuel</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">31</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Goreth-Manuel"><img src="https://avatars.githubusercontent.com/u/70892358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goreth-Manuel"><b>Goreth-Manuel</b></a><br><sub>&#64;Goreth-Manuel</sub></td>
+<td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">31</td>
+<td align="right">118</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/NL.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/NL.json">JSON</a> |
 
 </div>
 
@@ -710,7 +710,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/fernflower"><b>JetBrains/fernflower</b></a><br><sub>Decompiler from Java bytecode to Java, used in IntelliJ IDEA.</sub></td>
-<td align="right"><b>4,459</b></td>
+<td align="right"><b>4,462</b></td>
 <td align="right">731</td>
 <td>Java</td>
 </tr>

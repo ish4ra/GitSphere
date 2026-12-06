@@ -5,7 +5,7 @@
 "country": {"code":"BY","name":"Belarus","slug":"belarus"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":154,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":86,"candidates":122,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":159,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":154,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":86,"candidates":125,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":159,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOTs_xqg","name":"AnyPS5","nameWithOwner":"boykopovar/AnyPS5","url":"https://github.com/boykopovar/AnyPS5","description":"Tool for automatic PS5 executables porting to Linux and Windows","stars":63757,"forks":6231,"primaryLanguage":"C++","license":{"spdxId":"GPL-2.0"},"createdAt":"2026-08-03T21:30:25Z","pushedAt":"2026-12-05T19:10:37Z","archived":false,"owner":{"login":"boykopovar","name":null,"type":"User","url":"https://github.com/boykopovar","location":"Belarus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMTAzNDU1NQ==","name":"govalidator","nameWithOwner":"asaskevich/govalidator","url":"https://github.com/asaskevich/govalidator","description":"[Go] Package of validators and sanitizers for strings, numerics, slices and structs","stars":6198,"forks":577,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2014-06-20T10:45:23Z","pushedAt":"2026-12-05T18:11:46Z","archived":false,"owner":{"login":"asaskevich","name":"Aliaksei (Alex) Saskevich","type":"User","url":"https://github.com/asaskevich","location":"Belarus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMTkzODk0MA==","name":"jQuery.Scroolly","nameWithOwner":"chayka/jQuery.Scroolly","url":"https://github.com/chayka/jQuery.Scroolly","description":"jQuery Scroolly plugin that gives you full control on scrolling effects","stars":155,"forks":33,"primaryLanguage":"HTML","license":null,"createdAt":"2014-07-17T11:11:25Z","pushedAt":"2016-02-01T11:41:19Z","archived":false,"owner":{"login":"chayka","name":"Boris Mossounov","type":"User","url":"https://github.com/chayka","location":"Minsk, Belarus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMDE0ODQ4NzM=","name":"mi-home","nameWithOwner":"sergey-brutsky/mi-home","url":"https://github.com/sergey-brutsky/mi-home","description":"С# API for Xiaomi Mi Home devices","stars":154,"forks":35,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2017-08-26T12:39:04Z","pushedAt":"2026-12-04T11:21:05Z","archived":false,"owner":{"login":"sergey-brutsky","name":"Sergey","type":"User","url":"https://github.com/sergey-brutsky","location":"Minsk","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "cdbc30c5d7797536",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "4c0573824095c8bf",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

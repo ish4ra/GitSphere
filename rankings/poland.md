@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/PL.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/PL.json">JSON</a> |
 
 </div>
 
@@ -563,8 +563,8 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/mljar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mljar/mercury"><b>mljar/mercury</b></a><br><sub>Impress your boss and turn a Jupyter notebook into a beautiful, shareable web app — no callbacks, no frontend, no rewri…</sub></td>
-<td align="right"><b>4,357</b></td>
-<td align="right">292</td>
+<td align="right"><b>4,359</b></td>
+<td align="right">291</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 26 Nov 2026 | <a href="../../data/developers/MN.json">JSON</a> |
+| 🟡 Provisional | **402** | 27 Nov 2026 | <a href="../../data/developers/MN.json">JSON</a> |
 
 </div>
 
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/zolbooo"><img src="https://avatars.githubusercontent.com/u/33338165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zolbooo"><b>Oleg</b></a><br><sub>&#64;zolbooo</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">43</td>
+<td align="right"><b>109</b></td>
+<td align="right">44</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>

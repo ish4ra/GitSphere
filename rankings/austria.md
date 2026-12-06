@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/AT.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/AT.json">JSON</a> |
 
 </div>
 
@@ -304,22 +304,22 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/rfjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rfjakob/earlyoom"><b>rfjakob/earlyoom</b></a><br><sub>earlyoom - Early OOM Daemon for Linux</sub></td>
-<td align="right"><b>4,428</b></td>
+<td align="right"><b>4,432</b></td>
 <td align="right">216</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/amannn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amannn/next-intl"><b>amannn/next-intl</b></a><br><sub>🌐 Internationalization (i18n) for Next.js</sub></td>
-<td align="right"><b>4,398</b></td>
+<td align="right"><b>4,399</b></td>
 <td align="right">402</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/nefarius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nefarius/ViGEmBus"><b>nefarius/ViGEmBus</b></a> <sub>archived</sub><br><sub>Windows kernel-mode driver emulating well-known USB game controllers.</sub></td>
-<td align="right"><b>4,215</b></td>
-<td align="right">425</td>
+<td align="right"><b>4,217</b></td>
+<td align="right">429</td>
 <td>C++</td>
 </tr>
 <tr>

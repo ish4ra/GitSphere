@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 26 Nov 2026 | <a href="../../data/developers/SN.json">JSON</a> |
+| 🟡 Provisional | **410** | 27 Nov 2026 | <a href="../../data/developers/SN.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/eliaswalyba"><img src="https://avatars.githubusercontent.com/u/19255763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliaswalyba"><b>Elias W. BA</b></a><br><sub>&#64;eliaswalyba</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">50</td>
 <td><sub>Dakar, Sénégal</sub></td>
 </tr>

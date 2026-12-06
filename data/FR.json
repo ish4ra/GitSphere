@@ -5,7 +5,7 @@
 "country": {"code":"FR","name":"France","slug":"france"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":7258,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":58,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":7258,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":119,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQ_KVhA","name":"rtk","nameWithOwner":"rtk-ai/rtk","url":"https://github.com/rtk-ai/rtk","description":"CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies","stars":88874,"forks":5736,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-01-22T16:54:16Z","pushedAt":"2026-12-05T15:03:41Z","archived":false,"owner":{"login":"rtk-ai","name":"rtk-ai","type":"Organization","url":"https://github.com/rtk-ai","location":"France","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMjA2NzUyMQ==","name":"imgui","nameWithOwner":"ocornut/imgui","url":"https://github.com/ocornut/imgui","description":"Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies","stars":77381,"forks":12110,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2014-07-21T14:29:47Z","pushedAt":"2026-12-03T14:05:16Z","archived":false,"owner":{"login":"ocornut","name":"omar","type":"User","url":"https://github.com/ocornut","location":"Paris, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJ-L2Nw","name":"immich-go","nameWithOwner":"simulot/immich-go","url":"https://github.com/simulot/immich-go","description":"An alternative to the immich-CLI command that doesn't depend on nodejs installation. It tries its best for importing google photos takeout archives.","stars":7279,"forks":289,"primaryLanguage":"Go","license":{"spdxId":"AGPL-3.0"},"createdAt":"2023-07-21T14:52:04Z","pushedAt":"2026-11-14T18:25:12Z","archived":false,"owner":{"login":"simulot","name":"Jean François CASSAN","type":"User","url":"https://github.com/simulot","location":"Paris area, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNTgwMjI2Mw==","name":"ArduinoJson","nameWithOwner":"bblanchon/ArduinoJson","url":"https://github.com/bblanchon/ArduinoJson","description":"📟 JSON library for Arduino and embedded C++. Simple and efficient.","stars":7258,"forks":1171,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2014-01-10T15:54:52Z","pushedAt":"2026-11-19T09:35:44Z","archived":false,"owner":{"login":"bblanchon","name":"Benoît Blanchon","type":"User","url":"https://github.com/bblanchon","location":"France","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "236f5d8c40bbf04f",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "08909f16bcb11866",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

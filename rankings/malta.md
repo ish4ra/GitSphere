@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **63** | 03 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **65** | 03 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -462,6 +462,20 @@
 <td align="right">35</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/mbj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbj/vanguard"><b>mbj/vanguard</b></a><br><sub>External validations for ruby objects</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">4</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/alchimya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alchimya/cc-crazy-monkey"><b>alchimya/cc-crazy-monkey</b></a><br><sub>A Single Payline Slot Machine made with Cocos Creator...and love :)</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">72</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -470,7 +484,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 121 stars; 63 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 117 stars; 65 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

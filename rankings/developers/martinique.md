@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **179** | 26 Nov 2026 | <a href="../../data/developers/MQ.json">JSON</a> |
+| 🟡 Provisional | **179** | 27 Nov 2026 | <a href="../../data/developers/MQ.json">JSON</a> |
 
 </div>
 
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/docVoid"><img src="https://avatars.githubusercontent.com/u/81415427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/docVoid"><b>void216</b></a><br><sub>&#64;docVoid</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>

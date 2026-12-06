@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **275** | 26 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
+| 🟡 Provisional | **275** | 27 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
 
 </div>
 
@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/ThomasBatistaidk"><img src="https://avatars.githubusercontent.com/u/260696448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThomasBatistaidk"><b>Thomas</b></a><br><sub>&#64;ThomasBatistaidk</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Bermudas</sub></td>
 </tr>
 <tr>

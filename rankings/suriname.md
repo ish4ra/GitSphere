@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 05 Dec 2026 | <a href="../data/SR.json">JSON</a> |
+| 🟡 Provisional | **2** | 05 Dec 2026 | <a href="../data/SR.json">JSON</a> |
 
 </div>
 
@@ -28,6 +28,13 @@
 <td align="right">32</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/kareldonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kareldonk/QuantumGate"><b>kareldonk/QuantumGate</b></a><br><sub>QuantumGate is a peer-to-peer (P2P) communications protocol, library and API written in C++.</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">22</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -36,8 +43,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 241 stars; 1 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 117 stars; 2 attributed candidates are tracked.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 11 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

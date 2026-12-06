@@ -5,7 +5,7 @@
 "country": {"code":"CY","name":"Cyprus","slug":"cyprus"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":324,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":105,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":324,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":105,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2MjcxMjg5OQ==","name":"AdGuardHome","nameWithOwner":"AdguardTeam/AdGuardHome","url":"https://github.com/AdguardTeam/AdGuardHome","description":"Network-wide ads & trackers blocking DNS server","stars":39078,"forks":2653,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-07-06T10:31:47Z","pushedAt":"2026-12-03T13:41:14Z","archived":false,"owner":{"login":"AdguardTeam","name":"AdGuard","type":"Organization","url":"https://github.com/AdguardTeam","location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTQ4MTMzOA==","name":"core-js","nameWithOwner":"zloirock/core-js","url":"https://github.com/zloirock/core-js","description":"Standard Library","stars":25511,"forks":1670,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2013-07-17T16:32:27Z","pushedAt":"2026-12-05T19:40:09Z","archived":false,"owner":{"login":"zloirock","name":"Denis Pushkarev","type":"User","url":"https://github.com/zloirock","location":"Cyprus, Larnaca","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNjc4NzE3MzA=","name":"Bug_Bounty_Tools_and_Methodology","nameWithOwner":"blackhatethicalhacking/Bug_Bounty_Tools_and_Methodology","url":"https://github.com/blackhatethicalhacking/Bug_Bounty_Tools_and_Methodology","description":"Bug Bounty Tools used on Twitch - Recon","stars":328,"forks":85,"primaryLanguage":null,"license":{"spdxId":"GPL-3.0"},"createdAt":"2021-05-16T12:17:44Z","pushedAt":"2026-07-23T12:38:19Z","archived":false,"owner":{"login":"blackhatethicalhacking","name":"Black Hat Ethical Hacking","type":"User","url":"https://github.com/blackhatethicalhacking","location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
   {"rank":100,"id":"R_kgDOGyS70A","name":"ESCape32","nameWithOwner":"neoxic/ESCape32","url":"https://github.com/neoxic/ESCape32","description":"BLDC motor control firmware for 32-bit ESCs","stars":324,"forks":149,"primaryLanguage":"C","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-02-04T01:56:07Z","pushedAt":"2026-10-25T17:30:03Z","archived":false,"owner":{"login":"neoxic","name":"Arseny Vakhrushev","type":"User","url":"https://github.com/neoxic","location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "26fb5b8415eb039b",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "dee6db79ecb36842",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

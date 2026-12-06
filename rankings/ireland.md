@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/IE.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/IE.json">JSON</a> |
 
 </div>
 
@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/python-socketio"><b>miguelgrinberg/python-socketio</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/python-socketio</sub></td>
 <td align="right"><b>4,371</b></td>
-<td align="right">624</td>
+<td align="right">625</td>
 <td>Python</td>
 </tr>
 <tr>

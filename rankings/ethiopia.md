@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 03 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **30** | 03 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -217,6 +217,20 @@
 <td align="right">18</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Minimal-Shopping-App-UI"><b>devefy/Flutter-Minimal-Shopping-App-UI</b></a></td>
+<td align="right"><b>118</b></td>
+<td align="right">49</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/fodydev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fodydev/afrim"><b>fodydev/afrim</b></a><br><sub>Input method framework that help you to build your own input method engine.</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">6</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -225,8 +239,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 124 stars; 28 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 118 stars; 30 attributed candidates are tracked.
+- 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

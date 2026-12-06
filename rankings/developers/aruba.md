@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **156** | 26 Nov 2026 | <a href="../../data/developers/AW.json">JSON</a> |
+| 🟡 Provisional | **156** | 27 Nov 2026 | <a href="../../data/developers/AW.json">JSON</a> |
 
 </div>
 
@@ -170,24 +170,24 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/lemonzests"><img src="https://avatars.githubusercontent.com/u/60851866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemonzests"><b>lemonzests</b></a><br><sub>&#64;lemonzests</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">6</td>
+<td><sub>aruba</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/StephanZaat"><img src="https://avatars.githubusercontent.com/u/15195218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StephanZaat"><b>Stephan Zaat</b></a><br><sub>&#64;StephanZaat</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/AliasDinesh"><img src="https://avatars.githubusercontent.com/u/73568064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliasDinesh"><b>Solivagant</b></a><br><sub>&#64;AliasDinesh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/lemonzests"><img src="https://avatars.githubusercontent.com/u/60851866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemonzests"><b>lemonzests</b></a><br><sub>&#64;lemonzests</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>aruba</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>

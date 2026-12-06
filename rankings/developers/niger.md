@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 26 Nov 2026 | <a href="../../data/developers/NE.json">JSON</a> |
+| 🟡 Provisional | **405** | 27 Nov 2026 | <a href="../../data/developers/NE.json">JSON</a> |
 
 </div>
 
@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/Chaibouu"><img src="https://avatars.githubusercontent.com/u/124494962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chaibouu"><b>Chaibouu</b></a><br><sub>&#64;Chaibouu</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>

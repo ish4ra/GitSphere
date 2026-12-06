@@ -5,7 +5,7 @@
 "country": {"code":"TT","name":"Trinidad & Tobago","slug":"trinidad-tobago"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":125,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":51,"candidates":29,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":46,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":125,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":48,"candidates":29,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":46,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzMTUwNDQ5MQ==","name":"echo","nameWithOwner":"labstack/echo","url":"https://github.com/labstack/echo","description":"High performance, minimalist Go web framework","stars":32910,"forks":2878,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2015-03-01T17:43:01Z","pushedAt":"2026-11-20T18:13:45Z","archived":false,"owner":{"login":"labstack","name":"LabStack LLC","type":"Organization","url":"https://github.com/labstack","location":"SFO","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNDE0ODI4NjY=","name":"my-arsenal-of-aws-security-tools","nameWithOwner":"toniblyx/my-arsenal-of-aws-security-tools","url":"https://github.com/toniblyx/my-arsenal-of-aws-security-tools","description":"List of open source tools for AWS security: defensive, offensive, auditing, DFIR, etc.","stars":9543,"forks":1586,"primaryLanguage":"Shell","license":{"spdxId":"Apache-2.0"},"createdAt":"2018-07-18T19:48:36Z","pushedAt":"2026-10-02T20:21:00Z","archived":false,"owner":{"login":"toniblyx","name":"Toni de la Fuente","type":"User","url":"https://github.com/toniblyx","location":"GRX-SFO","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
@@ -37,8 +37,8 @@
   {"rank":28,"id":"MDEwOlJlcG9zaXRvcnkzMzg1NDYyMw==","name":"CSS-Circle-Menu","nameWithOwner":"callmenick/CSS-Circle-Menu","url":"https://github.com/callmenick/CSS-Circle-Menu","description":"A fly-out circle menu built with CSS.","stars":159,"forks":68,"primaryLanguage":"CSS","license":null,"createdAt":"2015-04-13T07:40:45Z","pushedAt":"2016-07-04T14:43:37Z","archived":false,"owner":{"login":"callmenick","name":"Nick Salloum","type":"User","url":"https://github.com/callmenick","location":"Trinidad & Tobago","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":29,"id":"R_kgDOIes_gQ","name":"echo-jwt","nameWithOwner":"labstack/echo-jwt","url":"https://github.com/labstack/echo-jwt","description":"JWT middleware for Echo framework","stars":125,"forks":14,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2022-11-22T02:07:14Z","pushedAt":"2026-10-01T22:28:42Z","archived":false,"owner":{"login":"labstack","name":"LabStack LLC","type":"Organization","url":"https://github.com/labstack","location":"SFO","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "b535adffdc0454bc",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "d4ff44161ab89889",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

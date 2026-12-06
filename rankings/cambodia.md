@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 03 Dec 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **27** | 03 Dec 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -203,6 +203,13 @@
 <td align="right">51</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/sone"><b>seanghay/sone</b></a><br><sub>A layout engine for image generation in JavaScript. Compose images like you write components.</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">9</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,8 +218,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 120 stars; 26 attributed candidates are tracked.
-- 41 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 118 stars; 27 attributed candidates are tracked.
+- 32 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><a href="https://github.com/mikehardy"><img src="https://avatars.githubusercontent.com/u/782704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikehardy"><b>Mike Hardy</b></a><br><sub>&#64;mikehardy</sub></td>
 <td align="right"><b>1,278</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Cuenca, Ecuador</sub></td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/devrchancay"><img src="https://avatars.githubusercontent.com/u/4138285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devrchancay"><b>Ramón Chancay Ortega</b></a><br><sub>&#64;devrchancay</sub></td>
 <td align="right"><b>110</b></td>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>

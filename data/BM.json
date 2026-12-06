@@ -5,7 +5,7 @@
 "country": {"code":"BM","name":"Bermuda","slug":"bermuda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":146,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":12,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":146,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":12,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKEXRxw","name":"owshen","nameWithOwner":"OwshenNetwork/owshen","url":"https://github.com/OwshenNetwork/owshen","description":"The Deep Sea","stars":1996,"forks":98,"primaryLanguage":"Rust","license":null,"createdAt":"2023-08-07T12:46:56Z","pushedAt":"2024-10-06T14:33:48Z","archived":false,"owner":{"login":"OwshenNetwork","name":"Owshen Network","type":"User","url":"https://github.com/OwshenNetwork","location":"Bermuda Triangle","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk0MDQ0NzA0ODY=","name":"Pi-hole-for-Android","nameWithOwner":"DesktopECHO/Pi-hole-for-Android","url":"https://github.com/DesktopECHO/Pi-hole-for-Android","description":"Pi-hole/Unbound Raspbian APK Installer for Android 5.0+ devices (requires root)","stars":674,"forks":60,"primaryLanguage":"Shell","license":null,"createdAt":"2021-09-08T19:27:14Z","pushedAt":"2025-12-26T19:49:29Z","archived":false,"owner":{"login":"DesktopECHO","name":null,"type":"User","url":"https://github.com/DesktopECHO","location":"Hamilton, Bermuda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -20,8 +20,8 @@
   {"rank":11,"id":"R_kgDOSNPH9A","name":"ika","nameWithOwner":"DesktopECHO/ika","url":"https://github.com/DesktopECHO/ika","description":"Android 16 Desktop/TV with GPU acceleration for x86-64 and Apple Silicon. Ika-build creates a LineageOS VM from source and creates packages for Fedora, Debian,…","stars":175,"forks":7,"primaryLanguage":"C++","license":null,"createdAt":"2026-04-26T18:42:22Z","pushedAt":"2026-11-25T03:51:43Z","archived":false,"owner":{"login":"DesktopECHO","name":null,"type":"User","url":"https://github.com/DesktopECHO","location":"Hamilton, Bermuda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":12,"id":"R_kgDOHTjfMA","name":"CVE-2022-26133","nameWithOwner":"Pear1y/CVE-2022-26133","url":"https://github.com/Pear1y/CVE-2022-26133","description":"Atlassian Bitbucket Data Center RCE(CVE-2022-26133) verification.","stars":146,"forks":30,"primaryLanguage":"Python","license":null,"createdAt":"2022-05-09T12:07:51Z","pushedAt":"2022-05-11T02:02:59Z","archived":false,"owner":{"login":"Pear1y","name":"Pear1y","type":"User","url":"https://github.com/Pear1y","location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "0cbecd3920a207ad",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "465eb89b8414ae66",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

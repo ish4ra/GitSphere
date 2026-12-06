@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 03 Dec 2026 | <a href="../data/ZW.json">JSON</a> |
+| 🟡 Provisional | **15** | 03 Dec 2026 | <a href="../data/ZW.json">JSON</a> |
 
 </div>
 
@@ -112,6 +112,20 @@
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/ivanov660.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanov660/TestingTool-3"><b>ivanov660/TestingTool-3</b></a><br><sub>Инструмент автоматизации тестирования ПО</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">27</td>
+<td>1C Enterprise</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/Cod3Uchiha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cod3Uchiha/TKM-bot"><b>Cod3Uchiha/TKM-bot</b></a> <sub>archived</sub><br><sub>V3 by Takudzwa Mlambo</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">328</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 123 stars; 13 attributed candidates are tracked.
-- 65 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 115 stars; 15 attributed candidates are tracked.
+- 59 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

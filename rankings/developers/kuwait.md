@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 26 Nov 2026 | <a href="../../data/developers/KW.json">JSON</a> |
+| 🟡 Provisional | **401** | 27 Nov 2026 | <a href="../../data/developers/KW.json">JSON</a> |
 
 </div>
 
@@ -1759,30 +1759,30 @@
 </tr>
 <tr>
 <td align="right">249</td>
+<td><a href="https://github.com/Adeleid"><img src="https://avatars.githubusercontent.com/u/30592225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adeleid"><b>Adelead</b></a><br><sub>&#64;Adeleid</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">15</td>
+<td><sub>kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">250</td>
 <td><a href="https://github.com/alsanad2"><img src="https://avatars.githubusercontent.com/u/66679711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alsanad2"><b>عبدالرحمن السند -348</b></a><br><sub>&#64;alsanad2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">251</td>
 <td><a href="https://github.com/FewwithFee"><img src="https://avatars.githubusercontent.com/u/158088267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FewwithFee"><b>Fee</b></a><br><sub>&#64;FewwithFee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">252</td>
 <td><a href="https://github.com/sakura-source"><img src="https://avatars.githubusercontent.com/u/187053127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakura-source"><b>Sakura</b></a><br><sub>&#64;sakura-source</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
-<td><sub>kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">252</td>
-<td><a href="https://github.com/Adeleid"><img src="https://avatars.githubusercontent.com/u/30592225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adeleid"><b>Adelead</b></a><br><sub>&#64;Adeleid</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>

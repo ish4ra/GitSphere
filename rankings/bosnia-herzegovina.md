@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 03 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **67** | 03 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -469,6 +469,27 @@
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/borisdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisdj/CsCodeGenerator"><b>borisdj/CsCodeGenerator</b></a><br><sub>Easy C# class and code generation, POCO object and Methods creation</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">17</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/serverless-side-rendering-vue-nuxt"><b>adnanrahic/serverless-side-rendering-vue-nuxt</b></a><br><sub>Sample project for using Nuxt.js to create a server-side rendered Vue.js app on AWS Lambda and AWS API Gateway.</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">35</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/fashion_shop_ui"><b>BenjaminMahmic/fashion&#95;shop&#95;ui</b></a><br><sub>Fashion shop app UI made with Flutter</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">38</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -477,7 +498,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 121 stars; 64 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 116 stars; 67 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

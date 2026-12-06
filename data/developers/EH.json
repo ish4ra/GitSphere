@@ -5,7 +5,7 @@
 "country": {"code":"EH","name":"Western Sahara","slug":"western-sahara"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":21,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":21,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":34,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjYwODE3ODc1","login":"suzuya1331","name":"Hassan mansour","url":"https://github.com/suzuya1331","avatarUrl":"https://avatars.githubusercontent.com/u/60817875?s=80&v=4","followers":29,"publicRepos":36,"location":"Laayoune, Western Sahara","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-30"},
   {"rank":2,"id":"MDQ6VXNlcjQ0ODcwNjcw","login":"DariusTheGreate","name":"Kotovshikov Sergei Vladimirovich","url":"https://github.com/DariusTheGreate","avatarUrl":"https://avatars.githubusercontent.com/u/44870670?s=80&v=4","followers":13,"publicRepos":33,"location":"الصحراء الغربية","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03"},
@@ -29,8 +29,8 @@
   {"rank":20,"id":"MDQ6VXNlcjIzNTA2NDM2","login":"unastamm","name":"Orlo Hickle V","url":"https://github.com/unastamm","avatarUrl":"https://avatars.githubusercontent.com/u/23506436?s=80&v=4","followers":0,"publicRepos":0,"location":"Western Sahara","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":21,"id":"MDQ6VXNlcjg1MzA5MDA=","login":"yen-mi","name":null,"url":"https://github.com/yen-mi","avatarUrl":"https://avatars.githubusercontent.com/u/8530900?s=80&v=4","followers":0,"publicRepos":0,"location":"Western Sahara","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "312b636b77e928b9",
-"updatedAt": "2026-12-05T11:17:53.659Z",
+"contentHash": "3253e2bcca1aa5e2",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-05T11:17:53.659Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

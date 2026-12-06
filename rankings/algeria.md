@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **97** | 03 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -700,15 +700,36 @@
 <td align="right">71</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/msbelaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msbelaid/PlugBrain"><b>msbelaid/PlugBrain</b></a><br><sub>Break the doomscroll habit with a quick math challenge. The more you scroll, the harder it gets. Step away and it gets…</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">39</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/01walid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01walid/goarabic"><b>01walid/goarabic</b></a><br><sub>A Go Lang package for dealing with Arabic text.</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">27</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/Fennec-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fennec-hub/ThreeOrbitControlsGizmo"><b>Fennec-hub/ThreeOrbitControlsGizmo</b></a> <sub>archived</sub><br><sub>Blender like orientation gizmo for Three.js OrbitControls</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">17</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 120 stars; 97 attributed candidates are tracked.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 115 stars; 100 attributed candidates are tracked.
 - 68 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

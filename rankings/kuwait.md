@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 02 Dec 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **39** | 03 Dec 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/react-native-template-obytes"><b>obytes/react-native-template-obytes</b></a><br><sub>📱 A template for your next React Native project: Expo, PNPM, TypeScript, TailwindCSS, Husky, EAS, GitHub Actions, Env…</sub></td>
-<td align="right"><b>4,386</b></td>
-<td align="right">684</td>
+<td align="right"><b>4,388</b></td>
+<td align="right">686</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -273,6 +273,27 @@
 <td align="right">12</td>
 <td>Objective-C</td>
 </tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Bypass-Windows-Defender-VBS"><b>NYAN-x-CAT/Bypass-Windows-Defender-VBS</b></a><br><sub>Disable WD using VBS</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">38</td>
+<td>VBScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/MoathOthman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoathOthman/MOLH"><b>MoathOthman/MOLH</b></a><br><sub>Localization helper for iOS apps mainly focusing on the LTR/RTL issue</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">37</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/UAC-Escaper"><b>NYAN-x-CAT/UAC-Escaper</b></a><br><sub>Escalation / Bypass Windows UAC</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">42</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -281,8 +302,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 121 stars; 36 attributed candidates are tracked.
-- 35 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 115 stars; 39 attributed candidates are tracked.
+- 27 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

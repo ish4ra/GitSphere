@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/isinicolle"><img src="https://avatars.githubusercontent.com/u/92564676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isinicolle"><b>Isis Zapata Florentino</b></a><br><sub>&#64;isinicolle</sub></td>
 <td align="right"><b>106</b></td>
-<td align="right">99</td>
+<td align="right">101</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"ER","name":"Eritrea","slug":"eritrea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":27,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":27,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":34,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjIwNDg4MDc5","login":"afatinong","name":"Afewerki Fkadu","url":"https://github.com/afatinong","avatarUrl":"https://avatars.githubusercontent.com/u/20488079?s=80&v=4","followers":8,"publicRepos":1,"location":"Eritrea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
   {"rank":2,"id":"MDQ6VXNlcjM4NzYxMTY4","login":"aigemito","name":"Amanuel Isack Gebreendrias","url":"https://github.com/aigemito","avatarUrl":"https://avatars.githubusercontent.com/u/38761168?s=80&v=4","followers":5,"publicRepos":40,"location":"Asmara,Eritrea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-30"},
@@ -35,8 +35,8 @@
   {"rank":26,"id":"MDQ6VXNlcjcxMzk0NzE3","login":"MAYDIMA","name":null,"url":"https://github.com/MAYDIMA","avatarUrl":"https://avatars.githubusercontent.com/u/71394717?s=80&v=4","followers":0,"publicRepos":0,"location":"ERITREA","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":27,"id":"U_kgDOCTIgdw","login":"Momochallange","name":"Momochallange","url":"https://github.com/Momochallange","avatarUrl":"https://avatars.githubusercontent.com/u/154280055?s=80&v=4","followers":0,"publicRepos":0,"location":"Eritrea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "30610261014263c3",
-"updatedAt": "2026-12-04T19:44:22.719Z",
+"contentHash": "8fb55a622a642ace",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-04T19:44:22.719Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

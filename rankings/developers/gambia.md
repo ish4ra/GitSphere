@@ -86,17 +86,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/stepskeita"><img src="https://avatars.githubusercontent.com/u/71987741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepskeita"><b>STEPS KEITA</b></a><br><sub>&#64;stepskeita</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">51</td>
-<td><sub>The Gambia, GMB.</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/touraye"><img src="https://avatars.githubusercontent.com/u/61189190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/touraye"><b>ebrima touray</b></a><br><sub>&#64;touraye</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">74</td>
 <td><sub>The Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/stepskeita"><img src="https://avatars.githubusercontent.com/u/71987741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepskeita"><b>STEPS KEITA</b></a><br><sub>&#64;stepskeita</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">51</td>
+<td><sub>The Gambia, GMB.</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -961,38 +961,38 @@
 </tr>
 <tr>
 <td align="right">135</td>
-<td><a href="https://github.com/Dev-Sheikh-551"><img src="https://avatars.githubusercontent.com/u/203988940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev-Sheikh-551"><b>Sheikh Tijan</b></a><br><sub>&#64;Dev-Sheikh-551</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Serrekunda, The Gambia.</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
 <td><a href="https://github.com/Fabacarr"><img src="https://avatars.githubusercontent.com/u/185537122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fabacarr"><b>Abubacarr&#95;Jarju</b></a><br><sub>&#64;Fabacarr</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">137</td>
+<td align="right">136</td>
 <td><a href="https://github.com/njieyo"><img src="https://avatars.githubusercontent.com/u/11994839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njieyo"><b>Amie Njie</b></a><br><sub>&#64;njieyo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Bakau- The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">138</td>
+<td align="right">137</td>
 <td><a href="https://github.com/beprovisualz"><img src="https://avatars.githubusercontent.com/u/98827013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beprovisualz"><b>Essa Janko</b></a><br><sub>&#64;beprovisualz</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">139</td>
+<td align="right">138</td>
 <td><a href="https://github.com/bmjallow"><img src="https://avatars.githubusercontent.com/u/73576672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmjallow"><b>Bubacarr M Jallow</b></a><br><sub>&#64;bmjallow</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>The Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">139</td>
+<td><a href="https://github.com/Dev-Sheikh-551"><img src="https://avatars.githubusercontent.com/u/203988940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev-Sheikh-551"><b>Sheikh Tijan</b></a><br><sub>&#64;Dev-Sheikh-551</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">7</td>
+<td><sub>Serrekunda, The Gambia.</sub></td>
 </tr>
 <tr>
 <td align="right">140</td>

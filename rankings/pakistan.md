@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/PK.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/PK.json">JSON</a> |
 
 </div>
 
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/haris-musa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haris-musa/excel-mcp-server"><b>haris-musa/excel-mcp-server</b></a><br><sub>Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and form…</sub></td>
-<td align="right"><b>4,394</b></td>
-<td align="right">498</td>
+<td align="right"><b>4,405</b></td>
+<td align="right">500</td>
 <td>Python</td>
 </tr>
 <tr>

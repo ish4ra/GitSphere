@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><a href="https://github.com/vikichand"><img src="https://avatars.githubusercontent.com/u/51986613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikichand"><b>Vikash Chand</b></a><br><sub>&#64;vikichand</sub></td>
 <td align="right"><b>519</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>

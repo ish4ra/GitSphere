@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 26 Nov 2026 | <a href="../../data/developers/GT.json">JSON</a> |
+| 🟡 Provisional | **411** | 26 Nov 2026 | <a href="../../data/developers/GT.json">JSON</a> |
 
 </div>
 
@@ -562,378 +562,378 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/anhigue-xk"><img src="https://avatars.githubusercontent.com/u/92045303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anhigue-xk"><b>Anibal Higueros</b></a><br><sub>&#64;anhigue-xk</sub></td>
+<td><a href="https://github.com/angelluisblasconovalbos"><img src="https://avatars.githubusercontent.com/u/53236108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelluisblasconovalbos"><b>Angel Luis Blasco</b></a><br><sub>&#64;angelluisblasconovalbos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/annerdelgado"><img src="https://avatars.githubusercontent.com/u/89694668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annerdelgado"><b>Anner</b></a><br><sub>&#64;annerdelgado</sub></td>
+<td><a href="https://github.com/anhigue-xk"><img src="https://avatars.githubusercontent.com/u/92045303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anhigue-xk"><b>Anibal Higueros</b></a><br><sub>&#64;anhigue-xk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/aochoap3umg"><img src="https://avatars.githubusercontent.com/u/164678733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aochoap3umg"><b>Alejandro8a</b></a><br><sub>&#64;aochoap3umg</sub></td>
+<td><a href="https://github.com/annerdelgado"><img src="https://avatars.githubusercontent.com/u/89694668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annerdelgado"><b>Anner</b></a><br><sub>&#64;annerdelgado</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/aochoap3umg"><img src="https://avatars.githubusercontent.com/u/164678733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aochoap3umg"><b>Alejandro8a</b></a><br><sub>&#64;aochoap3umg</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Guatemala</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/ArcRevealer"><img src="https://avatars.githubusercontent.com/u/158232263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArcRevealer"><b>Angelo Aquino</b></a><br><sub>&#64;ArcRevealer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala, Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/ardanyyy"><img src="https://avatars.githubusercontent.com/u/29898263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ardanyyy"><b>Ardany Gómez</b></a><br><sub>&#64;ardanyyy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala,Quetzaltenango</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Arfelan"><img src="https://avatars.githubusercontent.com/u/10966247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arfelan"><b>Julio Hernandez</b></a><br><sub>&#64;Arfelan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/AROLDODAVID"><img src="https://avatars.githubusercontent.com/u/23086958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AROLDODAVID"><b>AROLDODAVID</b></a><br><sub>&#64;AROLDODAVID</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/atzroselia"><img src="https://avatars.githubusercontent.com/u/173432800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atzroselia"><b>Roselia Atz</b></a><br><sub>&#64;atzroselia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala City</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/BurgosCL"><img src="https://avatars.githubusercontent.com/u/69997155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BurgosCL"><b>Claudia Burgos-Barrios</b></a><br><sub>&#64;BurgosCL</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Carlos-Meletz"><img src="https://avatars.githubusercontent.com/u/62779355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlos-Meletz"><b>Carlos Meletz Chiyal</b></a><br><sub>&#64;Carlos-Meletz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/CarlosFGT"><img src="https://avatars.githubusercontent.com/u/91401833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlosFGT"><b>Carlos Flores</b></a><br><sub>&#64;CarlosFGT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/CarmenAjcalon"><img src="https://avatars.githubusercontent.com/u/135947184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarmenAjcalon"><b>CarmenAjcalon</b></a><br><sub>&#64;CarmenAjcalon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/cespadilla2"><img src="https://avatars.githubusercontent.com/u/62613155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cespadilla2"><b>César Padilla</b></a><br><sub>&#64;cespadilla2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala City, Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Chevn"><img src="https://avatars.githubusercontent.com/u/76058479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chevn"><b>Kevin Hernández</b></a><br><sub>&#64;Chevn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/ChocolateraMixco"><img src="https://avatars.githubusercontent.com/u/209015452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChocolateraMixco"><b>ChocolateraMixco</b></a><br><sub>&#64;ChocolateraMixco</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/ciberdev"><img src="https://avatars.githubusercontent.com/u/106261205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ciberdev"><b>Eduardo García</b></a><br><sub>&#64;ciberdev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala City</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/CristianArchila"><img src="https://avatars.githubusercontent.com/u/61813171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CristianArchila"><b>Cristian Archila</b></a><br><sub>&#64;CristianArchila</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/csandovalc1"><img src="https://avatars.githubusercontent.com/u/220766808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csandovalc1"><b>Carlos Javier Sandoval Catalán</b></a><br><sub>&#64;csandovalc1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/d3rm0"><img src="https://avatars.githubusercontent.com/u/70274630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d3rm0"><b>Elian Ramirez</b></a><br><sub>&#64;d3rm0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/daenn1431"><img src="https://avatars.githubusercontent.com/u/133079379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daenn1431"><b>Josué Alvarez</b></a><br><sub>&#64;daenn1431</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala City</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/DuglasGit"><img src="https://avatars.githubusercontent.com/u/70070558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DuglasGit"><b>Duglas López G.</b></a><br><sub>&#64;DuglasGit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/edac91"><img src="https://avatars.githubusercontent.com/u/47132406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edac91"><b>Dario Aceituno</b></a><br><sub>&#64;edac91</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala City, Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/edgarvicentesuc"><img src="https://avatars.githubusercontent.com/u/110617804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edgarvicentesuc"><b>Edgar Vicente Suc Sis</b></a><br><sub>&#64;edgarvicentesuc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/fridalariosv"><img src="https://avatars.githubusercontent.com/u/62308328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fridalariosv"><b>Frida Larios</b></a><br><sub>&#64;fridalariosv</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/JorgeMedinaGT"><img src="https://avatars.githubusercontent.com/u/187718259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JorgeMedinaGT"><b>JorgeMedinaCastro</b></a><br><sub>&#64;JorgeMedinaGT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/jpcastillozuntex"><img src="https://avatars.githubusercontent.com/u/52260951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpcastillozuntex"><b>Jose Castillo</b></a><br><sub>&#64;jpcastillozuntex</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala/ZuntexFactory</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/KingsleyUhiara"><img src="https://avatars.githubusercontent.com/u/105186269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingsleyUhiara"><b>Kingsley Michael Uhiara</b></a><br><sub>&#64;KingsleyUhiara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/Lessabaloni"><img src="https://avatars.githubusercontent.com/u/67664315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lessabaloni"><b>Leslie Abaloni</b></a><br><sub>&#64;Lessabaloni</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><a href="https://github.com/LissGomez"><img src="https://avatars.githubusercontent.com/u/129617165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LissGomez"><b>Liss Gómez</b></a><br><sub>&#64;LissGomez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Ciudad de Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/luissaavedra87"><img src="https://avatars.githubusercontent.com/u/83611707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luissaavedra87"><b>Luis Saavedra</b></a><br><sub>&#64;luissaavedra87</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><a href="https://github.com/martihen"><img src="https://avatars.githubusercontent.com/u/34276897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martihen"><b>Henry Martínez</b></a><br><sub>&#64;martihen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><a href="https://github.com/Omarin9710"><img src="https://avatars.githubusercontent.com/u/60326034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Omarin9710"><b>Omar Gálvez</b></a><br><sub>&#64;Omarin9710</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">111</td>
 <td><a href="https://github.com/RodrigoRRP"><img src="https://avatars.githubusercontent.com/u/89042059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodrigoRRP"><b>Rodrigo Daniel Ramírez Pérez</b></a><br><sub>&#64;RodrigoRRP</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala City</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/rogerfor"><img src="https://avatars.githubusercontent.com/u/1046159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogerfor"><b>Roger Olavarrueth</b></a><br><sub>&#64;rogerfor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/SanchezCris"><img src="https://avatars.githubusercontent.com/u/67435726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanchezCris"><b>Cristopher Sánchez</b></a><br><sub>&#64;SanchezCris</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala city.</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/xavix1115"><img src="https://avatars.githubusercontent.com/u/68670291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xavix1115"><b>Javier</b></a><br><sub>&#64;xavix1115</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><a href="https://github.com/YovaniRep"><img src="https://avatars.githubusercontent.com/u/112796944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YovaniRep"><b>Ronaldo Gómez</b></a><br><sub>&#64;YovaniRep</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guatemala city</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/2020408eaguilar"><img src="https://avatars.githubusercontent.com/u/88795850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2020408eaguilar"><b>Erick Gabriel Aguilar Osorio</b></a><br><sub>&#64;2020408eaguilar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><a href="https://github.com/294Vasquez"><img src="https://avatars.githubusercontent.com/u/52837810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/294Vasquez"><b>294Vasquez</b></a><br><sub>&#64;294Vasquez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/4nder55on"><img src="https://avatars.githubusercontent.com/u/28745479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4nder55on"><b>Andersson Pérez</b></a><br><sub>&#64;4nder55on</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><a href="https://github.com/AbrahamCanasC"><img src="https://avatars.githubusercontent.com/u/95596713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbrahamCanasC"><b>Abraham Canás C.</b></a><br><sub>&#64;AbrahamCanasC</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/aburgos18"><img src="https://avatars.githubusercontent.com/u/63020020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aburgos18"><b>Adrian Burgos</b></a><br><sub>&#64;aburgos18</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><a href="https://github.com/adrinoname"><img src="https://avatars.githubusercontent.com/u/14497119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrinoname"><b>Adriana Aguilar</b></a><br><sub>&#64;adrinoname</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/ajestrada99"><img src="https://avatars.githubusercontent.com/u/110848006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajestrada99"><b>Abner Josue Estrada</b></a><br><sub>&#64;ajestrada99</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/albeiromartinez"><img src="https://avatars.githubusercontent.com/u/73192254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albeiromartinez"><b>Albeiro Martinez</b></a><br><sub>&#64;albeiromartinez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/aleccs123"><img src="https://avatars.githubusercontent.com/u/126178578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleccs123"><b>Alexander</b></a><br><sub>&#64;aleccs123</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/aleduque"><img src="https://avatars.githubusercontent.com/u/19319964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleduque"><b>Alejandro Duque</b></a><br><sub>&#64;aleduque</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><a href="https://github.com/AlexRuano"><img src="https://avatars.githubusercontent.com/u/99620502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexRuano"><b>Alex Ruano</b></a><br><sub>&#64;AlexRuano</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/aliandretta"><img src="https://avatars.githubusercontent.com/u/12765769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliandretta"><b>Alitza Andretta</b></a><br><sub>&#64;aliandretta</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/allangallo"><img src="https://avatars.githubusercontent.com/u/100225647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allangallo"><b>Allan Gallo</b></a><br><sub>&#64;allangallo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/alxutuc"><img src="https://avatars.githubusercontent.com/u/152010222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alxutuc"><b>Luis Xutuc</b></a><br><sub>&#64;alxutuc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala, Zona 1</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/andresporras3"><img src="https://avatars.githubusercontent.com/u/64508874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresporras3"><b>Andres Porras Stixrud</b></a><br><sub>&#64;andresporras3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala City</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
-<td><a href="https://github.com/Andrungas"><img src="https://avatars.githubusercontent.com/u/95509875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrungas"><b>Brandon Andre Barrera Ramirez</b></a><br><sub>&#64;Andrungas</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Guatemala</sub></td>
-</tr>
-<tr>
 <td align="right">131</td>
-<td><a href="https://github.com/angelluisblasconovalbos"><img src="https://avatars.githubusercontent.com/u/53236108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelluisblasconovalbos"><b>Angel Luis Blasco</b></a><br><sub>&#64;angelluisblasconovalbos</sub></td>
+<td><a href="https://github.com/Andrungas"><img src="https://avatars.githubusercontent.com/u/95509875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrungas"><b>Brandon Andre Barrera Ramirez</b></a><br><sub>&#64;Andrungas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guatemala</sub></td>
@@ -2891,6 +2891,13 @@
 <td align="right">1</td>
 <td><sub>Guatemala</sub></td>
 </tr>
+<tr>
+<td align="right">411</td>
+<td><a href="https://github.com/victornjp-oss"><img src="https://avatars.githubusercontent.com/u/258524054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victornjp-oss"><b>victornjp-oss</b></a><br><sub>&#64;victornjp-oss</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>guatemala</sub></td>
+</tr>
 </tbody>
 </table>
 
@@ -2899,7 +2906,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 410 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 411 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"PF","name":"French Polynesia","slug":"french-polynesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":144,"measuredAccounts":119,"measurementBacklog":25,"window":{"from":"2025-11-27T11:00:00Z","to":"2026-11-27T11:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":55,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":144,"measuredAccounts":125,"measurementBacklog":19,"window":{"from":"2025-11-27T11:00:00Z","to":"2026-11-27T11:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":55,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ5NDcwNzU1","login":"ferrucci-franco","name":"Franco N. Ferrucci","url":"https://github.com/ferrucci-franco","avatarUrl":"https://avatars.githubusercontent.com/u/49470755?s=80&v=4","followers":2,"publicRepos":10,"location":"Tahiti, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-27","contributions":{"public":2138,"commits":1508,"pullRequests":545,"reviews":0,"issues":81,"repositories":3,"windowFrom":"2025-11-27T11:00:00Z","windowTo":"2026-11-27T11:00:00Z","measuredOn":"2026-11-27"}},
   {"rank":2,"id":"MDQ6VXNlcjIwMzg1Mzg4","login":"ono7","name":"ono7","url":"https://github.com/ono7","avatarUrl":"https://avatars.githubusercontent.com/u/20385388?s=80&v=4","followers":1,"publicRepos":41,"location":"bora bora","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-02","contributions":{"public":1745,"commits":1741,"pullRequests":0,"reviews":0,"issues":0,"repositories":4,"windowFrom":"2025-11-24T01:00:00Z","windowTo":"2026-11-24T01:00:00Z","measuredOn":"2026-11-24"}},
@@ -57,8 +57,8 @@
   {"rank":48,"id":"U_kgDOE2HNtg","login":"code-si-pro","name":"Fabrice","url":"https://github.com/code-si-pro","avatarUrl":"https://avatars.githubusercontent.com/u/325176758?s=80&v=4","followers":0,"publicRepos":0,"location":"French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-05T11:00:00Z","windowTo":"2026-12-05T11:00:00Z","measuredOn":"2026-12-05"}},
   {"rank":49,"id":"MDQ6VXNlcjYzMjcwMzYx","login":"ffolituu","name":"ffolituu","url":"https://github.com/ffolituu","avatarUrl":"https://avatars.githubusercontent.com/u/63270361?s=80&v=4","followers":0,"publicRepos":4,"location":"French Polynesia, Tahiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":1,"repositories":0,"windowFrom":"2025-11-29T10:00:00Z","windowTo":"2026-11-29T10:00:00Z","measuredOn":"2026-11-29"}}
 ],
-"contentHash": "7822fe93b06757c6",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "211fc37910d794d9",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-11-22",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

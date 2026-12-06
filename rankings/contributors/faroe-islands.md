@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -44,38 +44,38 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Brian-ED"><img src="https://avatars.githubusercontent.com/u/72316548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brian-ED"><b>Brian E</b></a><br><sub>&#64;Brian-ED · 22 followers</sub></td>
-<td align="right"><b>987</b></td>
-<td align="right">853</td>
+<td align="right"><b>944</b></td>
+<td align="right">808</td>
 <td align="right">37</td>
 <td align="right">24</td>
-<td align="right">43</td>
+<td align="right">45</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/odinellefsen"><img src="https://avatars.githubusercontent.com/u/49004766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odinellefsen"><b>odinellefsen</b></a><br><sub>&#64;odinellefsen · 0 followers</sub></td>
-<td align="right"><b>821</b></td>
-<td align="right">790</td>
-<td align="right">15</td>
+<td align="right"><b>778</b></td>
+<td align="right">756</td>
 <td align="right">10</td>
+<td align="right">6</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/katof"><img src="https://avatars.githubusercontent.com/u/3865289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katof"><b>katof</b></a><br><sub>&#64;katof · 1 followers</sub></td>
+<td align="right"><b>509</b></td>
+<td align="right">492</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/krvi"><img src="https://avatars.githubusercontent.com/u/27792771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krvi"><b>krvi</b></a><br><sub>&#64;krvi · 6 followers</sub></td>
 <td align="right"><b>495</b></td>
 <td align="right">480</td>
 <td align="right">9</td>
 <td align="right">2</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/katof"><img src="https://avatars.githubusercontent.com/u/3865289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katof"><b>katof</b></a><br><sub>&#64;katof · 1 followers</sub></td>
-<td align="right"><b>490</b></td>
-<td align="right">474</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -534,10 +534,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 119 of 120 discovered developers (1 awaiting measurement).
+- **Measured:** 120 of 120 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 14 of 50 in round 1.
+- **Location discovery:** term 17 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

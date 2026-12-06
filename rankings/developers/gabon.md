@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/davcode92"><img src="https://avatars.githubusercontent.com/u/146979485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davcode92"><b>Davy Methe Nzeng</b></a><br><sub>&#64;davcode92</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">24</td>
 <td><sub>Gabon</sub></td>
 </tr>
@@ -2550,7 +2550,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 360 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 11 of 45 in round 1.
+- **Location discovery:** term 14 of 45 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

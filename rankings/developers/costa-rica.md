@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/jorneycr"><img src="https://avatars.githubusercontent.com/u/30164447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorneycr"><b>Jorney Lopez</b></a><br><sub>&#64;jorneycr</sub></td>
-<td align="right"><b>770</b></td>
+<td align="right"><b>768</b></td>
 <td align="right">110</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tito"><img src="https://avatars.githubusercontent.com/u/37904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tito"><b>Mathieu Virbel</b></a><br><sub>&#64;tito</sub></td>
-<td align="right"><b>534</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">132</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/r0r0x-xx"><img src="https://avatars.githubusercontent.com/u/55760024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r0r0x-xx"><b>r0r0x</b></a><br><sub>&#64;r0r0x-xx</sub></td>
-<td align="right"><b>470</b></td>
-<td align="right">21</td>
+<td align="right"><b>474</b></td>
+<td align="right">22</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylartaylor"><b>skylar taylor</b></a><br><sub>&#64;skylartaylor</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>110</b></td>
 <td align="right">40</td>
 <td><sub>costa rica</sub></td>
 </tr>

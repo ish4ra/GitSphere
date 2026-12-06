@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/PT.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/PT.json">JSON</a> |
 
 </div>
 
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/andrew--r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrew--r/channels"><b>andrew--r/channels</b></a><br><sub>📺 A collection of useful YouTube channels for javascript developers and web designers</sub></td>
-<td align="right"><b>4,479</b></td>
+<td align="right"><b>4,481</b></td>
 <td align="right">420</td>
 <td>—</td>
 </tr>

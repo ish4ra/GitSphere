@@ -5,7 +5,7 @@
 "country": {"code":"AO","name":"Angola","slug":"angola"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":140,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":8,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":134,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":140,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":8,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":134,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNjU2ODQ1MzU=","name":"100-redteam-projects","nameWithOwner":"kurogai/100-redteam-projects","url":"https://github.com/kurogai/100-redteam-projects","description":"Projects for security students","stars":2940,"forks":415,"primaryLanguage":"Python","license":null,"createdAt":"2020-05-20T20:57:38Z","pushedAt":"2026-03-29T15:40:43Z","archived":false,"owner":{"login":"kurogai","name":"Héber Júlio","type":"User","url":"https://github.com/kurogai","location":"Luanda / Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTYzNjIwNTk=","name":"menu_flutter","nameWithOwner":"braulio94/menu_flutter","url":"https://github.com/braulio94/menu_flutter","description":"🍝 restaurant menu app made with flutter inspired by this design https://goo.gl/jChLBV","stars":620,"forks":134,"primaryLanguage":"Dart","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2018-01-05T08:35:43Z","pushedAt":"2020-07-26T04:18:56Z","archived":false,"owner":{"login":"braulio94","name":"Braulio Cassule","type":"User","url":"https://github.com/braulio94","location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -16,8 +16,8 @@
   {"rank":7,"id":"MDEwOlJlcG9zaXRvcnkxNDcwOTc4OTA=","name":"rapidinho","nameWithOwner":"gdgluanda/rapidinho","url":"https://github.com/gdgluanda/rapidinho","description":"Unofficial delivery app for Rapidinho made with Flutter","stars":198,"forks":76,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2018-09-02T15:28:54Z","pushedAt":"2021-05-29T08:36:22Z","archived":false,"owner":{"login":"gdgluanda","name":"GDG Luanda","type":"Organization","url":"https://github.com/gdgluanda","location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-03"},
   {"rank":8,"id":"MDEwOlJlcG9zaXRvcnkyNjAyNTEzMjA=","name":"nero-phishing-server","nameWithOwner":"kurogai/nero-phishing-server","url":"https://github.com/kurogai/nero-phishing-server","description":"An full HTTP server for Phishing. Downloads recursively the entire webpage.","stars":140,"forks":13,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-04-30T15:38:50Z","pushedAt":"2020-10-13T21:57:19Z","archived":false,"owner":{"login":"kurogai","name":"Héber Júlio","type":"User","url":"https://github.com/kurogai","location":"Luanda / Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "1f58031cd479c65e",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "d28711b10cc299fa",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

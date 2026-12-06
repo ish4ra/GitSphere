@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 03 Dec 2026 | <a href="../data/RW.json">JSON</a> |
+| 🟡 Provisional | **12** | 03 Dec 2026 | <a href="../data/RW.json">JSON</a> |
 
 </div>
 
@@ -98,6 +98,13 @@
 <td align="right">65</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/Timtech4u.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Timtech4u/awesome-cloudbuild"><b>Timtech4u/awesome-cloudbuild</b></a><br><sub>A curated list of resources about all things Google Cloud Build</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">12</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -106,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 138 stars; 11 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 118 stars; 12 attributed candidates are tracked.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

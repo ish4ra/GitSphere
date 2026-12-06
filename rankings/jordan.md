@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **48** | 03 Dec 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **50** | 03 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -357,6 +357,20 @@
 <td align="right">8</td>
 <td>PowerShell</td>
 </tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/buttercloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buttercloud/stripe_tester"><b>buttercloud/stripe&#95;tester</b></a><br><sub>Test Stripe webhooks locally.</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">8</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/Laith0003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laith0003/ux-skill"><b>Laith0003/ux-skill</b></a><br><sub>Design intelligence engine for AI coding tools. A 171-rule anti-AI-slop linter, 160 brand specs, a 7-axis synthesizer,…</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -365,8 +379,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 125 stars; 48 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 116 stars; 50 attributed candidates are tracked.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

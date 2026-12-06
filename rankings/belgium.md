@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/BE.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/BE.json">JSON</a> |
 
 </div>
 
@@ -205,22 +205,22 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/phpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpro/grumphp"><b>phpro/grumphp</b></a><br><sub>A PHP code-quality tool</sub></td>
-<td align="right"><b>4,321</b></td>
-<td align="right">449</td>
-<td>PHP</td>
+<td><img src="https://github.com/jarnedemeulemeester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jarnedemeulemeester/findroid"><b>jarnedemeulemeester/findroid</b></a><br><sub>Third-party native Jellyfin Android app</sub></td>
+<td align="right"><b>4,322</b></td>
+<td align="right">346</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/jarnedemeulemeester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jarnedemeulemeester/findroid"><b>jarnedemeulemeester/findroid</b></a><br><sub>Third-party native Jellyfin Android app</sub></td>
-<td align="right"><b>4,312</b></td>
-<td align="right">344</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/phpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpro/grumphp"><b>phpro/grumphp</b></a><br><sub>A PHP code-quality tool</sub></td>
+<td align="right"><b>4,321</b></td>
+<td align="right">448</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/flash.nvim"><b>folke/flash.nvim</b></a><br><sub>Navigate your code with search labels, enhanced character motions and Treesitter integration</sub></td>
-<td align="right"><b>4,289</b></td>
+<td align="right"><b>4,291</b></td>
 <td align="right">101</td>
 <td>Lua</td>
 </tr>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/todo-comments.nvim"><b>folke/todo-comments.nvim</b></a><br><sub>✅ Highlight, list and search todo comments in your projects</sub></td>
-<td align="right"><b>4,230</b></td>
-<td align="right">141</td>
+<td align="right"><b>4,231</b></td>
+<td align="right">143</td>
 <td>Lua</td>
 </tr>
 <tr>

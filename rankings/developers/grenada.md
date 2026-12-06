@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **104** | 26 Nov 2026 | <a href="../../data/developers/GD.json">JSON</a> |
+| 🟡 Provisional | **104** | 27 Nov 2026 | <a href="../../data/developers/GD.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/teradorad"><img src="https://avatars.githubusercontent.com/u/138619140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teradorad"><b>Lord</b></a><br><sub>&#64;teradorad</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>164</b></td>
 <td align="right">45</td>
 <td><sub>Granada</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/KR.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/KR.json">JSON</a> |
 
 </div>
 
@@ -317,45 +317,45 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/jiwoochris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiwoochris/artex-global"><b>jiwoochris/artex-global</b></a><br><sub>Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to K…</sub></td>
+<td align="right"><b>6,006</b></td>
+<td align="right">4,399</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/ksundong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ksundong/backend-interview-question"><b>ksundong/backend-interview-question</b></a><br><sub>백엔드 개발자로 입사를 준비하며 받았던 질문, 예상했던 질문, 인터넷 참고한 질문(CC BY-NC)</sub></td>
 <td align="right"><b>5,992</b></td>
 <td align="right">1,159</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/samchon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samchon/typia"><b>samchon/typia</b></a><br><sub>Super-fast/easy runtime validators and serializers via transformation</sub></td>
 <td align="right"><b>5,980</b></td>
 <td align="right">234</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/junhoyeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junhoyeo/tokscale"><b>junhoyeo/tokscale</b></a><br><sub>🛰️ Track token usage across AI coding agents from your terminal. 🏅 Global leaderboard with trillions of tokens tracke…</sub></td>
 <td align="right"><b>5,953</b></td>
 <td align="right">491</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/black7375.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/black7375/Firefox-UI-Fix"><b>black7375/Firefox-UI-Fix</b></a><br><sub>🦊 I respect proton UI and aim to improve it.</sub></td>
 <td align="right"><b>5,934</b></td>
 <td align="right">204</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/utilForever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/utilForever/game-developer-roadmap"><b>utilForever/game-developer-roadmap</b></a><br><sub>Roadmap to becoming a game developer in 2022</sub></td>
 <td align="right"><b>5,796</b></td>
 <td align="right">489</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/jiwoochris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiwoochris/artex-global"><b>jiwoochris/artex-global</b></a><br><sub>Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to K…</sub></td>
-<td align="right"><b>5,602</b></td>
-<td align="right">4,251</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/brave-people.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brave-people/brave-tech-interview"><b>brave-people/brave-tech-interview</b></a><br><sub>🙋 핵심을 질문하다. 그리고 용감하게 대답하다. 국내 IT기업부터 실리콘밸리까지 &quot;현직자가 해설해주는 기술면접&quot;</sub></td>
-<td align="right"><b>4,475</b></td>
+<td align="right"><b>4,474</b></td>
 <td align="right">308</td>
 <td>—</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 26 Nov 2026 | <a href="../../data/developers/TG.json">JSON</a> |
+| 🟡 Provisional | **399** | 27 Nov 2026 | <a href="../../data/developers/TG.json">JSON</a> |
 
 </div>
 
@@ -1201,7 +1201,7 @@
 <td align="right">169</td>
 <td><a href="https://github.com/julienkolani"><img src="https://avatars.githubusercontent.com/u/95699339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julienkolani"><b>julien KOLANI Yendoupabe</b></a><br><sub>&#64;julienkolani</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><sub>Lomé-Togo</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 26 Nov 2026 | <a href="../../data/developers/NI.json">JSON</a> |
+| 🟡 Provisional | **410** | 27 Nov 2026 | <a href="../../data/developers/NI.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/linuxmel27"><img src="https://avatars.githubusercontent.com/u/186744180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxmel27"><b>Melvin Pineda</b></a><br><sub>&#64;linuxmel27</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">0</td>
 <td><sub>Leon, Nicaragua</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <td align="right">66</td>
 <td><a href="https://github.com/GUMADESARROLLO"><img src="https://avatars.githubusercontent.com/u/16418704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUMADESARROLLO"><b>Guma Desarrollo</b></a><br><sub>&#64;GUMADESARROLLO</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>

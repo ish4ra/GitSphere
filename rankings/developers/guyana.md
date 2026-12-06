@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/the-divine-feminine"><img src="https://avatars.githubusercontent.com/u/190650565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-divine-feminine"><b>saiko</b></a><br><sub>&#64;the-divine-feminine</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">2</td>
 <td><sub>docks ⠀⠀ down spawn ⠀⠀w/ friends</sub></td>
 </tr>
@@ -163,17 +163,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Lycan-1314"><img src="https://avatars.githubusercontent.com/u/291404771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lycan-1314"><b>Sword//Lycanthropy</b></a><br><sub>&#64;Lycan-1314</sub></td>
-<td align="right"><b>108</b></td>
+<td><a href="https://github.com/viciousfangs"><img src="https://avatars.githubusercontent.com/u/250455682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viciousfangs"><b>fang (deco 🎄)</b></a><br><sub>&#64;viciousfangs</sub></td>
+<td align="right"><b>111</b></td>
 <td align="right">1</td>
-<td><sub>1. Phighting area, 2. If I’m upset or bored osc…</sub></td>
+<td><sub>anywhere or w/ friends</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/viciousfangs"><img src="https://avatars.githubusercontent.com/u/250455682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viciousfangs"><b>fang</b></a><br><sub>&#64;viciousfangs</sub></td>
-<td align="right"><b>106</b></td>
+<td><a href="https://github.com/Lycan-1314"><img src="https://avatars.githubusercontent.com/u/291404771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lycan-1314"><b>Sword//Lycanthropy</b></a><br><sub>&#64;Lycan-1314</sub></td>
+<td align="right"><b>110</b></td>
 <td align="right">1</td>
-<td><sub>anywhere or w/ friends</sub></td>
+<td><sub>1. Phighting area, 2. If I’m upset or bored osc…</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>

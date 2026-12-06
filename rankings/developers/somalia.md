@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 26 Nov 2026 | <a href="../../data/developers/SO.json">JSON</a> |
+| 🟡 Provisional | **405** | 27 Nov 2026 | <a href="../../data/developers/SO.json">JSON</a> |
 
 </div>
 
@@ -150,14 +150,14 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Manka-Mohamet"><img src="https://avatars.githubusercontent.com/u/112868742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manka-Mohamet"><b>عبد الرحمان محمد</b></a><br><sub>&#64;Manka-Mohamet</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">7</td>
 <td><sub>Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/ENG-CJ"><img src="https://avatars.githubusercontent.com/u/77126546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENG-CJ"><b>Abdulrahman</b></a><br><sub>&#64;ENG-CJ</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">157</td>
 <td><sub>Mogdisho,banadir,somalia</sub></td>
 </tr>
@@ -725,7 +725,7 @@
 <td align="right">101</td>
 <td><a href="https://github.com/Imabdikarim"><img src="https://avatars.githubusercontent.com/u/200908480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Imabdikarim"><b>Abdikarim</b></a><br><sub>&#64;Imabdikarim</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><sub>Mogadisho somalia</sub></td>
 </tr>
 <tr>

@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/hedza06"><img src="https://avatars.githubusercontent.com/u/7943668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hedza06"><b>Heril Muratovic</b></a><br><sub>&#64;hedza06</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">142</td>
 <td><sub>Montenegro, Podgorica</sub></td>
 </tr>

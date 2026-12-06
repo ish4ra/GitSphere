@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **345** | 26 Nov 2026 | <a href="../../data/developers/CG.json">JSON</a> |
+| 🟡 Provisional | **345** | 27 Nov 2026 | <a href="../../data/developers/CG.json">JSON</a> |
 
 </div>
 
@@ -1500,24 +1500,24 @@
 </tr>
 <tr>
 <td align="right">212</td>
+<td><a href="https://github.com/WILFRID-kimbatsa"><img src="https://avatars.githubusercontent.com/u/206695764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WILFRID-kimbatsa"><b>Wilfrid Kimbatsa</b></a><br><sub>&#64;WILFRID-kimbatsa</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">9</td>
+<td><sub>Brazzaville, République du Congo</sub></td>
+</tr>
+<tr>
+<td align="right">213</td>
 <td><a href="https://github.com/cedricmangala96-hue"><img src="https://avatars.githubusercontent.com/u/242863198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cedricmangala96-hue"><b>Ir. Cédric Mangala</b></a><br><sub>&#64;cedricmangala96-hue</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Congo RD - Kinshasa</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">214</td>
 <td><a href="https://github.com/TheHeadOfTheTable"><img src="https://avatars.githubusercontent.com/u/123882699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheHeadOfTheTable"><b>Ardi Gedeon NGAMI NGATA</b></a><br><sub>&#64;TheHeadOfTheTable</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Congo Brazzaville</sub></td>
-</tr>
-<tr>
-<td align="right">214</td>
-<td><a href="https://github.com/WILFRID-kimbatsa"><img src="https://avatars.githubusercontent.com/u/206695764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WILFRID-kimbatsa"><b>Wilfrid Kimbatsa</b></a><br><sub>&#64;WILFRID-kimbatsa</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Brazzaville, République du Congo</sub></td>
 </tr>
 <tr>
 <td align="right">215</td>

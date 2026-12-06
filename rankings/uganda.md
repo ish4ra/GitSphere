@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 03 Dec 2026 | <a href="../data/UG.json">JSON</a> |
+| 🟡 Provisional | **19** | 03 Dec 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
 
@@ -147,6 +147,13 @@
 <td align="right">35</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/codebender828.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codebender828/breadstick"><b>codebender828/breadstick</b></a><br><sub>🥖A simple and flexible stacking, positioning &amp; dismissal API for authored toast style notifications in Vue.js</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">7</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,8 +162,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 120 stars; 18 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 116 stars; 19 attributed candidates are tracked.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

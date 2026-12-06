@@ -522,7 +522,7 @@
 <td align="right">72</td>
 <td><a href="https://github.com/sagintel"><img src="https://avatars.githubusercontent.com/u/70371441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagintel"><b>sagintel</b></a><br><sub>&#64;sagintel</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
@@ -653,56 +653,56 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/EricNyongolo"><img src="https://avatars.githubusercontent.com/u/138389427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EricNyongolo"><b>Eric Nyongolo</b></a><br><sub>&#64;EricNyongolo</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">5</td>
+<td><sub>Bujumbura</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/KennyChrisUmurundi"><img src="https://avatars.githubusercontent.com/u/47476612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KennyChrisUmurundi"><b>Kenny Chris Ndayikengurukiye</b></a><br><sub>&#64;KennyChrisUmurundi</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/ngchrbn"><img src="https://avatars.githubusercontent.com/u/62961025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngchrbn"><b>Guy Cherubin</b></a><br><sub>&#64;ngchrbn</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">61</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/sopranoelfuego"><img src="https://avatars.githubusercontent.com/u/57959419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sopranoelfuego"><b>aubinishimwe</b></a><br><sub>&#64;sopranoelfuego</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">44</td>
 <td><sub>burundi,bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan-io"><b>Ardy Dylan</b></a><br><sub>&#64;Dylan-io</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">33</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/ahmadwarren"><img src="https://avatars.githubusercontent.com/u/98389879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadwarren"><b>Ahmad</b></a><br><sub>&#64;ahmadwarren</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>Bujumura,Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/ndayealain123"><img src="https://avatars.githubusercontent.com/u/98638975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndayealain123"><b>alainndaye</b></a><br><sub>&#64;ndayealain123</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><a href="https://github.com/abrahamuller"><img src="https://avatars.githubusercontent.com/u/97728660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abrahamuller"><b>Abraham Muller</b></a><br><sub>&#64;abrahamuller</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">5</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
 <td align="right">98</td>
-<td><a href="https://github.com/EricNyongolo"><img src="https://avatars.githubusercontent.com/u/138389427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EricNyongolo"><b>Eric Nyongolo</b></a><br><sub>&#64;EricNyongolo</sub></td>
+<td><a href="https://github.com/abrahamuller"><img src="https://avatars.githubusercontent.com/u/97728660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abrahamuller"><b>Abraham Muller</b></a><br><sub>&#64;abrahamuller</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td><sub>Bujumbura</sub></td>
@@ -1633,24 +1633,24 @@
 </tr>
 <tr>
 <td align="right">231</td>
+<td><a href="https://github.com/gudramakY"><img src="https://avatars.githubusercontent.com/u/275275502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gudramakY"><b>Gudra MakY</b></a><br><sub>&#64;gudramakY</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">7</td>
+<td><sub>Bujumbura</sub></td>
+</tr>
+<tr>
+<td align="right">232</td>
 <td><a href="https://github.com/Carmeldn"><img src="https://avatars.githubusercontent.com/u/122569022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carmeldn"><b>carmeldon</b></a><br><sub>&#64;Carmeldn</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Bujumbura-Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">232</td>
+<td align="right">233</td>
 <td><a href="https://github.com/farajampenda"><img src="https://avatars.githubusercontent.com/u/85098930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farajampenda"><b>farajampenda</b></a><br><sub>&#64;farajampenda</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">233</td>
-<td><a href="https://github.com/gudramakY"><img src="https://avatars.githubusercontent.com/u/275275502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gudramakY"><b>Gudra MakY</b></a><br><sub>&#64;gudramakY</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
 <td align="right">234</td>

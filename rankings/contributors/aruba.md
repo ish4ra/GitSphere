@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 22 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
+| 🟡 Provisional | **51** | 22 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
 
 </div>
 
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/lemonzests"><img src="https://avatars.githubusercontent.com/u/60851866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemonzests"><b>lemonzests</b></a><br><sub>&#64;lemonzests · 2 followers</sub></td>
+<td><a href="https://github.com/lemonzests"><img src="https://avatars.githubusercontent.com/u/60851866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemonzests"><b>lemonzests</b></a><br><sub>&#64;lemonzests · 3 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
 <td align="right">0</td>
@@ -367,6 +367,15 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/f3sa"><img src="https://avatars.githubusercontent.com/u/20438424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f3sa"><b>f3sa</b></a><br><sub>&#64;f3sa · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/ITSMKalpa"><img src="https://avatars.githubusercontent.com/u/84850734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ITSMKalpa"><b>BigDH75</b></a><br><sub>&#64;ITSMKalpa · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -375,7 +384,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Ridderstap"><img src="https://avatars.githubusercontent.com/u/32234118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ridderstap"><b>IamEdison87</b></a><br><sub>&#64;Ridderstap · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -384,7 +393,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/thiel3"><img src="https://avatars.githubusercontent.com/u/57898169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiel3"><b>Edwin Thiel</b></a><br><sub>&#64;thiel3 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -393,7 +402,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/7World297"><img src="https://avatars.githubusercontent.com/u/118866437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7World297"><b>RYAN KELLY</b></a><br><sub>&#64;7World297 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -402,7 +411,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/broskianoniem7-pixel"><img src="https://avatars.githubusercontent.com/u/286280167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broskianoniem7-pixel"><b>Liam</b></a><br><sub>&#64;broskianoniem7-pixel · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -411,7 +420,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/burgerdrunken"><img src="https://avatars.githubusercontent.com/u/293079077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burgerdrunken"><b>Drunken Burger</b></a><br><sub>&#64;burgerdrunken · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -420,7 +429,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/cdcaruba"><img src="https://avatars.githubusercontent.com/u/35869208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdcaruba"><b>Caribbean Data Challengers - Toon</b></a><br><sub>&#64;cdcaruba · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -429,7 +438,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/djkuyp"><img src="https://avatars.githubusercontent.com/u/87380858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djkuyp"><b>Daniel vd Kuyp</b></a><br><sub>&#64;djkuyp · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -438,7 +447,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/drunkenfisharuba"><img src="https://avatars.githubusercontent.com/u/295835298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drunkenfisharuba"><b>Drunken Fish Aruba</b></a><br><sub>&#64;drunkenfisharuba · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -447,7 +456,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/drunkentacos"><img src="https://avatars.githubusercontent.com/u/307081198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drunkentacos"><b>Drunken Tacos</b></a><br><sub>&#64;drunkentacos · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -456,8 +465,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/erwinras"><img src="https://avatars.githubusercontent.com/u/13416634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erwinras"><b>Erwin Ras</b></a><br><sub>&#64;erwinras · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/gwester-gamma"><img src="https://avatars.githubusercontent.com/u/323176320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gwester-gamma"><b>Giovanni Wester</b></a><br><sub>&#64;gwester-gamma · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -471,7 +489,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 129 of 156 discovered developers (27 awaiting measurement).
+- **Measured:** 135 of 156 discovered developers (21 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 20 in round 1.

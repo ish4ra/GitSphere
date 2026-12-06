@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 22 Nov 2026 | <a href="../../data/contributors/TO.json">JSON</a> |
+| 🟡 Provisional | **38** | 22 Nov 2026 | <a href="../../data/contributors/TO.json">JSON</a> |
 
 </div>
 
@@ -338,6 +338,33 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/mafileoj"><img src="https://avatars.githubusercontent.com/u/308177955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafileoj"><b>Joseph Mafileo</b></a><br><sub>&#64;mafileoj · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/manopeppa07"><img src="https://avatars.githubusercontent.com/u/315990420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manopeppa07"><b>Mano Peppa</b></a><br><sub>&#64;manopeppa07 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/marcodelinooo-spec"><img src="https://avatars.githubusercontent.com/u/280897878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcodelinooo-spec"><b>mzl</b></a><br><sub>&#64;marcodelinooo-spec · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -345,7 +372,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 101 of 117 discovered developers (16 awaiting measurement).
+- **Measured:** 106 of 117 discovered developers (11 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 13 of 29 in round 1.

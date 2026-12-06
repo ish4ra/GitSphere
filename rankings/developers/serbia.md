@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/djvelimir"><img src="https://avatars.githubusercontent.com/u/20823832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djvelimir"><b>Velimir Đurković</b></a><br><sub>&#64;djvelimir</sub></td>
-<td align="right"><b>10,998</b></td>
+<td align="right"><b>11,000</b></td>
 <td align="right">33</td>
 <td><sub>Novi Sad, Vojvodina, Serbia</sub></td>
 </tr>
@@ -1066,31 +1066,31 @@
 </tr>
 <tr>
 <td align="right">150</td>
+<td><a href="https://github.com/0xdeafbeef"><img src="https://avatars.githubusercontent.com/u/32823131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xdeafbeef"><b>Vladimir Petrzhikovskii</b></a><br><sub>&#64;0xdeafbeef</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">152</td>
+<td><sub>Belgrade</sub></td>
+</tr>
+<tr>
+<td align="right">151</td>
 <td><a href="https://github.com/yippee-ki-yay"><img src="https://avatars.githubusercontent.com/u/2213493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yippee-ki-yay"><b>Nenad Palinkasevic</b></a><br><sub>&#64;yippee-ki-yay</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">58</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><a href="https://github.com/fdundjer"><img src="https://avatars.githubusercontent.com/u/17405319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fdundjer"><b>Filip Dunđer</b></a><br><sub>&#64;fdundjer</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">15</td>
 <td><sub>Novi Sad</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/Jakobson1"><img src="https://avatars.githubusercontent.com/u/28657274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jakobson1"><b>Marko Jakobson</b></a><br><sub>&#64;Jakobson1</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">8</td>
 <td><sub>Belgrade,Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">153</td>
-<td><a href="https://github.com/0xdeafbeef"><img src="https://avatars.githubusercontent.com/u/32823131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xdeafbeef"><b>Vladimir Petrzhikovskii</b></a><br><sub>&#64;0xdeafbeef</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">152</td>
-<td><sub>Belgrade</sub></td>
 </tr>
 <tr>
 <td align="right">154</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/AE.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/AE.json">JSON</a> |
 
 </div>
 
@@ -108,21 +108,21 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ombharatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombharatiya/ai-system-design-guide"><b>ombharatiya/ai-system-design-guide</b></a><br><sub>AI system design guide for engineers building production AI systems and evals.</sub></td>
-<td align="right"><b>4,710</b></td>
-<td align="right">938</td>
+<td align="right"><b>4,734</b></td>
+<td align="right">943</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/robinebers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robinebers/openusage"><b>robinebers/openusage</b></a><br><sub>Burning through your subscriptions too fast? Paying for stuff you never use? Stop guessing. OpenUsage is free and open…</sub></td>
-<td align="right"><b>4,665</b></td>
-<td align="right">579</td>
+<td align="right"><b>4,682</b></td>
+<td align="right">583</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Gictorbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gictorbit/photoshopCClinux"><b>Gictorbit/photoshopCClinux</b></a><br><sub>Photoshop CC v19 installer for Gnu/Linux</sub></td>
-<td align="right"><b>4,528</b></td>
+<td align="right"><b>4,527</b></td>
 <td align="right">315</td>
 <td>Shell</td>
 </tr>

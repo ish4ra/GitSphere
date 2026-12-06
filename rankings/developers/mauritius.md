@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/eznix86"><img src="https://avatars.githubusercontent.com/u/26553194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eznix86"><b>Bruno Bernard</b></a><br><sub>&#64;eznix86</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">228</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -87,14 +87,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/MrSunshyne"><img src="https://avatars.githubusercontent.com/u/1721611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrSunshyne"><b>Sandeep Ramgolam</b></a><br><sub>&#64;MrSunshyne</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">198</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/wkhayrattee"><img src="https://avatars.githubusercontent.com/u/7369626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wkhayrattee"><b>Wasseem Khayrattee</b></a><br><sub>&#64;wkhayrattee</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">17</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/shaha-nah"><img src="https://avatars.githubusercontent.com/u/34187197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaha-nah"><b>Shahanah</b></a><br><sub>&#64;shaha-nah</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">32</td>
 <td><sub>Mauritius</sub></td>
 </tr>

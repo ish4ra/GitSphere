@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 03 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **37** | 03 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -266,6 +266,20 @@
 <td align="right">10</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/hedza06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hedza06/spring-boot-otp"><b>hedza06/spring-boot-otp</b></a><br><sub>Spring Boot OTP technique.</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">80</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/LOOT-RPG-v1.0"><b>RobertSkalko/LOOT-RPG-v1.0</b></a><br><sub>Kill bosses, get LOOT!</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">68</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -274,7 +288,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 130 stars; 35 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 117 stars; 37 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

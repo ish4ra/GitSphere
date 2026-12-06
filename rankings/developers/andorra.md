@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **497** | 26 Nov 2026 | <a href="../../data/developers/AD.json">JSON</a> |
+| 🟡 Provisional | **497** | 27 Nov 2026 | <a href="../../data/developers/AD.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/imnotquasar"><img src="https://avatars.githubusercontent.com/u/91174081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imnotquasar"><b>ImNotQuasar</b></a><br><sub>&#64;imnotquasar</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Andorra, Principality of Andorra</sub></td>
 </tr>
 <tr>
@@ -548,44 +548,44 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/pedro-seo"><img src="https://avatars.githubusercontent.com/u/8530142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedro-seo"><b>Pedro SEO</b></a><br><sub>&#64;pedro-seo</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">9</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/madeinchema"><img src="https://avatars.githubusercontent.com/u/26657998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madeinchema"><b>José María Verdú</b></a><br><sub>&#64;madeinchema</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">19</td>
 <td><sub>Andorra La Vella, Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/jcerdan"><img src="https://avatars.githubusercontent.com/u/532007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcerdan"><b>Jordi Cerdan</b></a><br><sub>&#64;jcerdan</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">14</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/AdrianMastronardi"><img src="https://avatars.githubusercontent.com/u/7809331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdrianMastronardi"><b>Adrian Mastronardi</b></a><br><sub>&#64;AdrianMastronardi</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">12</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/DiMiTriFrog"><img src="https://avatars.githubusercontent.com/u/38754548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiMiTriFrog"><b>DiMiTriFrog</b></a><br><sub>&#64;DiMiTriFrog</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">11</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/YaizaCano"><img src="https://avatars.githubusercontent.com/u/47102654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaizaCano"><b>Yaiza Cano Duarte</b></a><br><sub>&#64;YaizaCano</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">11</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/pedro-seo"><img src="https://avatars.githubusercontent.com/u/8530142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedro-seo"><b>Pedro SEO</b></a><br><sub>&#64;pedro-seo</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">9</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 <td align="right">107</td>
 <td><a href="https://github.com/insanerask77"><img src="https://avatars.githubusercontent.com/u/90782385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/insanerask77"><b>Rafa Madolell Vargas</b></a><br><sub>&#64;insanerask77</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

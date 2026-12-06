@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **60** | 02 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **62** | 03 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/uptrace"><b>uptrace/uptrace</b></a><br><sub>Open source APM: OpenTelemetry traces, metrics, and logs</sub></td>
-<td align="right"><b>4,322</b></td>
-<td align="right">223</td>
+<td align="right"><b>4,320</b></td>
+<td align="right">222</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -441,6 +441,20 @@
 <td align="right">35</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/cijic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cijic/phpmorphy"><b>cijic/phpmorphy</b></a><br><sub>phpMorphy - morphological analyzer library for Russian, English, German and Ukrainian languages.</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">42</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/madorin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madorin/matex"><b>madorin/matex</b></a><br><sub>PHP Mathematical expression parser and evaluator</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">37</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -449,7 +463,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 122 stars; 60 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 116 stars; 62 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

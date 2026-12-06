@@ -5,7 +5,7 @@
 "country": {"code":"NI","name":"Nicaragua","slug":"nicaragua"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":7,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":131,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":112,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1MDY3MDU1OA==","name":"FacebookBot","nameWithOwner":"miaru3d/FacebookBot","url":"https://github.com/miaru3d/FacebookBot","description":"A facebook bot to scrap, post, spam and more without the facebook API","stars":413,"forks":122,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2016-01-29T15:20:09Z","pushedAt":"2024-03-19T12:08:36Z","archived":false,"owner":{"login":"miaru3d","name":"Miaru3d","type":"User","url":"https://github.com/miaru3d","location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTA0OTU2MTM=","name":"getaltname","nameWithOwner":"franccesco/getaltname","url":"https://github.com/franccesco/getaltname","description":"Extract subdomains from SSL certificates in HTTPS sites.","stars":391,"forks":71,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2017-11-13T03:28:10Z","pushedAt":"2026-09-01T06:58:34Z","archived":false,"owner":{"login":"franccesco","name":"Franccesco Orozco","type":"User","url":"https://github.com/franccesco","location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-04"},
@@ -18,8 +18,8 @@
   {"rank":9,"id":"MDEwOlJlcG9zaXRvcnkyNzcxOTY1ODY=","name":"cargo_management","nameWithOwner":"AgileShift/cargo_management","url":"https://github.com/AgileShift/cargo_management","description":"ERPNext Cargo Management is a fully-fledged ERPNext solution designed for freight forwarding companies.","stars":132,"forks":89,"primaryLanguage":"Python","license":{"spdxId":"AGPL-3.0"},"createdAt":"2020-07-04T22:51:29Z","pushedAt":"2026-11-21T05:01:43Z","archived":false,"owner":{"login":"AgileShift","name":"Agile Shift","type":"Organization","url":"https://github.com/AgileShift","location":"Managua, Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":10,"id":"MDEwOlJlcG9zaXRvcnkyMzM2ODk4Ng==","name":"node-heroku-ssl-redirect","nameWithOwner":"paulomcnally/node-heroku-ssl-redirect","url":"https://github.com/paulomcnally/node-heroku-ssl-redirect","description":"Redirect users to the SSL version of your app. For ExpressJS running on Heroku","stars":131,"forks":16,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2014-08-26T22:29:10Z","pushedAt":"2023-01-06T13:28:12Z","archived":false,"owner":{"login":"paulomcnally","name":"Paulo McNally","type":"User","url":"https://github.com/paulomcnally","location":"Mangua, Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "8e1b5450435c8c96",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "3294b431755a47fa",
+"updatedAt": "2026-12-06T02:20:32.235Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-06T02:20:32.235Z"
 }

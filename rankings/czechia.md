@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/CZ.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/CZ.json">JSON</a> |
 
 </div>
 
@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/vslavik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vslavik/diff-pdf"><b>vslavik/diff-pdf</b></a><br><sub>A simple tool for visually comparing two PDF files</sub></td>
-<td align="right"><b>4,362</b></td>
-<td align="right">266</td>
+<td align="right"><b>4,366</b></td>
+<td align="right">267</td>
 <td>C++</td>
 </tr>
 <tr>

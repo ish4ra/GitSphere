@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 02 Dec 2026 | <a href="../data/RO.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/RO.json">JSON</a> |
 
 </div>
 
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/wmariuss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wmariuss/awesome-devops"><b>wmariuss/awesome-devops</b></a><br><sub>A curated list of awesome DevOps platforms, tools, practices and resources</sub></td>
 <td align="right"><b>4,478</b></td>
-<td align="right">1,082</td>
+<td align="right">1,087</td>
 <td>JavaScript</td>
 </tr>
 <tr>

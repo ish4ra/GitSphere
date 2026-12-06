@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Timtech4u"><img src="https://avatars.githubusercontent.com/u/11256481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timtech4u"><b>Timothy Olaleke</b></a><br><sub>&#64;Timtech4u</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>252</b></td>
 <td align="right">461</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -499,10 +499,10 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/leandreAlly"><img src="https://avatars.githubusercontent.com/u/78492995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandreAlly"><b>LEANDRE ALLY</b></a><br><sub>&#64;leandreAlly</sub></td>
+<td><a href="https://github.com/mourice-dev"><img src="https://avatars.githubusercontent.com/u/145772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourice-dev"><b>Nshuti Maurice</b></a><br><sub>&#64;mourice-dev</sub></td>
 <td align="right"><b>111</b></td>
-<td align="right">81</td>
-<td><sub>Rwanda,Kigali</sub></td>
+<td align="right">72</td>
+<td><sub>Rwanda, Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -513,10 +513,10 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/mourice-dev"><img src="https://avatars.githubusercontent.com/u/145772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourice-dev"><b>Nshuti Maurice</b></a><br><sub>&#64;mourice-dev</sub></td>
+<td><a href="https://github.com/leandreAlly"><img src="https://avatars.githubusercontent.com/u/78492995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandreAlly"><b>LEANDRE ALLY</b></a><br><sub>&#64;leandreAlly</sub></td>
 <td align="right"><b>110</b></td>
-<td align="right">71</td>
-<td><sub>Rwanda, Kigali</sub></td>
+<td align="right">81</td>
+<td><sub>Rwanda,Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
