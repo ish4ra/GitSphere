@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **431** | 27 Nov 2026 | <a href="../../data/developers/CV.json">JSON</a> |
+| 🟡 Provisional | **431** | 28 Nov 2026 | <a href="../../data/developers/CV.json">JSON</a> |
 
 </div>
 
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/jotap1101"><img src="https://avatars.githubusercontent.com/u/101819753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jotap1101"><b>João</b></a><br><sub>&#64;jotap1101</sub></td>
-<td align="right"><b>56</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">43</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/kaffonso"><img src="https://avatars.githubusercontent.com/u/75212367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaffonso"><b>Kenny Afonso</b></a><br><sub>&#64;kaffonso</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>41</b></td>
 <td align="right">40</td>
 <td><sub>São Vicente - Cabo Verde</sub></td>
 </tr>
@@ -627,14 +627,14 @@
 <td align="right">87</td>
 <td><a href="https://github.com/Lauro1"><img src="https://avatars.githubusercontent.com/u/66017879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lauro1"><b>Lauro Miranda</b></a><br><sub>&#64;Lauro1</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/Siqsuruq"><img src="https://avatars.githubusercontent.com/u/1771692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siqsuruq"><b>Maksym Zinchenko</b></a><br><sub>&#64;Siqsuruq</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Cape Verde</sub></td>
 </tr>
 <tr>

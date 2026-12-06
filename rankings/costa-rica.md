@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | 03 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **65** | 04 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -25,14 +25,14 @@
 <td align="right">1</td>
 <td><img src="https://github.com/glittercowboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glittercowboy/taches-cc-resources"><b>glittercowboy/taches-cc-resources</b></a><br><sub>A collection of my favorite custom Claude Code resources to make life easier.</sub></td>
 <td align="right"><b>1,986</b></td>
-<td align="right">394</td>
+<td align="right">393</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Alpaca"><b>Jeffser/Alpaca</b></a><br><sub>🦙 Local and online AI hub</sub></td>
 <td align="right"><b>1,670</b></td>
-<td align="right">153</td>
+<td align="right">152</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -81,14 +81,14 @@
 <td align="right">9</td>
 <td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Nocturne"><b>Jeffser/Nocturne</b></a><br><sub>🌙 The home for your music</sub></td>
 <td align="right"><b>465</b></td>
-<td align="right">41</td>
+<td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
-<td align="right"><b>447</b></td>
-<td align="right">46</td>
+<td align="right"><b>464</b></td>
+<td align="right">49</td>
 <td>—</td>
 </tr>
 <tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/fernando-skills"><b>Klerith/fernando-skills</b></a><br><sub>Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernando Herrera.</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">68</td>
 <td>Shell</td>
 </tr>
@@ -206,8 +206,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/glittercowboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glittercowboy/plugin-freedom-system"><b>glittercowboy/plugin-freedom-system</b></a><br><sub>AI-assisted JUCE plugin development system for MacOS by TÂCHES</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">73</td>
+<td align="right"><b>226</b></td>
+<td align="right">74</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -427,6 +427,55 @@
 <td align="right">17</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/JoanEsquivel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoanEsquivel/cypress-cucumber-boilerplate"><b>JoanEsquivel/cypress-cucumber-boilerplate</b></a><br><sub>Cypress.IO Project using Javascript and Cucumber to start automating E2E tests just cloning it and installing dependenc…</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">123</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/JaumeGelabert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaumeGelabert/agency-template"><b>JaumeGelabert/agency-template</b></a><br><sub>This repo is a NextJS, Tailwind, React template for agencies. Free. Open Source. Use this template to build your agency…</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">15</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/tropicalizacion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tropicalizacion/ferias"><b>tropicalizacion/ferias</b></a><br><sub>Sitio web con información de las ferias del agricultor en Costa Rica, en desarrollo por el TCU &quot;Tropicalización de la T…</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/improbabilidades.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/improbabilidades/proyecto"><b>improbabilidades/proyecto</b></a><br><sub>Proyecto de programación de IE0405 - Modelos Probabilísticos de Señales y Sistemas en 2025 - I</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">9</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/fabianabarca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabianabarca/kalouk-js"><b>fabianabarca/kalouk-js</b></a><br><sub>Componentes web para interactividad con contenidos de matemáticas y programación.</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/fabianabarca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabianabarca/kalouk-web"><b>fabianabarca/kalouk-web</b></a><br><sub>Servidor de Kalouk</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/fabianabarca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabianabarca/kalouk-mcp"><b>fabianabarca/kalouk-mcp</b></a><br><sub>Servidor de contexto de Kalouk para agentes de inteligencia artificial.</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -435,8 +484,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 58 attributed candidates are tracked.
-- 50 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 106 stars; 65 attributed candidates are tracked.
+- 40 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

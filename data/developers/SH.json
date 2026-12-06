@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":29,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":22,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjU3NTk2NjQx","login":"Gabegi","name":"Downloading","url":"https://github.com/Gabegi","avatarUrl":"https://avatars.githubusercontent.com/u/57596641?s=80&v=4","followers":27,"publicRepos":45,"location":"Cat Hill St Helena, Ascension and Tristan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"},
+  {"rank":1,"id":"MDQ6VXNlcjU3NTk2NjQx","login":"Gabegi","name":"Downloading","url":"https://github.com/Gabegi","avatarUrl":"https://avatars.githubusercontent.com/u/57596641?s=80&v=4","followers":27,"publicRepos":45,"location":"Cat Hill St Helena, Ascension and Tristan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
   {"rank":2,"id":"MDQ6VXNlcjI2MjA2MDUy","login":"tfnaves","name":"Thiago Naves","url":"https://github.com/tfnaves","avatarUrl":"https://avatars.githubusercontent.com/u/26206052?s=80&v=4","followers":19,"publicRepos":2,"location":"Prolongamento Rua Cerejeira s/n, Bairro São Luiz, Santa Helena - PR. Zip Code 85892-000..","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":3,"id":"U_kgDOBjwODQ","login":"HeyNicollasHey","name":"João Nicollas","url":"https://github.com/HeyNicollasHey","avatarUrl":"https://avatars.githubusercontent.com/u/104599053?s=80&v=4","followers":8,"publicRepos":55,"location":"Santa Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":4,"id":"U_kgDOBdlmjg","login":"iuriapereira","name":"Iuri Almeida Pereira","url":"https://github.com/iuriapereira","avatarUrl":"https://avatars.githubusercontent.com/u/98133646?s=80&v=4","followers":4,"publicRepos":19,"location":"Santa Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
@@ -37,8 +37,8 @@
   {"rank":28,"id":"U_kgDODp61Uw","login":"nandiiinhooo1","name":"Henrique Cunha","url":"https://github.com/nandiiinhooo1","avatarUrl":"https://avatars.githubusercontent.com/u/245282131?s=80&v=4","followers":0,"publicRepos":0,"location":"www.google.com/maps/place/Santa+Helena,+Contagem+-+MG/@-19.9508228,-44.2918123,11z/data=!4m6!3m5!1s0xa6eab30ffd0005:0x3…","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05"},
   {"rank":29,"id":"MDQ6VXNlcjQ5MzYwNzcy","login":"Syldarine","name":"Syl","url":"https://github.com/Syldarine","avatarUrl":"https://avatars.githubusercontent.com/u/49360772?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Helena, St. Helena","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "9095ecdc1fafd34b",
-"updatedAt": "2026-12-05T11:17:53.659Z",
-"verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-05T11:17:53.659Z"
+"contentHash": "511824c55f7c0a9a",
+"updatedAt": "2026-12-06T19:58:35.882Z",
+"verifiedOn": "2026-11-30",
+"generatedAt": "2026-12-06T19:58:35.882Z"
 }

@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/adilkhash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adilkhash/Data-Engineering-HowTo"><b>adilkhash/Data-Engineering-HowTo</b></a><br><sub>A list of useful resources to learn Data Engineering from scratch</sub></td>
-<td align="right"><b>4,053</b></td>
+<td align="right"><b>4,054</b></td>
 <td align="right">575</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/asm"><b>0xAX/asm</b></a><br><sub>Learning assembly for Linux x86&#95;64</sub></td>
-<td align="right"><b>3,677</b></td>
+<td align="right"><b>3,678</b></td>
 <td align="right">393</td>
 <td>Shell</td>
 </tr>
@@ -73,49 +73,49 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/fnc12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fnc12/sqlite_orm"><b>fnc12/sqlite&#95;orm</b></a><br><sub>❤️ SQLite ORM light header only library for modern C++</sub></td>
-<td align="right"><b>2,703</b></td>
-<td align="right">342</td>
+<td align="right"><b>2,704</b></td>
+<td align="right">341</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/go-algorithms"><b>0xAX/go-algorithms</b></a><br><sub>Algorithms and data structures for golang</sub></td>
-<td align="right"><b>1,950</b></td>
+<td align="right"><b>1,949</b></td>
 <td align="right">356</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/HmnDev-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HmnDev-Tech/shevery"><b>HmnDev-Tech/shevery</b></a><br><sub>Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.</sub></td>
+<td align="right"><b>1,864</b></td>
+<td align="right">77</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/roxy-wi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roxy-wi/roxy-wi"><b>roxy-wi/roxy-wi</b></a><br><sub>Web interface for managing Haproxy, Nginx, Apache and Keepalived servers</sub></td>
-<td align="right"><b>1,839</b></td>
+<td align="right"><b>1,838</b></td>
 <td align="right">286</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">11</td>
-<td><img src="https://github.com/HmnDev-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HmnDev-Tech/shevery"><b>HmnDev-Tech/shevery</b></a><br><sub>Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.</sub></td>
-<td align="right"><b>1,836</b></td>
-<td align="right">75</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">12</td>
 <td><img src="https://github.com/kefir500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kefir500/apk-editor-studio"><b>kefir500/apk-editor-studio</b></a><br><sub>Powerful yet easy to use APK editor for PC and Mac.</sub></td>
-<td align="right"><b>1,713</b></td>
+<td align="right"><b>1,716</b></td>
 <td align="right">207</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/bivlked.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bivlked/amneziawg-installer"><b>bivlked/amneziawg-installer</b></a><br><sub>Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that bloc…</sub></td>
-<td align="right"><b>1,659</b></td>
+<td align="right"><b>1,672</b></td>
 <td align="right">124</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/app"><b>raindropio/app</b></a><br><sub>Source code of web app and browser extensions</sub></td>
-<td align="right"><b>1,638</b></td>
+<td align="right"><b>1,643</b></td>
 <td align="right">176</td>
 <td>JavaScript</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/cyrealtype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyrealtype/Lora-Cyrillic"><b>cyrealtype/Lora-Cyrillic</b></a><br><sub>Lora – opensource Variable text typeface</sub></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>505</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/amirassov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirassov/kaggle-imaterialist"><b>amirassov/kaggle-imaterialist</b></a><br><sub>The First Place Solution of Kaggle iMaterialist (Fashion) 2019 at FGVC6</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">117</td>
 <td>Python</td>
 </tr>
@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/mduisenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mduisenov/GrokkingAlgorithms"><b>mduisenov/GrokkingAlgorithms</b></a><br><sub>java samples of Grokking Algorithm book by Aditya Y. Bhargava</sub></td>
 <td align="right"><b>462</b></td>
-<td align="right">168</td>
+<td align="right">169</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/hexletguides.github.io"><b>Hexlet/hexletguides.github.io</b></a> <sub>archived</sub><br><sub>Hexlet Guides</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>433</b></td>
 <td align="right">154</td>
 <td>SCSS</td>
 </tr>

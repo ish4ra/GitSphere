@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **404** | 27 Nov 2026 | <a href="../../data/developers/MU.json">JSON</a> |
+| 🟡 Provisional | **404** | 28 Nov 2026 | <a href="../../data/developers/MU.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ</sub></td>
-<td align="right"><b>723</b></td>
+<td align="right"><b>724</b></td>
 <td align="right">455</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/marclamberti"><img src="https://avatars.githubusercontent.com/u/6460539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marclamberti"><b>Marc Lamberti</b></a><br><sub>&#64;marclamberti</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>631</b></td>
 <td align="right">49</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/thatstraw"><img src="https://avatars.githubusercontent.com/u/61482810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thatstraw"><b>Traw</b></a><br><sub>&#64;thatstraw</sub></td>
 <td align="right"><b>589</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/EdgarEldy"><img src="https://avatars.githubusercontent.com/u/26207338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarEldy"><b>EDGAR MUHAMYANGABO</b></a><br><sub>&#64;EdgarEldy</sub></td>
 <td align="right"><b>79</b></td>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -303,17 +303,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/nyashaChiza"><img src="https://avatars.githubusercontent.com/u/32567407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyashaChiza"><b>Nyasha Chizampeni</b></a><br><sub>&#64;nyashaChiza</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">106</td>
+<td><sub>Port Louis, Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/johanleroch"><img src="https://avatars.githubusercontent.com/u/7213352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johanleroch"><b>Johan le Roch</b></a><br><sub>&#64;johanleroch</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">7</td>
 <td><sub>Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/nyashaChiza"><img src="https://avatars.githubusercontent.com/u/32567407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyashaChiza"><b>Nyasha Chizampeni</b></a><br><sub>&#64;nyashaChiza</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">105</td>
-<td><sub>Port Louis, Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -508,7 +508,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/xeonnux"><img src="https://avatars.githubusercontent.com/u/80192120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeonnux"><b>Fabrice Madre</b></a><br><sub>&#64;xeonnux</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>

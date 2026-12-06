@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **215** | 27 Nov 2026 | <a href="../../data/developers/TL.json">JSON</a> |
+| 🟡 Provisional | **215** | 28 Nov 2026 | <a href="../../data/developers/TL.json">JSON</a> |
 
 </div>
 
@@ -228,7 +228,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/juliaomartins"><img src="https://avatars.githubusercontent.com/u/240831788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliaomartins"><b>Julião Martins</b></a><br><sub>&#64;juliaomartins</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <td align="right">69</td>
 <td><a href="https://github.com/Odoly23"><img src="https://avatars.githubusercontent.com/u/213057228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Odoly23"><b>Onósio Aleixo da Conceição</b></a><br><sub>&#64;Odoly23</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">22</td>
+<td align="right">25</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>

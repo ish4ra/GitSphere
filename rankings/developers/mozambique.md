@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 27 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
+| 🟡 Provisional | **402** | 28 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
 
 </div>
 
@@ -452,7 +452,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/Unesio-Severino"><img src="https://avatars.githubusercontent.com/u/31408474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unesio-Severino"><b>Unesio Severino</b></a><br><sub>&#64;Unesio-Severino</sub></td>
 <td align="right"><b>37</b></td>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><sub>Mozambique,Beira</sub></td>
 </tr>
 <tr>
@@ -674,23 +674,23 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/enoqueJonas"><img src="https://avatars.githubusercontent.com/u/76396858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enoqueJonas"><b>Enoque Macanda</b></a><br><sub>&#64;enoqueJonas</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">90</td>
-<td><sub>Maputo, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/CesarinoNhabangue"><img src="https://avatars.githubusercontent.com/u/145037953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CesarinoNhabangue"><b>Cesarino Teodoro Nhabangue Júnior</b></a><br><sub>&#64;CesarinoNhabangue</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">24</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/iamzjohn"><img src="https://avatars.githubusercontent.com/u/20513587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamzjohn"><b>zJohn</b></a><br><sub>&#64;iamzjohn</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">15</td>
+<td><sub>Maputo, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/enoqueJonas"><img src="https://avatars.githubusercontent.com/u/76396858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enoqueJonas"><b>Enoque Macanda</b></a><br><sub>&#64;enoqueJonas</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">90</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>

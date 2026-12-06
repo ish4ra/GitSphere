@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/BR.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/BR.json">JSON</a> |
 
 </div>
 
@@ -591,23 +591,23 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/PerformanC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PerformanC/ReZygisk"><b>PerformanC/ReZygisk</b></a><br><sub>Transparent implementation of Zygisk.</sub></td>
-<td align="right"><b>4,200</b></td>
-<td align="right">405</td>
+<td align="right"><b>4,209</b></td>
+<td align="right">406</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/andersao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersao/l5-repository"><b>andersao/l5-repository</b></a><br><sub>Laravel 5 - Repositories to abstract the database layer</sub></td>
-<td align="right"><b>4,193</b></td>
-<td align="right">875</td>
-<td>PHP</td>
+<td><img src="https://github.com/gustavoguanabara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara/javascript"><b>gustavoguanabara/javascript</b></a><br><sub>Curso de JavaScript</sub></td>
+<td align="right"><b>4,203</b></td>
+<td align="right">580</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/gustavoguanabara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara/javascript"><b>gustavoguanabara/javascript</b></a><br><sub>Curso de JavaScript</sub></td>
-<td align="right"><b>4,180</b></td>
-<td align="right">580</td>
-<td>HTML</td>
+<td><img src="https://github.com/andersao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersao/l5-repository"><b>andersao/l5-repository</b></a><br><sub>Laravel 5 - Repositories to abstract the database layer</sub></td>
+<td align="right"><b>4,192</b></td>
+<td align="right">875</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -619,64 +619,64 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/DamascenoRafael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DamascenoRafael/reminders-menubar"><b>DamascenoRafael/reminders-menubar</b></a><br><sub>Simple macOS menu bar application to view and interact with reminders. Developed with SwiftUI and using Apple Reminders…</sub></td>
-<td align="right"><b>4,030</b></td>
-<td align="right">181</td>
+<td align="right"><b>4,031</b></td>
+<td align="right">180</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/JoasASantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoasASantos/OSCE3-Complete-Guide"><b>JoasASantos/OSCE3-Complete-Guide</b></a><br><sub>OSWE, OSEP, OSED, OSEE</sub></td>
-<td align="right"><b>4,008</b></td>
+<td align="right"><b>4,009</b></td>
 <td align="right">800</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/ran-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ran-j/PS2Recomp"><b>ran-j/PS2Recomp</b></a><br><sub>Playstation 2 Static Recompiler &amp; Runtime Tool to make native PC ports</sub></td>
-<td align="right"><b>3,946</b></td>
-<td align="right">273</td>
+<td align="right"><b>3,955</b></td>
+<td align="right">277</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/strelov1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/strelov1/freehire"><b>strelov1/freehire</b></a><br><sub>freehire — the open-source search engine for job seekers</sub></td>
-<td align="right"><b>3,865</b></td>
-<td align="right">412</td>
+<td align="right"><b>3,878</b></td>
+<td align="right">418</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/daltonmenezes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daltonmenezes/aura-theme"><b>daltonmenezes/aura-theme</b></a><br><sub>✨ A beautiful dark theme for your favorite apps.</sub></td>
-<td align="right"><b>3,834</b></td>
+<td align="right"><b>3,835</b></td>
 <td align="right">183</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/leandromoreira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leandromoreira/cdn-up-and-running"><b>leandromoreira/cdn-up-and-running</b></a><br><sub>CDN Up and Running - Building a CDN from Scratch to Learn about CDN, Nginx, Lua, Prometheus, Grafana, Load balancing, a…</sub></td>
-<td align="right"><b>3,719</b></td>
+<td align="right"><b>3,720</b></td>
 <td align="right">239</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/nullptrlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nullptrlabs/pgmodeler"><b>nullptrlabs/pgmodeler</b></a><br><sub>Open-source data modeling tool designed for PostgreSQL. No more typing DDL commands. Let pgModeler do the work for you!</sub></td>
-<td align="right"><b>3,666</b></td>
-<td align="right">446</td>
+<td align="right"><b>3,667</b></td>
+<td align="right">447</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/filipecalegario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipecalegario/awesome-generative-ai"><b>filipecalegario/awesome-generative-ai</b></a><br><sub>A curated list of Generative AI tools, works, models, and references</sub></td>
 <td align="right"><b>3,583</b></td>
-<td align="right">1,020</td>
+<td align="right">1,032</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/wppconnect-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wppconnect-team/wppconnect"><b>wppconnect-team/wppconnect</b></a><br><sub>WhatsApp Web automation library for Node.js and TypeScript. Manage sessions, send and receive messages, handle media an…</sub></td>
-<td align="right"><b>3,555</b></td>
-<td align="right">601</td>
+<td align="right"><b>3,554</b></td>
+<td align="right">600</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -690,27 +690,27 @@
 <td align="right">96</td>
 <td><img src="https://github.com/bdlukaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bdlukaa/fluent_ui"><b>bdlukaa/fluent&#95;ui</b></a><br><sub>Microsoft&#39;s WinUI3 in Flutter.</sub></td>
 <td align="right"><b>3,482</b></td>
-<td align="right">513</td>
+<td align="right">512</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/dirtycow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dirtycow/dirtycow.github.io"><b>dirtycow/dirtycow.github.io</b></a><br><sub>Dirty COW</sub></td>
-<td align="right"><b>3,474</b></td>
+<td align="right"><b>3,475</b></td>
 <td align="right">909</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/michelpereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelpereira/awesome-open-source-games"><b>michelpereira/awesome-open-source-games</b></a><br><sub>Collection of Games that have the source code available on GitHub</sub></td>
-<td align="right"><b>3,467</b></td>
-<td align="right">329</td>
+<td align="right"><b>3,472</b></td>
+<td align="right">333</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/nidorx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nidorx/matcaps"><b>nidorx/matcaps</b></a><br><sub>Huge library of matcap PNG textures organized by color</sub></td>
-<td align="right"><b>3,412</b></td>
+<td align="right"><b>3,413</b></td>
 <td align="right">288</td>
 <td>JavaScript</td>
 </tr>
@@ -718,7 +718,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/talyssonoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talyssonoc/node-api-boilerplate"><b>talyssonoc/node-api-boilerplate</b></a><br><sub>DDD/Clean Architecture inspired boilerplate for Node web APIs</sub></td>
 <td align="right"><b>3,356</b></td>
-<td align="right">524</td>
+<td align="right">525</td>
 <td>TypeScript</td>
 </tr>
 </tbody>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | 22 Nov 2026 | <a href="../../data/contributors/GL.json">JSON</a> |
+| 🟡 Provisional | **44** | 22 Nov 2026 | <a href="../../data/contributors/GL.json">JSON</a> |
 
 </div>
 
@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka · 1,241 followers</sub></td>
+<td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka · 1,243 followers</sub></td>
 <td align="right"><b>898</b></td>
 <td align="right">753</td>
 <td align="right">73</td>
@@ -410,6 +410,15 @@
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/573f4nm4r71-wq"><img src="https://avatars.githubusercontent.com/u/267283581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/573f4nm4r71-wq"><b>Stefan</b></a><br><sub>&#64;573f4nm4r71-wq · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -417,7 +426,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 129 of 163 discovered developers (34 awaiting measurement).
+- **Measured:** 132 of 163 discovered developers (31 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 36 in round 1.

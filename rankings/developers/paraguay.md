@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **413** | 27 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
+| 🟡 Provisional | **413** | 28 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/PavelDoGreat"><img src="https://avatars.githubusercontent.com/u/24439787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PavelDoGreat"><b>Pavel Dobryakov</b></a><br><sub>&#64;PavelDoGreat</sub></td>
-<td align="right"><b>1,374</b></td>
+<td align="right"><b>1,375</b></td>
 <td align="right">5</td>
 <td><sub>Cosmos</sub></td>
 </tr>
@@ -275,31 +275,31 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanhuttemann"><b>Juan Hüttemann</b></a><br><sub>&#64;juanhuttemann</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">65</td>
+<td><sub>Asunción, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/cmelgarejo"><img src="https://avatars.githubusercontent.com/u/2163649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmelgarejo"><b>Christian Melgarejo</b></a><br><sub>&#64;cmelgarejo</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">108</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanhuttemann"><b>Juan Hüttemann</b></a><br><sub>&#64;juanhuttemann</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">65</td>
-<td><sub>Asunción, Paraguay</sub></td>
-</tr>
-<tr>
 <td align="right">39</td>
-<td><a href="https://github.com/aVolpe"><img src="https://avatars.githubusercontent.com/u/1097701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aVolpe"><b>Arturo Volpe</b></a><br><sub>&#64;aVolpe</sub></td>
+<td><a href="https://github.com/zot24"><img src="https://avatars.githubusercontent.com/u/678498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zot24"><b>zot24</b></a><br><sub>&#64;zot24</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">93</td>
-<td><sub>Asunción, Paraguay</sub></td>
+<td align="right">91</td>
+<td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/zot24"><img src="https://avatars.githubusercontent.com/u/678498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zot24"><b>zot24</b></a><br><sub>&#64;zot24</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">91</td>
-<td><sub>Asuncion, Paraguay</sub></td>
+<td><a href="https://github.com/aVolpe"><img src="https://avatars.githubusercontent.com/u/1097701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aVolpe"><b>Arturo Volpe</b></a><br><sub>&#64;aVolpe</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">93</td>
+<td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -382,7 +382,7 @@
 <td align="right">52</td>
 <td><a href="https://github.com/rparrapy"><img src="https://avatars.githubusercontent.com/u/742097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rparrapy"><b>Rodrigo Parra</b></a><br><sub>&#64;rparrapy</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
@@ -422,16 +422,16 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/alefq"><img src="https://avatars.githubusercontent.com/u/1305312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alefq"><b>Ale Feltes Quenhan</b></a><br><sub>&#64;alefq</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">77</td>
+<td><a href="https://github.com/everdaniel"><img src="https://avatars.githubusercontent.com/u/218794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/everdaniel"><b>Ever Daniel Barreto</b></a><br><sub>&#64;everdaniel</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">170</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/everdaniel"><img src="https://avatars.githubusercontent.com/u/218794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/everdaniel"><b>Ever Daniel Barreto</b></a><br><sub>&#64;everdaniel</sub></td>
+<td><a href="https://github.com/alefq"><img src="https://avatars.githubusercontent.com/u/1305312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alefq"><b>Ale Feltes Quenhan</b></a><br><sub>&#64;alefq</sub></td>
 <td align="right"><b>61</b></td>
-<td align="right">170</td>
+<td align="right">77</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>

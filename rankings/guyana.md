@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/LUCKYS1NGHH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell"><b>LUCKYS1NGHH/ChillPill-Shell</b></a><br><sub>A Lightweight and feature-rich dynamic pill bar made for No Dedicated GPU machines for Hyprland</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">25</td>
+<td align="right"><b>242</b></td>
+<td align="right">26</td>
 <td>QML</td>
 </tr>
 <tr>
@@ -58,7 +58,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 149 stars; 4 attributed candidates are tracked.
-- 116 multi-repository owners are queued for expansion.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

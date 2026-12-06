@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/BG.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/BG.json">JSON</a> |
 
 </div>
 
@@ -115,42 +115,42 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/projectile"><b>bbatsov/projectile</b></a><br><sub>Project Interaction Library for Emacs</sub></td>
-<td align="right"><b>4,255</b></td>
-<td align="right">591</td>
+<td align="right"><b>4,257</b></td>
+<td align="right">592</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/shanalikhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanalikhan/code-settings-sync"><b>shanalikhan/code-settings-sync</b></a><br><sub>🌴💪 Synchronize your Visual Studio Code Settings Across Multiple Machines using GitHub GIST 💪🌴</sub></td>
-<td align="right"><b>4,096</b></td>
-<td align="right">433</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/clojure-style-guide"><b>bbatsov/clojure-style-guide</b></a><br><sub>A community coding style guide for the Clojure programming language</sub></td>
-<td align="right"><b>4,096</b></td>
+<td align="right"><b>4,097</b></td>
 <td align="right">281</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">16</td>
+<td><img src="https://github.com/shanalikhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanalikhan/code-settings-sync"><b>shanalikhan/code-settings-sync</b></a><br><sub>🌴💪 Synchronize your Visual Studio Code Settings Across Multiple Machines using GitHub GIST 💪🌴</sub></td>
+<td align="right"><b>4,094</b></td>
+<td align="right">435</td>
+<td>TypeScript</td>
+</tr>
+<tr>
 <td align="right">17</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/ESPAsyncWebServer"><b>me-no-dev/ESPAsyncWebServer</b></a> <sub>archived</sub><br><sub>Async Web Server for ESP8266 and ESP32</sub></td>
-<td align="right"><b>4,045</b></td>
-<td align="right">1,391</td>
+<td align="right"><b>4,044</b></td>
+<td align="right">1,392</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/sebaxakerhtc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebaxakerhtc/rdpwrap.ini"><b>sebaxakerhtc/rdpwrap.ini</b></a><br><sub>RDPWrap.ini for RDP Wrapper Library by Stas&#39;M</sub></td>
-<td align="right"><b>3,983</b></td>
+<td align="right"><b>3,990</b></td>
 <td align="right">869</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nakov/Practical-Cryptography-for-Developers-Book"><b>nakov/Practical-Cryptography-for-Developers-Book</b></a><br><sub>Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key…</sub></td>
-<td align="right"><b>3,850</b></td>
+<td align="right"><b>3,854</b></td>
 <td align="right">471</td>
 <td>CSS</td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/microweber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/microweber/microweber"><b>microweber/microweber</b></a><br><sub>Drag and Drop Website Builder and CMS with E-commerce</sub></td>
-<td align="right"><b>3,441</b></td>
+<td align="right"><b>3,440</b></td>
 <td align="right">934</td>
 <td>HTML</td>
 </tr>
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/telerik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telerik/kendo-ui-core"><b>telerik/kendo-ui-core</b></a><br><sub>An HTML5, jQuery-based widget library for building modern web apps.</sub></td>
 <td align="right"><b>2,582</b></td>
-<td align="right">1,869</td>
+<td align="right">1,870</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/wave-share"><b>ggerganov/wave-share</b></a><br><sub>Serverless, peer-to-peer, local file sharing through sound</sub></td>
-<td align="right"><b>2,313</b></td>
+<td align="right"><b>2,314</b></td>
 <td align="right">147</td>
 <td>C++</td>
 </tr>
@@ -241,14 +241,14 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/radi-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radi-cho/awesome-gpt4"><b>radi-cho/awesome-gpt4</b></a><br><sub>A curated list of prompts, tools, and resources regarding the GPT-4 language model.</sub></td>
-<td align="right"><b>2,233</b></td>
+<td align="right"><b>2,232</b></td>
 <td align="right">137</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Tavris1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tavris1/ComfyUI-Easy-Install"><b>Tavris1/ComfyUI-Easy-Install</b></a><br><sub>One-click Portable ComfyUI with EZi Desktop - install, manage and customize ComfyUI in one place. 🔹 Nvidia GPU support…</sub></td>
-<td align="right"><b>2,151</b></td>
+<td align="right"><b>2,157</b></td>
 <td align="right">193</td>
 <td>PowerShell</td>
 </tr>
@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/gsamokovarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamokovarov/jump"><b>gsamokovarov/jump</b></a><br><sub>Jump helps you navigate faster by learning your habits. ✌️</sub></td>
 <td align="right"><b>1,950</b></td>
-<td align="right">65</td>
+<td align="right">64</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -284,20 +284,20 @@
 <td align="right">38</td>
 <td><img src="https://github.com/selfrefactor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selfrefactor/rambda"><b>selfrefactor/rambda</b></a><br><sub>Typescript focused FP library similar to Remeda and Ramda</sub></td>
 <td align="right"><b>1,759</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/ivaylokenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivaylokenov/MyTested.AspNetCore.Mvc"><b>ivaylokenov/MyTested.AspNetCore.Mvc</b></a><br><sub>Fluent testing library for ASP.NET Core MVC.</sub></td>
-<td align="right"><b>1,709</b></td>
-<td align="right">173</td>
+<td align="right"><b>1,708</b></td>
+<td align="right">174</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/asteasolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asteasolutions/zod-to-openapi"><b>asteasolutions/zod-to-openapi</b></a><br><sub>A library that generates OpenAPI (Swagger) docs from Zod schemas</sub></td>
-<td align="right"><b>1,635</b></td>
+<td align="right"><b>1,636</b></td>
 <td align="right">109</td>
 <td>TypeScript</td>
 </tr>
@@ -312,7 +312,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/htmlburger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htmlburger/carbon-fields"><b>htmlburger/carbon-fields</b></a><br><sub>WordPress Custom Fields Library ✨</sub></td>
 <td align="right"><b>1,541</b></td>
-<td align="right">257</td>
+<td align="right">258</td>
 <td>PHP</td>
 </tr>
 <tr>

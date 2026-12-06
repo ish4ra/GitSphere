@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/TH.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/TH.json">JSON</a> |
 
 </div>
 
@@ -74,56 +74,56 @@
 <td align="right">8</td>
 <td><img src="https://github.com/claraverse-space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/claraverse-space/ClaraVerse"><b>claraverse-space/ClaraVerse</b></a><br><sub>Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm,…</sub></td>
 <td align="right"><b>3,901</b></td>
-<td align="right">438</td>
+<td align="right">439</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/parnurzeal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/parnurzeal/gorequest"><b>parnurzeal/gorequest</b></a><br><sub>GoRequest -- Simplified HTTP client ( inspired by nodejs SuperAgent )</sub></td>
 <td align="right"><b>3,507</b></td>
-<td align="right">417</td>
+<td align="right">416</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/waf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waf/CSharpRepl"><b>waf/CSharpRepl</b></a><br><sub>A command line C# REPL with syntax highlighting – explore the language, libraries and nuget packages interactively.</sub></td>
-<td align="right"><b>3,369</b></td>
+<td align="right"><b>3,370</b></td>
 <td align="right">125</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/plugin87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plugin87/ux-ui-agent-skills"><b>plugin87/ux-ui-agent-skills</b></a><br><sub>Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 des…</sub></td>
-<td align="right"><b>3,272</b></td>
-<td align="right">319</td>
+<td align="right"><b>3,290</b></td>
+<td align="right">320</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/signintech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/signintech/gopdf"><b>signintech/gopdf</b></a><br><sub>A simple library for generating PDF written in Go lang</sub></td>
-<td align="right"><b>2,945</b></td>
+<td align="right"><b>2,946</b></td>
 <td align="right">310</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/roylee0704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roylee0704/react-flexbox-grid"><b>roylee0704/react-flexbox-grid</b></a><br><sub>A set of React components implementing flexboxgrid with the power of CSS Modules.</sub></td>
-<td align="right"><b>2,907</b></td>
+<td align="right"><b>2,906</b></td>
 <td align="right">201</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/blutter"><b>worawit/blutter</b></a><br><sub>Flutter Mobile Application Reverse Engineering Tool</sub></td>
-<td align="right"><b>2,852</b></td>
+<td align="right"><b>2,862</b></td>
 <td align="right">408</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unity3d"><b>insthync/awesome-unity3d</b></a><br><sub>A categorized collection of awesome opensource unity3d repos</sub></td>
-<td align="right"><b>2,755</b></td>
-<td align="right">294</td>
+<td align="right"><b>2,754</b></td>
+<td align="right">301</td>
 <td>—</td>
 </tr>
 <tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/IlyaRice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IlyaRice/RAG-Challenge-2"><b>IlyaRice/RAG-Challenge-2</b></a><br><sub>Implementation of my RAG system that won all categories in Enterprise RAG Challenge 2</sub></td>
-<td align="right"><b>2,476</b></td>
-<td align="right">497</td>
+<td align="right"><b>2,479</b></td>
+<td align="right">496</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/zoonooz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zoonooz/ZFDragableModalTransition"><b>zoonooz/ZFDragableModalTransition</b></a><br><sub>Custom animation transition for present modal view controller</sub></td>
-<td align="right"><b>2,437</b></td>
+<td align="right"><b>2,436</b></td>
 <td align="right">299</td>
 <td>Objective-C</td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/kittinan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kittinan/spotify-github-profile"><b>kittinan/spotify-github-profile</b></a><br><sub>Show your Spotify playing on your Github profile</sub></td>
-<td align="right"><b>2,291</b></td>
+<td align="right"><b>2,294</b></td>
 <td align="right">893</td>
 <td>Python</td>
 </tr>
@@ -185,14 +185,14 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/reverse-shell"><b>lukechilds/reverse-shell</b></a><br><sub>Reverse Shell as a Service</sub></td>
-<td align="right"><b>2,077</b></td>
+<td align="right"><b>2,078</b></td>
 <td align="right">248</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/dockerpi"><b>lukechilds/dockerpi</b></a><br><sub>A Virtualised Raspberry Pi inside a Docker image</sub></td>
-<td align="right"><b>2,046</b></td>
+<td align="right"><b>2,045</b></td>
 <td align="right">217</td>
 <td>Dockerfile</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/BluetoothSPPLibrary"><b>akexorcist/BluetoothSPPLibrary</b></a> <sub>archived</sub><br><sub>&#91;UNMAINTAINED&#93;&#91;Android&#93; Bluetooth Serial Port Profile which comfortable to developer application to communication with…</sub></td>
-<td align="right"><b>1,700</b></td>
+<td align="right"><b>1,699</b></td>
 <td align="right">561</td>
 <td>Java</td>
 </tr>
@@ -241,15 +241,15 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/dtinth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dtinth/superwhite"><b>dtinth/superwhite</b></a><br><sub>display a very bright white color on HDR-enabled displays</sub></td>
-<td align="right"><b>1,648</b></td>
+<td align="right"><b>1,649</b></td>
 <td align="right">32</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unreal"><b>insthync/awesome-unreal</b></a><br><sub>A categorized collection of awesome opensource Unreal Engine 4 and 5 repos</sub></td>
-<td align="right"><b>1,642</b></td>
-<td align="right">141</td>
+<td align="right"><b>1,641</b></td>
+<td align="right">144</td>
 <td>—</td>
 </tr>
 <tr>

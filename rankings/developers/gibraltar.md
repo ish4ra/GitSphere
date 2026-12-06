@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **272** | 27 Nov 2026 | <a href="../../data/developers/GI.json">JSON</a> |
+| 🟡 Provisional | **272** | 28 Nov 2026 | <a href="../../data/developers/GI.json">JSON</a> |
 
 </div>
 
@@ -492,233 +492,233 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/JoeJacques"><img src="https://avatars.githubusercontent.com/u/55589750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoeJacques"><b>JoeJacques</b></a><br><sub>&#64;JoeJacques</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">14</td>
-<td><sub>Gibraltar</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/Nocchi66"><img src="https://avatars.githubusercontent.com/u/154032639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nocchi66"><b>Nocchi66</b></a><br><sub>&#64;Nocchi66</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/mortyflex"><img src="https://avatars.githubusercontent.com/u/30834015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortyflex"><b>Mohamed A</b></a><br><sub>&#64;mortyflex</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">11</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/JPMM-2"><img src="https://avatars.githubusercontent.com/u/84038900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JPMM-2"><b>JPMM</b></a><br><sub>&#64;JPMM-2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/ankeorum"><img src="https://avatars.githubusercontent.com/u/48059874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ankeorum"><b>Gonzalo López</b></a><br><sub>&#64;ankeorum</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/petetodo"><img src="https://avatars.githubusercontent.com/u/22815100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petetodo"><b>petetodo</b></a><br><sub>&#64;petetodo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/tamasbrandstadter"><img src="https://avatars.githubusercontent.com/u/25350404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamasbrandstadter"><b>dr. Brandstädter Tamás</b></a><br><sub>&#64;tamasbrandstadter</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Ahidlop"><img src="https://avatars.githubusercontent.com/u/145803894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahidlop"><b>Ahidlop</b></a><br><sub>&#64;Ahidlop</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/CSimpiFoN"><img src="https://avatars.githubusercontent.com/u/35144906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CSimpiFoN"><b>Tamas Juhasz</b></a><br><sub>&#64;CSimpiFoN</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/diguiding"><img src="https://avatars.githubusercontent.com/u/4996852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diguiding"><b>Stef</b></a><br><sub>&#64;diguiding</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/ZedsArcade"><img src="https://avatars.githubusercontent.com/u/45141435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZedsArcade"><b>ZedsArcade</b></a><br><sub>&#64;ZedsArcade</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/AuroraMorales"><img src="https://avatars.githubusercontent.com/u/3826017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AuroraMorales"><b>Aurora Morales</b></a><br><sub>&#64;AuroraMorales</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/datsimon-design"><img src="https://avatars.githubusercontent.com/u/233260272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datsimon-design"><b>Simon Gendrisch</b></a><br><sub>&#64;datsimon-design</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Kellesha"><img src="https://avatars.githubusercontent.com/u/112396055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kellesha"><b>Kellesha</b></a><br><sub>&#64;Kellesha</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/nevesmarcio"><img src="https://avatars.githubusercontent.com/u/6610520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nevesmarcio"><b>Márcio Neves</b></a><br><sub>&#64;nevesmarcio</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/sjn920336697"><img src="https://avatars.githubusercontent.com/u/31530639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjn920336697"><b>Ernest O&#39;Connell</b></a><br><sub>&#64;sjn920336697</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>0424 ,Juli Ranch ,Samuelport ,New Jersey ,Gibra…</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/UltTransformer"><img src="https://avatars.githubusercontent.com/u/36542253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UltTransformer"><b>Chris Noon</b></a><br><sub>&#64;UltTransformer</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/AtlantisGawrGura"><img src="https://avatars.githubusercontent.com/u/91890029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtlantisGawrGura"><b>Gawr Gura</b></a><br><sub>&#64;AtlantisGawrGura</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/IgniteRATINGS"><img src="https://avatars.githubusercontent.com/u/34581677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IgniteRATINGS"><b>Damon Barnard</b></a><br><sub>&#64;IgniteRATINGS</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/pjjesus"><img src="https://avatars.githubusercontent.com/u/1585196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjjesus"><b>Paulo Jesus</b></a><br><sub>&#64;pjjesus</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/seo-saas-b2b"><img src="https://avatars.githubusercontent.com/u/258333426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seo-saas-b2b"><b>SEO SaaS B2B</b></a><br><sub>&#64;seo-saas-b2b</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Alex53"><img src="https://avatars.githubusercontent.com/u/11056885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alex53"><b>Alex</b></a><br><sub>&#64;Alex53</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Hogshed"><img src="https://avatars.githubusercontent.com/u/240220080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hogshed"><b>Monzo</b></a><br><sub>&#64;Hogshed</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/joakimgezelius"><img src="https://avatars.githubusercontent.com/u/20045847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakimgezelius"><b>Joakim Gezelius</b></a><br><sub>&#64;joakimgezelius</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Likeandfeel"><img src="https://avatars.githubusercontent.com/u/23337598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Likeandfeel"><b>Likeandfeel</b></a><br><sub>&#64;Likeandfeel</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/LudoLeroy"><img src="https://avatars.githubusercontent.com/u/10143434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LudoLeroy"><b>Ludovic Leroy</b></a><br><sub>&#64;LudoLeroy</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Miya-Gawa"><img src="https://avatars.githubusercontent.com/u/112999327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miya-Gawa"><b>miyadesu</b></a><br><sub>&#64;Miya-Gawa</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/CaiLiKun-x"><img src="https://avatars.githubusercontent.com/u/102935253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaiLiKun-x"><b>CaiLiKun-x</b></a><br><sub>&#64;CaiLiKun-x</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>Strait of Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/elpou88"><img src="https://avatars.githubusercontent.com/u/99329078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpou88"><b>Jamie pou</b></a><br><sub>&#64;elpou88</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/harrynortham"><img src="https://avatars.githubusercontent.com/u/40062105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harrynortham"><b>Harry Northam</b></a><br><sub>&#64;harrynortham</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">26</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/mcarlos137"><img src="https://avatars.githubusercontent.com/u/85806824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcarlos137"><b>Carlos Daniel Molina</b></a><br><sub>&#64;mcarlos137</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/nutmix"><img src="https://avatars.githubusercontent.com/u/5080942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nutmix"><b>Simon</b></a><br><sub>&#64;nutmix</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/riffdr"><img src="https://avatars.githubusercontent.com/u/4801218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riffdr"><b>riffdr</b></a><br><sub>&#64;riffdr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
+<td><sub>Gibraltar</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/JoeJacques"><img src="https://avatars.githubusercontent.com/u/55589750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoeJacques"><b>JoeJacques</b></a><br><sub>&#64;JoeJacques</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">14</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>

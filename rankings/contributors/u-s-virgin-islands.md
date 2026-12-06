@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 29 Nov 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
+| 🟡 Provisional | **14** | 30 Nov 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
 
 </div>
 
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/cp9p1lyzwce"><img src="https://avatars.githubusercontent.com/u/321563706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cp9p1lyzwce"><b>Brooke Burns</b></a><br><sub>&#64;cp9p1lyzwce · 1 followers</sub></td>
+<td><a href="https://github.com/cp9p1lyzwce"><img src="https://avatars.githubusercontent.com/u/321563706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cp9p1lyzwce"><b>Brooke Burns</b></a><br><sub>&#64;cp9p1lyzwce · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

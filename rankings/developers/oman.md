@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 27 Nov 2026 | <a href="../../data/developers/OM.json">JSON</a> |
+| 🟡 Provisional | **400** | 28 Nov 2026 | <a href="../../data/developers/OM.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pylover"><b>Vahid</b></a><br><sub>&#64;pylover</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">207</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjeed5"><b>Sanjeed</b></a><br><sub>&#64;sanjeed5</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">160</td>
 <td><sub>Bangalore / Oman</sub></td>
 </tr>
@@ -513,101 +513,101 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/widaadalhandasi-wq"><img src="https://avatars.githubusercontent.com/u/244494245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/widaadalhandasi-wq"><b>Widaad Khalifa Said Alhandasi</b></a><br><sub>&#64;widaadalhandasi-wq</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">46</td>
+<td><sub>Sultanate of Oman/North Albatina/Alsuwaiq</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/A01bidShad37man99455"><img src="https://avatars.githubusercontent.com/u/127146839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A01bidShad37man99455"><b>Md. Shadman Abid</b></a><br><sub>&#64;A01bidShad37man99455</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/AyahTech"><img src="https://avatars.githubusercontent.com/u/142994114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AyahTech"><b>Ayah Al Shanfari</b></a><br><sub>&#64;AyahTech</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td><sub>Muscat, Oman.</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ArabianDeveloper"><img src="https://avatars.githubusercontent.com/u/99580230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArabianDeveloper"><b>Arabian Developer</b></a><br><sub>&#64;ArabianDeveloper</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">25</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/MaherAlShokry"><img src="https://avatars.githubusercontent.com/u/126672630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaherAlShokry"><b>Maher Al Shokry</b></a><br><sub>&#64;MaherAlShokry</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/muneerasaifalnaabi-prog"><img src="https://avatars.githubusercontent.com/u/252245185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muneerasaifalnaabi-prog"><b>Muneera Al Naabi</b></a><br><sub>&#64;muneerasaifalnaabi-prog</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">72</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Sharouq2512"><img src="https://avatars.githubusercontent.com/u/244484767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sharouq2512"><b>Sharoouq Al-Badi</b></a><br><sub>&#64;Sharouq2512</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">37</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/IbrahimAlrahbi"><img src="https://avatars.githubusercontent.com/u/259023175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbrahimAlrahbi"><b>Ibrahim Alrahbi</b></a><br><sub>&#64;IbrahimAlrahbi</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">15</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Said-Abdullah-Al-Sawafi"><img src="https://avatars.githubusercontent.com/u/175234057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Said-Abdullah-Al-Sawafi"><b>Said Abdullah Al-Sawafi</b></a><br><sub>&#64;Said-Abdullah-Al-Sawafi</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">11</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/AliHCode"><img src="https://avatars.githubusercontent.com/u/191161112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliHCode"><b>Ali Hussnain</b></a><br><sub>&#64;AliHCode</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/mootoo11"><img src="https://avatars.githubusercontent.com/u/69162066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mootoo11"><b>mootoo11</b></a><br><sub>&#64;mootoo11</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>oman</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Ahmedmajed7"><img src="https://avatars.githubusercontent.com/u/193241554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmedmajed7"><b>Ahmed Majed</b></a><br><sub>&#64;Ahmedmajed7</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">9</td>
 <td><sub>Muscat Oman</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/yousephzidan"><img src="https://avatars.githubusercontent.com/u/178300305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousephzidan"><b>yussufzidan</b></a><br><sub>&#64;yousephzidan</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">8</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/0xabdulraheem"><img src="https://avatars.githubusercontent.com/u/243996215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xabdulraheem"><b>Abdul-Raheem</b></a><br><sub>&#64;0xabdulraheem</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td><sub>Ad Dakhiliyah, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/widaadalhandasi-wq"><img src="https://avatars.githubusercontent.com/u/244494245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/widaadalhandasi-wq"><b>Widaad Khalifa Said Alhandasi</b></a><br><sub>&#64;widaadalhandasi-wq</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">46</td>
-<td><sub>Sultanate of Oman/North Albatina/Alsuwaiq</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>

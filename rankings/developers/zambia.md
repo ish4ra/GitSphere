@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 27 Nov 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
+| 🟡 Provisional | **402** | 28 Nov 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
 
 </div>
 
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/Chimwemwe-127001"><img src="https://avatars.githubusercontent.com/u/52143815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chimwemwe-127001"><b>Sinyinza Chimwemwe</b></a><br><sub>&#64;Chimwemwe-127001</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">82</td>
 <td><sub>Lusaka, Zambia.</sub></td>
 </tr>
@@ -620,7 +620,7 @@
 <td align="right">86</td>
 <td><a href="https://github.com/cbchisanga"><img src="https://avatars.githubusercontent.com/u/10923365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbchisanga"><b>Charles Bwalya Chisanga</b></a><br><sub>&#64;cbchisanga</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><sub>Kitwe, Zambia</sub></td>
 </tr>
 <tr>

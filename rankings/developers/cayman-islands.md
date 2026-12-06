@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **287** | 27 Nov 2026 | <a href="../../data/developers/KY.json">JSON</a> |
+| 🟡 Provisional | **287** | 28 Nov 2026 | <a href="../../data/developers/KY.json">JSON</a> |
 
 </div>
 
@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/alow"><img src="https://avatars.githubusercontent.com/u/597668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alow"><b>Amir</b></a><br><sub>&#64;alow</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">20</td>
+<td align="right">22</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
@@ -2039,7 +2039,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 287 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 10 of 67 in round 1.
+- **Location discovery:** term 13 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

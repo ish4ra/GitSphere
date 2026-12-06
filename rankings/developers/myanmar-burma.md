@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **287** | 27 Nov 2026 | <a href="../../data/developers/MM.json">JSON</a> |
+| 🟡 Provisional | **287** | 29 Nov 2026 | <a href="../../data/developers/MM.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg</sub></td>
-<td align="right"><b>4,394</b></td>
-<td align="right">107</td>
+<td align="right"><b>4,397</b></td>
+<td align="right">109</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/khainghsuthwe"><img src="https://avatars.githubusercontent.com/u/34401164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khainghsuthwe"><b>Khaing Hsu Thwe</b></a><br><sub>&#64;khainghsuthwe</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">50</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/why-a-en"><img src="https://avatars.githubusercontent.com/u/110251622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/why-a-en"><b>Yan Min Thwin</b></a><br><sub>&#64;why-a-en</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">75</td>
 <td><sub>Yangon, Myanmar (Burma)</sub></td>
 </tr>

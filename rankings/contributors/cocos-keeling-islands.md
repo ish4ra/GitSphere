@@ -14,18 +14,18 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 29 Nov 2026 | <a href="../../data/contributors/CC.json">JSON</a> |
+| 🟡 Provisional | **1** | 06 Dec 2026 | <a href="../../data/contributors/CC.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>29 Nov 2025</b> to <b>29 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/rohwid"><img src="https://avatars.githubusercontent.com/u/9447439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohwid"><b>Rohman Widiyanto</b></a><br><sub>&#64;rohwid · 147 followers</sub></td>
+<td><a href="https://github.com/rohwid"><img src="https://avatars.githubusercontent.com/u/9447439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohwid"><b>Rohman Widiyanto</b></a><br><sub>&#64;rohwid · 146 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

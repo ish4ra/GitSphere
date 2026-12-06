@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 03 Dec 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **35** | 04 Dec 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/Relapse-Exploit"><b>ntfargo/Relapse-Exploit</b></a> <sub>archived</sub><br><sub>Exploit chain for PS5 7.00 - 13.60</sub></td>
-<td align="right"><b>2,758</b></td>
+<td align="right"><b>2,756</b></td>
 <td align="right">655</td>
 <td>JavaScript</td>
 </tr>
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/WorldEdit-BE"><b>SIsilicon/WorldEdit-BE</b></a><br><sub>A Minecraft Bedrock addon port of the famous WorldEdit mod for Minecraft: Java Edition.</sub></td>
 <td align="right"><b>436</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -252,6 +252,20 @@
 <td align="right">54</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/fuzzysteve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fuzzysteve/eve-googledocs-script"><b>fuzzysteve/eve-googledocs-script</b></a><br><sub>Somewhere to stick functions for googledocs</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">33</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/ccpgames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccpgames/ccpwgl"><b>ccpgames/ccpwgl</b></a><br><sub>CCP WebGL Library</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">32</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,7 +274,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 33 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 107 stars; 35 attributed candidates are tracked.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

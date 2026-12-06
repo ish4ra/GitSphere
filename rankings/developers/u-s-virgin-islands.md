@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 29 Nov 2026 | <a href="../../data/developers/VI.json">JSON</a> |
+| 🟡 Provisional | **38** | 30 Nov 2026 | <a href="../../data/developers/VI.json">JSON</a> |
 
 </div>
 
@@ -79,66 +79,66 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/cp9p1lyzwce"><img src="https://avatars.githubusercontent.com/u/321563706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cp9p1lyzwce"><b>Brooke Burns</b></a><br><sub>&#64;cp9p1lyzwce</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td><sub>Kimberlyburgh, United States Virgin Islands</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/TypeCorrect25"><img src="https://avatars.githubusercontent.com/u/225009084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TypeCorrect25"><b>TypeCorrect25</b></a><br><sub>&#64;TypeCorrect25</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Little Saint James, U.S. Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/snurse91"><img src="https://avatars.githubusercontent.com/u/120121349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snurse91"><b>Sharifa Nurse</b></a><br><sub>&#64;snurse91</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td><sub>United States Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/GrND-CNYON"><img src="https://avatars.githubusercontent.com/u/22420309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrND-CNYON"><b>Choukri N.</b></a><br><sub>&#64;GrND-CNYON</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>United States Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/0catx"><img src="https://avatars.githubusercontent.com/u/69401977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0catx"><b>The Cat</b></a><br><sub>&#64;0catx</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Northside</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Kareema007799"><img src="https://avatars.githubusercontent.com/u/207026137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kareema007799"><b>Kareema S. Smith</b></a><br><sub>&#64;Kareema007799</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Christiansted, VI</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Ciprher"><img src="https://avatars.githubusercontent.com/u/25802374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ciprher"><b>Ciprher</b></a><br><sub>&#64;Ciprher</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>St.Thomas, United States Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/thesteinagen"><img src="https://avatars.githubusercontent.com/u/256230609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thesteinagen"><b>Jeffrey Epstein</b></a><br><sub>&#64;thesteinagen</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Little Saint James, U.S. Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Braeden2467"><img src="https://avatars.githubusercontent.com/u/55467181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Braeden2467"><b>Braeden Clark</b></a><br><sub>&#64;Braeden2467</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>U.S. Virgin Islands</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/cp9p1lyzwce"><img src="https://avatars.githubusercontent.com/u/321563706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cp9p1lyzwce"><b>Brooke Burns</b></a><br><sub>&#64;cp9p1lyzwce</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Kimberlyburgh, United States Virgin Islands</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

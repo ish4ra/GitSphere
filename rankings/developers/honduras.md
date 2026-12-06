@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 27 Nov 2026 | <a href="../../data/developers/HN.json">JSON</a> |
+| 🟡 Provisional | **399** | 28 Nov 2026 | <a href="../../data/developers/HN.json">JSON</a> |
 
 </div>
 
@@ -191,17 +191,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/ricardochl"><img src="https://avatars.githubusercontent.com/u/35105981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricardochl"><b>Ricardo Chavarria</b></a><br><sub>&#64;ricardochl</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">55</td>
+<td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajomuch92"><b>Aarón J. Montes</b></a><br><sub>&#64;ajomuch92</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">158</td>
 <td><sub>Comayagua, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/ricardochl"><img src="https://avatars.githubusercontent.com/u/35105981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricardochl"><b>Ricardo Chavarria</b></a><br><sub>&#64;ricardochl</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">53</td>
-<td><sub>Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -247,17 +247,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/TiffMonique"><img src="https://avatars.githubusercontent.com/u/70666921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiffMonique"><b>Monique Matamoros</b></a><br><sub>&#64;TiffMonique</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">49</td>
+<td><sub>Tegucigalpa, Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/RonyVidaur"><img src="https://avatars.githubusercontent.com/u/10663167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RonyVidaur"><b>Rony Vidaur</b></a><br><sub>&#64;RonyVidaur</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">123</td>
 <td><sub>Valle de Ángeles, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/TiffMonique"><img src="https://avatars.githubusercontent.com/u/70666921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiffMonique"><b>Monique Matamoros</b></a><br><sub>&#64;TiffMonique</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">49</td>
-<td><sub>Tegucigalpa, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>

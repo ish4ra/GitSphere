@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/RO.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/RO.json">JSON</a> |
 
 </div>
 
@@ -157,15 +157,15 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/micku7zu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micku7zu/vanilla-tilt.js"><b>micku7zu/vanilla-tilt.js</b></a><br><sub>A smooth 3D tilt javascript library.</sub></td>
-<td align="right"><b>4,009</b></td>
+<td align="right"><b>4,011</b></td>
 <td align="right">181</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/awesome-design-skills"><b>bergside/awesome-design-skills</b></a><br><sub>List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex…</sub></td>
-<td align="right"><b>3,885</b></td>
-<td align="right">359</td>
+<td align="right"><b>3,927</b></td>
+<td align="right">368</td>
 <td>—</td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/axnsan12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axnsan12/drf-yasg"><b>axnsan12/drf-yasg</b></a><br><sub>Automated generation of real Swagger/OpenAPI 2.0 schemas from Django REST Framework code.</sub></td>
-<td align="right"><b>3,549</b></td>
+<td align="right"><b>3,548</b></td>
 <td align="right">441</td>
 <td>Python</td>
 </tr>
@@ -186,41 +186,41 @@
 <td align="right">24</td>
 <td><img src="https://github.com/cristianbote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristianbote/goober"><b>cristianbote/goober</b></a><br><sub>🥜 goober, a less than 1KB 🎉 css-in-js alternative with a familiar API</sub></td>
 <td align="right"><b>3,276</b></td>
-<td align="right">129</td>
+<td align="right">132</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/design-md-chrome"><b>bergside/design-md-chrome</b></a><br><sub>Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on Type…</sub></td>
-<td align="right"><b>3,245</b></td>
-<td align="right">347</td>
+<td align="right"><b>3,252</b></td>
+<td align="right">348</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/awesome-advent-of-code"><b>Bogdanp/awesome-advent-of-code</b></a> <sub>archived</sub><br><sub>A collection of awesome resources related to the yearly Advent of Code challenge.</sub></td>
-<td align="right"><b>3,239</b></td>
-<td align="right">945</td>
+<td align="right"><b>3,238</b></td>
+<td align="right">946</td>
 <td>Markdown</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/cretueusebiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cretueusebiu/laravel-vue-spa"><b>cretueusebiu/laravel-vue-spa</b></a><br><sub>A Laravel-Vue SPA starter kit.</sub></td>
 <td align="right"><b>3,014</b></td>
-<td align="right">925</td>
+<td align="right">924</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/iRaul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iRaul/creative-portfolios"><b>iRaul/creative-portfolios</b></a><br><sub>🌀 A curated list of Creative Portfolios</sub></td>
-<td align="right"><b>2,884</b></td>
+<td align="right"><b>2,883</b></td>
 <td align="right">309</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/ovidiuch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovidiuch/illustrated-algorithms"><b>ovidiuch/illustrated-algorithms</b></a> <sub>archived</sub><br><sub>Interactive algorithm visualizations</sub></td>
-<td align="right"><b>2,753</b></td>
+<td align="right"><b>2,752</b></td>
 <td align="right">160</td>
 <td>JavaScript</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/presslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presslabs/gitfs"><b>presslabs/gitfs</b></a><br><sub>Version controlled file system</sub></td>
-<td align="right"><b>2,609</b></td>
+<td align="right"><b>2,608</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>
@@ -249,62 +249,62 @@
 <td align="right">33</td>
 <td><img src="https://github.com/react-ui-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/react-ui-kit/dribbble2react"><b>react-ui-kit/dribbble2react</b></a><br><sub>Transform Dribbble designs to React-Native code &#124; Shop UI Kit &gt;&gt;</sub></td>
 <td align="right"><b>2,555</b></td>
-<td align="right">1,338</td>
+<td align="right">1,337</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/typeui"><b>bergside/typeui</b></a><br><sub>Build better UI with AI</sub></td>
-<td align="right"><b>2,295</b></td>
-<td align="right">157</td>
+<td align="right"><b>2,297</b></td>
+<td align="right">159</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/cthackers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cthackers/adm-zip"><b>cthackers/adm-zip</b></a><br><sub>A Javascript implementation of zip for nodejs. Allows user to create or extract zip files both in memory or to/from disk</sub></td>
 <td align="right"><b>2,189</b></td>
-<td align="right">433</td>
+<td align="right">437</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/3rd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3rd/image.nvim"><b>3rd/image.nvim</b></a><br><sub>🖼️ Bringing images to Neovim.</sub></td>
-<td align="right"><b>2,119</b></td>
+<td align="right"><b>2,122</b></td>
 <td align="right">116</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/razvandimescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razvandimescu/numa"><b>razvandimescu/numa</b></a><br><sub>Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC</sub></td>
-<td align="right"><b>2,003</b></td>
-<td align="right">145</td>
+<td align="right"><b>2,007</b></td>
+<td align="right">146</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/rdragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdragos/awesome-mpc"><b>rdragos/awesome-mpc</b></a><br><sub>A curated list of multi party computation resources and links.</sub></td>
-<td align="right"><b>1,997</b></td>
+<td align="right"><b>1,998</b></td>
 <td align="right">284</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/filipdutescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipdutescu/modern-cpp-template"><b>filipdutescu/modern-cpp-template</b></a><br><sub>A template for modern C++ projects using CMake, Clang-Format, CI, unit testing and more, with support for downstream in…</sub></td>
-<td align="right"><b>1,925</b></td>
+<td align="right"><b>1,924</b></td>
 <td align="right">224</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Clop"><b>FuzzyIdeas/Clop</b></a><br><sub>Clipboard optimizer for macOS</sub></td>
-<td align="right"><b>1,907</b></td>
-<td align="right">86</td>
+<td align="right"><b>1,909</b></td>
+<td align="right">85</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/ntdevlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntdevlabs/nano11"><b>ntdevlabs/nano11</b></a><br><sub>Script to build possibly the most trimmed-down Windows 11 experience.</sub></td>
-<td align="right"><b>1,846</b></td>
+<td align="right"><b>1,847</b></td>
 <td align="right">166</td>
 <td>PowerShell</td>
 </tr>
@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/RoliSoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoliSoft/WSL-Distribution-Switcher"><b>RoliSoft/WSL-Distribution-Switcher</b></a><br><sub>Scripts to replace the distribution behind Windows Subsystem for Linux with any other Linux distribution published on D…</sub></td>
 <td align="right"><b>1,662</b></td>
-<td align="right">176</td>
+<td align="right">177</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -361,14 +361,14 @@
 <td align="right">49</td>
 <td><img src="https://github.com/vladmihalcea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladmihalcea/high-performance-java-persistence"><b>vladmihalcea/high-performance-java-persistence</b></a><br><sub>The High-Performance Java Persistence book and video course code examples</sub></td>
 <td align="right"><b>1,506</b></td>
-<td align="right">520</td>
+<td align="right">521</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/ovidiuch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovidiuch/flatris"><b>ovidiuch/flatris</b></a><br><sub>Fast-paced two-player web game</sub></td>
 <td align="right"><b>1,502</b></td>
-<td align="right">5,642</td>
+<td align="right">5,643</td>
 <td>JavaScript</td>
 </tr>
 <tr>

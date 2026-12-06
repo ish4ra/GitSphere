@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **84** | 22 Nov 2026 | <a href="../../data/contributors/MM.json">JSON</a> |
+| 🟠 Stale | **84** | 22 Nov 2026 | <a href="../../data/contributors/MM.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg · 4,394 followers</sub></td>
+<td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg · 4,397 followers</sub></td>
 <td align="right"><b>955</b></td>
 <td align="right">906</td>
 <td align="right">8</td>
@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/why-a-en"><img src="https://avatars.githubusercontent.com/u/110251622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/why-a-en"><b>Yan Min Thwin</b></a><br><sub>&#64;why-a-en · 38 followers</sub></td>
+<td><a href="https://github.com/why-a-en"><img src="https://avatars.githubusercontent.com/u/110251622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/why-a-en"><b>Yan Min Thwin</b></a><br><sub>&#64;why-a-en · 37 followers</sub></td>
 <td align="right"><b>813</b></td>
 <td align="right">730</td>
 <td align="right">73</td>
@@ -529,7 +529,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/khainghsuthwe"><img src="https://avatars.githubusercontent.com/u/34401164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khainghsuthwe"><b>Khaing Hsu Thwe</b></a><br><sub>&#64;khainghsuthwe · 101 followers</sub></td>
+<td><a href="https://github.com/khainghsuthwe"><img src="https://avatars.githubusercontent.com/u/34401164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khainghsuthwe"><b>Khaing Hsu Thwe</b></a><br><sub>&#64;khainghsuthwe · 100 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
@@ -785,8 +785,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 121 of 287 discovered developers (166 awaiting measurement).
+- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Measured:** 124 of 287 discovered developers (163 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 5 of 161 in round 1.

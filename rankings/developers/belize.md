@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **373** | 27 Nov 2026 | <a href="../../data/developers/BZ.json">JSON</a> |
+| 🟡 Provisional | **373** | 28 Nov 2026 | <a href="../../data/developers/BZ.json">JSON</a> |
 
 </div>
 
@@ -842,24 +842,24 @@
 </tr>
 <tr>
 <td align="right">118</td>
+<td><a href="https://github.com/gpinto86"><img src="https://avatars.githubusercontent.com/u/33274955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpinto86"><b>Gonzalo Pinto</b></a><br><sub>&#64;gpinto86</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">23</td>
+<td><sub>Spanish Loockout, Cayo, Belize</sub></td>
+</tr>
+<tr>
+<td align="right">119</td>
 <td><a href="https://github.com/ReynerioSamos"><img src="https://avatars.githubusercontent.com/u/132478955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReynerioSamos"><b>Reynerio Samos</b></a><br><sub>&#64;ReynerioSamos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">23</td>
 <td><sub>Belize City, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/AsherDMckoy"><img src="https://avatars.githubusercontent.com/u/47760625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsherDMckoy"><b>Asher D. Mckoy</b></a><br><sub>&#64;AsherDMckoy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Belize City, Belize</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/gpinto86"><img src="https://avatars.githubusercontent.com/u/33274955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpinto86"><b>Gonzalo Pinto</b></a><br><sub>&#64;gpinto86</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">22</td>
-<td><sub>Spanish Loockout, Cayo, Belize</sub></td>
 </tr>
 <tr>
 <td align="right">121</td>

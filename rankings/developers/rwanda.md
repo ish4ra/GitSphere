@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **431** | 28 Nov 2026 | <a href="../../data/developers/RW.json">JSON</a> |
+| 🟡 Provisional | **431** | 29 Nov 2026 | <a href="../../data/developers/RW.json">JSON</a> |
 
 </div>
 
@@ -24,36 +24,36 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144</sub></td>
-<td align="right"><b>1,850</b></td>
+<td align="right"><b>1,844</b></td>
 <td align="right">93</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/ikuzweelisa"><img src="https://avatars.githubusercontent.com/u/163114861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikuzweelisa"><b>Ikuzwe</b></a><br><sub>&#64;ikuzweelisa</sub></td>
-<td align="right"><b>1,666</b></td>
+<td align="right"><b>1,662</b></td>
 <td align="right">29</td>
 <td><sub>Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/NailTechLtd"><img src="https://avatars.githubusercontent.com/u/117844250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NailTechLtd"><b>Nail Tech Ltd</b></a><br><sub>&#64;NailTechLtd</sub></td>
-<td align="right"><b>1,592</b></td>
+<td align="right"><b>1,590</b></td>
 <td align="right">4</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/thepiratehub"><img src="https://avatars.githubusercontent.com/u/166730728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thepiratehub"><b>home of source code</b></a><br><sub>&#64;thepiratehub</sub></td>
-<td align="right"><b>1,490</b></td>
+<td align="right"><b>1,486</b></td>
 <td align="right">54</td>
 <td><sub>kigali rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibundayishimiye"><b>SPM&#95;Habibu</b></a><br><sub>&#64;habibundayishimiye</sub></td>
-<td align="right"><b>1,432</b></td>
-<td align="right">47</td>
+<td align="right"><b>1,431</b></td>
+<td align="right">48</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>
 <tr>

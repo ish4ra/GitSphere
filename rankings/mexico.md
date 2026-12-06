@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/MX.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/MX.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Nordic"><b>EliverLara/Nordic</b></a><br><sub>:snowflake: Dark Gtk3.20+ theme created using the awesome Nord color pallete.</sub></td>
-<td align="right"><b>2,753</b></td>
+<td align="right"><b>2,754</b></td>
 <td align="right">132</td>
 <td>CSS</td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nanochess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nanochess/bootOS"><b>nanochess/bootOS</b></a><br><sub>bootOS is a monolithic operating system in 512 bytes of x86 machine code.</sub></td>
-<td align="right"><b>2,168</b></td>
+<td align="right"><b>2,172</b></td>
 <td align="right">121</td>
 <td>Assembly</td>
 </tr>
@@ -108,14 +108,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/AdrMXR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrMXR/KitHack"><b>AdrMXR/KitHack</b></a><br><sub>Hacking tools pack &amp; backdoors generator.</sub></td>
-<td align="right"><b>2,115</b></td>
+<td align="right"><b>2,117</b></td>
 <td align="right">267</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Sweet"><b>EliverLara/Sweet</b></a><br><sub>A beautiful theme with neon vibes for GNOME</sub></td>
-<td align="right"><b>1,717</b></td>
+<td align="right"><b>1,718</b></td>
 <td align="right">102</td>
 <td>CSS</td>
 </tr>
@@ -597,17 +597,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/termux-packages"><b>ivam3/termux-packages</b></a><br><sub>Set of open source tools adapted to the Android OS packaged in a .deb extension for exclusive use in Termux.</sub></td>
+<td align="right"><b>476</b></td>
+<td align="right">74</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/PhantomInsights.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhantomInsights/mexican-government-report"><b>PhantomInsights/mexican-government-report</b></a><br><sub>Text Mining on the 2019 Mexican Government Report, covering from extracting text from a PDF file to plotting the result…</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">81</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/termux-packages"><b>ivam3/termux-packages</b></a><br><sub>Set of open source tools adapted to the Android OS packaged in a .deb extension for exclusive use in Termux.</sub></td>
-<td align="right"><b>475</b></td>
-<td align="right">74</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -633,14 +633,14 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Andromeda"><b>EliverLara/Andromeda</b></a><br><sub>:rocket: Dark theme for vscode</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>448</b></td>
 <td align="right">47</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-audio-visualizer"><b>luisbocanegra/plasma-audio-visualizer</b></a><br><sub>Audio visualizer widget powered by CAVA for the KDE Plasma Desktop</sub></td>
-<td align="right"><b>438</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">23</td>
 <td>QML</td>
 </tr>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/firefox-nordic-theme"><b>EliverLara/firefox-nordic-theme</b></a><br><sub>:snowflake: A dark theme for firefox theme created using the awesome Nord color palette.</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">19</td>
 <td>CSS</td>
 </tr>

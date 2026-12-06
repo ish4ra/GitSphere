@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **533** | 27 Nov 2026 | <a href="../../data/developers/MO.json">JSON</a> |
+| 🟡 Provisional | **533** | 28 Nov 2026 | <a href="../../data/developers/MO.json">JSON</a> |
 
 </div>
 
@@ -1677,7 +1677,7 @@
 <td align="right">237</td>
 <td><a href="https://github.com/weng-pang"><img src="https://avatars.githubusercontent.com/u/7587960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weng-pang"><b>Weng Long Pang</b></a><br><sub>&#64;weng-pang</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><sub>Macao</sub></td>
 </tr>
 <tr>

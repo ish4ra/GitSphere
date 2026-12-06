@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 27 Nov 2026 | <a href="../../data/developers/SO.json">JSON</a> |
+| 🟡 Provisional | **405** | 28 Nov 2026 | <a href="../../data/developers/SO.json">JSON</a> |
 
 </div>
 
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/Abdullahi-abdiaziz"><img src="https://avatars.githubusercontent.com/u/91767628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullahi-abdiaziz"><b>eng kawte</b></a><br><sub>&#64;Abdullahi-abdiaziz</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">102</td>
 <td><sub>Galkacio somalia</sub></td>
 </tr>

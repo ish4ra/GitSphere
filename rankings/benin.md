@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterEbookApp"><b>JideGuru/FlutterEbookApp</b></a><br><sub>A simple Flutter app to Read and Download eBooks.</sub></td>
-<td align="right"><b>3,332</b></td>
+<td align="right"><b>3,331</b></td>
 <td align="right">918</td>
 <td>Dart</td>
 </tr>

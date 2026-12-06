@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/PT.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/PT.json">JSON</a> |
 
 </div>
 
@@ -136,28 +136,28 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rawfilejson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawfilejson/awesome-osint-arsenal"><b>rawfilejson/awesome-osint-arsenal</b></a><br><sub>OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.</sub></td>
-<td align="right"><b>4,401</b></td>
-<td align="right">699</td>
+<td align="right"><b>4,431</b></td>
+<td align="right">708</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/learn-json-web-tokens"><b>dwyl/learn-json-web-tokens</b></a><br><sub>:closed&#95;lock&#95;with&#95;key: Learn how to use JSON Web Token (JWT) to secure your next Web App! (Tutorial/Example with Tests!…</sub></td>
-<td align="right"><b>4,169</b></td>
+<td align="right"><b>4,170</b></td>
 <td align="right">241</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/m1guelpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1guelpf/chatgpt-telegram"><b>m1guelpf/chatgpt-telegram</b></a><br><sub>Run your own GPTChat Telegram bot, with a single command!</sub></td>
-<td align="right"><b>3,871</b></td>
-<td align="right">535</td>
+<td align="right"><b>3,870</b></td>
+<td align="right">534</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/arainho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arainho/awesome-api-security"><b>arainho/awesome-api-security</b></a> <sub>archived</sub><br><sub>A collection of awesome API Security tools and resources. The focus goes to open-source tools and resources that benefi…</sub></td>
-<td align="right"><b>3,866</b></td>
+<td align="right"><b>3,868</b></td>
 <td align="right">660</td>
 <td>—</td>
 </tr>
@@ -171,20 +171,20 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/maciejhirsz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maciejhirsz/logos"><b>maciejhirsz/logos</b></a><br><sub>Create ridiculously fast Lexers</sub></td>
-<td align="right"><b>3,601</b></td>
-<td align="right">165</td>
+<td align="right"><b>3,602</b></td>
+<td align="right">167</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/complete-node-bootcamp"><b>jonasschmedtmann/complete-node-bootcamp</b></a><br><sub>Starter files, final projects and FAQ for my Complete Node.js Bootcamp</sub></td>
-<td align="right"><b>3,578</b></td>
-<td align="right">3,864</td>
+<td align="right"><b>3,577</b></td>
+<td align="right">3,862</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/andremion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andremion/Music-Player"><b>andremion/Music-Player</b></a><br><sub>From UI Proposal to Code :notes::arrow&#95;forward:</sub></td>
+<td><img src="https://github.com/andremion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andremion/Music-Player"><b>andremion/Music-Player</b></a><br><sub>Android music player app, from UI proposal to code</sub></td>
 <td align="right"><b>3,504</b></td>
 <td align="right">691</td>
 <td>Java</td>
@@ -192,14 +192,14 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/react-force-graph"><b>vasturiano/react-force-graph</b></a><br><sub>React component for 2D, 3D, VR and AR force directed graphs</sub></td>
-<td align="right"><b>3,386</b></td>
+<td align="right"><b>3,388</b></td>
 <td align="right">356</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/raamcosta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raamcosta/compose-destinations"><b>raamcosta/compose-destinations</b></a><br><sub>Annotation processing library for type-safe Jetpack Compose navigation with no boilerplate.</sub></td>
-<td align="right"><b>3,385</b></td>
+<td align="right"><b>3,382</b></td>
 <td align="right">144</td>
 <td>Kotlin</td>
 </tr>
@@ -213,29 +213,29 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/globe.gl"><b>vasturiano/globe.gl</b></a><br><sub>UI component for Globe Data Visualization using ThreeJS/WebGL</sub></td>
-<td align="right"><b>3,252</b></td>
+<td align="right"><b>3,253</b></td>
 <td align="right">437</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/learn-to-send-email-via-google-script-html-no-server"><b>dwyl/learn-to-send-email-via-google-script-html-no-server</b></a><br><sub>:email: An Example of using an HTML form (e.g: &quot;Contact Us&quot; on a website) to send Email without a Backend Server (using…</sub></td>
-<td align="right"><b>3,206</b></td>
+<td align="right"><b>3,205</b></td>
 <td align="right">895</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/leafac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leafac/kill-the-newsletter"><b>leafac/kill-the-newsletter</b></a><br><sub>Convert email newsletters into Atom feeds</sub></td>
-<td align="right"><b>3,143</b></td>
-<td align="right">145</td>
+<td align="right"><b>3,145</b></td>
+<td align="right">146</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/html-css-course"><b>jonasschmedtmann/html-css-course</b></a><br><sub>Starter files, final projects, and FAQ for my HTML + CSS course</sub></td>
 <td align="right"><b>3,082</b></td>
-<td align="right">2,337</td>
+<td align="right">2,335</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/yasnippet"><b>joaotavora/yasnippet</b></a><br><sub>A template system for Emacs</sub></td>
 <td align="right"><b>2,970</b></td>
-<td align="right">322</td>
+<td align="right">323</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
@@ -262,8 +262,8 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/nunocoracao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunocoracao/blowfish"><b>nunocoracao/blowfish</b></a><br><sub>Personal Website &amp; Blog Theme for Hugo</sub></td>
-<td align="right"><b>2,952</b></td>
-<td align="right">759</td>
+<td align="right"><b>2,953</b></td>
+<td align="right">761</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/gitscrum-core.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitscrum-core/laravel-gitscrum"><b>gitscrum-core/laravel-gitscrum</b></a><br><sub>GitScrum is a Project Management Tool, developed to help entrepreneurs, freelancers, managers, and teams Skyrocket thei…</sub></td>
-<td align="right"><b>2,904</b></td>
+<td align="right"><b>2,905</b></td>
 <td align="right">705</td>
 <td>PHP</td>
 </tr>
@@ -290,15 +290,15 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/learn-tdd"><b>dwyl/learn-tdd</b></a><br><sub>:white&#95;check&#95;mark: A brief introduction to Test Driven Development (TDD) in JavaScript (Complete Beginner&#39;s Step-by-Ste…</sub></td>
-<td align="right"><b>2,777</b></td>
-<td align="right">340</td>
+<td align="right"><b>2,778</b></td>
+<td align="right">339</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/kevinchappell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevinchappell/formBuilder"><b>kevinchappell/formBuilder</b></a><br><sub>A jQuery plugin for drag and drop form creation</sub></td>
 <td align="right"><b>2,708</b></td>
-<td align="right">1,411</td>
+<td align="right">1,412</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/eglot"><b>joaotavora/eglot</b></a><br><sub>A client for Language Server Protocol servers</sub></td>
 <td align="right"><b>2,578</b></td>
-<td align="right">210</td>
+<td align="right">211</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
@@ -339,15 +339,15 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/pakerwreah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pakerwreah/Calendr"><b>pakerwreah/Calendr</b></a><br><sub>Menu bar calendar for macOS - MVVM &#124; RxSwift &#124; AppKit &#124; SwiftUI</sub></td>
-<td align="right"><b>2,474</b></td>
-<td align="right">107</td>
+<td align="right"><b>2,473</b></td>
+<td align="right">108</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/endurain-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/endurain-project/endurain"><b>endurain-project/endurain</b></a><br><sub>Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting envi…</sub></td>
-<td align="right"><b>2,437</b></td>
-<td align="right">161</td>
+<td align="right"><b>2,443</b></td>
+<td align="right">164</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -361,14 +361,14 @@
 <td align="right">49</td>
 <td><img src="https://github.com/justdjango.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justdjango/django-ecommerce"><b>justdjango/django-ecommerce</b></a><br><sub>An e-commerce website built with Django</sub></td>
 <td align="right"><b>2,366</b></td>
-<td align="right">1,723</td>
+<td align="right">1,722</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/PageTransitions"><b>codrops/PageTransitions</b></a><br><sub>A showcase collection of various page transition effects using CSS animations.</sub></td>
-<td align="right"><b>2,318</b></td>
-<td align="right">447</td>
+<td align="right"><b>2,320</b></td>
+<td align="right">445</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -395,42 +395,42 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/force-graph"><b>vasturiano/force-graph</b></a><br><sub>Force-directed graph rendered on HTML5 canvas</sub></td>
-<td align="right"><b>2,178</b></td>
+<td align="right"><b>2,179</b></td>
 <td align="right">286</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
+<td align="right"><b>2,098</b></td>
+<td align="right">378</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/rochacbruno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rochacbruno/py2rs"><b>rochacbruno/py2rs</b></a><br><sub>A quick reference guide for the Pythonista in the process of becoming a Rustacean</sub></td>
 <td align="right"><b>2,093</b></td>
 <td align="right">75</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
-<td align="right"><b>2,089</b></td>
-<td align="right">377</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">57</td>
 <td><img src="https://github.com/r00t-3xp10it.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r00t-3xp10it/venom"><b>r00t-3xp10it/venom</b></a><br><sub>venom - C2 shellcode generator/compiler/handler</sub></td>
-<td align="right"><b>1,972</b></td>
+<td align="right"><b>1,973</b></td>
 <td align="right">598</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/abo-abo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abo-abo/avy"><b>abo-abo/avy</b></a><br><sub>Jump to things in Emacs tree-style</sub></td>
-<td align="right"><b>1,971</b></td>
+<td align="right"><b>1,970</b></td>
 <td align="right">119</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/abo-abo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abo-abo/hydra"><b>abo-abo/hydra</b></a><br><sub>make Emacs bindings that stick around</sub></td>
-<td align="right"><b>1,951</b></td>
+<td align="right"><b>1,952</b></td>
 <td align="right">115</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -444,22 +444,22 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/start-here"><b>dwyl/start-here</b></a><br><sub>:bulb: A Quick-start Guide for People who want to dwyl :heart: :white&#95;check&#95;mark:</sub></td>
-<td align="right"><b>1,852</b></td>
+<td align="right"><b>1,853</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/almeidapaulopt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almeidapaulopt/tsdproxy"><b>almeidapaulopt/tsdproxy</b></a><br><sub>Automatic Tailscale reverse proxy for Docker containers. Zero sidecars. Label-based config. Automatic HTTPS.</sub></td>
-<td align="right"><b>1,812</b></td>
+<td align="right"><b>1,814</b></td>
 <td align="right">90</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/gdbinit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdbinit/Gdbinit"><b>gdbinit/Gdbinit</b></a><br><sub>Gdbinit for OS X, iOS and others - x86, x86&#95;64 and ARM</sub></td>
-<td align="right"><b>1,808</b></td>
-<td align="right">460</td>
+<td align="right"><b>1,810</b></td>
+<td align="right">461</td>
 <td>—</td>
 </tr>
 <tr>
@@ -472,15 +472,15 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/RainEffect"><b>codrops/RainEffect</b></a><br><sub>Some experimental rain and water drop effects in different scenarios using WebGL, by Lucas Bebber.</sub></td>
-<td align="right"><b>1,798</b></td>
+<td align="right"><b>1,801</b></td>
 <td align="right">300</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/rafaelvcaetano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelvcaetano/melonDS-android"><b>rafaelvcaetano/melonDS-android</b></a><br><sub>Android port of melonDS</sub></td>
-<td align="right"><b>1,792</b></td>
-<td align="right">205</td>
+<td align="right"><b>1,797</b></td>
+<td align="right">209</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -493,15 +493,15 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/feremabraz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feremabraz/bloomberg-terminal"><b>feremabraz/bloomberg-terminal</b></a><br><sub>Bloomberg-like terminal with AI. It uses Redis with AlphaVantage data and local simulations to avoid hitting the API to…</sub></td>
-<td align="right"><b>1,743</b></td>
-<td align="right">295</td>
+<td align="right"><b>1,745</b></td>
+<td align="right">297</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/tomaspinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomaspinho/rtl8821ce"><b>tomaspinho/rtl8821ce</b></a> <sub>archived</sub></td>
 <td align="right"><b>1,708</b></td>
-<td align="right">439</td>
+<td align="right">440</td>
 <td>C</td>
 </tr>
 <tr>
@@ -528,50 +528,50 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/three-globe"><b>vasturiano/three-globe</b></a><br><sub>WebGL Globe Data Visualization as a ThreeJS reusable 3D object</sub></td>
-<td align="right"><b>1,670</b></td>
+<td align="right"><b>1,671</b></td>
 <td align="right">188</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/sn4k3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sn4k3/NetSonar"><b>sn4k3/NetSonar</b></a><br><sub>Network pings and other utilities</sub></td>
-<td align="right"><b>1,665</b></td>
+<td align="right"><b>1,667</b></td>
 <td align="right">159</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/sn4k3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sn4k3/UVtools"><b>sn4k3/UVtools</b></a><br><sub>MSLA/DLP, file analysis, calibration, repair, conversion and manipulation</sub></td>
-<td align="right"><b>1,664</b></td>
+<td align="right"><b>1,665</b></td>
 <td align="right">147</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/SidebarTransitions"><b>codrops/SidebarTransitions</b></a><br><sub>Some inspiration for transition effects for off-canvas navigations.</sub></td>
-<td align="right"><b>1,653</b></td>
+<td align="right"><b>1,654</b></td>
 <td align="right">242</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/HoverEffectIdeas"><b>codrops/HoverEffectIdeas</b></a><br><sub>Some inspiration and modern ideas for subtle hover effects.</sub></td>
-<td align="right"><b>1,645</b></td>
+<td align="right"><b>1,646</b></td>
 <td align="right">304</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/marmottajr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmottajr/habblaud"><b>marmottajr/habblaud</b></a></td>
-<td align="right"><b>1,614</b></td>
-<td align="right">414</td>
+<td><img src="https://github.com/Sharkord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sharkord/sharkord"><b>Sharkord/sharkord</b></a><br><sub>Lightweight, self-hosted, open-source chat server with voice, video, text, and screen sharing. Built for small groups w…</sub></td>
+<td align="right"><b>1,618</b></td>
+<td align="right">160</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/Sharkord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sharkord/sharkord"><b>Sharkord/sharkord</b></a><br><sub>Lightweight, self-hosted, open-source chat server with voice, video, text, and screen sharing. Built for small groups w…</sub></td>
+<td><img src="https://github.com/marmottajr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmottajr/habblaud"><b>marmottajr/habblaud</b></a></td>
 <td align="right"><b>1,614</b></td>
-<td align="right">161</td>
+<td align="right">414</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -598,37 +598,37 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/cakeslice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cakeslice/Outline-Effect"><b>cakeslice/Outline-Effect</b></a><br><sub>Outline Image Effect for Unity</sub></td>
-<td align="right"><b>1,558</b></td>
+<td align="right"><b>1,557</b></td>
 <td align="right">202</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/Animocons"><b>codrops/Animocons</b></a><br><sub>Animated icons powered by the motion graphics library mo.js by Oleg Solomka. Inspiration comes from the Dribbble shot &#91;…</sub></td>
+<td align="right"><b>1,548</b></td>
+<td align="right">171</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/anfreire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anfreire/updateMe-Mobile"><b>anfreire/updateMe-Mobile</b></a> <sub>archived</sub></td>
 <td align="right"><b>1,548</b></td>
 <td align="right">71</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/Animocons"><b>codrops/Animocons</b></a><br><sub>Animated icons powered by the motion graphics library mo.js by Oleg Solomka. Inspiration comes from the Dribbble shot &#91;…</sub></td>
-<td align="right"><b>1,547</b></td>
-<td align="right">171</td>
-<td>JavaScript</td>
+<td align="right">86</td>
+<td><img src="https://github.com/marmelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmelo/tech-companies-in-portugal"><b>marmelo/tech-companies-in-portugal</b></a><br><sub>:portugal: List of technology companies in Portugal.</sub></td>
+<td align="right"><b>1,532</b></td>
+<td align="right">218</td>
+<td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/sandroasp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandroasp/Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio"><b>sandroasp/Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio</b></a><br><sub>Microsoft Integration, Azure, Power Platform, Office 365 and much more Stencils Pack it’s a Visio package that contains…</sub></td>
 <td align="right"><b>1,531</b></td>
 <td align="right">440</td>
 <td>PowerShell</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/marmelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmelo/tech-companies-in-portugal"><b>marmelo/tech-companies-in-portugal</b></a><br><sub>:portugal: List of technology companies in Portugal.</sub></td>
-<td align="right"><b>1,531</b></td>
-<td align="right">218</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -640,15 +640,15 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/dvgodoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvgodoy/PyTorchStepByStep"><b>dvgodoy/PyTorchStepByStep</b></a><br><sub>Official repository of my book: &quot;Deep Learning with PyTorch Step-by-Step: A Beginner&#39;s Guide&quot;</sub></td>
-<td align="right"><b>1,505</b></td>
-<td align="right">521</td>
+<td align="right"><b>1,506</b></td>
+<td align="right">522</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/pires.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pires/kubernetes-elasticsearch-cluster"><b>pires/kubernetes-elasticsearch-cluster</b></a> <sub>archived</sub><br><sub>Elasticsearch cluster on top of Kubernetes made easy.</sub></td>
 <td align="right"><b>1,504</b></td>
-<td align="right">661</td>
+<td align="right">660</td>
 <td>—</td>
 </tr>
 <tr>

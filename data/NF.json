@@ -5,10 +5,10 @@
 "country": {"code":"NF","name":"Norfolk Island","slug":"norfolk-island"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":4,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":19,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":4,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":19,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "e4f48a4bbdd0edbd",
-"updatedAt": "2026-12-04T19:44:22.719Z",
+"contentHash": "589844e900c7fd8a",
+"updatedAt": "2026-12-06T19:58:35.882Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-04T19:44:22.719Z"
+"generatedAt": "2026-12-06T19:58:35.882Z"
 }

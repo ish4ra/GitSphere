@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **67** | 03 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **68** | 04 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite"><b>jxlarrea/kiosk-satellite</b></a><br><sub>Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the gro…</sub></td>
-<td align="right"><b>3,179</b></td>
-<td align="right">106</td>
+<td align="right"><b>3,218</b></td>
+<td align="right">105</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/pedropalau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedropalau/react-bnb-gallery"><b>pedropalau/react-bnb-gallery</b></a><br><sub>Accessible React lightbox and photo gallery component inspired by Airbnb’s image gallery.</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">84</td>
 <td>TypeScript</td>
 </tr>
@@ -275,17 +275,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">8</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">8</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
-<td align="right"><b>207</b></td>
-<td align="right">8</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/Yomalex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yomalex/MuEmu"><b>Yomalex/MuEmu</b></a><br><sub>C# MuOnline Server Implementation for support multiple client version now aims to Season 16 Kor</sub></td>
-<td align="right"><b>153</b></td>
+<td align="right"><b>154</b></td>
 <td align="right">83</td>
 <td>C#</td>
 </tr>
@@ -490,6 +490,13 @@
 <td align="right">14</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/johnbalvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnbalvin/pyzill"><b>johnbalvin/pyzill</b></a><br><sub>Zillow scraper made in Python</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">18</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -498,8 +505,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 67 attributed candidates are tracked.
-- 64 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 106 stars; 68 attributed candidates are tracked.
+- 58 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

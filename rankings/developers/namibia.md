@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 27 Nov 2026 | <a href="../../data/developers/NA.json">JSON</a> |
+| 🟡 Provisional | **401** | 28 Nov 2026 | <a href="../../data/developers/NA.json">JSON</a> |
 
 </div>
 

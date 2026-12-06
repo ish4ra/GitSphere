@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 27 Nov 2026 | <a href="../../data/developers/KH.json">JSON</a> |
+| 🟡 Provisional | **410** | 28 Nov 2026 | <a href="../../data/developers/KH.json">JSON</a> |
 
 </div>
 
@@ -312,7 +312,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/somatra-dev"><img src="https://avatars.githubusercontent.com/u/240921024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/somatra-dev"><b>Chey Somatra</b></a><br><sub>&#64;somatra-dev</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/chantouchsek"><img src="https://avatars.githubusercontent.com/u/26726287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chantouchsek"><b>Chantouch Sek</b></a><br><sub>&#64;chantouchsek</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">92</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><a href="https://github.com/taingsengkim"><img src="https://avatars.githubusercontent.com/u/128296733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taingsengkim"><b>Taing Sengkim</b></a><br><sub>&#64;taingsengkim</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
@@ -1096,7 +1096,7 @@
 <td align="right">154</td>
 <td><a href="https://github.com/Phang-Viphath"><img src="https://avatars.githubusercontent.com/u/197945842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phang-Viphath"><b>PhathDev</b></a><br><sub>&#64;Phang-Viphath</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><sub>Battambang, Cambodia</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 03 Dec 2026 | <a href="../data/BM.json">JSON</a> |
+| 🟡 Provisional | **12** | 04 Dec 2026 | <a href="../data/BM.json">JSON</a> |
 
 </div>
 
@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/404name.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/404name/winter"><b>404name/winter</b></a><br><sub>C语言 课程设计+大作业+小程序集，纯字符画逻辑实现【笔记本电脑，哔哩哔哩移动端，超级玛丽，QQ，绝地求生等】让C语言课设不仅仅局限于图书馆管理系统！配套视频演示，代码均通过自己思考无任何参考实现，规范性只能说是相当于我大一的标准，欢迎分…</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>446</b></td>
 <td align="right">122</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1"><b>DesktopECHO/Pi-Hole-for-WSL1</b></a><br><sub>Ad-blocking DNS server for Windows • Unbound pre-configured • Deploy in minutes • Does not require hypervisor or docker</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">64</td>
 <td>Batchfile</td>
 </tr>
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/async_sinatra"><b>raggi/async&#95;sinatra</b></a><br><sub>A plugin for Sinatra to provide a DSL extension for using Thin for asynchronous responses</sub></td>
 <td align="right"><b>434</b></td>
-<td align="right">41</td>
+<td align="right">40</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -114,7 +114,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 146 stars; 12 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

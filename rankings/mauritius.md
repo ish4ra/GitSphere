@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab"><b>yuvraj108c/4k-video-upscaler-colab</b></a><br><sub>Upscale your videos up to 4k on free google colab using Real-ESRGAN</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">28</td>
 <td>Jupyter Notebook</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **90** | 22 Nov 2026 | <a href="../../data/contributors/SY.json">JSON</a> |
+| 🟡 Provisional | **91** | 22 Nov 2026 | <a href="../../data/contributors/SY.json">JSON</a> |
 
 </div>
 
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/ahmed-alnassif"><img src="https://avatars.githubusercontent.com/u/106261231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-alnassif"><b>Ahmed Al-Nassif</b></a><br><sub>&#64;ahmed-alnassif · 133 followers</sub></td>
+<td><a href="https://github.com/ahmed-alnassif"><img src="https://avatars.githubusercontent.com/u/106261231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-alnassif"><b>Ahmed Al-Nassif</b></a><br><sub>&#64;ahmed-alnassif · 134 followers</sub></td>
 <td align="right"><b>977</b></td>
 <td align="right">893</td>
 <td align="right">43</td>
@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/moh-bash"><img src="https://avatars.githubusercontent.com/u/218136962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moh-bash"><b>Mohamad Bashir</b></a><br><sub>&#64;moh-bash · 65 followers</sub></td>
+<td><a href="https://github.com/moh-bash"><img src="https://avatars.githubusercontent.com/u/218136962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moh-bash"><b>Mohamad Bashir</b></a><br><sub>&#64;moh-bash · 67 followers</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">371</td>
 <td align="right">21</td>
@@ -412,7 +412,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/ashraftryfie"><img src="https://avatars.githubusercontent.com/u/108266434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashraftryfie"><b>Ashraf Tryfie</b></a><br><sub>&#64;ashraftryfie · 54 followers</sub></td>
+<td><a href="https://github.com/ashraftryfie"><img src="https://avatars.githubusercontent.com/u/108266434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashraftryfie"><b>Ashraf Tryfie</b></a><br><sub>&#64;ashraftryfie · 53 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">55</td>
 <td align="right">3</td>
@@ -808,6 +808,15 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/Hilal-AlantryCS"><img src="https://avatars.githubusercontent.com/u/131247098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hilal-AlantryCS"><b>Hilal Alantry</b></a><br><sub>&#64;Hilal-AlantryCS · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/SaleemAdhamKassab"><img src="https://avatars.githubusercontent.com/u/79147255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaleemAdhamKassab"><b>Saleem Kassab</b></a><br><sub>&#64;SaleemAdhamKassab · 136 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -816,8 +825,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><a href="https://github.com/YaraGh22-engs"><img src="https://avatars.githubusercontent.com/u/50365379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaraGh22-engs"><b>Yara M Esmaiel</b></a><br><sub>&#64;YaraGh22-engs · 61 followers</sub></td>
+<td align="right">90</td>
+<td><a href="https://github.com/YaraGh22-engs"><img src="https://avatars.githubusercontent.com/u/50365379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaraGh22-engs"><b>Yara M Esmaiel</b></a><br><sub>&#64;YaraGh22-engs · 60 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -825,7 +834,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/majdawwad"><img src="https://avatars.githubusercontent.com/u/85615972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majdawwad"><b>Majd Awwad</b></a><br><sub>&#64;majdawwad · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -840,7 +849,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 113 of 409 discovered developers (296 awaiting measurement).
+- **Measured:** 116 of 409 discovered developers (293 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 136 in round 1.

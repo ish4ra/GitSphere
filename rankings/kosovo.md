@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 03 Dec 2026 | <a href="../data/XK.json">JSON</a> |
+| 🟡 Provisional | **16** | 04 Dec 2026 | <a href="../data/XK.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kutia-software-company.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutia-software-company/express-typescript-starter"><b>kutia-software-company/express-typescript-starter</b></a><br><sub>👍 Build APIs You Won&#39;t Hate In Node Js. ✍️ Developed by Gentrit Abazi.</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">62</td>
 <td>TypeScript</td>
 </tr>
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/Jettonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jettonn/originui-vue"><b>Jettonn/originui-vue</b></a></td>
 <td align="right"><b>208</b></td>
-<td align="right">8</td>
+<td align="right">7</td>
 <td>Vue</td>
 </tr>
 <tr>

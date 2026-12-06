@@ -24,21 +24,21 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/orangci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangci/walls-catppuccin-mocha"><b>orangci/walls-catppuccin-mocha</b></a><br><sub>orangc&#39;s catppuccin wallpaper repository.</sub></td>
-<td align="right"><b>3,002</b></td>
+<td align="right"><b>3,007</b></td>
 <td align="right">122</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTwitter"><b>BandarHL/BHTwitter</b></a><br><sub>Awesome tweak for Twitter</sub></td>
-<td align="right"><b>2,607</b></td>
-<td align="right">848</td>
+<td align="right"><b>2,605</b></td>
+<td align="right">849</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Matrix07ksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matrix07ksa/Brute_Force"><b>Matrix07ksa/Brute&#95;Force</b></a><br><sub>Brute&#95;Force&#95;Attack Gmail Hotmail Twitter Facebook Netflix</sub></td>
-<td align="right"><b>1,844</b></td>
+<td align="right"><b>1,846</b></td>
 <td align="right">272</td>
 <td>Python</td>
 </tr>
@@ -178,28 +178,28 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/KAUST-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KAUST-Academy/Artificial-Intelligence-Courses"><b>KAUST-Academy/Artificial-Intelligence-Courses</b></a></td>
-<td align="right"><b>491</b></td>
+<td align="right"><b>492</b></td>
 <td align="right">89</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/az7rb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/az7rb/crt.sh"><b>az7rb/crt.sh</b></a><br><sub>A fast, parallel subdomain enumeration tool that queries 4 Certificate Transparency log sources simultaneously.</sub></td>
-<td align="right"><b>471</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">54</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/orangci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangci/walls"><b>orangci/walls</b></a><br><sub>orangc&#39;s wallpaper repository.</sub></td>
-<td align="right"><b>468</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">29</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/battack"><b>BotolMehedi/battack</b></a><br><sub>©SMS BOMBING &amp; CALL BOMBING TOOL FOR TERMUX</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
@@ -443,24 +443,24 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/Dream1Works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Dream1Works/Re-TeleVIP</b></a><br><sub>Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/zaidalyafeai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaidalyafeai/AttentioNN"><b>zaidalyafeai/AttentioNN</b></a><br><sub>All about attention in neural networks. Soft attention, attention maps, local and global attention and multi-head atten…</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">32</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/xsoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsoh/moment-hijri"><b>xsoh/moment-hijri</b></a><br><sub>A Hijri calendar (Based on Umm al-Qura calculations) plugin for moment.js</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">88</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/Dream1Works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Dream1Works/Re-TeleVIP</b></a><br><sub>Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">5</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -486,7 +486,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/minafarideleia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minafarideleia/complete_advanced_flutter"><b>minafarideleia/complete&#95;advanced&#95;flutter</b></a></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">124</td>
 <td>Dart</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 140 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 148 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

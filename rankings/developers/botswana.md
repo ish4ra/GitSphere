@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **398** | 27 Nov 2026 | <a href="../../data/developers/BW.json">JSON</a> |
+| 🟡 Provisional | **398** | 28 Nov 2026 | <a href="../../data/developers/BW.json">JSON</a> |
 
 </div>
 
@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/mulaxprime"><img src="https://avatars.githubusercontent.com/u/161124347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mulaxprime"><b>Mulax Prime</b></a><br><sub>&#64;mulaxprime</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">60</td>
+<td align="right"><b>57</b></td>
+<td align="right">59</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>

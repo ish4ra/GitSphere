@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 03 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **65** | 04 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_VNCCS"><b>AHEKOT/ComfyUI&#95;VNCCS</b></a><br><sub>Visual Novel Character Creation Suite is a comprehensive tool for creating character sprites for visual novels. It allo…</sub></td>
-<td align="right"><b>1,817</b></td>
-<td align="right">121</td>
+<td align="right"><b>1,824</b></td>
+<td align="right">122</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dilshod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilshod/xlsx2csv"><b>dilshod/xlsx2csv</b></a><br><sub>Convert xslx to csv, it is fast, and works for huge xlsx files</sub></td>
-<td align="right"><b>1,783</b></td>
-<td align="right">312</td>
+<td align="right"><b>1,784</b></td>
+<td align="right">313</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/iota-uz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iota-uz/iota-sdk"><b>iota-uz/iota-sdk</b></a><br><sub>IOTA-SDK - is an open-source modular ERP. An alternative to SAP, Oracle, Odoo written in Go with modern look &amp; feel</sub></td>
-<td align="right"><b>487</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">86</td>
 <td>Go</td>
 </tr>
@@ -205,24 +205,24 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/humanizer-ru"><b>smixs/humanizer-ru</b></a><br><sub>Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и про…</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">40</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/XusinboyBekchanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XusinboyBekchanov/VisualFBEditor"><b>XusinboyBekchanov/VisualFBEditor</b></a><br><sub>IDE for FreeBasic</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">49</td>
 <td>FreeBASIC</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/S1lentium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S1lentium/IPTools"><b>S1lentium/IPTools</b></a><br><sub>PHP Library for manipulating network addresses (IPv4 and IPv6)</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">55</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/humanizer-ru"><b>smixs/humanizer-ru</b></a><br><sub>Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и про…</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">39</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -469,6 +469,13 @@
 <td align="right">16</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/ksinn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ksinn/python-telegram-bot-pagination"><b>ksinn/python-telegram-bot-pagination</b></a><br><sub>Python inline keyboard pagination for Telegram Bot API</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">21</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -477,8 +484,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 64 attributed candidates are tracked.
-- 78 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 108 stars; 65 attributed candidates are tracked.
+- 64 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **353** | 27 Nov 2026 | <a href="../../data/developers/SZ.json">JSON</a> |
+| 🟡 Provisional | **353** | 28 Nov 2026 | <a href="../../data/developers/SZ.json">JSON</a> |
 
 </div>
 
@@ -261,73 +261,73 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/tafadzwabmotsi"><img src="https://avatars.githubusercontent.com/u/70545914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tafadzwabmotsi"><b>Tafadzwa Brian Motsi</b></a><br><sub>&#64;tafadzwabmotsi</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">18</td>
+<td><sub>Mbabane, Eswatini</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/icemadila"><img src="https://avatars.githubusercontent.com/u/8624913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icemadila"><b>Katlego Kegopotswe</b></a><br><sub>&#64;icemadila</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td><sub>Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/temesgen-tana"><img src="https://avatars.githubusercontent.com/u/114012399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temesgen-tana"><b>Temesgen Tana</b></a><br><sub>&#64;temesgen-tana</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Andile192"><img src="https://avatars.githubusercontent.com/u/24823824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andile192"><b>Andile Simelane</b></a><br><sub>&#64;Andile192</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td><sub>Mbabane, Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/lihleronaldofakudze"><img src="https://avatars.githubusercontent.com/u/84146204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lihleronaldofakudze"><b>Lihle Fakudze</b></a><br><sub>&#64;lihleronaldofakudze</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">68</td>
 <td><sub>Mbabane, Hhohho, Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/superuser-chi"><img src="https://avatars.githubusercontent.com/u/52362276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/superuser-chi"><b>Gift Ntokozo Mavuso</b></a><br><sub>&#64;superuser-chi</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">45</td>
 <td><sub>Mbabane. Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Zwikky"><img src="https://avatars.githubusercontent.com/u/13826277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zwikky"><b>Zwakele Mkhatshwa</b></a><br><sub>&#64;Zwikky</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">26</td>
 <td><sub>Swaziland</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/leon-sihlongonyane"><img src="https://avatars.githubusercontent.com/u/96844276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leon-sihlongonyane"><b>Leon Mangaliso Sihlongonyane</b></a><br><sub>&#64;leon-sihlongonyane</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">25</td>
 <td><sub>Matsapha, Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/MikeMalindzisa"><img src="https://avatars.githubusercontent.com/u/20768570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeMalindzisa"><b>Maqhawe Mike Malindzisa</b></a><br><sub>&#64;MikeMalindzisa</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">21</td>
 <td><sub>Eswatini</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/rapthar"><img src="https://avatars.githubusercontent.com/u/20539687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rapthar"><b>Mncedisi Bhembe</b></a><br><sub>&#64;rapthar</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">19</td>
 <td><sub>Swaziland</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/tafadzwabmotsi"><img src="https://avatars.githubusercontent.com/u/70545914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tafadzwabmotsi"><b>Tafadzwa Brian Motsi</b></a><br><sub>&#64;tafadzwabmotsi</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">18</td>
-<td><sub>Mbabane, Eswatini</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/chlemvelase"><img src="https://avatars.githubusercontent.com/u/117954889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chlemvelase"><b>Sihle Mthembu</b></a><br><sub>&#64;chlemvelase</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>mbabane, ESwatini</sub></td>
 </tr>
 <tr>

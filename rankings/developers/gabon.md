@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **360** | 27 Nov 2026 | <a href="../../data/developers/GA.json">JSON</a> |
+| 🟡 Provisional | **360** | 28 Nov 2026 | <a href="../../data/developers/GA.json">JSON</a> |
 
 </div>
 
@@ -135,16 +135,16 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/abdoulayedong"><img src="https://avatars.githubusercontent.com/u/37236067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulayedong"><b>Abdoulaye Dong</b></a><br><sub>&#64;abdoulayedong</sub></td>
+<td><a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan245-droid"><b>Dylan ONDO</b></a><br><sub>&#64;Dylan245-droid</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">31</td>
+<td align="right">38</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan245-droid"><b>Dylan ONDO</b></a><br><sub>&#64;Dylan245-droid</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">37</td>
+<td><a href="https://github.com/abdoulayedong"><img src="https://avatars.githubusercontent.com/u/37236067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulayedong"><b>Abdoulaye Dong</b></a><br><sub>&#64;abdoulayedong</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">31</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>

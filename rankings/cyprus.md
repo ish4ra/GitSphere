@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/CY.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/CY.json">JSON</a> |
 
 </div>
 
@@ -87,42 +87,42 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/files.md"><b>zakirullin/files.md</b></a><br><sub>🌱 Private, quiet space for thinking. Simple app for .md files.</sub></td>
-<td align="right"><b>4,198</b></td>
+<td align="right"><b>4,201</b></td>
 <td align="right">220</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TrustTunnel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TrustTunnel/TrustTunnel"><b>TrustTunnel/TrustTunnel</b></a><br><sub>Modern, fast and obfuscated VPN protocol</sub></td>
-<td align="right"><b>3,647</b></td>
+<td align="right"><b>3,652</b></td>
 <td align="right">257</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/dnsproxy"><b>AdguardTeam/dnsproxy</b></a><br><sub>Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support</sub></td>
-<td align="right"><b>3,426</b></td>
-<td align="right">350</td>
+<td align="right"><b>3,427</b></td>
+<td align="right">351</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/ustreamer"><b>pikvm/ustreamer</b></a><br><sub>µStreamer - Lightweight and fast MJPEG-HTTP streamer</sub></td>
-<td align="right"><b>2,049</b></td>
+<td align="right"><b>2,048</b></td>
 <td align="right">289</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForAndroid"><b>AdguardTeam/AdguardForAndroid</b></a><br><sub>Open bug tracker for Android version of AdGuard.</sub></td>
-<td align="right"><b>1,984</b></td>
+<td align="right"><b>1,986</b></td>
 <td align="right">121</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/GreenmaskIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GreenmaskIO/greenmask"><b>GreenmaskIO/greenmask</b></a><br><sub>Database anonymization and test data management</sub></td>
-<td align="right"><b>1,819</b></td>
+<td align="right"><b>1,820</b></td>
 <td align="right">89</td>
 <td>Go</td>
 </tr>
@@ -130,13 +130,13 @@
 <td align="right">16</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForiOS"><b>AdguardTeam/AdguardForiOS</b></a><br><sub>The most advanced ad blocker for iOS</sub></td>
 <td align="right"><b>1,733</b></td>
-<td align="right">249</td>
+<td align="right">250</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/goaop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goaop/framework"><b>goaop/framework</b></a><br><sub>:gem: Go! AOP PHP - modern declarative behaviour framework for the new level of software development</sub></td>
-<td align="right"><b>1,677</b></td>
+<td align="right"><b>1,678</b></td>
 <td align="right">166</td>
 <td>PHP</td>
 </tr>
@@ -423,14 +423,14 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/PopupBlocker"><b>AdguardTeam/PopupBlocker</b></a><br><sub>Popup blocking userscript</sub></td>
-<td align="right"><b>476</b></td>
+<td align="right"><b>475</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/vladimir-kotikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimir-kotikov/clink-completions"><b>vladimir-kotikov/clink-completions</b></a><br><sub>Completion files to clink util</sub></td>
-<td align="right"><b>472</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">95</td>
 <td>Lua</td>
 </tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/alexanderskulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts"><b>alexanderskulikov/discrete-math-python-scripts</b></a><br><sub>Python code snippets from Discrete Mathematics for Computer Science specialization at Coursera</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">175</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/HostlistsRegistry"><b>AdguardTeam/HostlistsRegistry</b></a><br><sub>Known hosts blocklists that are made available to the users of AdGuard products</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">115</td>
 <td>JavaScript</td>
 </tr>

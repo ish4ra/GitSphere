@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **77** | 22 Nov 2026 | <a href="../../data/contributors/KZ.json">JSON</a> |
+| 🟠 Stale | **77** | 22 Nov 2026 | <a href="../../data/contributors/KZ.json">JSON</a> |
 
 </div>
 
@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/SapphoSys"><img src="https://avatars.githubusercontent.com/u/22654782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SapphoSys"><b>Chloe</b></a><br><sub>&#64;SapphoSys · 387 followers</sub></td>
+<td><a href="https://github.com/SapphoSys"><img src="https://avatars.githubusercontent.com/u/22654782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SapphoSys"><b>Chloe</b></a><br><sub>&#64;SapphoSys · 389 followers</sub></td>
 <td align="right"><b>2,391</b></td>
 <td align="right">2,327</td>
 <td align="right">25</td>
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64 · 8,221 followers</sub></td>
+<td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64 · 8,268 followers</sub></td>
 <td align="right"><b>2,157</b></td>
 <td align="right">2,137</td>
 <td align="right">5</td>
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech · 128 followers</sub></td>
+<td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech · 130 followers</sub></td>
 <td align="right"><b>659</b></td>
 <td align="right">539</td>
 <td align="right">83</td>
@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/mikonyaa"><img src="https://avatars.githubusercontent.com/u/227049489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikonyaa"><b>miko</b></a><br><sub>&#64;mikonyaa · 1,522 followers</sub></td>
+<td><a href="https://github.com/mikonyaa"><img src="https://avatars.githubusercontent.com/u/227049489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikonyaa"><b>miko</b></a><br><sub>&#64;mikonyaa · 1,534 followers</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">322</td>
 <td align="right">34</td>
@@ -205,7 +205,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Kairatzh"><img src="https://avatars.githubusercontent.com/u/148870880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kairatzh"><b>kirtzh</b></a><br><sub>&#64;Kairatzh · 2,730 followers</sub></td>
+<td><a href="https://github.com/Kairatzh"><img src="https://avatars.githubusercontent.com/u/148870880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kairatzh"><b>kirtzh</b></a><br><sub>&#64;Kairatzh · 2,767 followers</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">301</td>
 <td align="right">2</td>
@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/ykmnkmi"><img src="https://avatars.githubusercontent.com/u/53435297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykmnkmi"><b>Olzhas Suleimen</b></a><br><sub>&#64;ykmnkmi · 415 followers</sub></td>
+<td><a href="https://github.com/ykmnkmi"><img src="https://avatars.githubusercontent.com/u/53435297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykmnkmi"><b>Olzhas Suleimen</b></a><br><sub>&#64;ykmnkmi · 418 followers</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">127</td>
 <td align="right">6</td>
@@ -448,7 +448,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/ZhymabekRoman"><img src="https://avatars.githubusercontent.com/u/61125068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhymabekRoman"><b>Zhymabek Roman</b></a><br><sub>&#64;ZhymabekRoman · 408 followers</sub></td>
+<td><a href="https://github.com/ZhymabekRoman"><img src="https://avatars.githubusercontent.com/u/61125068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhymabekRoman"><b>Zhymabek Roman</b></a><br><sub>&#64;ZhymabekRoman · 409 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">32</td>
 <td align="right">5</td>
@@ -520,7 +520,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/andreikhromushin"><img src="https://avatars.githubusercontent.com/u/101836717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreikhromushin"><b>Andrei Khromushin</b></a><br><sub>&#64;andreikhromushin · 509 followers</sub></td>
+<td><a href="https://github.com/andreikhromushin"><img src="https://avatars.githubusercontent.com/u/101836717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreikhromushin"><b>Andrei Khromushin</b></a><br><sub>&#64;andreikhromushin · 512 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">20</td>
 <td align="right">0</td>
@@ -722,8 +722,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 126 of 478 discovered developers (352 awaiting measurement).
+- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Measured:** 129 of 481 discovered developers (352 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 145 in round 1.

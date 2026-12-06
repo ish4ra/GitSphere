@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **609** | 27 Nov 2026 | <a href="../../data/developers/LA.json">JSON</a> |
+| 🟡 Provisional | **609** | 28 Nov 2026 | <a href="../../data/developers/LA.json">JSON</a> |
 
 </div>
 
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/khatthaphone"><img src="https://avatars.githubusercontent.com/u/8247636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khatthaphone"><b>Khatthaphone Sengvilai</b></a><br><sub>&#64;khatthaphone</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
@@ -2699,7 +2699,7 @@
 <td align="right">383</td>
 <td><a href="https://github.com/ByteDick"><img src="https://avatars.githubusercontent.com/u/107104302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ByteDick"><b>Byte Go⚫️ x 3</b></a><br><sub>&#64;ByteDick</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
@@ -4293,7 +4293,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 609 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 9 of 112 in round 1.
+- **Location discovery:** term 12 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

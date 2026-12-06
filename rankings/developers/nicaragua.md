@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 27 Nov 2026 | <a href="../../data/developers/NI.json">JSON</a> |
+| 🟡 Provisional | **410** | 28 Nov 2026 | <a href="../../data/developers/NI.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz</sub></td>
-<td align="right"><b>2,109</b></td>
+<td align="right"><b>2,089</b></td>
 <td align="right">11</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donmanueldev"><b>Manuel Duarte 🌋</b></a><br><sub>&#64;donmanueldev</sub></td>
 <td align="right"><b>96</b></td>
-<td align="right">65</td>
+<td align="right">62</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/derian-cordoba"><img src="https://avatars.githubusercontent.com/u/74283575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/derian-cordoba"><b>Derian Córdoba</b></a><br><sub>&#64;derian-cordoba</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>

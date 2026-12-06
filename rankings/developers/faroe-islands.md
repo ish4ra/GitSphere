@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **120** | 27 Nov 2026 | <a href="../../data/developers/FO.json">JSON</a> |
+| 🟡 Provisional | **120** | 28 Nov 2026 | <a href="../../data/developers/FO.json">JSON</a> |
 
 </div>
 
@@ -338,23 +338,23 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/Femfus"><img src="https://avatars.githubusercontent.com/u/165794644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Femfus"><b>Molly</b></a><br><sub>&#64;Femfus</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">22</td>
+<td><sub>Faroe Islands</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/katof"><img src="https://avatars.githubusercontent.com/u/3865289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katof"><b>katof</b></a><br><sub>&#64;katof</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">20</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><a href="https://github.com/Femfus"><img src="https://avatars.githubusercontent.com/u/165794644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Femfus"><b>Molly</b></a><br><sub>&#64;Femfus</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">17</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
 <td align="right">48</td>
 <td><a href="https://github.com/bartalclementsen"><img src="https://avatars.githubusercontent.com/u/7447591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartalclementsen"><b>Bartal Clementsen</b></a><br><sub>&#64;bartalclementsen</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
@@ -492,17 +492,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/softsock"><img src="https://avatars.githubusercontent.com/u/296958267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softsock"><b>liac</b></a><br><sub>&#64;softsock</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">12</td>
+<td><sub>Faroe Islands</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/odinellefsen"><img src="https://avatars.githubusercontent.com/u/49004766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odinellefsen"><b>odinellefsen</b></a><br><sub>&#64;odinellefsen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Vestara Bryggja 15, Tórshavn, Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/softsock"><img src="https://avatars.githubusercontent.com/u/296958267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softsock"><b>liac</b></a><br><sub>&#64;softsock</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

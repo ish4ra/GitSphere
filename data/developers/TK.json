@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":13,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":13,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjY3NDc2NDM=","login":"duboviy","name":"Eugene Duboviy","url":"https://github.com/duboviy","avatarUrl":"https://avatars.githubusercontent.com/u/6747643?s=80&v=4","followers":753,"publicRepos":47,"location":"Tokelau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"},
+  {"rank":1,"id":"MDQ6VXNlcjY3NDc2NDM=","login":"duboviy","name":"Eugene Duboviy","url":"https://github.com/duboviy","avatarUrl":"https://avatars.githubusercontent.com/u/6747643?s=80&v=4","followers":751,"publicRepos":47,"location":"Tokelau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
   {"rank":2,"id":"MDQ6VXNlcjYzNDE0NjQy","login":"DaczoDenes","name":null,"url":"https://github.com/DaczoDenes","avatarUrl":"https://avatars.githubusercontent.com/u/63414642?s=80&v=4","followers":2,"publicRepos":3,"location":"Tokelau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
   {"rank":3,"id":"U_kgDOCbnKWg","login":"awise-dorensbach","name":"awise-dorensbach","url":"https://github.com/awise-dorensbach","avatarUrl":"https://avatars.githubusercontent.com/u/163170906?s=80&v=4","followers":1,"publicRepos":1,"location":"Tokelau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
   {"rank":4,"id":"MDQ6VXNlcjUyMzEyNDcy","login":"cheguang","name":"guangche","url":"https://github.com/cheguang","avatarUrl":"https://avatars.githubusercontent.com/u/52312472?s=80&v=4","followers":0,"publicRepos":5,"location":"7439 ,Kling Track ,North Ken ,Alabama ,Tokelau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
@@ -21,8 +21,8 @@
   {"rank":12,"id":"MDQ6VXNlcjQ3NzA0MTY1","login":"tokelautk","name":"Tokelau देख","url":"https://github.com/tokelautk","avatarUrl":"https://avatars.githubusercontent.com/u/47704165?s=80&v=4","followers":0,"publicRepos":0,"location":"Tokelau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03"},
   {"rank":13,"id":"U_kgDOEytrXA","login":"u2mbeu3jab","name":"Judith Powell","url":"https://github.com/u2mbeu3jab","avatarUrl":"https://avatars.githubusercontent.com/u/321612636?s=80&v=4","followers":0,"publicRepos":0,"location":"Smithberg, Tokelau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03"}
 ],
-"contentHash": "ea697065c6c0fbea",
-"updatedAt": "2026-12-05T11:17:53.659Z",
-"verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-05T11:17:53.659Z"
+"contentHash": "a5fa199bd63b9ce2",
+"updatedAt": "2026-12-06T19:58:35.882Z",
+"verifiedOn": "2026-11-30",
+"generatedAt": "2026-12-06T19:58:35.882Z"
 }

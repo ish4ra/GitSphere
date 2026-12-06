@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **442** | 27 Nov 2026 | <a href="../../data/developers/CR.json">JSON</a> |
+| 🟡 Provisional | **442** | 28 Nov 2026 | <a href="../../data/developers/CR.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,649</b></td>
+<td align="right"><b>15,651</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -37,310 +37,310 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/miguelestradam3"><img src="https://avatars.githubusercontent.com/u/212426258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelestradam3"><b>Miguel Estrada</b></a><br><sub>&#64;miguelestradam3</sub></td>
-<td align="right"><b>1,245</b></td>
-<td align="right">94</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/jorneycr"><img src="https://avatars.githubusercontent.com/u/30164447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorneycr"><b>Jorney Lopez</b></a><br><sub>&#64;jorneycr</sub></td>
 <td align="right"><b>768</b></td>
 <td align="right">110</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">4</td>
 <td><a href="https://github.com/tito"><img src="https://avatars.githubusercontent.com/u/37904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tito"><b>Mathieu Virbel</b></a><br><sub>&#64;tito</sub></td>
 <td align="right"><b>536</b></td>
 <td align="right">132</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><a href="https://github.com/siddharta1337"><img src="https://avatars.githubusercontent.com/u/791982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siddharta1337"><b>Carlos Solis</b></a><br><sub>&#64;siddharta1337</sub></td>
 <td align="right"><b>491</b></td>
 <td align="right">63</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/r0r0x-xx"><img src="https://avatars.githubusercontent.com/u/55760024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r0r0x-xx"><b>r0r0x</b></a><br><sub>&#64;r0r0x-xx</sub></td>
 <td align="right"><b>474</b></td>
 <td align="right">22</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/JoanEsquivel"><img src="https://avatars.githubusercontent.com/u/48256183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoanEsquivel"><b>Joan Esquivel</b></a><br><sub>&#64;JoanEsquivel</sub></td>
 <td align="right"><b>378</b></td>
 <td align="right">94</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/edsiper"><img src="https://avatars.githubusercontent.com/u/369718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsiper"><b>Eduardo Silva Pereira</b></a><br><sub>&#64;edsiper</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">70</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/come-maiz"><img src="https://avatars.githubusercontent.com/u/617831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/come-maiz"><b>Leonardo Arias Fonseca</b></a><br><sub>&#64;come-maiz</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">559</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/fmontes"><img src="https://avatars.githubusercontent.com/u/751424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmontes"><b>Freddy Montes</b></a><br><sub>&#64;fmontes</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">58</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/MrAlex6204"><img src="https://avatars.githubusercontent.com/u/8126962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrAlex6204"><b>Alex Vera</b></a><br><sub>&#64;MrAlex6204</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">31</td>
 <td><sub>H. Matamoros ,Tamulipas</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/dryajov"><img src="https://avatars.githubusercontent.com/u/1094341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dryajov"><b>Dmitriy Ryajov</b></a><br><sub>&#64;dryajov</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">213</td>
 <td><sub>San Jose, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/brolag"><img src="https://avatars.githubusercontent.com/u/1393385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brolag"><b>Alfredo Bonilla</b></a><br><sub>&#64;brolag</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">144</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Crisrod0912"><img src="https://avatars.githubusercontent.com/u/255913826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crisrod0912"><b>Cristopher Rodríguez</b></a><br><sub>&#64;Crisrod0912</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">22</td>
 <td><sub>Alajuela, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/stvansolano"><img src="https://avatars.githubusercontent.com/u/3009519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stvansolano"><b>Esteban Solano Granados</b></a><br><sub>&#64;stvansolano</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">134</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/Jeffser"><img src="https://avatars.githubusercontent.com/u/69224322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeffser"><b>Jeffry Samuel</b></a><br><sub>&#64;Jeffser</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">23</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/fabianabarca"><img src="https://avatars.githubusercontent.com/u/7775888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabianabarca"><b>Fabián Abarca</b></a><br><sub>&#64;fabianabarca</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">42</td>
 <td><sub>San José, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/thoughtpunch"><img src="https://avatars.githubusercontent.com/u/140802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thoughtpunch"><b>Dan Barrett</b></a><br><sub>&#64;thoughtpunch</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">36</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/kvnwolf"><img src="https://avatars.githubusercontent.com/u/3157426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kvnwolf"><b>Kevin Wolf</b></a><br><sub>&#64;kvnwolf</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">14</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/tomasdecamino"><img src="https://avatars.githubusercontent.com/u/5948942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomasdecamino"><b>Tomás de Camino Beck, Ph.D.</b></a><br><sub>&#64;tomasdecamino</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">58</td>
 <td><sub>San José, Costa RIca</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/amontenegro"><img src="https://avatars.githubusercontent.com/u/464461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amontenegro"><b>Angel Montenegro</b></a><br><sub>&#64;amontenegro</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">10</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/ylv-io"><img src="https://avatars.githubusercontent.com/u/3285000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ylv-io"><b>Igor Yalovoy</b></a><br><sub>&#64;ylv-io</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">47</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/afgsanchez"><img src="https://avatars.githubusercontent.com/u/167230621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afgsanchez"><b>Antonio Gutierrez</b></a><br><sub>&#64;afgsanchez</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">22</td>
 <td><sub>Mallorca</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/gregory-nutt"><img src="https://avatars.githubusercontent.com/u/7749654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregory-nutt"><b>Gregory Nutt</b></a><br><sub>&#64;gregory-nutt</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">1</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/AlonsoGuevara"><img src="https://avatars.githubusercontent.com/u/3671933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlonsoGuevara"><b>Alonso Guevara</b></a><br><sub>&#64;AlonsoGuevara</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">2</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/tuto1902"><img src="https://avatars.githubusercontent.com/u/2152532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuto1902"><b>Arturo Rojas</b></a><br><sub>&#64;tuto1902</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">69</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Arikatsu"><img src="https://avatars.githubusercontent.com/u/104459145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arikatsu"><b>Scald</b></a><br><sub>&#64;Arikatsu</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">33</td>
 <td><sub>Andromeda</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylartaylor"><b>skylar taylor</b></a><br><sub>&#64;skylartaylor</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">40</td>
 <td><sub>costa rica</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/xandro2021"><img src="https://avatars.githubusercontent.com/u/88587370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xandro2021"><b>xandro2021</b></a><br><sub>&#64;xandro2021</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">68</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/djhvscf"><img src="https://avatars.githubusercontent.com/u/4496763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djhvscf"><b>Dennis Hernández</b></a><br><sub>&#64;djhvscf</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">110</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/ihuaylupo"><img src="https://avatars.githubusercontent.com/u/37988463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihuaylupo"><b>Illary Huaylupo</b></a><br><sub>&#64;ihuaylupo</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">7</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/elianortega"><img src="https://avatars.githubusercontent.com/u/54898038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elianortega"><b>Elian Ortega</b></a><br><sub>&#64;elianortega</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">38</td>
 <td><sub>San Jose, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Benjamin-Solano"><img src="https://avatars.githubusercontent.com/u/71620534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjamin-Solano"><b>Benjamín</b></a><br><sub>&#64;Benjamin-Solano</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">14</td>
 <td><sub>San Jose / Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/carlfm01"><img src="https://avatars.githubusercontent.com/u/32177100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlfm01"><b>Carlos Fonseca</b></a><br><sub>&#64;carlfm01</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">68</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/dbejarano820"><img src="https://avatars.githubusercontent.com/u/58019353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbejarano820"><b>Daniel Bejarano</b></a><br><sub>&#64;dbejarano820</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">76</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><a href="https://github.com/get-itips"><img src="https://avatars.githubusercontent.com/u/36666927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/get-itips"><b>Andres Mariano Gorzelany</b></a><br><sub>&#64;get-itips</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">42</td>
-<td><sub>Argentinian in Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
+<td align="right">36</td>
 <td><a href="https://github.com/DuncanDPS"><img src="https://avatars.githubusercontent.com/u/96219296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DuncanDPS"><b>Duncan</b></a><br><sub>&#64;DuncanDPS</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">9</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">37</td>
 <td><a href="https://github.com/JustinCast"><img src="https://avatars.githubusercontent.com/u/17890146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustinCast"><b>JustinCast</b></a><br><sub>&#64;JustinCast</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">78</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><a href="https://github.com/xe-nvdk"><img src="https://avatars.githubusercontent.com/u/64545348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xe-nvdk"><b>Ignacio Van Droogenbroeck</b></a><br><sub>&#64;xe-nvdk</sub></td>
+<td align="right">38</td>
+<td><a href="https://github.com/get-itips"><img src="https://avatars.githubusercontent.com/u/36666927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/get-itips"><b>Andres Mariano Gorzelany</b></a><br><sub>&#64;get-itips</sub></td>
 <td align="right"><b>86</b></td>
+<td align="right">42</td>
+<td><sub>Argentinian in Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/xe-nvdk"><img src="https://avatars.githubusercontent.com/u/64545348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xe-nvdk"><b>Ignacio Van Droogenbroeck</b></a><br><sub>&#64;xe-nvdk</sub></td>
+<td align="right"><b>85</b></td>
 <td align="right">35</td>
 <td><sub>Heredia, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/vugar005"><img src="https://avatars.githubusercontent.com/u/28726265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vugar005"><b>Vugar</b></a><br><sub>&#64;vugar005</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td><sub>Andromeda</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/elmaedesistemas"><img src="https://avatars.githubusercontent.com/u/47683800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmaedesistemas"><b>Deiby Mejia Ruiz</b></a><br><sub>&#64;elmaedesistemas</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">236</td>
 <td><sub>San José, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/efonsecab"><img src="https://avatars.githubusercontent.com/u/3481899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/efonsecab"><b>Eduardo Fonseca</b></a><br><sub>&#64;efonsecab</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">87</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><a href="https://github.com/AndrewJey"><img src="https://avatars.githubusercontent.com/u/8399156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewJey"><b>Andrés Joseph Jiménez Leandro</b></a><br><sub>&#64;AndrewJey</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">84</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
+<td align="right">43</td>
 <td><a href="https://github.com/rebagliatte"><img src="https://avatars.githubusercontent.com/u/669889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebagliatte"><b>Vero Rebagliatte</b></a><br><sub>&#64;rebagliatte</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">12</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">44</td>
 <td><a href="https://github.com/FvD"><img src="https://avatars.githubusercontent.com/u/2441145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FvD"><b>Frans van Dunné</b></a><br><sub>&#64;FvD</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">178</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/maRce10"><img src="https://avatars.githubusercontent.com/u/13245502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maRce10"><b>Marcelo Araya-Salas</b></a><br><sub>&#64;maRce10</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">100</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/AndrewJey"><img src="https://avatars.githubusercontent.com/u/8399156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewJey"><b>Andrés Joseph Jiménez Leandro</b></a><br><sub>&#64;AndrewJey</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">84</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
@@ -359,38 +359,38 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/maRce10"><img src="https://avatars.githubusercontent.com/u/13245502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maRce10"><b>Marcelo Araya-Salas</b></a><br><sub>&#64;maRce10</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">100</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/itsmichaeldiego"><img src="https://avatars.githubusercontent.com/u/6419886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmichaeldiego"><b>Michael D</b></a><br><sub>&#64;itsmichaeldiego</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">4</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/danielcdz"><img src="https://avatars.githubusercontent.com/u/66186331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielcdz"><b>Daniel C</b></a><br><sub>&#64;danielcdz</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">68</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/madprops"><img src="https://avatars.githubusercontent.com/u/206498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madprops"><b>madprops</b></a><br><sub>&#64;madprops</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/jetm"><img src="https://avatars.githubusercontent.com/u/474838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jetm"><b>Javier Tia</b></a><br><sub>&#64;jetm</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">104</td>
 <td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/JaumeGelabert"><img src="https://avatars.githubusercontent.com/u/63152493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaumeGelabert"><b>Jaume Gelabert</b></a><br><sub>&#64;JaumeGelabert</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">0</td>
+<td><sub>Mallorca, Spain 🏝️</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>

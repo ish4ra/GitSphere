@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 27 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
+| 🟡 Provisional | **410** | 28 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
 
 </div>
 
@@ -1187,7 +1187,7 @@
 <td align="right">167</td>
 <td><a href="https://github.com/boluerbol"><img src="https://avatars.githubusercontent.com/u/92913666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boluerbol"><b>Erbol Bolushov</b></a><br><sub>&#64;boluerbol</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>

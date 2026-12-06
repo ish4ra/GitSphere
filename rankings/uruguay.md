@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/davidmonterocrespo24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidmonterocrespo24/velxio"><b>davidmonterocrespo24/velxio</b></a><br><sub>Emulate Arduino, ESP32 &amp; Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards — Arduino Uno, E…</sub></td>
-<td align="right"><b>4,186</b></td>
-<td align="right">460</td>
+<td align="right"><b>4,254</b></td>
+<td align="right">468</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/omab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omab/python-social-auth"><b>omab/python-social-auth</b></a><br><sub>Social auth made simple</sub></td>
-<td align="right"><b>2,799</b></td>
+<td align="right"><b>2,798</b></td>
 <td align="right">1,057</td>
 <td>Python</td>
 </tr>
@@ -52,21 +52,21 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/SideBarEnhancements"><b>titoBouzout/SideBarEnhancements</b></a><br><sub>Side Bar Tools and Enhancements for Sublime Text. Files and folders.</sub></td>
-<td align="right"><b>2,226</b></td>
+<td align="right"><b>2,228</b></td>
 <td align="right">378</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/itaybre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itaybre/CameraController"><b>itaybre/CameraController</b></a><br><sub>📷 Control USB Cameras from an app</sub></td>
-<td align="right"><b>1,772</b></td>
-<td align="right">105</td>
+<td align="right"><b>1,773</b></td>
+<td align="right">104</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yossdotpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yossdotpro/removerized"><b>yossdotpro/removerized</b></a><br><sub>AI Image Toolkit that runs fully in your browser — free, private, and offline-first.</sub></td>
-<td align="right"><b>1,636</b></td>
+<td align="right"><b>1,639</b></td>
 <td align="right">163</td>
 <td>TypeScript</td>
 </tr>
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/vite_ruby"><b>ElMassimo/vite&#95;ruby</b></a><br><sub>⚡️ Vite.js in Ruby, bringing joy to your JavaScript experience</sub></td>
 <td align="right"><b>1,592</b></td>
-<td align="right">152</td>
+<td align="right">153</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -207,22 +207,22 @@
 <td align="right">27</td>
 <td><img src="https://github.com/mathcarignani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathcarignani/MCMHeaderAnimated"><b>mathcarignani/MCMHeaderAnimated</b></a></td>
 <td align="right"><b>507</b></td>
-<td align="right">38</td>
+<td align="right">36</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/URUWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/URUWorks/TeroSubtitler"><b>URUWorks/TeroSubtitler</b></a><br><sub>Tero Subtitler is an open source, cross-platform, and free subtitle editing software.</sub></td>
+<td align="right"><b>477</b></td>
+<td align="right">36</td>
+<td>Pascal</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/HorusSoftwareUY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton"><b>HorusSoftwareUY/Xamarin.Forms.Skeleton</b></a><br><sub>The new loading approach for cool apps in Xamarin Forms</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">55</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/URUWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/URUWorks/TeroSubtitler"><b>URUWorks/TeroSubtitler</b></a><br><sub>Tero Subtitler is an open source, cross-platform, and free subtitle editing software.</sub></td>
-<td align="right"><b>474</b></td>
-<td align="right">36</td>
-<td>Pascal</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/ppazos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppazos/cabolabs-ehrserver"><b>ppazos/cabolabs-ehrserver</b></a><br><sub>Open platform to manage and share standardized clinical data, designed by &#64;ppazos at CaboLabs Health Informatics.</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">113</td>
 <td>Groovy</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 124 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 153 stars; 128 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

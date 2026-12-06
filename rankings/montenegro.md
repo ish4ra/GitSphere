@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 03 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **40** | 03 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/captcha"><b>dchest/captcha</b></a><br><sub>Go package captcha implements generation and verification of image and audio CAPTCHAs.</sub></td>
-<td align="right"><b>2,066</b></td>
+<td align="right"><b>2,067</b></td>
 <td align="right">306</td>
 <td>Go</td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/uniuri"><b>dchest/uniuri</b></a><br><sub>Go package uniuri generates random strings good for use in URIs to identify unique objects.</sub></td>
-<td align="right"><b>459</b></td>
+<td align="right"><b>460</b></td>
 <td align="right">40</td>
 <td>Go</td>
 </tr>
@@ -287,6 +287,20 @@
 <td align="right">39</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/authcookie"><b>dchest/authcookie</b></a><br><sub>&#91;DEPRECATED&#93; Go package authcookie implements creation and verification of signed authentication cookies.</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">11</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/aparshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aparshin/leaflet-fractal"><b>aparshin/leaflet-fractal</b></a><br><sub>JavaScript fractals drawing using Leaflet, HTML5 Canvas and web workers</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">30</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -295,7 +309,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 112 stars; 38 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 107 stars; 40 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

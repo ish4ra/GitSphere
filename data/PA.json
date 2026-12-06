@@ -5,7 +5,7 @@
 "country": {"code":"PA","name":"Panama","slug":"panama"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":110,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":26,"candidates":14,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":81,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":110,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":19,"candidates":14,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":81,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOU4zrqA","name":"vapi-network","nameWithOwner":"vAPI-Network/vapi-network","url":"https://github.com/vAPI-Network/vapi-network","description":"Buyer-controlled client for x402 API payments in USDC on Base.","stars":6225,"forks":216,"primaryLanguage":"TypeScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-10-02T13:05:19Z","pushedAt":"2026-12-04T14:51:24Z","archived":false,"owner":{"login":"vAPI-Network","name":"vAPI Network","type":"Organization","url":"https://github.com/vAPI-Network","location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk5NTI4MTcwOQ==","name":"PowerBIRESTAPI","nameWithOwner":"migueesc123/PowerBIRESTAPI","url":"https://github.com/migueesc123/PowerBIRESTAPI","description":"A Microsoft Power BI Data Connector or Power Query Connector for the Power BI REST API","stars":257,"forks":85,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2017-06-24T07:06:59Z","pushedAt":"2023-08-30T23:35:17Z","archived":false,"owner":{"login":"migueesc123","name":"Miguel Escobar","type":"User","url":"https://github.com/migueesc123","location":"Panamá","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -22,8 +22,8 @@
   {"rank":13,"id":"R_kgDOKzkWYA","name":"Mothbox","nameWithOwner":"Digital-Naturalism-Laboratories/Mothbox","url":"https://github.com/Digital-Naturalism-Laboratories/Mothbox","description":"Developing an open source,low cost automated system for Moth-Lighting photography","stars":113,"forks":30,"primaryLanguage":"Perl","license":{"spdxId":"MIT"},"createdAt":"2023-11-29T15:07:03Z","pushedAt":"2026-11-28T02:15:08Z","archived":false,"owner":{"login":"Digital-Naturalism-Laboratories","name":"Digital Naturalism Laboratories","type":"Organization","url":"https://github.com/Digital-Naturalism-Laboratories","location":"Gamboa Panama","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"},
   {"rank":14,"id":"R_kgDOVVY03w","name":"nomore","nameWithOwner":"globalmpc/nomore","url":"https://github.com/globalmpc/nomore","description":"Finds the corrections you keep repeating to Claude Code and turns them into evidence-backed CLAUDE.md rules. Local CLI, no LLM by default, plus a public rule p…","stars":110,"forks":1,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-10-24T01:35:42Z","pushedAt":"2026-11-18T02:46:46Z","archived":false,"owner":{"login":"globalmpc","name":"Global MPC (Mineral Project Coin)","type":"Organization","url":"https://github.com/globalmpc","location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "0f955aee11ea92f2",
-"updatedAt": "2026-12-06T11:01:01.050Z",
+"contentHash": "805fc9b5e10ca970",
+"updatedAt": "2026-12-06T19:58:35.882Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-06T11:01:01.050Z"
+"generatedAt": "2026-12-06T19:58:35.882Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **395** | 27 Nov 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
+| 🟡 Provisional | **395** | 28 Nov 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">137</td>
 <td><sub>🇦🇶</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">39</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/IcingTomato"><img src="https://avatars.githubusercontent.com/u/24474531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IcingTomato"><b>icing&#64;tomato:~#</b></a><br><sub>&#64;IcingTomato</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">83</td>
+<td align="right"><b>73</b></td>
+<td align="right">84</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/SSE4"><img src="https://avatars.githubusercontent.com/u/870236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SSE4"><b>SSE4</b></a><br><sub>&#64;SSE4</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -219,17 +219,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/versecafe"><img src="https://avatars.githubusercontent.com/u/147033096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/versecafe"><b>versecafe</b></a><br><sub>&#64;versecafe</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">81</td>
-<td><sub>somewhere north of antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/Doomsdayrs"><img src="https://avatars.githubusercontent.com/u/38189170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doomsdayrs"><b>Clocks</b></a><br><sub>&#64;Doomsdayrs</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">152</td>
 <td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/versecafe"><img src="https://avatars.githubusercontent.com/u/147033096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/versecafe"><b>versecafe</b></a><br><sub>&#64;versecafe</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">81</td>
+<td><sub>somewhere north of antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -373,30 +373,30 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/BackMountainDevil"><img src="https://avatars.githubusercontent.com/u/59185302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BackMountainDevil"><b>Kearney</b></a><br><sub>&#64;BackMountainDevil</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">75</td>
+<td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/Sup2point0"><img src="https://avatars.githubusercontent.com/u/102817779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a><br><sub>&#64;Sup2point0</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">48</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/lastsky"><img src="https://avatars.githubusercontent.com/u/334280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lastsky"><b>lastsky</b></a><br><sub>&#64;lastsky</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">26</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/BlueMystical"><img src="https://avatars.githubusercontent.com/u/10116951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlueMystical"><b>BlueMystic</b></a><br><sub>&#64;BlueMystical</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">21</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/BackMountainDevil"><img src="https://avatars.githubusercontent.com/u/59185302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BackMountainDevil"><b>Kearney</b></a><br><sub>&#64;BackMountainDevil</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">75</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -543,7 +543,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">134</td>
+<td align="right">136</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -949,7 +949,7 @@
 <td align="right">133</td>
 <td><a href="https://github.com/kabbagepatch"><img src="https://avatars.githubusercontent.com/u/23285466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kabbagepatch"><b>Kavish</b></a><br><sub>&#64;kabbagepatch</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -1264,7 +1264,7 @@
 <td align="right">178</td>
 <td><a href="https://github.com/fengxiaocan"><img src="https://avatars.githubusercontent.com/u/20093555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fengxiaocan"><b>Noah</b></a><br><sub>&#64;fengxiaocan</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -2076,7 +2076,7 @@
 <td align="right">294</td>
 <td><a href="https://github.com/ARTEM-x92"><img src="https://avatars.githubusercontent.com/u/115232312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ARTEM-x92"><b>Artem Tarasov</b></a><br><sub>&#64;ARTEM-x92</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

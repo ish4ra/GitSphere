@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/LK.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/LK.json">JSON</a> |
 
 </div>
 
@@ -45,43 +45,43 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/essentials"><b>sameerasw/essentials</b></a><br><sub>Essential tools and mods for Android nerds</sub></td>
-<td align="right"><b>4,109</b></td>
-<td align="right">120</td>
+<td align="right"><b>4,149</b></td>
+<td align="right">123</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/chanakaudaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chanakaudaya/solution-architecture-patterns"><b>chanakaudaya/solution-architecture-patterns</b></a><br><sub>Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise</sub></td>
-<td align="right"><b>3,482</b></td>
+<td align="right"><b>3,483</b></td>
 <td align="right">673</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/Worklenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Worklenz/worklenz"><b>Worklenz/worklenz</b></a><br><sub>All in one project management tool for efficient teams</sub></td>
-<td align="right"><b>3,320</b></td>
-<td align="right">405</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
+<td align="right"><b>3,468</b></td>
+<td align="right">436</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
-<td align="right"><b>2,801</b></td>
-<td align="right">298</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/Worklenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Worklenz/worklenz"><b>Worklenz/worklenz</b></a><br><sub>All in one project management tool for efficient teams</sub></td>
+<td align="right"><b>3,325</b></td>
+<td align="right">404</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/xCuri0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xCuri0/ReBarUEFI"><b>xCuri0/ReBarUEFI</b></a><br><sub>Resizable BAR for (almost) any UEFI system</sub></td>
-<td align="right"><b>2,610</b></td>
+<td align="right"><b>2,614</b></td>
 <td align="right">130</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/CutWire-Studios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CutWire-Studios/Drift"><b>CutWire-Studios/Drift</b></a><br><sub>Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.</sub></td>
-<td align="right"><b>2,558</b></td>
-<td align="right">230</td>
+<td align="right"><b>2,568</b></td>
+<td align="right">232</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/mmz-001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmz-001/knowledge_gpt"><b>mmz-001/knowledge&#95;gpt</b></a> <sub>archived</sub><br><sub>Accurate answers and instant citations for your documents.</sub></td>
 <td align="right"><b>1,625</b></td>
-<td align="right">773</td>
+<td align="right">772</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -304,15 +304,15 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/rockz5555.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockz5555/NFG-Multi-Crack"><b>rockz5555/NFG-Multi-Crack</b></a><br><sub>Ultimate Android Toolkit</sub></td>
-<td align="right"><b>501</b></td>
+<td align="right"><b>502</b></td>
 <td align="right">32</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/menukaonline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/menukaonline/goindex-extended"><b>menukaonline/goindex-extended</b></a><br><sub>A Google Drive Index, which has a lot of extra features, running on Cloudflare Workers.</sub></td>
-<td align="right"><b>496</b></td>
-<td align="right">257</td>
+<td align="right"><b>494</b></td>
+<td align="right">258</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -333,13 +333,13 @@
 <td align="right">45</td>
 <td><img src="https://github.com/Suvink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suvink/cut-it-out"><b>Suvink/cut-it-out</b></a><br><sub>A browser based background removal tool for images.</sub></td>
 <td align="right"><b>487</b></td>
-<td align="right">62</td>
+<td align="right">61</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/madushadhanushka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madushadhanushka/github-readme"><b>madushadhanushka/github-readme</b></a><br><sub>Collection of GitHub readme widgets</sub></td>
-<td align="right"><b>465</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
@@ -354,13 +354,13 @@
 <td align="right">48</td>
 <td><img src="https://github.com/kadirahq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kadirahq/react-no-ssr"><b>kadirahq/react-no-ssr</b></a><br><sub>React component to wrap non SSR friendly components</sub></td>
 <td align="right"><b>458</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Optane002.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Optane002/ZPhisher"><b>Optane002/ZPhisher</b></a><br><sub>Automated Phishing Tool.🐱💻🧷</sub></td>
-<td align="right"><b>455</b></td>
+<td align="right"><b>456</b></td>
 <td align="right">112</td>
 <td>HTML</td>
 </tr>
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/dropcreations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dropcreations/Manzana-Apple-Music-Downloader"><b>dropcreations/Manzana-Apple-Music-Downloader</b></a><br><sub>A python program to download albums and songs with AAC codec in .m4a container format and music-videos up to 4K in AVC…</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>420</b></td>
 <td align="right">51</td>
 <td>Python</td>
 </tr>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/G3root.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/G3root/nextjs-dapp-starter-ts"><b>G3root/nextjs-dapp-starter-ts</b></a><br><sub>A fullstack monorepo template to develop ethereum dapps</sub></td>
-<td align="right"><b>233</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>

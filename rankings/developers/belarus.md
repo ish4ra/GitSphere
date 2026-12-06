@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **458** | 27 Nov 2026 | <a href="../../data/developers/BY.json">JSON</a> |
+| 🟡 Provisional | **458** | 28 Nov 2026 | <a href="../../data/developers/BY.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>28,755</b></td>
+<td align="right"><b>28,771</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar</sub></td>
-<td align="right"><b>1,785</b></td>
+<td align="right"><b>1,786</b></td>
 <td align="right">29</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Azimka228"><img src="https://avatars.githubusercontent.com/u/71658005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azimka228"><b>Dmitriy&#95;Andreevich</b></a><br><sub>&#64;Azimka228</sub></td>
-<td align="right"><b>1,206</b></td>
+<td align="right"><b>1,207</b></td>
 <td align="right">26</td>
 <td><sub>Belarus, Minsk</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Nice3point"><img src="https://avatars.githubusercontent.com/u/20504884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nice3point"><b>Roman</b></a><br><sub>&#64;Nice3point</sub></td>
-<td align="right"><b>649</b></td>
+<td align="right"><b>651</b></td>
 <td align="right">16</td>
 <td><sub>Minsk</sub></td>
 </tr>
@@ -689,7 +689,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/Sinomor"><img src="https://avatars.githubusercontent.com/u/61601558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sinomor"><b>Sinomor</b></a><br><sub>&#64;Sinomor</sub></td>
-<td align="right"><b>18</b></td>
+<td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -788,7 +788,7 @@
 <td align="right">110</td>
 <td><a href="https://github.com/MBalinsky"><img src="https://avatars.githubusercontent.com/u/119807340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MBalinsky"><b>Michael</b></a><br><sub>&#64;MBalinsky</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><sub>Minsk,Belarus</sub></td>
 </tr>
 <tr>

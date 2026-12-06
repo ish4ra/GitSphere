@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 03 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **37** | 04 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/Oracle-server-keep-alive-script"><b>spiritLHLS/Oracle-server-keep-alive-script</b></a><br><sub>服务器资源占用脚本(甲骨文服务器保活脚本)(Oracle Server Keep Alive Script)</sub></td>
-<td align="right"><b>2,544</b></td>
-<td align="right">519</td>
+<td align="right"><b>2,580</b></td>
+<td align="right">524</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -266,6 +266,20 @@
 <td align="right">88</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/react-redux-boilerplate"><b>wahengchang/react-redux-boilerplate</b></a><br><sub>It is a boilerplate of React-Redux as the infrastructure, which helps to setup a Web APP quickly</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">26</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/FMCW-LIO"><b>IMRL/FMCW-LIO</b></a><br><sub>FMCW-LIO: A Doppler LiDAR-Inertial Odometry &#91;IEEE RA-L 2024&#93;</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">5</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -274,7 +288,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 116 stars; 35 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 107 stars; 37 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

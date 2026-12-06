@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **60** | 29 Nov 2026 | <a href="../../data/developers/AG.json">JSON</a> |
+| 🟡 Provisional | **60** | 30 Nov 2026 | <a href="../../data/developers/AG.json">JSON</a> |
 
 </div>
 
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/lerontonge"><img src="https://avatars.githubusercontent.com/u/73184944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lerontonge"><b>Leron T</b></a><br><sub>&#64;lerontonge</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>

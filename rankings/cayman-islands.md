@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 03 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **25** | 04 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/web"><b>gitcoinco/web</b></a><br><sub>Grow Open Source</sub></td>
 <td align="right"><b>1,823</b></td>
-<td align="right">771</td>
+<td align="right">772</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/guhhhhaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guhhhhaa/4675-scifi"><b>guhhhhaa/4675-scifi</b></a><br><sub>chinese NLP corpus of chinese science fiction,chinese science fiction corpus : About 4675 Chinese science fiction novel…</sub></td>
 <td align="right"><b>492</b></td>
-<td align="right">80</td>
+<td align="right">81</td>
 <td>—</td>
 </tr>
 <tr>
@@ -189,6 +189,13 @@
 <td align="right">36</td>
 <td>Solidity</td>
 </tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/Abstract-Foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abstract-Foundation/agw-sdk"><b>Abstract-Foundation/agw-sdk</b></a> <sub>archived</sub><br><sub>Abstract Global Wallet SDK</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">93</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -197,9 +204,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 114 stars; 24 attributed candidates are tracked.
-- 60 multi-repository owners are queued for expansion.
-- **Location discovery:** term 10 of 67 in round 1.
+- **Cutoff:** the last listed repository has 107 stars; 25 attributed candidates are tracked.
+- 59 multi-repository owners are queued for expansion.
+- **Location discovery:** term 13 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

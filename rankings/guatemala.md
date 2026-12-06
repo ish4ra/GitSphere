@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/robertodevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertodevs/flutter_ecommerce_template"><b>robertodevs/flutter&#95;ecommerce&#95;template</b></a><br><sub>This is an eCommerce minimalist template with a clean and beautiful design for Flutter.</sub></td>
-<td align="right"><b>1,589</b></td>
+<td align="right"><b>1,590</b></td>
 <td align="right">712</td>
 <td>Dart</td>
 </tr>
@@ -87,23 +87,23 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Guerra24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Guerra24/Firefox-UWP-Style"><b>Guerra24/Firefox-UWP-Style</b></a><br><sub>Sun Valley + MDL2 Theme for Firefox</sub></td>
-<td align="right"><b>460</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">10</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/jcardama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcardama/LeopardWM"><b>jcardama/LeopardWM</b></a><br><sub>A tiling window manager for Windows</sub></td>
+<td align="right"><b>455</b></td>
+<td align="right">21</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/andrescv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrescv/jupiter"><b>andrescv/jupiter</b></a><br><sub>RISC-V Assembler and Runtime Simulator</sub></td>
 <td align="right"><b>452</b></td>
 <td align="right">40</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/jcardama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcardama/LeopardWM"><b>jcardama/LeopardWM</b></a><br><sub>A tiling window manager for Windows</sub></td>
-<td align="right"><b>451</b></td>
-<td align="right">21</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -198,7 +198,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 24 attributed candidates are tracked.
-- 81 multi-repository owners are queued for expansion.
+- 75 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

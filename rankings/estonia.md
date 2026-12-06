@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/EE.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/EE.json">JSON</a> |
 
 </div>
 
@@ -94,14 +94,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/2ndalpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2ndalpha/gasmask"><b>2ndalpha/gasmask</b></a><br><sub>Hosts file manager for macOS</sub></td>
-<td align="right"><b>3,873</b></td>
+<td align="right"><b>3,872</b></td>
 <td align="right">263</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/egonelbre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egonelbre/gophers"><b>egonelbre/gophers</b></a><br><sub>Free gophers</sub></td>
-<td align="right"><b>3,855</b></td>
+<td align="right"><b>3,858</b></td>
 <td align="right">181</td>
 <td>Go</td>
 </tr>
@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/erengy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erengy/taiga"><b>erengy/taiga</b></a><br><sub>A lightweight anime tracker for Windows</sub></td>
-<td align="right"><b>2,344</b></td>
-<td align="right">266</td>
+<td align="right"><b>2,346</b></td>
+<td align="right">265</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/rebing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebing/graphql-laravel"><b>rebing/graphql-laravel</b></a><br><sub>Laravel wrapper for Facebook&#39;s GraphQL</sub></td>
-<td align="right"><b>2,223</b></td>
+<td align="right"><b>2,225</b></td>
 <td align="right">270</td>
 <td>PHP</td>
 </tr>
@@ -164,14 +164,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/LumePart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumePart/Explo"><b>LumePart/Explo</b></a><br><sub>Spotify&#39;s &quot;Discover Weekly&quot; for self-hosted music systems</sub></td>
-<td align="right"><b>2,124</b></td>
-<td align="right">60</td>
+<td align="right"><b>2,129</b></td>
+<td align="right">61</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/zone-eu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zone-eu/wildduck"><b>zone-eu/wildduck</b></a><br><sub>Opinionated email server</sub></td>
-<td align="right"><b>2,115</b></td>
+<td align="right"><b>2,116</b></td>
 <td align="right">287</td>
 <td>JavaScript</td>
 </tr>
@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/carlrobertoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrobertoh/ProxyAI"><b>carlrobertoh/ProxyAI</b></a><br><sub>The leading open-source AI copilot for JetBrains. Connect to any model in any environment, and customize your coding ex…</sub></td>
-<td align="right"><b>1,940</b></td>
-<td align="right">406</td>
+<td align="right"><b>1,938</b></td>
+<td align="right">407</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/harrisiirak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrisiirak/cron-parser"><b>harrisiirak/cron-parser</b></a><br><sub>Typescript library for parsing crontab instructions</sub></td>
 <td align="right"><b>1,502</b></td>
-<td align="right">190</td>
+<td align="right">191</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 27 Nov 2026 | <a href="../../data/developers/BS.json">JSON</a> |
+| 🟡 Provisional | **405** | 28 Nov 2026 | <a href="../../data/developers/BS.json">JSON</a> |
 
 </div>
 
@@ -142,23 +142,23 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/emajeru"><img src="https://avatars.githubusercontent.com/u/6952679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emajeru"><b>Edison Hanchell</b></a><br><sub>&#64;emajeru</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">18</td>
+<td><sub>Nassau, Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/BeachMannix"><img src="https://avatars.githubusercontent.com/u/138404387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeachMannix"><b>Mannix Lee</b></a><br><sub>&#64;BeachMannix</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">15</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/mroker242"><img src="https://avatars.githubusercontent.com/u/7065886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mroker242"><b>Michael Roker</b></a><br><sub>&#64;mroker242</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">22</td>
-<td><sub>Nassau, Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/emajeru"><img src="https://avatars.githubusercontent.com/u/6952679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emajeru"><b>Edison Hanchell</b></a><br><sub>&#64;emajeru</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">18</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>

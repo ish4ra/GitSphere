@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **409** | 27 Nov 2026 | <a href="../../data/developers/SY.json">JSON</a> |
+| 🟡 Provisional | **409** | 28 Nov 2026 | <a href="../../data/developers/SY.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ahmed-alnassif"><img src="https://avatars.githubusercontent.com/u/106261231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-alnassif"><b>Ahmed Al-Nassif</b></a><br><sub>&#64;ahmed-alnassif</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">62</td>
 <td><sub>Syria</sub></td>
 </tr>
@@ -262,30 +262,30 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/moh-bash"><img src="https://avatars.githubusercontent.com/u/218136962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moh-bash"><b>Mohamad Bashir</b></a><br><sub>&#64;moh-bash</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">40</td>
 <td><sub>Damascus , Syria</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/YaraGh22-engs"><img src="https://avatars.githubusercontent.com/u/50365379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaraGh22-engs"><b>Yara M Esmaiel</b></a><br><sub>&#64;YaraGh22-engs</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">49</td>
-<td><sub>Syria</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/AhmadKharfan"><img src="https://avatars.githubusercontent.com/u/181328636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadKharfan"><b>Ahmad Kharfan</b></a><br><sub>&#64;AhmadKharfan</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">15</td>
 <td><sub>Syria, Damascus</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Abdalqader27"><img src="https://avatars.githubusercontent.com/u/46373332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdalqader27"><b>Abd Alqader Alnajjar</b></a><br><sub>&#64;Abdalqader27</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">89</td>
 <td><sub>Dubai - Syria</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/YaraGh22-engs"><img src="https://avatars.githubusercontent.com/u/50365379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaraGh22-engs"><b>Yara M Esmaiel</b></a><br><sub>&#64;YaraGh22-engs</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">49</td>
+<td><sub>Syria</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -319,13 +319,13 @@
 <td align="right">43</td>
 <td><a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amurru"><b>Ammar Zerouk</b></a><br><sub>&#64;amurru</sub></td>
 <td align="right"><b>54</b></td>
-<td align="right">45</td>
+<td align="right">48</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/ashraftryfie"><img src="https://avatars.githubusercontent.com/u/108266434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashraftryfie"><b>Ashraf Tryfie</b></a><br><sub>&#64;ashraftryfie</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">41</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
@@ -557,7 +557,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/AUBAI-ALKHABBAZ"><img src="https://avatars.githubusercontent.com/u/102236043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AUBAI-ALKHABBAZ"><b>AUBAI ALKHABBAZ</b></a><br><sub>&#64;AUBAI-ALKHABBAZ</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 03 Dec 2026 | <a href="../data/OM.json">JSON</a> |
+| 🟡 Provisional | **15** | 04 Dec 2026 | <a href="../data/OM.json">JSON</a> |
 
 </div>
 
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/truthofmatthew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truthofmatthew/persian-license-plate-recognition"><b>truthofmatthew/persian-license-plate-recognition</b></a><br><sub>PLPR utilizes YOLOv5 and custom models for high-accuracy Persian license plate recognition, featuring real-time process…</sub></td>
 <td align="right"><b>452</b></td>
-<td align="right">129</td>
+<td align="right">130</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -135,7 +135,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 134 stars; 15 attributed candidates are tracked.
-- 22 multi-repository owners are queued for expansion.
+- 16 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

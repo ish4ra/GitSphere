@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 03 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **32** | 04 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -32,20 +32,20 @@
 <td align="right">2</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/chatify"><b>munafio/chatify</b></a><br><sub>Laravel’s #1 real-time chat package. Direct messages, groups, voice notes, and much more, with a full messenger UI — pl…</sub></td>
 <td align="right"><b>2,465</b></td>
-<td align="right">483</td>
+<td align="right">481</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/DDos-Attack"><b>Ha3MrX/DDos-Attack</b></a><br><sub>DDos-Attack Is A Python script online Attack</sub></td>
-<td align="right"><b>1,841</b></td>
+<td align="right"><b>1,843</b></td>
 <td align="right">919</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/InstaBrute"><b>Ha3MrX/InstaBrute</b></a><br><sub>InstaBrute Two Ways to Brute-force Instagram Account Hacking</sub></td>
-<td align="right"><b>1,615</b></td>
+<td align="right"><b>1,619</b></td>
 <td align="right">295</td>
 <td>Shell</td>
 </tr>
@@ -184,17 +184,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/McDaived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McDaived/AIMi"><b>McDaived/AIMi</b></a><br><sub>AIMi its an AI aimbot, it work by real-time object detection with neural networks, and recognizes the patterns similar…</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">22</td>
-<td>Python</td>
+<td><img src="https://github.com/MohamadOday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamadOday/iris-gallery"><b>MohamadOday/iris-gallery</b></a><br><sub>Modern, fluid, 100% offline gallery app for Android built with Material You 3 and Jetpack Compose</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">21</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/MohamadOday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamadOday/iris-gallery"><b>MohamadOday/iris-gallery</b></a><br><sub>Modern, fluid, 100% offline gallery app for Android built with Material You 3 and Jetpack Compose</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">20</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/McDaived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McDaived/AIMi"><b>McDaived/AIMi</b></a><br><sub>AIMi its an AI aimbot, it work by real-time object detection with neural networks, and recognizes the patterns similar…</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">22</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -254,7 +254,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 112 stars; 32 attributed candidates are tracked.
-- 69 multi-repository owners are queued for expansion.
+- 63 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

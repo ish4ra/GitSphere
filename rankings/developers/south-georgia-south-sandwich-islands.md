@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/PlewaHugo"><img src="https://avatars.githubusercontent.com/u/90031766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PlewaHugo"><b>HugoPlewa</b></a><br><sub>&#64;PlewaHugo</sub></td>
-<td align="right"><b>11</b></td>
+<td align="right"><b>10</b></td>
 <td align="right">17</td>
 <td><sub>Georgia Południowa i Sandwich Południowy</sub></td>
 </tr>

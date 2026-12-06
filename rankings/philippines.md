@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -52,22 +52,22 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/svgbob"><b>ivanceras/svgbob</b></a><br><sub>Convert your ascii diagram scribbles into happy little SVG</sub></td>
-<td align="right"><b>4,238</b></td>
+<td align="right"><b>4,239</b></td>
 <td align="right">130</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/JefMari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JefMari/awesome-wysiwyg-editors"><b>JefMari/awesome-wysiwyg-editors</b></a><br><sub>A curated list of awesome WYSIWYG Editors.</sub></td>
-<td align="right"><b>4,006</b></td>
-<td align="right">265</td>
+<td align="right"><b>4,008</b></td>
+<td align="right">266</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Kooha"><b>SeaDve/Kooha</b></a><br><sub>Elegantly record your screen</sub></td>
-<td align="right"><b>3,573</b></td>
-<td align="right">108</td>
+<td align="right"><b>3,575</b></td>
+<td align="right">107</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/eromatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eromatiya/the-glorious-dotfiles"><b>eromatiya/the-glorious-dotfiles</b></a><br><sub>A glorified personal dot files</sub></td>
-<td align="right"><b>2,693</b></td>
+<td align="right"><b>2,694</b></td>
 <td align="right">144</td>
 <td>Lua</td>
 </tr>
@@ -101,22 +101,22 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/tyron12233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyron12233/CodeAssist"><b>tyron12233/CodeAssist</b></a><br><sub>An IDE for building Android applicatons on Android.</sub></td>
-<td align="right"><b>2,261</b></td>
-<td align="right">456</td>
+<td align="right"><b>2,271</b></td>
+<td align="right">459</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benborla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benborla/mcp-server-mysql"><b>benborla/mcp-server-mysql</b></a><br><sub>A Model Context Protocol server that provides read-only access to MySQL databases. This server enables LLMs to inspect…</sub></td>
-<td align="right"><b>2,233</b></td>
+<td align="right"><b>2,235</b></td>
 <td align="right">273</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/lodev09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lodev09/react-native-true-sheet"><b>lodev09/react-native-true-sheet</b></a><br><sub>The true native bottom sheet experience 💩</sub></td>
-<td align="right"><b>2,118</b></td>
-<td align="right">139</td>
+<td align="right"><b>2,120</b></td>
+<td align="right">140</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -129,14 +129,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/junedomingo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junedomingo/movieapp"><b>junedomingo/movieapp</b></a><br><sub>Discover Movies and TV shows - React Native</sub></td>
-<td align="right"><b>1,830</b></td>
+<td align="right"><b>1,829</b></td>
 <td align="right">453</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/AeolusUX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AeolusUX/ArkOS-R3XS"><b>AeolusUX/ArkOS-R3XS</b></a> <sub>archived</sub><br><sub>Community Maintained Image of ArkOS for the RetroBox Console / Game Station / Game Consoie R35S / R36S / PowKiddy RGB20S</sub></td>
-<td align="right"><b>1,599</b></td>
+<td align="right"><b>1,601</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>
@@ -521,15 +521,15 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/AngeloJacobo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloJacobo/UberDDR3"><b>AngeloJacobo/UberDDR3</b></a><br><sub>Opensource DDR3 Controller</sub></td>
-<td align="right"><b>498</b></td>
+<td align="right"><b>499</b></td>
 <td align="right">84</td>
 <td>Verilog</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/rustaccato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustaccato/road-to-being-master-rustacean"><b>rustaccato/road-to-being-master-rustacean</b></a></td>
-<td align="right"><b>493</b></td>
-<td align="right">126</td>
+<td align="right"><b>498</b></td>
+<td align="right">127</td>
 <td>—</td>
 </tr>
 <tr>
@@ -557,13 +557,13 @@
 <td align="right">77</td>
 <td><img src="https://github.com/benjsicam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjsicam/nestjs-rest-microservices"><b>benjsicam/nestjs-rest-microservices</b></a><br><sub>REST API with gRPC back-end microservices built using the NestJS framework. Used for learning/trial &amp; boilerplate purpo…</sub></td>
 <td align="right"><b>464</b></td>
-<td align="right">120</td>
+<td align="right">119</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/WisdomSky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WisdomSky/LinuxServer-AppStore"><b>WisdomSky/LinuxServer-AppStore</b></a><br><sub>A CasaOS and ZimaOS custom Appstore containing over 100+ LinuxServer.io images.</sub></td>
-<td align="right"><b>453</b></td>
+<td align="right"><b>454</b></td>
 <td align="right">67</td>
 <td>—</td>
 </tr>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/AccountGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AccountGo/accountgo"><b>AccountGo/accountgo</b></a><br><sub>Modern multi-tenant cloud ERP and accounting suite built with .NET 10, React 19, and Tailwind CSS v4 on Cloudflare Work…</sub></td>
 <td align="right"><b>450</b></td>
-<td align="right">320</td>
+<td align="right">321</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -597,17 +597,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
+<td align="right"><b>425</b></td>
+<td align="right">217</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/Alexis12119.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexis12119/nvim-config"><b>Alexis12119/nvim-config</b></a><br><sub>Perfect for developers seeking a single, unified environment for web development, backend systems, mobile apps, and com…</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">35</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">218</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>

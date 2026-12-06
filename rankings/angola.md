@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/kurogai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurogai/100-redteam-projects"><b>kurogai/100-redteam-projects</b></a><br><sub>Projects for security students</sub></td>
-<td align="right"><b>2,940</b></td>
+<td align="right"><b>2,939</b></td>
 <td align="right">415</td>
 <td>Python</td>
 </tr>
@@ -86,7 +86,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 140 stars; 8 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- 84 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

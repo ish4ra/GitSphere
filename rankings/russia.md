@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/RU.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/RU.json">JSON</a> |
 
 </div>
 
@@ -199,15 +199,15 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/constverum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/constverum/ProxyBroker"><b>constverum/ProxyBroker</b></a><br><sub>Proxy &#91;Finder &#124; Checker &#124; Server&#93;. HTTP(S) &amp; SOCKS :performing&#95;arts:</sub></td>
-<td align="right"><b>4,176</b></td>
-<td align="right">1,180</td>
+<td align="right"><b>4,177</b></td>
+<td align="right">1,181</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/esokolov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esokolov/ml-course-hse"><b>esokolov/ml-course-hse</b></a><br><sub>Машинное обучение на ФКН ВШЭ</sub></td>
-<td align="right"><b>4,050</b></td>
-<td align="right">1,259</td>
+<td align="right"><b>4,054</b></td>
+<td align="right">1,262</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/odyssey"><b>yandex/odyssey</b></a><br><sub>Scalable PostgreSQL connection manager</sub></td>
-<td align="right"><b>3,645</b></td>
+<td align="right"><b>3,647</b></td>
 <td align="right">223</td>
 <td>C</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/perforator"><b>yandex/perforator</b></a><br><sub>Perforator is a cluster-wide continuous profiling tool designed for large data centers</sub></td>
-<td align="right"><b>3,436</b></td>
+<td align="right"><b>3,434</b></td>
 <td align="right">158</td>
 <td>C++</td>
 </tr>
@@ -263,14 +263,14 @@
 <td align="right">35</td>
 <td><img src="https://github.com/nervgh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nervgh/angular-file-upload"><b>nervgh/angular-file-upload</b></a><br><sub>&#91;ALMOST NOT MAINTAINED&#93; Angular File Upload is a module for the AngularJS framework</sub></td>
 <td align="right"><b>3,385</b></td>
-<td align="right">1,097</td>
+<td align="right">1,096</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/AlexanderPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexanderPro/SmartSystemMenu"><b>AlexanderPro/SmartSystemMenu</b></a><br><sub>SmartSystemMenu extends system menu of all windows in the system</sub></td>
-<td align="right"><b>3,367</b></td>
-<td align="right">176</td>
+<td align="right"><b>3,366</b></td>
+<td align="right">177</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/catamphetamine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catamphetamine/libphonenumber-js"><b>catamphetamine/libphonenumber-js</b></a><br><sub>A simpler (and smaller) rewrite of Google Android&#39;s libphonenumber library in javascript</sub></td>
-<td align="right"><b>3,008</b></td>
+<td align="right"><b>3,007</b></td>
 <td align="right">211</td>
 <td>JavaScript</td>
 </tr>
@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/mrmlnc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrmlnc/fast-glob"><b>mrmlnc/fast-glob</b></a><br><sub>:rocket: It&#39;s a very fast and efficient glob library for Node.js</sub></td>
 <td align="right"><b>2,833</b></td>
-<td align="right">156</td>
+<td align="right">155</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -317,29 +317,29 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/sergree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergree/matchering"><b>sergree/matchering</b></a><br><sub>🎚️ Open Source Audio Matching and Mastering</sub></td>
+<td align="right"><b>2,756</b></td>
+<td align="right">313</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/khizmax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khizmax/libcds"><b>khizmax/libcds</b></a><br><sub>A C++ library of Concurrent Data Structures</sub></td>
-<td align="right"><b>2,751</b></td>
+<td align="right"><b>2,753</b></td>
 <td align="right">365</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/sergree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergree/matchering"><b>sergree/matchering</b></a><br><sub>🎚️ Open Source Audio Matching and Mastering</sub></td>
-<td align="right"><b>2,750</b></td>
-<td align="right">312</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">45</td>
 <td><img src="https://github.com/maypok86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maypok86/otter"><b>maypok86/otter</b></a><br><sub>A high performance caching library for Go</sub></td>
-<td align="right"><b>2,715</b></td>
+<td align="right"><b>2,717</b></td>
 <td align="right">74</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/yandex-tank"><b>yandex/yandex-tank</b></a><br><sub>Load and performance benchmark tool</sub></td>
-<td align="right"><b>2,597</b></td>
+<td align="right"><b>2,598</b></td>
 <td align="right">283</td>
 <td>Python</td>
 </tr>
@@ -374,8 +374,8 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/VadimBoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VadimBoev/FlappyBird"><b>VadimBoev/FlappyBird</b></a><br><sub>Less than 100 Kilobytes. Works for Android 5.0 and above</sub></td>
-<td align="right"><b>2,451</b></td>
-<td align="right">155</td>
+<td align="right"><b>2,453</b></td>
+<td align="right">153</td>
 <td>C</td>
 </tr>
 <tr>
@@ -389,50 +389,50 @@
 <td align="right">53</td>
 <td><img src="https://github.com/Smorodov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smorodov/Multitarget-tracker"><b>Smorodov/Multitarget-tracker</b></a><br><sub>Multiple Object Tracker, Based on Hungarian algorithm + Kalman filter.</sub></td>
 <td align="right"><b>2,430</b></td>
-<td align="right">672</td>
+<td align="right">671</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/ktaranov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktaranov/sqlserver-kit"><b>ktaranov/sqlserver-kit</b></a><br><sub>Useful links, scripts, tools and best practice for Microsoft SQL Server Database</sub></td>
-<td align="right"><b>2,411</b></td>
+<td align="right"><b>2,410</b></td>
 <td align="right">724</td>
 <td>TSQL</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/antiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antiden/macOS-cursors-for-Windows"><b>antiden/macOS-cursors-for-Windows</b></a><br><sub>Tested in Windows 10 &amp; 11, 4K (125%, 150%, 200%). With 2 versions, 2 types and 3 different sizes!</sub></td>
-<td align="right"><b>2,397</b></td>
+<td align="right"><b>2,399</b></td>
 <td align="right">298</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/yse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yse/easy_profiler"><b>yse/easy&#95;profiler</b></a><br><sub>Lightweight profiler library for c++</sub></td>
-<td align="right"><b>2,378</b></td>
-<td align="right">213</td>
-<td>C++</td>
+<td><img src="https://github.com/StressOzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StressOzz/Zapret-Manager"><b>StressOzz/Zapret-Manager</b></a><br><sub>Универсальный менеджер для обхода блокировок на OpenWrt</sub></td>
+<td align="right"><b>2,384</b></td>
+<td align="right">110</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/yse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yse/easy_profiler"><b>yse/easy&#95;profiler</b></a><br><sub>Lightweight profiler library for c++</sub></td>
+<td align="right"><b>2,379</b></td>
+<td align="right">214</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/developersu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developersu/ns-usbloader"><b>developersu/ns-usbloader</b></a><br><sub>Awoo Installer and GoldLeaf uploader of the NSPs (and other files), RCM payload injector, application for split/merge f…</sub></td>
-<td align="right"><b>2,372</b></td>
+<td align="right"><b>2,373</b></td>
 <td align="right">144</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/jwadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jwadow/kiro-gateway"><b>jwadow/kiro-gateway</b></a><br><sub>👻 Proxy API gateway for Kiro IDE &amp; CLI (Amazon Q Developer / AWS CodeWhisperer). Use free Claude models with any clien…</sub></td>
 <td align="right"><b>2,368</b></td>
-<td align="right">558</td>
+<td align="right">559</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/StressOzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StressOzz/Zapret-Manager"><b>StressOzz/Zapret-Manager</b></a><br><sub>Универсальный менеджер для обхода блокировок на OpenWrt</sub></td>
-<td align="right"><b>2,360</b></td>
-<td align="right">112</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -444,8 +444,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/grishka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grishka/Houseclub"><b>grishka/Houseclub</b></a><br><sub>A barebones unofficial Android app for Clubhouse</sub></td>
-<td align="right"><b>2,305</b></td>
-<td align="right">381</td>
+<td align="right"><b>2,306</b></td>
+<td align="right">380</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -458,28 +458,28 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/Daniil-Osokin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Daniil-Osokin/lightweight-human-pose-estimation.pytorch"><b>Daniil-Osokin/lightweight-human-pose-estimation.pytorch</b></a><br><sub>Fast and accurate human pose estimation in PyTorch. Contains implementation of &quot;Real-time 2D Multi-Person Pose Estimati…</sub></td>
-<td align="right"><b>2,235</b></td>
-<td align="right">494</td>
+<td align="right"><b>2,236</b></td>
+<td align="right">493</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/Prototik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prototik/HoloEverywhere"><b>Prototik/HoloEverywhere</b></a> <sub>archived</sub><br><sub>NO LONGER MAINTAINED. DEVELOP FOR 4.X+ DUDE.</sub></td>
-<td align="right"><b>2,202</b></td>
+<td align="right"><b>2,201</b></td>
 <td align="right">587</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/dreddsa5dies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreddsa5dies/goHackTools"><b>dreddsa5dies/goHackTools</b></a><br><sub>Hacker tools on Go (Golang)</sub></td>
-<td align="right"><b>2,193</b></td>
+<td align="right"><b>2,192</b></td>
 <td align="right">373</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Imangazaliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Imangazaliev/DiDOM"><b>Imangazaliev/DiDOM</b></a><br><sub>Simple and fast HTML and XML parser</sub></td>
-<td align="right"><b>2,190</b></td>
+<td align="right"><b>2,189</b></td>
 <td align="right">196</td>
 <td>PHP</td>
 </tr>
@@ -501,7 +501,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/shivaya-dav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shivaya-dav/DogeRat"><b>shivaya-dav/DogeRat</b></a><br><sub>A multifunctional Telegram based Android RAT without port forwarding.</sub></td>
 <td align="right"><b>2,125</b></td>
-<td align="right">1,739</td>
+<td align="right">1,741</td>
 <td>—</td>
 </tr>
 <tr>
@@ -542,14 +542,14 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/pConst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pConst/basic_verilog"><b>pConst/basic&#95;verilog</b></a><br><sub>Must-have verilog systemverilog modules</sub></td>
-<td align="right"><b>2,036</b></td>
+<td align="right"><b>2,037</b></td>
 <td align="right">423</td>
 <td>Verilog</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/tazjin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tazjin/nixery"><b>tazjin/nixery</b></a><br><sub>Container registry which transparently builds images using the Nix package manager. Canonical repository is https://cs.…</sub></td>
-<td align="right"><b>2,027</b></td>
+<td align="right"><b>2,028</b></td>
 <td align="right">81</td>
 <td>Go</td>
 </tr>
@@ -570,8 +570,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/mancj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mancj/MaterialSearchBar"><b>mancj/MaterialSearchBar</b></a><br><sub>Material Design Search Bar for Android</sub></td>
-<td align="right"><b>2,000</b></td>
-<td align="right">322</td>
+<td align="right"><b>1,999</b></td>
+<td align="right">324</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -584,14 +584,14 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/rekryt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rekryt/iplist"><b>rekryt/iplist</b></a><br><sub>IP Address Collection and Management Service with multiple output formats: mikrotik, json, text, ipset, nfset, clashx,…</sub></td>
-<td align="right"><b>1,961</b></td>
+<td align="right"><b>1,966</b></td>
 <td align="right">61</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/m4dEngi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m4dEngi/RemotePlayWhatever"><b>m4dEngi/RemotePlayWhatever</b></a><br><sub>Tiny application that lets you force remote play together any game you have in your steam library including non-steam o…</sub></td>
-<td align="right"><b>1,946</b></td>
+<td align="right"><b>1,948</b></td>
 <td align="right">70</td>
 <td>C++</td>
 </tr>
@@ -605,8 +605,8 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/massivemadness.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massivemadness/Squircle-CE"><b>massivemadness/Squircle-CE</b></a><br><sub>👨💻 Squircle CE is a fast and free multi-language code editor for Android</sub></td>
-<td align="right"><b>1,919</b></td>
-<td align="right">174</td>
+<td align="right"><b>1,918</b></td>
+<td align="right">176</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -647,15 +647,15 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/OBenner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OBenner/data-engineering-interview-questions"><b>OBenner/data-engineering-interview-questions</b></a><br><sub>More than 2000+ Data engineer interview questions.</sub></td>
-<td align="right"><b>1,832</b></td>
-<td align="right">585</td>
+<td align="right"><b>1,834</b></td>
+<td align="right">584</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/shuchkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shuchkin/simplexlsx"><b>shuchkin/simplexlsx</b></a><br><sub>Parse and retrieve data from Excel XLSx files</sub></td>
-<td align="right"><b>1,831</b></td>
-<td align="right">482</td>
+<td align="right"><b>1,830</b></td>
+<td align="right">481</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -668,7 +668,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/mishamyrt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishamyrt/Lilex"><b>mishamyrt/Lilex</b></a><br><sub>🤘Open source programming font</sub></td>
-<td align="right"><b>1,823</b></td>
+<td align="right"><b>1,828</b></td>
 <td align="right">26</td>
 <td>Astro</td>
 </tr>
@@ -689,8 +689,8 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/vm03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vm03/payload_dumper"><b>vm03/payload&#95;dumper</b></a><br><sub>Android OTA payload dumper</sub></td>
-<td align="right"><b>1,802</b></td>
-<td align="right">322</td>
+<td align="right"><b>1,803</b></td>
+<td align="right">323</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -702,24 +702,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/Aleksoid1978.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aleksoid1978/VideoRenderer"><b>Aleksoid1978/VideoRenderer</b></a><br><sub>Внешний видео-рендерер</sub></td>
+<td align="right"><b>1,793</b></td>
+<td align="right">202</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/yandexdataschool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandexdataschool/Practical_DL"><b>yandexdataschool/Practical&#95;DL</b></a><br><sub>DL course co-developed by YSDA, HSE and Skoltech</sub></td>
 <td align="right"><b>1,792</b></td>
 <td align="right">658</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/kolyvan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolyvan/kxmenu"><b>kolyvan/kxmenu</b></a><br><sub>KxMenu is a vertical popup menu for using in iOS applications</sub></td>
 <td align="right"><b>1,788</b></td>
 <td align="right">355</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Aleksoid1978.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aleksoid1978/VideoRenderer"><b>Aleksoid1978/VideoRenderer</b></a><br><sub>Внешний видео-рендерер</sub></td>
-<td align="right"><b>1,788</b></td>
-<td align="right">201</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>

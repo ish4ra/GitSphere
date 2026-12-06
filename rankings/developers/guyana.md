@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **281** | 27 Nov 2026 | <a href="../../data/developers/GY.json">JSON</a> |
+| 🟡 Provisional | **281** | 28 Nov 2026 | <a href="../../data/developers/GY.json">JSON</a> |
 
 </div>
 
@@ -226,17 +226,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/VincyaneBadouard"><img src="https://avatars.githubusercontent.com/u/57106742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincyaneBadouard"><b>Vincyane Badouard</b></a><br><sub>&#64;VincyaneBadouard</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">11</td>
+<td><sub>French Guyana</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/ClintonYounge"><img src="https://avatars.githubusercontent.com/u/118696200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClintonYounge"><b>Clinton Younge</b></a><br><sub>&#64;ClintonYounge</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">49</td>
 <td><sub>Guyana</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/VincyaneBadouard"><img src="https://avatars.githubusercontent.com/u/57106742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincyaneBadouard"><b>Vincyane Badouard</b></a><br><sub>&#64;VincyaneBadouard</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">11</td>
-<td><sub>French Guyana</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -543,7 +543,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/kwanganton"><img src="https://avatars.githubusercontent.com/u/55817102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kwanganton"><b>Anton Kwang</b></a><br><sub>&#64;kwanganton</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">18</td>
+<td align="right">20</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>

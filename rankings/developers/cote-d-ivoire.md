@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 27 Nov 2026 | <a href="../../data/developers/CI.json">JSON</a> |
+| 🟡 Provisional | **407** | 28 Nov 2026 | <a href="../../data/developers/CI.json">JSON</a> |
 
 </div>
 
@@ -235,7 +235,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/Moh7ven"><img src="https://avatars.githubusercontent.com/u/105179084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moh7ven"><b>Mohamed SANGARE</b></a><br><sub>&#64;Moh7ven</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
@@ -380,30 +380,30 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/alban-okoby"><img src="https://avatars.githubusercontent.com/u/77627170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alban-okoby"><b>CerveauPlus</b></a><br><sub>&#64;alban-okoby</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">102</td>
-<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/moussaDoumbia9219"><img src="https://avatars.githubusercontent.com/u/16326130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moussaDoumbia9219"><b>Moussa Doumbia</b></a><br><sub>&#64;moussaDoumbia9219</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">87</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Mr-KAM"><img src="https://avatars.githubusercontent.com/u/67423679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-KAM"><b>Anicet Cyrille KAMBOU</b></a><br><sub>&#64;Mr-KAM</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">78</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Centonni"><img src="https://avatars.githubusercontent.com/u/1955872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Centonni"><b>Komi Serge Innocent</b></a><br><sub>&#64;Centonni</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">43</td>
+<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/alban-okoby"><img src="https://avatars.githubusercontent.com/u/77627170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alban-okoby"><b>CerveauPlus</b></a><br><sub>&#64;alban-okoby</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">101</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
@@ -2104,7 +2104,7 @@
 <td align="right">298</td>
 <td><a href="https://github.com/AElisee"><img src="https://avatars.githubusercontent.com/u/104155907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AElisee"><b>Ange-Elisée Kouassi</b></a><br><sub>&#64;AElisee</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">150</td>
+<td align="right">152</td>
 <td><sub>Abidajan-Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>

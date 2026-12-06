@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 03 Dec 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **28** | 04 Dec 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/newVkDing2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newVkDing2/coinc"><b>newVkDing2/coinc</b></a><br><sub>开源数字货币合约交易所，基于Java开发的比特币交易所 &#124; BTC交易所 &#124; ETH交易所 &#124; 数字货币交易所 &#124; 交易平台。本项目有完整的源码（app 源码）（管理台源码）（PC官网源码）后端Java，前端Vue开源项目仅供学习参考，请…</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">36</td>
 <td>Java</td>
 </tr>
@@ -210,6 +210,13 @@
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/swing-toast-notifications"><b>DJ-Raven/swing-toast-notifications</b></a><br><sub>Swing toast notifications use for java desktop application</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">19</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -218,8 +225,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 118 stars; 27 attributed candidates are tracked.
-- 25 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 107 stars; 28 attributed candidates are tracked.
+- 17 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

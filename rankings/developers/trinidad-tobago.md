@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **825** | 27 Nov 2026 | <a href="../../data/developers/TT.json">JSON</a> |
+| 🟡 Provisional | **825** | 28 Nov 2026 | <a href="../../data/developers/TT.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Spartanlasergun"><img src="https://avatars.githubusercontent.com/u/71204349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spartanlasergun"><b>Narendra Singh</b></a><br><sub>&#64;Spartanlasergun</sub></td>
-<td align="right"><b>1,602</b></td>
+<td align="right"><b>1,603</b></td>
 <td align="right">11</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/kmn5409"><img src="https://avatars.githubusercontent.com/u/27737729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmn5409"><b>Keanu Nichols</b></a><br><sub>&#64;kmn5409</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/GCABC123"><img src="https://avatars.githubusercontent.com/u/63153448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GCABC123"><b>GENERAL CONSULTING ABC 123 BY OSAROPRIME ™ ✪</b></a><br><sub>&#64;GCABC123</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">77</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
@@ -795,7 +795,7 @@
 <td align="right">111</td>
 <td><a href="https://github.com/martial-plains"><img src="https://avatars.githubusercontent.com/u/41553768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martial-plains"><b>Allister Isaiah Harvey</b></a><br><sub>&#64;martial-plains</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>

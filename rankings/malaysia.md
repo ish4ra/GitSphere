@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/MY.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/MY.json">JSON</a> |
 
 </div>
 
@@ -45,49 +45,49 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/keenthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keenthemes/reui"><b>keenthemes/reui</b></a><br><sub>Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns!</sub></td>
-<td align="right"><b>4,395</b></td>
-<td align="right">185</td>
+<td align="right"><b>4,430</b></td>
+<td align="right">190</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/subbarayudu-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subbarayudu-j/TheAlgorithms-Python"><b>subbarayudu-j/TheAlgorithms-Python</b></a><br><sub>TheAlgorithms/Python</sub></td>
-<td align="right"><b>3,626</b></td>
-<td align="right">653</td>
+<td align="right"><b>3,625</b></td>
+<td align="right">652</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pluk-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pluk-inc/markdown-preview"><b>pluk-inc/markdown-preview</b></a><br><sub>A simple Markdown viewer for reading .md files</sub></td>
-<td align="right"><b>3,001</b></td>
-<td align="right">155</td>
+<td align="right"><b>3,017</b></td>
+<td align="right">156</td>
 <td>Odin</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/laravel-migrations-generator"><b>kitloong/laravel-migrations-generator</b></a><br><sub>Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.</sub></td>
-<td align="right"><b>2,869</b></td>
+<td align="right"><b>2,868</b></td>
 <td align="right">288</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/fathulfahmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fathulfahmy/aio-usb-drive"><b>fathulfahmy/aio-usb-drive</b></a><br><sub>Curated collection of useful to have programs on a multiboot USB drive</sub></td>
-<td align="right"><b>2,816</b></td>
+<td align="right"><b>2,818</b></td>
 <td align="right">171</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene"><b>MoonTechLab/Selene</b></a><br><sub>一个以 MoonTV v100 版本 / Helios 为后端的客户端，支持 iOS、Android、MacOS 和 Windows，并针对各端体验优化</sub></td>
-<td align="right"><b>2,668</b></td>
+<td align="right"><b>2,673</b></td>
 <td align="right">426</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-App"><b>EXALAB/AnLinux-App</b></a><br><sub>AnLinux allow you to run Linux on Android without root access.</sub></td>
-<td align="right"><b>2,373</b></td>
+<td align="right"><b>2,374</b></td>
 <td align="right">353</td>
 <td>Java</td>
 </tr>
@@ -101,28 +101,28 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/slapperwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slapperwan/gh4a"><b>slapperwan/gh4a</b></a><br><sub>Github client for Android</sub></td>
-<td align="right"><b>2,009</b></td>
+<td align="right"><b>2,012</b></td>
 <td align="right">251</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/shadany7824.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadany7824/playgta5"><b>shadany7824/playgta5</b></a><br><sub>A source code for playgta5.com.</sub></td>
-<td align="right"><b>1,845</b></td>
-<td align="right">862</td>
+<td align="right"><b>1,846</b></td>
+<td align="right">868</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/efemkay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/efemkay/obsidian-modular-css-layout"><b>efemkay/obsidian-modular-css-layout</b></a><br><sub>CSS Layout hack for Obsidian.md</sub></td>
-<td align="right"><b>1,836</b></td>
+<td align="right"><b>1,838</b></td>
 <td align="right">100</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/salimi-my.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salimi-my/shadcn-ui-sidebar"><b>salimi-my/shadcn-ui-sidebar</b></a><br><sub>A stunning, functional and responsive retractable sidebar for Next.js built on top of shadcn/ui.</sub></td>
-<td align="right"><b>1,798</b></td>
+<td align="right"><b>1,797</b></td>
 <td align="right">208</td>
 <td>TypeScript</td>
 </tr>
@@ -387,24 +387,24 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
+<td align="right"><b>531</b></td>
+<td align="right">58</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/heiswayi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heiswayi/the-plain"><b>heiswayi/the-plain</b></a><br><sub>A minimalist Jekyll theme, ideally designed for your personal blog use.</sub></td>
 <td align="right"><b>527</b></td>
 <td align="right">301</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/kyaroru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyaroru/RNParallax"><b>kyaroru/RNParallax</b></a><br><sub>A react native scroll view component with Parallax header :p</sub></td>
 <td align="right"><b>525</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
-<td align="right"><b>522</b></td>
-<td align="right">58</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/hollowaykeanho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hollowaykeanho/Upscaler"><b>hollowaykeanho/Upscaler</b></a><br><sub>A consolidation of various compiled open-source AI image/video upscaling product for a working CLI friendly image and v…</sub></td>
-<td align="right"><b>501</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">39</td>
 <td>Shell</td>
 </tr>
@@ -445,7 +445,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/faizwashere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faizwashere/ScanDot"><b>faizwashere/ScanDot</b></a><br><sub>Experimental Android 3D scanning and point-cloud viewer</sub></td>
 <td align="right"><b>490</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/zulfajuniadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zulfajuniadi/unity-ecs-navmesh"><b>zulfajuniadi/unity-ecs-navmesh</b></a><br><sub>A demo implementation of Unity Entity Component System with NavMesh</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">79</td>
 <td>C#</td>
 </tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/Blacksuan19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blacksuan19/init.nvim"><b>Blacksuan19/init.nvim</b></a><br><sub>An Opinionated Neovim Config for the Minimalists</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">53</td>
 <td>Lua</td>
 </tr>

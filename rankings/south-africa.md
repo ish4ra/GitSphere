@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
 
 </div>
 
@@ -73,14 +73,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Profiles4limbo"><b>limbopro/Profiles4limbo</b></a><br><sub>毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。</sub></td>
-<td align="right"><b>3,575</b></td>
-<td align="right">243</td>
+<td align="right"><b>3,578</b></td>
+<td align="right">244</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-patch"><b>Trixarian/NetherSX2-patch</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 4248</sub></td>
-<td align="right"><b>2,838</b></td>
+<td align="right"><b>2,847</b></td>
 <td align="right">108</td>
 <td>HTML</td>
 </tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/sannies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannies/mp4parser"><b>sannies/mp4parser</b></a><br><sub>A Java API to read, write and create MP4 files</sub></td>
 <td align="right"><b>2,794</b></td>
-<td align="right">570</td>
+<td align="right">569</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/TCNOco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TCNOco/TcNo-Acc-Switcher"><b>TCNOco/TcNo-Acc-Switcher</b></a><br><sub>A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others!</sub></td>
-<td align="right"><b>2,413</b></td>
-<td align="right">165</td>
+<td align="right"><b>2,417</b></td>
+<td align="right">167</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/snaplet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snaplet/postgres-wasm"><b>snaplet/postgres-wasm</b></a> <sub>archived</sub><br><sub>A PostgresQL server running in your browser</sub></td>
-<td align="right"><b>2,318</b></td>
+<td align="right"><b>2,317</b></td>
 <td align="right">82</td>
 <td>Shell</td>
 </tr>
@@ -122,21 +122,21 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/birdseye"><b>alexmojaki/birdseye</b></a><br><sub>Graphical Python debugger which lets you easily view the values of all evaluated expressions</sub></td>
-<td align="right"><b>1,773</b></td>
+<td align="right"><b>1,774</b></td>
 <td align="right">79</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/rossmacarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rossmacarthur/sheldon"><b>rossmacarthur/sheldon</b></a><br><sub>:bowtie: Fast, configurable, shell plugin manager</sub></td>
-<td align="right"><b>1,607</b></td>
+<td align="right"><b>1,609</b></td>
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/futurecoder"><b>alexmojaki/futurecoder</b></a><br><sub>100% free and interactive Python course for beginners</sub></td>
-<td align="right"><b>1,564</b></td>
+<td align="right"><b>1,565</b></td>
 <td align="right">192</td>
 <td>Python</td>
 </tr>
@@ -494,7 +494,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/czue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/czue/celery-progress"><b>czue/celery-progress</b></a><br><sub>Drop in, configurable, dependency-free progress bars for your Django/Celery applications.</sub></td>
 <td align="right"><b>497</b></td>
-<td align="right">93</td>
+<td align="right">92</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -514,7 +514,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/leonvanzyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonvanzyl/agentic-coding-starter-kit"><b>leonvanzyl/agentic-coding-starter-kit</b></a></td>
-<td align="right"><b>454</b></td>
+<td align="right"><b>455</b></td>
 <td align="right">197</td>
 <td>Python</td>
 </tr>
@@ -549,15 +549,15 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/sorcery"><b>alexmojaki/sorcery</b></a><br><sub>Dark magic delights in Python</sub></td>
-<td align="right"><b>429</b></td>
+<td align="right"><b>430</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/leonjza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonjza/awesome-nmap-grep"><b>leonjza/awesome-nmap-grep</b></a><br><sub>Awesome Nmap Grep</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">58</td>
+<td align="right"><b>428</b></td>
+<td align="right">57</td>
 <td>—</td>
 </tr>
 <tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/plyoung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plyoung/UIElements"><b>plyoung/UIElements</b></a><br><sub>Various scripts related to Unity UI Toolkit (UIElements).</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">37</td>
 <td>C#</td>
 </tr>

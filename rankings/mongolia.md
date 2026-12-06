@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 03 Dec 2026 | <a href="../data/MN.json">JSON</a> |
+| 🟡 Provisional | **12** | 04 Dec 2026 | <a href="../data/MN.json">JSON</a> |
 
 </div>
 
@@ -38,15 +38,15 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/clearflask.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clearflask/clearflask"><b>clearflask/clearflask</b></a><br><sub>Listen to your users during product development with ClearFlask</sub></td>
-<td align="right"><b>453</b></td>
+<td align="right"><b>454</b></td>
 <td align="right">46</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/intelligo-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intelligo-dev/intelligo"><b>intelligo-dev/intelligo</b></a><br><sub>The application framework for vertical AI SaaS &#124; auth, workspaces, billing, credits, execution boundary, page registry.…</sub></td>
-<td align="right"><b>433</b></td>
-<td align="right">73</td>
+<td align="right"><b>434</b></td>
+<td align="right">74</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -114,7 +114,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 119 stars; 12 attributed candidates are tracked.
-- 47 multi-repository owners are queued for expansion.
+- 43 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

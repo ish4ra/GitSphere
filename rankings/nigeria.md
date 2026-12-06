@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/AIEraDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AIEraDev/Clypra"><b>AIEraDev/Clypra</b></a><br><sub>A hardware-accelerated video editor built on Rust, Tauri v2, and React 19. Sub-10ms frame decoding, GPU-native renderin…</sub></td>
-<td align="right"><b>3,414</b></td>
-<td align="right">351</td>
+<td align="right"><b>3,417</b></td>
+<td align="right">352</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/calistus-igwilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calistus-igwilo/nitda-blockchain-scholarship"><b>calistus-igwilo/nitda-blockchain-scholarship</b></a><br><sub>Course materials for the NITDA Blockchain Scholarship</sub></td>
-<td align="right"><b>3,085</b></td>
+<td align="right"><b>3,086</b></td>
 <td align="right">2,765</td>
 <td>HTML</td>
 </tr>
@@ -95,41 +95,41 @@
 <td align="right">11</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/ishell"><b>abiosoft/ishell</b></a><br><sub>Library for creating interactive cli applications.</sub></td>
 <td align="right"><b>1,757</b></td>
-<td align="right">213</td>
+<td align="right">214</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/classroomio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/classroomio/classroomio"><b>classroomio/classroomio</b></a><br><sub>ClassroomIO is an Intelligent Customer Training Platform that helps companies use education to scale their business.</sub></td>
-<td align="right"><b>1,753</b></td>
-<td align="right">417</td>
+<td><img src="https://github.com/classroomio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/classroomio/classroomio"><b>classroomio/classroomio</b></a><br><sub>AI-native Customer Education Platform that helps companies teach, train and certify customers and partners.</sub></td>
+<td align="right"><b>1,754</b></td>
+<td align="right">419</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/panshak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panshak/accountill"><b>panshak/accountill</b></a><br><sub>Fullstack open source Invoicing application made with MongoDB, Express, React &amp; Nodejs (MERN)</sub></td>
-<td align="right"><b>1,692</b></td>
+<td align="right"><b>1,693</b></td>
 <td align="right">502</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/JayWebtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JayWebtech/autoshorts"><b>JayWebtech/autoshorts</b></a><br><sub>AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impact, verti…</sub></td>
-<td align="right"><b>1,607</b></td>
-<td align="right">285</td>
+<td align="right"><b>1,612</b></td>
+<td align="right">286</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/avnac"><b>xt42io/avnac</b></a><br><sub>Free browser-based design software.</sub></td>
-<td align="right"><b>1,601</b></td>
-<td align="right">199</td>
+<td align="right"><b>1,604</b></td>
+<td align="right">200</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-wasm-runtimes"><b>appcypher/awesome-wasm-runtimes</b></a><br><sub>A list of webassemby runtimes</sub></td>
-<td align="right"><b>1,564</b></td>
+<td align="right"><b>1,565</b></td>
 <td align="right">91</td>
 <td>—</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/sailscastshq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailscastshq/boring-stack"><b>sailscastshq/boring-stack</b></a><br><sub>Ship JavaScript products with battle-tested technologies in days not weeks.</sub></td>
-<td align="right"><b>502</b></td>
+<td align="right"><b>503</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>

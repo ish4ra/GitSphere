@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 29 Nov 2026 | <a href="../../data/contributors/CK.json">JSON</a> |
+| 🟡 Provisional | **10** | 30 Nov 2026 | <a href="../../data/contributors/CK.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>29 Nov 2025</b> to <b>29 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/cacamelio"><img src="https://avatars.githubusercontent.com/u/175979272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cacamelio"><b>cacamelio</b></a><br><sub>&#64;cacamelio · 17 followers</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">56</td>
+<td align="right"><b>91</b></td>
+<td align="right">59</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">3</td>

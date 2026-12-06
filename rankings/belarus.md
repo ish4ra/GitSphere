@@ -52,77 +52,77 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/BEPb"><b>BEPb/BEPb</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>3,260</b></td>
-<td align="right">930</td>
+<td align="right"><b>3,261</b></td>
+<td align="right">929</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/zhiburt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiburt/tabled"><b>zhiburt/tabled</b></a><br><sub>An easy to use library for pretty print tables of Rust structs and enums.</sub></td>
 <td align="right"><b>2,371</b></td>
-<td align="right">109</td>
+<td align="right">110</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/source-engine"><b>nillerusr/source-engine</b></a><br><sub>Modified source engine (2017) developed by valve and leaked in 2020. Not for commercial purporses</sub></td>
-<td align="right"><b>2,344</b></td>
-<td align="right">455</td>
+<td align="right"><b>2,349</b></td>
+<td align="right">457</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/ermig1979.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermig1979/Simd"><b>ermig1979/Simd</b></a><br><sub>C++ image processing and machine learning library with using of SIMD: SSE, AVX, AVX-512, AMX for x86/x64, NEON, SVE for…</sub></td>
-<td align="right"><b>2,280</b></td>
+<td align="right"><b>2,282</b></td>
 <td align="right">458</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/staniel359.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staniel359/muffon"><b>staniel359/muffon</b></a><br><sub>Advanced multi-source music streaming + discovery client for desktop. Free, clean, no login, no ads.</sub></td>
-<td align="right"><b>2,277</b></td>
-<td align="right">87</td>
+<td align="right"><b>2,278</b></td>
+<td align="right">88</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/DockStation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DockStation/dockstation"><b>DockStation/dockstation</b></a> <sub>archived</sub><br><sub>DockStation is developer-centric application to managing projects based on Docker. Instead of lots of CLI commands you…</sub></td>
-<td align="right"><b>2,151</b></td>
+<td align="right"><b>2,148</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/asaskevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asaskevich/EventBus"><b>asaskevich/EventBus</b></a><br><sub>&#91;Go&#93; Lightweight eventbus with async compatibility for Go</sub></td>
-<td align="right"><b>1,984</b></td>
+<td align="right"><b>1,983</b></td>
 <td align="right">243</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Mixaill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mixaill/awesome-gog-galaxy"><b>Mixaill/awesome-gog-galaxy</b></a><br><sub>A list of GOG Galaxy 2.0 integrations and upcoming features</sub></td>
-<td align="right"><b>1,895</b></td>
+<td align="right"><b>1,893</b></td>
 <td align="right">86</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ermig1979.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermig1979/AntiDupl"><b>ermig1979/AntiDupl</b></a><br><sub>A program to search similar and defect pictures on the disk</sub></td>
-<td align="right"><b>1,708</b></td>
-<td align="right">119</td>
+<td align="right"><b>1,711</b></td>
+<td align="right">121</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/barbushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbushin/php-imap"><b>barbushin/php-imap</b></a><br><sub>Manage mailboxes, filter/get/delete emails in PHP (supports IMAP/POP3/NNTP)</sub></td>
-<td align="right"><b>1,698</b></td>
+<td align="right"><b>1,697</b></td>
 <td align="right">451</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/compose-cupertino"><b>alexzhirkevich/compose-cupertino</b></a><br><sub>Compose Multiplatform UI components for iOS (Cupertino Widgets)</sub></td>
-<td align="right"><b>1,669</b></td>
+<td align="right"><b>1,671</b></td>
 <td align="right">65</td>
 <td>Kotlin</td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/Jagailo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jagailo/YetAnotherKeyDisplayer"><b>Jagailo/YetAnotherKeyDisplayer</b></a><br><sub>Key displayer for Windows that shows pressed keyboard and mouse keys on screen - in a separate window or as an RTSS ove…</sub></td>
-<td align="right"><b>448</b></td>
+<td align="right"><b>450</b></td>
 <td align="right">20</td>
 <td>C#</td>
 </tr>
@@ -284,7 +284,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/reVCDOS"><b>Lolendor/reVCDOS</b></a><br><sub>Web-based port of GTA: Vice City running in browser via WebAssembly.</sub></td>
 <td align="right"><b>431</b></td>
-<td align="right">195</td>
+<td align="right">194</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/basiliscos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/basiliscos/syncspirit"><b>basiliscos/syncspirit</b></a><br><sub>continuous file synchronization program (BEP protocol implementation)</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">12</td>
 <td>C++</td>
 </tr>
@@ -494,7 +494,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/SecondThundeR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SecondThundeR/DokiDoki-RenPy"><b>SecondThundeR/DokiDoki-RenPy</b></a><br><sub>Decompiled and formatted code of old DDLC for RenPy Launcher (Only for modding and internal use)</sub></td>
 <td align="right"><b>208</b></td>
-<td align="right">41</td>
+<td align="right">43</td>
 <td>Ren&#39;Py</td>
 </tr>
 <tr>

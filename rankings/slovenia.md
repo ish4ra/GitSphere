@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/SI.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/SI.json">JSON</a> |
 
 </div>
 
@@ -73,15 +73,15 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/graphql-shield"><b>maticzav/graphql-shield</b></a><br><sub>🛡 A GraphQL tool to ease the creation of permission layer.</sub></td>
-<td align="right"><b>3,574</b></td>
+<td align="right"><b>3,572</b></td>
 <td align="right">188</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/filips123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filips123/PWAsForFirefox"><b>filips123/PWAsForFirefox</b></a><br><sub>A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox</sub></td>
-<td align="right"><b>3,172</b></td>
-<td align="right">77</td>
+<td align="right"><b>3,171</b></td>
+<td align="right">78</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/CANopenNode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CANopenNode/CANopenNode"><b>CANopenNode/CANopenNode</b></a><br><sub>CANopen protocol stack</sub></td>
-<td align="right"><b>2,065</b></td>
+<td align="right"><b>2,066</b></td>
 <td align="right">826</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/gatsby-starter-decap-cms"><b>decaporg/gatsby-starter-decap-cms</b></a><br><sub>Example Gatsby + Decap CMS project</sub></td>
-<td align="right"><b>2,041</b></td>
+<td align="right"><b>2,040</b></td>
 <td align="right">935</td>
 <td>JavaScript</td>
 </tr>
@@ -667,24 +667,24 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/dz0ny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dz0ny/lightdm-login-chromeos"><b>dz0ny/lightdm-login-chromeos</b></a> <sub>archived</sub><br><sub>Installs chromiumos-aura window manager to Ubuntu</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">36</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/Ididit"><b>Jinjinov/Ididit</b></a><br><sub>C# .NET 7 Blazor habit tracker application. Works on Web, Windows, Linux, Android, iOS and macOS.</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">26</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/RTEdbg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RTEdbg/RTEdbg"><b>RTEdbg/RTEdbg</b></a><br><sub>A fast and flexible data logging/tracing toolkit for software testing, debugging, and visualization. Features minimally…</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">23</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/dz0ny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dz0ny/lightdm-login-chromeos"><b>dz0ny/lightdm-login-chromeos</b></a> <sub>archived</sub><br><sub>Installs chromiumos-aura window manager to Ubuntu</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">36</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">96</td>

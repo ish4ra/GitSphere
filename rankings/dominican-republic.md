@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 03 Dec 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **49** | 04 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/PushNotificationPlugin"><b>CrossGeeks/PushNotificationPlugin</b></a><br><sub>Push Notification Plugin for Xamarin iOS and Android</sub></td>
 <td align="right"><b>214</b></td>
-<td align="right">94</td>
+<td align="right">93</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -336,6 +336,34 @@
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/indexa-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/indexa-git/l10n-dominicana"><b>indexa-git/l10n-dominicana</b></a><br><sub>Repositorio con las funcionalidades básicas para la emisión de facturas fiscales dominicanas en Odoo.</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">168</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/iterativo-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iterativo-git/dockerdoo"><b>iterativo-git/dockerdoo</b></a><br><sub>Flexible and streamlined Odoo image to be used with docker-compose, docker swarm or Kubernetes. Fully integrated to wit…</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">99</td>
+<td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/sgermosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgermosen/pBrainTrain"><b>sgermosen/pBrainTrain</b></a></td>
+<td align="right"><b>109</b></td>
+<td align="right">79</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/javisperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javisperez/vuedals"><b>javisperez/vuedals</b></a><br><sub>Vue modals with a single component</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">40</td>
+<td>Vue</td>
+</tr>
 </tbody>
 </table>
 
@@ -344,7 +372,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 45 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 107 stars; 49 attributed candidates are tracked.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

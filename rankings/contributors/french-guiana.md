@@ -241,18 +241,18 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/andrenajp"><img src="https://avatars.githubusercontent.com/u/11986191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrenajp"><b>andrena solution</b></a><br><sub>&#64;andrenajp · 4 followers</sub></td>
+<td><a href="https://github.com/haylie28575"><img src="https://avatars.githubusercontent.com/u/26137296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haylie28575"><b>Haylie Halvorson</b></a><br><sub>&#64;haylie28575 · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">0</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/haylie28575"><img src="https://avatars.githubusercontent.com/u/26137296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haylie28575"><b>Haylie Halvorson</b></a><br><sub>&#64;haylie28575 · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
+<td><a href="https://github.com/andrenajp"><img src="https://avatars.githubusercontent.com/u/11986191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrenajp"><b>andrena solution</b></a><br><sub>&#64;andrenajp · 4 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

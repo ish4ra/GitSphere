@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 03 Dec 2026 | <a href="../data/VG.json">JSON</a> |
+| 🟡 Provisional | **6** | 04 Dec 2026 | <a href="../data/VG.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **419** | 27 Nov 2026 | <a href="../../data/developers/DO.json">JSON</a> |
+| 🟡 Provisional | **419** | 28 Nov 2026 | <a href="../../data/developers/DO.json">JSON</a> |
 
 </div>
 
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><a href="https://github.com/gavilanch"><img src="https://avatars.githubusercontent.com/u/2516407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavilanch"><b>Felipe Gavilán</b></a><br><sub>&#64;gavilanch</sub></td>
 <td align="right"><b>1,277</b></td>
-<td align="right">168</td>
+<td align="right">169</td>
 <td><sub>República Dominicana</sub></td>
 </tr>
 <tr>
@@ -269,15 +269,15 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/tommycontreras11"><img src="https://avatars.githubusercontent.com/u/50777319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommycontreras11"><b>Tommy Grullón Contreras</b></a><br><sub>&#64;tommycontreras11</sub></td>
-<td align="right"><b>97</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">89</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/fraineralex"><img src="https://avatars.githubusercontent.com/u/89224196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fraineralex"><b>Frainer Encarnación</b></a><br><sub>&#64;fraineralex</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">87</td>
+<td align="right"><b>95</b></td>
+<td align="right">88</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
@@ -325,8 +325,8 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/Rudxain"><img src="https://avatars.githubusercontent.com/u/76864299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rudxain"><b>Ricardo Fernández Serrata</b></a><br><sub>&#64;Rudxain</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">52</td>
+<td align="right"><b>90</b></td>
+<td align="right">51</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <td align="right">72</td>
 <td><a href="https://github.com/SentenciaSQL"><img src="https://avatars.githubusercontent.com/u/24904492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SentenciaSQL"><b>Andrés Frías</b></a><br><sub>&#64;SentenciaSQL</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>

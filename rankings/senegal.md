@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 03 Dec 2026 | <a href="../data/SN.json">JSON</a> |
+| 🟡 Provisional | **8** | 03 Dec 2026 | <a href="../data/SN.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/abdoufermat5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoufermat5/unix-and-linux-sysadmin-notes"><b>abdoufermat5/unix-and-linux-sysadmin-notes</b></a><br><sub>Unix and Linux system administration handbook by Evi Nemeth Garth Snyder Trent R. Hein Ben Whaley Dan Mackin</sub></td>
-<td align="right"><b>492</b></td>
-<td align="right">53</td>
+<td align="right"><b>493</b></td>
+<td align="right">54</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -70,6 +70,13 @@
 <td align="right">45</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/GalsenDev221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GalsenDev221/made.in.senegal"><b>GalsenDev221/made.in.senegal</b></a><br><sub>A platform showcasing tools and solutions crafted by Senegalese developers for a global audience 🌍</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">66</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -78,7 +85,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 115 stars; 7 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 107 stars; 8 attributed candidates are tracked.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

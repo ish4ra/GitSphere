@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **816** | 27 Nov 2026 | <a href="../../data/developers/SL.json">JSON</a> |
+| 🟡 Provisional | **816** | 28 Nov 2026 | <a href="../../data/developers/SL.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/lshariprasad"><img src="https://avatars.githubusercontent.com/u/169222607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lshariprasad"><b>HARI PRASAD L S</b></a><br><sub>&#64;lshariprasad</sub></td>
-<td align="right"><b>1,793</b></td>
-<td align="right">63</td>
+<td align="right"><b>1,801</b></td>
+<td align="right">64</td>
 <td><sub>First Floor, 6C, CTA Garden, 1st Ave, Mangadu,…</sub></td>
 </tr>
 <tr>
@@ -298,7 +298,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walonCode"><b>Mohamed Lamin Walon Jalloh</b></a><br><sub>&#64;walonCode</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/beodw"><img src="https://avatars.githubusercontent.com/u/48998844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beodw"><b>Beod Wilson</b></a><br><sub>&#64;beodw</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">49</td>
+<td align="right">47</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/saidubundukamara"><img src="https://avatars.githubusercontent.com/u/165312202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saidubundukamara"><b>Saidu</b></a><br><sub>&#64;saidubundukamara</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
@@ -837,7 +837,7 @@
 <td align="right">117</td>
 <td><a href="https://github.com/Jmsandi"><img src="https://avatars.githubusercontent.com/u/95098405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jmsandi"><b>jm sandi</b></a><br><sub>&#64;Jmsandi</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
@@ -2727,7 +2727,7 @@
 <td align="right">387</td>
 <td><a href="https://github.com/Eager1337"><img src="https://avatars.githubusercontent.com/u/214580771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eager1337"><b>Eager beaver</b></a><br><sub>&#64;Eager1337</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">64</td>
+<td align="right">69</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>

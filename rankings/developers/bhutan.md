@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **598** | 27 Nov 2026 | <a href="../../data/developers/BT.json">JSON</a> |
+| 🟡 Provisional | **598** | 28 Nov 2026 | <a href="../../data/developers/BT.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/tsheringdendup77"><img src="https://avatars.githubusercontent.com/u/126681788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsheringdendup77"><b>Tshering Dendup</b></a><br><sub>&#64;tsheringdendup77</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">1</td>
+<td align="right"><b>100</b></td>
+<td align="right">2</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/pemawangchuk2023"><img src="https://avatars.githubusercontent.com/u/140195033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pemawangchuk2023"><b>Pema Wangchuk</b></a><br><sub>&#64;pemawangchuk2023</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">31</td>
+<td align="right">33</td>
 <td><sub>Thimphu Bhutan</sub></td>
 </tr>
 <tr>
@@ -1159,14 +1159,14 @@
 <td align="right">163</td>
 <td><a href="https://github.com/ntdorji"><img src="https://avatars.githubusercontent.com/u/15306143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntdorji"><b>Ngawang</b></a><br><sub>&#64;ntdorji</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">164</td>
 <td><a href="https://github.com/pramodtng"><img src="https://avatars.githubusercontent.com/u/90597098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pramodtng"><b>Pramod Tamang</b></a><br><sub>&#64;pramodtng</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>

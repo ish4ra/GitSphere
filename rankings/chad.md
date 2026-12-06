@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 03 Dec 2026 | <a href="../data/TD.json">JSON</a> |
+| 🟡 Provisional | **6** | 04 Dec 2026 | <a href="../data/TD.json">JSON</a> |
 
 </div>
 
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><img src="https://github.com/Trusted-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trusted-AI/AIF360"><b>Trusted-AI/AIF360</b></a><br><sub>A comprehensive set of fairness metrics for datasets and machine learning models, explanations for these metrics, and a…</sub></td>
 <td align="right"><b>2,888</b></td>
-<td align="right">932</td>
+<td align="right">931</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -56,6 +56,13 @@
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/black-roland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/black-roland/homeassistant-microsoft-todo"><b>black-roland/homeassistant-microsoft-todo</b></a> <sub>archived</sub><br><sub>The integration allows you to create tasks in Microsoft To Do from Home Assistant.</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -64,8 +71,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 5 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 110 stars; 6 attributed candidates are tracked.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

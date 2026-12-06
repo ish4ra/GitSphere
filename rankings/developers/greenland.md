@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **163** | 27 Nov 2026 | <a href="../../data/developers/GL.json">JSON</a> |
+| 🟡 Provisional | **163** | 28 Nov 2026 | <a href="../../data/developers/GL.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/aantoooon"><img src="https://avatars.githubusercontent.com/u/62193371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aantoooon"><b>anton</b></a><br><sub>&#64;aantoooon</sub></td>
-<td align="right"><b>1,516</b></td>
+<td align="right"><b>1,518</b></td>
 <td align="right">135</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka</sub></td>
-<td align="right"><b>1,241</b></td>
+<td align="right"><b>1,243</b></td>
 <td align="right">71</td>
 <td><sub>Greenland</sub></td>
 </tr>

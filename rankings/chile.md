@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/chaskiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chaskiq/chaskiq"><b>chaskiq/chaskiq</b></a><br><sub>A full featured Live Chat, Support &amp; Marketing platform, alternative to Intercom, Drift, Crisp.</sub></td>
-<td align="right"><b>3,584</b></td>
+<td align="right"><b>3,585</b></td>
 <td align="right">511</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
-<td align="right"><b>2,840</b></td>
-<td align="right">197</td>
+<td align="right"><b>2,843</b></td>
+<td align="right">198</td>
 <td>—</td>
 </tr>
 <tr>
@@ -52,8 +52,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ignaciocastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciocastro/a-dove-is-dumb"><b>ignaciocastro/a-dove-is-dumb</b></a><br><sub>Easily block Adobe telemetry checking domains. Continuously Updated. Useful for HostsMan / SwitchHosts / Pi-hole users ✨</sub></td>
-<td align="right"><b>1,938</b></td>
-<td align="right">74</td>
+<td align="right"><b>1,942</b></td>
+<td align="right">75</td>
 <td>—</td>
 </tr>
 <tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/DashAISoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashAISoftware/dashAI"><b>DashAISoftware/dashAI</b></a><br><sub>dashAI: an interactive platform for training, evaluating and deploying AI models</sub></td>
-<td align="right"><b>512</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">65</td>
 <td>Python</td>
 </tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/thewizardshell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thewizardshell/froggit"><b>thewizardshell/froggit</b></a><br><sub>Simplify your Git workflow with visual feedback, keyboard-driven controls, and a streamlined experience.</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">36</td>
 <td>Go</td>
 </tr>
@@ -382,7 +382,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/CleoMenezesJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CleoMenezesJr/MosaicWM"><b>CleoMenezesJr/MosaicWM</b></a><br><sub>Rethinking window management for GNOME Shell</sub></td>
 <td align="right"><b>459</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/juribeparada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juribeparada/MMDVM_HS"><b>juribeparada/MMDVM&#95;HS</b></a><br><sub>MMDVM HotSpot: firmware for ZUMspot or MMDVM&#95;HS based boards (D-Star, DMR, YSF, P25, NXDN and POCSAG)</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">181</td>
 <td>C++</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **418** | 27 Nov 2026 | <a href="../../data/developers/EC.json">JSON</a> |
+| 🟡 Provisional | **418** | 28 Nov 2026 | <a href="../../data/developers/EC.json">JSON</a> |
 
 </div>
 
@@ -240,17 +240,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/bayasdev"><img src="https://avatars.githubusercontent.com/u/49411169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayasdev"><b>Victor Bayas</b></a><br><sub>&#64;bayasdev</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">22</td>
+<td><sub>Quito</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/karlavdelgadof"><img src="https://avatars.githubusercontent.com/u/92395484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karlavdelgadof"><b>Karla Valentina Delgado</b></a><br><sub>&#64;karlavdelgadof</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">49</td>
 <td><sub>UIO, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/bayasdev"><img src="https://avatars.githubusercontent.com/u/49411169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayasdev"><b>Victor Bayas</b></a><br><sub>&#64;bayasdev</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">22</td>
-<td><sub>Quito</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -282,23 +282,23 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/MarcoS9309"><img src="https://avatars.githubusercontent.com/u/217665993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcoS9309"><b>MarcoS9309</b></a><br><sub>&#64;MarcoS9309</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">74</td>
-<td><sub>Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/vasanza"><img src="https://avatars.githubusercontent.com/u/12642226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasanza"><b>vasanza</b></a><br><sub>&#64;vasanza</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">35</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Alcatraz2033"><img src="https://avatars.githubusercontent.com/u/74221996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alcatraz2033"><b>AlcatrazTH</b></a><br><sub>&#64;Alcatraz2033</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">23</td>
+<td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/MarcoS9309"><img src="https://avatars.githubusercontent.com/u/217665993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcoS9309"><b>MarcoS9309</b></a><br><sub>&#64;MarcoS9309</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">74</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
@@ -346,7 +346,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/RaulCoello"><img src="https://avatars.githubusercontent.com/u/107969032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaulCoello"><b>Raul D</b></a><br><sub>&#64;RaulCoello</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">43</td>
 <td><sub>Ecuador</sub></td>
 </tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/gpbonillas"><img src="https://avatars.githubusercontent.com/u/1267208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpbonillas"><b>Patricio Bonilla</b></a><br><sub>&#64;gpbonillas</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>79</b></td>
 <td align="right">77</td>
 <td><sub>Santo Domingo, Ecuador</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/HR.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/HR.json">JSON</a> |
 
 </div>
 
@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_chat_application"><b>adrianhajdin/project&#95;chat&#95;application</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real…</sub></td>
-<td align="right"><b>4,129</b></td>
-<td align="right">1,854</td>
+<td align="right"><b>4,128</b></td>
+<td align="right">1,855</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -88,27 +88,27 @@
 <td align="right">10</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/portfolio"><b>adrianhajdin/portfolio</b></a><br><sub>Modern &amp; Minimal JS Mastery Portfolio</sub></td>
 <td align="right"><b>3,657</b></td>
-<td align="right">786</td>
+<td align="right">787</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/Source-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm"><b>Source-Robotics/PAROL6-Desktop-robot-arm</b></a><br><sub>PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions.</sub></td>
+<td align="right"><b>3,541</b></td>
+<td align="right">421</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/Megabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Megabit/Blazorise"><b>Megabit/Blazorise</b></a><br><sub>Blazorise is a component library built on top of Blazor with support for CSS frameworks like Bootstrap, Tailwind, Bulma…</sub></td>
 <td align="right"><b>3,537</b></td>
 <td align="right">531</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><img src="https://github.com/Source-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm"><b>Source-Robotics/PAROL6-Desktop-robot-arm</b></a><br><sub>PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions.</sub></td>
-<td align="right"><b>3,534</b></td>
-<td align="right">420</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">13</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/portfolio_website"><b>adrianhajdin/portfolio&#95;website</b></a><br><sub>Tutorial created by Enyel Sequeira, taught by JavaScript Mastery</sub></td>
-<td align="right"><b>3,487</b></td>
+<td align="right"><b>3,488</b></td>
 <td align="right">718</td>
 <td>JavaScript</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/banking"><b>adrianhajdin/banking</b></a><br><sub>Horizon is a modern banking platform for everyone.</sub></td>
-<td align="right"><b>3,251</b></td>
+<td align="right"><b>3,249</b></td>
 <td align="right">1,011</td>
 <td>TypeScript</td>
 </tr>
@@ -137,21 +137,21 @@
 <td align="right">17</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_syncfusion_dashboard"><b>adrianhajdin/project&#95;syncfusion&#95;dashboard</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a an a…</sub></td>
 <td align="right"><b>3,118</b></td>
-<td align="right">1,060</td>
+<td align="right">1,058</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_next_14_ai_prompt_sharing"><b>adrianhajdin/project&#95;next&#95;14&#95;ai&#95;prompt&#95;sharing</b></a><br><sub>Next.js recently became the official React framework as outlined in React docs. In this course, you&#39;ll learn the most i…</sub></td>
-<td align="right"><b>2,954</b></td>
+<td align="right"><b>2,953</b></td>
 <td align="right">432</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/healthcare"><b>adrianhajdin/healthcare</b></a><br><sub>Build a healthcare platform that streamlines patient registration, appointment scheduling, and medical records, and lea…</sub></td>
-<td align="right"><b>2,709</b></td>
-<td align="right">766</td>
+<td align="right"><b>2,710</b></td>
+<td align="right">765</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -164,29 +164,29 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/ipsum"><b>stamparm/ipsum</b></a><br><sub>Daily feed of bad IPs (with blacklist hit scores)</sub></td>
-<td align="right"><b>2,428</b></td>
+<td align="right"><b>2,434</b></td>
 <td align="right">181</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/aora"><b>adrianhajdin/aora</b></a><br><sub>Build your first mobile application</sub></td>
-<td align="right"><b>2,364</b></td>
+<td align="right"><b>2,363</b></td>
 <td align="right">436</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/ecommerce_sanity_stripe"><b>adrianhajdin/ecommerce&#95;sanity&#95;stripe</b></a><br><sub>Modern Full Stack ECommerce Application with Stripe</sub></td>
-<td align="right"><b>2,317</b></td>
+<td align="right"><b>2,319</b></td>
 <td align="right">692</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/uber"><b>adrianhajdin/uber</b></a><br><sub>Build a full-stack Uber Clone Application with Expo’s latest features and lightning-fast edge-ready Postgres database i…</sub></td>
-<td align="right"><b>2,219</b></td>
-<td align="right">759</td>
+<td align="right"><b>2,221</b></td>
+<td align="right">760</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -206,14 +206,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_travel_advisor"><b>adrianhajdin/project&#95;travel&#95;advisor</b></a><br><sub>Tutorial created in collaboration with Enyel Sequeira, taught by JavaScript Mastery.</sub></td>
-<td align="right"><b>2,080</b></td>
-<td align="right">453</td>
+<td align="right"><b>2,079</b></td>
+<td align="right">454</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/eez-open.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eez-open/studio"><b>eez-open/studio</b></a><br><sub>Cross-platform low-code GUI and automation</sub></td>
-<td align="right"><b>1,893</b></td>
+<td align="right"><b>1,898</b></td>
 <td align="right">269</td>
 <td>TypeScript</td>
 </tr>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_next13_car_showcase"><b>adrianhajdin/project&#95;next13&#95;car&#95;showcase</b></a><br><sub>Build and Deploy a Modern Next.js 13 Application &#124; React, Next JS 13, TypeScript, Tailwind CSS</sub></td>
-<td align="right"><b>1,875</b></td>
-<td align="right">385</td>
+<td align="right"><b>1,874</b></td>
+<td align="right">384</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -248,8 +248,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/aerkalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aerkalov/ebooklib"><b>aerkalov/ebooklib</b></a><br><sub>A versatile Python library for EPUB2/EPUB3 manipulation and processing.</sub></td>
-<td align="right"><b>1,825</b></td>
-<td align="right">276</td>
+<td align="right"><b>1,826</b></td>
+<td align="right">277</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -276,36 +276,36 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/PentestPad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PentestPad/subzy"><b>PentestPad/subzy</b></a><br><sub>Subdomain takeover vulnerability checker</sub></td>
-<td align="right"><b>1,619</b></td>
+<td align="right"><b>1,621</b></td>
 <td align="right">205</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/threads"><b>adrianhajdin/threads</b></a><br><sub>Develop Threads, Next.js 13 app that skyrocketed to 100 million sign-ups in less than 5 days, and dethroned giants like…</sub></td>
-<td align="right"><b>1,599</b></td>
+<td align="right"><b>1,598</b></td>
 <td align="right">288</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/hudikhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hudikhq/hoodik"><b>hudikhq/hoodik</b></a><br><sub>Self hosted, easy to install end to end encrypted storage drive</sub></td>
-<td align="right"><b>1,569</b></td>
+<td align="right"><b>1,570</b></td>
 <td align="right">76</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_react_native_jobs"><b>adrianhajdin/project&#95;react&#95;native&#95;jobs</b></a></td>
-<td align="right"><b>1,560</b></td>
+<td align="right"><b>1,561</b></td>
 <td align="right">366</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_medical_pager_chat"><b>adrianhajdin/project&#95;medical&#95;pager&#95;chat</b></a><br><sub>Medical Pager Chat App powered by GetStream</sub></td>
-<td align="right"><b>1,508</b></td>
-<td align="right">463</td>
+<td align="right"><b>1,509</b></td>
+<td align="right">464</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/social_media_app"><b>adrianhajdin/social&#95;media&#95;app</b></a><br><sub>Build a modern social app with a stunning UI with a native mobile feel, a special tech stack, an infinite scroll featur…</sub></td>
 <td align="right"><b>1,492</b></td>
-<td align="right">460</td>
+<td align="right">458</td>
 <td>TypeScript</td>
 </tr>
 <tr>

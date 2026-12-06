@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **591** | 27 Nov 2026 | <a href="../../data/developers/BI.json">JSON</a> |
+| 🟡 Provisional | **591** | 28 Nov 2026 | <a href="../../data/developers/BI.json">JSON</a> |
 
 </div>
 
@@ -198,16 +198,16 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/IGICOCORO"><img src="https://avatars.githubusercontent.com/u/60754019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IGICOCORO"><b>Guy-Michel NDUWIMANA</b></a><br><sub>&#64;IGICOCORO</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">44</td>
+<td><a href="https://github.com/TonyBimenyi"><img src="https://avatars.githubusercontent.com/u/83509726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TonyBimenyi"><b>TonyBimenyi</b></a><br><sub>&#64;TonyBimenyi</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">60</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/TonyBimenyi"><img src="https://avatars.githubusercontent.com/u/83509726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TonyBimenyi"><b>TonyBimenyi</b></a><br><sub>&#64;TonyBimenyi</sub></td>
+<td><a href="https://github.com/IGICOCORO"><img src="https://avatars.githubusercontent.com/u/60754019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IGICOCORO"><b>Guy-Michel NDUWIMANA</b></a><br><sub>&#64;IGICOCORO</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">60</td>
+<td align="right">44</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
@@ -233,24 +233,24 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">13</td>
+<td><sub>Burundi/Bujumbura</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/kiddocoder"><img src="https://avatars.githubusercontent.com/u/160187183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiddocoder"><b>Trésor Ndayikeza</b></a><br><sub>&#64;kiddocoder</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">27</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/AngeFlower"><img src="https://avatars.githubusercontent.com/u/79456539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngeFlower"><b>Ineza Ange Fleurisse</b></a><br><sub>&#64;AngeFlower</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">13</td>
-<td><sub>Burundi/Bujumbura</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/irutaxcel"><img src="https://avatars.githubusercontent.com/u/52888285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irutaxcel"><b>IRUTAVYOSE Fernand Axcel</b></a><br><sub>&#64;irutaxcel</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><sub>Bujumbura-Burundi</sub></td>
 </tr>
 <tr>
@@ -1250,7 +1250,7 @@
 <td align="right">176</td>
 <td><a href="https://github.com/Arnauld-dev"><img src="https://avatars.githubusercontent.com/u/217293924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnauld-dev"><b>Aimé Arnauld IRANKUNDA</b></a><br><sub>&#64;Arnauld-dev</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">44</td>
+<td align="right">39</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
@@ -2489,7 +2489,7 @@
 <td align="right">353</td>
 <td><a href="https://github.com/Check-karim"><img src="https://avatars.githubusercontent.com/u/71732374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Check-karim"><b>Abdoul Karim</b></a><br><sub>&#64;Check-karim</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>BURUNDI,Bujumbura</sub></td>
 </tr>
 <tr>

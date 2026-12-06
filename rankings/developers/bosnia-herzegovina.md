@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **421** | 27 Nov 2026 | <a href="../../data/developers/BA.json">JSON</a> |
+| 🟡 Provisional | **421** | 28 Nov 2026 | <a href="../../data/developers/BA.json">JSON</a> |
 
 </div>
 
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/beganovich"><img src="https://avatars.githubusercontent.com/u/13711415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beganovich"><b>Benjamin Beganović</b></a><br><sub>&#64;beganovich</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">29</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
@@ -807,17 +807,17 @@
 </tr>
 <tr>
 <td align="right">113</td>
-<td><a href="https://github.com/miki995"><img src="https://avatars.githubusercontent.com/u/22272040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miki995"><b>Miroslav Maksimovic</b></a><br><sub>&#64;miki995</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">60</td>
-<td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
 <td><a href="https://github.com/grishatop1"><img src="https://avatars.githubusercontent.com/u/48069778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grishatop1"><b>Grigorije Škipina</b></a><br><sub>&#64;grishatop1</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">53</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">114</td>
+<td><a href="https://github.com/miki995"><img src="https://avatars.githubusercontent.com/u/22272040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miki995"><b>Miroslav Maksimovic</b></a><br><sub>&#64;miki995</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">36</td>
+<td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">115</td>

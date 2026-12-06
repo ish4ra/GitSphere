@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/borisdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisdj/EFCore.BulkExtensions"><b>borisdj/EFCore.BulkExtensions</b></a><br><sub>Entity Framework EF Core efcore Bulk Batch Extensions with BulkCopy in .Net for Insert Update Delete Read (CRUD), Trunc…</sub></td>
-<td align="right"><b>3,998</b></td>
+<td align="right"><b>3,997</b></td>
 <td align="right">635</td>
 <td>C#</td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-c"><b>inputsh/awesome-c</b></a> <sub>archived</sub><br><sub>Continuing the development of awesome-c list on GitHub</sub></td>
-<td align="right"><b>3,863</b></td>
+<td align="right"><b>3,862</b></td>
 <td align="right">365</td>
 <td>—</td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Kodiqa-Solutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kodiqa-Solutions/VaultS3"><b>Kodiqa-Solutions/VaultS3</b></a><br><sub>Lightweight, S3-compatible object storage server with built-in web dashboard. Single binary, low memory, encryption at…</sub></td>
-<td align="right"><b>1,747</b></td>
+<td align="right"><b>1,748</b></td>
 <td align="right">104</td>
 <td>Go</td>
 </tr>
@@ -186,20 +186,20 @@
 <td align="right">24</td>
 <td><img src="https://github.com/codaxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codaxy/cxjs"><b>codaxy/cxjs</b></a><br><sub>CxJS - Advanced JavaScript UI framework for admin and dashboard applications with ready to use grid, form and chart com…</sub></td>
 <td align="right"><b>492</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/amerhukic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amerhukic/AHDownloadButton"><b>amerhukic/AHDownloadButton</b></a><br><sub>Customizable download button with progress and transition animations. It is based on Apple&#39;s App Store download button.</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">56</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Toni-d-e-v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toni-d-e-v/Aurora-Icloud-bypass"><b>Toni-d-e-v/Aurora-Icloud-bypass</b></a><br><sub>Free set of tools and scripts for unlocking older IOS devices using checkra1n and python</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">141</td>
 <td>PHP</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/MS-WEB-BN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MS-WEB-BN/t14m4t"><b>MS-WEB-BN/t14m4t</b></a><br><sub>Automated brute-forcing attack tool.</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">83</td>
 <td>Shell</td>
 </tr>
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/beganovich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beganovich/snappdf"><b>beganovich/snappdf</b></a><br><sub>Convert webpages or HTML into the PDF file using Chromium-powered browsers.</sub></td>
 <td align="right"><b>222</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td>PHP</td>
 </tr>
 <tr>

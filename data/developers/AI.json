@@ -8,8 +8,8 @@
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":25,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":22,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjgzNzQzNDc1","login":"KleinKodes","name":"Klein","url":"https://github.com/KleinKodes","avatarUrl":"https://avatars.githubusercontent.com/u/83743475?s=80&v=4","followers":11,"publicRepos":11,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
-  {"rank":2,"id":"MDQ6VXNlcjE3MDgwNTk2","login":"charliefourindia","name":"William Knowles","url":"https://github.com/charliefourindia","avatarUrl":"https://avatars.githubusercontent.com/u/17080596?s=80&v=4","followers":8,"publicRepos":52,"location":"The Valley, Anguilla","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-29"},
-  {"rank":3,"id":"MDQ6VXNlcjIxNTU3MTU1","login":"Ideora2026","name":"Ideora","url":"https://github.com/Ideora2026","avatarUrl":"https://avatars.githubusercontent.com/u/21557155?s=80&v=4","followers":6,"publicRepos":196,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-29"},
+  {"rank":2,"id":"MDQ6VXNlcjE3MDgwNTk2","login":"charliefourindia","name":"William Knowles","url":"https://github.com/charliefourindia","avatarUrl":"https://avatars.githubusercontent.com/u/17080596?s=80&v=4","followers":8,"publicRepos":52,"location":"The Valley, Anguilla","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
+  {"rank":3,"id":"MDQ6VXNlcjIxNTU3MTU1","login":"Ideora2026","name":"Ideora","url":"https://github.com/Ideora2026","avatarUrl":"https://avatars.githubusercontent.com/u/21557155?s=80&v=4","followers":6,"publicRepos":197,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
   {"rank":4,"id":"MDQ6VXNlcjM3NTEyNjA2","login":"vincecate","name":"Vincent Cate","url":"https://github.com/vincecate","avatarUrl":"https://avatars.githubusercontent.com/u/37512606?s=80&v=4","followers":4,"publicRepos":2,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
   {"rank":5,"id":"U_kgDOBYVhTg","login":"thumbride","name":"THE THUMB RIDE","url":"https://github.com/thumbride","avatarUrl":"https://avatars.githubusercontent.com/u/92627278?s=80&v=4","followers":2,"publicRepos":3,"location":"Anguila","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
   {"rank":6,"id":"MDQ6VXNlcjgyOTc5Mjk0","login":"warte-kurz","name":"Warte Kurz","url":"https://github.com/warte-kurz","avatarUrl":"https://avatars.githubusercontent.com/u/82979294?s=80&v=4","followers":1,"publicRepos":1,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
@@ -33,8 +33,8 @@
   {"rank":24,"id":"U_kgDOCw5HRQ","login":"Sniper5oh","name":"Sniper","url":"https://github.com/Sniper5oh","avatarUrl":"https://avatars.githubusercontent.com/u/185485125?s=80&v=4","followers":0,"publicRepos":0,"location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":25,"id":"U_kgDODuB3xA","login":"vidamarkets","name":"Vida Markets","url":"https://github.com/vidamarkets","avatarUrl":"https://avatars.githubusercontent.com/u/249591748?s=80&v=4","followers":0,"publicRepos":0,"location":"No. 9 Cassius Webster Building, Grace Complex, PO Box 1330 The Valley, AI-2640, Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"}
 ],
-"contentHash": "004b592b155d01c3",
-"updatedAt": "2026-12-05T19:56:25.711Z",
-"verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"contentHash": "960e69795c41e332",
+"updatedAt": "2026-12-06T19:58:35.882Z",
+"verifiedOn": "2026-11-30",
+"generatedAt": "2026-12-06T19:58:35.882Z"
 }

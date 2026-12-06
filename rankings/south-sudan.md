@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 03 Dec 2026 | <a href="../data/SS.json">JSON</a> |
+| 🟡 Provisional | **13** | 04 Dec 2026 | <a href="../data/SS.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/in0finite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/in0finite/SanAndreasUnity"><b>in0finite/SanAndreasUnity</b></a><br><sub>Open source reimplementation of GTA San Andreas game engine in Unity</sub></td>
-<td align="right"><b>2,725</b></td>
+<td align="right"><b>2,727</b></td>
 <td align="right">489</td>
 <td>C#</td>
 </tr>

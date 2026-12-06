@@ -66,15 +66,15 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/ddns-updater"><b>qdm12/ddns-updater</b></a><br><sub>Container to update DNS records periodically with WebUI for many DNS providers</sub></td>
-<td align="right"><b>3,301</b></td>
+<td align="right"><b>3,306</b></td>
 <td align="right">289</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/keepassium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keepassium/KeePassium"><b>keepassium/KeePassium</b></a><br><sub>KeePass-compatible password manager for iOS and macOS</sub></td>
-<td align="right"><b>1,775</b></td>
-<td align="right">152</td>
+<td align="right"><b>1,780</b></td>
+<td align="right">153</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -233,17 +233,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/SvenGDK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvenGDK/PS-Multi-Tools"><b>SvenGDK/PS-Multi-Tools</b></a><br><sub>Backup manager with utilities for PS1, PS2, PSX (DVR), PS3, PS4, PS5, PSP &amp; PS Vita, containing downloads for homebrew,…</sub></td>
-<td align="right"><b>433</b></td>
-<td align="right">30</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><img src="https://github.com/barnumbirr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnumbirr/coinmarketcap"><b>barnumbirr/coinmarketcap</b></a> <sub>archived</sub><br><sub>A python wrapper around the https://coinmarketcap.com API.</sub></td>
 <td align="right"><b>432</b></td>
 <td align="right">105</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/SvenGDK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvenGDK/PS-Multi-Tools"><b>SvenGDK/PS-Multi-Tools</b></a><br><sub>Backup manager with utilities for PS1, PS2, PSX (DVR), PS3, PS4, PS5, PSP &amp; PS Vita, containing downloads for homebrew,…</sub></td>
+<td align="right"><b>432</b></td>
+<td align="right">30</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -500,14 +500,14 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/umitkaanusta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umitkaanusta/reddit-detective"><b>umitkaanusta/reddit-detective</b></a><br><sub>Play detective on Reddit: Discover political disinformation campaigns, secret influencers and more (Reddit API changed…</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">14</td>
+<td align="right"><b>226</b></td>
+<td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/zhiqiangzhongddu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiqiangzhongddu/Data-Science-Interview-Questions-and-Answers-General-"><b>zhiqiangzhongddu/Data-Science-Interview-Questions-and-Answers-General-</b></a><br><sub>Data Science Questions and Answers (General) for beginner</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">92</td>
 <td>—</td>
 </tr>
@@ -520,16 +520,16 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/BESSER-PEARL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BESSER-PEARL/BESSER"><b>BESSER-PEARL/BESSER</b></a><br><sub>Reliable agentic development combining low-code and AI. Built with Python. Create your UML models or describe your app.…</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">45</td>
+<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/space_robotics_bench"><b>AndrejOrsula/space&#95;robotics&#95;bench</b></a><br><sub>Robot Learning Beyond Earth</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/space_robotics_bench"><b>AndrejOrsula/space&#95;robotics&#95;bench</b></a><br><sub>Robot Learning Beyond Earth</sub></td>
+<td><img src="https://github.com/BESSER-PEARL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BESSER-PEARL/BESSER"><b>BESSER-PEARL/BESSER</b></a><br><sub>Reliable agentic development combining low-code and AI. Built with Python. Create your UML models or describe your app.…</sub></td>
 <td align="right"><b>218</b></td>
-<td align="right">31</td>
+<td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/dtonhofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dtonhofer/prolog_notes"><b>dtonhofer/prolog&#95;notes</b></a><br><sub>Some notes taken while working on Prolog</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">26</td>
 <td>Prolog</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 139 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 144 attributed candidates are tracked.
 - 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

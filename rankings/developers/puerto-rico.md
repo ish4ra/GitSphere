@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **415** | 27 Nov 2026 | <a href="../../data/developers/PR.json">JSON</a> |
+| 🟡 Provisional | **415** | 28 Nov 2026 | <a href="../../data/developers/PR.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/josean-dev"><img src="https://avatars.githubusercontent.com/u/114825290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josean-dev"><b>Josean Martinez</b></a><br><sub>&#64;josean-dev</sub></td>
-<td align="right"><b>1,393</b></td>
+<td align="right"><b>1,394</b></td>
 <td align="right">8</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/m4nd31br0t"><img src="https://avatars.githubusercontent.com/u/6145862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m4nd31br0t"><b>m4nd31br0t</b></a><br><sub>&#64;m4nd31br0t</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">59</td>
 <td><sub>Dorado, Puerto Rico</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/adamb"><img src="https://avatars.githubusercontent.com/u/4441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamb"><b>Adam Beguelin</b></a><br><sub>&#64;adamb</sub></td>
 <td align="right"><b>68</b></td>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
@@ -401,7 +401,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/Keinta15"><img src="https://avatars.githubusercontent.com/u/40346724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keinta15"><b>Keinta15</b></a><br><sub>&#64;Keinta15</sub></td>
+<td><a href="https://github.com/Keinta15"><img src="https://avatars.githubusercontent.com/u/40346724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keinta15"><b>Mika</b></a><br><sub>&#64;Keinta15</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">35</td>
 <td><sub>Puerto Rico</sub></td>
@@ -466,7 +466,7 @@
 <td align="right">64</td>
 <td><a href="https://github.com/Sacarianos"><img src="https://avatars.githubusercontent.com/u/5951214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sacarianos"><b>Jaime Vélez</b></a><br><sub>&#64;Sacarianos</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
@@ -1649,7 +1649,7 @@
 <td align="right">233</td>
 <td><a href="https://github.com/artemisoftnian"><img src="https://avatars.githubusercontent.com/u/3343144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemisoftnian"><b>Artemisoftnian</b></a><br><sub>&#64;artemisoftnian</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

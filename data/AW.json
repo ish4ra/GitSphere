@@ -5,12 +5,12 @@
 "country": {"code":"AW","name":"Aruba","slug":"aruba"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":122,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":20,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":122,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":78,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":20,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOTH3CPQ","name":"codified-prompt-rule-engine","nameWithOwner":"heavenaruba/codified-prompt-rule-engine","url":"https://github.com/heavenaruba/codified-prompt-rule-engine","description":"Top 10 Claude Prompt Optimization Frameworks 2026","stars":122,"forks":1,"primaryLanguage":"HTML","license":null,"createdAt":"2026-06-28T19:33:45Z","pushedAt":"2026-12-05T16:14:40Z","archived":false,"owner":{"login":"heavenaruba","name":"Heaven Massage Aruba","type":"User","url":"https://github.com/heavenaruba","location":"Oranjestad, Aruba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "05b5cc6efdf24fdd",
-"updatedAt": "2026-12-06T11:01:01.050Z",
+"contentHash": "8b5f84e408cf8c3f",
+"updatedAt": "2026-12-06T19:58:35.882Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-06T11:01:01.050Z"
+"generatedAt": "2026-12-06T19:58:35.882Z"
 }

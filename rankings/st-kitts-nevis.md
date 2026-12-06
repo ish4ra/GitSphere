@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 03 Dec 2026 | <a href="../data/KN.json">JSON</a> |
+| 🟡 Provisional | **6** | 04 Dec 2026 | <a href="../data/KN.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cake_wallet"><b>cake-tech/cake&#95;wallet</b></a><br><sub>The open source repository for Cake Wallet, a noncustodial multi-currency wallet, and Monero.com, a noncustodial Monero…</sub></td>
-<td align="right"><b>2,050</b></td>
-<td align="right">420</td>
+<td align="right"><b>2,057</b></td>
+<td align="right">422</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/subtensor"><b>RaoFoundation/subtensor</b></a><br><sub>Bittensor</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">361</td>
 <td>Rust</td>
 </tr>

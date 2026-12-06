@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/AM.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/ivbeg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivbeg/awesome-status-pages"><b>ivbeg/awesome-status-pages</b></a><br><sub>Awesome list of status page open source software, services and public status pages of major internet companies</sub></td>
 <td align="right"><b>3,859</b></td>
-<td align="right">317</td>
+<td align="right">319</td>
 <td>—</td>
 </tr>
 <tr>
@@ -73,28 +73,28 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/NarHakobyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarHakobyan/awesome-nest-boilerplate"><b>NarHakobyan/awesome-nest-boilerplate</b></a><br><sub>Awesome NestJS Boilerplate 😍, Typescript 💪, Postgres 🎉, TypeORM 🥳</sub></td>
-<td align="right"><b>2,825</b></td>
+<td align="right"><b>2,823</b></td>
 <td align="right">521</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/Kandinsky-2"><b>ai-forever/Kandinsky-2</b></a><br><sub>Kandinsky 2 — multilingual text2image latent diffusion model</sub></td>
-<td align="right"><b>2,813</b></td>
+<td align="right"><b>2,814</b></td>
 <td align="right">318</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vtereshkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtereshkov/umka-lang"><b>vtereshkov/umka-lang</b></a><br><sub>Umka: a statically typed embeddable scripting language</sub></td>
-<td align="right"><b>2,147</b></td>
+<td align="right"><b>2,148</b></td>
 <td align="right">83</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/ru-gpts"><b>ai-forever/ru-gpts</b></a><br><sub>Russian GPT3 models.</sub></td>
-<td align="right"><b>2,093</b></td>
+<td align="right"><b>2,092</b></td>
 <td align="right">430</td>
 <td>Python</td>
 </tr>
@@ -102,13 +102,13 @@
 <td align="right">12</td>
 <td><img src="https://github.com/armcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/armcha/Space-Navigation-View"><b>armcha/Space-Navigation-View</b></a><br><sub>Space Navigation is a library allowing easily integrate fully customizable Google Spaces like navigation to your app.</sub></td>
 <td align="right"><b>1,972</b></td>
-<td align="right">379</td>
+<td align="right">380</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/ru-dalle"><b>ai-forever/ru-dalle</b></a><br><sub>Generate images from texts. In Russian</sub></td>
-<td align="right"><b>1,642</b></td>
+<td align="right"><b>1,641</b></td>
 <td align="right">242</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -346,7 +346,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/rockbite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockbite/talos"><b>rockbite/talos</b></a><br><sub>Talos Particle Engine</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>460</b></td>
 <td align="right">44</td>
 <td>Java</td>
 </tr>
@@ -360,15 +360,15 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/karpetrosyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karpetrosyan/hishel"><b>karpetrosyan/hishel</b></a><br><sub>Elegant HTTP Caching for Python</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">57</td>
+<td align="right"><b>422</b></td>
+<td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/Camelcade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Camelcade/Perl5-IDEA"><b>Camelcade/Perl5-IDEA</b></a><br><sub>Perl5 plugins for IntelliJ IDEA</sub></td>
 <td align="right"><b>420</b></td>
-<td align="right">81</td>
+<td align="right">82</td>
 <td>Java</td>
 </tr>
 <tr>

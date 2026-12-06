@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 03 Dec 2026 | <a href="../data/MH.json">JSON</a> |
+| 🟡 Provisional | **12** | 04 Dec 2026 | <a href="../data/MH.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-codex-plugins"><b>hashgraph-online/awesome-codex-plugins</b></a><br><sub>A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See live plu…</sub></td>
-<td align="right"><b>1,641</b></td>
-<td align="right">583</td>
+<td align="right"><b>1,655</b></td>
+<td align="right">605</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 114 stars; 12 attributed candidates are tracked.
 - 40 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 62 in round 1.
+- **Location discovery:** term 18 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

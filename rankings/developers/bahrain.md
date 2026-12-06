@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **397** | 27 Nov 2026 | <a href="../../data/developers/BH.json">JSON</a> |
+| 🟡 Provisional | **397** | 28 Nov 2026 | <a href="../../data/developers/BH.json">JSON</a> |
 
 </div>
 
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/nasoooor29"><img src="https://avatars.githubusercontent.com/u/62251201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nasoooor29"><b>Naser Hussain</b></a><br><sub>&#64;nasoooor29</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">59</td>
 <td><sub>bahrain</sub></td>
 </tr>
@@ -401,52 +401,52 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/Msr7799"><img src="https://avatars.githubusercontent.com/u/172179837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Msr7799"><b>mohamed alromaihi</b></a><br><sub>&#64;Msr7799</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">76</td>
+<td><sub>bahrain</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halalgami"><b>Algam</b></a><br><sub>&#64;halalgami</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">54</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/isados"><img src="https://avatars.githubusercontent.com/u/4066483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isados"><b>Isa AlDoseri</b></a><br><sub>&#64;isados</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">28</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Mohamed-Alasfoor"><img src="https://avatars.githubusercontent.com/u/158215288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Alasfoor"><b>Mohamed-Alasfoor</b></a><br><sub>&#64;Mohamed-Alasfoor</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">26</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/abdec2"><img src="https://avatars.githubusercontent.com/u/1395439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdec2"><b>Azim Baig</b></a><br><sub>&#64;abdec2</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">160</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/martourez21"><img src="https://avatars.githubusercontent.com/u/92135289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martourez21"><b>Nestor Abiangang</b></a><br><sub>&#64;martourez21</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">98</td>
 <td><sub>Manama Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/iMythms"><img src="https://avatars.githubusercontent.com/u/87649218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iMythms"><b>Mytham Jasim</b></a><br><sub>&#64;iMythms</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">88</td>
 <td><sub>Bahrain</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/Msr7799"><img src="https://avatars.githubusercontent.com/u/172179837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Msr7799"><b>mohamed alromaihi</b></a><br><sub>&#64;Msr7799</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">76</td>
-<td><sub>bahrain</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -695,65 +695,65 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/KhalilKhunji"><img src="https://avatars.githubusercontent.com/u/173595477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhalilKhunji"><b>Khalil Khunji</b></a><br><sub>&#64;KhalilKhunji</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">89</td>
+<td><sub>Bahrain</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/husainkarim"><img src="https://avatars.githubusercontent.com/u/73356666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/husainkarim"><b>Husain Al Abbood</b></a><br><sub>&#64;husainkarim</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">28</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/mansourcodes"><img src="https://avatars.githubusercontent.com/u/3064487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mansourcodes"><b>Mansour Hussain Alnasser</b></a><br><sub>&#64;mansourcodes</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">28</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/portalbh"><img src="https://avatars.githubusercontent.com/u/159548724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/portalbh"><b>Mohamed</b></a><br><sub>&#64;portalbh</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">16</td>
 <td><sub>Kingdom of Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/alinoaimi"><img src="https://avatars.githubusercontent.com/u/158415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alinoaimi"><b>Ali Alnoaimi</b></a><br><sub>&#64;alinoaimi</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">15</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/oosQ"><img src="https://avatars.githubusercontent.com/u/154755778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oosQ"><b>Ali Almubarak</b></a><br><sub>&#64;oosQ</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">13</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/plusmnt"><img src="https://avatars.githubusercontent.com/u/13811110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plusmnt"><b>Mohamed Hasan</b></a><br><sub>&#64;plusmnt</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">13</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/jiludkumar-therealone"><img src="https://avatars.githubusercontent.com/u/231299238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiludkumar-therealone"><b>Jilu Dileep Kumar</b></a><br><sub>&#64;jiludkumar-therealone</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">10</td>
 <td><sub>Manama, Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/s-sadiq"><img src="https://avatars.githubusercontent.com/u/3797475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s-sadiq"><b>Sayed Sadiq</b></a><br><sub>&#64;s-sadiq</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
-<td><sub>Bahrain</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/KhalilKhunji"><img src="https://avatars.githubusercontent.com/u/173595477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhalilKhunji"><b>Khalil Khunji</b></a><br><sub>&#64;KhalilKhunji</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">89</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
@@ -1558,7 +1558,7 @@
 <td align="right">220</td>
 <td><a href="https://github.com/SalehAbdulla"><img src="https://avatars.githubusercontent.com/u/144586926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalehAbdulla"><b>SalehAbdulla</b></a><br><sub>&#64;SalehAbdulla</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><sub>BAHRAIN</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 03 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **33** | 03 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/sql-studio"><b>frectonz/sql-studio</b></a><br><sub>SQL Database Explorer &#91;SQLite, libSQL, PostgreSQL, MySQL/MariaDB, ClickHouse, DuckDB, Microsoft SQL Server&#93;</sub></td>
-<td align="right"><b>3,701</b></td>
+<td align="right"><b>3,699</b></td>
 <td align="right">134</td>
 <td>Rust</td>
 </tr>
@@ -245,6 +245,13 @@
 <td align="right">12</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/dagmawibabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dagmawibabi/APIHub"><b>dagmawibabi/APIHub</b></a><br><sub>API Hub is an all-in-one API destination. It is a wrapper around major and popular APIs to have a uniform way of access…</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">21</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -253,8 +260,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 112 stars; 32 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 108 stars; 33 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

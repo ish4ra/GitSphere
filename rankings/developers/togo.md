@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 27 Nov 2026 | <a href="../../data/developers/TG.json">JSON</a> |
+| 🟡 Provisional | **399** | 28 Nov 2026 | <a href="../../data/developers/TG.json">JSON</a> |
 
 </div>
 
@@ -116,14 +116,14 @@
 <td align="right">14</td>
 <td><a href="https://github.com/toutpuissantged"><img src="https://avatars.githubusercontent.com/u/58160473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toutpuissantged"><b>Gedeon AMOUSSOU</b></a><br><sub>&#64;toutpuissantged</sub></td>
 <td align="right"><b>79</b></td>
-<td align="right">141</td>
+<td align="right">142</td>
 <td><sub>togo</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gausoft"><b>Gauthier Eholoum</b></a><br><sub>&#64;gausoft</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/agnilondapakou"><img src="https://avatars.githubusercontent.com/u/61798464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agnilondapakou"><b>Agnilonda Pakou</b></a><br><sub>&#64;agnilondapakou</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">107</td>
 <td><sub>Lome, Togo</sub></td>
 </tr>
@@ -830,7 +830,7 @@
 <td align="right">116</td>
 <td><a href="https://github.com/its-kevin228"><img src="https://avatars.githubusercontent.com/u/181291365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/its-kevin228"><b>PEKPELI kevin</b></a><br><sub>&#64;its-kevin228</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">111</td>
+<td align="right">113</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>

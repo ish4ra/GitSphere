@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/dexflare"><img src="https://avatars.githubusercontent.com/u/90216837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dexflare"><b>Dexflare Network</b></a><br><sub>&#64;dexflare</sub></td>
-<td align="right"><b>2,492</b></td>
+<td align="right"><b>2,491</b></td>
 <td align="right">5</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/nyenza"><img src="https://avatars.githubusercontent.com/u/132350424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyenza"><b>Agrey Nyenza</b></a><br><sub>&#64;nyenza</sub></td>
-<td align="right"><b>1,506</b></td>
+<td align="right"><b>1,500</b></td>
 <td align="right">8</td>
 <td><sub>Iringa, Tanzania</sub></td>
 </tr>

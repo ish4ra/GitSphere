@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 03 Dec 2026 | <a href="../data/AL.json">JSON</a> |
+| 🟡 Provisional | **31** | 04 Dec 2026 | <a href="../data/AL.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/4lbH4cker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4lbH4cker/ALHacking"><b>4lbH4cker/ALHacking</b></a><br><sub>Albanian Hacking Tool!! Tools to help you with ethical hacking, Social media hack, phone info, Gmail attack, phone numb…</sub></td>
-<td align="right"><b>1,709</b></td>
+<td align="right"><b>1,713</b></td>
 <td align="right">369</td>
 <td>Shell</td>
 </tr>
@@ -94,8 +94,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/james-see.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/james-see/ltx-video-mac"><b>james-see/ltx-video-mac</b></a><br><sub>Native macOS app for local AI video on Apple Silicon — LTX-2, LTX-2.3, LTX-2.5, and MiniMax H3</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">60</td>
+<td align="right"><b>465</b></td>
+<td align="right">62</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/BesianSherifaj-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BesianSherifaj-AI/PromptCraft"><b>BesianSherifaj-AI/PromptCraft</b></a><br><sub>An AI image gen prompt manager !</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>213</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
@@ -224,6 +224,20 @@
 <td align="right">100</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/treshi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/treshi/daily-iptv.al"><b>treshi/daily-iptv.al</b></a><br><sub>m3u daily links</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">22</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/Leeway-95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs"><b>Leeway-95/TSA-TSQA-with-LLMs</b></a><br><sub>&#91;IJCAI 2026&#93; This is the supporting website for the paper &quot;From Time Series Analysis to Question Answering: A Survey in…</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">9</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,7 +246,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 29 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 109 stars; 31 attributed candidates are tracked.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

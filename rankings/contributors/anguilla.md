@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 29 Nov 2026 | <a href="../../data/contributors/AI.json">JSON</a> |
+| 🟡 Provisional | **10** | 30 Nov 2026 | <a href="../../data/contributors/AI.json">JSON</a> |
 
 </div>
 
@@ -35,7 +35,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Ideora2026"><img src="https://avatars.githubusercontent.com/u/21557155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ideora2026"><b>Ideora</b></a><br><sub>&#64;Ideora2026 · 6 followers</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>87</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

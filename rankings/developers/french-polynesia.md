@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **144** | 27 Nov 2026 | <a href="../../data/developers/PF.json">JSON</a> |
+| 🟡 Provisional | **144** | 28 Nov 2026 | <a href="../../data/developers/PF.json">JSON</a> |
 
 </div>
 
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/yannkb"><img src="https://avatars.githubusercontent.com/u/31290613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yannkb"><b>Yann Bouchereau</b></a><br><sub>&#64;yannkb</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Papeete, French Polynesia</sub></td>
 </tr>
 <tr>

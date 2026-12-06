@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **111** | 27 Nov 2026 | <a href="../../data/developers/AX.json">JSON</a> |
+| 🟡 Provisional | **111** | 28 Nov 2026 | <a href="../../data/developers/AX.json">JSON</a> |
 
 </div>
 
@@ -569,73 +569,73 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/0xAdlerauge"><img src="https://avatars.githubusercontent.com/u/258333195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAdlerauge"><b>0xAdlerauge</b></a><br><sub>&#64;0xAdlerauge</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>Åland Islands</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/akulavitoscaletta"><img src="https://avatars.githubusercontent.com/u/183422875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akulavitoscaletta"><b>akulavitoscaletta</b></a><br><sub>&#64;akulavitoscaletta</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Åland (AX)</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/jitendranagr"><img src="https://avatars.githubusercontent.com/u/10165797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jitendranagr"><b>jitendra nagar</b></a><br><sub>&#64;jitendranagr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Åland Islands</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/enderderedmind"><img src="https://avatars.githubusercontent.com/u/183205154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enderderedmind"><b>enderderedmind</b></a><br><sub>&#64;enderderedmind</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Åland Islands (AX)</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/lemondrdulitl"><img src="https://avatars.githubusercontent.com/u/181564914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemondrdulitl"><b>lemondrdulitl</b></a><br><sub>&#64;lemondrdulitl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Åland Islands (AX)</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/mathias-aland"><img src="https://avatars.githubusercontent.com/u/68813621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathias-aland"><b>Mathias Nyholm</b></a><br><sub>&#64;mathias-aland</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Åland</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/pixelspyblackwolf"><img src="https://avatars.githubusercontent.com/u/183292342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pixelspyblackwolf"><b>pixelspyblackwolf</b></a><br><sub>&#64;pixelspyblackwolf</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Åland (AX)</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/stafdannyocean"><img src="https://avatars.githubusercontent.com/u/183166019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stafdannyocean"><b>stafdannyocean</b></a><br><sub>&#64;stafdannyocean</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Åland (AX)</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/osjoholm"><img src="https://avatars.githubusercontent.com/u/26536962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osjoholm"><b>Oscar Sjöholm</b></a><br><sub>&#64;osjoholm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Åland</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/youngstermrgamefun"><img src="https://avatars.githubusercontent.com/u/183249507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youngstermrgamefun"><b>youngstermrgamefun</b></a><br><sub>&#64;youngstermrgamefun</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Åland Islands (AX)</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/0xAdlerauge"><img src="https://avatars.githubusercontent.com/u/258333195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAdlerauge"><b>0xAdlerauge</b></a><br><sub>&#64;0xAdlerauge</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Åland Islands</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

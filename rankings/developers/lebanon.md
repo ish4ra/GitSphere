@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **408** | 27 Nov 2026 | <a href="../../data/developers/LB.json">JSON</a> |
+| 🟡 Provisional | **408** | 28 Nov 2026 | <a href="../../data/developers/LB.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/SaraSoueidan"><img src="https://avatars.githubusercontent.com/u/2527933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaraSoueidan"><b>Sara Soueidan</b></a><br><sub>&#64;SaraSoueidan</sub></td>
-<td align="right"><b>4,405</b></td>
+<td align="right"><b>4,404</b></td>
 <td align="right">4</td>
 <td><sub>Lebanon</sub></td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Danyseifedine"><img src="https://avatars.githubusercontent.com/u/137558448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danyseifedine"><b>Dany Seifeddine</b></a><br><sub>&#64;Danyseifedine</sub></td>
-<td align="right"><b>1,163</b></td>
+<td align="right"><b>1,164</b></td>
 <td align="right">43</td>
 <td><sub>lebanon</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhaledSaeed18"><b>Khaled Saeed</b></a><br><sub>&#64;KhaledSaeed18</sub></td>
 <td align="right"><b>403</b></td>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/GaroK01"><img src="https://avatars.githubusercontent.com/u/64748704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaroK01"><b>Garo Kalfayan</b></a><br><sub>&#64;GaroK01</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">34</td>
 <td><sub>Lebanon</sub></td>
 </tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/hassanaboukhalil"><img src="https://avatars.githubusercontent.com/u/95862728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassanaboukhalil"><b>hassan abou khalil</b></a><br><sub>&#64;hassanaboukhalil</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">29</td>
 <td><sub>Lebanon</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/AmmarMohanna"><img src="https://avatars.githubusercontent.com/u/32446816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmmarMohanna"><b>Ammar Mohanna</b></a><br><sub>&#64;AmmarMohanna</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/HanaSabih"><img src="https://avatars.githubusercontent.com/u/18539318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HanaSabih"><b>Hana Sabih</b></a><br><sub>&#64;HanaSabih</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">46</td>
 <td><sub>Lebanon</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **385** | 27 Nov 2026 | <a href="../../data/developers/MC.json">JSON</a> |
+| 🟡 Provisional | **385** | 28 Nov 2026 | <a href="../../data/developers/MC.json">JSON</a> |
 
 </div>
 
@@ -1290,108 +1290,108 @@
 </tr>
 <tr>
 <td align="right">182</td>
+<td><a href="https://github.com/stepandinamoo"><img src="https://avatars.githubusercontent.com/u/146981045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepandinamoo"><b>stepandinamoo</b></a><br><sub>&#64;stepandinamoo</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Monako</sub></td>
+</tr>
+<tr>
+<td align="right">183</td>
 <td><a href="https://github.com/0kxs"><img src="https://avatars.githubusercontent.com/u/246989939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0kxs"><b>942</b></a><br><sub>&#64;0kxs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
+<td align="right">184</td>
 <td><a href="https://github.com/A12334AZE"><img src="https://avatars.githubusercontent.com/u/76694524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A12334AZE"><b>Akira Santhakumaran</b></a><br><sub>&#64;A12334AZE</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">184</td>
+<td align="right">185</td>
 <td><a href="https://github.com/andreacomplus"><img src="https://avatars.githubusercontent.com/u/104847670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreacomplus"><b>Andrea Bergamasco</b></a><br><sub>&#64;andreacomplus</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">186</td>
 <td><a href="https://github.com/anlexsky"><img src="https://avatars.githubusercontent.com/u/54996237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anlexsky"><b>Anna</b></a><br><sub>&#64;anlexsky</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">187</td>
 <td><a href="https://github.com/cbustori"><img src="https://avatars.githubusercontent.com/u/6593472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbustori"><b>Christophe B.</b></a><br><sub>&#64;cbustori</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monaco, Monte-Carlo</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">188</td>
 <td><a href="https://github.com/DrTataChacha"><img src="https://avatars.githubusercontent.com/u/70571926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrTataChacha"><b>Wacha</b></a><br><sub>&#64;DrTataChacha</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">189</td>
 <td><a href="https://github.com/hanoko-dsc"><img src="https://avatars.githubusercontent.com/u/140548526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanoko-dsc"><b>hxnk</b></a><br><sub>&#64;hanoko-dsc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
+<td align="right">190</td>
 <td><a href="https://github.com/marcopiccone"><img src="https://avatars.githubusercontent.com/u/43988005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcopiccone"><b>Marco</b></a><br><sub>&#64;marcopiccone</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">190</td>
+<td align="right">191</td>
 <td><a href="https://github.com/nasmo"><img src="https://avatars.githubusercontent.com/u/20043493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nasmo"><b>Frederic Monasse</b></a><br><sub>&#64;nasmo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">191</td>
+<td align="right">192</td>
 <td><a href="https://github.com/PEE3PLEER"><img src="https://avatars.githubusercontent.com/u/253547783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PEE3PLEER"><b>Pee3player</b></a><br><sub>&#64;PEE3PLEER</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monte-Carlo, Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">192</td>
+<td align="right">193</td>
 <td><a href="https://github.com/playoutsideplay"><img src="https://avatars.githubusercontent.com/u/34031646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/playoutsideplay"><b>playoutsideplay</b></a><br><sub>&#64;playoutsideplay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">193</td>
+<td align="right">194</td>
 <td><a href="https://github.com/sailor6416"><img src="https://avatars.githubusercontent.com/u/96578844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sailor6416"><b>sailor6416</b></a><br><sub>&#64;sailor6416</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>monaco planet</sub></td>
 </tr>
 <tr>
-<td align="right">194</td>
+<td align="right">195</td>
 <td><a href="https://github.com/sentissi"><img src="https://avatars.githubusercontent.com/u/10288294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sentissi"><b>sentissi aziz</b></a><br><sub>&#64;sentissi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>monaco</sub></td>
 </tr>
 <tr>
-<td align="right">195</td>
+<td align="right">196</td>
 <td><a href="https://github.com/snichini"><img src="https://avatars.githubusercontent.com/u/1984452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snichini"><b>Stanislas Nichini</b></a><br><sub>&#64;snichini</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
-</tr>
-<tr>
-<td align="right">196</td>
-<td><a href="https://github.com/stepandinamoo"><img src="https://avatars.githubusercontent.com/u/146981045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepandinamoo"><b>stepandinamoo</b></a><br><sub>&#64;stepandinamoo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Monako</sub></td>
 </tr>
 <tr>
 <td align="right">197</td>
@@ -2725,7 +2725,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 385 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 10 of 23 in round 1.
+- **Location discovery:** term 13 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

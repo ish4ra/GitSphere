@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/HU.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/HU.json">JSON</a> |
 
 </div>
 
@@ -73,15 +73,15 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/Online3DViewer"><b>kovacsv/Online3DViewer</b></a><br><sub>A solution to visualize and explore 3D models in your browser.</sub></td>
-<td align="right"><b>3,783</b></td>
-<td align="right">791</td>
+<td align="right"><b>3,788</b></td>
+<td align="right">789</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/garmin-grafana"><b>arpanghosh8453/garmin-grafana</b></a><br><sub>A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long…</sub></td>
-<td align="right"><b>3,569</b></td>
-<td align="right">245</td>
+<td align="right"><b>3,572</b></td>
+<td align="right">248</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nxrighthere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nxrighthere/UnrealCLR"><b>nxrighthere/UnrealCLR</b></a><br><sub>Unreal Engine .NET 6 integration</sub></td>
-<td align="right"><b>3,304</b></td>
+<td align="right"><b>3,303</b></td>
 <td align="right">249</td>
 <td>C#</td>
 </tr>
@@ -108,15 +108,15 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/ags"><b>Aylur/ags</b></a><br><sub>Scaffolding CLI for Astal+Gnim</sub></td>
-<td align="right"><b>3,120</b></td>
+<td align="right"><b>3,122</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/dotfiles"><b>Aylur/dotfiles</b></a><br><sub>My personal config files</sub></td>
-<td align="right"><b>3,098</b></td>
-<td align="right">138</td>
+<td align="right"><b>3,099</b></td>
+<td align="right">136</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -130,20 +130,20 @@
 <td align="right">16</td>
 <td><img src="https://github.com/icebob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icebob/vue-express-mongo-boilerplate"><b>icebob/vue-express-mongo-boilerplate</b></a> <sub>archived</sub><br><sub>:star: MEVN Full stack JS web app boilerplate with NodeJS, Express, Mongo and VueJS</sub></td>
 <td align="right"><b>2,818</b></td>
-<td align="right">719</td>
+<td align="right">717</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Sun-Valley-ttk-theme"><b>rdbende/Sun-Valley-ttk-theme</b></a><br><sub>A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨</sub></td>
-<td align="right"><b>2,584</b></td>
+<td align="right"><b>2,585</b></td>
 <td align="right">128</td>
 <td>Tcl</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/team-supercharge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/team-supercharge/ShimmerLayout"><b>team-supercharge/ShimmerLayout</b></a><br><sub>DEPRECATED - Memory efficient shimmering effect for Android applications by Supercharge.</sub></td>
-<td align="right"><b>2,504</b></td>
+<td align="right"><b>2,503</b></td>
 <td align="right">278</td>
 <td>Java</td>
 </tr>
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/syslog-ng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syslog-ng/syslog-ng"><b>syslog-ng/syslog-ng</b></a><br><sub>syslog-ng is an enhanced log daemon, supporting a wide range of input and output methods: syslog, unstructured text, qu…</sub></td>
 <td align="right"><b>2,388</b></td>
-<td align="right">511</td>
+<td align="right">513</td>
 <td>C</td>
 </tr>
 <tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mmatyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmatyas/pegasus-frontend"><b>mmatyas/pegasus-frontend</b></a><br><sub>A cross platform, customizable graphical frontend for launching emulators and managing your game collection.</sub></td>
-<td align="right"><b>1,945</b></td>
+<td align="right"><b>1,948</b></td>
 <td align="right">183</td>
 <td>C++</td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/dyrector-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dyrector-io/dyrectorio"><b>dyrector-io/dyrectorio</b></a><br><sub>dyrector.io is a self-hosted continuous delivery &amp; deployment platform with version management.</sub></td>
-<td align="right"><b>1,844</b></td>
+<td align="right"><b>1,842</b></td>
 <td align="right">130</td>
 <td>TypeScript</td>
 </tr>
@@ -213,22 +213,22 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Hiflylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiflylabs/awesome-dbt"><b>Hiflylabs/awesome-dbt</b></a><br><sub>A curated list of awesome dbt resources</sub></td>
-<td align="right"><b>1,759</b></td>
-<td align="right">200</td>
+<td align="right"><b>1,758</b></td>
+<td align="right">201</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/gs00s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gs00s/awesome-vue-3"><b>gs00s/awesome-vue-3</b></a><br><sub>A curated list of awesome things related to Vue 3</sub></td>
-<td align="right"><b>1,646</b></td>
+<td align="right"><b>1,645</b></td>
 <td align="right">194</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/open-dronelog"><b>arpanghosh8453/open-dronelog</b></a><br><sub>Drone Log analyzer: A high-performance universal dashboard application for organizing and analyzing DJI/Litchi flight l…</sub></td>
-<td align="right"><b>1,609</b></td>
-<td align="right">225</td>
+<td align="right"><b>1,613</b></td>
+<td align="right">226</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/banzaicloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banzaicloud/pipeline"><b>banzaicloud/pipeline</b></a><br><sub>Banzai Cloud Pipeline is a solution-oriented application platform which allows enterprises to develop, deploy and secur…</sub></td>
-<td align="right"><b>1,499</b></td>
+<td align="right"><b>1,498</b></td>
 <td align="right">163</td>
 <td>Go</td>
 </tr>

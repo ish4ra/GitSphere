@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/SK.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/SK.json">JSON</a> |
 
 </div>
 
@@ -59,28 +59,28 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Gallery"><b>SimpleMobileTools/Simple-Gallery</b></a><br><sub>A premium app for managing and editing your photos, videos, GIFs without ads</sub></td>
-<td align="right"><b>4,036</b></td>
+<td align="right"><b>4,034</b></td>
 <td align="right">808</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nem0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nem0/LumixEngine"><b>nem0/LumixEngine</b></a><br><sub>3D C++ Game Engine - yet another open source game engine</sub></td>
-<td align="right"><b>3,920</b></td>
-<td align="right">449</td>
+<td align="right"><b>3,923</b></td>
+<td align="right">448</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Calendar"><b>SimpleMobileTools/Simple-Calendar</b></a><br><sub>A simple calendar with events, tasks, customizable colors, widgets and no ads.</sub></td>
-<td align="right"><b>3,651</b></td>
+<td align="right"><b>3,649</b></td>
 <td align="right">1,158</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/tomasklaen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasklaen/uosc"><b>tomasklaen/uosc</b></a><br><sub>Feature-rich minimalist proximity-based UI for MPV player.</sub></td>
-<td align="right"><b>3,547</b></td>
+<td align="right"><b>3,553</b></td>
 <td align="right">121</td>
 <td>Lua</td>
 </tr>
@@ -88,29 +88,29 @@
 <td align="right">10</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/paths-filter"><b>dorny/paths-filter</b></a><br><sub>Conditionally run actions based on files modified by PR, feature branch or pushed commits</sub></td>
 <td align="right"><b>3,414</b></td>
-<td align="right">397</td>
+<td align="right">396</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/darsain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darsain/sly"><b>darsain/sly</b></a><br><sub>JavaScript library for one-directional scrolling with item based navigation support.</sub></td>
-<td align="right"><b>2,829</b></td>
+<td align="right"><b>2,828</b></td>
 <td align="right">477</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/HomeAssistant-Tapo-Control"><b>JurajNyiri/HomeAssistant-Tapo-Control</b></a><br><sub>Control for Tapo cameras as a Home Assistant component</sub></td>
+<td align="right"><b>2,089</b></td>
+<td align="right">174</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/michalmalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michalmalik/linux-re-101"><b>michalmalik/linux-re-101</b></a><br><sub>A collection of resources for linux reverse engineering</sub></td>
 <td align="right"><b>2,085</b></td>
 <td align="right">366</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/HomeAssistant-Tapo-Control"><b>JurajNyiri/HomeAssistant-Tapo-Control</b></a><br><sub>Control for Tapo cameras as a Home Assistant component</sub></td>
-<td align="right"><b>2,085</b></td>
-<td align="right">173</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/Learn-by-projects"><b>ckissi/Learn-by-projects</b></a><br><sub>Programming tutorials for C, C#, Python, Javascript, Typescript, React, Go, HTML/CSS, Java. PHP and more</sub></td>
-<td align="right"><b>1,670</b></td>
+<td align="right"><b>1,669</b></td>
 <td align="right">192</td>
 <td>—</td>
 </tr>
@@ -452,7 +452,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
 <td align="right"><b>502</b></td>
-<td align="right">108</td>
+<td align="right">107</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -493,8 +493,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
-<td align="right"><b>484</b></td>
-<td align="right">44</td>
+<td align="right"><b>486</b></td>
+<td align="right">46</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -507,14 +507,14 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/z00m128.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z00m128/sjasmplus"><b>z00m128/sjasmplus</b></a><br><sub>Command-line cross-compiler of assembly language for Z80 CPU.</sub></td>
-<td align="right"><b>473</b></td>
+<td align="right"><b>475</b></td>
 <td align="right">72</td>
 <td>Assembly</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/responsive-html-email-templates"><b>ckissi/responsive-html-email-templates</b></a><br><sub>Collection of Free responsive HTML templates for Startups</sub></td>
-<td align="right"><b>461</b></td>
+<td align="right"><b>460</b></td>
 <td align="right">107</td>
 <td>HTML</td>
 </tr>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/RobiNN1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobiNN1/phpCacheAdmin"><b>RobiNN1/phpCacheAdmin</b></a><br><sub>Web GUI for managing Redis, Memcached, APCu, OPCache and Realpath with data management.</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">20</td>
 <td>PHP</td>
 </tr>
@@ -555,17 +555,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/Electry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Electry/VitaGrafix"><b>Electry/VitaGrafix</b></a><br><sub>VitaGrafix - taiHEN plugin that allows you to change resolution and FPS cap of PS Vita games</sub></td>
+<td align="right"><b>449</b></td>
+<td align="right">25</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/examples"><b>totaljs/examples</b></a><br><sub>Total.js examples</sub></td>
 <td align="right"><b>448</b></td>
 <td align="right">290</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/Electry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Electry/VitaGrafix"><b>Electry/VitaGrafix</b></a><br><sub>VitaGrafix - taiHEN plugin that allows you to change resolution and FPS cap of PS Vita games</sub></td>
-<td align="right"><b>448</b></td>
-<td align="right">25</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/yanokusnir-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanokusnir-ai/one-node-flux-2-klein"><b>yanokusnir-ai/one-node-flux-2-klein</b></a><br><sub>ComfyUI custom node for Flux 2 Klein: image generation, image editing, inpainting, outpainting, faceswap and more. All…</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">32</td>
 <td>JavaScript</td>
 </tr>

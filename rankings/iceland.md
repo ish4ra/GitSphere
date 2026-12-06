@@ -52,22 +52,22 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/EhViewer-NekoInverter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EhViewer-NekoInverter/EhViewer"><b>EhViewer-NekoInverter/EhViewer</b></a><br><sub>🥥 A fork of EhViewer, feature requests are not accepted. Forked from https://gitlab.com/NekoInverter/EhViewer</sub></td>
-<td align="right"><b>3,851</b></td>
+<td align="right"><b>3,860</b></td>
 <td align="right">178</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/sveinbjornt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sveinbjornt/Platypus"><b>sveinbjornt/Platypus</b></a><br><sub>Create native macOS applications from command line scripts.</sub></td>
-<td align="right"><b>3,465</b></td>
+<td align="right"><b>3,467</b></td>
 <td align="right">200</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/AlphaGPT"><b>imbue-bit/AlphaGPT</b></a><br><sub>基于深度强化学习的开源自动因子工厂。</sub></td>
-<td align="right"><b>3,302</b></td>
-<td align="right">3,218</td>
+<td align="right"><b>3,311</b></td>
+<td align="right">3,228</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -87,21 +87,21 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/technomancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technomancy/emacs-starter-kit"><b>technomancy/emacs-starter-kit</b></a> <sub>archived</sub><br><sub>&#91;ARCHIVED&#93; this is ancient history</sub></td>
-<td align="right"><b>2,842</b></td>
+<td align="right"><b>2,841</b></td>
 <td align="right">859</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/HermannBjorgvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HermannBjorgvin/Clawdmeter"><b>HermannBjorgvin/Clawdmeter</b></a><br><sub>ESP32 display that shows you your Claude Code usage</sub></td>
-<td align="right"><b>2,391</b></td>
-<td align="right">425</td>
+<td align="right"><b>2,397</b></td>
+<td align="right">430</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/einaregilsson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/einaregilsson/Redirector"><b>einaregilsson/Redirector</b></a><br><sub>Browser extension (Firefox, Chrome, Opera, Edge) to redirect urls based on regex patterns, like a client side mod&#95;rewri…</sub></td>
-<td align="right"><b>2,111</b></td>
+<td align="right"><b>2,112</b></td>
 <td align="right">200</td>
 <td>JavaScript</td>
 </tr>
@@ -283,8 +283,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/carbonengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carbonengine/trinity"><b>carbonengine/trinity</b></a><br><sub>Rendering engine for the Carbon Game Engine</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">87</td>
+<td align="right"><b>490</b></td>
+<td align="right">89</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/LSafer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LSafer/edgeseek"><b>LSafer/edgeseek</b></a><br><sub>The Source Code of Edge Seek</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>443</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -332,14 +332,14 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/Mr-Bossman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mr-Bossman/pi-pico2-linux"><b>Mr-Bossman/pi-pico2-linux</b></a><br><sub>RISC-V linux on the raspberry pi pico 2</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">42</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/frontend-v2"><b>penguin-statistics/frontend-v2</b></a><br><sub>The frontend of the Penguin Statistics website.</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">55</td>
 <td>Vue</td>
 </tr>
@@ -570,15 +570,15 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/backend"><b>penguin-statistics/backend</b></a> <sub>archived</sub><br><sub>Penguin Statistics backend.</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">51</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/carbonengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carbonengine/destiny"><b>carbonengine/destiny</b></a><br><sub>Core game world simulation engine for MMOs whose titles start with Eve.</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">57</td>
+<td align="right"><b>228</b></td>
+<td align="right">59</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -641,7 +641,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/klimeryk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klimeryk/recalendar"><b>klimeryk/recalendar</b></a> <sub>archived</sub><br><sub>ReCalendar - highly customizable calendar for ReMarkable tablets</sub></td>
 <td align="right"><b>214</b></td>
-<td align="right">23</td>
+<td align="right">22</td>
 <td>PHP</td>
 </tr>
 <tr>

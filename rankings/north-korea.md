@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 03 Dec 2026 | <a href="../data/KP.json">JSON</a> |
+| 🟡 Provisional | **11** | 04 Dec 2026 | <a href="../data/KP.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/Wristkey"><b>0x4f53/Wristkey</b></a><br><sub>A free and open-source 2FA app for smartwatches.</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -91,6 +91,13 @@
 <td align="right">67</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/zhuchangwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhuchangwu/large-file-upload"><b>zhuchangwu/large-file-upload</b></a><br><sub>大文件切片上传、断点续传、秒传、vue golang large-file-upload</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">31</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +106,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 157 stars; 10 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 107 stars; 11 attributed candidates are tracked.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

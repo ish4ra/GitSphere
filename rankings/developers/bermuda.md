@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **275** | 27 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
+| 🟡 Provisional | **275** | 28 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/raggi"><img src="https://avatars.githubusercontent.com/u/348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raggi"><b>James Tucker</b></a><br><sub>&#64;raggi</sub></td>
-<td align="right"><b>909</b></td>
+<td align="right"><b>911</b></td>
 <td align="right">206</td>
 <td><sub>California or Bermuda</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/Vaibhav-S-Gowda"><img src="https://avatars.githubusercontent.com/u/162559841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaibhav-S-Gowda"><b>Vaibhav S Gowda</b></a><br><sub>&#64;Vaibhav-S-Gowda</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/cj13579"><img src="https://avatars.githubusercontent.com/u/1965454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cj13579"><b>Christopher Blake</b></a><br><sub>&#64;cj13579</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Hamilton, Bermuda</sub></td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/Coder-God2901"><img src="https://avatars.githubusercontent.com/u/159409199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coder-God2901"><b>Akshat Jain</b></a><br><sub>&#64;Coder-God2901</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
@@ -1038,122 +1038,122 @@
 </tr>
 <tr>
 <td align="right">146</td>
-<td><a href="https://github.com/lp4ever"><img src="https://avatars.githubusercontent.com/u/13710398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lp4ever"><b>Adrian Lodge</b></a><br><sub>&#64;lp4ever</sub></td>
+<td><a href="https://github.com/louie1066"><img src="https://avatars.githubusercontent.com/u/25401331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louie1066"><b>Mark N</b></a><br><sub>&#64;louie1066</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
 <td align="right">147</td>
+<td><a href="https://github.com/lp4ever"><img src="https://avatars.githubusercontent.com/u/13710398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lp4ever"><b>Adrian Lodge</b></a><br><sub>&#64;lp4ever</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Bermuda</sub></td>
+</tr>
+<tr>
+<td align="right">148</td>
 <td><a href="https://github.com/REHAN2791"><img src="https://avatars.githubusercontent.com/u/219696751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/REHAN2791"><b>Brother Rehan</b></a><br><sub>&#64;REHAN2791</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bermuda way</sub></td>
 </tr>
 <tr>
-<td align="right">148</td>
+<td align="right">149</td>
 <td><a href="https://github.com/TopShelfTech"><img src="https://avatars.githubusercontent.com/u/6362202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TopShelfTech"><b>Harry Matthie</b></a><br><sub>&#64;TopShelfTech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">149</td>
+<td align="right">150</td>
 <td><a href="https://github.com/Yulia751"><img src="https://avatars.githubusercontent.com/u/48765928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yulia751"><b>Yulia</b></a><br><sub>&#64;Yulia751</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Hamilton, Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">151</td>
 <td><a href="https://github.com/cpchew98"><img src="https://avatars.githubusercontent.com/u/71358226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpchew98"><b>Coral Chew</b></a><br><sub>&#64;cpchew98</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><a href="https://github.com/Jaire1099"><img src="https://avatars.githubusercontent.com/u/22870068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jaire1099"><b>Jaire</b></a><br><sub>&#64;Jaire1099</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/werdavpapeno"><img src="https://avatars.githubusercontent.com/u/248058592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/werdavpapeno"><b>werdavpapeno</b></a><br><sub>&#64;werdavpapeno</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Hamilton, Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/albertfracea"><img src="https://avatars.githubusercontent.com/u/252498584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertfracea"><b>Alberto</b></a><br><sub>&#64;albertfracea</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/amalhashim"><img src="https://avatars.githubusercontent.com/u/21140688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amalhashim"><b>Amal Hashim</b></a><br><sub>&#64;amalhashim</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><a href="https://github.com/assiniboine-james"><img src="https://avatars.githubusercontent.com/u/231912099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assiniboine-james"><b>James</b></a><br><sub>&#64;assiniboine-james</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">157</td>
 <td><a href="https://github.com/AtanoKSi"><img src="https://avatars.githubusercontent.com/u/36384891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtanoKSi"><b>AtanoK Si</b></a><br><sub>&#64;AtanoKSi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">158</td>
 <td><a href="https://github.com/BWalbaum"><img src="https://avatars.githubusercontent.com/u/62865611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BWalbaum"><b>Britt</b></a><br><sub>&#64;BWalbaum</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">159</td>
 <td><a href="https://github.com/CasaDosAcoresBDA"><img src="https://avatars.githubusercontent.com/u/22644668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CasaDosAcoresBDA"><b>Casa dos Açores da Bermuda</b></a><br><sub>&#64;CasaDosAcoresBDA</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">160</td>
 <td><a href="https://github.com/galhals"><img src="https://avatars.githubusercontent.com/u/43718755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galhals"><b>galhals</b></a><br><sub>&#64;galhals</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">161</td>
 <td><a href="https://github.com/hrogers-psilabs"><img src="https://avatars.githubusercontent.com/u/146990980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrogers-psilabs"><b>Huw Rogers</b></a><br><sub>&#64;hrogers-psilabs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><a href="https://github.com/Hydroly"><img src="https://avatars.githubusercontent.com/u/110173202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hydroly"><b>CodeChevalier</b></a><br><sub>&#64;Hydroly</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bermuda Triangle</sub></td>
-</tr>
-<tr>
-<td align="right">162</td>
-<td><a href="https://github.com/louie1066"><img src="https://avatars.githubusercontent.com/u/25401331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louie1066"><b>Mark N</b></a><br><sub>&#64;louie1066</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bermuda</sub></td>
 </tr>
 <tr>
 <td align="right">163</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 03 Dec 2026 | <a href="../data/PY.json">JSON</a> |
+| 🟡 Provisional | **31** | 04 Dec 2026 | <a href="../data/PY.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/Flatseal"><b>tchx84/Flatseal</b></a><br><sub>Manage Flatpak permissions</sub></td>
-<td align="right"><b>1,832</b></td>
-<td align="right">119</td>
+<td align="right"><b>1,835</b></td>
+<td align="right">120</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -231,6 +231,13 @@
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/Portfolio"><b>tchx84/Portfolio</b></a><br><sub>A minimalist file manager for those who want to use Linux mobile devices.</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">30</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -239,8 +246,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 112 stars; 30 attributed candidates are tracked.
-- 44 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 107 stars; 31 attributed candidates are tracked.
+- 38 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

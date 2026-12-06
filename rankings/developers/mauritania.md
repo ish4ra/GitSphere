@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **365** | 27 Nov 2026 | <a href="../../data/developers/MR.json">JSON</a> |
+| 🟡 Provisional | **365** | 28 Nov 2026 | <a href="../../data/developers/MR.json">JSON</a> |
 
 </div>
 
@@ -508,7 +508,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/medsalime66-dev"><img src="https://avatars.githubusercontent.com/u/242865094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsalime66-dev"><b>medsalime</b></a><br><sub>&#64;medsalime66-dev</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><sub>mauritanie</sub></td>
 </tr>
 <tr>
@@ -1157,38 +1157,38 @@
 </tr>
 <tr>
 <td align="right">163</td>
+<td><a href="https://github.com/bablaye786-star"><img src="https://avatars.githubusercontent.com/u/258024599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bablaye786-star"><b>Husein Ba</b></a><br><sub>&#64;bablaye786-star</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td><sub>Mauritanie</sub></td>
+</tr>
+<tr>
+<td align="right">164</td>
 <td><a href="https://github.com/Cheikh12345"><img src="https://avatars.githubusercontent.com/u/163619286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cheikh12345"><b>Cheikh El Atigh</b></a><br><sub>&#64;Cheikh12345</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>MAURITANIE</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><a href="https://github.com/elhadjmohamedou"><img src="https://avatars.githubusercontent.com/u/181276582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhadjmohamedou"><b>El Hadj MOHAMEDOU</b></a><br><sub>&#64;elhadjmohamedou</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Nouakchott, Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><a href="https://github.com/lekbar"><img src="https://avatars.githubusercontent.com/u/32360056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lekbar"><b>&#64;lekbar</b></a><br><sub>&#64;lekbar</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
+<td align="right">167</td>
 <td><a href="https://github.com/x8d3959689"><img src="https://avatars.githubusercontent.com/u/124505754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x8d3959689"><b>أمنة</b></a><br><sub>&#64;x8d3959689</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">167</td>
-<td><a href="https://github.com/bablaye786-star"><img src="https://avatars.githubusercontent.com/u/258024599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bablaye786-star"><b>Husein Ba</b></a><br><sub>&#64;bablaye786-star</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
 <td align="right">168</td>
@@ -2102,24 +2102,24 @@
 </tr>
 <tr>
 <td align="right">298</td>
+<td><a href="https://github.com/medlemin07"><img src="https://avatars.githubusercontent.com/u/205604334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medlemin07"><b>mohamed Lemin sidaty</b></a><br><sub>&#64;medlemin07</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Mauritanie</sub></td>
+</tr>
+<tr>
+<td align="right">299</td>
 <td><a href="https://github.com/Mohamedniane"><img src="https://avatars.githubusercontent.com/u/31810680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamedniane"><b>Niane Mohamed Youssouf</b></a><br><sub>&#64;Mohamedniane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">299</td>
+<td align="right">300</td>
 <td><a href="https://github.com/mayssamaryan-a11y"><img src="https://avatars.githubusercontent.com/u/259427961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayssamaryan-a11y"><b>Maysam</b></a><br><sub>&#64;mayssamaryan-a11y</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">300</td>
-<td><a href="https://github.com/medlemin07"><img src="https://avatars.githubusercontent.com/u/205604334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medlemin07"><b>mohamed Lemin sidaty</b></a><br><sub>&#64;medlemin07</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
 <td align="right">301</td>
@@ -2137,66 +2137,66 @@
 </tr>
 <tr>
 <td align="right">303</td>
-<td><a href="https://github.com/Sidi04"><img src="https://avatars.githubusercontent.com/u/243546381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sidi04"><b>Sidi Sarr</b></a><br><sub>&#64;Sidi04</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Mauritanie</sub></td>
-</tr>
-<tr>
-<td align="right">304</td>
 <td><a href="https://github.com/abdellahi-beirouck"><img src="https://avatars.githubusercontent.com/u/337357651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdellahi-beirouck"><b>Abdellahi Beirouck</b></a><br><sub>&#64;abdellahi-beirouck</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">305</td>
+<td align="right">304</td>
 <td><a href="https://github.com/ahmadtelmoudi"><img src="https://avatars.githubusercontent.com/u/277902231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadtelmoudi"><b>Ahmad Telmoudi</b></a><br><sub>&#64;ahmadtelmoudi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nouakchott, Mauritania (Open to Remote)</sub></td>
 </tr>
 <tr>
-<td align="right">306</td>
+<td align="right">305</td>
 <td><a href="https://github.com/akmohammedk"><img src="https://avatars.githubusercontent.com/u/210249999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akmohammedk"><b>Mohammed</b></a><br><sub>&#64;akmohammedk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">307</td>
+<td align="right">306</td>
 <td><a href="https://github.com/bouhayac-hub"><img src="https://avatars.githubusercontent.com/u/327556636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bouhayac-hub"><b>bouhayac-hub</b></a><br><sub>&#64;bouhayac-hub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Adel Bagrou / Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">308</td>
+<td align="right">307</td>
 <td><a href="https://github.com/boullahmgy"><img src="https://avatars.githubusercontent.com/u/214557903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boullahmgy"><b>Boullah Mogaya</b></a><br><sub>&#64;boullahmgy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">309</td>
+<td align="right">308</td>
 <td><a href="https://github.com/brahimakhlil-collab"><img src="https://avatars.githubusercontent.com/u/264134043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brahimakhlil-collab"><b>Brahim Khlil</b></a><br><sub>&#64;brahimakhlil-collab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">310</td>
+<td align="right">309</td>
 <td><a href="https://github.com/diackm23-hue"><img src="https://avatars.githubusercontent.com/u/235921129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diackm23-hue"><b>Mamadou Diack</b></a><br><sub>&#64;diackm23-hue</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Nouakchott, Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">311</td>
+<td align="right">310</td>
 <td><a href="https://github.com/lmahaman"><img src="https://avatars.githubusercontent.com/u/284950824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmahaman"><b>Lalla Mahaman</b></a><br><sub>&#64;lmahaman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">311</td>
+<td><a href="https://github.com/oumelmouminine39-sys"><img src="https://avatars.githubusercontent.com/u/249592217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oumelmouminine39-sys"><b>oum-elmouminine</b></a><br><sub>&#64;oumelmouminine39-sys</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Nouakchott , Mauritanie</sub></td>
 </tr>
 <tr>
 <td align="right">312</td>
@@ -2291,241 +2291,241 @@
 </tr>
 <tr>
 <td align="right">325</td>
+<td><a href="https://github.com/Sidi04"><img src="https://avatars.githubusercontent.com/u/243546381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sidi04"><b>Sidi Sarr</b></a><br><sub>&#64;Sidi04</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Mauritanie</sub></td>
+</tr>
+<tr>
+<td align="right">326</td>
 <td><a href="https://github.com/Solutionstechinnovantes"><img src="https://avatars.githubusercontent.com/u/170329622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Solutionstechinnovantes"><b>STI</b></a><br><sub>&#64;Solutionstechinnovantes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Nouakchott, mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">326</td>
+<td align="right">327</td>
 <td><a href="https://github.com/tahirmed2003"><img src="https://avatars.githubusercontent.com/u/217124392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tahirmed2003"><b>Tahir</b></a><br><sub>&#64;tahirmed2003</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">327</td>
+<td align="right">328</td>
 <td><a href="https://github.com/Tidjani1"><img src="https://avatars.githubusercontent.com/u/167400899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tidjani1"><b>Tidjani NGAIDE</b></a><br><sub>&#64;Tidjani1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mauritania Nouakchott</sub></td>
 </tr>
 <tr>
-<td align="right">328</td>
+<td align="right">329</td>
 <td><a href="https://github.com/Welsidina"><img src="https://avatars.githubusercontent.com/u/142787246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Welsidina"><b>TB&#95;7</b></a><br><sub>&#64;Welsidina</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">329</td>
+<td align="right">330</td>
 <td><a href="https://github.com/abdullahmedvallbouka"><img src="https://avatars.githubusercontent.com/u/239435299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullahmedvallbouka"><b>Abdullah Bouka</b></a><br><sub>&#64;abdullahmedvallbouka</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">330</td>
+<td align="right">331</td>
 <td><a href="https://github.com/Abidine6280"><img src="https://avatars.githubusercontent.com/u/289180070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abidine6280"><b>Abdine Mohamed Abdallahi El Mounir</b></a><br><sub>&#64;Abidine6280</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">331</td>
+<td align="right">332</td>
 <td><a href="https://github.com/abidine95"><img src="https://avatars.githubusercontent.com/u/28447683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abidine95"><b>Abidine Vall</b></a><br><sub>&#64;abidine95</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">332</td>
+<td align="right">333</td>
 <td><a href="https://github.com/ABOUBEKRINE-SIDIGH-ABDALLAHI"><img src="https://avatars.githubusercontent.com/u/246083772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABOUBEKRINE-SIDIGH-ABDALLAHI"><b>ABOUBEKRINE SIDIGH ABDALLAHI</b></a><br><sub>&#64;ABOUBEKRINE-SIDIGH-ABDALLAHI</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">333</td>
+<td align="right">334</td>
 <td><a href="https://github.com/ahmedabdelmaleck222"><img src="https://avatars.githubusercontent.com/u/298899100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedabdelmaleck222"><b>Ahmed Abd El Maleck</b></a><br><sub>&#64;ahmedabdelmaleck222</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">334</td>
+<td align="right">335</td>
 <td><a href="https://github.com/Ahmedhmety"><img src="https://avatars.githubusercontent.com/u/158834926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmedhmety"><b>Ahmedhmety</b></a><br><sub>&#64;Ahmedhmety</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouakchott, Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">335</td>
+<td align="right">336</td>
 <td><a href="https://github.com/aisnmauritania"><img src="https://avatars.githubusercontent.com/u/319620355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aisnmauritania"><b>AISN Mauritania</b></a><br><sub>&#64;aisnmauritania</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">336</td>
+<td align="right">337</td>
 <td><a href="https://github.com/alimoftah"><img src="https://avatars.githubusercontent.com/u/304121433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alimoftah"><b>Ali mohamed</b></a><br><sub>&#64;alimoftah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">337</td>
+<td align="right">338</td>
 <td><a href="https://github.com/aomarj"><img src="https://avatars.githubusercontent.com/u/207484572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aomarj"><b>Alpha omar jallow</b></a><br><sub>&#64;aomarj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">338</td>
+<td align="right">339</td>
 <td><a href="https://github.com/Arzh1t3ct"><img src="https://avatars.githubusercontent.com/u/252432894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arzh1t3ct"><b>private user</b></a><br><sub>&#64;Arzh1t3ct</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">339</td>
+<td align="right">340</td>
 <td><a href="https://github.com/btijane-rgb"><img src="https://avatars.githubusercontent.com/u/232686593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/btijane-rgb"><b>Tijane</b></a><br><sub>&#64;btijane-rgb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">340</td>
+<td align="right">341</td>
 <td><a href="https://github.com/DedeAhmedou"><img src="https://avatars.githubusercontent.com/u/130937078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DedeAhmedou"><b>DdSA</b></a><br><sub>&#64;DedeAhmedou</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">341</td>
+<td align="right">342</td>
 <td><a href="https://github.com/DedouEhtmani"><img src="https://avatars.githubusercontent.com/u/191737781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DedouEhtmani"><b>Dadou</b></a><br><sub>&#64;DedouEhtmani</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>223R+G39، نواكشوط، موريتانيا</sub></td>
 </tr>
 <tr>
-<td align="right">342</td>
+<td align="right">343</td>
 <td><a href="https://github.com/Dexter-crypto-cpu"><img src="https://avatars.githubusercontent.com/u/187660125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dexter-crypto-cpu"><b>Mohamed Abdellahi AMAH</b></a><br><sub>&#64;Dexter-crypto-cpu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">343</td>
+<td align="right">344</td>
 <td><a href="https://github.com/elhajekhery-collab"><img src="https://avatars.githubusercontent.com/u/312028845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhajekhery-collab"><b>Khairy Mohamed Ahmed kheiry</b></a><br><sub>&#64;elhajekhery-collab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>nouakchot,mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">344</td>
+<td align="right">345</td>
 <td><a href="https://github.com/ets-sadighpcg"><img src="https://avatars.githubusercontent.com/u/217978651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ets-sadighpcg"><b>Ets-Sadigh PCG for Import &amp; Export</b></a><br><sub>&#64;ets-sadighpcg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">345</td>
+<td align="right">346</td>
 <td><a href="https://github.com/Hussain02-mhd"><img src="https://avatars.githubusercontent.com/u/216386681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hussain02-mhd"><b>Hussain Mehdi</b></a><br><sub>&#64;Hussain02-mhd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">346</td>
+<td align="right">347</td>
 <td><a href="https://github.com/JetBlackBlaster"><img src="https://avatars.githubusercontent.com/u/251465169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JetBlackBlaster"><b>JetBlackBlaster</b></a><br><sub>&#64;JetBlackBlaster</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">347</td>
+<td align="right">348</td>
 <td><a href="https://github.com/kamel-mr"><img src="https://avatars.githubusercontent.com/u/299881072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamel-mr"><b>Kamel</b></a><br><sub>&#64;kamel-mr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">348</td>
+<td align="right">349</td>
 <td><a href="https://github.com/kerpotay"><img src="https://avatars.githubusercontent.com/u/207629268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerpotay"><b>Eminoullah Youba HAWBETT</b></a><br><sub>&#64;kerpotay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouakchott, Mauritania.</sub></td>
 </tr>
 <tr>
-<td align="right">349</td>
+<td align="right">350</td>
 <td><a href="https://github.com/leminhub"><img src="https://avatars.githubusercontent.com/u/209626492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leminhub"><b>electro</b></a><br><sub>&#64;leminhub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania 🇲🇷</sub></td>
 </tr>
 <tr>
-<td align="right">350</td>
+<td align="right">351</td>
 <td><a href="https://github.com/mleiwih"><img src="https://avatars.githubusercontent.com/u/226742613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mleiwih"><b>Alioun</b></a><br><sub>&#64;mleiwih</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">351</td>
+<td align="right">352</td>
 <td><a href="https://github.com/MMMAURITEL"><img src="https://avatars.githubusercontent.com/u/229732346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MMMAURITEL"><b>MM Mauritel</b></a><br><sub>&#64;MMMAURITEL</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">352</td>
+<td align="right">353</td>
 <td><a href="https://github.com/MOBABIYE"><img src="https://avatars.githubusercontent.com/u/50532791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MOBABIYE"><b>Mohamed Ahmed Saleh</b></a><br><sub>&#64;MOBABIYE</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">353</td>
+<td align="right">354</td>
 <td><a href="https://github.com/mohamedou-dade"><img src="https://avatars.githubusercontent.com/u/263697026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedou-dade"><b>Mohamedou Dade</b></a><br><sub>&#64;mohamedou-dade</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouakchott, Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">354</td>
+<td align="right">355</td>
 <td><a href="https://github.com/moulayzeinsidiali"><img src="https://avatars.githubusercontent.com/u/190501310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moulayzeinsidiali"><b>Moulayzein Sidi Ali</b></a><br><sub>&#64;moulayzeinsidiali</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">355</td>
+<td align="right">356</td>
 <td><a href="https://github.com/muhammadyahyahc12-ai"><img src="https://avatars.githubusercontent.com/u/267589112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammadyahyahc12-ai"><b>Mohamed Yahya El Hacen</b></a><br><sub>&#64;muhammadyahyahc12-ai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouadhibou-Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">356</td>
+<td align="right">357</td>
 <td><a href="https://github.com/ongseed69-netizen"><img src="https://avatars.githubusercontent.com/u/279518246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ongseed69-netizen"><b>ONG SEED</b></a><br><sub>&#64;ongseed69-netizen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Arafat, Nouakchott Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">357</td>
+<td align="right">358</td>
 <td><a href="https://github.com/openservice2003-afk"><img src="https://avatars.githubusercontent.com/u/268744080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/openservice2003-afk"><b>OpenService</b></a><br><sub>&#64;openservice2003-afk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">358</td>
-<td><a href="https://github.com/oumelmouminine39-sys"><img src="https://avatars.githubusercontent.com/u/249592217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oumelmouminine39-sys"><b>oum-elmouminine</b></a><br><sub>&#64;oumelmouminine39-sys</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Nouakchott , Mauritanie</sub></td>
 </tr>
 <tr>
 <td align="right">359</td>
@@ -2585,7 +2585,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 365 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 11 of 104 in round 1.
+- **Location discovery:** term 14 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

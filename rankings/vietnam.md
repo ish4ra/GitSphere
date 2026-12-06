@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/VN.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/VN.json">JSON</a> |
 
 </div>
 
@@ -150,71 +150,71 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/thangchung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thangchung/go-coffeeshop"><b>thangchung/go-coffeeshop</b></a><br><sub>☕ A practical event-driven microservices demo built with Golang. Nomad, Consul Connect, Vault, and Terraform for deploy…</sub></td>
-<td align="right"><b>4,361</b></td>
-<td align="right">456</td>
+<td align="right"><b>4,360</b></td>
+<td align="right">457</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/windwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/windwp/nvim-autopairs"><b>windwp/nvim-autopairs</b></a><br><sub>autopairs for neovim written in lua</sub></td>
-<td align="right"><b>4,112</b></td>
-<td align="right">145</td>
+<td align="right"><b>4,114</b></td>
+<td align="right">147</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/nextlevelbuilder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextlevelbuilder/goclaw"><b>nextlevelbuilder/goclaw</b></a><br><sub>GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Depl…</sub></td>
-<td align="right"><b>3,726</b></td>
-<td align="right">1,098</td>
-<td>Go</td>
+<td><img src="https://github.com/pnnbao97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pnnbao97/VieNeu-TTS"><b>pnnbao97/VieNeu-TTS</b></a><br><sub>Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản…</sub></td>
+<td align="right"><b>3,759</b></td>
+<td align="right">1,133</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/pnnbao97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pnnbao97/VieNeu-TTS"><b>pnnbao97/VieNeu-TTS</b></a><br><sub>Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản…</sub></td>
-<td align="right"><b>3,714</b></td>
-<td align="right">1,120</td>
-<td>Python</td>
+<td><img src="https://github.com/nextlevelbuilder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextlevelbuilder/goclaw"><b>nextlevelbuilder/goclaw</b></a><br><sub>GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Depl…</sub></td>
+<td align="right"><b>3,728</b></td>
+<td align="right">1,105</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/duongductrong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duongductrong/Snapzy"><b>duongductrong/Snapzy</b></a><br><sub>An open-source native macOS screenshot and screen recording app. A CleanShot X alternative.</sub></td>
-<td align="right"><b>3,669</b></td>
-<td align="right">213</td>
+<td align="right"><b>3,687</b></td>
+<td align="right">215</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Elaina69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elaina69/Yes-Steve-Model-Repo"><b>Elaina69/Yes-Steve-Model-Repo</b></a><br><sub>YSM models I collected from various sources, free to use. Please join YSM discord server if you have any question:</sub></td>
-<td align="right"><b>3,665</b></td>
-<td align="right">394</td>
+<td align="right"><b>3,683</b></td>
+<td align="right">395</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/tamnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamnd/kage"><b>tamnd/kage</b></a><br><sub>Shadow any website for offline viewing, with the JavaScript stripped out</sub></td>
-<td align="right"><b>3,568</b></td>
+<td align="right"><b>3,570</b></td>
 <td align="right">138</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/vietanhdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vietanhdev/anylabeling"><b>vietanhdev/anylabeling</b></a><br><sub>Effortless AI-assisted data labeling with AI support from YOLO, Segment Anything (SAM+SAM2/2.1+SAM3), MobileSAM!!</sub></td>
-<td align="right"><b>3,535</b></td>
+<td align="right"><b>3,537</b></td>
 <td align="right">357</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/maxrave-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxrave-dev/kotlin-footguns"><b>maxrave-dev/kotlin-footguns</b></a><br><sub>Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a pro…</sub></td>
-<td align="right"><b>2,961</b></td>
+<td align="right"><b>3,065</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/blockads-android"><b>pass-with-high-score/blockads-android</b></a><br><sub>Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.</sub></td>
-<td align="right"><b>2,926</b></td>
-<td align="right">188</td>
+<td align="right"><b>2,944</b></td>
+<td align="right">190</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -227,8 +227,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/hudy9x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hudy9x/namviek"><b>hudy9x/namviek</b></a><br><sub>The open-source project management tool for tiny teams</sub></td>
-<td align="right"><b>2,558</b></td>
-<td align="right">304</td>
+<td align="right"><b>2,557</b></td>
+<td align="right">303</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -248,51 +248,51 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/khang-nd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khang-nd/7.css"><b>khang-nd/7.css</b></a><br><sub>A JS-independent, tree-shakeable CSS framework for building faithful recreations of the Windows 7 UI.</sub></td>
-<td align="right"><b>2,497</b></td>
+<td align="right"><b>2,498</b></td>
 <td align="right">126</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/phongnguyend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phongnguyend/Practical.CleanArchitecture"><b>phongnguyend/Practical.CleanArchitecture</b></a><br><sub>Full-stack .Net 10 Clean Architecture (Microservices, Modular Monolith, Monolith), Blazor, Angular 22, React 19, Vue 3.…</sub></td>
-<td align="right"><b>2,464</b></td>
+<td><img src="https://github.com/phongnguyend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phongnguyend/Practical.CleanArchitecture"><b>phongnguyend/Practical.CleanArchitecture</b></a><br><sub>Full-stack .Net 11 Clean Architecture (Microservices, Modular Monolith, Monolith), Blazor, Angular 22, React 19, Vue 3.…</sub></td>
+<td align="right"><b>2,463</b></td>
 <td align="right">608</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ncdai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncdai/chanhdai.com"><b>ncdai/chanhdai.com</b></a><br><sub>A pixel-perfect dev portfolio and shadcn registry.</sub></td>
-<td align="right"><b>2,441</b></td>
+<td align="right"><b>2,445</b></td>
 <td align="right">336</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/nvh95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvh95/jest-preview"><b>nvh95/jest-preview</b></a><br><sub>Debug your Jest tests. Effortlessly.🛠🖼</sub></td>
-<td align="right"><b>2,388</b></td>
+<td align="right"><b>2,387</b></td>
 <td align="right">80</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/shirai91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirai91/nx2android"><b>shirai91/nx2android</b></a><br><sub>A compatibility layer for porting Switch games to Android, one game at a time</sub></td>
+<td align="right"><b>2,265</b></td>
+<td align="right">300</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/hunglc007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunglc007/tensorflow-yolov4-tflite"><b>hunglc007/tensorflow-yolov4-tflite</b></a><br><sub>YOLOv4, YOLOv4-tiny, YOLOv3, YOLOv3-tiny Implemented in Tensorflow 2.0, Android. Convert YOLO v4 .weights tensorflow, t…</sub></td>
-<td align="right"><b>2,251</b></td>
+<td align="right"><b>2,250</b></td>
 <td align="right">1,208</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/mrgoonie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrgoonie/claudekit-skills"><b>mrgoonie/claudekit-skills</b></a><br><sub>All powerful skills of ClaudeKit.cc!</sub></td>
-<td align="right"><b>2,245</b></td>
+<td align="right"><b>2,248</b></td>
 <td align="right">417</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/shirai91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirai91/nx2android"><b>shirai91/nx2android</b></a><br><sub>A compatibility layer for porting Switch games to Android, one game at a time</sub></td>
-<td align="right"><b>2,226</b></td>
-<td align="right">295</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -304,28 +304,28 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/windwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/windwp/nvim-ts-autotag"><b>windwp/nvim-ts-autotag</b></a><br><sub>Use treesitter to auto close and auto rename html tag</sub></td>
-<td align="right"><b>2,129</b></td>
-<td align="right">111</td>
+<td align="right"><b>2,133</b></td>
+<td align="right">112</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/loda-kun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loda-kun/spring-boot-learning"><b>loda-kun/spring-boot-learning</b></a><br><sub>🍀 Hướng dẫn tất tần tật về Spring Boot, Spring Cloud ☘️ Code mẫu tiếng việt, có bài viết hướng dẫn đi kèm hình ảnh dễ…</sub></td>
 <td align="right"><b>2,073</b></td>
-<td align="right">1,215</td>
+<td align="right">1,213</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/mezonai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mezonai/mezon"><b>mezonai/mezon</b></a><br><sub>Mezon is a new way to communicate with your team. It&#39;s faster, better organized, better for WFH.</sub></td>
-<td align="right"><b>2,047</b></td>
+<td align="right"><b>2,049</b></td>
 <td align="right">63</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/sprites"><b>PokeAPI/sprites</b></a><br><sub>Repository containing many Pokémon sprites</sub></td>
-<td align="right"><b>2,029</b></td>
+<td align="right"><b>2,033</b></td>
 <td align="right">411</td>
 <td>Python</td>
 </tr>
@@ -339,8 +339,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/universal-installer"><b>pass-with-high-score/universal-installer</b></a><br><sub>A modern Android app for installing and managing APK packages with split APK support, silent install via Shizuku, and V…</sub></td>
-<td align="right"><b>1,899</b></td>
-<td align="right">100</td>
+<td align="right"><b>1,922</b></td>
+<td align="right">103</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -353,8 +353,8 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/thanglequoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thanglequoc/vietnamese-provinces-database"><b>thanglequoc/vietnamese-provinces-database</b></a><br><sub>Comprehensive SQL and GIS datasets for Vietnamese administrative units, including provinces, districts, wards, postal c…</sub></td>
-<td align="right"><b>1,878</b></td>
-<td align="right">443</td>
+<td align="right"><b>1,882</b></td>
+<td align="right">441</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
@@ -374,29 +374,29 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/anhskohbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anhskohbo/no-captcha"><b>anhskohbo/no-captcha</b></a><br><sub>No CAPTCHA reCAPTCHA For Laravel.</sub></td>
-<td align="right"><b>1,847</b></td>
+<td align="right"><b>1,846</b></td>
 <td align="right">229</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/kombai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kombai/freewall"><b>kombai/freewall</b></a><br><sub>Freewall is a cross-browser and responsive jQuery plugin to help you create grid, image and masonry layouts for desktop…</sub></td>
-<td align="right"><b>1,833</b></td>
+<td align="right"><b>1,832</b></td>
 <td align="right">362</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/duytq94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duytq94/flutter-chat-demo"><b>duytq94/flutter-chat-demo</b></a><br><sub>The chat app made by Flutter and Firebase</sub></td>
-<td align="right"><b>1,829</b></td>
+<td align="right"><b>1,828</b></td>
 <td align="right">679</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/undertheseanlp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/undertheseanlp/underthesea"><b>undertheseanlp/underthesea</b></a><br><sub>Underthesea - AI Assistant</sub></td>
-<td align="right"><b>1,824</b></td>
-<td align="right">309</td>
+<td align="right"><b>1,828</b></td>
+<td align="right">310</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -409,15 +409,15 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/vanloctech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanloctech/youwee"><b>vanloctech/youwee</b></a><br><sub>A beautiful, cross-platform downloader for YouTube, TikTok, Instagram, and 1800+ sites (yt-dlp GUI) with AI video summa…</sub></td>
-<td align="right"><b>1,684</b></td>
-<td align="right">235</td>
+<td align="right"><b>1,693</b></td>
+<td align="right">236</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/hugo53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo53/awesome-RemoteWork"><b>hugo53/awesome-RemoteWork</b></a><br><sub>Resources for remote workers: approaches, hiring page, remote life and more.</sub></td>
 <td align="right"><b>1,668</b></td>
-<td align="right">234</td>
+<td align="right">239</td>
 <td>—</td>
 </tr>
 <tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/lelinhtinh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lelinhtinh/de4js"><b>lelinhtinh/de4js</b></a> <sub>archived</sub><br><sub>JavaScript Deobfuscator and Unpacker</sub></td>
-<td align="right"><b>1,582</b></td>
+<td align="right"><b>1,580</b></td>
 <td align="right">364</td>
 <td>JavaScript</td>
 </tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/nduckmink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nduckmink/arkon"><b>nduckmink/arkon</b></a><br><sub>Arkon: Enterprise AI Knowledge Hub &amp; MCP Server. Self-hosted knowledge base for teams to manage RAG contexts, access po…</sub></td>
-<td align="right"><b>1,533</b></td>
+<td align="right"><b>1,534</b></td>
 <td align="right">305</td>
 <td>Python</td>
 </tr>
@@ -473,14 +473,14 @@
 <td align="right">65</td>
 <td><img src="https://github.com/kakserpom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kakserpom/phpdaemon"><b>kakserpom/phpdaemon</b></a><br><sub>Asynchronous server-side framework for network applications implemented in PHP using libevent</sub></td>
 <td align="right"><b>1,509</b></td>
-<td align="right">221</td>
+<td align="right">220</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/DiscordBotClient"><b>aiko-chan-ai/DiscordBotClient</b></a><br><sub>A patched version of Discord, with bot login &amp; Vencord support</sub></td>
-<td align="right"><b>1,506</b></td>
-<td align="right">116</td>
+<td align="right"><b>1,508</b></td>
+<td align="right">117</td>
 <td>TypeScript</td>
 </tr>
 <tr>

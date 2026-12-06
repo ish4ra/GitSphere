@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 03 Dec 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **37** | 04 Dec 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 
@@ -212,24 +212,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner"><b>heyOnuoha/golang-boilerplate-beginner</b></a><br><sub>A production-ready boilerplate demonstrating clean architecture with layered design (handlers, services, repositories),…</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">35</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/KenBroTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KenBroTech/Django-Inventory-Management-System"><b>KenBroTech/Django-Inventory-Management-System</b></a><br><sub>This is a Django Inventory Management System Web Application. This course contains the basics of Django to intermediary…</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">106</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/okamototk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okamototk/jqm-mobile-bookmark-bubble"><b>okamototk/jqm-mobile-bookmark-bubble</b></a><br><sub>Bookmark Bubble to suggest clink webpage to home screen (Support jQuery Mobile)</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">61</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner"><b>heyOnuoha/golang-boilerplate-beginner</b></a><br><sub>A production-ready boilerplate demonstrating clean architecture with layered design (handlers, services, repositories),…</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">34</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -259,6 +259,27 @@
 <td align="right">48</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/danteata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danteata/awesome-aws-lambda"><b>danteata/awesome-aws-lambda</b></a><br><sub>Curated list of Awesome AWS Lambda seed repos, starters, boilerplates, examples, tutorials, components, modules, videos…</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">24</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/RedHatPentester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB"><b>RedHatPentester/DIGITAL-FORENSICS-CTF-LAB</b></a><br><sub>Custom Built Digital Forensics Labs</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">17</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/go-gurl"><b>blackmann/go-gurl</b></a><br><sub>Curl TUI with Go as Postman replacement</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">5</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -267,8 +288,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 121 stars; 34 attributed candidates are tracked.
-- 78 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 107 stars; 37 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

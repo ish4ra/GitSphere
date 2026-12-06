@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **549** | 27 Nov 2026 | <a href="../../data/developers/PG.json">JSON</a> |
+| 🟡 Provisional | **549** | 28 Nov 2026 | <a href="../../data/developers/PG.json">JSON</a> |
 
 </div>
 
@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/jtuckayo"><img src="https://avatars.githubusercontent.com/u/31755955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jtuckayo"><b>Julius Tuckayo</b></a><br><sub>&#64;jtuckayo</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">14</td>
+<td align="right">16</td>
 <td><sub>Port Morseby, Papua New Guinea</sub></td>
 </tr>
 <tr>

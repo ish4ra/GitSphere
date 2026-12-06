@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 04 Dec 2026 | <a href="../data/YE.json">JSON</a> |
+| 🟡 Provisional | **7** | 04 Dec 2026 | <a href="../data/YE.json">JSON</a> |
 
 </div>
 
@@ -63,6 +63,13 @@
 <td align="right">34</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/O2sa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/O2sa/CCNA-Labs"><b>O2sa/CCNA-Labs</b></a><br><sub>A comprehensive collection of Cisco Packet Tracer labs for CCNA. Covers Routing (OSPF, EIGRP), Switching (VLANs), Secur…</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">18</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -71,7 +78,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 122 stars; 6 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 108 stars; 7 attributed candidates are tracked.
 - **Location discovery:** term 0 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

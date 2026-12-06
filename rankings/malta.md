@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 03 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **71** | 03 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/mbj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbj/mutant"><b>mbj/mutant</b></a><br><sub>Mutation testing for Ruby. AI writes your code. AI writes your tests. But who tests the tests?</sub></td>
-<td align="right"><b>2,216</b></td>
+<td align="right"><b>2,217</b></td>
 <td align="right">163</td>
 <td>Ruby</td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/nanogui-sdl"><b>dalerank/nanogui-sdl</b></a><br><sub>Minimalistic port of NanoGUI claim works with SDL API w/o external dependencies.</sub></td>
-<td align="right"><b>454</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">80</td>
 <td>C++</td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/marian2js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marian2js/opengoat"><b>marian2js/opengoat</b></a><br><sub>Build organizations of OpenClaw agents that coordinate work across Codex, Claude Code, Cursor, OpenCode, and more 🐐 🐐…</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>430</b></td>
 <td align="right">52</td>
 <td>TypeScript</td>
 </tr>
@@ -497,6 +497,27 @@
 <td align="right">7</td>
 <td>Ruby</td>
 </tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/damko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damko/freedommarks-browser-webextension"><b>damko/freedommarks-browser-webextension</b></a> <sub>archived</sub><br><sub>A cross-browser webextension for Nextcloud Bookmarks</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">14</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/IncredibleWeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IncredibleWeb/Xamarin-Forms-Chat-Client"><b>IncredibleWeb/Xamarin-Forms-Chat-Client</b></a><br><sub>A cross platform Xamarin Forms Chat application using SignalR. The application makes use of a SignalR backend to manage…</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">45</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/GODrums.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GODrums/BetterFloat"><b>GODrums/BetterFloat</b></a><br><sub>Enhance your website experience on 20+ CS2 skin markets</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">23</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -505,7 +526,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 68 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 107 stars; 71 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

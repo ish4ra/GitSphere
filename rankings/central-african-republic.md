@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 03 Dec 2026 | <a href="../data/CF.json">JSON</a> |
+| 🟡 Provisional | **5** | 04 Dec 2026 | <a href="../data/CF.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/marewood"><b>xusenlin/marewood</b></a><br><sub>🌻marewood is an open source automatic packaging deployment tool for front-end</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>

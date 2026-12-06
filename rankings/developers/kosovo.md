@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 27 Nov 2026 | <a href="../../data/developers/XK.json">JSON</a> |
+| 🟡 Provisional | **402** | 28 Nov 2026 | <a href="../../data/developers/XK.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/kujtimiihoxha"><img src="https://avatars.githubusercontent.com/u/14311743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kujtimiihoxha"><b>Kujtim Hoxha</b></a><br><sub>&#64;kujtimiihoxha</sub></td>
-<td align="right"><b>596</b></td>
+<td align="right"><b>597</b></td>
 <td align="right">80</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/sallmin"><img src="https://avatars.githubusercontent.com/u/20702820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sallmin"><b>Sallmin Rexha</b></a><br><sub>&#64;sallmin</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><sub>Prizren, Kosovo</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **269** | 27 Nov 2026 | <a href="../../data/developers/GP.json">JSON</a> |
+| 🟡 Provisional | **269** | 28 Nov 2026 | <a href="../../data/developers/GP.json">JSON</a> |
 
 </div>
 
@@ -268,14 +268,14 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/lougan"><img src="https://avatars.githubusercontent.com/u/29384004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lougan"><b>lougan</b></a><br><sub>&#64;lougan</sub></td>
+<td><a href="https://github.com/IliesZazu"><img src="https://avatars.githubusercontent.com/u/21285834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IliesZazu"><b>IliesZazu</b></a><br><sub>&#64;IliesZazu</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">1</td>
+<td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/IliesZazu"><img src="https://avatars.githubusercontent.com/u/21285834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IliesZazu"><b>IliesZazu</b></a><br><sub>&#64;IliesZazu</sub></td>
+<td><a href="https://github.com/lougan"><img src="https://avatars.githubusercontent.com/u/29384004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lougan"><b>lougan</b></a><br><sub>&#64;lougan</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>

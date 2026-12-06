@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 29 Nov 2026 | <a href="../../data/developers/TV.json">JSON</a> |
+| 🟡 Provisional | **25** | 30 Nov 2026 | <a href="../../data/developers/TV.json">JSON</a> |
 
 </div>
 

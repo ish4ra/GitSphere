@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **95** | 03 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟡 Provisional | **98** | 03 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -59,50 +59,50 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a><br><sub>Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponso…</sub></td>
-<td align="right"><b>3,958</b></td>
-<td align="right">4,063</td>
+<td align="right"><b>3,973</b></td>
+<td align="right">4,088</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a><br><sub>One Hub All LLMs For You &#124; 为个人打造的 LLM API 聚合网关</sub></td>
-<td align="right"><b>2,764</b></td>
+<td align="right"><b>2,766</b></td>
 <td align="right">450</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin"><b>ublue-os/bluefin</b></a><br><sub>The next generation Linux workstation, designed for reliability, performance, and sustainability.</sub></td>
-<td align="right"><b>2,648</b></td>
-<td align="right">263</td>
+<td align="right"><b>2,649</b></td>
+<td align="right">264</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Configurations"><b>MarlinFirmware/Configurations</b></a><br><sub>Configurations for Marlin Firmware</sub></td>
-<td align="right"><b>2,291</b></td>
-<td align="right">3,436</td>
+<td align="right"><b>2,293</b></td>
+<td align="right">3,434</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/BestSub"><b>bestruirui/BestSub</b></a><br><sub>Best Sub, Best for Your Net</sub></td>
 <td align="right"><b>2,140</b></td>
-<td align="right">1,421</td>
+<td align="right">1,423</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Amog-OS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amog-OS/AmogOS"><b>Amog-OS/AmogOS</b></a><br><sub>ඞ Among-us themed OS.</sub></td>
-<td align="right"><b>1,824</b></td>
+<td align="right"><b>1,826</b></td>
 <td align="right">79</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/llm-wiki"><b>nvk/llm-wiki</b></a><br><sub>LLM-compiled knowledge bases for any AI agent. Parallel multi-agent research, thesis-driven investigation, source inges…</sub></td>
-<td align="right"><b>1,585</b></td>
-<td align="right">147</td>
+<td align="right"><b>1,594</b></td>
+<td align="right">148</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -206,15 +206,15 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/Alle"><b>bestruirui/Alle</b></a><br><sub>AI Powered Email Aggregation Client &#124; AI识别的邮件聚合客户端</sub></td>
-<td align="right"><b>462</b></td>
+<td align="right"><b>461</b></td>
 <td align="right">158</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/zirconium-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zirconium-dev/zirconium"><b>zirconium-dev/zirconium</b></a><br><sub>Opinionated Niri bootc image</sub></td>
-<td align="right"><b>448</b></td>
-<td align="right">51</td>
+<td align="right"><b>450</b></td>
+<td align="right">52</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -242,14 +242,14 @@
 <td align="right">32</td>
 <td><img src="https://github.com/paulaime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulaime/awesome-privacy"><b>paulaime/awesome-privacy</b></a><br><sub>A curated list of tools and services that respect your privacy.</sub></td>
 <td align="right"><b>418</b></td>
-<td align="right">92</td>
+<td align="right">93</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/tfdsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfdsoft/famidash"><b>tfdsoft/famidash</b></a><br><sub>Geometry Dash for the Nintendo Entertainment System</sub></td>
-<td align="right"><b>410</b></td>
-<td align="right">55</td>
+<td align="right"><b>412</b></td>
+<td align="right">54</td>
 <td>Assembly</td>
 </tr>
 <tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/mesqme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesqme/infinite-terrain"><b>mesqme/infinite-terrain</b></a><br><sub>Infinite golf field</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>
@@ -382,7 +382,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/dakota"><b>projectbluefin/dakota</b></a><br><sub>The buildstream for making Bluefin.</sub></td>
 <td align="right"><b>213</b></td>
-<td align="right">43</td>
+<td align="right">42</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -507,15 +507,15 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kopiur"><b>home-operations/kopiur</b></a><br><sub>A Kopia-native Kubernetes backup operator written in Rust</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">12</td>
+<td align="right"><b>153</b></td>
+<td align="right">13</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/token-list"><b>pancakeswap/token-list</b></a></td>
 <td align="right"><b>150</b></td>
-<td align="right">362</td>
+<td align="right">363</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -681,10 +681,31 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/akmods"><b>ublue-os/akmods</b></a><br><sub>A caching layer for pre-built Fedora akmod RPMs</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">87</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/cayo"><b>ublue-os/cayo</b></a> <sub>archived</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">4</td>
 <td>Just</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/emre1393.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emre1393/xtreamui_mirror"><b>emre1393/xtreamui&#95;mirror</b></a><br><sub>This is an installation mirror for xtream ui software.</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">152</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Moviebox-API"><b>walterwhite-69/Moviebox-API</b></a> <sub>archived</sub><br><sub>High-performance, asynchronous REST API for MovieBox Featuring real-time metadata scraping, search suggestions, and dir…</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">191</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -694,7 +715,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 110 stars; 95 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 107 stars; 98 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

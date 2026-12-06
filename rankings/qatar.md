@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 03 Dec 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **29** | 04 Dec 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/ProcessInjectionTechniques"><b>Offensive-Panda/ProcessInjectionTechniques</b></a><br><sub>This comprehensive process injection series is crafted for cybersecurity enthusiasts, researchers, and professionals wh…</sub></td>
-<td align="right"><b>477</b></td>
-<td align="right">85</td>
+<td align="right"><b>478</b></td>
+<td align="right">86</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -203,6 +203,27 @@
 <td align="right">24</td>
 <td>PowerShell</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/ME-GIS"><b>andrewheiss/ME-GIS</b></a><br><sub>GIS files created by the ME-DEM team.</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">28</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/Bewinxed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bewinxed/river.ts"><b>Bewinxed/river.ts</b></a><br><sub>Easy, Composable, and type-safe Server-Sent Events (SSE) &amp; Websocket Messages</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/LLMeBench"><b>qcri/LLMeBench</b></a><br><sub>Benchmarking Large Language Models</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">22</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,8 +232,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 26 attributed candidates are tracked.
-- 4 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 108 stars; 29 attributed candidates are tracked.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

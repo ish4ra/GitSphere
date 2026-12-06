@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/RS.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/RS.json">JSON</a> |
 
 </div>
 
@@ -59,21 +59,21 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DotNet-Developer-Roadmap"><b>milanm/DotNet-Developer-Roadmap</b></a><br><sub>The comprehensive .NET Developer Roadmap for 2026 by seniority level.</sub></td>
-<td align="right"><b>3,775</b></td>
+<td align="right"><b>3,778</b></td>
 <td align="right">440</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/pamburus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamburus/hl"><b>pamburus/hl</b></a><br><sub>A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format.</sub></td>
-<td align="right"><b>3,345</b></td>
-<td align="right">86</td>
+<td align="right"><b>3,346</b></td>
+<td align="right">88</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/slevithan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevithan/xregexp"><b>slevithan/xregexp</b></a><br><sub>Extended JavaScript regular expressions</sub></td>
-<td align="right"><b>3,326</b></td>
+<td align="right"><b>3,324</b></td>
 <td align="right">275</td>
 <td>JavaScript</td>
 </tr>
@@ -94,21 +94,21 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/s3rius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s3rius/FastAPI-template"><b>s3rius/FastAPI-template</b></a><br><sub>Feature rich robust FastAPI template.</sub></td>
-<td align="right"><b>2,836</b></td>
+<td align="right"><b>2,837</b></td>
 <td align="right">238</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/raylib-go"><b>gen2brain/raylib-go</b></a><br><sub>Go bindings for raylib, a simple and easy-to-use library to enjoy videogames programming.</sub></td>
-<td align="right"><b>2,585</b></td>
+<td align="right"><b>2,587</b></td>
 <td align="right">211</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/dreikanter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreikanter/ruby-bookmarks"><b>dreikanter/ruby-bookmarks</b></a><br><sub>Ruby and Ruby on Rails bookmarks collection</sub></td>
-<td align="right"><b>2,305</b></td>
+<td align="right"><b>2,304</b></td>
 <td align="right">340</td>
 <td>—</td>
 </tr>
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nklmilojevic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nklmilojevic/sofka"><b>nklmilojevic/sofka</b></a><br><sub>A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.</sub></td>
-<td align="right"><b>1,946</b></td>
-<td align="right">89</td>
+<td align="right"><b>1,955</b></td>
+<td align="right">91</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -149,17 +149,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox-contrib"><b>morhetz/gruvbox-contrib</b></a><br><sub>Ports of the gruvbox colorscheme</sub></td>
+<td align="right"><b>1,779</b></td>
+<td align="right">349</td>
+<td>SCSS</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/beeep"><b>gen2brain/beeep</b></a><br><sub>Go cross-platform library for sending desktop notifications, alerts and beeps</sub></td>
 <td align="right"><b>1,779</b></td>
 <td align="right">104</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox-contrib"><b>morhetz/gruvbox-contrib</b></a><br><sub>Ports of the gruvbox colorscheme</sub></td>
-<td align="right"><b>1,778</b></td>
-<td align="right">349</td>
-<td>SCSS</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/proxifyre"><b>wiresock/proxifyre</b></a><br><sub>ProxiFyre: A Windows SOCKS5 proxifier leveraging NDISAPI to transparently route TCP and UDP traffic on a per-app basis.</sub></td>
-<td align="right"><b>1,700</b></td>
-<td align="right">134</td>
+<td align="right"><b>1,710</b></td>
+<td align="right">136</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -185,21 +185,21 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/chibisov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chibisov/drf-extensions"><b>chibisov/drf-extensions</b></a><br><sub>DRF-extensions is a collection of custom extensions for Django REST Framework</sub></td>
-<td align="right"><b>1,549</b></td>
+<td align="right"><b>1,548</b></td>
 <td align="right">210</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/gemini-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gemini-testing/gemini"><b>gemini-testing/gemini</b></a> <sub>archived</sub><br><sub>💀💀💀&#91;DEPRECATED&#93; Use hermione</sub></td>
-<td align="right"><b>1,510</b></td>
+<td align="right"><b>1,509</b></td>
 <td align="right">147</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/vydd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vydd/sketch"><b>vydd/sketch</b></a><br><sub>A Common Lisp framework for the creation of electronic art, visual design, game prototyping, game making, computer grap…</sub></td>
-<td align="right"><b>1,504</b></td>
+<td align="right"><b>1,505</b></td>
 <td align="right">67</td>
 <td>Common Lisp</td>
 </tr>
@@ -689,7 +689,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/M1z23R.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1z23R/ESP8266-EvilTwin"><b>M1z23R/ESP8266-EvilTwin</b></a><br><sub>ESP8266-Evil Twin with deauth capability</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">83</td>
 <td>C++</td>
 </tr>
@@ -697,13 +697,13 @@
 <td align="right">97</td>
 <td><img src="https://github.com/saxon1964.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saxon1964/neovim-tips"><b>saxon1964/neovim-tips</b></a><br><sub>Discover hundreds of Neovim tips, tricks, and shortcuts — and even add your own! You’ll also get a beautifully formatte…</sub></td>
 <td align="right"><b>475</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/Delt06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Delt06/urp-toon-shader"><b>Delt06/urp-toon-shader</b></a><br><sub>🌔 Toon shader for Unity&#39;s Universal Render Pipeline.</sub></td>
-<td align="right"><b>474</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">44</td>
 <td>ShaderLab</td>
 </tr>

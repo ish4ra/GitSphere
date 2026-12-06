@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 27 Nov 2026 | <a href="../../data/developers/PA.json">JSON</a> |
+| 🟡 Provisional | **405** | 28 Nov 2026 | <a href="../../data/developers/PA.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/muniter"><img src="https://avatars.githubusercontent.com/u/9699804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muniter"><b>Javier Lopez</b></a><br><sub>&#64;muniter</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">69</td>
 <td><sub>Panama, Panama City</sub></td>
 </tr>
@@ -226,16 +226,16 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/majakudlicka"><img src="https://avatars.githubusercontent.com/u/23139974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majakudlicka"><b>Maja Kudlicka</b></a><br><sub>&#64;majakudlicka</sub></td>
+<td><a href="https://github.com/aguirre-jes"><img src="https://avatars.githubusercontent.com/u/66501518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aguirre-jes"><b>Jesús Aguirre</b></a><br><sub>&#64;aguirre-jes</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">78</td>
+<td align="right">6</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/aguirre-jes"><img src="https://avatars.githubusercontent.com/u/66501518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aguirre-jes"><b>Jesús Aguirre</b></a><br><sub>&#64;aguirre-jes</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">6</td>
+<td><a href="https://github.com/majakudlicka"><img src="https://avatars.githubusercontent.com/u/23139974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majakudlicka"><b>Maja Kudlicka</b></a><br><sub>&#64;majakudlicka</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">78</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <td align="right">33</td>
 <td><a href="https://github.com/kurai021"><img src="https://avatars.githubusercontent.com/u/1455724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurai021"><b>Richard Armuelles</b></a><br><sub>&#64;kurai021</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
@@ -1404,7 +1404,7 @@
 <td align="right">198</td>
 <td><a href="https://github.com/tanDivina"><img src="https://avatars.githubusercontent.com/u/206440299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanDivina"><b>Dorien</b></a><br><sub>&#64;tanDivina</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>

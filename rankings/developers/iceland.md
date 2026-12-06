@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **514** | 27 Nov 2026 | <a href="../../data/developers/IS.json">JSON</a> |
+| 🟡 Provisional | **514** | 28 Nov 2026 | <a href="../../data/developers/IS.json">JSON</a> |
 
 </div>
 
@@ -24,21 +24,21 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/COUNTRY-HUMANS"><img src="https://avatars.githubusercontent.com/u/191070696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COUNTRY-HUMANS"><b>⎯ EVELEEN.⠀⭐</b></a><br><sub>&#64;COUNTRY-HUMANS</sub></td>
-<td align="right"><b>6,303</b></td>
+<td align="right"><b>6,343</b></td>
 <td align="right">16</td>
 <td><sub>──★ ˙☀ SAFE SERV ONLY, my tree or island(rarely…</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/jh3y"><img src="https://avatars.githubusercontent.com/u/842246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jh3y"><b>Jhey Tompkins</b></a><br><sub>&#64;jh3y</sub></td>
-<td align="right"><b>3,459</b></td>
+<td align="right"><b>3,460</b></td>
 <td align="right">145</td>
 <td><sub>Null Island</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
-<td align="right"><b>2,456</b></td>
+<td align="right"><b>2,457</b></td>
 <td align="right">8</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/imbue-bit"><img src="https://avatars.githubusercontent.com/u/219517514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imbue-bit"><b>栀染</b></a><br><sub>&#64;imbue-bit</sub></td>
-<td align="right"><b>871</b></td>
+<td align="right"><b>873</b></td>
 <td align="right">21</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/Mr-Bossman"><img src="https://avatars.githubusercontent.com/u/53130380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Bossman"><b>Jesse Taube</b></a><br><sub>&#64;Mr-Bossman</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">119</td>
 <td><sub>null island</sub></td>
 </tr>
@@ -765,17 +765,17 @@
 </tr>
 <tr>
 <td align="right">107</td>
-<td><a href="https://github.com/borgar"><img src="https://avatars.githubusercontent.com/u/21862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borgar"><b>Borgar</b></a><br><sub>&#64;borgar</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">43</td>
-<td><sub>Reykjavik, Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
 <td><a href="https://github.com/Gamithra"><img src="https://avatars.githubusercontent.com/u/18244906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gamithra"><b>Gamithra Marga</b></a><br><sub>&#64;Gamithra</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">26</td>
 <td><sub>Iceland</sub></td>
+</tr>
+<tr>
+<td align="right">108</td>
+<td><a href="https://github.com/borgar"><img src="https://avatars.githubusercontent.com/u/21862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borgar"><b>Borgar</b></a><br><sub>&#64;borgar</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">43</td>
+<td><sub>Reykjavik, Iceland</sub></td>
 </tr>
 <tr>
 <td align="right">109</td>
@@ -1941,23 +1941,23 @@
 </tr>
 <tr>
 <td align="right">275</td>
+<td><a href="https://github.com/BlackSlience-Reaper"><img src="https://avatars.githubusercontent.com/u/228295432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlackSlience-Reaper"><b>Harukili</b></a><br><sub>&#64;BlackSlience-Reaper</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">20</td>
+<td><sub>Iceland</sub></td>
+</tr>
+<tr>
+<td align="right">276</td>
 <td><a href="https://github.com/dagurleo"><img src="https://avatars.githubusercontent.com/u/9977094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagurleo"><b>Dagur Leó Bergsson</b></a><br><sub>&#64;dagurleo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>
-<td align="right">276</td>
+<td align="right">277</td>
 <td><a href="https://github.com/freyzor"><img src="https://avatars.githubusercontent.com/u/324463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freyzor"><b>Freyr Magnússon</b></a><br><sub>&#64;freyzor</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">18</td>
-<td><sub>Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">277</td>
-<td><a href="https://github.com/BlackSlience-Reaper"><img src="https://avatars.githubusercontent.com/u/228295432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlackSlience-Reaper"><b>Harukili</b></a><br><sub>&#64;BlackSlience-Reaper</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">17</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>

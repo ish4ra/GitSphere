@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 03 Dec 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **54** | 03 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -378,6 +378,27 @@
 <td align="right">23</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/OpenSooq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSooq/Pluto"><b>OpenSooq/Pluto</b></a><br><sub>Pluto is an Easy, lightweight and high performance slider view library for Android. You have the flexibility to customi…</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">16</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/ahmedAlmasri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedAlmasri/SNCollectionViewLayout"><b>ahmedAlmasri/SNCollectionViewLayout</b></a><br><sub>Collection View Layouts is a set of custom flow layouts for iOS which imitate general data grid approaches for mobile a…</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">11</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/Soutar97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Soutar97/instagui"><b>Soutar97/instagui</b></a><br><sub>Turn any CLI into a web GUI with one command</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,8 +407,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 51 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 109 stars; 54 attributed candidates are tracked.
+- 85 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **497** | 27 Nov 2026 | <a href="../../data/developers/AD.json">JSON</a> |
+| 🟡 Provisional | **497** | 28 Nov 2026 | <a href="../../data/developers/AD.json">JSON</a> |
 
 </div>
 
@@ -163,16 +163,16 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/znat"><img src="https://avatars.githubusercontent.com/u/3694634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/znat"><b>Nathan Zylbersztejn</b></a><br><sub>&#64;znat</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">70</td>
+<td><a href="https://github.com/acastellana"><img src="https://avatars.githubusercontent.com/u/4104509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acastellana"><b>Albert Castellana</b></a><br><sub>&#64;acastellana</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">56</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/acastellana"><img src="https://avatars.githubusercontent.com/u/4104509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acastellana"><b>Albert Castellana</b></a><br><sub>&#64;acastellana</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">51</td>
+<td><a href="https://github.com/znat"><img src="https://avatars.githubusercontent.com/u/3694634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/znat"><b>Nathan Zylbersztejn</b></a><br><sub>&#64;znat</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">70</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/jgimeno"><img src="https://avatars.githubusercontent.com/u/4056757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgimeno"><b>Jonathan Gimeno</b></a><br><sub>&#64;jgimeno</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS"><b>NASA-AMMOS/3DTilesRendererJS</b></a><br><sub>Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f</sub></td>
-<td align="right"><b>2,552</b></td>
-<td align="right">437</td>
+<td align="right"><b>2,553</b></td>
+<td align="right">438</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -39,13 +39,13 @@
 <td align="right">3</td>
 <td><img src="https://github.com/vinceanalytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinceanalytics/vince"><b>vinceanalytics/vince</b></a><br><sub>Self Hosted Alternative To Google Analytics</sub></td>
 <td align="right"><b>2,010</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/worldview"><b>nasa-gibs/worldview</b></a><br><sub>Interactive interface for browsing global, full-resolution satellite imagery</sub></td>
-<td align="right"><b>1,980</b></td>
+<td align="right"><b>1,981</b></td>
 <td align="right">361</td>
 <td>JavaScript</td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/onearth"><b>nasa-gibs/onearth</b></a><br><sub>High-performance web services for tiled raster imagery and vector tiles</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">53</td>
 <td>Python</td>
 </tr>
@@ -303,7 +303,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 111 stars; 39 attributed candidates are tracked.
-- 89 multi-repository owners are queued for expansion.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

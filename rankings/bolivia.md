@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 03 Dec 2026 | <a href="../data/BO.json">JSON</a> |
+| 🟡 Provisional | **17** | 04 Dec 2026 | <a href="../data/BO.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ospfranco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ospfranco/sol"><b>ospfranco/sol</b></a><br><sub>MacOS launcher &amp; command palette</sub></td>
-<td align="right"><b>3,238</b></td>
+<td align="right"><b>3,240</b></td>
 <td align="right">199</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/vitiko98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitiko98/qobuz-dl"><b>vitiko98/qobuz-dl</b></a><br><sub>A complete Lossless and Hi-Res music downloader for Qobuz</sub></td>
-<td align="right"><b>2,433</b></td>
-<td align="right">319</td>
+<td align="right"><b>2,434</b></td>
+<td align="right">320</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Mats2208.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mats2208/MCP-Packet-Tracer"><b>Mats2208/MCP-Packet-Tracer</b></a><br><sub>AI-powered Cisco Packet Tracer automation over MCP. Describe a network in natural language and it generates, validates…</sub></td>
-<td align="right"><b>449</b></td>
-<td align="right">36</td>
+<td align="right"><b>460</b></td>
+<td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -126,6 +126,20 @@
 <td align="right">7</td>
 <td>Lua</td>
 </tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/VictorRancesCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VictorRancesCode/json_to_form"><b>VictorRancesCode/json&#95;to&#95;form</b></a><br><sub>A flutter plugin to use convert Json to Form</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">63</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/xandyx2014.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xandyx2014/Programador-pragmatico"><b>xandyx2014/Programador-pragmatico</b></a></td>
+<td align="right"><b>107</b></td>
+<td align="right">23</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -134,8 +148,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 130 stars; 15 attributed candidates are tracked.
-- 61 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 107 stars; 17 attributed candidates are tracked.
+- 54 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

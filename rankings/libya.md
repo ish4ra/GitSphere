@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/tahaak67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tahaak67/Farhan"><b>tahaak67/Farhan</b></a><br><sub>An Android app to help you with phone addiction.</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">9</td>
 <td>Kotlin</td>
 </tr>

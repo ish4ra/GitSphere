@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **428** | 27 Nov 2026 | <a href="../../data/developers/RE.json">JSON</a> |
+| 🟡 Provisional | **428** | 28 Nov 2026 | <a href="../../data/developers/RE.json">JSON</a> |
 
 </div>
 
@@ -830,7 +830,7 @@
 <td align="right">116</td>
 <td><a href="https://github.com/mcoutaye"><img src="https://avatars.githubusercontent.com/u/146701987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcoutaye"><b>Mathis Coutaye</b></a><br><sub>&#64;mcoutaye</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/LV.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/LV.json">JSON</a> |
 
 </div>
 
@@ -87,30 +87,30 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/CommunityServer"><b>ONLYOFFICE/CommunityServer</b></a><br><sub>Free open source office suite with business productivity tools: document and project management, CRM, mail aggregator.</sub></td>
-<td align="right"><b>3,188</b></td>
-<td align="right">672</td>
+<td align="right"><b>3,187</b></td>
+<td align="right">671</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/ssh-audit"><b>arthepsy/ssh-audit</b></a><br><sub>SSH server auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc)</sub></td>
 <td align="right"><b>2,990</b></td>
-<td align="right">260</td>
+<td align="right">261</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/tostercx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tostercx/GTAO_Booster_PoC"><b>tostercx/GTAO&#95;Booster&#95;PoC</b></a> <sub>archived</sub></td>
-<td align="right"><b>2,861</b></td>
-<td align="right">172</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/Bootstrap-Admin-Template"><b>puikinsh/Bootstrap-Admin-Template</b></a><br><sub>Metis - Free Bootstrap 5 Admin Dashboard Template</sub></td>
 <td align="right"><b>2,859</b></td>
 <td align="right">1,318</td>
 <td>HTML</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/tostercx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tostercx/GTAO_Booster_PoC"><b>tostercx/GTAO&#95;Booster&#95;PoC</b></a> <sub>archived</sub></td>
+<td align="right"><b>2,859</b></td>
+<td align="right">172</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -122,14 +122,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/Docker-DocumentServer"><b>ONLYOFFICE/Docker-DocumentServer</b></a><br><sub>ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and present…</sub></td>
-<td align="right"><b>2,557</b></td>
-<td align="right">714</td>
+<td align="right"><b>2,560</b></td>
+<td align="right">715</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nezvers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nezvers/Godot-GameTemplate"><b>nezvers/Godot-GameTemplate</b></a><br><sub>Template for top-down shooter, with solutions for tough problems.</sub></td>
-<td align="right"><b>1,677</b></td>
+<td align="right"><b>1,678</b></td>
 <td align="right">105</td>
 <td>GDScript</td>
 </tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/kube-mods.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kube-mods/kubejs"><b>kube-mods/kubejs</b></a></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">133</td>
 <td>Java</td>
 </tr>
@@ -402,29 +402,29 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/netxms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netxms/netxms"><b>netxms/netxms</b></a><br><sub>NetXMS - Open Source network and infrastructure monitoring and management</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">84</td>
+<td align="right"><b>440</b></td>
+<td align="right">85</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/core"><b>ONLYOFFICE/core</b></a><br><sub>Server core components which are a part of ONLYOFFICE Document Server</sub></td>
-<td align="right"><b>432</b></td>
-<td align="right">328</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/Sparkling"><b>ColorlibHQ/Sparkling</b></a><br><sub>Free responsive WordPress blog, business and WooCommerce theme built on Bootstrap — full-width slider, four sidebar lay…</sub></td>
 <td align="right"><b>431</b></td>
 <td align="right">329</td>
 <td>PHP</td>
 </tr>
 <tr>
+<td align="right">57</td>
+<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/core"><b>ONLYOFFICE/core</b></a><br><sub>Server core components which are a part of ONLYOFFICE Document Server</sub></td>
+<td align="right"><b>431</b></td>
+<td align="right">329</td>
+<td>C++</td>
+</tr>
+<tr>
 <td align="right">58</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/docker-onlyoffice-nextcloud"><b>ONLYOFFICE/docker-onlyoffice-nextcloud</b></a></td>
-<td align="right"><b>419</b></td>
-<td align="right">168</td>
+<td align="right"><b>420</b></td>
+<td align="right">167</td>
 <td>Shell</td>
 </tr>
 <tr>

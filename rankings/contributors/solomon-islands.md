@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 29 Nov 2026 | <a href="../../data/contributors/SB.json">JSON</a> |
+| 🟡 Provisional | **25** | 30 Nov 2026 | <a href="../../data/contributors/SB.json">JSON</a> |
 
 </div>
 
@@ -196,7 +196,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/7EX1U5"><img src="https://avatars.githubusercontent.com/u/31913866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7EX1U5"><b>7EX1U5</b></a><br><sub>&#64;7EX1U5 · 0 followers</sub></td>
+<td><a href="https://github.com/maesuajoe92"><img src="https://avatars.githubusercontent.com/u/228478562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maesuajoe92"><b>Joe Maesua</b></a><br><sub>&#64;maesuajoe92 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -205,7 +205,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/brilliantbulletsfc"><img src="https://avatars.githubusercontent.com/u/286102947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brilliantbulletsfc"><b>Brilliant Bullets Futsal Club</b></a><br><sub>&#64;brilliantbulletsfc · 0 followers</sub></td>
+<td><a href="https://github.com/7EX1U5"><img src="https://avatars.githubusercontent.com/u/31913866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7EX1U5"><b>7EX1U5</b></a><br><sub>&#64;7EX1U5 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/cbsihub"><img src="https://avatars.githubusercontent.com/u/276781841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbsihub"><b>Knoxly Oto</b></a><br><sub>&#64;cbsihub · 0 followers</sub></td>
+<td><a href="https://github.com/brilliantbulletsfc"><img src="https://avatars.githubusercontent.com/u/286102947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brilliantbulletsfc"><b>Brilliant Bullets Futsal Club</b></a><br><sub>&#64;brilliantbulletsfc · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -223,7 +223,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/hollisz8k0pw"><img src="https://avatars.githubusercontent.com/u/331272909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hollisz8k0pw"><b>Riksai Tahir</b></a><br><sub>&#64;hollisz8k0pw · 0 followers</sub></td>
+<td><a href="https://github.com/cbsihub"><img src="https://avatars.githubusercontent.com/u/276781841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbsihub"><b>Knoxly Oto</b></a><br><sub>&#64;cbsihub · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -232,7 +232,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/maesuajoe92"><img src="https://avatars.githubusercontent.com/u/228478562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maesuajoe92"><b>Joe Maesua</b></a><br><sub>&#64;maesuajoe92 · 0 followers</sub></td>
+<td><a href="https://github.com/hollisz8k0pw"><img src="https://avatars.githubusercontent.com/u/331272909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hollisz8k0pw"><b>Riksai Tahir</b></a><br><sub>&#64;hollisz8k0pw · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

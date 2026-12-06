@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 03 Dec 2026 | <a href="../data/BH.json">JSON</a> |
+| 🟡 Provisional | **11** | 04 Dec 2026 | <a href="../data/BH.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/walidshaari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist"><b>walidshaari/Certified-Kubernetes-Security-Specialist</b></a><br><sub>Curated resources help you prepare for the CNCF/Linux Foundation CKS 2021 &quot;Kubernetes Certified Security Specialist&quot; Ce…</sub></td>
-<td align="right"><b>2,137</b></td>
+<td align="right"><b>2,138</b></td>
 <td align="right">560</td>
 <td>AGS Script</td>
 </tr>

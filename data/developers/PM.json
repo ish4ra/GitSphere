@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":24,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":22,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjY2Mzg1ODM3","login":"Sduruty","name":"Sandie DURUTY","url":"https://github.com/Sduruty","avatarUrl":"https://avatars.githubusercontent.com/u/66385837?s=80&v=4","followers":0,"publicRepos":15,"location":"Saint-Pierre, Saint-Pierre & Miquelon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-29"},
+  {"rank":1,"id":"MDQ6VXNlcjY2Mzg1ODM3","login":"Sduruty","name":"Sandie DURUTY","url":"https://github.com/Sduruty","avatarUrl":"https://avatars.githubusercontent.com/u/66385837?s=80&v=4","followers":0,"publicRepos":15,"location":"Saint-Pierre, Saint-Pierre & Miquelon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
   {"rank":2,"id":"MDQ6VXNlcjEwNDkzMzI2","login":"netviolet","name":null,"url":"https://github.com/netviolet","avatarUrl":"https://avatars.githubusercontent.com/u/10493326?s=80&v=4","followers":0,"publicRepos":14,"location":"Saint-Pierre-et-Miquelon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
   {"rank":3,"id":"U_kgDOCu9QYA","login":"iamzadrotmrproper","name":null,"url":"https://github.com/iamzadrotmrproper","avatarUrl":"https://avatars.githubusercontent.com/u/183455840?s=80&v=4","followers":0,"publicRepos":6,"location":"St Pierre & Miquelon (PM)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-30"},
   {"rank":4,"id":"U_kgDOCuARTg","login":"ringdicaprio","name":null,"url":"https://github.com/ringdicaprio","avatarUrl":"https://avatars.githubusercontent.com/u/182456654?s=80&v=4","followers":0,"publicRepos":6,"location":"St. Pierre & Miquelon (PM)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-11-30"},
@@ -32,8 +32,8 @@
   {"rank":23,"id":"MDQ6VXNlcjgyNDUzNzg3","login":"Yann-BC","name":null,"url":"https://github.com/Yann-BC","avatarUrl":"https://avatars.githubusercontent.com/u/82453787?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Pierre et Miquelon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
   {"rank":24,"id":"MDQ6VXNlcjkxMTY5Mzk5","login":"Zax975","name":"✘avier DETCHEVERRY","url":"https://github.com/Zax975","avatarUrl":"https://avatars.githubusercontent.com/u/91169399?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Pierre et Miquelon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "979e04e027fcaca7",
-"updatedAt": "2026-12-06T02:20:32.235Z",
-"verifiedOn": "2026-11-29",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"contentHash": "04d7c192ef35c8ae",
+"updatedAt": "2026-12-06T19:58:35.882Z",
+"verifiedOn": "2026-11-30",
+"generatedAt": "2026-12-06T19:58:35.882Z"
 }

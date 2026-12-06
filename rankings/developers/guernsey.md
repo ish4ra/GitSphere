@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 27 Nov 2026 | <a href="../../data/developers/GG.json">JSON</a> |
+| 🟡 Provisional | **149** | 28 Nov 2026 | <a href="../../data/developers/GG.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/tris203"><img src="https://avatars.githubusercontent.com/u/18444302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tris203"><b>Tristan Knight</b></a><br><sub>&#64;tris203</sub></td>
-<td align="right"><b>44</b></td>
+<td align="right"><b>45</b></td>
 <td align="right">74</td>
 <td><sub>Guernsey</sub></td>
 </tr>
@@ -394,14 +394,14 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/DigeratiDesign"><img src="https://avatars.githubusercontent.com/u/127671144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DigeratiDesign"><b>Digerati</b></a><br><sub>&#64;DigeratiDesign</sub></td>
+<td><a href="https://github.com/Geelhem"><img src="https://avatars.githubusercontent.com/u/63026023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geelhem"><b>Geelhem</b></a><br><sub>&#64;Geelhem</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/Geelhem"><img src="https://avatars.githubusercontent.com/u/63026023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geelhem"><b>Geelhem</b></a><br><sub>&#64;Geelhem</sub></td>
+<td><a href="https://github.com/DigeratiDesign"><img src="https://avatars.githubusercontent.com/u/127671144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DigeratiDesign"><b>Digerati</b></a><br><sub>&#64;DigeratiDesign</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Guernsey</sub></td>

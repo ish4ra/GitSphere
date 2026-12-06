@@ -66,22 +66,22 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/Xpatch"><b>WindySha/Xpatch</b></a><br><sub>This is a tool to repackage apk file, then the apk can load any xposed modules installed in the device. It is another w…</sub></td>
-<td align="right"><b>3,067</b></td>
+<td align="right"><b>3,065</b></td>
 <td align="right">427</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvp/uhubctl"><b>mvp/uhubctl</b></a><br><sub>uhubctl - USB hub per-port power control</sub></td>
-<td align="right"><b>2,897</b></td>
+<td align="right"><b>2,900</b></td>
 <td align="right">267</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/MotionPlanning"><b>zhm-real/MotionPlanning</b></a><br><sub>Motion planning algorithms commonly used on autonomous vehicles. (path planning + path tracking)</sub></td>
-<td align="right"><b>2,768</b></td>
-<td align="right">638</td>
+<td align="right"><b>2,765</b></td>
+<td align="right">637</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/kanban-app"><b>huytd/kanban-app</b></a><br><sub>Kanban board built with Rust and Elm</sub></td>
-<td align="right"><b>1,801</b></td>
+<td align="right"><b>1,800</b></td>
 <td align="right">68</td>
 <td>Rust</td>
 </tr>
@@ -235,13 +235,13 @@
 <td align="right">31</td>
 <td><img src="https://github.com/leosuncin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leosuncin/nest-auth-example"><b>leosuncin/nest-auth-example</b></a><br><sub>Nest.js authentication with Passport. Realworld example</sub></td>
 <td align="right"><b>488</b></td>
-<td align="right">60</td>
+<td align="right">59</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-backup"><b>Androz2091/discord-backup</b></a><br><sub>📦 Complete framework to facilitate server backup using discord.js v13</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">86</td>
 <td>TypeScript</td>
 </tr>
@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/ManifestEditor"><b>WindySha/ManifestEditor</b></a><br><sub>This is a tool used to modify Android Manifest binary file.</sub></td>
 <td align="right"><b>425</b></td>
-<td align="right">115</td>
+<td align="right">114</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 122 stars; 110 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 122 stars; 113 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

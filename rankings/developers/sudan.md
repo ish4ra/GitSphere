@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **483** | 27 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
+| 🟡 Provisional | **483** | 28 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
 
 </div>
 
@@ -319,7 +319,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/beko09"><img src="https://avatars.githubusercontent.com/u/38497282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beko09"><b>abobaker hilal</b></a><br><sub>&#64;beko09</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><sub>sudan</sub></td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/Mohammed-Moniem"><img src="https://avatars.githubusercontent.com/u/52127214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Moniem"><b>Mohammed-Moniem</b></a><br><sub>&#64;Mohammed-Moniem</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><sub>Farog Diyab St, Mamora, Khartoum, Sudan</sub></td>
 </tr>
 <tr>
@@ -779,157 +779,157 @@
 </tr>
 <tr>
 <td align="right">109</td>
+<td><a href="https://github.com/Buidlender"><img src="https://avatars.githubusercontent.com/u/65054182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buidlender"><b>Buidlender</b></a><br><sub>&#64;Buidlender</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">62</td>
+<td><sub>SUDAN, ALGADAREF</sub></td>
+</tr>
+<tr>
+<td align="right">110</td>
 <td><a href="https://github.com/osama865"><img src="https://avatars.githubusercontent.com/u/60786545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osama865"><b>Osama</b></a><br><sub>&#64;osama865</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">58</td>
 <td><sub>Sudan/Khartoum</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">111</td>
 <td><a href="https://github.com/Mohie800"><img src="https://avatars.githubusercontent.com/u/66116297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohie800"><b>Mohyeldeen abdulazeem</b></a><br><sub>&#64;Mohie800</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">36</td>
 <td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/abdoalsir"><img src="https://avatars.githubusercontent.com/u/154691903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoalsir"><b>Abdulrahman</b></a><br><sub>&#64;abdoalsir</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">32</td>
 <td><sub>Omdurman, Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/Elzubair-Dev"><img src="https://avatars.githubusercontent.com/u/104657152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elzubair-Dev"><b>El zubair</b></a><br><sub>&#64;Elzubair-Dev</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">31</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/AhmedKamal199"><img src="https://avatars.githubusercontent.com/u/52962902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedKamal199"><b>AhmedKamal199</b></a><br><sub>&#64;AhmedKamal199</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">30</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><a href="https://github.com/iam-omer-mahdi"><img src="https://avatars.githubusercontent.com/u/48420470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-omer-mahdi"><b>iam-omer-mahdi</b></a><br><sub>&#64;iam-omer-mahdi</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">30</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/sarah-salaheldeen"><img src="https://avatars.githubusercontent.com/u/44163590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarah-salaheldeen"><b>Sarah Salaheldeen</b></a><br><sub>&#64;sarah-salaheldeen</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">27</td>
 <td><sub>Sudan, Khartoum</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><a href="https://github.com/HOZAIFA69"><img src="https://avatars.githubusercontent.com/u/54458162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HOZAIFA69"><b>HOZAIFA</b></a><br><sub>&#64;HOZAIFA69</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">24</td>
 <td><sub>sudan</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/Hassan-gobara"><img src="https://avatars.githubusercontent.com/u/75006333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hassan-gobara"><b>Hassan Adel Hassan Gobara</b></a><br><sub>&#64;Hassan-gobara</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">23</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><a href="https://github.com/gatkouth20"><img src="https://avatars.githubusercontent.com/u/14345598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatkouth20"><b>gatkouth nyuel</b></a><br><sub>&#64;gatkouth20</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">22</td>
 <td><sub>Juba-south sudan</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/NazarAmin"><img src="https://avatars.githubusercontent.com/u/49300513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazarAmin"><b>Nazar Amin</b></a><br><sub>&#64;NazarAmin</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">14</td>
 <td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><a href="https://github.com/cezaryt5"><img src="https://avatars.githubusercontent.com/u/94798484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cezaryt5"><b>Mohamed Musa</b></a><br><sub>&#64;cezaryt5</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">12</td>
 <td><sub>Nyala, Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/wondtech"><img src="https://avatars.githubusercontent.com/u/23183995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wondtech"><b>WondTech - وندتيك</b></a><br><sub>&#64;wondtech</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">9</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/abdalla22"><img src="https://avatars.githubusercontent.com/u/29780222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdalla22"><b>Abdallah Sabeel</b></a><br><sub>&#64;abdalla22</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td><sub>sudan</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/Moe-Suhail"><img src="https://avatars.githubusercontent.com/u/108145557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moe-Suhail"><b>Mohammed Adil Hassan Taha</b></a><br><sub>&#64;Moe-Suhail</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/MustafaAlgamar"><img src="https://avatars.githubusercontent.com/u/88892891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MustafaAlgamar"><b>MustafaAlgamar</b></a><br><sub>&#64;MustafaAlgamar</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><a href="https://github.com/emoCode011"><img src="https://avatars.githubusercontent.com/u/33621403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emoCode011"><b>Emo Code 011</b></a><br><sub>&#64;emoCode011</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Sudan, Khrtoom</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/razazsaif"><img src="https://avatars.githubusercontent.com/u/101605050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/razazsaif"><b>Razaz</b></a><br><sub>&#64;razazsaif</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/fgscripts"><img src="https://avatars.githubusercontent.com/u/42928148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fgscripts"><b>Abdulrahman Muhammed Hassan</b></a><br><sub>&#64;fgscripts</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td><sub>Khartoum, Sudan.</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/mubarack"><img src="https://avatars.githubusercontent.com/u/5739249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mubarack"><b>Mubarack</b></a><br><sub>&#64;mubarack</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td><sub>Juba South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/harithsiddiq"><img src="https://avatars.githubusercontent.com/u/21970011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harithsiddiq"><b>Harith Siddiq</b></a><br><sub>&#64;harithsiddiq</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">81</td>
 <td><sub>sudan</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/Buidlender"><img src="https://avatars.githubusercontent.com/u/65054182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buidlender"><b>Buidlender</b></a><br><sub>&#64;Buidlender</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">62</td>
-<td><sub>SUDAN, ALGADAREF</sub></td>
 </tr>
 <tr>
 <td align="right">131</td>

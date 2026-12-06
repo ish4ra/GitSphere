@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **423** | 27 Nov 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
+| 🟡 Provisional | **423** | 29 Nov 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-AXG"><b>Aziz falah</b></a><br><sub>&#64;Aziz-AXG</sub></td>
-<td align="right"><b>3,595</b></td>
+<td align="right"><b>3,594</b></td>
 <td align="right">23</td>
 <td><sub>Baghdad, Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajjad-salam"><b>sajjad&#95;salam</b></a><br><sub>&#64;sajjad-salam</sub></td>
-<td align="right"><b>2,985</b></td>
+<td align="right"><b>2,984</b></td>
 <td align="right">75</td>
 <td><sub>iraq-baghdad</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><a href="https://github.com/abdulbasit-dev"><img src="https://avatars.githubusercontent.com/u/63780568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulbasit-dev"><b>Abdulbasit Salah</b></a><br><sub>&#64;abdulbasit-dev</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">178</td>
+<td align="right">179</td>
 <td><sub>Iraq - Erbil</sub></td>
 </tr>
 <tr>
@@ -471,17 +471,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/Gruce"><img src="https://avatars.githubusercontent.com/u/5357529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gruce"><b>Hasan Alkarnosy</b></a><br><sub>&#64;Gruce</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">43</td>
+<td><sub>Iraq, Basra</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/zeyadsharo"><img src="https://avatars.githubusercontent.com/u/33178745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeyadsharo"><b>Zeyad Khadeeda</b></a><br><sub>&#64;zeyadsharo</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">81</td>
 <td><sub>iraq</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/Gruce"><img src="https://avatars.githubusercontent.com/u/5357529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gruce"><b>Hasan Alkarnosy</b></a><br><sub>&#64;Gruce</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">43</td>
-<td><sub>Iraq, Basra</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>

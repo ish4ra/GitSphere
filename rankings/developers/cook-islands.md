@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 29 Nov 2026 | <a href="../../data/developers/CK.json">JSON</a> |
+| 🟡 Provisional | **32** | 30 Nov 2026 | <a href="../../data/developers/CK.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><a href="https://github.com/cacamelio"><img src="https://avatars.githubusercontent.com/u/175979272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cacamelio"><b>cacamelio</b></a><br><sub>&#64;cacamelio</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><sub>Aitutaki, Cook Islands</sub></td>
 </tr>
 <tr>

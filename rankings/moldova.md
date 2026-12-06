@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 03 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **66** | 03 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -45,28 +45,28 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Rudolf-Barbu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rudolf-Barbu/Ward"><b>Rudolf-Barbu/Ward</b></a><br><sub>Server dashboard that enables you to monitor and track the status of your server.</sub></td>
-<td align="right"><b>2,309</b></td>
+<td align="right"><b>2,308</b></td>
 <td align="right">218</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/griddycode"><b>face-hh/griddycode</b></a><br><sub>A code editor made with Godot. Code has never been more lit!</sub></td>
-<td align="right"><b>2,211</b></td>
+<td align="right"><b>2,213</b></td>
 <td align="right">133</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/webx"><b>face-hh/webx</b></a> <sub>archived</sub><br><sub>An alternative for the World Wide Web - browse websites such as buss://yippie.rizz made in HTML, CSS and Lua. Custom we…</sub></td>
-<td align="right"><b>1,921</b></td>
+<td align="right"><b>1,920</b></td>
 <td align="right">146</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/aconfmgr"><b>CyberShadow/aconfmgr</b></a><br><sub>A configuration manager for Arch Linux</sub></td>
-<td align="right"><b>1,692</b></td>
+<td align="right"><b>1,694</b></td>
 <td align="right">49</td>
 <td>Shell</td>
 </tr>
@@ -269,14 +269,14 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/dimmg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimmg/flusk"><b>dimmg/flusk</b></a><br><sub>Boilerplate API on how to structure big Flask applications (includes SQLAlchemy, Docker, nginx)</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/bruh"><b>face-hh/bruh</b></a><br><sub>An unconventional Image Format, that stores pixel data as plain-text hexadecimal values with &quot;.bruh&quot; extension.</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">36</td>
 <td>Rust</td>
 </tr>
@@ -469,6 +469,20 @@
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/uptrace-go"><b>uptrace/uptrace-go</b></a><br><sub>OpenTelemetry Go distribution for Uptrace</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">21</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/tweetfree"><b>face-hh/tweetfree</b></a> <sub>archived</sub><br><sub>Twitter&#39;s API made free using puppeteer</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">21</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -477,7 +491,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 64 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 109 stars; 66 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

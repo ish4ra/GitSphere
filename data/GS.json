@@ -8,10 +8,10 @@
 "coverage": {"basis":"partial","cutoffStars":148,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":9,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":22,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNTQwMzg5NjY=","name":"autossh","nameWithOwner":"Autossh/autossh","url":"https://github.com/Autossh/autossh","description":"This is an unofficial image,If you are the owner, you can apply for ownership.","stars":635,"forks":46,"primaryLanguage":"C","license":null,"createdAt":"2021-04-02T14:13:00Z","pushedAt":"2024-07-20T14:21:49Z","archived":false,"owner":{"login":"Autossh","name":"Autossh","type":"Organization","url":"https://github.com/Autossh","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
-  {"rank":2,"id":"R_kgDOMhLxVg","name":"pyjailbreaker","nameWithOwner":"jailctf/pyjailbreaker","url":"https://github.com/jailctf/pyjailbreaker","description":"Python sandbox escape wiki + payload generator","stars":148,"forks":4,"primaryLanguage":"Python","license":null,"createdAt":"2024-08-09T01:26:02Z","pushedAt":"2024-09-18T05:35:54Z","archived":false,"owner":{"login":"jailctf","name":"jailctf","type":"Organization","url":"https://github.com/jailctf","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-03"}
+  {"rank":2,"id":"R_kgDOMhLxVg","name":"pyjailbreaker","nameWithOwner":"jailctf/pyjailbreaker","url":"https://github.com/jailctf/pyjailbreaker","description":"Python sandbox escape wiki + payload generator","stars":148,"forks":4,"primaryLanguage":"Python","license":null,"createdAt":"2024-08-09T01:26:02Z","pushedAt":"2024-09-18T05:35:54Z","archived":false,"owner":{"login":"jailctf","name":"jailctf","type":"Organization","url":"https://github.com/jailctf","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "216668887bceea90",
-"updatedAt": "2026-12-06T11:01:01.050Z",
-"verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-06T11:01:01.050Z"
+"contentHash": "51c49b37ff756179",
+"updatedAt": "2026-12-06T19:58:35.882Z",
+"verifiedOn": "2026-12-05",
+"generatedAt": "2026-12-06T19:58:35.882Z"
 }

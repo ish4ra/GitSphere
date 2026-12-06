@@ -115,6 +115,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/Bayu-Risanto"><img src="https://avatars.githubusercontent.com/u/36344804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bayu-Risanto"><b>Christoforus Bayu Risanto</b></a><br><sub>&#64;Bayu-Risanto · 3 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">29</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/luce-amen"><img src="https://avatars.githubusercontent.com/u/248952018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luce-amen"><b>⠀⠀ ⠀⠀ 𓏢 ⠀⠀⠀ ⠀⠀august</b></a><br><sub>&#64;luce-amen · 145 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">27</td>
@@ -123,25 +132,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><a href="https://github.com/kn0del"><img src="https://avatars.githubusercontent.com/u/246881185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kn0del"><b>KNØDEL</b></a><br><sub>&#64;kn0del · 0 followers</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">19</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Bayu-Risanto"><img src="https://avatars.githubusercontent.com/u/36344804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bayu-Risanto"><b>Christoforus Bayu Risanto</b></a><br><sub>&#64;Bayu-Risanto · 3 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">21</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/UnTradi"><img src="https://avatars.githubusercontent.com/u/286452033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnTradi"><b>Un dev en el Novus Ordo</b></a><br><sub>&#64;UnTradi · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">17</td>
@@ -150,7 +141,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/NOPR9D"><img src="https://avatars.githubusercontent.com/u/75882457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NOPR9D"><b>NOPR9D ☄️</b></a><br><sub>&#64;NOPR9D · 15 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
@@ -159,7 +150,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/spepei484-coder"><img src="https://avatars.githubusercontent.com/u/276364792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spepei484-coder"><b>Sheretenya</b></a><br><sub>&#64;spepei484-coder · 1 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
@@ -168,10 +159,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/meereuk"><img src="https://avatars.githubusercontent.com/u/86495699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meereuk"><b>KKUL</b></a><br><sub>&#64;meereuk · 2 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/kn0del"><img src="https://avatars.githubusercontent.com/u/246881185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kn0del"><b>KNØDEL</b></a><br><sub>&#64;kn0del · 0 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

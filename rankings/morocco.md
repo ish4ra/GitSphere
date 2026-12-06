@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template"><b>wassim249/fastapi-langgraph-agent-production-ready-template</b></a><br><sub>A production-ready FastAPI template for building AI agent applications with LangGraph integration. This template provid…</sub></td>
-<td align="right"><b>2,760</b></td>
-<td align="right">650</td>
+<td align="right"><b>2,768</b></td>
+<td align="right">651</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/melbahja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melbahja/goph"><b>melbahja/goph</b></a><br><sub>🤘 The native golang ssh client to execute your commands over ssh connection. 🚀🚀</sub></td>
-<td align="right"><b>2,041</b></td>
+<td align="right"><b>2,042</b></td>
 <td align="right">141</td>
 <td>Go</td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/Fancybuttons"><b>medyo/Fancybuttons</b></a><br><sub>Icons, Borders, Radius ... for Android buttons</sub></td>
-<td align="right"><b>1,749</b></td>
+<td align="right"><b>1,748</b></td>
 <td align="right">387</td>
 <td>Java</td>
 </tr>
@@ -255,14 +255,14 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/AmineSoukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmineSoukara/amazon-music"><b>AmineSoukara/amazon-music</b></a><br><sub>Amazon Music API, offering metadata, playback, search, and lookups for tracks, albums, artists, playlists, and podcasts…</sub></td>
-<td align="right"><b>499</b></td>
+<td align="right"><b>501</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/yassir-jeraidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassir-jeraidi/full-calendar"><b>yassir-jeraidi/full-calendar</b></a><br><sub>A feature-rich calendar application built with React, TypeScript, and ShadCN UI components. This project provides a cus…</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">57</td>
 <td>TypeScript</td>
 </tr>
@@ -668,7 +668,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/anyantudre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anyantudre/florence-2-cookbook"><b>anyantudre/florence-2-cookbook</b></a><br><sub>Unofficial notebooks and resources for Microsoft&#39;s Florence-2 vision-language model: inference, auto-labelling and fine…</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">21</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -696,7 +696,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/salahhusa9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salahhusa9/laravel-updater"><b>salahhusa9/laravel-updater</b></a><br><sub>Laravel Updater is a simple yet powerful package for updater your Laravel applications. It makes it easy to upgrade you…</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">19</td>
 <td>PHP</td>
 </tr>

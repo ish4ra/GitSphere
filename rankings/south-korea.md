@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/KR.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/KR.json">JSON</a> |
 
 </div>
 
@@ -479,22 +479,22 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/edwardkim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edwardkim/rhwp"><b>edwardkim/rhwp</b></a><br><sub>아래한글 hwp viewer and editor by rust and wasm</sub></td>
-<td align="right"><b>4,203</b></td>
-<td align="right">821</td>
+<td align="right"><b>4,210</b></td>
+<td align="right">827</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/matt1398.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matt1398/claude-devtools"><b>matt1398/claude-devtools</b></a><br><sub>The missing DevTools for Claude Code — inspect session logs, tool calls, token usage, subagents, and context window in…</sub></td>
-<td align="right"><b>4,061</b></td>
-<td align="right">318</td>
+<td align="right"><b>4,060</b></td>
+<td align="right">317</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/jinwchoi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jinwchoi/awesome-action-recognition"><b>jinwchoi/awesome-action-recognition</b></a><br><sub>A curated list of action recognition and related area resources</sub></td>
 <td align="right"><b>4,050</b></td>
-<td align="right">718</td>
+<td align="right">719</td>
 <td>—</td>
 </tr>
 <tr>
@@ -507,8 +507,8 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/code-yeongyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-yeongyu/lazycodex"><b>code-yeongyu/lazycodex</b></a><br><sub>The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion insi…</sub></td>
-<td align="right"><b>3,974</b></td>
-<td align="right">256</td>
+<td align="right"><b>3,983</b></td>
+<td align="right">255</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -521,7 +521,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/graykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graykode/abtop"><b>graykode/abtop</b></a><br><sub>Like htop, but for AI coding agents. Monitor Claude Code &amp; Codex CLI sessions, tokens, context window, rate limits, and…</sub></td>
-<td align="right"><b>3,897</b></td>
+<td align="right"><b>3,902</b></td>
 <td align="right">349</td>
 <td>Rust</td>
 </tr>
@@ -535,7 +535,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/mingrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mingrammer/go-web-framework-stars"><b>mingrammer/go-web-framework-stars</b></a><br><sub>:star: Web frameworks for Go, most starred on GitHub</sub></td>
-<td align="right"><b>3,848</b></td>
+<td align="right"><b>3,849</b></td>
 <td align="right">261</td>
 <td>Go</td>
 </tr>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/orioncactus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orioncactus/pretendard"><b>orioncactus/pretendard</b></a><br><sub>어느 플랫폼에서든 사용할 수 있는 system-ui 대체 글꼴 &#124; A system-ui alternative font for all cross-platform</sub></td>
-<td align="right"><b>3,684</b></td>
+<td align="right"><b>3,688</b></td>
 <td align="right">215</td>
 <td>Python</td>
 </tr>
@@ -563,21 +563,21 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/baeharam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baeharam/Must-Know-About-Frontend"><b>baeharam/Must-Know-About-Frontend</b></a><br><sub>:mortar&#95;board: 취준생이라면 알면 좋을 프론트엔드 관련 지식들</sub></td>
-<td align="right"><b>3,670</b></td>
+<td align="right"><b>3,671</b></td>
 <td align="right">570</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/ssut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssut/payload-dumper-go"><b>ssut/payload-dumper-go</b></a><br><sub>an android OTA payload dumper written in Go</sub></td>
-<td align="right"><b>3,658</b></td>
-<td align="right">303</td>
+<td align="right"><b>3,665</b></td>
+<td align="right">304</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/awesome-devblog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awesome-devblog/awesome-devblog"><b>awesome-devblog/awesome-devblog</b></a><br><sub>어썸데브블로그. 국내 개발/기술 블로그 모음(only 실명으로).</sub></td>
-<td align="right"><b>3,583</b></td>
+<td align="right"><b>3,582</b></td>
 <td align="right">739</td>
 <td>—</td>
 </tr>
@@ -591,14 +591,14 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/vozlt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vozlt/nginx-module-vts"><b>vozlt/nginx-module-vts</b></a><br><sub>Nginx virtual host traffic status module</sub></td>
-<td align="right"><b>3,509</b></td>
+<td align="right"><b>3,506</b></td>
 <td align="right">487</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/leehosung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leehosung/awesome-devteam"><b>leehosung/awesome-devteam</b></a><br><sub>좋은 개발팀을 만드는데 도움이 되는 자료</sub></td>
-<td align="right"><b>3,393</b></td>
+<td align="right"><b>3,395</b></td>
 <td align="right">291</td>
 <td>—</td>
 </tr>
@@ -612,8 +612,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/OvenMediaLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OvenMediaLabs/OvenMediaEngine"><b>OvenMediaLabs/OvenMediaEngine</b></a><br><sub>OvenMediaEngine (OME) is a Sub-Second Latency Live Streaming Server with Large-Scale and High-Definition. #WebRTC #LLHLS</sub></td>
-<td align="right"><b>3,313</b></td>
-<td align="right">1,148</td>
+<td align="right"><b>3,315</b></td>
+<td align="right">1,149</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -627,64 +627,64 @@
 <td align="right">87</td>
 <td><img src="https://github.com/milooy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milooy/remote-or-flexible-work-company-in-korea"><b>milooy/remote-or-flexible-work-company-in-korea</b></a><br><sub>한국에서 원격근무 혹은 자율출퇴근이 되는 회사 리스트를 아카이브합니다</sub></td>
 <td align="right"><b>3,279</b></td>
-<td align="right">298</td>
+<td align="right">297</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/graykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graykode/nlp-roadmap"><b>graykode/nlp-roadmap</b></a><br><sub>ROADMAP(Mind Map) and KEYWORD for students those who have interest in learning NLP</sub></td>
-<td align="right"><b>3,267</b></td>
+<td align="right"><b>3,268</b></td>
 <td align="right">511</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/minar09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minar09/awesome-virtual-try-on"><b>minar09/awesome-virtual-try-on</b></a><br><sub>A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.</sub></td>
-<td align="right"><b>3,236</b></td>
-<td align="right">383</td>
-<td>—</td>
+<td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
+<td align="right"><b>3,249</b></td>
+<td align="right">566</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
-<td align="right"><b>3,222</b></td>
-<td align="right">559</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/minar09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minar09/awesome-virtual-try-on"><b>minar09/awesome-virtual-try-on</b></a><br><sub>A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.</sub></td>
+<td align="right"><b>3,236</b></td>
+<td align="right">385</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/hyochan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyochan/react-native-iap"><b>hyochan/react-native-iap</b></a> <sub>archived</sub><br><sub>Moved to the OpenIAP monorepo: github.com/hyodotdev/openiap (libraries/react-native-iap). In App Purchase module for Re…</sub></td>
-<td align="right"><b>3,219</b></td>
+<td align="right"><b>3,218</b></td>
 <td align="right">682</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/mast3r"><b>naver/mast3r</b></a><br><sub>Grounding Image Matching in 3D with MASt3R</sub></td>
-<td align="right"><b>3,187</b></td>
+<td align="right"><b>3,191</b></td>
 <td align="right">294</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/kciter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kciter/qart.js"><b>kciter/qart.js</b></a><br><sub>Generate artistic QR code. 🎨</sub></td>
-<td align="right"><b>3,184</b></td>
+<td align="right"><b>3,183</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/kyujin-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyujin-cho/pixel-volte-patch"><b>kyujin-cho/pixel-volte-patch</b></a><br><sub>Pixel IMS: Rootless replacement for Tensor Pixel VoLTE patch</sub></td>
-<td align="right"><b>3,142</b></td>
-<td align="right">232</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
+<td align="right"><b>3,151</b></td>
+<td align="right">453</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
-<td align="right"><b>3,140</b></td>
-<td align="right">451</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/kyujin-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyujin-cho/pixel-volte-patch"><b>kyujin-cho/pixel-volte-patch</b></a><br><sub>Pixel IMS: Rootless replacement for Tensor Pixel VoLTE patch</sub></td>
+<td align="right"><b>3,149</b></td>
+<td align="right">233</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -696,15 +696,15 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/mahlernim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahlernim/google-timeline-visualizer"><b>mahlernim/google-timeline-visualizer</b></a><br><sub>Visualize your year in travel using your Google Location History (Timeline) data</sub></td>
-<td align="right"><b>3,078</b></td>
-<td align="right">416</td>
+<td align="right"><b>3,077</b></td>
+<td align="right">417</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/dahlia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dahlia/awesome-sqlalchemy"><b>dahlia/awesome-sqlalchemy</b></a><br><sub>A curated list of awesome tools for SQLAlchemy</sub></td>
-<td align="right"><b>3,073</b></td>
-<td align="right">168</td>
+<td align="right"><b>3,072</b></td>
+<td align="right">169</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -717,8 +717,8 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/chengyi-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chengyi-ai/native-subtitle-quote-image"><b>chengyi-ai/native-subtitle-quote-image</b></a><br><sub>保留视频内嵌字幕，精确取帧并生成 3:4 社交长图的 Agent Skill</sub></td>
-<td align="right"><b>3,030</b></td>
-<td align="right">297</td>
+<td align="right"><b>3,037</b></td>
+<td align="right">296</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,030 stars; 150 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 3,037 stars; 150 attributed candidates are tracked.
+- 133 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

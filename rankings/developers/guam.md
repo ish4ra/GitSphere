@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **180** | 27 Nov 2026 | <a href="../../data/developers/GU.json">JSON</a> |
+| 🟡 Provisional | **180** | 28 Nov 2026 | <a href="../../data/developers/GU.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/dannikate"><img src="https://avatars.githubusercontent.com/u/71364766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannikate"><b>Dannika</b></a><br><sub>&#64;dannikate</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>

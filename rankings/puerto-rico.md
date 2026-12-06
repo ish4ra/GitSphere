@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | 03 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **59** | 04 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -45,15 +45,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/josean-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josean-dev/dev-environment-files"><b>josean-dev/dev-environment-files</b></a></td>
-<td align="right"><b>4,142</b></td>
-<td align="right">885</td>
+<td align="right"><b>4,144</b></td>
+<td align="right">884</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/dnsrecon"><b>darkoperator/dnsrecon</b></a><br><sub>DNS Enumeration Script</sub></td>
-<td align="right"><b>3,099</b></td>
-<td align="right">574</td>
+<td align="right"><b>3,100</b></td>
+<td align="right">573</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-scripts"><b>EsotericSoftware/spine-scripts</b></a><br><sub>Scripts to export from PhotoShop and other tools to Spine&#39;s JSON data format.</sub></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>505</b></td>
 <td align="right">243</td>
 <td>JavaScript</td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Keinta15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Keinta15/Magisk-iOS-Emoji"><b>Keinta15/Magisk-iOS-Emoji</b></a><br><sub>Systemlessly replaces emoji font with iOS Emoji</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>417</b></td>
 <td align="right">54</td>
 <td>Shell</td>
 </tr>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/egmtm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egmtm/EGM-Downloader"><b>egmtm/EGM-Downloader</b></a><br><sub>Free, open source video and audio downloader for 1000+ sites. Native desktop apps for Windows, macOS and Linux, built o…</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
@@ -427,6 +427,13 @@
 <td align="right">18</td>
 <td>CoffeeScript</td>
 </tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/FutoRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FutoRicky/linkedin-email-extractor"><b>FutoRicky/linkedin-email-extractor</b></a><br><sub>A node web scraper to extract your linkedin connection emails</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">30</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -435,8 +442,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 58 attributed candidates are tracked.
-- 21 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 108 stars; 59 attributed candidates are tracked.
+- 14 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
