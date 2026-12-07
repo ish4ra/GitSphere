@@ -7,10 +7,10 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
 "coverage": {"basis":"partial","cutoffStars":342,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":97,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOH-IAzQ","name":"VolleyVision","nameWithOwner":"shukkkur/VolleyVision","url":"https://github.com/shukkkur/VolleyVision","description":"Applying Deep Learning Approaches to Volleyball Data","stars":342,"forks":59,"primaryLanguage":"Python","license":{"spdxId":"AGPL-3.0"},"createdAt":"2022-09-10T05:47:56Z","pushedAt":"2025-06-20T04:17:07Z","archived":false,"owner":{"login":"shukkkur","name":"Shakhansho Shukur Sabzaliev","type":"User","url":"https://github.com/shukkkur","location":"Khorog, Gorno-Badakhshan","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-04"}
+  {"rank":1,"id":"R_kgDOH-IAzQ","name":"VolleyVision","nameWithOwner":"shukkkur/VolleyVision","url":"https://github.com/shukkkur/VolleyVision","description":"Applying Deep Learning Approaches to Volleyball Data","stars":342,"forks":59,"primaryLanguage":"Python","license":{"spdxId":"AGPL-3.0"},"createdAt":"2022-09-10T05:47:56Z","pushedAt":"2025-06-20T04:17:07Z","archived":false,"owner":{"login":"shukkkur","name":"Shakhansho Shukur Sabzaliev","type":"User","url":"https://github.com/shukkkur","location":"Khorog, Gorno-Badakhshan","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "45fb3e869d5f0468",
-"updatedAt": "2026-12-06T19:58:35.882Z",
-"verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"contentHash": "8391c7fbb80f3258",
+"updatedAt": "2026-12-07T12:11:36.172Z",
+"verifiedOn": "2026-12-07",
+"generatedAt": "2026-12-07T12:11:36.172Z"
 }

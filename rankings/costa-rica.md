@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 04 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **72** | 04 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Arikatsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arikatsu/WutheringWaves_Data"><b>Arikatsu/WutheringWaves&#95;Data</b></a><br><sub>A repository containing datamined data for the game Wuthering Waves</sub></td>
-<td align="right"><b>357</b></td>
+<td align="right"><b>358</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
@@ -149,17 +149,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/jetm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jetm/mediatek-mt7927-dkms"><b>jetm/mediatek-mt7927-dkms</b></a><br><sub>DKMS package for MediaTek MT7927/MT6639 Filogic 380 WiFi 7 + Bluetooth on Linux</sub></td>
+<td align="right"><b>302</b></td>
+<td align="right">24</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/apokalipto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apokalipto/devise_saml_authenticatable"><b>apokalipto/devise&#95;saml&#95;authenticatable</b></a><br><sub>Devise SAML 2.0 authentication strategy</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">162</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/jetm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jetm/mediatek-mt7927-dkms"><b>jetm/mediatek-mt7927-dkms</b></a><br><sub>DKMS package for MediaTek MT7927/MT6639 Filogic 380 WiFi 7 + Bluetooth on Linux</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">25</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -497,6 +497,34 @@
 <td align="right">0</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus"><b>simovilab/databus</b></a><br><sub>A real-time server implementing the GTFS Schedule and Realtime specifications for transit data management.</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/kivy-gmaps"><b>tito/kivy-gmaps</b></a><br><sub>Google maps integration within Kivy application</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">27</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/reporte-sitp"><b>simovilab/reporte-sitp</b></a><br><sub>InfoTP (Sistemas de información para el transporte público inteligente): una guía práctica de diseño e implementación</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/nest-teslo-shop"><b>Klerith/nest-teslo-shop</b></a><br><sub>Repositorio del proyecto de TesloShop de mi curso de NestJS</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">145</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -505,8 +533,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 104 stars; 68 attributed candidates are tracked.
-- 35 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 99 stars; 72 attributed candidates are tracked.
+- 23 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

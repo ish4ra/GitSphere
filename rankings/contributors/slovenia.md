@@ -439,7 +439,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/gto76"><img src="https://avatars.githubusercontent.com/u/1396046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gto76"><b>Jure Šorn</b></a><br><sub>&#64;gto76 · 1,231 followers</sub></td>
+<td><a href="https://github.com/gto76"><img src="https://avatars.githubusercontent.com/u/1396046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gto76"><b>Jure Šorn</b></a><br><sub>&#64;gto76 · 1,230 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">93</td>
 <td align="right">0</td>
@@ -858,7 +858,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 122 of 486 discovered developers (364 awaiting measurement).
+- **Measured:** 126 of 490 discovered developers (364 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 220 in round 1.

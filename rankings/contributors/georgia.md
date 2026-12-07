@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamaduka"><b>George Mamadashvili</b></a><br><sub>&#64;Mamaduka · 383 followers</sub></td>
+<td><a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamaduka"><b>George Mamadashvili</b></a><br><sub>&#64;Mamaduka · 382 followers</sub></td>
 <td align="right"><b>3,355</b></td>
 <td align="right">1,857</td>
 <td align="right">466</td>
@@ -169,7 +169,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/AlakhiarovSalekh"><img src="https://avatars.githubusercontent.com/u/293670084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlakhiarovSalekh"><b>Salekh Alakhiarov</b></a><br><sub>&#64;AlakhiarovSalekh · 454 followers</sub></td>
+<td><a href="https://github.com/AlakhiarovSalekh"><img src="https://avatars.githubusercontent.com/u/293670084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlakhiarovSalekh"><b>Salekh Alakhiarov</b></a><br><sub>&#64;AlakhiarovSalekh · 460 followers</sub></td>
 <td align="right"><b>803</b></td>
 <td align="right">695</td>
 <td align="right">54</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/artichokeee"><img src="https://avatars.githubusercontent.com/u/110253971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artichokeee"><b>Artsiom Rusau</b></a><br><sub>&#64;artichokeee · 482 followers</sub></td>
+<td><a href="https://github.com/artichokeee"><img src="https://avatars.githubusercontent.com/u/110253971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artichokeee"><b>Artsiom Rusau</b></a><br><sub>&#64;artichokeee · 481 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">76</td>
 <td align="right">10</td>
@@ -574,7 +574,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/georgegognadze"><img src="https://avatars.githubusercontent.com/u/5657445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgegognadze"><b>George Gognadze</b></a><br><sub>&#64;georgegognadze · 100 followers</sub></td>
+<td><a href="https://github.com/georgegognadze"><img src="https://avatars.githubusercontent.com/u/5657445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgegognadze"><b>George Gognadze</b></a><br><sub>&#64;georgegognadze · 99 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">32</td>
 <td align="right">0</td>
@@ -912,7 +912,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 136 of 453 discovered developers (317 awaiting measurement).
+- **Measured:** 140 of 456 discovered developers (316 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 18 of 167 in round 1.

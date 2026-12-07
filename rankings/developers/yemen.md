@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/OsamaAlmamri"><img src="https://avatars.githubusercontent.com/u/43526628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsamaAlmamri"><b>Osama Al-mamari</b></a><br><sub>&#64;OsamaAlmamri</sub></td>
-<td align="right"><b>920</b></td>
+<td align="right"><b>919</b></td>
 <td align="right">131</td>
 <td><sub>Sana&#39;a ,Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/SaraAhmed1999"><img src="https://avatars.githubusercontent.com/u/125925124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaraAhmed1999"><b>Sara Ahmed</b></a><br><sub>&#64;SaraAhmed1999</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>888</b></td>
 <td align="right">1</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/AbdulrhmanBashammmakh"><img src="https://avatars.githubusercontent.com/u/73081256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulrhmanBashammmakh"><b>AB238</b></a><br><sub>&#64;AbdulrhmanBashammmakh</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">50</td>
 <td><sub>Sanaa Yemen</sub></td>
 </tr>
@@ -60,13 +60,13 @@
 <td align="right">6</td>
 <td><a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WatheqAlshowaiter"><b>Watheq Alshowaiter</b></a><br><sub>&#64;WatheqAlshowaiter</sub></td>
 <td align="right"><b>407</b></td>
-<td align="right">501</td>
+<td align="right">502</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/AhmadHRai"><img src="https://avatars.githubusercontent.com/u/72130324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadHRai"><b>Ahmad Alrai</b></a><br><sub>&#64;AhmadHRai</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>405</b></td>
 <td align="right">35</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/aymanalhattami"><img src="https://avatars.githubusercontent.com/u/34315778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanalhattami"><b>Ayman Alhattami</b></a><br><sub>&#64;aymanalhattami</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">132</td>
 <td><sub>Yemen</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 04 Dec 2026 | <a href="../data/AL.json">JSON</a> |
+| 🟡 Provisional | **32** | 05 Dec 2026 | <a href="../data/AL.json">JSON</a> |
 
 </div>
 
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/Django-Twitter-Clone"><b>redianmarku/Django-Twitter-Clone</b></a><br><sub>A fully functional Twitter Clone built with Django.</sub></td>
-<td align="right"><b>292</b></td>
+<td align="right"><b>291</b></td>
 <td align="right">132</td>
 <td>Python</td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/gutogalego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gutogalego/roadmap-dev"><b>gutogalego/roadmap-dev</b></a></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
 </tr>
@@ -191,17 +191,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/edisonneza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edisonneza/jspdf-invoice-template"><b>edisonneza/jspdf-invoice-template</b></a><br><sub>PDF template created to generate invoices based on props object. Using jsPDF library.</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">43</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/fadion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadion/Maneuver"><b>fadion/Maneuver</b></a><br><sub>Easily deploy Laravel projects via FTP or SFTP, using Git for versioning</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">26</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/edisonneza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edisonneza/jspdf-invoice-template"><b>edisonneza/jspdf-invoice-template</b></a><br><sub>PDF template created to generate invoices based on props object. Using jsPDF library.</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">43</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">27</td>

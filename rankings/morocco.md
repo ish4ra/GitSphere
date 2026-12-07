@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -101,22 +101,22 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/bellaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bellaj/Blockchain"><b>bellaj/Blockchain</b></a><br><sub>Compilation of useful documents and scientific papers about Blockchain &amp; cryptocurrencies.</sub></td>
-<td align="right"><b>1,198</b></td>
+<td align="right"><b>1,199</b></td>
 <td align="right">441</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benweet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benweet/stackedit.js"><b>benweet/stackedit.js</b></a><br><sub>Add StackEdit to any website</sub></td>
-<td align="right"><b>1,164</b></td>
+<td align="right"><b>1,165</b></td>
 <td align="right">127</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/devaslanphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaslanphp/project-management"><b>devaslanphp/project-management</b></a><br><sub>An open source Project management tool based on Laravel and Filament</sub></td>
-<td align="right"><b>1,095</b></td>
-<td align="right">334</td>
+<td align="right"><b>1,096</b></td>
+<td align="right">335</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/meel-hd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meel-hd/lofi-engine"><b>meel-hd/lofi-engine</b></a><br><sub>Generate LoFi music on the go, offline and locally.</sub></td>
-<td align="right"><b>1,035</b></td>
+<td align="right"><b>1,034</b></td>
 <td align="right">94</td>
 <td>Svelte</td>
 </tr>
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/Datlyfe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Datlyfe/jira_clone"><b>Datlyfe/jira&#95;clone</b></a><br><sub>A Jira clone built with Vuejs &amp; Nodejs/Graphql</sub></td>
 <td align="right"><b>946</b></td>
-<td align="right">171</td>
+<td align="right">170</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -165,14 +165,14 @@
 <td align="right">21</td>
 <td><img src="https://github.com/chadi0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chadi0x/TheBigBrother"><b>chadi0x/TheBigBrother</b></a><br><sub>The Big Brother is a weaponized OSINT platform featuring username enumeration (473+ platforms), quad-vector visual inte…</sub></td>
 <td align="right"><b>796</b></td>
-<td align="right">117</td>
+<td align="right">118</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/hackertab.dev"><b>medyo/hackertab.dev</b></a><br><sub>A Chrome 🌐 &amp; Firefox 🦊 extension to discover the latest developer news and tools in one tab!</sub></td>
 <td align="right"><b>780</b></td>
-<td align="right">91</td>
+<td align="right">90</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/eddami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eddami/nuxt-material-admin"><b>eddami/nuxt-material-admin</b></a><br><sub>Vue-CLI Boilerplate based on Nuxt and vue-material-admin template.</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">146</td>
 <td>Vue</td>
 </tr>
@@ -338,17 +338,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/AnasImloul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnasImloul/Leetcode-Solutions"><b>AnasImloul/Leetcode-Solutions</b></a><br><sub>A repository with over 7000 solutions to more than 1800 Leetcode problems written in C++, Python, Java, Javascript, Rus…</sub></td>
+<td align="right"><b>406</b></td>
+<td align="right">123</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/zakaziko99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakaziko99/agnosterzak-ohmyzsh-theme"><b>zakaziko99/agnosterzak-ohmyzsh-theme</b></a><br><sub>An oh-my-zsh theme based on Powerline Vim &amp; Agnoster theme</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">77</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/AnasImloul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnasImloul/Leetcode-Solutions"><b>AnasImloul/Leetcode-Solutions</b></a><br><sub>A repository with over 7000 solutions to more than 1800 Leetcode problems written in C++, Python, Java, Javascript, Rus…</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">123</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -366,24 +366,24 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/Santofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Santofer/Remindian"><b>Santofer/Remindian</b></a><br><sub>Sync Obsidian Tasks or TaskNotes with Apple Reminders or Things 3 — two-way sync, surgical edits, tag mapping, menu-bar…</sub></td>
+<td align="right"><b>378</b></td>
+<td align="right">26</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/php-flasher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/php-flasher/php-flasher"><b>php-flasher/php-flasher</b></a><br><sub>The main repository for PHPFlasher, a PHP library that makes it easy to add customizable notification messages to your…</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">22</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/xM0kht4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xM0kht4r/VEN0m-Ransomware"><b>xM0kht4r/VEN0m-Ransomware</b></a><br><sub>Fully undetectable and evasive ransomware written in Rust, leveraging a BYOVD technique to disable AV/EDR solutions on…</sub></td>
 <td align="right"><b>375</b></td>
 <td align="right">94</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/Santofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Santofer/Remindian"><b>Santofer/Remindian</b></a><br><sub>Sync Obsidian Tasks or TaskNotes with Apple Reminders or Things 3 — two-way sync, surgical edits, tag mapping, menu-bar…</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">26</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -409,8 +409,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/khaouitiabdelhakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaouitiabdelhakim/Gmail-Creation-Automation-Python"><b>khaouitiabdelhakim/Gmail-Creation-Automation-Python</b></a><br><sub>This script allows you to automate the creation of Gmail accounts using the Selenium automation framework with the Chro…</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">102</td>
+<td align="right"><b>352</b></td>
+<td align="right">103</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -423,14 +423,14 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/ombhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombhd/Cleaner_42"><b>ombhd/Cleaner&#95;42</b></a><br><sub>A cross-platform system cleaner for 42Network students that removes cache files, browser data, and temporary files to f…</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">39</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ZOUHAIRFGRA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers"><b>ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers</b></a><br><sub>Welcome to the &quot;100 Project Ideas for Full Stack Developers&quot; repository. This project was created with the aim of provi…</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">37</td>
 <td>—</td>
 </tr>
@@ -471,17 +471,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/netdur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netdur/llama_cpp_dart"><b>netdur/llama&#95;cpp&#95;dart</b></a><br><sub>dart binding for llama.cpp</sub></td>
+<td align="right"><b>308</b></td>
+<td align="right">74</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/UnhookingPatch"><b>SaadAhla/UnhookingPatch</b></a><br><sub>Bypass EDR Hooks by patching NT API stub, and resolving SSNs and syscall instructions at runtime</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">50</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/netdur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netdur/llama_cpp_dart"><b>netdur/llama&#95;cpp&#95;dart</b></a><br><sub>dart binding for llama.cpp</sub></td>
-<td align="right"><b>307</b></td>
-<td align="right">73</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -499,24 +499,24 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/ImadSaddik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImadSaddik/Train_Your_Language_Model_Course"><b>ImadSaddik/Train&#95;Your&#95;Language&#95;Model&#95;Course</b></a><br><sub>Train a language model to chat like you using your personal conversations from WhatsApp, Telegram, Signal, or other pla…</sub></td>
+<td align="right"><b>297</b></td>
+<td align="right">161</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/geeksblabla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geeksblabla/geeksblabla.community"><b>geeksblabla/geeksblabla.community</b></a><br><sub>GeeksBlala Community website source code</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">139</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/zakaria-chahboun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakaria-chahboun/cute"><b>zakaria-chahboun/cute</b></a><br><sub>a minimalist beautiful Go print (fmt alternative)</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">11</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/ImadSaddik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImadSaddik/Train_Your_Language_Model_Course"><b>ImadSaddik/Train&#95;Your&#95;Language&#95;Model&#95;Course</b></a><br><sub>Train a language model to chat like you using your personal conversations from WhatsApp, Telegram, Signal, or other pla…</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">161</td>
-<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">72</td>

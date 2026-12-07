@@ -5,7 +5,7 @@
 "country": {"code":"UA","name":"Ukraine","slug":"ukraine"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":2142,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":133,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":178,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":2142,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":126,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":178,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMDkzNDMwOTg=","name":"open-source-mac-os-apps","nameWithOwner":"serhii-londar/open-source-mac-os-apps","url":"https://github.com/serhii-londar/open-source-mac-os-apps","description":"🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps","stars":51681,"forks":3597,"primaryLanguage":"JavaScript","license":{"spdxId":"CC0-1.0"},"createdAt":"2017-11-03T02:35:33Z","pushedAt":"2026-12-05T11:50:35Z","archived":false,"owner":{"login":"serhii-londar","name":"Serhii Londar","type":"User","url":"https://github.com/serhii-londar","location":"Lviv, Ukraine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk5NDA2MTMwNw==","name":"ink","nameWithOwner":"vadimdemedes/ink","url":"https://github.com/vadimdemedes/ink","description":"🌈 React for interactive command-line apps","stars":40359,"forks":1074,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2017-06-12T06:12:28Z","pushedAt":"2026-11-24T05:57:31Z","archived":false,"owner":{"login":"vadimdemedes","name":"Vadim Demedes","type":"User","url":"https://github.com/vadimdemedes","location":"Ukraine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOUhLmEw","name":"AirCard-iOS","nameWithOwner":"Mak5er/AirCard-iOS","url":"https://github.com/Mak5er/AirCard-iOS","description":"Apple Wallet card skins and lock screen passcode themes on iOS 27.","stars":2154,"forks":286,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2026-09-19T09:22:23Z","pushedAt":"2026-10-05T19:44:04Z","archived":false,"owner":{"login":"Mak5er","name":"Mak5er","type":"User","url":"https://github.com/Mak5er","location":"Lviv, Ukraine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk3MjE4MjQzNw==","name":"nextspace","nameWithOwner":"trunkmaster/nextspace","url":"https://github.com/trunkmaster/nextspace","description":"NeXTSTEP-like desktop environment for Linux","stars":2142,"forks":89,"primaryLanguage":"Objective-C","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-10-28T07:02:49Z","pushedAt":"2026-11-27T22:58:37Z","archived":false,"owner":{"login":"trunkmaster","name":"Sergii Stoian","type":"User","url":"https://github.com/trunkmaster","location":"Kyiv, Ukraine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "09d865502ad43465",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "1da5a4f24b14598c",
+"updatedAt": "2026-12-07T12:11:36.172Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T12:11:36.172Z"
 }

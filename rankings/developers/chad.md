@@ -254,108 +254,108 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/steveyandev"><img src="https://avatars.githubusercontent.com/u/142183898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steveyandev"><b>Steve Yanyara</b></a><br><sub>&#64;steveyandev</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">23</td>
+<td><sub>Tchad</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/djalabimahamat"><img src="https://avatars.githubusercontent.com/u/93582720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djalabimahamat"><b>Djalabi Mahamat</b></a><br><sub>&#64;djalabimahamat</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">16</td>
 <td><sub>N&#39;Djaména-Tchad</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/BenjosMB235"><img src="https://avatars.githubusercontent.com/u/166937143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenjosMB235"><b>MBAIRAM BENJAMIN BEASSOUM</b></a><br><sub>&#64;BenjosMB235</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">14</td>
 <td><sub>N&#39;djaména-Tchad</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/AbakarDev"><img src="https://avatars.githubusercontent.com/u/189323055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbakarDev"><b>AbakarDev</b></a><br><sub>&#64;AbakarDev</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">13</td>
 <td><sub>N&#39;Djaména, Tchad</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/koubra-gaby"><img src="https://avatars.githubusercontent.com/u/164637552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koubra-gaby"><b>Koubra Gaby</b></a><br><sub>&#64;koubra-gaby</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td><sub>Chad</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/ernestpayang"><img src="https://avatars.githubusercontent.com/u/101984164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestpayang"><b>HOUSSOUBE PAYANG Ernest</b></a><br><sub>&#64;ernestpayang</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>N&#39;Djamena / Chad</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/CanadianJesus1"><img src="https://avatars.githubusercontent.com/u/77854094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CanadianJesus1"><b>CanadianJesus1</b></a><br><sub>&#64;CanadianJesus1</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>chad</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Zelixity"><img src="https://avatars.githubusercontent.com/u/58636004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zelixity"><b>rtel</b></a><br><sub>&#64;Zelixity</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Chad</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/DevItnene"><img src="https://avatars.githubusercontent.com/u/218762201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevItnene"><b>Mahamat Hassane Itnene</b></a><br><sub>&#64;DevItnene</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>N&#39;Djamena - Tchad</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/hissene"><img src="https://avatars.githubusercontent.com/u/10146460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hissene"><b>Hissene Abdelwahid</b></a><br><sub>&#64;hissene</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>NDjamena, Chad</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/leScythekill"><img src="https://avatars.githubusercontent.com/u/72173884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leScythekill"><b>leScythekill</b></a><br><sub>&#64;leScythekill</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Chad, N&#39;Djamena</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/K3maaa"><img src="https://avatars.githubusercontent.com/u/78302221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K3maaa"><b>k3ma</b></a><br><sub>&#64;K3maaa</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td><sub>chad</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/MadTheViking"><img src="https://avatars.githubusercontent.com/u/23707873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MadTheViking"><b>MadTheViking</b></a><br><sub>&#64;MadTheViking</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">31</td>
 <td><sub>Chad, Boi</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/TomkerDev"><img src="https://avatars.githubusercontent.com/u/168757921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomkerDev"><b>TOMTE Hassane</b></a><br><sub>&#64;TomkerDev</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">30</td>
 <td><sub>Ndjamena, Tchad</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Bemadji"><img src="https://avatars.githubusercontent.com/u/57248473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bemadji"><b>Bemadji Arsene</b></a><br><sub>&#64;Bemadji</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">24</td>
 <td><sub>N&#39;djaména/Tchad</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/steveyandev"><img src="https://avatars.githubusercontent.com/u/142183898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steveyandev"><b>Steve Yanyara</b></a><br><sub>&#64;steveyandev</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">23</td>
-<td><sub>Tchad</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -648,14 +648,14 @@
 <td align="right">90</td>
 <td><a href="https://github.com/Debeing"><img src="https://avatars.githubusercontent.com/u/193218149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Debeing"><b>MBAITEL-AM MBAINAISSEM ERIC</b></a><br><sub>&#64;Debeing</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><sub>Tchad</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/khalilmht"><img src="https://avatars.githubusercontent.com/u/87223800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalilmht"><b>Mahamat Khalil Yacoub</b></a><br><sub>&#64;khalilmht</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Tchad</sub></td>
 </tr>
 <tr>
@@ -1423,7 +1423,7 @@
 </tr>
 <tr>
 <td align="right">201</td>
-<td><a href="https://github.com/DariusUlrich"><img src="https://avatars.githubusercontent.com/u/195497372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DariusUlrich"><b>DariusUlrich</b></a><br><sub>&#64;DariusUlrich</sub></td>
+<td><a href="https://github.com/DariusUlrich"><img src="https://avatars.githubusercontent.com/u/195497372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DariusUlrich"><b>Ahmat Adoum Assoudi</b></a><br><sub>&#64;DariusUlrich</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">21</td>
 <td><sub>Tchad</sub></td>
@@ -2032,7 +2032,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 286 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 12 of 74 in round 1.
+- **Location discovery:** term 15 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

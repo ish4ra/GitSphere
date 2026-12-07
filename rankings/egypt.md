@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/EG.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/EG.json">JSON</a> |
 
 </div>
 
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Dr0p1t-Framework"><b>D4Vinci/Dr0p1t-Framework</b></a> <sub>archived</sub><br><sub>A framework that create an advanced stealthy dropper that bypass most AVs and have a lot of tricks</sub></td>
-<td align="right"><b>1,480</b></td>
+<td align="right"><b>1,479</b></td>
 <td align="right">382</td>
 <td>Python</td>
 </tr>
@@ -269,15 +269,15 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/proxylessnas"><b>mit-han-lab/proxylessnas</b></a><br><sub>&#91;ICLR 2019&#93; ProxylessNAS: Direct Neural Architecture Search on Target Task and Hardware</sub></td>
-<td align="right"><b>1,451</b></td>
+<td align="right"><b>1,452</b></td>
 <td align="right">280</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/MomenSherif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MomenSherif/react-oauth"><b>MomenSherif/react-oauth</b></a><br><sub>Google OAuth2 using the new Google Identity Services SDK for React 🚀</sub></td>
-<td align="right"><b>1,341</b></td>
-<td align="right">159</td>
+<td align="right"><b>1,340</b></td>
+<td align="right">158</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -290,8 +290,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/guard-skills"><b>amElnagdy/guard-skills</b></a><br><sub>Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs</sub></td>
-<td align="right"><b>1,329</b></td>
-<td align="right">141</td>
+<td align="right"><b>1,331</b></td>
+<td align="right">142</td>
 <td>—</td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/tinyml"><b>mit-han-lab/tinyml</b></a></td>
-<td align="right"><b>1,240</b></td>
+<td align="right"><b>1,239</b></td>
 <td align="right">170</td>
 <td>Python</td>
 </tr>
@@ -331,22 +331,22 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/pear"><b>mit-han-lab/pear</b></a><br><sub>Training Reasoning Models in Simulation to Natively Use Real Robots</sub></td>
+<td align="right"><b>1,193</b></td>
+<td align="right">72</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/harryadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harryadel/AI-ML-Driven-Companies-In-Egypt"><b>harryadel/AI-ML-Driven-Companies-In-Egypt</b></a><br><sub>A list of AI/ML driven companies in Egypt</sub></td>
-<td align="right"><b>1,142</b></td>
+<td align="right"><b>1,143</b></td>
 <td align="right">88</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/pear"><b>mit-han-lab/pear</b></a><br><sub>Training Reasoning Models in Simulation to Natively Use Real Robots</sub></td>
-<td align="right"><b>1,132</b></td>
-<td align="right">69</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">47</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/streaming-vlm"><b>mit-han-lab/streaming-vlm</b></a><br><sub>StreamingVLM: Real-Time Understanding for Infinite Video Streams</sub></td>
-<td align="right"><b>1,121</b></td>
+<td align="right"><b>1,122</b></td>
 <td align="right">71</td>
 <td>Python</td>
 </tr>
@@ -367,49 +367,49 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/football_analysis"><b>abdullahtarek/football&#95;analysis</b></a><br><sub>This repository contains a comprehensive computer vision/machine learning football project that uses YOLO for object de…</sub></td>
-<td align="right"><b>1,036</b></td>
+<td align="right"><b>1,035</b></td>
 <td align="right">346</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/mohammed-bahumaish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohammed-bahumaish/prisma-editor"><b>mohammed-bahumaish/prisma-editor</b></a><br><sub>Prisma Editor - A powerful tool to visualize and edit Prisma Schema.</sub></td>
-<td align="right"><b>1,030</b></td>
-<td align="right">84</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/photoguard"><b>MadryLab/photoguard</b></a><br><sub>Raising the Cost of Malicious AI-Powered Image Editing</sub></td>
-<td align="right"><b>1,026</b></td>
+<td align="right"><b>1,031</b></td>
 <td align="right">94</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
+<td align="right">52</td>
+<td><img src="https://github.com/mohammed-bahumaish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohammed-bahumaish/prisma-editor"><b>mohammed-bahumaish/prisma-editor</b></a><br><sub>Prisma Editor - A powerful tool to visualize and edit Prisma Schema.</sub></td>
+<td align="right"><b>1,031</b></td>
+<td align="right">85</td>
+<td>TypeScript</td>
+</tr>
+<tr>
 <td align="right">53</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/elpscrk"><b>D4Vinci/elpscrk</b></a><br><sub>An Intelligent wordlist generator based on user profiling, permutations, and statistics. (Named after the same tool in…</sub></td>
-<td align="right"><b>975</b></td>
+<td align="right"><b>976</b></td>
 <td align="right">136</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/tinyengine"><b>mit-han-lab/tinyengine</b></a><br><sub>&#91;NeurIPS 2020&#93; MCUNet: Tiny Deep Learning on IoT Devices; &#91;NeurIPS 2021&#93; MCUNetV2: Memory-Efficient Patch-based Inferen…</sub></td>
+<td align="right"><b>970</b></td>
+<td align="right">164</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/TinyChatEngine"><b>mit-han-lab/TinyChatEngine</b></a><br><sub>TinyChatEngine: On-Device LLM Inference Library</sub></td>
 <td align="right"><b>970</b></td>
 <td align="right">102</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/tinyengine"><b>mit-han-lab/tinyengine</b></a><br><sub>&#91;NeurIPS 2020&#93; MCUNet: Tiny Deep Learning on IoT Devices; &#91;NeurIPS 2021&#93; MCUNetV2: Memory-Efficient Patch-based Inferen…</sub></td>
-<td align="right"><b>969</b></td>
-<td align="right">164</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">56</td>
 <td><img src="https://github.com/Tiramisu-Compiler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tiramisu-Compiler/tiramisu"><b>Tiramisu-Compiler/tiramisu</b></a><br><sub>A polyhedral compiler for expressing fast and portable data parallel algorithms</sub></td>
-<td align="right"><b>966</b></td>
+<td align="right"><b>967</b></td>
 <td align="right">142</td>
 <td>C++</td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/tennis_analysis"><b>abdullahtarek/tennis&#95;analysis</b></a><br><sub>This project analyzes Tennis players in a video to measure their speed, ball shot speed and number of shots. This proje…</sub></td>
-<td align="right"><b>914</b></td>
+<td align="right"><b>913</b></td>
 <td align="right">282</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -478,22 +478,22 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/bakrianoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakrianoo/mini-rag"><b>bakrianoo/mini-rag</b></a><br><sub>An Educational Project (step by step) to teach how to build a production-ready app for RAG application.</sub></td>
+<td align="right"><b>777</b></td>
+<td align="right">353</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/mohyware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohyware/clip-js"><b>mohyware/clip-js</b></a><br><sub>online video editor built with nextjs, remotion and ffmpeg (web assembly port) for render.</sub></td>
 <td align="right"><b>776</b></td>
 <td align="right">95</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/bakrianoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakrianoo/mini-rag"><b>bakrianoo/mini-rag</b></a><br><sub>An Educational Project (step by step) to teach how to build a production-ready app for RAG application.</sub></td>
-<td align="right"><b>773</b></td>
-<td align="right">353</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">68</td>
 <td><img src="https://github.com/alash3al.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alash3al/stash"><b>alash3al/stash</b></a><br><sub>Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server incl…</sub></td>
-<td align="right"><b>771</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">46</td>
 <td>Go</td>
 </tr>

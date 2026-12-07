@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 04 Dec 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **41** | 04 Dec 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/stefanocudini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanocudini/leaflet-search"><b>stefanocudini/leaflet-search</b></a><br><sub>Search stuff in a Leaflet map</sub></td>
 <td align="right"><b>815</b></td>
-<td align="right">337</td>
+<td align="right">336</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Gr1mmie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gr1mmie/sumrecon"><b>Gr1mmie/sumrecon</b></a><br><sub>Web recon script. No need to fear, sumrecon is here!</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">91</td>
 <td>Shell</td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/tiannaparris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiannaparris/Data-Analysis-Portfolio"><b>tiannaparris/Data-Analysis-Portfolio</b></a><br><sub>This is a repository that I have created to showcase skills, share projects and track my progress in Data Analytics / D…</sub></td>
-<td align="right"><b>302</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">97</td>
 <td>—</td>
 </tr>
@@ -280,6 +280,34 @@
 <td align="right">30</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/JordanMicahBennett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JordanMicahBennett/SMART-CT-SCAN_BASED-COVID19_VIRUS_DETECTOR"><b>JordanMicahBennett/SMART-CT-SCAN&#95;BASED-COVID19&#95;VIRUS&#95;DETECTOR</b></a><br><sub>An image based Xray attempt at coronavirus2019 (covid19) diagnosis.</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">33</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/JordanMicahBennett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JordanMicahBennett/Smart-Ai-Pothole-Detector------Powered-by-Tensorflow-TensorRT-on-Google-Colab-and-or-Jetson-Nano"><b>JordanMicahBennett/Smart-Ai-Pothole-Detector------Powered-by-Tensorflow-TensorRT-on-Google-Colab-and-or-Jetson-Nano</b></a><br><sub>Smart (Ai) Pothole Detector (By Jordan Bennett)</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">33</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks"><b>HotCakeX/Official-IANA-IP-blocks</b></a><br><sub>Official IANA IP blocks for each country &#124; IPV4 and IPV6 &#124; TEXT &#124; CSV &#124; JSON</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">14</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/leave-management-dotnetcore"><b>trevoirwilliams/leave-management-dotnetcore</b></a> <sub>archived</sub><br><sub>.NET Core Leave Management Application for educational purposes</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">80</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -288,7 +316,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 104 stars; 37 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 100 stars; 41 attributed candidates are tracked.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

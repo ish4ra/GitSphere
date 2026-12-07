@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/GamerHack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GamerHack/GamerHack.github.io"><b>GamerHack/GamerHack.github.io</b></a><br><sub>PS4 Jailbreak for all exploitable firmwares</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">245</td>
+<td align="right"><b>321</b></td>
+<td align="right">248</td>
 <td>HTML</td>
 </tr>
 <tr>

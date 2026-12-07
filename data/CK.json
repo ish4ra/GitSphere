@@ -5,10 +5,10 @@
 "country": {"code":"CK","name":"Cook Islands","slug":"cook-islands"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":29,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":28,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":29,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "5d697b25d742b716",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "cbf25035123f2f7d",
+"updatedAt": "2026-12-07T12:11:36.172Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-07T12:11:36.172Z"
 }

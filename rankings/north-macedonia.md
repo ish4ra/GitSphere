@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 04 Dec 2026 | <a href="../data/MK.json">JSON</a> |
+| 🟡 Provisional | **33** | 04 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
 
@@ -95,14 +95,14 @@
 <td align="right">11</td>
 <td><img src="https://github.com/ZoranPandovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranPandovski/design-patterns"><b>ZoranPandovski/design-patterns</b></a><br><sub>:briefcase: Design patterns written in different programming languages :triangular&#95;ruler:</sub></td>
 <td align="right"><b>394</b></td>
-<td align="right">313</td>
+<td align="right">312</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ZoranPandovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranPandovski/awesome-testing-tools"><b>ZoranPandovski/awesome-testing-tools</b></a><br><sub>A curated collection of the best software testing tools for QA, automation, accessibility, performance, API, security,…</sub></td>
-<td align="right"><b>388</b></td>
-<td align="right">238</td>
+<td align="right"><b>389</b></td>
+<td align="right">241</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -238,6 +238,20 @@
 <td align="right">11</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/ZoranPandovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranPandovski/BookingScraper"><b>ZoranPandovski/BookingScraper</b></a><br><sub>:earth&#95;americas: :hotel: Scrape Booking.com :hotel: :earth&#95;americas:</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">53</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/webfactorymk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webfactorymk/ng2-canvas-whiteboard"><b>webfactorymk/ng2-canvas-whiteboard</b></a> <sub>archived</sub><br><sub>Canvas whiteboard</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">53</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,8 +260,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 31 attributed candidates are tracked.
-- 22 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 100 stars; 33 attributed candidates are tracked.
+- 18 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

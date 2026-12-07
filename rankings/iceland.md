@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/IS.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
 
@@ -137,13 +137,13 @@
 <td align="right">17</td>
 <td><img src="https://github.com/driftingly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driftingly/rector-laravel"><b>driftingly/rector-laravel</b></a><br><sub>Rector upgrades rules for Laravel</sub></td>
 <td align="right"><b>1,302</b></td>
-<td align="right">124</td>
+<td align="right">123</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Nolovenodie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nolovenodie/emby-crx"><b>Nolovenodie/emby-crx</b></a><br><sub>Emby 增强/美化 插件 (适用于 Chrome 内核浏览器 / EmbyServer)</sub></td>
-<td align="right"><b>1,251</b></td>
+<td align="right"><b>1,252</b></td>
 <td align="right">110</td>
 <td>JavaScript</td>
 </tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/ncatlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncatlin/rgat"><b>ncatlin/rgat</b></a><br><sub>An instruction trace visualisation tool for dynamic program analysis</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">32</td>
 <td>C#</td>
 </tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/vincent-van-git"><b>jh3y/vincent-van-git</b></a><br><sub>Use your Github commit history as a canvas!</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>
@@ -431,7 +431,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/unidoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unidoc/unipdf-examples"><b>unidoc/unipdf-examples</b></a><br><sub>Examples for creating and processing PDF files with UniPDF https://github.com/unidoc/unipdf</sub></td>
 <td align="right"><b>306</b></td>
-<td align="right">106</td>
+<td align="right">105</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/hjalti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hjalti/mossum"><b>hjalti/mossum</b></a><br><sub>Moss summarizer</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
@@ -718,7 +718,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/DahnJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahnJ/EO-jobs"><b>DahnJ/EO-jobs</b></a><br><sub>🛰️ List of earth observation companies and job sites</sub></td>
 <td align="right"><b>189</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td>Haskell</td>
 </tr>
 </tbody>

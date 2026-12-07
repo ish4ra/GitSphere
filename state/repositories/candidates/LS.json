@@ -3,6 +3,6 @@
 "country": {"code":"LS","name":"Lesotho","slug":"lesotho"},
 "count": 1,
 "repositories": [
-  {"id":"MDEwOlJlcG9zaXRvcnkzMjkzOTA5NjY=","name":"tshakalekholoane/bat","stars":378,"forks":29,"language":"Go","license":"MIT","description":"Battery management utility for Linux laptops.","archived":false,"createdAt":"2021-01-13T18:02:46Z","pushedAt":"2026-09-14T03:15:27Z","owner":{"id":"MDQ6VXNlcjIzNTU0MDE3","login":"tshakalekholoane","type":"User","name":"Tshaka Lekholoane","location":"Maseru, Lesotho"},"attribution":{"code":"LS","confidence":"high","evidence":"explicit-country-with-place"},"seenAt":"2026-12-04T10:08:31.097Z","verifiedAt":"2026-12-04T10:08:31.097Z","cycle":1,"revalidatedAt":"2026-12-04T10:08:31.098Z"}
+  {"id":"MDEwOlJlcG9zaXRvcnkzMjkzOTA5NjY=","name":"tshakalekholoane/bat","stars":378,"forks":29,"language":"Go","license":"MIT","description":"Battery management utility for Linux laptops.","archived":false,"createdAt":"2021-01-13T18:02:46Z","pushedAt":"2026-09-14T03:15:27Z","owner":{"id":"MDQ6VXNlcjIzNTU0MDE3","login":"tshakalekholoane","type":"User","name":"Tshaka Lekholoane","location":"Maseru, Lesotho"},"attribution":{"code":"LS","confidence":"high","evidence":"explicit-country-with-place"},"seenAt":"2026-12-07T11:58:05.831Z","verifiedAt":"2026-12-07T11:58:05.831Z","cycle":1,"revalidatedAt":"2026-12-07T11:58:05.831Z"}
 ]
 }

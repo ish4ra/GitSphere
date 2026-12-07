@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/ADB-OTG"><b>KhunHtetzNaing/ADB-OTG</b></a><br><sub>Android Debug Bridge On The Go.</sub></td>
-<td align="right"><b>1,007</b></td>
+<td align="right"><b>1,010</b></td>
 <td align="right">431</td>
 <td>Java</td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/Books-by-Ei-Maung"><b>eimg/Books-by-Ei-Maung</b></a><br><sub>Book collection</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">87</td>
 <td>—</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **90** | 22 Nov 2026 | <a href="../../data/contributors/TM.json">JSON</a> |
+| 🟠 Stale | **92** | 22 Nov 2026 | <a href="../../data/contributors/TM.json">JSON</a> |
 
 </div>
 
@@ -763,6 +763,15 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/zulfiyarejepowa"><img src="https://avatars.githubusercontent.com/u/121642835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zulfiyarejepowa"><b>Zulfiya Rejepova</b></a><br><sub>&#64;zulfiyarejepowa · 25 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/user4000"><img src="https://avatars.githubusercontent.com/u/18477606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/user4000"><b>Timur</b></a><br><sub>&#64;user4000 · 6 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -771,7 +780,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Sohbetbackend"><img src="https://avatars.githubusercontent.com/u/97606869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sohbetbackend"><b>Sohbet Gurbanov</b></a><br><sub>&#64;Sohbetbackend · 16 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -780,7 +789,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/mutirov"><img src="https://avatars.githubusercontent.com/u/196925916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mutirov"><b>Serdar Mutirov</b></a><br><sub>&#64;mutirov · 4 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -789,7 +798,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/nurali0709"><img src="https://avatars.githubusercontent.com/u/119835683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurali0709"><b>Nurali Hudayarow</b></a><br><sub>&#64;nurali0709 · 37 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -798,7 +807,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
+<td><a href="https://github.com/wekilos"><img src="https://avatars.githubusercontent.com/u/72508537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wekilos"><b>Wekil</b></a><br><sub>&#64;wekilos · 30 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/diat01"><img src="https://avatars.githubusercontent.com/u/29593600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diat01"><b>Atageldi Didarov</b></a><br><sub>&#64;diat01 · 39 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -807,7 +825,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><a href="https://github.com/cuscoboy"><img src="https://avatars.githubusercontent.com/u/45758057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuscoboy"><b>ciscostarboy</b></a><br><sub>&#64;cuscoboy · 8 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -816,7 +834,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><a href="https://github.com/ezzhood"><img src="https://avatars.githubusercontent.com/u/82883090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezzhood"><b>Eziz</b></a><br><sub>&#64;ezzhood · 62 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -825,7 +843,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><a href="https://github.com/aj1603"><img src="https://avatars.githubusercontent.com/u/126850622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aj1603"><b>Abdullayev</b></a><br><sub>&#64;aj1603 · 14 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -840,10 +858,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 116 of 616 discovered developers (500 awaiting measurement).
+- **Measured:** 120 of 616 discovered developers (496 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 8 of 131 in round 1.
+- **Location discovery:** term 11 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

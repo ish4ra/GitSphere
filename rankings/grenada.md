@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/SalmeronDevZone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SalmeronDevZone/azure-lab"><b>SalmeronDevZone/azure-lab</b></a><br><sub>Simulador de Azure para aprender DevOps sin cuenta ni costes: portal, Cloud Shell, Azure DevOps y una academia de 13 ni…</sub></td>
 <td align="right"><b>146</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -5,13 +5,14 @@
 "country": {"code":"SC","name":"Seychelles","slug":"seychelles"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":159,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":109,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":39,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":102,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":108,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":39,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMTU1MjA5NQ==","name":"api-connectors","nameWithOwner":"BitMEX/api-connectors","url":"https://github.com/BitMEX/api-connectors","description":"Libraries for connecting to the BitMEX API.","stars":906,"forks":772,"primaryLanguage":"C++","license":null,"createdAt":"2014-07-07T01:07:10Z","pushedAt":"2024-05-29T01:29:07Z","archived":false,"owner":{"login":"BitMEX","name":"BitMEX: Bitcoin Mercantile Exchange","type":"Organization","url":"https://github.com/BitMEX","location":"Mahé, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
-  {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk1MzE0MjQwMA==","name":"google_inception_v3_for_caffe","nameWithOwner":"smichalowski/google_inception_v3_for_caffe","url":"https://github.com/smichalowski/google_inception_v3_for_caffe","description":"Google Inception (deepdream) v3 for Caffe","stars":159,"forks":108,"primaryLanguage":null,"license":null,"createdAt":"2016-03-04T14:52:53Z","pushedAt":"2016-07-05T19:53:10Z","archived":false,"owner":{"login":"smichalowski","name":"Sebastian Michalowski","type":"User","url":"https://github.com/smichalowski","location":"Victoria, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"}
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMTU1MjA5NQ==","name":"api-connectors","nameWithOwner":"BitMEX/api-connectors","url":"https://github.com/BitMEX/api-connectors","description":"Libraries for connecting to the BitMEX API.","stars":906,"forks":772,"primaryLanguage":"C++","license":null,"createdAt":"2014-07-07T01:07:10Z","pushedAt":"2024-05-29T01:29:07Z","archived":false,"owner":{"login":"BitMEX","name":"BitMEX: Bitcoin Mercantile Exchange","type":"Organization","url":"https://github.com/BitMEX","location":"Mahé, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-07"},
+  {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk1MzE0MjQwMA==","name":"google_inception_v3_for_caffe","nameWithOwner":"smichalowski/google_inception_v3_for_caffe","url":"https://github.com/smichalowski/google_inception_v3_for_caffe","description":"Google Inception (deepdream) v3 for Caffe","stars":159,"forks":108,"primaryLanguage":null,"license":null,"createdAt":"2016-03-04T14:52:53Z","pushedAt":"2016-07-05T19:53:10Z","archived":false,"owner":{"login":"smichalowski","name":"Sebastian Michalowski","type":"User","url":"https://github.com/smichalowski","location":"Victoria, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
+  {"rank":3,"id":"MDEwOlJlcG9zaXRvcnkzOTA4NTEyOA==","name":"easy-data-scripts","nameWithOwner":"BitMEX/easy-data-scripts","url":"https://github.com/BitMEX/easy-data-scripts","description":"A few Python scripts to easily get data from the BitMEX API.","stars":102,"forks":48,"primaryLanguage":"Python","license":null,"createdAt":"2015-07-14T15:59:03Z","pushedAt":"2023-08-27T22:11:58Z","archived":false,"owner":{"login":"BitMEX","name":"BitMEX: Bitcoin Mercantile Exchange","type":"Organization","url":"https://github.com/BitMEX","location":"Mahé, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "188fe0d99a38d00e",
-"updatedAt": "2026-12-07T02:34:48.804Z",
-"verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-07T02:34:48.804Z"
+"contentHash": "e40c71e641b5d9fd",
+"updatedAt": "2026-12-07T12:11:36.172Z",
+"verifiedOn": "2026-12-05",
+"generatedAt": "2026-12-07T12:11:36.172Z"
 }

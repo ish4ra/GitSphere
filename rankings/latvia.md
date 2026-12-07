@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/LV.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/LV.json">JSON</a> |
 
 </div>
 
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/martinsbalodis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinsbalodis/web-scraper-chrome-extension"><b>martinsbalodis/web-scraper-chrome-extension</b></a><br><sub>Web data extraction tool implemented as chrome extension</sub></td>
-<td align="right"><b>1,363</b></td>
+<td align="right"><b>1,362</b></td>
 <td align="right">433</td>
 <td>JavaScript</td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/email-templates"><b>ColorlibHQ/email-templates</b></a><br><sub>Free HTML email templates for Mailchimp and other emails services</sub></td>
-<td align="right"><b>1,251</b></td>
+<td align="right"><b>1,250</b></td>
 <td align="right">2,679</td>
 <td>HTML</td>
 </tr>
@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/CoolAdmin"><b>puikinsh/CoolAdmin</b></a><br><sub>Free Bootstrap 5 based admin dashboard template - open source and licensed under MIT license</sub></td>
 <td align="right"><b>1,139</b></td>
-<td align="right">655</td>
+<td align="right">653</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/seishun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seishun/node-steam"><b>seishun/node-steam</b></a> <sub>archived</sub><br><sub>Interface directly with Steam servers from Node.js</sub></td>
 <td align="right"><b>998</b></td>
-<td align="right">173</td>
+<td align="right">172</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arturssmirnovs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturssmirnovs/github-profile-readme-generator"><b>arturssmirnovs/github-profile-readme-generator</b></a><br><sub>GitHub profile readme generator allows you to create nice and simple GitHub profile readme files that will be included…</sub></td>
-<td align="right"><b>902</b></td>
+<td align="right"><b>901</b></td>
 <td align="right">88</td>
 <td>JavaScript</td>
 </tr>
@@ -263,7 +263,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice-nextcloud"><b>ONLYOFFICE/onlyoffice-nextcloud</b></a><br><sub>The app which enables the users to edit office documents from Nextcloud using ONLYOFFICE Document Server, allows multip…</sub></td>
 <td align="right"><b>764</b></td>
-<td align="right">206</td>
+<td align="right">205</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/yarlson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarlson/ftl"><b>yarlson/ftl</b></a><br><sub>FTL: faster than light deployment</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">8</td>
 <td>Go</td>
 </tr>
@@ -459,13 +459,13 @@
 <td align="right">63</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/web-apps"><b>ONLYOFFICE/web-apps</b></a><br><sub>The frontend for ONLYOFFICE Document Server which builds the program interface</sub></td>
 <td align="right"><b>389</b></td>
-<td align="right">440</td>
+<td align="right">442</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/denis-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denis-g/windows10-latency-optimization"><b>denis-g/windows10-latency-optimization</b></a><br><sub>:rocket: Windows 10/11 Latency Optimization – гайд про оптимизацию Windows и уменьшение задержек (latency, input-lag, t…</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>388</b></td>
 <td align="right">29</td>
 <td>Batchfile</td>
 </tr>
@@ -508,7 +508,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/DashboardPack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashboardPack/architectui-html-theme-free"><b>DashboardPack/architectui-html-theme-free</b></a><br><sub>ArchitectUI Dashboard Free is lightweight and comes packed with the minimal set of components to get you started. If yo…</sub></td>
 <td align="right"><b>336</b></td>
-<td align="right">154</td>
+<td align="right">153</td>
 <td>Handlebars</td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice-owncloud"><b>ONLYOFFICE/onlyoffice-owncloud</b></a><br><sub>The app which enables the users to edit office documents from ownCloud using ONLYOFFICE Document Server, allows multipl…</sub></td>
 <td align="right"><b>328</b></td>
-<td align="right">100</td>
+<td align="right">99</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/desktop-apps"><b>ONLYOFFICE/desktop-apps</b></a><br><sub>The frontend for ONLYOFFICE Desktop Editors which builds the program interface</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">106</td>
 <td>C++</td>
 </tr>

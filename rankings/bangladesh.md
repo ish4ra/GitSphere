@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/BD.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/BD.json">JSON</a> |
 
 </div>
 
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/diptomondal007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diptomondal007/GoLangBooks"><b>diptomondal007/GoLangBooks</b></a><br><sub>A Curated Collection of Go Programming Books</sub></td>
-<td align="right"><b>1,469</b></td>
+<td align="right"><b>1,470</b></td>
 <td align="right">54</td>
 <td>—</td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/seraui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seraui/seraui"><b>seraui/seraui</b></a><br><sub>UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful…</sub></td>
-<td align="right"><b>1,343</b></td>
+<td align="right"><b>1,344</b></td>
 <td align="right">94</td>
 <td>TypeScript</td>
 </tr>
@@ -283,23 +283,23 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/themeum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themeum/kirki"><b>themeum/kirki</b></a><br><sub>Extending the customizer</sub></td>
-<td align="right"><b>1,271</b></td>
+<td align="right"><b>1,270</b></td>
 <td align="right">318</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/modded-ubuntu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modded-ubuntu/modded-ubuntu"><b>modded-ubuntu/modded-ubuntu</b></a><br><sub>Run Ubuntu GUI on your termux with much features.</sub></td>
+<td align="right"><b>1,254</b></td>
+<td align="right">177</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/lahin31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lahin31/system-design-bangla"><b>lahin31/system-design-bangla</b></a><br><sub>System Design Tutorial in Bangla</sub></td>
 <td align="right"><b>1,253</b></td>
 <td align="right">548</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/modded-ubuntu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modded-ubuntu/modded-ubuntu"><b>modded-ubuntu/modded-ubuntu</b></a><br><sub>Run Ubuntu GUI on your termux with much features.</sub></td>
-<td align="right"><b>1,252</b></td>
-<td align="right">176</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -311,29 +311,29 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
-<td align="right"><b>1,203</b></td>
+<td align="right"><b>1,233</b></td>
 <td align="right">80</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/sjsakib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sjsakib/cfviz"><b>sjsakib/cfviz</b></a><br><sub>Visualizes user data from codeforces.com using the official API</sub></td>
-<td align="right"><b>1,188</b></td>
+<td align="right"><b>1,189</b></td>
 <td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/hrshadhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrshadhin/school-management-system"><b>hrshadhin/school-management-system</b></a><br><sub>Another School Management System</sub></td>
-<td align="right"><b>1,158</b></td>
+<td align="right"><b>1,159</b></td>
 <td align="right">997</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/abubakarsiddik31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abubakarsiddik31/claude-skills-collection"><b>abubakarsiddik31/claude-skills-collection</b></a><br><sub>A curated collection of official and community-built Claude Skills – extend Anthropic&#39;s Claude with powerful, modular c…</sub></td>
-<td align="right"><b>1,146</b></td>
-<td align="right">227</td>
+<td align="right"><b>1,150</b></td>
+<td align="right">230</td>
 <td>—</td>
 </tr>
 <tr>
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/cracker911181.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cracker911181/Cracker-Tool"><b>cracker911181/Cracker-Tool</b></a><br><sub>All in One CRACKER911181&#39;s Tool. This Tool For Hacking and Pentesting. 🎭</sub></td>
 <td align="right"><b>979</b></td>
-<td align="right">129</td>
+<td align="right">131</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -417,27 +417,27 @@
 <td align="right">57</td>
 <td><img src="https://github.com/themefisher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themefisher/sleek-bootstrap"><b>themefisher/sleek-bootstrap</b></a><br><sub>Sleek Dashboard - Free Bootstrap Admin Template and UI Kit</sub></td>
 <td align="right"><b>901</b></td>
-<td align="right">178</td>
+<td align="right">177</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/shovoalways.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shovoalways/CSS-Course"><b>shovoalways/CSS-Course</b></a><br><sub>এই Modern CSS3 Tutorial Bangla প্লেলিস্ট ফলো করলে আমি আশা করি আপনার আর কোথাও থেকে CSS শিখতে হবে না। আমি এই একটা প্লে-লি…</sub></td>
-<td align="right"><b>885</b></td>
+<td align="right"><b>884</b></td>
 <td align="right">40</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/FahimAnzamDip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FahimAnzamDip/triangle-pos"><b>FahimAnzamDip/triangle-pos</b></a><br><sub>Triangle POS is an open source Inventory Management with POS System. Developed with Laravel 10, Bootstrap 4 &amp; Livewire…</sub></td>
-<td align="right"><b>880</b></td>
+<td align="right"><b>879</b></td>
 <td align="right">295</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/fhsinchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fhsinchy/the-docker-handbook"><b>fhsinchy/the-docker-handbook</b></a><br><sub>An open-source full-length book on Docker</sub></td>
-<td align="right"><b>874</b></td>
+<td align="right"><b>873</b></td>
 <td align="right">129</td>
 <td>—</td>
 </tr>
@@ -452,14 +452,14 @@
 <td align="right">62</td>
 <td><img src="https://github.com/shahedbd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahedbd/awesome-project-management"><b>shahedbd/awesome-project-management</b></a><br><sub>Awesome lists about Project Management interesting and useful topics.</sub></td>
 <td align="right"><b>824</b></td>
-<td align="right">154</td>
+<td align="right">155</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/track-ip"><b>htr-tech/track-ip</b></a> <sub>archived</sub><br><sub>Advanced Ip Tracker Tool</sub></td>
-<td align="right"><b>806</b></td>
-<td align="right">126</td>
+<td align="right"><b>807</b></td>
+<td align="right">127</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -472,14 +472,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/iamismile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamismile/web-dev-resources"><b>iamismile/web-dev-resources</b></a><br><sub>The complete web development resources you ever need. More than 150+ resources for your web development.</sub></td>
-<td align="right"><b>791</b></td>
-<td align="right">197</td>
+<td align="right"><b>792</b></td>
+<td align="right">202</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/pacifio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacifio/flutter_apps"><b>pacifio/flutter&#95;apps</b></a><br><sub>A collection of beautiful apps using flutter , inspired by dribble or youtube UI projects :heart: :heart:</sub></td>
-<td align="right"><b>772</b></td>
+<td align="right"><b>771</b></td>
 <td align="right">167</td>
 <td>Dart</td>
 </tr>

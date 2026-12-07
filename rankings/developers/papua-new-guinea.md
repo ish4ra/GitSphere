@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><a href="https://github.com/mohsinalimat"><img src="https://avatars.githubusercontent.com/u/973676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsinalimat"><b>MohsinAli</b></a><br><sub>&#64;mohsinalimat</sub></td>
 <td align="right"><b>652</b></td>
-<td align="right">11,520</td>
+<td align="right">11,521</td>
 <td><sub>ilol</sub></td>
 </tr>
 <tr>

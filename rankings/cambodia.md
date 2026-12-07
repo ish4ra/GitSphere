@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 04 Dec 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **30** | 05 Dec 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/theachoem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theachoem/storypad"><b>theachoem/storypad</b></a><br><sub>An open source diary &amp; journal app with over 100k downloads 🪴</sub></td>
-<td align="right"><b>1,053</b></td>
-<td align="right">134</td>
+<td align="right"><b>1,059</b></td>
+<td align="right">135</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -122,14 +122,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/cheat2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheat2001/angkorgit"><b>cheat2001/angkorgit</b></a><br><sub>Everyday Git, made delightful. A modern, fast, beautiful open-source Git client for macOS, Windows, and Linux.</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">27</td>
+<td align="right"><b>176</b></td>
+<td align="right">28</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/uvr"><b>seanghay/uvr</b></a><br><sub>Ultimate Vocal Remover CLI</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
@@ -156,17 +156,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/OpenTor"><b>vichhka-git/OpenTor</b></a><br><sub>Tor/Dark Web access skill for AI agents (OpenCode &amp; Claude Code). Search 12 dark web engines, spider .onion sites, extr…</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">21</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><img src="https://github.com/amvstrm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amvstrm/api"><b>amvstrm/api</b></a> <sub>archived</sub><br><sub>Open source anime streaming provider API</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/OpenTor"><b>vichhka-git/OpenTor</b></a><br><sub>Tor/Dark Web access skill for AI agents (OpenCode &amp; Claude Code). Search 12 dark web engines, spider .onion sites, extr…</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">21</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -217,6 +217,20 @@
 <td align="right">19</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/flatlaf-dashboard"><b>DJ-Raven/flatlaf-dashboard</b></a><br><sub>Java Swing Dashboard build with flatlaf look and feel</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">23</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/saymenghour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saymenghour/vue3-enterprise-boilerplate"><b>saymenghour/vue3-enterprise-boilerplate</b></a><br><sub>The boilerplate of Vue v3, Typescript, Vite, Vue Router, Pinia, Axios, Tailwind CSS, Vue Query, VeeValidate, Zod, and V…</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">37</td>
+<td>Vue</td>
+</tr>
 </tbody>
 </table>
 
@@ -225,8 +239,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 28 attributed candidates are tracked.
-- 12 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 99 stars; 30 attributed candidates are tracked.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

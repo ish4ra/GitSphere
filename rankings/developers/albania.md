@@ -93,16 +93,16 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/jhosefmarks"><img src="https://avatars.githubusercontent.com/u/11772148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhosefmarks"><b>Jhosef Marks</b></a><br><sub>&#64;jhosefmarks</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">36</td>
+<td><a href="https://github.com/NiazMorshed2007"><img src="https://avatars.githubusercontent.com/u/77217706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiazMorshed2007"><b>Niaz Morshed</b></a><br><sub>&#64;NiazMorshed2007</sub></td>
+<td align="right"><b>206</b></td>
+<td align="right">61</td>
 <td><sub>Planet</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/NiazMorshed2007"><img src="https://avatars.githubusercontent.com/u/77217706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiazMorshed2007"><b>Niaz Morshed</b></a><br><sub>&#64;NiazMorshed2007</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">61</td>
+<td><a href="https://github.com/jhosefmarks"><img src="https://avatars.githubusercontent.com/u/11772148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhosefmarks"><b>Jhosef Marks</b></a><br><sub>&#64;jhosefmarks</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">36</td>
 <td><sub>Planet</sub></td>
 </tr>
 <tr>
@@ -536,7 +536,7 @@
 <td align="right">74</td>
 <td><a href="https://github.com/frankoprifti"><img src="https://avatars.githubusercontent.com/u/29095780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankoprifti"><b>Franko Prifti</b></a><br><sub>&#64;frankoprifti</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>

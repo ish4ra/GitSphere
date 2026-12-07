@@ -5,10 +5,10 @@
 "country": {"code":"WS","name":"Samoa","slug":"samoa"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":28,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":41,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":28,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":41,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "7a994b7075ca2a32",
-"updatedAt": "2026-12-05T19:56:25.711Z",
+"contentHash": "e7a71cde226b4800",
+"updatedAt": "2026-12-07T12:11:36.172Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-05T19:56:25.711Z"
+"generatedAt": "2026-12-07T12:11:36.172Z"
 }

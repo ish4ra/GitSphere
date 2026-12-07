@@ -961,24 +961,24 @@
 </tr>
 <tr>
 <td align="right">135</td>
+<td><a href="https://github.com/maigus223"><img src="https://avatars.githubusercontent.com/u/158322662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maigus223"><b>Mahamadou Issiaka MAIGA (MAIGUS)</b></a><br><sub>&#64;maigus223</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">18</td>
+<td><sub>Gao, Mali</sub></td>
+</tr>
+<tr>
+<td align="right">136</td>
 <td><a href="https://github.com/OusmaneFane"><img src="https://avatars.githubusercontent.com/u/111470774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OusmaneFane"><b>Ousmane Fané</b></a><br><sub>&#64;OusmaneFane</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">17</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">137</td>
 <td><a href="https://github.com/ddicko"><img src="https://avatars.githubusercontent.com/u/27320352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddicko"><b>Ibrahim Bilaly Dicko</b></a><br><sub>&#64;ddicko</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">16</td>
 <td><sub>Bamako, Mali</sub></td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/maigus223"><img src="https://avatars.githubusercontent.com/u/158322662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maigus223"><b>Mahamadou Issiaka MAIGA (MAIGUS)</b></a><br><sub>&#64;maigus223</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">16</td>
-<td><sub>Gao, Mali</sub></td>
 </tr>
 <tr>
 <td align="right">138</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/LT.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/LT.json">JSON</a> |
 
 </div>
 
@@ -150,21 +150,21 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Decodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Decodo/Decodo"><b>Decodo/Decodo</b></a><br><sub>HTTP(S)/SOCKS5 rotating residential proxies - code examples &amp; general information.</sub></td>
-<td align="right"><b>1,274</b></td>
-<td align="right">59</td>
+<td align="right"><b>1,276</b></td>
+<td align="right">60</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/ClangBuildAnalyzer"><b>aras-p/ClangBuildAnalyzer</b></a><br><sub>Clang build analysis tool using -ftime-trace</sub></td>
-<td align="right"><b>1,266</b></td>
+<td align="right"><b>1,265</b></td>
 <td align="right">78</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/palaima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palaima/DebugDrawer"><b>palaima/DebugDrawer</b></a><br><sub>Android Debug Drawer for faster development</sub></td>
-<td align="right"><b>1,192</b></td>
+<td align="right"><b>1,191</b></td>
 <td align="right">121</td>
 <td>Java</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/ToyPathTracer"><b>aras-p/ToyPathTracer</b></a><br><sub>Toy path tracer for my own learning purposes (CPU/GPU, C++/C#, Win/Mac/Wasm, DX11/Metal, also Unity)</sub></td>
-<td align="right"><b>1,118</b></td>
+<td align="right"><b>1,117</b></td>
 <td align="right">113</td>
 <td>C++</td>
 </tr>
@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/Cigaras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cigaras/IPTV.bundle"><b>Cigaras/IPTV.bundle</b></a><br><sub>Plex plug-in that plays live streams (like IPTV) from a M3U playlist</sub></td>
 <td align="right"><b>1,050</b></td>
-<td align="right">280</td>
+<td align="right">279</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -206,14 +206,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/razzmatazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razzmatazz/csharp-language-server"><b>razzmatazz/csharp-language-server</b></a><br><sub>Roslyn-based LSP server for C#</sub></td>
-<td align="right"><b>1,021</b></td>
+<td align="right"><b>1,022</b></td>
 <td align="right">75</td>
 <td>F#</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/mgedmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgedmin/objgraph"><b>mgedmin/objgraph</b></a><br><sub>Visually explore Python object graphs</sub></td>
-<td align="right"><b>839</b></td>
+<td align="right"><b>840</b></td>
 <td align="right">74</td>
 <td>Python</td>
 </tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/kasteckis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasteckis/TempFastMail"><b>kasteckis/TempFastMail</b></a><br><sub>Self Hosted Temporary Fast Email Box</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">49</td>
 <td>PHP</td>
 </tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/it-incubator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/it-incubator/musicfun-react-all-stacks"><b>it-incubator/musicfun-react-all-stacks</b></a><br><sub>Musicfun - state management showcase</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/m-khvoinitsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-khvoinitsky/dark-background-light-text-extension"><b>m-khvoinitsky/dark-background-light-text-extension</b></a><br><sub>Firefox addon that turns every page colors into &quot;light text on dark background&quot;</sub></td>
-<td align="right"><b>391</b></td>
+<td align="right"><b>390</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
@@ -527,24 +527,24 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/smol-v"><b>aras-p/smol-v</b></a><br><sub>SMOL-V: like Vulkan/Khronos SPIR-V, but smaller.</sub></td>
+<td align="right"><b>368</b></td>
+<td align="right">23</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/Miceuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Miceuz/PlantWateringAlarm"><b>Miceuz/PlantWateringAlarm</b></a><br><sub>A soil humidity level sensor based on ATTINY44. Uses capacitive sensing.</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">83</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/kedder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kedder/ofxstatement"><b>kedder/ofxstatement</b></a><br><sub>Tool to convert proprietary bank statement to OFX format, suitable for importing to GnuCash or other personal finance a…</sub></td>
 <td align="right"><b>367</b></td>
-<td align="right">79</td>
+<td align="right">82</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/smol-v"><b>aras-p/smol-v</b></a><br><sub>SMOL-V: like Vulkan/Khronos SPIR-V, but smaller.</sub></td>
-<td align="right"><b>367</b></td>
-<td align="right">23</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -598,7 +598,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/DarkaOnLine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarkaOnLine/SwaggerLume"><b>DarkaOnLine/SwaggerLume</b></a><br><sub>Lumen swagger</sub></td>
-<td align="right"><b>331</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">84</td>
 <td>PHP</td>
 </tr>
@@ -606,7 +606,7 @@
 <td align="right">84</td>
 <td><img src="https://github.com/rokups.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokups/hello-vue-django"><b>rokups/hello-vue-django</b></a> <sub>archived</sub><br><sub>vuejs and Django integration with hot code reload. Dont use this, use https://github.com/NdagiStanley/vue-django or htt…</sub></td>
 <td align="right"><b>329</b></td>
-<td align="right">91</td>
+<td align="right">93</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -633,8 +633,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/spajus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spajus/hubot-control"><b>spajus/hubot-control</b></a><br><sub>Control Hubot via web interface</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">44</td>
+<td align="right"><b>320</b></td>
+<td align="right">42</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -711,7 +711,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/mgedmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgedmin/check-manifest"><b>mgedmin/check-manifest</b></a><br><sub>Tool to check the completeness of MANIFEST.in for Python packages</sub></td>
 <td align="right"><b>293</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>

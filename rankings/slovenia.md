@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/SI.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/SI.json">JSON</a> |
 
 </div>
 
@@ -185,14 +185,14 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/rdvojmoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdvojmoc/DinkToPdf"><b>rdvojmoc/DinkToPdf</b></a><br><sub>C# .NET Core wrapper for wkhtmltopdf library that uses Webkit engine to convert HTML pages to PDF.</sub></td>
-<td align="right"><b>1,190</b></td>
+<td align="right"><b>1,189</b></td>
 <td align="right">433</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/graphql-middleware"><b>maticzav/graphql-middleware</b></a><br><sub>Split up your GraphQL resolvers in middleware functions</sub></td>
-<td align="right"><b>1,147</b></td>
+<td align="right"><b>1,146</b></td>
 <td align="right">57</td>
 <td>TypeScript</td>
 </tr>
@@ -227,14 +227,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/bokysan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bokysan/docker-postfix"><b>bokysan/docker-postfix</b></a><br><sub>Multi architecture simple SMTP server (postfix null relay) host for your Docker and Kubernetes containers. Based on Deb…</sub></td>
-<td align="right"><b>825</b></td>
-<td align="right">174</td>
+<td align="right"><b>828</b></td>
+<td align="right">175</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/xtrinch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtrinch/fcm-django"><b>xtrinch/fcm-django</b></a><br><sub>FCM Django: Send push notifications via django to websites, iOS &amp; android mobile devices through FCM (Firebase Cloud Me…</sub></td>
-<td align="right"><b>796</b></td>
+<td align="right"><b>797</b></td>
 <td align="right">198</td>
 <td>Python</td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/ArnesSI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArnesSI/netbox-inventory"><b>ArnesSI/netbox-inventory</b></a><br><sub>Manage your hardware inventory in NetBox</sub></td>
-<td align="right"><b>331</b></td>
+<td align="right"><b>333</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/OpenHabitTracker"><b>Jinjinov/OpenHabitTracker</b></a><br><sub>C# .NET 10 Blazor habit tracker application. Works on Web, Windows, Linux, Android, iOS and macOS.</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>313</b></td>
 <td align="right">29</td>
 <td>C#</td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/rokbenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokbenko/roboglot"><b>rokbenko/roboglot</b></a><br><sub>The communication layer between people and robots, and between robots. Talk to any robot in your own words, with an LLM…</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>

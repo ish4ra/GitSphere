@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 30 Nov 2026 | <a href="../../data/contributors/IO.json">JSON</a> |
+| 🟡 Provisional | **2** | 01 Dec 2026 | <a href="../../data/contributors/IO.json">JSON</a> |
 
 </div>
 
@@ -34,15 +34,6 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/inaplanet"><img src="https://avatars.githubusercontent.com/u/156702388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inaplanet"><b>Inwell</b></a><br><sub>&#64;inaplanet · 0 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">50</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">3</td>
 <td><a href="https://github.com/linuxdistribution"><img src="https://avatars.githubusercontent.com/u/124876844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxdistribution"><b>linuxdistribution</b></a><br><sub>&#64;linuxdistribution · 8 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>

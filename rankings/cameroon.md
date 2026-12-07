@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 04 Dec 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **35** | 04 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/tcgdex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcgdex/cards-database"><b>tcgdex/cards-database</b></a><br><sub>Pokémon Trading Card Game Card (TCG) Database for the TCGdex API. ⭐ Leave a star if the project interest you !</sub></td>
-<td align="right"><b>1,221</b></td>
-<td align="right">254</td>
+<td align="right"><b>1,226</b></td>
+<td align="right">257</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,14 +80,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/djantche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djantche/site-du-zero-old-pdf"><b>djantche/site-du-zero-old-pdf</b></a><br><sub>La bibliothèque du Site du Zéro : les 431 anciens tutoriels PDF (OpenClassrooms), à rechercher et télécharger en ligne.</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">195</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/landing-pages"><b>ln-dev7/landing-pages</b></a><br><sub>Open-source landing pages with a personality of their own.</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">64</td>
 <td>TypeScript</td>
 </tr>
@@ -259,6 +259,13 @@
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/GENL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GENL/matice"><b>GENL/matice</b></a><br><sub>Use your Laravel translations in JavaScript.</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">14</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -267,8 +274,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 108 stars; 34 attributed candidates are tracked.
-- 15 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 101 stars; 35 attributed candidates are tracked.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **90** | 22 Nov 2026 | <a href="../../data/contributors/IQ.json">JSON</a> |
+| 🟠 Stale | **91** | 22 Nov 2026 | <a href="../../data/contributors/IQ.json">JSON</a> |
 
 </div>
 
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/yousifnimah"><img src="https://avatars.githubusercontent.com/u/16071412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousifnimah"><b>Yousif N. Abbas</b></a><br><sub>&#64;yousifnimah · 460 followers</sub></td>
+<td><a href="https://github.com/yousifnimah"><img src="https://avatars.githubusercontent.com/u/16071412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousifnimah"><b>Yousif N. Abbas</b></a><br><sub>&#64;yousifnimah · 461 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">23</td>
 <td align="right">1</td>
@@ -628,7 +628,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/codenashwan"><img src="https://avatars.githubusercontent.com/u/35005761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codenashwan"><b>Nashwan Abdullah</b></a><br><sub>&#64;codenashwan · 508 followers</sub></td>
+<td><a href="https://github.com/codenashwan"><img src="https://avatars.githubusercontent.com/u/35005761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codenashwan"><b>Nashwan Abdullah</b></a><br><sub>&#64;codenashwan · 509 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -817,7 +817,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/AHMHME3"><img src="https://avatars.githubusercontent.com/u/104677859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHMHME3"><b>Ahmed Haider</b></a><br><sub>&#64;AHMHME3 · 0 followers</sub></td>
+<td><a href="https://github.com/ahmedcomtech"><img src="https://avatars.githubusercontent.com/u/24806179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedcomtech"><b>Ahmed Labeb Alashari</b></a><br><sub>&#64;ahmedcomtech · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -826,6 +826,15 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/AHMHME3"><img src="https://avatars.githubusercontent.com/u/104677859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHMHME3"><b>Ahmed Haider</b></a><br><sub>&#64;AHMHME3 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/alikingprogrammer"><img src="https://avatars.githubusercontent.com/u/95190001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alikingprogrammer"><b>IRAQ Al-Watani &#124; عراق الوطني</b></a><br><sub>&#64;alikingprogrammer · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -840,7 +849,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 135 of 423 discovered developers (288 awaiting measurement).
+- **Measured:** 139 of 423 discovered developers (284 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 148 in round 1.

@@ -5,7 +5,7 @@
 "country": {"code":"TR","name":"Türkiye","slug":"turkiye"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":1501,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":147,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":169,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":1501,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":146,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":169,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOIj6G7A","name":"prompts.chat","nameWithOwner":"f/prompts.chat","url":"https://github.com/f/prompts.chat","description":"f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete p…","stars":179320,"forks":22797,"primaryLanguage":"MDX","license":{"spdxId":"NOASSERTION"},"createdAt":"2022-12-05T13:54:13Z","pushedAt":"2026-12-05T07:14:18Z","archived":false,"owner":{"login":"f","name":"Fatih Kadir Akın","type":"User","url":"https://github.com/f","location":"Istanbul, Turkey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDOGwsu2A","name":"jsoncrack.com","nameWithOwner":"AykutSarac/jsoncrack.com","url":"https://github.com/AykutSarac/jsoncrack.com","description":"✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.","stars":44695,"forks":3589,"primaryLanguage":"TypeScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2022-01-30T15:25:18Z","pushedAt":"2026-11-25T08:35:55Z","archived":false,"owner":{"login":"AykutSarac","name":"Aykut Saraç","type":"User","url":"https://github.com/AykutSarac","location":"Turkey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNDczMDAyMTU=","name":"fonts","nameWithOwner":"cancng/fonts","url":"https://github.com/cancng/fonts","description":null,"stars":1594,"forks":13,"primaryLanguage":"Shell","license":null,"createdAt":"2021-03-13T07:11:15Z","pushedAt":"2024-08-15T22:18:47Z","archived":false,"owner":{"login":"cancng","name":"Mahmut Can Çıngı","type":"User","url":"https://github.com/cancng","location":"Adana/Turkey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMDYxNjc4Njk=","name":"ShaderMan","nameWithOwner":"smkplus/ShaderMan","url":"https://github.com/smkplus/ShaderMan","description":"Convert ShaderToy to Unity HLSL/CG","stars":1501,"forks":199,"primaryLanguage":"GLSL","license":{"spdxId":"MIT"},"createdAt":"2017-10-08T10:30:18Z","pushedAt":"2021-02-07T10:31:35Z","archived":false,"owner":{"login":"smkplus","name":"Seyed Morteza Kamali","type":"User","url":"https://github.com/smkplus","location":"Turkey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "83745b8dbfd5491f",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "7aa1c92649636873",
+"updatedAt": "2026-12-07T12:11:36.172Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T12:11:36.172Z"
 }

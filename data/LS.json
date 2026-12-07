@@ -5,12 +5,12 @@
 "country": {"code":"LS","name":"Lesotho","slug":"lesotho"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":378,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":108,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":378,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzMjkzOTA5NjY=","name":"bat","nameWithOwner":"tshakalekholoane/bat","url":"https://github.com/tshakalekholoane/bat","description":"Battery management utility for Linux laptops.","stars":378,"forks":29,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2021-01-13T18:02:46Z","pushedAt":"2026-09-14T03:15:27Z","archived":false,"owner":{"login":"tshakalekholoane","name":"Tshaka Lekholoane","type":"User","url":"https://github.com/tshakalekholoane","location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"}
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzMjkzOTA5NjY=","name":"bat","nameWithOwner":"tshakalekholoane/bat","url":"https://github.com/tshakalekholoane/bat","description":"Battery management utility for Linux laptops.","stars":378,"forks":29,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2021-01-13T18:02:46Z","pushedAt":"2026-09-14T03:15:27Z","archived":false,"owner":{"login":"tshakalekholoane","name":"Tshaka Lekholoane","type":"User","url":"https://github.com/tshakalekholoane","location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "2e6aef0a20046a1a",
-"updatedAt": "2026-12-07T02:34:48.804Z",
-"verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-07T02:34:48.804Z"
+"contentHash": "d511bf7391fff118",
+"updatedAt": "2026-12-07T12:11:36.172Z",
+"verifiedOn": "2026-12-07",
+"generatedAt": "2026-12-07T12:11:36.172Z"
 }

@@ -93,17 +93,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/DottieDot"><img src="https://avatars.githubusercontent.com/u/22892293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DottieDot"><b>Taran</b></a><br><sub>&#64;DottieDot</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">43</td>
+<td><sub>Panama</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/demogar"><img src="https://avatars.githubusercontent.com/u/94550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demogar"><b>Demostenes Garcia G.</b></a><br><sub>&#64;demogar</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">11</td>
 <td><sub>Panama City, Panama</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/DottieDot"><img src="https://avatars.githubusercontent.com/u/22892293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DottieDot"><b>Taran</b></a><br><sub>&#64;DottieDot</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">43</td>
-<td><sub>Panama</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>

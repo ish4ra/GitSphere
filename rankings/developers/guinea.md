@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneSy7"><b>Souleymane Sy</b></a><br><sub>&#64;SouleymaneSy7</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">91</td>
 <td><sub>Guinée, Conakry</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/sudomarc"><img src="https://avatars.githubusercontent.com/u/177128114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudomarc"><b>marco&#95;</b></a><br><sub>&#64;sudomarc</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">25</td>
+<td align="right">19</td>
 <td><sub>Conakry, Guinea</sub></td>
 </tr>
 <tr>
@@ -289,38 +289,38 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/DialloYoussef"><img src="https://avatars.githubusercontent.com/u/127842379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DialloYoussef"><b>Youssouf</b></a><br><sub>&#64;DialloYoussef</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">22</td>
+<td><sub>Guinée, Conakry, GN</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/TheRealBerete"><img src="https://avatars.githubusercontent.com/u/68072447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheRealBerete"><b>BERETE 🇬🇳❤️</b></a><br><sub>&#64;TheRealBerete</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">19</td>
 <td><sub>Conakry</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Affane99"><img src="https://avatars.githubusercontent.com/u/98943896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Affane99"><b>Affane99</b></a><br><sub>&#64;Affane99</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">17</td>
 <td><sub>Guinée, Conakry, GN</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/EORBAH"><img src="https://avatars.githubusercontent.com/u/182552823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EORBAH"><b>EOR&#95;BAH545</b></a><br><sub>&#64;EORBAH</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td><sub>Guinea Conakry</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Khalil-keita"><img src="https://avatars.githubusercontent.com/u/132109395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khalil-keita"><b>Ibrahima kalil keita</b></a><br><sub>&#64;Khalil-keita</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td><sub>Guinée/Conakry</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/DialloYoussef"><img src="https://avatars.githubusercontent.com/u/127842379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DialloYoussef"><b>Youssouf</b></a><br><sub>&#64;DialloYoussef</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">22</td>
-<td><sub>Guinée, Conakry, GN</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/popytech"><img src="https://avatars.githubusercontent.com/u/76801881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/popytech"><b>POPY TRAORE</b></a><br><sub>&#64;popytech</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Conakry</sub></td>
 </tr>
 <tr>

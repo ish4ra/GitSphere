@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/bekmarc"><img src="https://avatars.githubusercontent.com/u/104980306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekmarc"><b>K. Marco BEKOUTARE</b></a><br><sub>&#64;bekmarc</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">124</td>
 <td><sub>Togo</sub></td>
 </tr>
@@ -94,8 +94,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/GhostEsso"><img src="https://avatars.githubusercontent.com/u/114746721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GhostEsso"><b>Essohanam TAMBANA</b></a><br><sub>&#64;GhostEsso</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">80</td>
+<td align="right"><b>91</b></td>
+<td align="right">78</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>

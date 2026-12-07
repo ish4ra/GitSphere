@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/RS.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/RS.json">JSON</a> |
 
 </div>
 
@@ -220,8 +220,8 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,327</b></td>
-<td align="right">205</td>
+<td align="right"><b>1,329</b></td>
+<td align="right">204</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -241,15 +241,15 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/claude-motion"><b>whaleyxbt/claude-motion</b></a><br><sub>A motion design toolkit for coding agents.</sub></td>
-<td align="right"><b>1,104</b></td>
-<td align="right">143</td>
+<td align="right"><b>1,121</b></td>
+<td align="right">147</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/wg-obfuscator"><b>ClusterM/wg-obfuscator</b></a><br><sub>WireGuard Obfuscator - simple obfuscator for WireGuard. Useful if your ISP/government blocks WireGuard traffic.</sub></td>
 <td align="right"><b>1,090</b></td>
-<td align="right">71</td>
+<td align="right">72</td>
 <td>C</td>
 </tr>
 <tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Wlada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wlada/vue-carousel-3d"><b>Wlada/vue-carousel-3d</b></a><br><sub>Vue Carousel 3D - Beautiful, flexible and touch supported 3D Carousel for Vue.js</sub></td>
-<td align="right"><b>977</b></td>
+<td align="right"><b>976</b></td>
 <td align="right">204</td>
 <td>Vue</td>
 </tr>
@@ -311,14 +311,14 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/StefanTheCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StefanTheCode/dotnet_interview_questions"><b>StefanTheCode/dotnet&#95;interview&#95;questions</b></a></td>
-<td align="right"><b>959</b></td>
+<td align="right"><b>960</b></td>
 <td align="right">275</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/kutovoys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutovoys/xray-checker"><b>kutovoys/xray-checker</b></a><br><sub>Xray Checker: A Prometheus exporter for monitoring Xray proxies</sub></td>
-<td align="right"><b>952</b></td>
+<td align="right"><b>953</b></td>
 <td align="right">101</td>
 <td>Go</td>
 </tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/Cloud-Product-Mapping"><b>milanm/Cloud-Product-Mapping</b></a><br><sub>All major services between AWS, Azure, and GCP are mapped with links pointing to product home pages.</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>934</b></td>
 <td align="right">175</td>
 <td>—</td>
 </tr>
@@ -346,14 +346,14 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/vtr0n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtr0n/TelegramTUI"><b>vtr0n/TelegramTUI</b></a><br><sub>Telegram client on your terminal</sub></td>
-<td align="right"><b>858</b></td>
+<td align="right"><b>859</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/YuriSizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriSizov/boscaceoil-blue"><b>YuriSizov/boscaceoil-blue</b></a><br><sub>A beginner-friendly music making app.</sub></td>
-<td align="right"><b>846</b></td>
+<td align="right"><b>847</b></td>
 <td align="right">43</td>
 <td>GDScript</td>
 </tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-completion"><b>kristijanhusak/vim-dadbod-completion</b></a><br><sub>Database autocompletion powered by https://github.com/tpope/vim-dadbod</sub></td>
-<td align="right"><b>804</b></td>
+<td align="right"><b>803</b></td>
 <td align="right">43</td>
 <td>Vim Script</td>
 </tr>
@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/stefanpejcic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanpejcic/OpenPanel"><b>stefanpejcic/OpenPanel</b></a><br><sub>Open source web hosting control panel built around containers ✌️</sub></td>
 <td align="right"><b>788</b></td>
-<td align="right">118</td>
+<td align="right">117</td>
 <td>Go</td>
 </tr>
 <tr>

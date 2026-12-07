@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 04 Dec 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **40** | 04 Dec 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 
@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/locationpicker"><b>blackmann/locationpicker</b></a><br><sub>Location picker for Flutter.</sub></td>
 <td align="right"><b>171</b></td>
-<td align="right">173</td>
+<td align="right">172</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -294,6 +294,13 @@
 <td align="right">34</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/malike.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malike/sso-auth"><b>malike/sso-auth</b></a><br><sub>Single Sign On Authentication Server with Spring OAuth2 and MongoDB</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">56</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -302,8 +309,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 106 stars; 39 attributed candidates are tracked.
-- 61 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 102 stars; 40 attributed candidates are tracked.
+- 56 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

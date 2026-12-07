@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/aimerou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aimerou/awesome-ai-papers"><b>aimerou/awesome-ai-papers</b></a><br><sub>A curated list of the most impressive AI papers</sub></td>
-<td align="right"><b>1,316</b></td>
+<td align="right"><b>1,315</b></td>
 <td align="right">118</td>
 <td>—</td>
 </tr>

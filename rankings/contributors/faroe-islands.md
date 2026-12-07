@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/kruseio"><img src="https://avatars.githubusercontent.com/u/46799551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kruseio"><b>Ragnar Kruse</b></a><br><sub>&#64;kruseio · 189 followers</sub></td>
+<td><a href="https://github.com/kruseio"><img src="https://avatars.githubusercontent.com/u/46799551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kruseio"><b>Ragnar Kruse</b></a><br><sub>&#64;kruseio · 190 followers</sub></td>
 <td align="right"><b>1,017</b></td>
 <td align="right">956</td>
 <td align="right">8</td>
@@ -89,9 +89,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/dangjogvara"><img src="https://avatars.githubusercontent.com/u/8974718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dangjogvara"><b>Dan Poulsen</b></a><br><sub>&#64;dangjogvara · 0 followers</sub></td>
-<td align="right"><b>470</b></td>
+<td align="right"><b>472</b></td>
+<td align="right">148</td>
 <td align="right">147</td>
-<td align="right">146</td>
 <td align="right">0</td>
 <td align="right">174</td>
 </tr>
@@ -197,9 +197,9 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/mashema"><img src="https://avatars.githubusercontent.com/u/2392231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mashema"><b>John Eyðstein Johannesen</b></a><br><sub>&#64;mashema · 6 followers</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">73</td>
-<td align="right">3</td>
+<td align="right"><b>73</b></td>
+<td align="right">68</td>
+<td align="right">2</td>
 <td align="right">1</td>
 <td align="right">1</td>
 </tr>
@@ -215,9 +215,9 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/raccoonio"><img src="https://avatars.githubusercontent.com/u/196249315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raccoonio"><b>tanuko</b></a><br><sub>&#64;raccoonio · 0 followers</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">0</td>
-<td align="right">3</td>
+<td align="right">2</td>
 <td align="right">35</td>
 <td align="right">0</td>
 </tr>

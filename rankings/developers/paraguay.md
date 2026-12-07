@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/biagiola"><img src="https://avatars.githubusercontent.com/u/41311088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biagiola"><b>David Biagiola</b></a><br><sub>&#64;biagiola</sub></td>
-<td align="right"><b>583</b></td>
+<td align="right"><b>584</b></td>
 <td align="right">103</td>
 <td><sub>Asunción</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lexzer42"><img src="https://avatars.githubusercontent.com/u/134535937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lexzer42"><b>Oscar Rojas</b></a><br><sub>&#64;lexzer42</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>569</b></td>
 <td align="right">42</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/tchx84"><img src="https://avatars.githubusercontent.com/u/481418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchx84"><b>Martin Abente Lahaye</b></a><br><sub>&#64;tchx84</sub></td>
-<td align="right"><b>265</b></td>
+<td align="right"><b>266</b></td>
 <td align="right">231</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nemesiscodex"><b>Julio Daniel Reyes</b></a><br><sub>&#64;nemesiscodex</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">146</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -255,8 +255,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/PAULINO100"><img src="https://avatars.githubusercontent.com/u/36364455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PAULINO100"><b>Educatech AI</b></a><br><sub>&#64;PAULINO100</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">50</td>
+<td align="right"><b>94</b></td>
+<td align="right">57</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>

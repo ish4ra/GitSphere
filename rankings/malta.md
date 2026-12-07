@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **71** | 04 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **72** | 04 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -79,17 +79,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
+<td align="right"><b>455</b></td>
+<td align="right">96</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/nanogui-sdl"><b>dalerank/nanogui-sdl</b></a><br><sub>Minimalistic port of NanoGUI claim works with SDL API w/o external dependencies.</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">80</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
-<td align="right"><b>440</b></td>
-<td align="right">92</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/nevillegrech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevillegrech/gigahorse-toolchain"><b>nevillegrech/gigahorse-toolchain</b></a><br><sub>A binary lifter and analysis framework for Ethereum smart contracts</sub></td>
 <td align="right"><b>394</b></td>
-<td align="right">83</td>
+<td align="right">82</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/dottedmag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dottedmag/x2x"><b>dottedmag/x2x</b></a><br><sub>x2x allows the keyboard, mouse on one X display to be used to control another X display.</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">61</td>
 <td>C</td>
 </tr>
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/mbj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbj/unparser"><b>mbj/unparser</b></a><br><sub>Turn Ruby AST into semantically equivalent Ruby source</sub></td>
 <td align="right"><b>329</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/CarlBugeja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CarlBugeja/PCB-Motor-v4"><b>CarlBugeja/PCB-Motor-v4</b></a></td>
-<td align="right"><b>190</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">47</td>
 <td>C</td>
 </tr>
@@ -359,17 +359,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/scalytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scalytics/kafSIEM"><b>scalytics/kafSIEM</b></a><br><sub>Entity graph platform for air-gapped defense and critical infrastructure. Kafka-native OSINT, OT fusion, and immutable…</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">31</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/graphite-graph-dsl"><b>ripienaar/graphite-graph-dsl</b></a> <sub>archived</sub><br><sub>A small DSL to describe graphite graphs</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">40</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/scalytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scalytics/kafSIEM"><b>scalytics/kafSIEM</b></a><br><sub>Entity graph platform for air-gapped defense and critical infrastructure. Kafka-native OSINT, OT fusion, and immutable…</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">31</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -518,6 +518,13 @@
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/justin-calleja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justin-calleja/login-page"><b>justin-calleja/login-page</b></a></td>
+<td align="right"><b>101</b></td>
+<td align="right">21</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -526,7 +533,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 71 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 101 stars; 72 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

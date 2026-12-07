@@ -606,7 +606,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/Kevan123"><img src="https://avatars.githubusercontent.com/u/12705871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kevan123"><b>Kevan Rajaram</b></a><br><sub>&#64;Kevan123</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
@@ -2326,7 +2326,7 @@
 </tr>
 <tr>
 <td align="right">330</td>
-<td><a href="https://github.com/iHNDRXX"><img src="https://avatars.githubusercontent.com/u/46080390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iHNDRXX"><b>NNC&#95;HNDRXX</b></a><br><sub>&#64;iHNDRXX</sub></td>
+<td><a href="https://github.com/iHNDRXX"><img src="https://avatars.githubusercontent.com/u/46080390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iHNDRXX"><b>scargxd</b></a><br><sub>&#64;iHNDRXX</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Barbados</sub></td>

@@ -38,15 +38,15 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Zerx0r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zerx0r/Kage"><b>Zerx0r/Kage</b></a> <sub>archived</sub><br><sub>Kage is Graphical User Interface for Metasploit Meterpreter and Session Handler</sub></td>
-<td align="right"><b>1,234</b></td>
+<td align="right"><b>1,235</b></td>
 <td align="right">285</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/AhmedBafkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedBafkir/DLiPA"><b>AhmedBafkir/DLiPA</b></a><br><sub>An iOS app inspired by the ipatool project. It allows users to download, install, and share App Store applications usin…</sub></td>
-<td align="right"><b>1,060</b></td>
-<td align="right">59</td>
+<td align="right"><b>1,064</b></td>
+<td align="right">60</td>
 <td>—</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc"><b>shihabal3amri/tekken-tag-tournament-2-pc</b></a><br><sub>Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data…</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">31</td>
 <td>C++</td>
 </tr>
@@ -142,7 +142,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 105 stars; 16 attributed candidates are tracked.
-- 12 multi-repository owners are queued for expansion.
+- 7 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

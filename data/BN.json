@@ -5,10 +5,10 @@
 "country": {"code":"BN","name":"Brunei","slug":"brunei"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":107,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":106,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "cbe0f7311d6ffb62",
-"updatedAt": "2026-12-07T02:34:48.804Z",
+"contentHash": "c3f68789177b2ca4",
+"updatedAt": "2026-12-07T12:11:36.172Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-07T02:34:48.804Z"
+"generatedAt": "2026-12-07T12:11:36.172Z"
 }

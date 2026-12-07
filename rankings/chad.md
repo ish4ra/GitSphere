@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 04 Dec 2026 | <a href="../data/TD.json">JSON</a> |
+| 🟡 Provisional | **6** | 05 Dec 2026 | <a href="../data/TD.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/rust-book-es"><b>RustLangES/rust-book-es</b></a><br><sub>Libro oficial de Rust en traducido al Español por la comunidad!</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">50</td>
 <td>Rust</td>
 </tr>
@@ -73,7 +73,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 110 stars; 6 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 74 in round 1.
+- **Location discovery:** term 15 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

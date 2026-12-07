@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><img src="https://github.com/paean-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paean-ai/deeptide"><b>paean-ai/deeptide</b></a><br><sub>Built by DeepSeek, for DeepSeek — a Swift-native macOS coding agent</sub></td>
 <td align="right"><b>1,112</b></td>
-<td align="right">141</td>
+<td align="right">142</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/grants-stack"><b>gitcoinco/grants-stack</b></a><br><sub>Round Manager &amp; Grant Explorer &amp; Project Builder of the Grants Protocol</sub></td>
-<td align="right"><b>352</b></td>
-<td align="right">175</td>
+<td align="right"><b>351</b></td>
+<td align="right">174</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -150,8 +150,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/etherfi-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etherfi-protocol/smart-contracts"><b>etherfi-protocol/smart-contracts</b></a><br><sub>ether.fi protocol smart contracts</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">66</td>
+<td align="right"><b>148</b></td>
+<td align="right">67</td>
 <td>Solidity</td>
 </tr>
 <tr>
@@ -219,7 +219,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 104 stars; 27 attributed candidates are tracked.
-- 59 multi-repository owners are queued for expansion.
+- 58 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

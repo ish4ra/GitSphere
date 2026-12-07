@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 04 Dec 2026 | <a href="../data/GQ.json">JSON</a> |
+| 🟡 Provisional | **2** | 05 Dec 2026 | <a href="../data/GQ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ntu-aris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntu-aris/MMAUD"><b>ntu-aris/MMAUD</b></a><br><sub>&#91;ICRA-2024&#93; MMAUD: A comprehensive multi-modal anti-UAV dataset for modern miniature drone threats</sub></td>
-<td align="right"><b>298</b></td>
-<td align="right">29</td>
+<td align="right"><b>297</b></td>
+<td align="right">30</td>
 <td>SCSS</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 04 Dec 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **34** | 05 Dec 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-snippets"><b>neoclide/coc-snippets</b></a><br><sub>Snippets solution for coc.nvim</sub></td>
-<td align="right"><b>974</b></td>
+<td align="right"><b>975</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>

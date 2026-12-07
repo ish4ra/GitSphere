@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 04 Dec 2026 | <a href="../data/GI.json">JSON</a> |
+| 🟡 Provisional | **26** | 04 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
 
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/MultiSigWallet"><b>gnosis/MultiSigWallet</b></a> <sub>archived</sub><br><sub>Allows multiple parties to agree on transactions before execution.</sub></td>
 <td align="right"><b>1,098</b></td>
-<td align="right">748</td>
+<td align="right">747</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -67,14 +67,14 @@
 <td align="right">7</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/python-Levenshtein"><b>miohtama/python-Levenshtein</b></a><br><sub>The Levenshtein Python C extension module contains functions for fast computation of Levenshtein distance and string si…</sub></td>
 <td align="right"><b>392</b></td>
-<td align="right">223</td>
+<td align="right">222</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/conditional-tokens-contracts"><b>gnosis/conditional-tokens-contracts</b></a><br><sub>Smart contracts for conditional tokens.</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">122</td>
+<td align="right"><b>309</b></td>
+<td align="right">123</td>
 <td>Solidity</td>
 </tr>
 <tr>
@@ -196,6 +196,13 @@
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/bitcoin-prices"><b>miohtama/bitcoin-prices</b></a><br><sub>Display bitcoin prices in human-friendly manner in fiat currency using bitcoinaverage.com market data</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">28</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,7 +211,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 106 stars; 25 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 100 stars; 26 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

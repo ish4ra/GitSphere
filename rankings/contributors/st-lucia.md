@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **56** | 22 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
+| 🟠 Stale | **57** | 22 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
 
 </div>
 
@@ -484,6 +484,15 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/pfhmarkets-fx"><img src="https://avatars.githubusercontent.com/u/213792872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pfhmarkets-fx"><b>PFH Markets</b></a><br><sub>&#64;pfhmarkets-fx · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/abiryativ-sudo"><img src="https://avatars.githubusercontent.com/u/284861646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abiryativ-sudo"><b>yativ abir</b></a><br><sub>&#64;abiryativ-sudo · 1 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -492,7 +501,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/BaileyDwyer711"><img src="https://avatars.githubusercontent.com/u/228658464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaileyDwyer711"><b>Bailey Mitchell Dwyer</b></a><br><sub>&#64;BaileyDwyer711 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -501,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Sjnfrancois"><img src="https://avatars.githubusercontent.com/u/52932247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sjnfrancois"><b>Sigidi Jn Francois</b></a><br><sub>&#64;Sjnfrancois · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -510,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/crispinblasse"><img src="https://avatars.githubusercontent.com/u/35371253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crispinblasse"><b>Crispin Blasse</b></a><br><sub>&#64;crispinblasse · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -519,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/sakib1646"><img src="https://avatars.githubusercontent.com/u/87639417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakib1646"><b>tanvir</b></a><br><sub>&#64;sakib1646 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -534,7 +543,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 122 of 205 discovered developers (83 awaiting measurement).
+- **Measured:** 126 of 205 discovered developers (79 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 15 of 30 in round 1.

@@ -24,9 +24,9 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/eszdman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eszdman/PhotonCamera"><b>eszdman/PhotonCamera</b></a><br><sub>Android Camera that uses Enhanced image processing</sub></td>
-<td align="right"><b>1,130</b></td>
+<td align="right"><b>1,131</b></td>
 <td align="right">112</td>
-<td>Java</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/CyberLight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberLight/caninclude-v2"><b>CyberLight/caninclude-v2</b></a><br><sub>(v2) CAN I INCLUDE one TAG to ANOTHER? WHAT IS A QUESTION! Yorik (c) :)</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>

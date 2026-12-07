@@ -5,10 +5,10 @@
 "country": {"code":"WS","name":"Samoa","slug":"samoa"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":45,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":41,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":45,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":41,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM5MjA5NTU3","login":"Green-Ranger11","name":"Alesana Eteuati Jr","url":"https://github.com/Green-Ranger11","avatarUrl":"https://avatars.githubusercontent.com/u/39209557?s=80&v=4","followers":33,"publicRepos":26,"location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03"},
-  {"rank":2,"id":"MDQ6VXNlcjExNjYyMzk5","login":"ainsofs","name":"Ainsof So'o","url":"https://github.com/ainsofs","avatarUrl":"https://avatars.githubusercontent.com/u/11662399?s=80&v=4","followers":13,"publicRepos":73,"location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
+  {"rank":2,"id":"MDQ6VXNlcjExNjYyMzk5","login":"ainsofs","name":"Ainsof So'o","url":"https://github.com/ainsofs","avatarUrl":"https://avatars.githubusercontent.com/u/11662399?s=80&v=4","followers":13,"publicRepos":73,"location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
   {"rank":3,"id":"MDQ6VXNlcjc2NjA2MDUz","login":"iwtem","name":"Iwtem","url":"https://github.com/iwtem","avatarUrl":"https://avatars.githubusercontent.com/u/76606053?s=80&v=4","followers":12,"publicRepos":27,"location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03"},
   {"rank":4,"id":"MDQ6VXNlcjI2ODY2ODc=","login":"genebarker","name":"Eugene F. Barker","url":"https://github.com/genebarker","avatarUrl":"https://avatars.githubusercontent.com/u/2686687?s=80&v=4","followers":9,"publicRepos":17,"location":"Apia, Samoa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-04"},
   {"rank":5,"id":"U_kgDOBXa96A","login":"5thAttemptCode","name":"Henry","url":"https://github.com/5thAttemptCode","avatarUrl":"https://avatars.githubusercontent.com/u/91667944?s=80&v=4","followers":6,"publicRepos":46,"location":"Apia, Samoa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
@@ -53,8 +53,8 @@
   {"rank":44,"id":"U_kgDOBgfYgA","login":"renont","name":"Renon Tautiaga","url":"https://github.com/renont","avatarUrl":"https://avatars.githubusercontent.com/u/101177472?s=80&v=4","followers":0,"publicRepos":0,"location":"Apia, Samoa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
   {"rank":45,"id":"U_kgDOCy7wTA","login":"tracycline","name":"tracy cline","url":"https://github.com/tracycline","avatarUrl":"https://avatars.githubusercontent.com/u/187625548?s=80&v=4","followers":0,"publicRepos":0,"location":"america samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "0c51a62eab3fdc11",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "c585cea0e979ff6a",
+"updatedAt": "2026-12-07T12:11:36.172Z",
 "verifiedOn": "2026-11-30",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T12:11:36.172Z"
 }

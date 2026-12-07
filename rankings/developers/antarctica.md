@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/r-lyeh"><img src="https://avatars.githubusercontent.com/u/35402248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r-lyeh"><b>r-lyeh</b></a><br><sub>&#64;r-lyeh</sub></td>
 <td align="right"><b>461</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Vostok, Antarctica</sub></td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/kura"><img src="https://avatars.githubusercontent.com/u/109507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kura"><b>Kura</b></a><br><sub>&#64;kura</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">91</td>
 <td><sub>Halley Research Station, Antarctica</sub></td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/pkasila"><img src="https://avatars.githubusercontent.com/u/17158860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkasila"><b>Pavel Kasila</b></a><br><sub>&#64;pkasila</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">50</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/codes-by-utkarsh"><img src="https://avatars.githubusercontent.com/u/148378279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codes-by-utkarsh"><b>Utkarsh Srivastava</b></a><br><sub>&#64;codes-by-utkarsh</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

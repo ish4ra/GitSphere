@@ -149,17 +149,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/lmlouis"><img src="https://avatars.githubusercontent.com/u/80777092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmlouis"><b>WORA SOUAMY Louis Martin</b></a><br><sub>&#64;lmlouis</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">25</td>
+<td><sub>Libreville, Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusufibin"><b>Youssouf ⚜️</b></a><br><sub>&#64;Yusufibin</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">109</td>
 <td><sub>Gabon, Libreville</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/lmlouis"><img src="https://avatars.githubusercontent.com/u/80777092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmlouis"><b>WORA SOUAMY Louis Martin</b></a><br><sub>&#64;lmlouis</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">25</td>
-<td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -711,7 +711,7 @@
 <td align="right">99</td>
 <td><a href="https://github.com/Enep241"><img src="https://avatars.githubusercontent.com/u/25431158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Enep241"><b>Enep241</b></a><br><sub>&#64;Enep241</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Libreville - Gabon</sub></td>
 </tr>
 <tr>

@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/SongTube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SongTube/SongTube-App"><b>SongTube/SongTube-App</b></a><br><sub>Simple &amp; Beautiful App (Tool) made in Flutter to Download Media from YouTube</sub></td>
-<td align="right"><b>1,414</b></td>
+<td align="right"><b>1,415</b></td>
 <td align="right">162</td>
 <td>Dart</td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/iles"><b>ElMassimo/iles</b></a><br><sub>🏝 The joyful site generator</sub></td>
-<td align="right"><b>1,161</b></td>
+<td align="right"><b>1,160</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/gmonce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmonce/scikit-learn-book"><b>gmonce/scikit-learn-book</b></a><br><sub>Source code for the &quot;Learning scikit-learn: Machine Learning in Python&quot;</sub></td>
-<td align="right"><b>1,016</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">342</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Vextil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vextil/Wwise-Unpacker"><b>Vextil/Wwise-Unpacker</b></a><br><sub>Unpack game audio Wwise files (pck, bnk)</sub></td>
-<td align="right"><b>816</b></td>
-<td align="right">118</td>
+<td align="right"><b>815</b></td>
+<td align="right">117</td>
 <td>Batchfile</td>
 </tr>
 <tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/simonsanchezart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonsanchezart/textract"><b>simonsanchezart/textract</b></a><br><sub>An application to extract textures from photos.</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/rogsme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogsme/yams"><b>rogsme/yams</b></a><br><sub>yams: Yet Another Media Server. My personal media server, easy to install in a bash script. This repository is a mirror…</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">26</td>
 <td>Shell</td>
 </tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/linus-torvalds-skills"><b>leopiney/linus-torvalds-skills</b></a><br><sub>A single CLAUDE.md file to improve Claude Code behavior, derived from Linus Torvalds&#39; observations on coding pitfalls.</sub></td>
-<td align="right"><b>303</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">12</td>
 <td>—</td>
 </tr>
@@ -319,7 +319,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/maurocarrero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurocarrero/sinon-jest-cheatsheet"><b>maurocarrero/sinon-jest-cheatsheet</b></a><br><sub>Some examples on how to achieve the same goal with either of both libraries: sinon and jest. Also some of those goals a…</sub></td>
 <td align="right"><b>302</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 134 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 153 stars; 139 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

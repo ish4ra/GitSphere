@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 04 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **36** | 04 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -31,28 +31,28 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/ScrewFast"><b>mearashadowfax/ScrewFast</b></a><br><sub>Open-source Astro website template with sleek, customizable TailwindCSS components</sub></td>
-<td align="right"><b>1,447</b></td>
+<td align="right"><b>1,451</b></td>
 <td align="right">394</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/sabuhish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabuhish/fastapi-mail"><b>sabuhish/fastapi-mail</b></a><br><sub>Fastapi mail system sending mails(individual, bulk) attachments(individual, bulk)</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,018</b></td>
 <td align="right">112</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Theyka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Theyka/Turnstile-Solver"><b>Theyka/Turnstile-Solver</b></a><br><sub>Python-based turnstile solver using the patchright library, featuring multi-threaded execution, API integration, and su…</sub></td>
-<td align="right"><b>991</b></td>
+<td align="right"><b>993</b></td>
 <td align="right">235</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/slash"><b>theahmadov/slash</b></a><br><sub>The Slash OSINT Tool</sub></td>
-<td align="right"><b>766</b></td>
+<td align="right"><b>765</b></td>
 <td align="right">120</td>
 <td>Python</td>
 </tr>
@@ -108,14 +108,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/bunpod"><b>kamranbekirovyz/bunpod</b></a><br><sub>🎙️ Podcast player with Material 3 Expressive &amp; Flutter</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">34</td>
+<td align="right"><b>322</b></td>
+<td align="right">35</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/tomipiriyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomipiriyev/Loko"><b>tomipiriyev/Loko</b></a><br><sub>Tiny GPS tracker with LoraWAN</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">50</td>
 <td>HTML</td>
 </tr>
@@ -157,14 +157,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/vector"><b>theahmadov/vector</b></a><br><sub>Open source osint project.</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">30</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Devlaner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devlaner/devlane"><b>Devlaner/devlane</b></a><br><sub>Open-source Jira, Linear, Monday, ClickUp and Plane alternative. Devlane is a modern project management platform to man…</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">67</td>
 <td>TypeScript</td>
 </tr>
@@ -252,6 +252,27 @@
 <td align="right">14</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/BiAtoms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BiAtoms/LinearProgressView"><b>BiAtoms/LinearProgressView</b></a><br><sub>A simple linear progress view for iOS</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">19</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/iamnijat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamnijat/healsense"><b>iamnijat/healsense</b></a><br><sub>Take medications on time using a powerful medication reminder app. Made with DDD architecture + Drift + Riverpod + Go R…</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">31</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/abdullaabdullazade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullaabdullazade/mt7902_driver"><b>abdullaabdullazade/mt7902&#95;driver</b></a><br><sub>Linux driver for MediaTek MT7902 — WiFi + Bluetooth in one package.</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">4</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,8 +281,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 33 attributed candidates are tracked.
-- 68 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 100 stars; 36 attributed candidates are tracked.
+- 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

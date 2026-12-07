@@ -8,7 +8,7 @@
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":27,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":59,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODgxtQw","login":"MotherSphere","name":"MotherSphere","url":"https://github.com/MotherSphere","avatarUrl":"https://avatars.githubusercontent.com/u/235695427?s=80&v=4","followers":59,"publicRepos":74,"location":"Colony","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-05"},
-  {"rank":2,"id":"MDQ6VXNlcjU5NTI3NzE=","login":"edper","name":"Edper","url":"https://github.com/edper","avatarUrl":"https://avatars.githubusercontent.com/u/5952771?s=80&v=4","followers":4,"publicRepos":92,"location":"Federated States of Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-11-30"},
+  {"rank":2,"id":"MDQ6VXNlcjU5NTI3NzE=","login":"edper","name":"Edper","url":"https://github.com/edper","avatarUrl":"https://avatars.githubusercontent.com/u/5952771?s=80&v=4","followers":4,"publicRepos":92,"location":"Federated States of Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
   {"rank":3,"id":"MDQ6VXNlcjU4MTUzODM0","login":"toshioue","name":"Hitoshi Oue","url":"https://github.com/toshioue","avatarUrl":"https://avatars.githubusercontent.com/u/58153834?s=80&v=4","followers":4,"publicRepos":16,"location":"Pohnpei, Micronesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
   {"rank":4,"id":"MDQ6VXNlcjQ5NjM4ODQ=","login":"heyesr","name":"Richard","url":"https://github.com/heyesr","avatarUrl":"https://avatars.githubusercontent.com/u/4963884?s=80&v=4","followers":4,"publicRepos":3,"location":"Federated States of Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
   {"rank":5,"id":"U_kgDOB1GN0Q","login":"R-e-t-r-o-C-l-o-u-d","name":"Retro Cloud","url":"https://github.com/R-e-t-r-o-C-l-o-u-d","avatarUrl":"https://avatars.githubusercontent.com/u/122785233?s=80&v=4","followers":4,"publicRepos":3,"location":"Federated states of micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
@@ -35,8 +35,8 @@
   {"rank":26,"id":"U_kgDOCZWcag","login":"mhaney10","name":"Melanie Haney","url":"https://github.com/mhaney10","avatarUrl":"https://avatars.githubusercontent.com/u/160799850?s=80&v=4","followers":0,"publicRepos":0,"location":"Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":27,"id":"U_kgDODZys5A","login":"SadGirl2","name":"Alisa","url":"https://github.com/SadGirl2","avatarUrl":"https://avatars.githubusercontent.com/u/228371684?s=80&v=4","followers":0,"publicRepos":0,"location":"Nukan, Chuuk, FM","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-03"}
 ],
-"contentHash": "1e1ce5d78122cd8a",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "a4780050ca988833",
+"updatedAt": "2026-12-07T12:11:36.172Z",
 "verifiedOn": "2026-11-30",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T12:11:36.172Z"
 }

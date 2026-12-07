@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/msanft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msanft/CVE-2025-55182"><b>msanft/CVE-2025-55182</b></a><br><sub>Explanation and full RCE PoC for CVE-2025-55182</sub></td>
 <td align="right"><b>1,438</b></td>
-<td align="right">198</td>
+<td align="right">197</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/niklasfrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasfrick/spark-dashboard"><b>niklasfrick/spark-dashboard</b></a><br><sub>Real-time hardware and LLM inference monitoring — GPU, CPU, memory, and vLLM metrics streamed to a dashboard.</sub></td>
 <td align="right"><b>144</b></td>
-<td align="right">36</td>
+<td align="right">38</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
 
 </div>
 
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/snoop"><b>alexmojaki/snoop</b></a><br><sub>A powerful set of Python debugging tools, based on PySnooper</sub></td>
-<td align="right"><b>1,460</b></td>
+<td align="right"><b>1,462</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>
@@ -191,22 +191,22 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/JichangTuijian"><b>limbopro/JichangTuijian</b></a><br><sub>毒奶博主的自用机场推荐 —— 150GB / 14元/月起，VLESS、AnyTLS 协议。Google、油管、Ins、X、电报日常流畅使用；ChatGPT 等 AI 工具尽力支持；Netflix 等主流媒体视节点情况支持区域解锁（会员需…</sub></td>
+<td align="right"><b>977</b></td>
+<td align="right">16</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/stackworx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stackworx/formik-mui"><b>stackworx/formik-mui</b></a><br><sub>Bindings for using Formik with Material-UI</sub></td>
 <td align="right"><b>972</b></td>
 <td align="right">134</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/JichangTuijian"><b>limbopro/JichangTuijian</b></a><br><sub>毒奶博主的自用机场推荐 —— 150GB / 14元/月起，VLESS、AnyTLS 协议。Google、油管、Ins、X、电报日常流畅使用；ChatGPT 等 AI 工具尽力支持；Netflix 等主流媒体视节点情况支持区域解锁（会员需…</sub></td>
-<td align="right"><b>969</b></td>
-<td align="right">16</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">27</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/dothething"><b>fluffypony/dothething</b></a><br><sub>an autonomous AI agent: you describe the thing, it does the thing.</sub></td>
-<td align="right"><b>872</b></td>
+<td align="right"><b>871</b></td>
 <td align="right">140</td>
 <td>Shell</td>
 </tr>
@@ -226,29 +226,29 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/InitRoot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InitRoot/BurpJSLinkFinder"><b>InitRoot/BurpJSLinkFinder</b></a><br><sub>Burp Extension for a passive scanning JS files for endpoint links.</sub></td>
-<td align="right"><b>819</b></td>
-<td align="right">111</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><img src="https://github.com/ubikron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ubikron/Awesome-AI-OSINT"><b>ubikron/Awesome-AI-OSINT</b></a><br><sub>A list of articles, videos, and tools related to the use of AI for OSINT.</sub></td>
-<td align="right"><b>818</b></td>
+<td align="right"><b>819</b></td>
 <td align="right">127</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">31</td>
+<td><img src="https://github.com/InitRoot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InitRoot/BurpJSLinkFinder"><b>InitRoot/BurpJSLinkFinder</b></a><br><sub>Burp Extension for a passive scanning JS files for endpoint links.</sub></td>
+<td align="right"><b>819</b></td>
+<td align="right">110</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">32</td>
 <td><img src="https://github.com/micah5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micah5/PSone.css"><b>micah5/PSone.css</b></a><br><sub>🎮 PS1 style CSS Framework, inspired by NES.css</sub></td>
-<td align="right"><b>806</b></td>
+<td align="right"><b>807</b></td>
 <td align="right">35</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/yojam"><b>fluffypony/yojam</b></a><br><sub>open links on macOS in whatever browser, app, or profile you need - whatever yo jam is</sub></td>
-<td align="right"><b>797</b></td>
+<td align="right"><b>798</b></td>
 <td align="right">409</td>
 <td>Swift</td>
 </tr>
@@ -592,7 +592,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/faucamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faucamp/python-gsmmodem"><b>faucamp/python-gsmmodem</b></a><br><sub>Python module to control a GSM modem attached to the system: send/receive SMS messages, handle calls, etc</sub></td>
 <td align="right"><b>396</b></td>
-<td align="right">316</td>
+<td align="right">315</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -605,7 +605,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Razor12911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Razor12911/xtool"><b>Razor12911/xtool</b></a> <sub>archived</sub><br><sub>Just some tool repackers like to use...</sub></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>374</b></td>
 <td align="right">43</td>
 <td>Pascal</td>
 </tr>
@@ -618,52 +618,52 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/arriemeijer-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arriemeijer-creator/AeroJAX"><b>arriemeijer-creator/AeroJAX</b></a><br><sub>AeroJAX: A differentiable, structure-preserving framework for real-time flow simulation, control, and inverse design. A…</sub></td>
+<td align="right"><b>362</b></td>
+<td align="right">37</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/Asjas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asjas/prisma-redis-middleware"><b>Asjas/prisma-redis-middleware</b></a> <sub>archived</sub><br><sub>Prisma Middleware for caching queries in Redis</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/hfjooste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hfjooste/UltimateStarterKit"><b>hfjooste/UltimateStarterKit</b></a><br><sub>The Ultimate Starter Kit plugin to speed up development of Unreal Engine games</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">32</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/arriemeijer-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arriemeijer-creator/AeroJAX"><b>arriemeijer-creator/AeroJAX</b></a><br><sub>AeroJAX: A differentiable, structure-preserving framework for real-time flow simulation, control, and inverse design. A…</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">37</td>
+<td align="right">89</td>
+<td><img src="https://github.com/David-vz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/David-vz/MonsterHunterPortable3rdHDRemake"><b>David-vz/MonsterHunterPortable3rdHDRemake</b></a><br><sub>Repo for a texture upscaling project for PSP&#39;s Monster Hunter Portable 3rd HD</sub></td>
+<td align="right"><b>355</b></td>
+<td align="right">287</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/tiaanduplessis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiaanduplessis/awesome-react-native-talks"><b>tiaanduplessis/awesome-react-native-talks</b></a><br><sub>:sunglasses: A curated list of talks about React Native or topics related to React Native</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/David-vz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/David-vz/MonsterHunterPortable3rdHDRemake"><b>David-vz/MonsterHunterPortable3rdHDRemake</b></a><br><sub>Repo for a texture upscaling project for PSP&#39;s Monster Hunter Portable 3rd HD</sub></td>
-<td align="right"><b>354</b></td>
-<td align="right">287</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">91</td>
-<td><img src="https://github.com/kloon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kloon/WooCommerce-REST-API-Client-Library"><b>kloon/WooCommerce-REST-API-Client-Library</b></a><br><sub>A PHP wrapper for the WooCommerce REST API</sub></td>
-<td align="right"><b>352</b></td>
-<td align="right">163</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><img src="https://github.com/nqcm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nqcm/learning-blockchain"><b>nqcm/learning-blockchain</b></a><br><sub>Path to become a blockchain developer through self-education.</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">55</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/kloon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kloon/WooCommerce-REST-API-Client-Library"><b>kloon/WooCommerce-REST-API-Client-Library</b></a><br><sub>A PHP wrapper for the WooCommerce REST API</sub></td>
+<td align="right"><b>351</b></td>
+<td align="right">163</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/LukeRenton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeRenton/explore-claude-code"><b>LukeRenton/explore-claude-code</b></a><br><sub>Learn Claude Code by exploring it as it was designed - interactive IDE-style docs for commands, MCP, skills, CLAUDE.md…</sub></td>
-<td align="right"><b>339</b></td>
+<td align="right"><b>338</b></td>
 <td align="right">36</td>
 <td>JavaScript</td>
 </tr>
@@ -716,10 +716,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/cloudandthings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudandthings/terraform-aws-clickops-notifier"><b>cloudandthings/terraform-aws-clickops-notifier</b></a><br><sub>Get notified when actions are taken in the AWS Console.</sub></td>
-<td align="right"><b>337</b></td>
-<td align="right">30</td>
-<td>Python</td>
+<td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites"><b>mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites</b></a><br><sub>This repository contains a list of all web sites I come across that are either hacked with or purposefully hosting malw…</sub></td>
+<td align="right"><b>336</b></td>
+<td align="right">99</td>
+<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 337 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 336 stars; 150 attributed candidates are tracked.
 - 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/Your1405"><img src="https://avatars.githubusercontent.com/u/15801844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Your1405"><b>Youri Karijopawiro</b></a><br><sub>&#64;Your1405</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
@@ -793,45 +793,45 @@
 </tr>
 <tr>
 <td align="right">111</td>
+<td><a href="https://github.com/ancordua"><img src="https://avatars.githubusercontent.com/u/75490650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ancordua"><b>Anthony Cordua</b></a><br><sub>&#64;ancordua</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td><sub>Paramaribo - Suriname</sub></td>
+</tr>
+<tr>
+<td align="right">112</td>
 <td><a href="https://github.com/elirodval"><img src="https://avatars.githubusercontent.com/u/220281367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elirodval"><b>elirodval</b></a><br><sub>&#64;elirodval</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/JamilKasan"><img src="https://avatars.githubusercontent.com/u/96841726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamilKasan"><b>Jamil Kasan</b></a><br><sub>&#64;JamilKasan</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/ProtradeInternational"><img src="https://avatars.githubusercontent.com/u/142425737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProtradeInternational"><b>Protrade International</b></a><br><sub>&#64;ProtradeInternational</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><a href="https://github.com/rokiyuri"><img src="https://avatars.githubusercontent.com/u/75280818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rokiyuri"><b>Giorgio</b></a><br><sub>&#64;rokiyuri</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Suriname (South America)</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/ShivanMavaCore369"><img src="https://avatars.githubusercontent.com/u/104573016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShivanMavaCore369"><b>Shivan Soeradj Angnoe</b></a><br><sub>&#64;ShivanMavaCore369</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Paramaribo</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/ancordua"><img src="https://avatars.githubusercontent.com/u/75490650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ancordua"><b>Anthony Cordua</b></a><br><sub>&#64;ancordua</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Paramaribo - Suriname</sub></td>
 </tr>
 <tr>
 <td align="right">117</td>
@@ -1843,7 +1843,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 259 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 11 of 33 in round 1.
+- **Location discovery:** term 14 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/KZ.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/KZ.json">JSON</a> |
 
 </div>
 
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Marker284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marker284/yandex-station-extended"><b>Marker284/yandex-station-extended</b></a></td>
-<td align="right"><b>1,206</b></td>
-<td align="right">167</td>
+<td align="right"><b>1,240</b></td>
+<td align="right">170</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -150,15 +150,15 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/chrlauncher"><b>henrypp/chrlauncher</b></a><br><sub>Small and very fast portable launcher and updater for Chromium.</sub></td>
-<td align="right"><b>1,061</b></td>
+<td align="right"><b>1,064</b></td>
 <td align="right">89</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
-<td align="right"><b>991</b></td>
-<td align="right">35</td>
+<td align="right"><b>1,054</b></td>
+<td align="right">36</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/QymIs-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QymIs-Tech/QymCAD"><b>QymIs-Tech/QymCAD</b></a><br><sub>Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)</sub></td>
-<td align="right"><b>963</b></td>
+<td align="right"><b>965</b></td>
 <td align="right">75</td>
 <td>Rust</td>
 </tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/uWidgets"><b>creewick/uWidgets</b></a><br><sub>Standalone .NET application with a variety of customizable widgets</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">33</td>
 <td>C#</td>
 </tr>
@@ -408,38 +408,38 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/ninsent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninsent/Ore-UI-theme-pack"><b>ninsent/Ore-UI-theme-pack</b></a><br><sub>Minecraft Bedrock inspired Ore UI theme for Prism Launcher.</sub></td>
+<td align="right"><b>332</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/kekland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kekland/equinox"><b>kekland/equinox</b></a> <sub>archived</sub><br><sub>Flutter UI library based on Eva Design System ✨</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">33</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">57</td>
-<td><img src="https://github.com/ninsent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninsent/Ore-UI-theme-pack"><b>ninsent/Ore-UI-theme-pack</b></a><br><sub>Minecraft Bedrock inspired Ore UI theme for Prism Launcher.</sub></td>
-<td align="right"><b>330</b></td>
-<td align="right">1</td>
-<td>CSS</td>
-</tr>
-<tr>
 <td align="right">58</td>
 <td><img src="https://github.com/ncanode-kz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncanode-kz/NCANode"><b>ncanode-kz/NCANode</b></a><br><sub>⭐ Приложение-сервер для работы с Электронно Цифровой Подписью (ЭЦП) РК</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">107</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/kolesa-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolesa-team/go-webp"><b>kolesa-team/go-webp</b></a><br><sub>Native Go WebP encoder and decoder: pure Go, no cgo, no libwebp. Lossy, lossless and alpha, with SIMD on amd64 and arm6…</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">37</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><img src="https://github.com/sidigi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidigi/bitrix-info"><b>sidigi/bitrix-info</b></a> <sub>archived</sub><br><sub>Информация о системе</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">88</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/kolesa-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolesa-team/go-webp"><b>kolesa-team/go-webp</b></a><br><sub>Native Go WebP encoder and decoder: pure Go, no cgo, no libwebp. Lossy, lossless and alpha, with SIMD on amd64 and arm6…</sub></td>
+<td align="right"><b>320</b></td>
+<td align="right">37</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/KickNext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KickNext/morphnext"><b>KickNext/morphnext</b></a><br><sub>Interruptible vector icon morphing for Flutter.</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 184 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 185 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

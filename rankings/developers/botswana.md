@@ -52,23 +52,23 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darula-hpp"><b>Olebogeng Mbedzi</b></a><br><sub>&#64;darula-hpp</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">19</td>
 <td><sub>Gaborone</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">42</td>
+<td><sub>Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/Timbar09"><img src="https://avatars.githubusercontent.com/u/90119799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timbar09"><b>Miles Mosweu</b></a><br><sub>&#64;Timbar09</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">63</td>
 <td><sub>Palapye, Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">42</td>
-<td><sub>Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/the-dezeray"><img src="https://avatars.githubusercontent.com/u/146452474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-dezeray"><b>Desiree Chingwaru</b></a><br><sub>&#64;the-dezeray</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Botswana,Palapye</sub></td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/oarabilekoore"><img src="https://avatars.githubusercontent.com/u/153186345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oarabilekoore"><b>Oarabile Koore</b></a><br><sub>&#64;oarabilekoore</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">43</td>
+<td align="right">41</td>
 <td><sub>Botswana</sub></td>
 </tr>
 <tr>

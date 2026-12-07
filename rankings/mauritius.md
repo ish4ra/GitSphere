@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 04 Dec 2026 | <a href="../data/MU.json">JSON</a> |
+| 🟡 Provisional | **26** | 04 Dec 2026 | <a href="../data/MU.json">JSON</a> |
 
 </div>
 
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/giriss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giriss/comfy-image-saver"><b>giriss/comfy-image-saver</b></a><br><sub>All the tools you need to save images with their generation metadata on ComfyUI. Compatible with Civitai &amp; Prompthero g…</sub></td>
 <td align="right"><b>347</b></td>
-<td align="right">79</td>
+<td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -196,6 +196,13 @@
 <td align="right">4</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/ashvin-bhuttoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashvin-bhuttoo/PersistentHotspot"><b>ashvin-bhuttoo/PersistentHotspot</b></a><br><sub>PersistentHotspot is a simple application to help keep your wifi hotpot always ON in windows 10 that will autostart aft…</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">8</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,7 +211,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 115 stars; 25 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 100 stars; 26 attributed candidates are tracked.
 - **Location discovery:** term 0 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

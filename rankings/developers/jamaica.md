@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/trevoirwilliams"><img src="https://avatars.githubusercontent.com/u/4762283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevoirwilliams"><b>Trevoir Williams</b></a><br><sub>&#64;trevoirwilliams</sub></td>
-<td align="right"><b>1,478</b></td>
+<td align="right"><b>1,479</b></td>
 <td align="right">96</td>
 <td><sub>Jamaica</sub></td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/njbrown"><img src="https://avatars.githubusercontent.com/u/1708550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njbrown"><b>Nicolas Brown</b></a><br><sub>&#64;njbrown</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">29</td>
 <td><sub>Jamaica</sub></td>
 </tr>
@@ -732,7 +732,7 @@
 <td align="right">102</td>
 <td><a href="https://github.com/yerodin"><img src="https://avatars.githubusercontent.com/u/9205071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yerodin"><b>Yerodin</b></a><br><sub>&#64;yerodin</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>

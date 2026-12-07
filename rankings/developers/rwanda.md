@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/AlineHub-tech"><img src="https://avatars.githubusercontent.com/u/218368977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlineHub-tech"><b>Umugwaneza Aline</b></a><br><sub>&#64;AlineHub-tech</sub></td>
-<td align="right"><b>517</b></td>
+<td align="right"><b>518</b></td>
 <td align="right">46</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -471,16 +471,16 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/ndungtse"><img src="https://avatars.githubusercontent.com/u/95475354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndungtse"><b>Ndungutse Charles</b></a><br><sub>&#64;ndungtse</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">111</td>
+<td><a href="https://github.com/elyse502"><img src="https://avatars.githubusercontent.com/u/125453474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elyse502"><b>Elysée NIYIBIZI</b></a><br><sub>&#64;elyse502</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">145</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/elyse502"><img src="https://avatars.githubusercontent.com/u/125453474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elyse502"><b>Elysée NIYIBIZI</b></a><br><sub>&#64;elyse502</sub></td>
+<td><a href="https://github.com/ndungtse"><img src="https://avatars.githubusercontent.com/u/95475354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndungtse"><b>Ndungutse Charles</b></a><br><sub>&#64;ndungtse</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">145</td>
+<td align="right">111</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>

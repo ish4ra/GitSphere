@@ -828,24 +828,24 @@
 </tr>
 <tr>
 <td align="right">116</td>
+<td><a href="https://github.com/saloum45"><img src="https://avatars.githubusercontent.com/u/64892800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saloum45"><b>Salem DEV</b></a><br><sub>&#64;saloum45</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">89</td>
+<td><sub>SENEGAL/DAKAR</sub></td>
+</tr>
+<tr>
+<td align="right">117</td>
 <td><a href="https://github.com/NdeneSENE"><img src="https://avatars.githubusercontent.com/u/25567666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NdeneSENE"><b>Ndéné SENE</b></a><br><sub>&#64;NdeneSENE</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">54</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/DiopBabacarEdu"><img src="https://avatars.githubusercontent.com/u/20286290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiopBabacarEdu"><b>Babacar Diop</b></a><br><sub>&#64;DiopBabacarEdu</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">45</td>
 <td><sub>Saint-Louis, Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/saloum45"><img src="https://avatars.githubusercontent.com/u/64892800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saloum45"><b>Salem DEV</b></a><br><sub>&#64;saloum45</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">89</td>
-<td><sub>SENEGAL/DAKAR</sub></td>
 </tr>
 <tr>
 <td align="right">119</td>

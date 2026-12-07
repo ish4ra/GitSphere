@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><img src="https://github.com/franccesco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franccesco/getaltname"><b>franccesco/getaltname</b></a><br><sub>Extract subdomains from SSL certificates in HTTPS sites.</sub></td>
 <td align="right"><b>391</b></td>
-<td align="right">71</td>
+<td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>

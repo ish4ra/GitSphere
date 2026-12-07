@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/SK.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/SK.json">JSON</a> |
 
 </div>
 
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/acoustid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acoustid/chromaprint"><b>acoustid/chromaprint</b></a><br><sub>C library for generating audio fingerprints used by AcoustID</sub></td>
-<td align="right"><b>1,440</b></td>
+<td align="right"><b>1,446</b></td>
 <td align="right">179</td>
 <td>C++</td>
 </tr>
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Music-Player"><b>SimpleMobileTools/Simple-Music-Player</b></a><br><sub>A clean music player with a customizable widget, stylish interface and no ads.</sub></td>
 <td align="right"><b>1,408</b></td>
-<td align="right">426</td>
+<td align="right">425</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -171,14 +171,14 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/madox2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madox2/vim-ai"><b>madox2/vim-ai</b></a><br><sub>AI-powered code assistant for Vim. OpenAI and ChatGPT plugin for Vim and Neovim.</sub></td>
-<td align="right"><b>1,191</b></td>
+<td align="right"><b>1,192</b></td>
 <td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/test-reporter"><b>dorny/test-reporter</b></a><br><sub>Displays test results from popular testing frameworks directly in GitHub</sub></td>
-<td align="right"><b>1,188</b></td>
+<td align="right"><b>1,187</b></td>
 <td align="right">319</td>
 <td>TypeScript</td>
 </tr>
@@ -192,15 +192,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Kin69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kin69/EasyNotes"><b>Kin69/EasyNotes</b></a><br><sub>EasyNotes: Jetpack Compose MVVM for seamless note-taking. Effortless creation, editing, and organization.</sub></td>
-<td align="right"><b>1,110</b></td>
+<td align="right"><b>1,113</b></td>
 <td align="right">76</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/wessamlauf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wessamlauf/homeassistant-frosted-glass-themes"><b>wessamlauf/homeassistant-frosted-glass-themes</b></a><br><sub>✨ Beautiful and modern Theme for Home Assistant</sub></td>
-<td align="right"><b>1,085</b></td>
-<td align="right">28</td>
+<td align="right"><b>1,086</b></td>
+<td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/python-project-blueprint"><b>MartinHeinz/python-project-blueprint</b></a><br><sub>Blueprint/Boilerplate For Python Projects</sub></td>
-<td align="right"><b>972</b></td>
+<td align="right"><b>971</b></td>
 <td align="right">227</td>
 <td>Makefile</td>
 </tr>
@@ -227,14 +227,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Notes"><b>SimpleMobileTools/Simple-Notes</b></a><br><sub>A simple textfield for adding quick notes without ads.</sub></td>
-<td align="right"><b>873</b></td>
+<td align="right"><b>872</b></td>
 <td align="right">283</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/adrianmihalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianmihalko/raspberrypiwireguard"><b>adrianmihalko/raspberrypiwireguard</b></a><br><sub>Install and configure WireGuard on Raspberry Pi (and others)</sub></td>
-<td align="right"><b>855</b></td>
+<td align="right"><b>854</b></td>
 <td align="right">76</td>
 <td>—</td>
 </tr>
@@ -248,21 +248,21 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Contacts"><b>SimpleMobileTools/Simple-Contacts</b></a><br><sub>Easy and quick contact management with no ads, handles groups and favorites too.</sub></td>
-<td align="right"><b>827</b></td>
+<td align="right"><b>826</b></td>
 <td align="right">258</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Camera"><b>SimpleMobileTools/Simple-Camera</b></a><br><sub>Quick photo and video camera with a flash, customizable aspect ratio.</sub></td>
-<td align="right"><b>806</b></td>
+<td align="right"><b>805</b></td>
 <td align="right">286</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/obeli-sk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obeli-sk/obelisk"><b>obeli-sk/obelisk</b></a><br><sub>Durable &amp; Deterministic Workflow Runtime</sub></td>
-<td align="right"><b>770</b></td>
+<td align="right"><b>771</b></td>
 <td align="right">19</td>
 <td>Rust</td>
 </tr>
@@ -606,22 +606,22 @@
 <td align="right">84</td>
 <td><img src="https://github.com/jbutko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbutko/AngularJS-Boilerplate"><b>jbutko/AngularJS-Boilerplate</b></a><br><sub>Simple AngularJS Boilerplate to kick start your new project with SASS support and Gulp watch/build tasks</sub></td>
 <td align="right"><b>402</b></td>
-<td align="right">151</td>
+<td align="right">152</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/MatusKysel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatusKysel/EMVemulator"><b>MatusKysel/EMVemulator</b></a><br><sub>This Android app collects Mag-Stripe data and CVC3 codes from PayPass cards and emulates that information.</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">103</td>
-<td>Java</td>
+<td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
+<td align="right"><b>402</b></td>
+<td align="right">61</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">61</td>
-<td>Rust</td>
+<td><img src="https://github.com/MatusKysel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatusKysel/EMVemulator"><b>MatusKysel/EMVemulator</b></a><br><sub>This Android app collects Mag-Stripe data and CVC3 codes from PayPass cards and emulates that information.</sub></td>
+<td align="right"><b>399</b></td>
+<td align="right">103</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -675,23 +675,23 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/JAndrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JAndrassy/WiFiEspAT"><b>JAndrassy/WiFiEspAT</b></a><br><sub>Arduino networking library. Standard Arduino WiFi networking API over ESP8266 or ESP32 AT commands.</sub></td>
-<td align="right"><b>361</b></td>
+<td align="right"><b>362</b></td>
 <td align="right">49</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Keyboard"><b>SimpleMobileTools/Simple-Keyboard</b></a><br><sub>Easy keyboard for inserting all kinds of texts, special characters and numbers.</sub></td>
+<td align="right"><b>358</b></td>
+<td align="right">123</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/sv222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sv222/aws-cloud-architecture-handbook"><b>sv222/aws-cloud-architecture-handbook</b></a><br><sub>Practical AWS cloud architecture handbook for engineers: core services, design patterns, limits, security, cost optimiz…</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">96</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Keyboard"><b>SimpleMobileTools/Simple-Keyboard</b></a><br><sub>Easy keyboard for inserting all kinds of texts, special characters and numbers.</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">123</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/silverqx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silverqx/TinyORM"><b>silverqx/TinyORM</b></a><br><sub>Modern C++ ORM library</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">39</td>
 <td>C++</td>
 </tr>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/j91321.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/j91321/rext"><b>j91321/rext</b></a><br><sub>Router EXploitation Toolkit - small toolkit for easy creation and usage of various python scripts that work with embedd…</sub></td>
-<td align="right"><b>348</b></td>
+<td align="right"><b>349</b></td>
 <td align="right">101</td>
 <td>Python</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 348 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 349 stars; 150 attributed candidates are tracked.
 - 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/EE.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/EE.json">JSON</a> |
 
 </div>
 
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/dockovpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dockovpn/dockovpn"><b>dockovpn/dockovpn</b></a><br><sub>🔐 Out of the box stateless openvpn-server docker image which starts in less than 2 seconds</sub></td>
-<td align="right"><b>1,429</b></td>
+<td align="right"><b>1,427</b></td>
 <td align="right">280</td>
 <td>Shell</td>
 </tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
-<td align="right"><b>1,344</b></td>
-<td align="right">109</td>
+<td align="right"><b>1,361</b></td>
+<td align="right">112</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/surveyjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/surveyjs/survey-creator"><b>surveyjs/survey-creator</b></a><br><sub>Embeddable JSON form builder for React, Angular, Vue, and plain JavaScript. Drag-and-drop UI, your backend.</sub></td>
 <td align="right"><b>1,285</b></td>
-<td align="right">459</td>
+<td align="right">461</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/AvaloniaEdit"><b>AvaloniaUI/AvaloniaEdit</b></a><br><sub>Avalonia-based text editor (port of AvalonEdit)</sub></td>
-<td align="right"><b>1,152</b></td>
+<td align="right"><b>1,153</b></td>
 <td align="right">243</td>
 <td>C#</td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/icon-sets"><b>iconify/icon-sets</b></a><br><sub>200+ open source icon sets. Icons are validated, cleaned up, optimised, ready to render as SVG. Updated automatically s…</sub></td>
-<td align="right"><b>1,096</b></td>
+<td align="right"><b>1,097</b></td>
 <td align="right">100</td>
 <td>TypeScript</td>
 </tr>
@@ -339,8 +339,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>982</b></td>
-<td align="right">85</td>
+<td align="right"><b>995</b></td>
+<td align="right">89</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -381,14 +381,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/jpmml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpmml/jpmml-evaluator"><b>jpmml/jpmml-evaluator</b></a><br><sub>Java Evaluator API for PMML</sub></td>
-<td align="right"><b>905</b></td>
+<td align="right"><b>906</b></td>
 <td align="right">252</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/wp-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wp-statistics/GeoLite2-City"><b>wp-statistics/GeoLite2-City</b></a><br><sub>Free MaxMind GeoLite2-City database for IP geolocation. Auto-updated, served via jsDelivr CDN. No API keys required.</sub></td>
-<td align="right"><b>893</b></td>
+<td align="right"><b>895</b></td>
 <td align="right">102</td>
 <td>—</td>
 </tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/nordic-institute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nordic-institute/X-Road"><b>nordic-institute/X-Road</b></a><br><sub>Source code of the X-Road® data exchange layer software</sub></td>
-<td align="right"><b>881</b></td>
+<td align="right"><b>882</b></td>
 <td align="right">278</td>
 <td>Java</td>
 </tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/usetania.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usetania/tania-core"><b>usetania/tania-core</b></a><br><sub>Tania is a farm management software for the hobbyist and smallholder farmer.</sub></td>
-<td align="right"><b>827</b></td>
+<td align="right"><b>828</b></td>
 <td align="right">170</td>
 <td>Go</td>
 </tr>
@@ -458,8 +458,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/carlrannaberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrannaberg/claudekit"><b>carlrannaberg/claudekit</b></a><br><sub>A toolkit of custom commands, hooks, and utilities for Claude Code</sub></td>
-<td align="right"><b>762</b></td>
-<td align="right">114</td>
+<td align="right"><b>763</b></td>
+<td align="right">113</td>
 <td>TypeScript</td>
 </tr>
 <tr>

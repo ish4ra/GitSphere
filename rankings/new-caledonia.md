@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/darwiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwiin/yaac-another-awesome-cv"><b>darwiin/yaac-another-awesome-cv</b></a><br><sub>YAAC: Another Awesome CV is a template using Font Awesome and Adobe Source Font.</sub></td>
 <td align="right"><b>1,054</b></td>
-<td align="right">286</td>
+<td align="right">287</td>
 <td>TeX</td>
 </tr>
 <tr>
@@ -44,7 +44,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 139 stars; 2 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

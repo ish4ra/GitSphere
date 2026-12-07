@@ -87,14 +87,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/OussamaMater.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaMater/Laravel-Tips"><b>OussamaMater/Laravel-Tips</b></a><br><sub>Daily Laravel and PHP tips.</sub></td>
-<td align="right"><b>1,311</b></td>
+<td align="right"><b>1,310</b></td>
 <td align="right">100</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive"><b>Zephkek/Asus-ROG-Aml-Deep-Dive</b></a><br><sub>A deep dive into the ACPI.sys DPC latency problems on Asus ROG laptops</sub></td>
-<td align="right"><b>999</b></td>
+<td align="right"><b>1,000</b></td>
 <td align="right">21</td>
 <td>ASL</td>
 </tr>
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/TFAGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TFAGaming/DiscordJS-V14-Bot-Template"><b>TFAGaming/DiscordJS-V14-Bot-Template</b></a> <sub>archived</sub><br><sub>A Discord bot with commands, components and events handler based on the latest discord.js v14 and fully written in Java…</sub></td>
 <td align="right"><b>408</b></td>
-<td align="right">201</td>
+<td align="right">202</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -234,49 +234,49 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/HassenPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HassenPy/django-pdb"><b>HassenPy/django-pdb</b></a><br><sub>Gives you &#96;manage.py runserver --pdb&#96; and &#96;manage.py test --pdb&#96;</sub></td>
-<td align="right"><b>389</b></td>
-<td align="right">59</td>
+<td align="right"><b>390</b></td>
+<td align="right">60</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/kiraaziz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiraaziz/Neoflow"><b>kiraaziz/Neoflow</b></a><br><sub>Neoflow is an open-source whiteboard application designed for seamless collaboration and creativity. It combines simpli…</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/Website-Cloner"><b>X-SLAYER/Website-Cloner</b></a><br><sub>It allows you to download a website from the Internet to a local directory, building recursively all directories, getti…</sub></td>
+<td align="right"><b>371</b></td>
+<td align="right">100</td>
+<td>Visual Basic .NET</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/chniter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chniter/bstreeview"><b>chniter/bstreeview</b></a><br><sub>Bootstrap Treeview, A very simple plugin to build a basic and elegant Treeview with bootstrap 4. See the demo:</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">51</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/Website-Cloner"><b>X-SLAYER/Website-Cloner</b></a><br><sub>It allows you to download a website from the Internet to a local directory, building recursively all directories, getti…</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">100</td>
-<td>Visual Basic .NET</td>
+<td align="right">35</td>
+<td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
+<td align="right"><b>359</b></td>
+<td align="right">87</td>
+<td>Rust</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/AlaBouali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlaBouali/bane"><b>AlaBouali/bane</b></a><br><sub>The &quot;bane&quot; Python library stands out as a robust toolkit catering to a wide spectrum of cybersecurity and networking ta…</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">71</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">86</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">37</td>
 <td><img src="https://github.com/Safouene1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Safouene1/support-palestine-banner"><b>Safouene1/support-palestine-banner</b></a><br><sub>Simply setup banner for websites to show support for Palestinians.</sub></td>
-<td align="right"><b>348</b></td>
+<td align="right"><b>349</b></td>
 <td align="right">63</td>
 <td>CSS</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/XStoreUnlocker"><b>Zephkek/XStoreUnlocker</b></a><br><sub>DLC unlocker for Microsoft Store and Xbox PC games.</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>307</b></td>
 <td align="right">25</td>
 <td>C++</td>
 </tr>
@@ -422,17 +422,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/becem-gharbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/becem-gharbi/nuxt-naiveui"><b>becem-gharbi/nuxt-naiveui</b></a><br><sub>Unofficial Naive UI module for Nuxt</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">20</td>
-<td>Vue</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><img src="https://github.com/harounchebbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harounchebbi/Mern-Stack-Crud-App"><b>harounchebbi/Mern-Stack-Crud-App</b></a><br><sub>Starter project using the MERN Stack. ⚛️</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">82</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/becem-gharbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/becem-gharbi/nuxt-naiveui"><b>becem-gharbi/nuxt-naiveui</b></a><br><sub>Unofficial Naive UI module for Nuxt</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">20</td>
+<td>Vue</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -564,7 +564,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/medahmedkrichen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medahmedkrichen/ViDubb"><b>medahmedkrichen/ViDubb</b></a><br><sub>AI Video dubbing / dubber / Video dubbing / AI dubbing AI 視訊配音</sub></td>
 <td align="right"><b>142</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 106 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 111 stars; 112 attributed candidates are tracked.
 - 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

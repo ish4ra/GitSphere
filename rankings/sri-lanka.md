@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/LK.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/LK.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Sandakan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sandakan/Nora"><b>Sandakan/Nora</b></a><br><sub>An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar.</sub></td>
-<td align="right"><b>1,264</b></td>
+<td align="right"><b>1,266</b></td>
 <td align="right">63</td>
 <td>TypeScript</td>
 </tr>
@@ -128,22 +128,22 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/MediaFusion"><b>mhdzumair/MediaFusion</b></a><br><sub>The ultimate open-source streaming platform</sub></td>
-<td align="right"><b>986</b></td>
-<td align="right">145</td>
-<td>Rust</td>
+<td><img src="https://github.com/Dakkshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dakkshin/after-effects-mcp"><b>Dakkshin/after-effects-mcp</b></a><br><sub>MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Mod…</sub></td>
+<td align="right"><b>989</b></td>
+<td align="right">172</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/Dakkshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dakkshin/after-effects-mcp"><b>Dakkshin/after-effects-mcp</b></a><br><sub>MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Mod…</sub></td>
-<td align="right"><b>976</b></td>
-<td align="right">169</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/MediaFusion"><b>mhdzumair/MediaFusion</b></a><br><sub>The ultimate open-source streaming platform</sub></td>
+<td align="right"><b>987</b></td>
+<td align="right">146</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/thusvill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thusvill/LiveWallpaperMacOS"><b>thusvill/LiveWallpaperMacOS</b></a><br><sub>This is a Opensource Live wallpaper solution for MacOS</sub></td>
-<td align="right"><b>976</b></td>
+<td align="right"><b>977</b></td>
 <td align="right">55</td>
 <td>Objective-C++</td>
 </tr>
@@ -151,48 +151,48 @@
 <td align="right">19</td>
 <td><img src="https://github.com/kadirahq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kadirahq/mantra"><b>kadirahq/mantra</b></a><br><sub>Mantra - An Application Architecture for Meteor</sub></td>
 <td align="right"><b>974</b></td>
-<td align="right">50</td>
+<td align="right">49</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Oshan96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oshan96/monkey-dl"><b>Oshan96/monkey-dl</b></a><br><sub>Bulk download your favourite anime episodes from your favourite anime websites</sub></td>
-<td align="right"><b>916</b></td>
+<td align="right"><b>917</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-mac"><b>sameerasw/airsync-mac</b></a><br><sub>AirSync macOS - Bring the forbidden macOS continuity to Android</sub></td>
+<td align="right"><b>915</b></td>
+<td align="right">105</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/folder-icons"><b>sameerasw/folder-icons</b></a><br><sub>Folder icons I made in Windows 11 style.</sub></td>
-<td align="right"><b>910</b></td>
+<td align="right"><b>911</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">22</td>
-<td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-mac"><b>sameerasw/airsync-mac</b></a><br><sub>AirSync macOS - Bring the forbidden macOS continuity to Android</sub></td>
-<td align="right"><b>906</b></td>
-<td align="right">101</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">23</td>
 <td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/mediaflow-proxy"><b>mhdzumair/mediaflow-proxy</b></a><br><sub>A high-performance proxy server for streaming media, supporting HTTP(S), HLS, and MPEG-DASH with real-time DRM decrypti…</sub></td>
-<td align="right"><b>846</b></td>
+<td align="right"><b>848</b></td>
 <td align="right">554</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/nbbb15092.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nbbb15092/abc"><b>nbbb15092/abc</b></a></td>
-<td align="right"><b>789</b></td>
-<td align="right">4,098</td>
+<td align="right"><b>790</b></td>
+<td align="right">4,099</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Android-Kernel-Tutorials"><b>ravindu644/Android-Kernel-Tutorials</b></a><br><sub>Kernel building tutorials for Any device for newbies..! 🎉</sub></td>
-<td align="right"><b>767</b></td>
+<td align="right"><b>769</b></td>
 <td align="right">143</td>
 <td>Shell</td>
 </tr>
@@ -443,17 +443,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/PehanIn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PehanIn/ISO-27001-2022-Toolkit"><b>PehanIn/ISO-27001-2022-Toolkit</b></a><br><sub>This repository provides an ISO 27001:2022 Toolkit, including templates, checklists, and policies to help organizations…</sub></td>
+<td align="right"><b>379</b></td>
+<td align="right">161</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/viduraakalanka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions"><b>viduraakalanka/HDL-Bits-Solutions</b></a><br><sub>This is a repository containing solutions to the problem statements given in HDL Bits website.</sub></td>
 <td align="right"><b>378</b></td>
 <td align="right">107</td>
 <td>Verilog</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/PehanIn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PehanIn/ISO-27001-2022-Toolkit"><b>PehanIn/ISO-27001-2022-Toolkit</b></a><br><sub>This repository provides an ISO 27001:2022 Toolkit, including templates, checklists, and policies to help organizations…</sub></td>
-<td align="right"><b>377</b></td>
-<td align="right">161</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralino.js"><b>neutralinojs/neutralino.js</b></a><br><sub>JavaScript API for Neutralinojs</sub></td>
 <td align="right"><b>354</b></td>
-<td align="right">134</td>
+<td align="right">136</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -543,14 +543,14 @@
 <td align="right">75</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/vertical-slice-architecture-template"><b>poorna-soysa/vertical-slice-architecture-template</b></a><br><sub>Vertical Slice Architecture Template for .NET 10</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">134</td>
+<td align="right">135</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-android"><b>sameerasw/airsync-android</b></a><br><sub>Android app for AirSync - Bring the forbidden mac continuity to Android</sub></td>
 <td align="right"><b>299</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td>Kotlin</td>
 </tr>
 <tr>

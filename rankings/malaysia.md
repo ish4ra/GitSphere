@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/MY.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/MY.json">JSON</a> |
 
 </div>
 
@@ -142,23 +142,23 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/asyraffff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asyraffff/Open-Source-Ruby-and-Rails-Apps"><b>asyraffff/Open-Source-Ruby-and-Rails-Apps</b></a><br><sub>Awesome Ruby and Rails Open Source applications 🌈</sub></td>
-<td align="right"><b>1,260</b></td>
-<td align="right">155</td>
-<td>—</td>
+<td><img src="https://github.com/lamarios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lamarios/clipious"><b>lamarios/clipious</b></a> <sub>archived</sub><br><sub>Invidious client for android</sub></td>
+<td align="right"><b>1,261</b></td>
+<td align="right">60</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/lamarios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lamarios/clipious"><b>lamarios/clipious</b></a> <sub>archived</sub><br><sub>Invidious client for android</sub></td>
-<td align="right"><b>1,260</b></td>
-<td align="right">60</td>
-<td>Dart</td>
+<td><img src="https://github.com/asyraffff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asyraffff/Open-Source-Ruby-and-Rails-Apps"><b>asyraffff/Open-Source-Ruby-and-Rails-Apps</b></a><br><sub>Awesome Ruby and Rails Open Source applications 🌈</sub></td>
+<td align="right"><b>1,259</b></td>
+<td align="right">155</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/Anlinux-Resources"><b>EXALAB/Anlinux-Resources</b></a><br><sub>Scripts, Rootfs and other content for AnLinux</sub></td>
 <td align="right"><b>1,217</b></td>
-<td align="right">788</td>
+<td align="right">789</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -170,37 +170,37 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene-TV"><b>MoonTechLab/Selene-TV</b></a><br><sub>以 MoonTV v100 版本 / Helios 为后端的 Android TV 客户端，针对遥控器设备优化</sub></td>
+<td align="right"><b>1,194</b></td>
+<td align="right">160</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/Zeyad-Azima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zeyad-Azima/Offensive-Resources"><b>Zeyad-Azima/Offensive-Resources</b></a><br><sub>A Huge Learning Resources with Labs For Offensive Security Players</sub></td>
 <td align="right"><b>1,189</b></td>
 <td align="right">248</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
-<td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene-TV"><b>MoonTechLab/Selene-TV</b></a><br><sub>以 MoonTV v100 版本 / Helios 为后端的 Android TV 客户端，针对遥控器设备优化</sub></td>
-<td align="right"><b>1,188</b></td>
-<td align="right">159</td>
+<td align="right">24</td>
+<td><img src="https://github.com/RavinRau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavinRau/Ebooks"><b>RavinRau/Ebooks</b></a><br><sub>A carefully curated collection of life-changing books focused on web technologies, cloud computing, business growth, an…</sub></td>
+<td align="right"><b>1,087</b></td>
+<td align="right">371</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/jefferyleo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jefferyleo/f.lux"><b>jefferyleo/f.lux</b></a><br><sub>flux for iOS</sub></td>
 <td align="right"><b>1,080</b></td>
 <td align="right">182</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">25</td>
-<td><img src="https://github.com/RavinRau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavinRau/Ebooks"><b>RavinRau/Ebooks</b></a><br><sub>A carefully curated collection of life-changing books focused on web technologies, cloud computing, business growth, an…</sub></td>
-<td align="right"><b>1,078</b></td>
-<td align="right">371</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">26</td>
 <td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/learn-github"><b>drshahizan/learn-github</b></a><br><sub>A step-by-step guide to getting started with Git and GitHub for beginners.</sub></td>
-<td align="right"><b>1,051</b></td>
-<td align="right">693</td>
+<td align="right"><b>1,050</b></td>
+<td align="right">692</td>
 <td>—</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/kha7iq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kha7iq/pingme"><b>kha7iq/pingme</b></a><br><sub>PingMe - A unified CLI and web service for sending notifications across multiple messaging platforms</sub></td>
-<td align="right"><b>874</b></td>
+<td align="right"><b>873</b></td>
 <td align="right">47</td>
 <td>Go</td>
 </tr>
@@ -247,17 +247,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS4PKGTool"><b>pearlxcore/PS4PKGTool</b></a><br><sub>Manage and perform various operations on PS4 PKG.</sub></td>
-<td align="right"><b>800</b></td>
-<td align="right">69</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><img src="https://github.com/mkhairi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkhairi/materialize-sass"><b>mkhairi/materialize-sass</b></a><br><sub>Materializecss rubygem for Rails Asset Pipeline / Sprockets</sub></td>
 <td align="right"><b>799</b></td>
 <td align="right">239</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS4PKGTool"><b>pearlxcore/PS4PKGTool</b></a><br><sub>Manage and perform various operations on PS4 PKG.</sub></td>
+<td align="right"><b>798</b></td>
+<td align="right">69</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/mfrashad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfrashad/text2art"><b>mfrashad/text2art</b></a><br><sub>AI-powered Text-to-Art Generator - Text2Art.com</sub></td>
-<td align="right"><b>769</b></td>
+<td align="right"><b>770</b></td>
 <td align="right">192</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -528,14 +528,14 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/Kiyoraka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kiyoraka/Project-AI-MemoryCore"><b>Kiyoraka/Project-AI-MemoryCore</b></a></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">120</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/arinltte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arinltte/latte"><b>arinltte/latte</b></a><br><sub>Just Download Anything.</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">25</td>
 <td>Swift</td>
 </tr>
@@ -576,17 +576,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/AzimsTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzimsTech/Android_Hacking"><b>AzimsTech/Android&#95;Hacking</b></a><br><sub>All things Android &#124; Happy New Year 🎉 2026️⃣</sub></td>
+<td align="right"><b>313</b></td>
+<td align="right">46</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/xiesuichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiesuichao/KLineView"><b>xiesuichao/KLineView</b></a><br><sub>Android股票走势图K线控件</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">72</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/AzimsTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzimsTech/Android_Hacking"><b>AzimsTech/Android&#95;Hacking</b></a><br><sub>All things Android &#124; Happy New Year 🎉 2026️⃣</sub></td>
-<td align="right"><b>312</b></td>
-<td align="right">47</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -627,7 +627,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/json-server-vercel"><b>kitloong/json-server-vercel</b></a><br><sub>Deploy JSON Server to Vercel</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">766</td>
+<td align="right">767</td>
 <td>JavaScript</td>
 </tr>
 <tr>

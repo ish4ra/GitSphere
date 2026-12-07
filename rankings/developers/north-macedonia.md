@@ -31,22 +31,22 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/henryruhs"><img src="https://avatars.githubusercontent.com/u/1835397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henryruhs"><b>Henry Ruhs</b></a><br><sub>&#64;henryruhs</sub></td>
-<td align="right"><b>646</b></td>
+<td align="right"><b>648</b></td>
 <td align="right">11</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/ZoranPandovski"><img src="https://avatars.githubusercontent.com/u/7192539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZoranPandovski"><b>Zoran Pandovski</b></a><br><sub>&#64;ZoranPandovski</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>607</b></td>
 <td align="right">47</td>
 <td><sub>Bitola, North Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/jaggedsoft"><img src="https://avatars.githubusercontent.com/u/4283360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaggedsoft"><b>jagged</b></a><br><sub>&#64;jaggedsoft</sub></td>
-<td align="right"><b>467</b></td>
-<td align="right">1,090</td>
+<td align="right"><b>466</b></td>
+<td align="right">1,092</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/gdarko"><img src="https://avatars.githubusercontent.com/u/5760249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdarko"><b>Darko Gjorgjijoski</b></a><br><sub>&#64;gdarko</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">32</td>
 <td><sub>Macedonia</sub></td>
 </tr>
@@ -2356,7 +2356,7 @@
 <td align="right">334</td>
 <td><a href="https://github.com/RobertGjoshevski"><img src="https://avatars.githubusercontent.com/u/141072823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobertGjoshevski"><b>RobertGjoshevski</b></a><br><sub>&#64;RobertGjoshevski</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>

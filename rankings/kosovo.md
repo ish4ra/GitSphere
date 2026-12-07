@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 04 Dec 2026 | <a href="../data/XK.json">JSON</a> |
+| 🟡 Provisional | **17** | 04 Dec 2026 | <a href="../data/XK.json">JSON</a> |
 
 </div>
 
@@ -133,6 +133,13 @@
 <td align="right">34</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/gentritabazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gentritabazi/laravel-api-starter"><b>gentritabazi/laravel-api-starter</b></a><br><sub>⭐️ Build APIs You Won&#39;t Hate In Laravel.</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">21</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,7 +148,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 115 stars; 16 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 100 stars; 17 attributed candidates are tracked.
 - **Location discovery:** term 0 of 54 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

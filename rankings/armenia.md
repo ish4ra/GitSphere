@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/AM.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
 
@@ -136,14 +136,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/m0n0x41d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m0n0x41d/haft"><b>m0n0x41d/haft</b></a><br><sub>Engineering decisions engine that know when they&#39;re stale. Frame, compare, decide — with evidence decay and parity enfo…</sub></td>
-<td align="right"><b>1,404</b></td>
+<td align="right"><b>1,402</b></td>
 <td align="right">104</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/UCall"><b>unum-cloud/UCall</b></a><br><sub>Low-latency client-server engine built around Noise, io&#95;uring &amp; SIMD, with synchronous handlers, server-side batching,…</sub></td>
-<td align="right"><b>1,342</b></td>
+<td align="right"><b>1,343</b></td>
 <td align="right">54</td>
 <td>C++</td>
 </tr>
@@ -157,9 +157,9 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/shahen94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahen94/react-native-video-processing"><b>shahen94/react-native-video-processing</b></a><br><sub>Native Video editing/trimming/compressing :movie&#95;camera: library for React-Native</sub></td>
-<td align="right"><b>1,290</b></td>
+<td align="right"><b>1,291</b></td>
 <td align="right">320</td>
-<td>Objective-C</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -171,9 +171,9 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/hyperionaidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperionaidev/smolmaxxing"><b>hyperionaidev/smolmaxxing</b></a><br><sub>maxxing the ability to run different LLMs on the smallest devices possible</sub></td>
-<td align="right"><b>1,214</b></td>
+<td align="right"><b>1,225</b></td>
 <td align="right">88</td>
-<td>Objective-C++</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -221,7 +221,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/05bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/05bit/peewee-async"><b>05bit/peewee-async</b></a><br><sub>Asynchronous interface for peewee ORM powered by asyncio</sub></td>
 <td align="right"><b>764</b></td>
-<td align="right">98</td>
+<td align="right">99</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/sergei-mironov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergei-mironov/xkb-switch"><b>sergei-mironov/xkb-switch</b></a><br><sub>Switch your X keyboard layouts from the command line</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">40</td>
 <td>C++</td>
 </tr>
@@ -443,16 +443,16 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/Kaaveh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaaveh/ComposeNews"><b>Kaaveh/ComposeNews</b></a><br><sub>A playground about best practices, using updated libraries and solutions in the Android world!</sub></td>
+<td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/camerax-demo"><b>robertlevonyan/camerax-demo</b></a><br><sub>A sample camera app with CameraX API from Android Jetpack</sub></td>
 <td align="right"><b>378</b></td>
-<td align="right">62</td>
+<td align="right">97</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/camerax-demo"><b>robertlevonyan/camerax-demo</b></a><br><sub>A sample camera app with CameraX API from Android Jetpack</sub></td>
-<td align="right"><b>377</b></td>
-<td align="right">97</td>
+<td><img src="https://github.com/Kaaveh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaaveh/ComposeNews"><b>Kaaveh/ComposeNews</b></a><br><sub>A playground about best practices, using updated libraries and solutions in the Android world!</sub></td>
+<td align="right"><b>378</b></td>
+<td align="right">62</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/vsdudakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsdudakov/fastadmin"><b>vsdudakov/fastadmin</b></a><br><sub>Easy-to-use admin dashboard (admin panel) for FastAPI, Flask and Django, inspired by Django Admin. Works with Tortoise…</sub></td>
 <td align="right"><b>341</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -528,7 +528,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/vahe-evoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahe-evoyan/armenian-phonetic"><b>vahe-evoyan/armenian-phonetic</b></a><br><sub>Armenian phonetic keyboard layout for Mac OSX. Հայերեն ֆոնետիկ ստեղնաշար Mac OSX-ի համար։</sub></td>
-<td align="right"><b>308</b></td>
+<td align="right"><b>309</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>

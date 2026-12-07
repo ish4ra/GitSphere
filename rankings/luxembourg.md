@@ -87,28 +87,28 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/CIRCL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CIRCL/AIL-framework"><b>CIRCL/AIL-framework</b></a><br><sub>AIL framework - Analysis Information Leak framework. Project moved to https://github.com/ail-project</sub></td>
-<td align="right"><b>1,386</b></td>
+<td align="right"><b>1,387</b></td>
 <td align="right">285</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/0xrawsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrawsec/whids"><b>0xrawsec/whids</b></a><br><sub>Open Source EDR for Windows</sub></td>
-<td align="right"><b>1,324</b></td>
+<td align="right"><b>1,325</b></td>
 <td align="right">155</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/gluetun-wiki"><b>qdm12/gluetun-wiki</b></a><br><sub>Home to the Markdown Wiki page for Gluetun</sub></td>
-<td align="right"><b>1,209</b></td>
+<td align="right"><b>1,210</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/koosoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koosoli/ESPHomeDesigner"><b>koosoli/ESPHomeDesigner</b></a><br><sub>A visual drag-and-drop editor for ESPHome displays (E-Ink, OLED, LCD, Touch), running as a Home Assistant integration o…</sub></td>
-<td align="right"><b>1,170</b></td>
+<td align="right"><b>1,171</b></td>
 <td align="right">85</td>
 <td>JavaScript</td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/sourcentis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sourcentis/deming"><b>sourcentis/deming</b></a><br><sub>Management tool for the information security management system / Outil de gestion du système de management de la sécuri…</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">101</td>
 <td>PHP</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/FabianLauer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FabianLauer/chrome-vs-code"><b>FabianLauer/chrome-vs-code</b></a> <sub>archived</sub><br><sub>A web browser integrated in VS Code editor tabs.</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">15</td>
 <td>CSS</td>
 </tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/ywelsch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ywelsch/duckdb-prql"><b>ywelsch/duckdb-prql</b></a><br><sub>PRQL as a DuckDB extension</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
@@ -368,7 +368,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/prowide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prowide/prowide-core"><b>prowide/prowide-core</b></a><br><sub>Model and parsers for all SWIFT MT (FIN) messages</sub></td>
 <td align="right"><b>296</b></td>
-<td align="right">130</td>
+<td align="right">129</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -605,22 +605,22 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/running-nvidia-sxm-gpus-in-consumer-pcs"><b>l4rz/running-nvidia-sxm-gpus-in-consumer-pcs</b></a><br><sub>Running SXM2/SXM3/SXM4 NVidia data center GPUs in consumer PCs</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/righettod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/righettod/toolbox-pentest-web"><b>righettod/toolbox-pentest-web</b></a><br><sub>Docker toolbox for pentest of web based application.</sub></td>
+<td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/example-strategies"><b>jesse-ai/example-strategies</b></a><br><sub>Example trading strategies to get you started with Jesse</sub></td>
 <td align="right"><b>183</b></td>
-<td align="right">36</td>
+<td align="right">60</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/example-strategies"><b>jesse-ai/example-strategies</b></a><br><sub>Example trading strategies to get you started with Jesse</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">60</td>
+<td><img src="https://github.com/righettod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/righettod/toolbox-pentest-web"><b>righettod/toolbox-pentest-web</b></a><br><sub>Docker toolbox for pentest of web based application.</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 146 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 149 attributed candidates are tracked.
 - 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

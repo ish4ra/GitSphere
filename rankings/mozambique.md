@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 04 Dec 2026 | <a href="../data/MZ.json">JSON</a> |
+| 🟡 Provisional | **6** | 05 Dec 2026 | <a href="../data/MZ.json">JSON</a> |
 
 </div>
 
@@ -30,17 +30,17 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/americo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/americo/sqlifinder"><b>americo/sqlifinder</b></a><br><sub>SQL Injection Vulnerability Scanner made with Python</sub></td>
-<td align="right"><b>400</b></td>
-<td align="right">73</td>
-<td>Python</td>
+<td><img src="https://github.com/KevenGoncalves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevenGoncalves/lig"><b>KevenGoncalves/lig</b></a><br><sub>IDE-style autocomplete for your terminal on macOS, Linux and Windows.</sub></td>
+<td align="right"><b>410</b></td>
+<td align="right">25</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/KevenGoncalves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevenGoncalves/lig"><b>KevenGoncalves/lig</b></a><br><sub>IDE-style autocomplete for your terminal on macOS, Linux and Windows.</sub></td>
-<td align="right"><b>397</b></td>
-<td align="right">24</td>
-<td>Rust</td>
+<td><img src="https://github.com/americo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/americo/sqlifinder"><b>americo/sqlifinder</b></a><br><sub>SQL Injection Vulnerability Scanner made with Python</sub></td>
+<td align="right"><b>401</b></td>
+<td align="right">73</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>

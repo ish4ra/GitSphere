@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/leviarista.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leviarista/github-profile-header-generator"><b>leviarista/github-profile-header-generator</b></a><br><sub>A header image generator for your Github profile Readme</sub></td>
-<td align="right"><b>1,374</b></td>
+<td align="right"><b>1,376</b></td>
 <td align="right">96</td>
 <td>JavaScript</td>
 </tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/marcelo-earth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcelo-earth/generative-manim"><b>marcelo-earth/generative-manim</b></a><br><sub>🎨 GPT for video generation ⚡️</sub></td>
-<td align="right"><b>945</b></td>
+<td align="right"><b>947</b></td>
 <td align="right">141</td>
 <td>Python</td>
 </tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/aleckrh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleckrh/laravel-sb-admin-2"><b>aleckrh/laravel-sb-admin-2</b></a><br><sub>⚡ Laravel 13, 12, 11, 10, 9, 8 + SB Admin 2</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">127</td>
 <td>Blade</td>
 </tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Frave07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Frave07/Flutter-Delivery-App"><b>Frave07/Flutter-Delivery-App</b></a><br><sub>Delivery APP - Flutter</sub></td>
-<td align="right"><b>338</b></td>
+<td align="right"><b>337</b></td>
 <td align="right">179</td>
 <td>Dart</td>
 </tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/eyllanesc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyllanesc/stackoverflow"><b>eyllanesc/stackoverflow</b></a><br><sub>my answers in Stack Overflow :bowtie: :octocat:</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">297</td>
 <td>C++</td>
 </tr>
@@ -555,29 +555,29 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/noriaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noriaku/FirefoxMonolite"><b>noriaku/FirefoxMonolite</b></a><br><sub>Minimal theme &amp; startpage for geek people. Monochromatic &amp; pastel colors. Keyboard centered.</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">9</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800_DHO900"><b>mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800&#95;DHO900</b></a><br><sub>Sparrow Android GUI project for Rigol DHO800 and DHO900 series Oscilloscopes</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">13</td>
 <td>Smali</td>
 </tr>
 <tr>
+<td align="right">78</td>
+<td><img src="https://github.com/noriaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noriaku/FirefoxMonolite"><b>noriaku/FirefoxMonolite</b></a><br><sub>Minimal theme &amp; startpage for geek people. Monochromatic &amp; pastel colors. Keyboard centered.</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">9</td>
+<td>CSS</td>
+</tr>
+<tr>
 <td align="right">79</td>
 <td><img src="https://github.com/carlosal1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlosal1015/Books"><b>carlosal1015/Books</b></a><br><sub>Math &amp; Physics Books</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">54</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/erickdc7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erickdc7/coffee-shop-website-design"><b>erickdc7/coffee-shop-website-design</b></a><br><sub>Coffee Shop Website</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">121</td>
 <td>HTML</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 139 stars; 141 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 139 stars; 146 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

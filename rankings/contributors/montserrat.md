@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **5** | 30 Nov 2026 | <a href="../../data/contributors/MS.json">JSON</a> |
+| 🟢 Published | **5** | 01 Dec 2026 | <a href="../../data/contributors/MS.json">JSON</a> |
 
 </div>
 
@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/MagicStarTrace"><img src="https://avatars.githubusercontent.com/u/15685376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MagicStarTrace"><b>Magic</b></a><br><sub>&#64;MagicStarTrace · 6 followers</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">9</td>
+<td align="right"><b>23</b></td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">11</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">3</td>

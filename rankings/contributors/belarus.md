@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **61** | 22 Nov 2026 | <a href="../../data/contributors/BY.json">JSON</a> |
+| 🟠 Stale | **62** | 22 Nov 2026 | <a href="../../data/contributors/BY.json">JSON</a> |
 
 </div>
 
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,786 followers</sub></td>
+<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,787 followers</sub></td>
 <td align="right"><b>2,342</b></td>
 <td align="right">2,244</td>
 <td align="right">65</td>
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/k1ngmang"><img src="https://avatars.githubusercontent.com/u/126554294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k1ngmang"><b>Artyom Lipatov</b></a><br><sub>&#64;k1ngmang · 224 followers</sub></td>
+<td><a href="https://github.com/k1ngmang"><img src="https://avatars.githubusercontent.com/u/126554294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k1ngmang"><b>Artyom Lipatov</b></a><br><sub>&#64;k1ngmang · 225 followers</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">263</td>
 <td align="right">7</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Duff89"><img src="https://avatars.githubusercontent.com/u/66443222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Duff89"><b>Serhey Davydovich</b></a><br><sub>&#64;Duff89 · 178 followers</sub></td>
+<td><a href="https://github.com/Duff89"><img src="https://avatars.githubusercontent.com/u/66443222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Duff89"><b>Serhey Davydovich</b></a><br><sub>&#64;Duff89 · 179 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">62</td>
 <td align="right">4</td>
@@ -250,7 +250,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/cortezyaa"><img src="https://avatars.githubusercontent.com/u/57326234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cortezyaa"><b>cortezyaa</b></a><br><sub>&#64;cortezyaa · 0 followers</sub></td>
+<td><a href="https://github.com/cortezyaa"><img src="https://avatars.githubusercontent.com/u/57326234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cortezyaa"><b>cortezyaa</b></a><br><sub>&#64;cortezyaa · 1 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">37</td>
 <td align="right">2</td>
@@ -556,6 +556,15 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/alexander-svirzhevsky"><img src="https://avatars.githubusercontent.com/u/69677247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexander-svirzhevsky"><b>Alexander</b></a><br><sub>&#64;alexander-svirzhevsky · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/dillidon"><img src="https://avatars.githubusercontent.com/u/7115804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dillidon"><b>RV</b></a><br><sub>&#64;dillidon · 185 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -564,7 +573,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/defminder"><img src="https://avatars.githubusercontent.com/u/47177454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/defminder"><b>Minkevich Denis</b></a><br><sub>&#64;defminder · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -579,7 +588,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 148 of 460 discovered developers (312 awaiting measurement).
+- **Measured:** 153 of 463 discovered developers (310 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

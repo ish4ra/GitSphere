@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/AE.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/AE.json">JSON</a> |
 
 </div>
 
@@ -284,13 +284,13 @@
 <td align="right">38</td>
 <td><img src="https://github.com/reiniscimurs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reiniscimurs/DRL-robot-navigation"><b>reiniscimurs/DRL-robot-navigation</b></a><br><sub>Deep Reinforcement Learning for mobile robot navigation in ROS Gazebo simulator. Using Twin Delayed Deep Deterministic…</sub></td>
 <td align="right"><b>1,381</b></td>
-<td align="right">196</td>
+<td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/FarazzShaikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarazzShaikh/THREE-CustomShaderMaterial"><b>FarazzShaikh/THREE-CustomShaderMaterial</b></a><br><sub>🧩 Extend Three.js standard materials with your own shaders!</sub></td>
-<td align="right"><b>1,377</b></td>
+<td align="right"><b>1,376</b></td>
 <td align="right">80</td>
 <td>TypeScript</td>
 </tr>
@@ -298,36 +298,36 @@
 <td align="right">40</td>
 <td><img src="https://github.com/anastr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anastr/SpeedView"><b>anastr/SpeedView</b></a><br><sub>Dynamic Speedometer and Gauge for Android. amazing, powerful, and multi shape :zap:</sub></td>
 <td align="right"><b>1,352</b></td>
-<td align="right">333</td>
+<td align="right">334</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/MakeMoneyWithAI"><b>garylab/MakeMoneyWithAI</b></a><br><sub>A list of open-source AI projects you can use to generate income easily.</sub></td>
+<td align="right"><b>1,294</b></td>
+<td align="right">183</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Price-Tracking-Web-Scraper"><b>techwithtim/Price-Tracking-Web-Scraper</b></a><br><sub>An automated price tracker that uses bright data, playwright, react and flask.</sub></td>
 <td align="right"><b>1,292</b></td>
 <td align="right">511</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/MakeMoneyWithAI"><b>garylab/MakeMoneyWithAI</b></a><br><sub>A list of open-source AI projects you can use to generate income easily.</sub></td>
-<td align="right"><b>1,288</b></td>
-<td align="right">183</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">43</td>
-<td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Awesome-DLMs"><b>VILA-Lab/Awesome-DLMs</b></a><br><sub>The official GitHub repo for the survey paper &quot;A Survey on Diffusion Language Models&quot;.</sub></td>
-<td align="right"><b>1,253</b></td>
-<td align="right">67</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><img src="https://github.com/kumailht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumailht/responsive-elements"><b>kumailht/responsive-elements</b></a><br><sub>Responsive elements makes it possible for any element to adapt and respond to the area they occupy. It&#39;s a tiny javascr…</sub></td>
 <td align="right"><b>1,252</b></td>
 <td align="right">100</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Awesome-DLMs"><b>VILA-Lab/Awesome-DLMs</b></a><br><sub>The official GitHub repo for the survey paper &quot;A Survey on Diffusion Language Models&quot;.</sub></td>
+<td align="right"><b>1,252</b></td>
+<td align="right">67</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -339,21 +339,21 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Massad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Massad/gin-boilerplate"><b>Massad/gin-boilerplate</b></a><br><sub>The fastest way to deploy a RESTful API with Gin Framework — PostgreSQL, JWT auth, Redis, PDF generation, and Swagger d…</sub></td>
-<td align="right"><b>1,217</b></td>
-<td align="right">223</td>
+<td align="right"><b>1,218</b></td>
+<td align="right">224</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/ayoubfathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoubfathi/leaky-paths"><b>ayoubfathi/leaky-paths</b></a><br><sub>A collection of special paths linked to common sensitive APIs, devops internals, frameworks conf, known misconfiguratio…</sub></td>
-<td align="right"><b>1,205</b></td>
+<td align="right"><b>1,207</b></td>
 <td align="right">172</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/leap71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leap71/PicoGK"><b>leap71/PicoGK</b></a><br><sub>PicoGK is a compact and robust geometry kernel for Computational Engineering</sub></td>
-<td align="right"><b>1,187</b></td>
+<td align="right"><b>1,190</b></td>
 <td align="right">200</td>
 <td>C#</td>
 </tr>
@@ -381,14 +381,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/tryAGI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tryAGI/LangChain"><b>tryAGI/LangChain</b></a><br><sub>C# implementation of LangChain. We try to be as close to the original as possible in terms of abstractions, but are ope…</sub></td>
-<td align="right"><b>1,082</b></td>
-<td align="right">152</td>
+<td align="right"><b>1,083</b></td>
+<td align="right">154</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/markomarkovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markomarkovic/simple-php-git-deploy"><b>markomarkovic/simple-php-git-deploy</b></a><br><sub>Automatically deploy the code using PHP and Git</sub></td>
-<td align="right"><b>1,040</b></td>
+<td align="right"><b>1,041</b></td>
 <td align="right">265</td>
 <td>PHP</td>
 </tr>
@@ -436,17 +436,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/Gictorbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gictorbit/illustratorCClinux"><b>Gictorbit/illustratorCClinux</b></a><br><sub>Illustrator CC v17 installer for Gnu/Linux</sub></td>
-<td align="right"><b>935</b></td>
-<td align="right">110</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><img src="https://github.com/slaylines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slaylines/canvas-engines-comparison"><b>slaylines/canvas-engines-comparison</b></a><br><sub>Performance comparison of different canvas rendering engines.</sub></td>
 <td align="right"><b>935</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/Gictorbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gictorbit/illustratorCClinux"><b>Gictorbit/illustratorCClinux</b></a><br><sub>Illustrator CC v17 installer for Gnu/Linux</sub></td>
+<td align="right"><b>934</b></td>
+<td align="right">110</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -480,7 +480,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/yukinarit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yukinarit/pyserde"><b>yukinarit/pyserde</b></a><br><sub>Yet another serialization library on top of dataclasses, inspired by serde-rs.</sub></td>
 <td align="right"><b>855</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/haonan-li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haonan-li/CMMLU"><b>haonan-li/CMMLU</b></a><br><sub>CMMLU: Measuring massive multitask language understanding in Chinese</sub></td>
 <td align="right"><b>841</b></td>
-<td align="right">67</td>
+<td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -528,14 +528,14 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ematvey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ematvey/pybacktest"><b>ematvey/pybacktest</b></a><br><sub>Vectorized backtesting framework in Python / pandas, designed to make your backtesting easier — compact, simple and fast</sub></td>
-<td align="right"><b>825</b></td>
+<td align="right"><b>824</b></td>
 <td align="right">238</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/MohmmedAshraf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohmmedAshraf/laravel-translations"><b>MohmmedAshraf/laravel-translations</b></a><br><sub>Laravel Translations UI package provides a user-friendly interface for managing translations in your Laravel applicatio…</sub></td>
-<td align="right"><b>820</b></td>
+<td align="right"><b>821</b></td>
 <td align="right">114</td>
 <td>PHP</td>
 </tr>
@@ -563,14 +563,14 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/JBZoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JBZoo/Utils"><b>JBZoo/Utils</b></a><br><sub>Collection of useful PHP functions, mini-classes, and snippets for every day.</sub></td>
-<td align="right"><b>811</b></td>
+<td align="right"><b>810</b></td>
 <td align="right">71</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/tiiuae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiiuae/Falcon-Perception"><b>tiiuae/Falcon-Perception</b></a><br><sub>Inference repo for Falcon-Perception and Falcon-OCR model, early-fusion, natively multimodal, dense Autoregressive Tran…</sub></td>
-<td align="right"><b>803</b></td>
+<td align="right"><b>805</b></td>
 <td align="right">81</td>
 <td>Python</td>
 </tr>

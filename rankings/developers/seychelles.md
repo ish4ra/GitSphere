@@ -569,17 +569,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/fadrienne"><img src="https://avatars.githubusercontent.com/u/197874571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fadrienne"><b>Francesca Adrienne</b></a><br><sub>&#64;fadrienne</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Seychelles</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/tylerinpublicservice"><img src="https://avatars.githubusercontent.com/u/271750706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tylerinpublicservice"><b>Office of Tyler Nicholas</b></a><br><sub>&#64;tylerinpublicservice</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Victoria, Seychelles</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/fadrienne"><img src="https://avatars.githubusercontent.com/u/197874571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fadrienne"><b>Francesca Adrienne</b></a><br><sub>&#64;fadrienne</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Seychelles</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

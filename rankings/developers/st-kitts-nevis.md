@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **50** | 29 Nov 2026 | <a href="../../data/developers/KN.json">JSON</a> |
+| 🟡 Provisional | **50** | 30 Nov 2026 | <a href="../../data/developers/KN.json">JSON</a> |
 
 </div>
 
@@ -23,17 +23,17 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/Allisterh"><img src="https://avatars.githubusercontent.com/u/21012392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allisterh"><b>Allister Hodge</b></a><br><sub>&#64;Allisterh</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">4,332</td>
-<td><sub>St Kitts and Nevis</sub></td>
-</tr>
-<tr>
-<td align="right">2</td>
 <td><a href="https://github.com/haydenjames"><img src="https://avatars.githubusercontent.com/u/6467408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haydenjames"><b>Hayden James</b></a><br><sub>&#64;haydenjames</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">20</td>
 <td><sub>Saint Kitts</sub></td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td><a href="https://github.com/Allisterh"><img src="https://avatars.githubusercontent.com/u/21012392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allisterh"><b>Allister Hodge</b></a><br><sub>&#64;Allisterh</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">4,392</td>
+<td><sub>St Kitts and Nevis</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>

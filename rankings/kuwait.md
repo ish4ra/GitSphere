@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | 04 Dec 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **44** | 04 Dec 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Voulnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voulnet/barq"><b>Voulnet/barq</b></a><br><sub>barq: The AWS Cloud Post Exploitation framework!</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">63</td>
 <td>Python</td>
 </tr>
@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Miner"><b>NYAN-x-CAT/Lime-Miner</b></a> <sub>archived</sub><br><sub>a simple hidden silent XMR miner.</sub></td>
 <td align="right"><b>189</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
@@ -322,6 +322,13 @@
 <td align="right">38</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/Voulnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voulnet/desharialize"><b>Voulnet/desharialize</b></a></td>
+<td align="right"><b>102</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -330,7 +337,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 43 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 102 stars; 44 attributed candidates are tracked.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

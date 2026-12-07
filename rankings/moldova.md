@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **67** | 04 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **69** | 04 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sighook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sighook/pixload"><b>sighook/pixload</b></a><br><sub>Image Payload Creating/Injecting tools</sub></td>
-<td align="right"><b>1,306</b></td>
+<td align="right"><b>1,307</b></td>
 <td align="right">252</td>
 <td>Perl</td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/wattesigma"><b>face-hh/wattesigma</b></a><br><sub>An overly dramatic Web Browser made with Godot. Shaders, bugs, and obscure search engines!</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">27</td>
 <td>GDScript</td>
 </tr>
@@ -367,8 +367,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/eblan"><b>face-hh/eblan</b></a><br><sub>A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">6</td>
+<td align="right"><b>150</b></td>
+<td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -490,6 +490,20 @@
 <td align="right">8</td>
 <td>Pascal</td>
 </tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/blainepwnz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blainepwnz/AndroidContacts"><b>blainepwnz/AndroidContacts</b></a><br><sub>Easy to use library for contacts aggregation</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">25</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/UpDownLeftDie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UpDownLeftDie/obs-random-videos"><b>UpDownLeftDie/obs-random-videos</b></a><br><sub>Easily create a random playlist of videos or music</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">6</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -498,7 +512,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 105 stars; 67 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 100 stars; 69 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

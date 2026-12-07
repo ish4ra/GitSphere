@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/ehabest"><img src="https://avatars.githubusercontent.com/u/11926230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehabest"><b>Ehab ELKady</b></a><br><sub>&#64;ehabest</sub></td>
-<td align="right"><b>510</b></td>
+<td align="right"><b>512</b></td>
 <td align="right">3</td>
 <td><sub>kuwait</sub></td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/AlanBennyOfficial"><img src="https://avatars.githubusercontent.com/u/148381987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlanBennyOfficial"><b>Alan Benny</b></a><br><sub>&#64;AlanBennyOfficial</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>87</b></td>
 <td align="right">36</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/saskw2010"><img src="https://avatars.githubusercontent.com/u/3606587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saskw2010"><b>Mostafa Elnagar</b></a><br><sub>&#64;saskw2010</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">36</td>
 <td><sub>kuwait</sub></td>
 </tr>
@@ -1663,7 +1663,7 @@
 <td align="right">235</td>
 <td><a href="https://github.com/Azalea224"><img src="https://avatars.githubusercontent.com/u/44225564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azalea224"><b>Azalea</b></a><br><sub>&#64;Azalea224</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>

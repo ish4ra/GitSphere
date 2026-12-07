@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/IR.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/IR.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/oneHamidreza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oneHamidreza/MeowBottomNavigation"><b>oneHamidreza/MeowBottomNavigation</b></a><br><sub>Android Meow Bottm Navigation</sub></td>
-<td align="right"><b>1,438</b></td>
+<td align="right"><b>1,439</b></td>
 <td align="right">210</td>
 <td>Kotlin</td>
 </tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/v2ray-worker"><b>vfarid/v2ray-worker</b></a><br><sub>Total solution for V2Ray over Cloudflare&#39;s worker</sub></td>
 <td align="right"><b>1,423</b></td>
-<td align="right">2,206</td>
+<td align="right">2,204</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ghost1372.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghost1372/HandyControls"><b>ghost1372/HandyControls</b></a><br><sub>Contains some simple and commonly used WPF controls based on HandyControl</sub></td>
-<td align="right"><b>1,317</b></td>
+<td align="right"><b>1,316</b></td>
 <td align="right">112</td>
 <td>C#</td>
 </tr>
@@ -136,30 +136,30 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/FDX100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FDX100/Auto_Tor_IP_changer"><b>FDX100/Auto&#95;Tor&#95;IP&#95;changer</b></a><br><sub>change your Ip address automatically This tool based on tor project</sub></td>
-<td align="right"><b>1,185</b></td>
-<td align="right">308</td>
+<td align="right"><b>1,186</b></td>
+<td align="right">307</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/0xRadikal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRadikal/Free-v2ray-Configs"><b>0xRadikal/Free-v2ray-Configs</b></a><br><sub>🔒 Free V2Ray configs auto-updated every 15m &#124; VLESS, VMess, Trojan, Shadowsocks, Hysteria2, Reality &#124; subscription lin…</sub></td>
+<td align="right"><b>978</b></td>
+<td align="right">70</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/smarteist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarteist/Android-Image-Slider"><b>smarteist/Android-Image-Slider</b></a><br><sub>Android Auto Image Slider</sub></td>
-<td align="right"><b>973</b></td>
+<td align="right"><b>972</b></td>
 <td align="right">312</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/EFCoreSecondLevelCacheInterceptor"><b>VahidN/EFCoreSecondLevelCacheInterceptor</b></a><br><sub>EF Core Second Level Cache Interceptor</sub></td>
 <td align="right"><b>972</b></td>
 <td align="right">107</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/0xRadikal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRadikal/Free-v2ray-Configs"><b>0xRadikal/Free-v2ray-Configs</b></a><br><sub>🔒 Free V2Ray configs auto-updated every 15m &#124; VLESS, VMess, Trojan, Shadowsocks, Hysteria2, Reality &#124; subscription lin…</sub></td>
-<td align="right"><b>971</b></td>
-<td align="right">70</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -178,21 +178,21 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/ehsannarmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ehsannarmani/ComposeCharts"><b>ehsannarmani/ComposeCharts</b></a><br><sub>Animated &amp; Flexible Practical Charts For Jetpack Compose</sub></td>
-<td align="right"><b>924</b></td>
+<td align="right"><b>926</b></td>
 <td align="right">75</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/artart222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artart222/CodeArt"><b>artart222/CodeArt</b></a><br><sub>Use NeoVim as general purpose IDE</sub></td>
-<td align="right"><b>906</b></td>
+<td align="right"><b>904</b></td>
 <td align="right">33</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/ramtinak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramtinak/InstagramApiSharp"><b>ramtinak/InstagramApiSharp</b></a><br><sub>A complete Private Instagram API for .NET (C#, VB.NET).</sub></td>
-<td align="right"><b>894</b></td>
+<td align="right"><b>895</b></td>
 <td align="right">243</td>
 <td>C#</td>
 </tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Proxy-App"><b>IRNova/Nova-Proxy-App</b></a><br><sub>نوا پروکسی - ابزار پروکسی محلی قدرتمند با قابلیتهای GSA (Google Apps Script) با Domain Fronting، تکهتکهسازی TLS، تزریق…</sub></td>
 <td align="right"><b>865</b></td>
-<td align="right">129</td>
+<td align="right">128</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/mhbashari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhbashari/awesome-persian-nlp-ir"><b>mhbashari/awesome-persian-nlp-ir</b></a><br><sub>Curated List of Persian Natural Language Processing and Information Retrieval Tools and Resources</sub></td>
 <td align="right"><b>773</b></td>
-<td align="right">120</td>
+<td align="right">119</td>
 <td>—</td>
 </tr>
 <tr>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/TheGreatAzizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheGreatAzizi/AzuDL-GC2GD"><b>TheGreatAzizi/AzuDL-GC2GD</b></a><br><sub>A powerful Google Colab downloader that saves torrents, YouTube videos, playlists, audio, and direct links straight to…</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">108</td>
 <td>Python</td>
 </tr>
@@ -626,7 +626,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ALIILAPRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALIILAPRO/v2rayNG-Config"><b>ALIILAPRO/v2rayNG-Config</b></a><br><sub>Get new and fast config for bypassing net.</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">53</td>
 <td>HTML</td>
 </tr>
@@ -648,7 +648,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/ParsaKSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParsaKSH/spoof-tunnel"><b>ParsaKSH/spoof-tunnel</b></a><br><sub>client-server tunnel with IP-Spoofing</sub></td>
 <td align="right"><b>372</b></td>
-<td align="right">114</td>
+<td align="right">116</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -667,29 +667,29 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/opiran-club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opiran-club/VPS-Optimizer"><b>opiran-club/VPS-Optimizer</b></a><br><sub>Linux Optimizer One-click bash script , swap maker and bbr tcp congestion control , xanmod kernel and bbrv3</sub></td>
+<td align="right"><b>366</b></td>
+<td align="right">95</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/EPPlus.Core"><b>VahidN/EPPlus.Core</b></a> <sub>archived</sub><br><sub>EPPlus.Core is an unofficial port of the EPPlus library to .NET Core</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">87</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/opiran-club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opiran-club/VPS-Optimizer"><b>opiran-club/VPS-Optimizer</b></a><br><sub>Linux Optimizer One-click bash script , swap maker and bbr tcp congestion control , xanmod kernel and bbrv3</sub></td>
-<td align="right"><b>364</b></td>
-<td align="right">95</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">95</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Server"><b>IRNova/Nova-Server</b></a><br><sub>Self-hosted, censorship-resistant proxy server with an all-in-one admin panel for Xray-core, sing-box, Hysteria2, and A…</sub></td>
-<td align="right"><b>361</b></td>
+<td align="right"><b>362</b></td>
 <td align="right">88</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/ehsan-mohammadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ehsan-mohammadi/Aim-IK"><b>ehsan-mohammadi/Aim-IK</b></a><br><sub>A Unity package, to procedurally orientate the character&#39;s head (and spine) in a direction without using any animation…</sub></td>
-<td align="right"><b>360</b></td>
+<td align="right"><b>359</b></td>
 <td align="right">30</td>
 <td>C#</td>
 </tr>
@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/cf-ip-scanner-py"><b>vfarid/cf-ip-scanner-py</b></a><br><sub>Cloudflare&#39;s IP Scanner in Python</sub></td>
 <td align="right"><b>356</b></td>
-<td align="right">71</td>
+<td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -710,14 +710,14 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/teleMirror"><b>ircfspace/teleMirror</b></a><br><sub>A simple desktop client for viewing Telegram channels, specifically designed for complex filtering environments like Ir…</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Hameds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hameds/IranCountryDivisions"><b>Hameds/IranCountryDivisions</b></a><br><sub>کلیه تقسیمات کشوری ایران تا سطح آبادی بر اساس اطلاعات مرکز آمار ایران تا پایان سال ۱۴۰۴</sub></td>
-<td align="right"><b>350</b></td>
+<td align="right"><b>351</b></td>
 <td align="right">23</td>
 <td>TSQL</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 350 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 351 stars; 150 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/annmart-svg"><img src="https://avatars.githubusercontent.com/u/232952727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annmart-svg"><b>Anna Martyn</b></a><br><sub>&#64;annmart-svg</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">30</td>
+<td align="right">35</td>
 <td><sub>Niger, Niamey</sub></td>
 </tr>
 <tr>
@@ -632,255 +632,255 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/faridabachir769-code"><img src="https://avatars.githubusercontent.com/u/239431657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faridabachir769-code"><b>Farida</b></a><br><sub>&#64;faridabachir769-code</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">7</td>
+<td><sub>Niamey/Niger</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/Mahamadou98"><img src="https://avatars.githubusercontent.com/u/26626401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahamadou98"><b>Mahamadou Ibrahim Chaibou</b></a><br><sub>&#64;Mahamadou98</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/mohameddiallo-fullstack16"><img src="https://avatars.githubusercontent.com/u/182219410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohameddiallo-fullstack16"><b>Ibrahim Aoudi Diallo Mahamadou</b></a><br><sub>&#64;mohameddiallo-fullstack16</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Niamey/Niger</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/nottw1st"><img src="https://avatars.githubusercontent.com/u/165652506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nottw1st"><b>Friedrich</b></a><br><sub>&#64;nottw1st</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>🇳🇪Niger</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/enfp7w6"><img src="https://avatars.githubusercontent.com/u/226715698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enfp7w6"><b>saturn is hell.. 🪐</b></a><br><sub>&#64;enfp7w6</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Say, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Fosba"><img src="https://avatars.githubusercontent.com/u/187573258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fosba"><b>Fosba</b></a><br><sub>&#64;Fosba</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>niger</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/HMD-king"><img src="https://avatars.githubusercontent.com/u/194283245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HMD-king"><b>Hamidou</b></a><br><sub>&#64;HMD-king</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Niamey/Niger</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/ishmo007"><img src="https://avatars.githubusercontent.com/u/116122608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ishmo007"><b>Ismail</b></a><br><sub>&#64;ishmo007</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/jcwaogo"><img src="https://avatars.githubusercontent.com/u/153984441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcwaogo"><b>Jean-Claude OUEDRAOGO</b></a><br><sub>&#64;jcwaogo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/mamanb99I"><img src="https://avatars.githubusercontent.com/u/142091599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamanb99I"><b>Ibrahim Mamane Mamane Bello</b></a><br><sub>&#64;mamanb99I</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>NIAMEY-NIGER</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/rabesani"><img src="https://avatars.githubusercontent.com/u/81273543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rabesani"><b>rabesani</b></a><br><sub>&#64;rabesani</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Yacoudimamadoabari1"><img src="https://avatars.githubusercontent.com/u/238837113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yacoudimamadoabari1"><b>Abari Yacoudima Mado</b></a><br><sub>&#64;Yacoudimamadoabari1</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/Matyiocskos"><img src="https://avatars.githubusercontent.com/u/194345880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matyiocskos"><b>Matyiocskos</b></a><br><sub>&#64;Matyiocskos</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/musatesa"><img src="https://avatars.githubusercontent.com/u/2994893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musatesa"><b>Ousmane MOUSSA TESSA</b></a><br><sub>&#64;musatesa</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Niamey, NIGER</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/Torfik07"><img src="https://avatars.githubusercontent.com/u/118275671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Torfik07"><b>Torfik07</b></a><br><sub>&#64;Torfik07</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/zeud"><img src="https://avatars.githubusercontent.com/u/20393428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeud"><b>zeud</b></a><br><sub>&#64;zeud</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">61</td>
 <td><sub>Niamey/Niger</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/Phnix01"><img src="https://avatars.githubusercontent.com/u/87599129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phnix01"><b>Omar Farouk</b></a><br><sub>&#64;Phnix01</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">46</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/Life-Is-Nothing"><img src="https://avatars.githubusercontent.com/u/124459726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Life-Is-Nothing"><b>Mohamed Adoungouss Ibrahim</b></a><br><sub>&#64;Life-Is-Nothing</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">41</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/youss-uiux"><img src="https://avatars.githubusercontent.com/u/179120432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youss-uiux"><b>Aboubacar Youssif</b></a><br><sub>&#64;youss-uiux</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">35</td>
 <td><sub>Niamey Niger</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><a href="https://github.com/IssaIbrahimMoubarak"><img src="https://avatars.githubusercontent.com/u/97235636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IssaIbrahimMoubarak"><b>ISSA IBRAHIM Moubarak</b></a><br><sub>&#64;IssaIbrahimMoubarak</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">21</td>
 <td><sub>Niamey-Niger</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/Bachirou06"><img src="https://avatars.githubusercontent.com/u/101606423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bachirou06"><b>DJIBO BOUBE Bachirou</b></a><br><sub>&#64;Bachirou06</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><a href="https://github.com/SahelDev"><img src="https://avatars.githubusercontent.com/u/50751257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SahelDev"><b>Baderou Abdoulaziz</b></a><br><sub>&#64;SahelDev</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><a href="https://github.com/docteur-charles"><img src="https://avatars.githubusercontent.com/u/41432642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/docteur-charles"><b>MOUSSA DAN SAAADOU Abdourahamane</b></a><br><sub>&#64;docteur-charles</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">15</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">111</td>
 <td><a href="https://github.com/ahmadsouleymane"><img src="https://avatars.githubusercontent.com/u/176487468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadsouleymane"><b>Ahmad Souleymane</b></a><br><sub>&#64;ahmadsouleymane</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/marple-git"><img src="https://avatars.githubusercontent.com/u/81027135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marple-git"><b>Marple</b></a><br><sub>&#64;marple-git</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">11</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/ahs2"><img src="https://avatars.githubusercontent.com/u/105154335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahs2"><b>Adamou Halidou</b></a><br><sub>&#64;ahs2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/Astuces-ops"><img src="https://avatars.githubusercontent.com/u/99737810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Astuces-ops"><b>ISSA IBRAHIM Moubarak</b></a><br><sub>&#64;Astuces-ops</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><a href="https://github.com/YBMS4"><img src="https://avatars.githubusercontent.com/u/106360777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YBMS4"><b>Yacine Bachir</b></a><br><sub>&#64;YBMS4</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Niger, Niamey</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/Idjibo33"><img src="https://avatars.githubusercontent.com/u/123507989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Idjibo33"><b>Djibo ismael</b></a><br><sub>&#64;Idjibo33</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><a href="https://github.com/jibzmx1"><img src="https://avatars.githubusercontent.com/u/68545398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jibzmx1"><b>Nura jibrin</b></a><br><sub>&#64;jibzmx1</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/Chamhasi50"><img src="https://avatars.githubusercontent.com/u/75920271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chamhasi50"><b>Boubacar Chamsoudine</b></a><br><sub>&#64;Chamhasi50</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><a href="https://github.com/sphinx69752"><img src="https://avatars.githubusercontent.com/u/225214483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sphinx69752"><b>NIGER actually</b></a><br><sub>&#64;sphinx69752</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/tahirou-hama"><img src="https://avatars.githubusercontent.com/u/258407001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tahirou-hama"><b>Junior Full-Stack Developer &#124; React &#124; Node.js &#124; Express &#124; MySQL &#124; JavaScript</b></a><br><sub>&#64;tahirou-hama</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Niamey/Niger</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><a href="https://github.com/AbdoulRachid-Mz"><img src="https://avatars.githubusercontent.com/u/182331472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdoulRachid-Mz"><b>AbdoulRachid-Mz</b></a><br><sub>&#64;AbdoulRachid-Mz</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/abusadick"><img src="https://avatars.githubusercontent.com/u/63935281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abusadick"><b>Baban-Guida</b></a><br><sub>&#64;abusadick</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/diallobeidi"><img src="https://avatars.githubusercontent.com/u/184430244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diallobeidi"><b>diallo beidi</b></a><br><sub>&#64;diallobeidi</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Niamey Niger</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/faridabachir769-code"><img src="https://avatars.githubusercontent.com/u/239431657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faridabachir769-code"><b>Farida</b></a><br><sub>&#64;faridabachir769-code</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Niamey/Niger</sub></td>
 </tr>
 <tr>
 <td align="right">124</td>

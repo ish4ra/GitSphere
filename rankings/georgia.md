@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -102,13 +102,13 @@
 <td align="right">12</td>
 <td><img src="https://github.com/bonlime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bonlime/keras-deeplab-v3-plus"><b>bonlime/keras-deeplab-v3-plus</b></a><br><sub>Keras implementation of Deeplab v3+ with pretrained weights</sub></td>
 <td align="right"><b>1,375</b></td>
-<td align="right">419</td>
+<td align="right">418</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/python273.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python273/vk_api"><b>python273/vk&#95;api</b></a><br><sub>Модуль для создания скриптов для ВКонтакте &#124; vk.com API wrapper</sub></td>
-<td align="right"><b>1,370</b></td>
+<td align="right"><b>1,371</b></td>
 <td align="right">317</td>
 <td>Python</td>
 </tr>
@@ -136,21 +136,21 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/shalva97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shalva97/kde-configuration-files"><b>shalva97/kde-configuration-files</b></a><br><sub>KDE plasma configuration files</sub></td>
-<td align="right"><b>1,076</b></td>
+<td align="right"><b>1,079</b></td>
 <td align="right">66</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/lukakldiashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukakldiashvili/Unified-Universal-Blur"><b>lukakldiashvili/Unified-Universal-Blur</b></a><br><sub>UI blur (translucent) effect for Unity.</sub></td>
-<td align="right"><b>995</b></td>
+<td align="right"><b>996</b></td>
 <td align="right">89</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/thecmdguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecmdguy/Ducky"><b>thecmdguy/Ducky</b></a><br><sub>Ducky is a powerful, open-source, all-in-one desktop application built with Python and PySide6. It is designed to be th…</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>925</b></td>
 <td align="right">85</td>
 <td>Python</td>
 </tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/mbarinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbarinov/repogpt"><b>mbarinov/repogpt</b></a><br><sub>RepoGPT: AI-powered GitHub assistant to chat, manage, and explore your repos effortlessly.</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
@@ -408,24 +408,24 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/watscho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watscho/express-graphql-mongodb-boilerplate"><b>watscho/express-graphql-mongodb-boilerplate</b></a><br><sub>A boilerplate for Node.js apps / GraphQL-API / Authentication from scratch - express, graphql - (graphql compose), mong…</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">60</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/dimaip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimaip/server-side-rendering"><b>dimaip/server-side-rendering</b></a><br><sub>Interactive guide to server-side rendering with Webpack, React, React Transmit, CSS modules and more</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/artichokeee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artichokeee/test-assignments"><b>artichokeee/test-assignments</b></a><br><sub>Тестовые задания для тестировщиков и автоматизаторов: API, веб, мобильные, SQL, тест-дизайн, документация</sub></td>
 <td align="right"><b>346</b></td>
 <td align="right">120</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/watscho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watscho/express-graphql-mongodb-boilerplate"><b>watscho/express-graphql-mongodb-boilerplate</b></a><br><sub>A boilerplate for Node.js apps / GraphQL-API / Authentication from scratch - express, graphql - (graphql compose), mong…</sub></td>
+<td align="right"><b>346</b></td>
+<td align="right">60</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -437,8 +437,8 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/ttodua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttodua/useful-php-scripts"><b>ttodua/useful-php-scripts</b></a><br><sub>several different,useful php scripts and functions</sub></td>
-<td align="right"><b>330</b></td>
-<td align="right">175</td>
+<td align="right"><b>331</b></td>
+<td align="right">176</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -451,8 +451,8 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/sepivip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sepivip/SeekerClaw"><b>sepivip/SeekerClaw</b></a><br><sub>Turn your Solana Seeker (or any Android phone) into a 24/7 personal AI agent</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">81</td>
+<td align="right"><b>322</b></td>
+<td align="right">82</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/VolFx"><b>NullTale/VolFx</b></a><br><sub>⚪ VFX Core ☄ Selective Post Processing and FX System</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>

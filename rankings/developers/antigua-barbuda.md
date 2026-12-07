@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><a href="https://github.com/peyssoa"><img src="https://avatars.githubusercontent.com/u/20736070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peyssoa"><b>Christiane Celeste</b></a><br><sub>&#64;peyssoa</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><sub>Antigua &amp; Barbuda</sub></td>
 </tr>
 <tr>

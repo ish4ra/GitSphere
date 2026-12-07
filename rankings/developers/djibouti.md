@@ -86,17 +86,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/Naeemalis"><img src="https://avatars.githubusercontent.com/u/43855018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naeemalis"><b>Naeemali</b></a><br><sub>&#64;Naeemalis</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">6</td>
+<td><sub>Djibouti</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/inamkhosa"><img src="https://avatars.githubusercontent.com/u/4208487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inamkhosa"><b>Inam</b></a><br><sub>&#64;inamkhosa</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td><sub>Dubai, Islamabad, Djibouti</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/Naeemalis"><img src="https://avatars.githubusercontent.com/u/43855018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naeemalis"><b>Naeemali</b></a><br><sub>&#64;Naeemalis</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">5</td>
-<td><sub>Djibouti</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>

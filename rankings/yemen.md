@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 04 Dec 2026 | <a href="../data/YE.json">JSON</a> |
+| 🟡 Provisional | **9** | 04 Dec 2026 | <a href="../data/YE.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/AhmedSaadi0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedSaadi0/NibrasShell"><b>AhmedSaadi0/NibrasShell</b></a><br><sub>AI‑integrated shell.</sub></td>
-<td align="right"><b>781</b></td>
+<td align="right"><b>782</b></td>
 <td align="right">43</td>
 <td>QML</td>
 </tr>
@@ -77,6 +77,13 @@
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/aymanalhattami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aymanalhattami/filament-context-menu"><b>aymanalhattami/filament-context-menu</b></a><br><sub>Add a context menu (right click menu) for resource pages, custom pages and table cells of Filament Admin Panel.</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">16</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -85,7 +92,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 104 stars; 8 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 99 stars; 9 attributed candidates are tracked.
 - **Location discovery:** term 0 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -856,17 +856,17 @@
 </tr>
 <tr>
 <td align="right">120</td>
-<td><a href="https://github.com/jaclla"><img src="https://avatars.githubusercontent.com/u/34511671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaclla"><b>Logic</b></a><br><sub>&#64;jaclla</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">12</td>
-<td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">121</td>
 <td><a href="https://github.com/Issue-me"><img src="https://avatars.githubusercontent.com/u/143882358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Issue-me"><b>Ishal Prishika Chand</b></a><br><sub>&#64;Issue-me</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Suva, Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">121</td>
+<td><a href="https://github.com/jaclla"><img src="https://avatars.githubusercontent.com/u/34511671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaclla"><b>Logic</b></a><br><sub>&#64;jaclla</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">11</td>
+<td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
 <td align="right">122</td>

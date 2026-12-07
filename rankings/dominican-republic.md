@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/KevRojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevRojo/Dulus"><b>KevRojo/Dulus</b></a><br><sub>Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Rou…</sub></td>
-<td align="right"><b>2,399</b></td>
-<td align="right">17</td>
+<td align="right"><b>2,393</b></td>
+<td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -121,7 +121,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/tiramisulabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiramisulabs/seyfert"><b>tiramisulabs/seyfert</b></a><br><sub>the black magic Discord framework 🧙♂️</sub></td>
+<td><img src="https://github.com/tiramisulabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiramisulabs/seyfert"><b>tiramisulabs/seyfert</b></a><br><sub>🧙♂️ TypeScript framework for Discord bots: typed commands, configurable cache, sharding across workers and plugins. No…</sub></td>
 <td align="right"><b>336</b></td>
 <td align="right">50</td>
 <td>TypeScript</td>

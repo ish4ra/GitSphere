@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavFilsDev"><b>F. Miharisoa David Fils RATIANDRAIBE</b></a><br><sub>&#64;DavFilsDev</sub></td>
-<td align="right"><b>610</b></td>
+<td align="right"><b>613</b></td>
 <td align="right">107</td>
 <td><sub>Antananarivo Madagascar</sub></td>
 </tr>
@@ -457,24 +457,24 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/Diary-Di"><img src="https://avatars.githubusercontent.com/u/160383397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diary-Di"><b>Diary</b></a><br><sub>&#64;Diary-Di</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">21</td>
+<td><sub>Fianarantsoa, Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/thierryKeller-1"><img src="https://avatars.githubusercontent.com/u/83826994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thierryKeller-1"><b>Thierry Dev</b></a><br><sub>&#64;thierryKeller-1</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">51</td>
 <td><sub>Madagascar/Fianarantsoa</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/rindramijoro"><img src="https://avatars.githubusercontent.com/u/149308742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rindramijoro"><b>Rindra Mijoro</b></a><br><sub>&#64;rindramijoro</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">28</td>
 <td><sub>madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/Diary-Di"><img src="https://avatars.githubusercontent.com/u/160383397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diary-Di"><b>Diary</b></a><br><sub>&#64;Diary-Di</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">21</td>
-<td><sub>Fianarantsoa, Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

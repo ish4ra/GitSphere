@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **55** | 04 Dec 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **57** | 04 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/yazanbaker94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazanbaker94/AntiGravity-AutoAccept"><b>yazanbaker94/AntiGravity-AutoAccept</b></a><br><sub>AntiGravity AutoAccept that actually works and safe</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>405</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack"><b>DefinetlyNotAI/Solidworks-Crack</b></a><br><sub>Guide/Cheatsheet to install Solidworks</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">24</td>
 <td>—</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Ti-03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ti-03/MacDirStat"><b>Ti-03/MacDirStat</b></a><br><sub>See where your disk space went</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">9</td>
 <td>Swift</td>
 </tr>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/rakanalh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakanalh/pocket-cli"><b>rakanalh/pocket-cli</b></a> <sub>archived</sub><br><sub>A terminal application for Pocket</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
@@ -406,6 +406,20 @@
 <td align="right">28</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/Zarad1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zarad1993/dyc"><b>Zarad1993/dyc</b></a><br><sub>Document Your Code</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">45</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/z3by.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z3by/vuepress-theme-modern-blog"><b>z3by/vuepress-theme-modern-blog</b></a> <sub>archived</sub><br><sub>🤩Modern blog theme for VuePress.</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">24</td>
+<td>Vue</td>
+</tr>
 </tbody>
 </table>
 
@@ -414,8 +428,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 104 stars; 55 attributed candidates are tracked.
-- 78 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 100 stars; 57 attributed candidates are tracked.
+- 73 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

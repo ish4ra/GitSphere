@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **73** | 04 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **77** | 04 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/gruvbox-wallpapers"><b>AngelJumbo/gruvbox-wallpapers</b></a><br><sub>Gruvbox theme Wallpapers</sub></td>
-<td align="right"><b>1,293</b></td>
+<td align="right"><b>1,301</b></td>
 <td align="right">133</td>
 <td>Shell</td>
 </tr>
@@ -74,14 +74,14 @@
 <td align="right">8</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-calendar"><b>asantibanez/livewire-calendar</b></a><br><sub>Laravel Livewire component to show Events in a good looking monthly calendar</sub></td>
 <td align="right"><b>967</b></td>
-<td align="right">235</td>
+<td align="right">233</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/voice-satellite-card-integration"><b>jxlarrea/voice-satellite-card-integration</b></a><br><sub>Voice Satellite turns any tablet, phone, or browser into a hands-free voice assistant for Home Assistant</sub></td>
-<td align="right"><b>955</b></td>
-<td align="right">45</td>
+<td align="right"><b>956</b></td>
+<td align="right">46</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-UI"><b>Eddycrack864/UVR5-UI</b></a><br><sub>Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple models</sub></td>
-<td align="right"><b>831</b></td>
+<td align="right"><b>837</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBotLite-MD"><b>GataNina-Li/GataBotLite-MD</b></a><br><sub>𝗕𝗶𝗲𝗻𝘃𝗲𝗻𝗶𝗱𝗼(𝗮)!! 𝗘𝘅𝗽𝗹𝗼𝗿𝗮 𝗲𝘀𝘁𝗲 𝗿𝗲𝗽𝗼𝘀𝗶𝘁𝗼𝗿𝗶𝗼, 𝗚𝗮𝘁𝗮𝗕𝗼𝘁𝗟𝗶𝘁𝗲-𝗠𝗗 🌸 𝗲𝘀 𝘂𝗻 𝗕�…</sub></td>
 <td align="right"><b>296</b></td>
-<td align="right">660</td>
+<td align="right">659</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -254,38 +254,38 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">9</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/fzf-checkout.vim"><b>stsewd/fzf-checkout.vim</b></a><br><sub>Manage branches and tags with fzf</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">17</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/darwin-morocho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwin-morocho/flutter-facebook-auth"><b>darwin-morocho/flutter-facebook-auth</b></a><br><sub>A flutter plugin to add login with facebook in your flutter app</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">218</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/olabini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olabini/paipr"><b>olabini/paipr</b></a><br><sub>Paradigms of Artificial Intelligence Programming (in Ruby)</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">19</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">8</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">8</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -532,6 +532,34 @@
 <td align="right">35</td>
 <td>Jupyter Notebook</td>
 </tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/Bryan-Herrera-DEV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bryan-Herrera-DEV/Python-Mp3Mp4-Downloader"><b>Bryan-Herrera-DEV/Python-Mp3Mp4-Downloader</b></a><br><sub>Music and video downloader, Made with love by Bryan Herrera</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">26</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/baguilar6174.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baguilar6174/node-template-server"><b>baguilar6174/node-template-server</b></a><br><sub>Boilerplate Node projects with Express, Typescript and Clean Architecture</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">25</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/Darkmux"><b>Darkmux/Darkmux</b></a></td>
+<td align="right"><b>100</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/wyoming-voice-match"><b>jxlarrea/wyoming-voice-match</b></a><br><sub>A Wyoming protocol ASR proxy that verifies speaker identity and isolates voice commands from background noise before fo…</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -540,8 +568,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 73 attributed candidates are tracked.
-- 50 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 99 stars; 77 attributed candidates are tracked.
+- 43 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

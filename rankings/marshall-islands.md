@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 04 Dec 2026 | <a href="../data/MH.json">JSON</a> |
+| 🟡 Provisional | **12** | 05 Dec 2026 | <a href="../data/MH.json">JSON</a> |
 
 </div>
 
@@ -38,15 +38,15 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-guard"><b>hashgraph-online/hol-guard</b></a><br><sub>Open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious package…</sub></td>
-<td align="right"><b>1,138</b></td>
-<td align="right">298</td>
+<td align="right"><b>1,142</b></td>
+<td align="right">305</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-ai-plugins"><b>hashgraph-online/awesome-ai-plugins</b></a><br><sub>A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini,…</sub></td>
-<td align="right"><b>1,120</b></td>
-<td align="right">1,239</td>
+<td align="right"><b>1,138</b></td>
+<td align="right">1,293</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -80,14 +80,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/rustv8"><b>Charles-Hello/rustv8</b></a><br><sub>ast完整视频课程学习，魔改浏览器chromium，通杀全网devtool检测，某音jsvmp解释器、recaptcha、cf、阿里x82y231纯算,阿里滑块234,140算法，瑞数6vmp全套，京东，小红书x-s,x-comm,头条、…</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">16</td>
+<td align="right"><b>178</b></td>
+<td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/portable-lce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portable-lce/portable-lce"><b>portable-lce/portable-lce</b></a><br><sub>Portable version of your favorite block game.</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">39</td>
 <td>C++</td>
 </tr>

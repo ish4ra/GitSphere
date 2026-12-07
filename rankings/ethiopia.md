@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 04 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **36** | 04 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Esubaalew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Esubaalew/run"><b>Esubaalew/run</b></a><br><sub>Universal multi-language runner and smart REPL written in Rust.</sub></td>
-<td align="right"><b>937</b></td>
-<td align="right">31</td>
+<td align="right"><b>936</b></td>
+<td align="right">30</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/pglite-fusion"><b>frectonz/pglite-fusion</b></a><br><sub>Embed an SQLite database in your PostgreSQL table. AKA multitenancy has been solved.</sub></td>
-<td align="right"><b>835</b></td>
+<td align="right"><b>836</b></td>
 <td align="right">9</td>
 <td>Nix</td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/jossephus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jossephus/chuchu"><b>jossephus/chuchu</b></a><br><sub>ssh client for android based on libghostty</sub></td>
-<td align="right"><b>310</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">29</td>
 <td>Kotlin</td>
 </tr>
@@ -252,6 +252,27 @@
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/degnethab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS"><b>degnethab/Ubuntu-25.04-Server-OS</b></a><br><sub>This repository provides a detailed guide on installing and configuring Ubuntu 25.04 Server OS, authored by Degnet Habt…</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/SamAsEnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamAsEnd/laravel-make-scope"><b>SamAsEnd/laravel-make-scope</b></a> <sub>archived</sub><br><sub>Brings make:scope command to laravel</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">10</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/sefineh-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sefineh-ai/Amharic-Tokenizer"><b>sefineh-ai/Amharic-Tokenizer</b></a><br><sub>Syllable-aware BPE tokenizer for the Amharic language (አማርኛ) – fast, accurate, trainable.</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,8 +281,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 108 stars; 33 attributed candidates are tracked.
-- 64 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 99 stars; 36 attributed candidates are tracked.
+- 56 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

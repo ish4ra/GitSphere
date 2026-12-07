@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Z3d0X"><img src="https://avatars.githubusercontent.com/u/75579178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Z3d0X"><b>ZedoX</b></a><br><sub>&#64;Z3d0X</sub></td>
-<td align="right"><b>79</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">21</td>
 <td><sub>Maldives</sub></td>
 </tr>
@@ -485,16 +485,16 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/aish8la"><img src="https://avatars.githubusercontent.com/u/64914670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aish8la"><b>Aish Waheed</b></a><br><sub>&#64;aish8la</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/D3CRYPT360"><img src="https://avatars.githubusercontent.com/u/70775520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D3CRYPT360"><b>D3</b></a><br><sub>&#64;D3CRYPT360</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">24</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/D3CRYPT360"><img src="https://avatars.githubusercontent.com/u/70775520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D3CRYPT360"><b>D3</b></a><br><sub>&#64;D3CRYPT360</sub></td>
+<td><a href="https://github.com/aish8la"><img src="https://avatars.githubusercontent.com/u/64914670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aish8la"><b>Aish Waheed</b></a><br><sub>&#64;aish8la</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">24</td>
+<td align="right">16</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -842,73 +842,73 @@
 </tr>
 <tr>
 <td align="right">118</td>
+<td><a href="https://github.com/reseachrandomv"><img src="https://avatars.githubusercontent.com/u/336549507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reseachrandomv"><b>Fathimath Malaak Jaufar</b></a><br><sub>&#64;reseachrandomv</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">16</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">119</td>
 <td><a href="https://github.com/iyadhali"><img src="https://avatars.githubusercontent.com/u/85490469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iyadhali"><b>Iyadh Ali</b></a><br><sub>&#64;iyadhali</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">10</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/Husainshafiu"><img src="https://avatars.githubusercontent.com/u/36979030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Husainshafiu"><b>Shafiu</b></a><br><sub>&#64;Husainshafiu</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><a href="https://github.com/ismathz"><img src="https://avatars.githubusercontent.com/u/34836778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismathz"><b>Ismath</b></a><br><sub>&#64;ismathz</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/islandboymv"><img src="https://avatars.githubusercontent.com/u/90321630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islandboymv"><b>Mifzaal Abdul Bari</b></a><br><sub>&#64;islandboymv</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">31</td>
 <td><sub>Malé, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/crockalet"><img src="https://avatars.githubusercontent.com/u/60240500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crockalet"><b>crockalet</b></a><br><sub>&#64;crockalet</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">29</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/nahil1"><img src="https://avatars.githubusercontent.com/u/15139156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nahil1"><b>Nahil</b></a><br><sub>&#64;nahil1</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">27</td>
 <td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/adhhamofficial"><img src="https://avatars.githubusercontent.com/u/32795085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adhhamofficial"><b>adhham</b></a><br><sub>&#64;adhhamofficial</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">25</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><a href="https://github.com/shamoonis"><img src="https://avatars.githubusercontent.com/u/12333544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamoonis"><b>Sammu Mufeed</b></a><br><sub>&#64;shamoonis</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">21</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/mushfau"><img src="https://avatars.githubusercontent.com/u/14769830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mushfau"><b>mushfau saeed</b></a><br><sub>&#64;mushfau</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">18</td>
 <td><sub>Addu, Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/reseachrandomv"><img src="https://avatars.githubusercontent.com/u/336549507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reseachrandomv"><b>Fathimath Malaak Jaufar</b></a><br><sub>&#64;reseachrandomv</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">16</td>
-<td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">128</td>

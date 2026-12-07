@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 04 Dec 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **34** | 04 Dec 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -238,6 +238,27 @@
 <td align="right">13</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/rithinskaria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rithinskaria/AZ-104"><b>rithinskaria/AZ-104</b></a><br><sub>Azure scripts</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">240</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/Nextjs14-Comprehensive-authentication-Course"><b>vahid-nejad/Nextjs14-Comprehensive-authentication-Course</b></a></td>
+<td align="right"><b>102</b></td>
+<td align="right">23</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/drizzle-orm-course"><b>vahid-nejad/drizzle-orm-course</b></a></td>
+<td align="right"><b>102</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,7 +267,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 31 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 102 stars; 34 attributed candidates are tracked.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

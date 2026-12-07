@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 05 Dec 2026 | <a href="../data/RE.json">JSON</a> |
+| 🟡 Provisional | **8** | 05 Dec 2026 | <a href="../data/RE.json">JSON</a> |
 
 </div>
 
@@ -63,6 +63,20 @@
 <td align="right">8</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/alwyn974.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alwyn974/MinecraftBOT"><b>alwyn974/MinecraftBOT</b></a><br><sub>A simple Minecraft BOT for 1.18.2</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">55</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/m1cr0lab-esp32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1cr0lab-esp32/esp-now-network-and-wifi-gateway"><b>m1cr0lab-esp32/esp-now-network-and-wifi-gateway</b></a><br><sub>ESP-NOW network + WiFi gateway to the Internet</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">19</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -71,8 +85,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 6 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 100 stars; 8 attributed candidates are tracked.
+- 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

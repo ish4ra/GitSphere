@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -101,15 +101,15 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/xtiankisutsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtiankisutsa/awesome-mobile-CTF"><b>xtiankisutsa/awesome-mobile-CTF</b></a><br><sub>This is a curated list of mobile based CTFs, write-ups and vulnerable apps. Most of them are android based due to the p…</sub></td>
-<td align="right"><b>1,169</b></td>
+<td align="right"><b>1,170</b></td>
 <td align="right">225</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/SPACE-MD"><b>Dark-Xploit/SPACE-MD</b></a> <sub>archived</sub></td>
-<td align="right"><b>1,100</b></td>
-<td align="right">2,453</td>
+<td align="right"><b>1,101</b></td>
+<td align="right">2,454</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Bananz0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bananz0/GalaxyBookEnabler"><b>Bananz0/GalaxyBookEnabler</b></a><br><sub>Enable Samsung Galaxy Book features (Quick Share, Multi Control, Samsung Notes, Galaxy Buds) on any Windows PC. Intelli…</sub></td>
-<td align="right"><b>779</b></td>
-<td align="right">54</td>
+<td align="right"><b>782</b></td>
+<td align="right">55</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -261,7 +261,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/design-sparx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/design-sparx/mantine-analytics-dashboard"><b>design-sparx/mantine-analytics-dashboard</b></a><br><sub>A free, open source, Next 16, React 18 admin dashboard template created using Mantine 8</sub></td>
+<td><img src="https://github.com/design-sparx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/design-sparx/mantine-analytics-dashboard"><b>design-sparx/mantine-analytics-dashboard</b></a><br><sub>A free, open source, Next 16, React 19 admin dashboard template created using Mantine 9</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">82</td>
 <td>TypeScript</td>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/vet-management-system"><b>JohnMwendwa/vet-management-system</b></a><br><sub>This is an admin dashboard built for managing hospital/vet services</sub></td>
-<td align="right"><b>368</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/tunapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tunapanda/h5p-standalone"><b>tunapanda/h5p-standalone</b></a><br><sub>Display H5P content without the need for an H5P server</sub></td>
-<td align="right"><b>345</b></td>
+<td align="right"><b>346</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/free-ai-resources"><b>JohnMwendwa/free-ai-resources</b></a><br><sub>A curated collection of free, high-quality resources for learning about AI, including ML, deep learning, generative AI,…</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
@@ -353,8 +353,8 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/CHEGEBB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CHEGEBB/IMEI-TRACKER"><b>CHEGEBB/IMEI-TRACKER</b></a></td>
-<td align="right"><b>304</b></td>
-<td align="right">185</td>
+<td align="right"><b>305</b></td>
+<td align="right">186</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -381,14 +381,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/krivahtoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krivahtoo/silicon.nvim"><b>krivahtoo/silicon.nvim</b></a><br><sub>Neovim plugin for silicon in Rust</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/JohnMwendwa"><b>JohnMwendwa/JohnMwendwa</b></a><br><sub>A self-updating github profile</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">65</td>
 <td>—</td>
 </tr>
@@ -660,24 +660,24 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/Beltahmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beltahmd/beltah-md"><b>Beltahmd/beltah-md</b></a><br><sub>𝗕𝗘𝗟𝗧𝗔𝗛 𝗠𝗗 is a multi device WhatsApp bot created by the Beltah Tech Team to bring a joyful moment on your Whats…</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">390</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/react-movies-app"><b>JohnMwendwa/react-movies-app</b></a><br><sub>download HD movies for free without ads</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">35</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/age-calculator"><b>JohnMwendwa/age-calculator</b></a><br><sub>This is an age calculator app that calculates your age in years, months and days from your birth date</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Beltahmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beltahmd/beltah-md"><b>Beltahmd/beltah-md</b></a><br><sub>𝗕𝗘𝗟𝗧𝗔𝗛 𝗠𝗗 is a multi device WhatsApp bot created by the Beltah Tech Team to bring a joyful moment on your Whats…</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">389</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>

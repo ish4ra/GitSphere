@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/marko-cerovac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marko-cerovac/material.nvim"><b>marko-cerovac/material.nvim</b></a><br><sub>:trident: Material colorscheme for NeoVim written in Lua with built-in support for native LSP, TreeSitter and many more…</sub></td>
-<td align="right"><b>1,095</b></td>
+<td align="right"><b>1,093</b></td>
 <td align="right">137</td>
 <td>Lua</td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/vladotesanovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladotesanovic/ngSemantic"><b>vladotesanovic/ngSemantic</b></a><br><sub>Angular 2 building blocks :package: based on Semantic UI</sub></td>
-<td align="right"><b>962</b></td>
+<td align="right"><b>961</b></td>
 <td align="right">144</td>
 <td>TypeScript</td>
 </tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/mrakodol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site"><b>mrakodol/Laravel-5-Bootstrap-3-Starter-Site</b></a><br><sub>Laravel Framework 5 Bootstrap 3 Starter Site is a basic application with news, photo and video galeries.</sub></td>
 <td align="right"><b>876</b></td>
-<td align="right">391</td>
+<td align="right">390</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/securing-restful-apis-with-jwt"><b>adnanrahic/securing-restful-apis-with-jwt</b></a><br><sub>How to secure a Nodejs RESTful CRUD API using JSON web tokens?</sub></td>
 <td align="right"><b>335</b></td>
-<td align="right">141</td>
+<td align="right">142</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/ribice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ribice/kiss"><b>ribice/kiss</b></a><br><sub>Stupidly simple Hugo blogging theme</sub></td>
 <td align="right"><b>304</b></td>
-<td align="right">119</td>
+<td align="right">120</td>
 <td>CSS</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/RO.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/RO.json">JSON</a> |
 
 </div>
 
@@ -373,8 +373,8 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/zalog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zalog/placeholder-loading"><b>zalog/placeholder-loading</b></a><br><sub>Simple and flexible, css only, content placeholder loading animation. https://zalog.github.io/placeholder-loading/</sub></td>
-<td align="right"><b>1,480</b></td>
+<td><img src="https://github.com/zalog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zalog/placeholder-loading"><b>zalog/placeholder-loading</b></a><br><sub>Simple and flexible, css only, content placeholder loading animation.</sub></td>
+<td align="right"><b>1,481</b></td>
 <td align="right">145</td>
 <td>HTML</td>
 </tr>
@@ -402,21 +402,21 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/AnghelLeonard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnghelLeonard/Hibernate-SpringBoot"><b>AnghelLeonard/Hibernate-SpringBoot</b></a><br><sub>Collection of 300+ best practices for Java persistence performance in Spring Boot applications</sub></td>
-<td align="right"><b>1,372</b></td>
-<td align="right">530</td>
+<td align="right"><b>1,371</b></td>
+<td align="right">529</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/imgbot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imgbot/Imgbot"><b>imgbot/Imgbot</b></a><br><sub>An Azure Function solution to crawl through all of your image files in GitHub and losslessly compress them. This will m…</sub></td>
-<td align="right"><b>1,360</b></td>
+<td align="right"><b>1,361</b></td>
 <td align="right">289</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/tiberiuzuld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiberiuzuld/angular-gridster2"><b>tiberiuzuld/angular-gridster2</b></a><br><sub>Angular gridster 2</sub></td>
-<td align="right"><b>1,348</b></td>
+<td align="right"><b>1,349</b></td>
 <td align="right">386</td>
 <td>TypeScript</td>
 </tr>
@@ -437,14 +437,14 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/culori"><b>danburzo/culori</b></a><br><sub>A comprehensive color library for JavaScript.</sub></td>
-<td align="right"><b>1,266</b></td>
+<td align="right"><b>1,268</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/icflorescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icflorescu/mantine-datatable"><b>icflorescu/mantine-datatable</b></a><br><sub>The table component for your Mantine data-rich applications, supporting asynchronous data loading, column sorting, cust…</sub></td>
-<td align="right"><b>1,262</b></td>
+<td align="right"><b>1,263</b></td>
 <td align="right">106</td>
 <td>TypeScript</td>
 </tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/NytroRST.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NytroRST/ShellcodeCompiler"><b>NytroRST/ShellcodeCompiler</b></a><br><sub>Shellcode Compiler</sub></td>
-<td align="right"><b>1,161</b></td>
+<td align="right"><b>1,162</b></td>
 <td align="right">279</td>
 <td>C++</td>
 </tr>
@@ -499,58 +499,58 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
+<td align="right"><b>1,104</b></td>
+<td align="right">154</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/bitdefender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitdefender/bddisasm"><b>bitdefender/bddisasm</b></a><br><sub>bddisasm is a fast, lightweight, x86/x64 instruction decoder. The project also features a fast, basic, x86/x64 instruct…</sub></td>
 <td align="right"><b>1,096</b></td>
 <td align="right">124</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/BinarCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BinarCode/vue-form-wizard"><b>BinarCode/vue-form-wizard</b></a> <sub>archived</sub><br><sub>Vue.js 2 wizard</sub></td>
 <td align="right"><b>1,094</b></td>
 <td align="right">229</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/bitpoke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitpoke/mysql-operator"><b>bitpoke/mysql-operator</b></a><br><sub>Asynchronous MySQL Replication on Kubernetes using Percona Server and Openark&#39;s Orchestrator.</sub></td>
-<td align="right"><b>1,091</b></td>
-<td align="right">274</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">72</td>
 <td><img src="https://github.com/laravel-enso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laravel-enso/enso"><b>laravel-enso/enso</b></a><br><sub>Laravel Vue SPA, Bulma themed. For demo login use &#96;admin&#64;laravel-enso.com&#96; &amp; &#96;password&#96; -</sub></td>
 <td align="right"><b>1,091</b></td>
-<td align="right">273</td>
+<td align="right">272</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
-<td align="right"><b>1,088</b></td>
-<td align="right">153</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/bitpoke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitpoke/mysql-operator"><b>bitpoke/mysql-operator</b></a><br><sub>Asynchronous MySQL Replication on Kubernetes using Percona Server and Openark&#39;s Orchestrator.</sub></td>
+<td align="right"><b>1,090</b></td>
+<td align="right">274</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/ovexro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovexro/dockpanel"><b>ovexro/dockpanel</b></a><br><sub>Modern server management panel built with Rust and React. Sites, databases, Docker apps, Git deploy, mail, DNS, monitor…</sub></td>
-<td align="right"><b>1,069</b></td>
+<td align="right"><b>1,073</b></td>
 <td align="right">169</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/Win11DisableRoundedCorners"><b>valinet/Win11DisableRoundedCorners</b></a><br><sub>A simple utility that cold patches dwm (uDWM.dll) in order to disable window rounded corners in Windows 11</sub></td>
-<td align="right"><b>1,063</b></td>
+<td align="right"><b>1,064</b></td>
 <td align="right">46</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/carcabot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carcabot/tiktok-signature"><b>carcabot/tiktok-signature</b></a><br><sub>Generate tiktok signature token using node</sub></td>
-<td align="right"><b>1,057</b></td>
-<td align="right">345</td>
+<td align="right"><b>1,060</b></td>
+<td align="right">346</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -633,28 +633,28 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/invergent-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/invergent-ai/surogate"><b>invergent-ai/surogate</b></a><br><sub>Train and serve LLMs at extreme speed and massive throughput.</sub></td>
-<td align="right"><b>897</b></td>
+<td align="right"><b>898</b></td>
 <td align="right">16</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/imbaniac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbaniac/awesome-blockchain"><b>imbaniac/awesome-blockchain</b></a><br><sub>Curated list of blockchain services and exchanges 🔥🏦🔥🏦🔥🏦🔥</sub></td>
-<td align="right"><b>895</b></td>
-<td align="right">168</td>
+<td align="right"><b>894</b></td>
+<td align="right">170</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/alexnm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexnm/re-ducks"><b>alexnm/re-ducks</b></a><br><sub>An attempt to extend the original proposal for redux modular architecture: https://github.com/erikras/ducks-modular-red…</sub></td>
-<td align="right"><b>884</b></td>
+<td align="right"><b>883</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/python-hunter"><b>ionelmc/python-hunter</b></a><br><sub>Hunter is a flexible code tracing toolkit.</sub></td>
-<td align="right"><b>873</b></td>
+<td align="right"><b>872</b></td>
 <td align="right">52</td>
 <td>Python</td>
 </tr>
@@ -662,13 +662,13 @@
 <td align="right">92</td>
 <td><img src="https://github.com/cubedro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubedro/eth-netstats"><b>cubedro/eth-netstats</b></a><br><sub>Ethereum Network Stats</sub></td>
 <td align="right"><b>857</b></td>
-<td align="right">545</td>
+<td align="right">544</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/andreipfeiffer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreipfeiffer/css-in-js"><b>andreipfeiffer/css-in-js</b></a><br><sub>A thorough analysis of all the current CSS-in-JS solutions with SSR &amp; TypeScript support for Next.js</sub></td>
-<td align="right"><b>854</b></td>
+<td align="right"><b>853</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
@@ -702,22 +702,22 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
+<td align="right"><b>784</b></td>
+<td align="right">154</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/ClimenteA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClimenteA/flaskwebgui"><b>ClimenteA/flaskwebgui</b></a><br><sub>Create desktop applications with Flask/Django/FastAPI!</sub></td>
 <td align="right"><b>783</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
-<td align="right"><b>782</b></td>
-<td align="right">154</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">100</td>
 <td><img src="https://github.com/georgebrata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/georgebrata/html-templates"><b>georgebrata/html-templates</b></a><br><sub>100 simple &amp; elegant HTML templates 💯</sub></td>
-<td align="right"><b>781</b></td>
+<td align="right"><b>782</b></td>
 <td align="right">130</td>
 <td>HTML</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 781 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 782 stars; 150 attributed candidates are tracked.
 - 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

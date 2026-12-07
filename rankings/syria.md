@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 04 Dec 2026 | <a href="../data/SY.json">JSON</a> |
+| 🟡 Provisional | **14** | 04 Dec 2026 | <a href="../data/SY.json">JSON</a> |
 
 </div>
 
@@ -112,6 +112,13 @@
 <td align="right">45</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/Rabee-Omran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course"><b>Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course</b></a><br><sub>Build flutter posts app using Robert Martin (Uncle Bob) clean architecture.</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">42</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,8 +127,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 105 stars; 13 attributed candidates are tracked.
-- 46 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 100 stars; 14 attributed candidates are tracked.
+- 43 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

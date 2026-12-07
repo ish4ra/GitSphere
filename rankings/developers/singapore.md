@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1,000** | 29 Nov 2026 | <a href="../../data/developers/SG.json">JSON</a> |
+| 🟡 Provisional | **1,000** | 30 Nov 2026 | <a href="../../data/developers/SG.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/cmliu"><img src="https://avatars.githubusercontent.com/u/24787744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmliu"><b>CMLiussss</b></a><br><sub>&#64;cmliu</sub></td>
-<td align="right"><b>7,333</b></td>
+<td align="right"><b>7,337</b></td>
 <td align="right">74</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brooooooklyn"><b>LongYinan</b></a><br><sub>&#64;Brooooooklyn</sub></td>
-<td align="right"><b>5,138</b></td>
+<td align="right"><b>5,137</b></td>
 <td align="right">314</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/sonnylazuardi"><img src="https://avatars.githubusercontent.com/u/856609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonnylazuardi"><b>Sonny Lazuardi</b></a><br><sub>&#64;sonnylazuardi</sub></td>
-<td align="right"><b>2,808</b></td>
+<td align="right"><b>2,809</b></td>
 <td align="right">312</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -346,7 +346,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/j3ssie"><img src="https://avatars.githubusercontent.com/u/23289085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j3ssie"><b>Jessie Ho (j3ssie)</b></a><br><sub>&#64;j3ssie</sub></td>
-<td align="right"><b>1,543</b></td>
+<td align="right"><b>1,544</b></td>
 <td align="right">53</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -871,7 +871,7 @@
 <tr>
 <td align="right">122</td>
 <td><a href="https://github.com/brant-ruan"><img src="https://avatars.githubusercontent.com/u/13882906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brant-ruan"><b>Bonan Ruan</b></a><br><sub>&#64;brant-ruan</sub></td>
-<td align="right"><b>607</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">105</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -899,7 +899,7 @@
 <tr>
 <td align="right">126</td>
 <td><a href="https://github.com/hunvreus"><img src="https://avatars.githubusercontent.com/u/306868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hunvreus"><b>Ronan Berder</b></a><br><sub>&#64;hunvreus</sub></td>
-<td align="right"><b>597</b></td>
+<td align="right"><b>598</b></td>
 <td align="right">76</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -1060,8 +1060,8 @@
 <tr>
 <td align="right">149</td>
 <td><a href="https://github.com/GavinnnTann"><img src="https://avatars.githubusercontent.com/u/173929364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GavinnnTann"><b>Gavin Tan</b></a><br><sub>&#64;GavinnnTann</sub></td>
-<td align="right"><b>501</b></td>
-<td align="right">28</td>
+<td align="right"><b>502</b></td>
+<td align="right">29</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
@@ -1080,31 +1080,31 @@
 </tr>
 <tr>
 <td align="right">152</td>
+<td><a href="https://github.com/justrach"><img src="https://avatars.githubusercontent.com/u/54503978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justrach"><b>Rach</b></a><br><sub>&#64;justrach</sub></td>
+<td align="right"><b>496</b></td>
+<td align="right">237</td>
+<td><sub>Singapore / San Francisco</sub></td>
+</tr>
+<tr>
+<td align="right">153</td>
 <td><a href="https://github.com/ldkong1205"><img src="https://avatars.githubusercontent.com/u/44147391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ldkong1205"><b>Lingdong Kong</b></a><br><sub>&#64;ldkong1205</sub></td>
 <td align="right"><b>496</b></td>
 <td align="right">36</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/jeromewu"><img src="https://avatars.githubusercontent.com/u/5723124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeromewu"><b>jeromewu</b></a><br><sub>&#64;jeromewu</sub></td>
 <td align="right"><b>494</b></td>
 <td align="right">94</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/kamelorac"><img src="https://avatars.githubusercontent.com/u/129031543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamelorac"><b>Beh De Kang</b></a><br><sub>&#64;kamelorac</sub></td>
-<td align="right"><b>491</b></td>
+<td align="right"><b>492</b></td>
 <td align="right">14</td>
 <td><sub>Singapore</sub></td>
-</tr>
-<tr>
-<td align="right">155</td>
-<td><a href="https://github.com/justrach"><img src="https://avatars.githubusercontent.com/u/54503978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justrach"><b>Rach</b></a><br><sub>&#64;justrach</sub></td>
-<td align="right"><b>490</b></td>
-<td align="right">235</td>
-<td><sub>Singapore / San Francisco</sub></td>
 </tr>
 <tr>
 <td align="right">156</td>
@@ -1165,7 +1165,7 @@
 <tr>
 <td align="right">164</td>
 <td><a href="https://github.com/Scitator"><img src="https://avatars.githubusercontent.com/u/7606451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Scitator"><b>Sergey Kolesnikov</b></a><br><sub>&#64;Scitator</sub></td>
-<td align="right"><b>461</b></td>
+<td align="right"><b>460</b></td>
 <td align="right">127</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -1185,142 +1185,142 @@
 </tr>
 <tr>
 <td align="right">167</td>
-<td><a href="https://github.com/kensoh"><img src="https://avatars.githubusercontent.com/u/10379601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kensoh"><b>苏昭鸣</b></a><br><sub>&#64;kensoh</sub></td>
-<td align="right"><b>454</b></td>
-<td align="right">14</td>
+<td><a href="https://github.com/BenjaminLee-tech"><img src="https://avatars.githubusercontent.com/u/311366625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenjaminLee-tech"><b>Benjamin Lee</b></a><br><sub>&#64;BenjaminLee-tech</sub></td>
+<td align="right"><b>458</b></td>
+<td align="right">4</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
 <td align="right">168</td>
+<td><a href="https://github.com/kensoh"><img src="https://avatars.githubusercontent.com/u/10379601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kensoh"><b>苏昭鸣</b></a><br><sub>&#64;kensoh</sub></td>
+<td align="right"><b>455</b></td>
+<td align="right">14</td>
+<td><sub>Singapore</sub></td>
+</tr>
+<tr>
+<td align="right">169</td>
 <td><a href="https://github.com/anthonyng2"><img src="https://avatars.githubusercontent.com/u/11265777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonyng2"><b>Anthony Ng</b></a><br><sub>&#64;anthonyng2</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">54</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><a href="https://github.com/lijx10"><img src="https://avatars.githubusercontent.com/u/12218345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lijx10"><b>Li Jiaxin</b></a><br><sub>&#64;lijx10</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">27</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">170</td>
+<td align="right">171</td>
 <td><a href="https://github.com/yueliu1999"><img src="https://avatars.githubusercontent.com/u/41297969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yueliu1999"><b>yueliu1999</b></a><br><sub>&#64;yueliu1999</sub></td>
 <td align="right"><b>452</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">171</td>
+<td align="right">172</td>
 <td><a href="https://github.com/loverajoel"><img src="https://avatars.githubusercontent.com/u/1700100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loverajoel"><b>Joel Lovera</b></a><br><sub>&#64;loverajoel</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">38</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">172</td>
+<td align="right">173</td>
 <td><a href="https://github.com/maitrungduc1410"><img src="https://avatars.githubusercontent.com/u/16630193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maitrungduc1410"><b>Duc Mai</b></a><br><sub>&#64;maitrungduc1410</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">113</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">173</td>
+<td align="right">174</td>
 <td><a href="https://github.com/vrijraj"><img src="https://avatars.githubusercontent.com/u/10599101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrijraj"><b>Vrijraj Singh</b></a><br><sub>&#64;vrijraj</sub></td>
 <td align="right"><b>443</b></td>
 <td align="right">177</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">174</td>
+<td align="right">175</td>
 <td><a href="https://github.com/ziqihuangg"><img src="https://avatars.githubusercontent.com/u/66513392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ziqihuangg"><b>Ziqi Huang</b></a><br><sub>&#64;ziqihuangg</sub></td>
-<td align="right"><b>439</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">8</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">175</td>
+<td align="right">176</td>
 <td><a href="https://github.com/m3yevn"><img src="https://avatars.githubusercontent.com/u/26303704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m3yevn"><b>Kevin Moe Myint Myat</b></a><br><sub>&#64;m3yevn</sub></td>
-<td align="right"><b>438</b></td>
+<td align="right"><b>441</b></td>
 <td align="right">29</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">176</td>
+<td align="right">177</td>
 <td><a href="https://github.com/qddegtya"><img src="https://avatars.githubusercontent.com/u/773248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qddegtya"><b>Archer</b></a><br><sub>&#64;qddegtya</sub></td>
 <td align="right"><b>432</b></td>
 <td align="right">87</td>
 <td><sub>Singapore / Shanghai</sub></td>
 </tr>
 <tr>
-<td align="right">177</td>
+<td align="right">178</td>
 <td><a href="https://github.com/zhengzangw"><img src="https://avatars.githubusercontent.com/u/30647653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhengzangw"><b>Zangwei Zheng</b></a><br><sub>&#64;zhengzangw</sub></td>
 <td align="right"><b>430</b></td>
 <td align="right">36</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">178</td>
+<td align="right">179</td>
 <td><a href="https://github.com/SingleZombie"><img src="https://avatars.githubusercontent.com/u/47652064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SingleZombie"><b>Yifan Zhou</b></a><br><sub>&#64;SingleZombie</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">32</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">179</td>
+<td align="right">180</td>
 <td><a href="https://github.com/yaooqinn"><img src="https://avatars.githubusercontent.com/u/8326978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaooqinn"><b>Kent Yao</b></a><br><sub>&#64;yaooqinn</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">104</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">180</td>
+<td align="right">181</td>
 <td><a href="https://github.com/Xiaoqi-Zhao-DLUT"><img src="https://avatars.githubusercontent.com/u/25542131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xiaoqi-Zhao-DLUT"><b>Zhao Xiaoqi (赵骁骐, Jackie)</b></a><br><sub>&#64;Xiaoqi-Zhao-DLUT</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">34</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">181</td>
+<td align="right">182</td>
 <td><a href="https://github.com/raghu-007"><img src="https://avatars.githubusercontent.com/u/50697306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raghu-007"><b>Raghu S</b></a><br><sub>&#64;raghu-007</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">90</td>
 <td><sub>Bengaluru &#124; Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">182</td>
+<td align="right">183</td>
 <td><a href="https://github.com/xeno-sun"><img src="https://avatars.githubusercontent.com/u/9530963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeno-sun"><b>Xeno Sun</b></a><br><sub>&#64;xeno-sun</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
+<td align="right">184</td>
 <td><a href="https://github.com/ngthanhtrung23"><img src="https://avatars.githubusercontent.com/u/1361511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngthanhtrung23"><b>Trung Nguyen</b></a><br><sub>&#64;ngthanhtrung23</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">78</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">184</td>
+<td align="right">185</td>
 <td><a href="https://github.com/FrankLeeeee"><img src="https://avatars.githubusercontent.com/u/31818963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrankLeeeee"><b>Shenggui Li</b></a><br><sub>&#64;FrankLeeeee</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">64</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
-<td><a href="https://github.com/kennymckormick"><img src="https://avatars.githubusercontent.com/u/34324155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennymckormick"><b>Haodong Duan</b></a><br><sub>&#64;kennymckormick</sub></td>
-<td align="right"><b>412</b></td>
-<td align="right">41</td>
-<td><sub>Singapore</sub></td>
-</tr>
-<tr>
 <td align="right">186</td>
-<td><a href="https://github.com/jmeistrich"><img src="https://avatars.githubusercontent.com/u/1284492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmeistrich"><b>Jay Meistrich</b></a><br><sub>&#64;jmeistrich</sub></td>
+<td><a href="https://github.com/kennymckormick"><img src="https://avatars.githubusercontent.com/u/34324155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennymckormick"><b>Haodong Duan</b></a><br><sub>&#64;kennymckormick</sub></td>
 <td align="right"><b>411</b></td>
-<td align="right">28</td>
+<td align="right">41</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
@@ -1332,23 +1332,23 @@
 </tr>
 <tr>
 <td align="right">188</td>
+<td><a href="https://github.com/jmeistrich"><img src="https://avatars.githubusercontent.com/u/1284492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmeistrich"><b>Jay Meistrich</b></a><br><sub>&#64;jmeistrich</sub></td>
+<td align="right"><b>410</b></td>
+<td align="right">28</td>
+<td><sub>Singapore</sub></td>
+</tr>
+<tr>
+<td align="right">189</td>
 <td><a href="https://github.com/Leizhenpeng"><img src="https://avatars.githubusercontent.com/u/50035229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leizhenpeng"><b>RiverRay</b></a><br><sub>&#64;Leizhenpeng</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">211</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
+<td align="right">190</td>
 <td><a href="https://github.com/yongkanghe"><img src="https://avatars.githubusercontent.com/u/40347406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yongkanghe"><b>Yongkang He</b></a><br><sub>&#64;yongkanghe</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">125</td>
-<td><sub>Singapore</sub></td>
-</tr>
-<tr>
-<td align="right">190</td>
-<td><a href="https://github.com/arunkumar9t2"><img src="https://avatars.githubusercontent.com/u/3940492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arunkumar9t2"><b>Arunkumar</b></a><br><sub>&#64;arunkumar9t2</sub></td>
-<td align="right"><b>408</b></td>
-<td align="right">56</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
@@ -1360,198 +1360,198 @@
 </tr>
 <tr>
 <td align="right">192</td>
+<td><a href="https://github.com/arunkumar9t2"><img src="https://avatars.githubusercontent.com/u/3940492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arunkumar9t2"><b>Arunkumar</b></a><br><sub>&#64;arunkumar9t2</sub></td>
+<td align="right"><b>406</b></td>
+<td align="right">56</td>
+<td><sub>Singapore</sub></td>
+</tr>
+<tr>
+<td align="right">193</td>
 <td><a href="https://github.com/weicao"><img src="https://avatars.githubusercontent.com/u/1135270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weicao"><b>Wei Cao</b></a><br><sub>&#64;weicao</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">29</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">193</td>
-<td><a href="https://github.com/melvincwng"><img src="https://avatars.githubusercontent.com/u/77479885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melvincwng"><b>Melvin Ng, RPh 黄成伟东奕</b></a><br><sub>&#64;melvincwng</sub></td>
-<td align="right"><b>401</b></td>
-<td align="right">71</td>
-<td><sub>Singapore</sub></td>
-</tr>
-<tr>
 <td align="right">194</td>
-<td><a href="https://github.com/dzuizz"><img src="https://avatars.githubusercontent.com/u/59071340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dzuizz"><b>dzuizz</b></a><br><sub>&#64;dzuizz</sub></td>
-<td align="right"><b>401</b></td>
-<td align="right">39</td>
+<td><a href="https://github.com/melvincwng"><img src="https://avatars.githubusercontent.com/u/77479885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melvincwng"><b>Melvin Ng, RPh 黄成伟东奕</b></a><br><sub>&#64;melvincwng</sub></td>
+<td align="right"><b>402</b></td>
+<td align="right">72</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
 <td align="right">195</td>
+<td><a href="https://github.com/dzuizz"><img src="https://avatars.githubusercontent.com/u/59071340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dzuizz"><b>dzuizz</b></a><br><sub>&#64;dzuizz</sub></td>
+<td align="right"><b>402</b></td>
+<td align="right">39</td>
+<td><sub>Singapore</sub></td>
+</tr>
+<tr>
+<td align="right">196</td>
+<td><a href="https://github.com/gau-nernst"><img src="https://avatars.githubusercontent.com/u/26946864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gau-nernst"><b>Thien Tran</b></a><br><sub>&#64;gau-nernst</sub></td>
+<td align="right"><b>401</b></td>
+<td align="right">77</td>
+<td><sub>Singapore</sub></td>
+</tr>
+<tr>
+<td align="right">197</td>
 <td><a href="https://github.com/asdf2014"><img src="https://avatars.githubusercontent.com/u/8108788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asdf2014"><b>Benedict Jin</b></a><br><sub>&#64;asdf2014</sub></td>
 <td align="right"><b>401</b></td>
 <td align="right">18</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">196</td>
+<td align="right">198</td>
 <td><a href="https://github.com/jellydn"><img src="https://avatars.githubusercontent.com/u/870029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jellydn"><b>Dung Duc Huynh (Kaka)</b></a><br><sub>&#64;jellydn</sub></td>
 <td align="right"><b>400</b></td>
 <td align="right">382</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">197</td>
-<td><a href="https://github.com/gau-nernst"><img src="https://avatars.githubusercontent.com/u/26946864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gau-nernst"><b>Thien Tran</b></a><br><sub>&#64;gau-nernst</sub></td>
-<td align="right"><b>397</b></td>
-<td align="right">76</td>
-<td><sub>Singapore</sub></td>
-</tr>
-<tr>
-<td align="right">198</td>
+<td align="right">199</td>
 <td><a href="https://github.com/matiassingers"><img src="https://avatars.githubusercontent.com/u/938453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiassingers"><b>Matias Singers</b></a><br><sub>&#64;matiassingers</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">48</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">200</td>
 <td><a href="https://github.com/jinglescode"><img src="https://avatars.githubusercontent.com/u/1694368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jinglescode"><b>Jingles</b></a><br><sub>&#64;jinglescode</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">27</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">201</td>
 <td><a href="https://github.com/wsgzao"><img src="https://avatars.githubusercontent.com/u/2049845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wsgzao"><b>王奥(OX)</b></a><br><sub>&#64;wsgzao</sub></td>
 <td align="right"><b>390</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">202</td>
 <td><a href="https://github.com/tlkh"><img src="https://avatars.githubusercontent.com/u/5409617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tlkh"><b>Timothy Liu</b></a><br><sub>&#64;tlkh</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">121</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><a href="https://github.com/wgao19"><img src="https://avatars.githubusercontent.com/u/2055384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wgao19"><b>Wei Gao</b></a><br><sub>&#64;wgao19</sub></td>
 <td align="right"><b>388</b></td>
 <td align="right">91</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">204</td>
 <td><a href="https://github.com/HalloKyle"><img src="https://avatars.githubusercontent.com/u/51123970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HalloKyle"><b>Kyle</b></a><br><sub>&#64;HalloKyle</sub></td>
 <td align="right"><b>388</b></td>
 <td align="right">4</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">205</td>
 <td><a href="https://github.com/uzyn"><img src="https://avatars.githubusercontent.com/u/280505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uzyn"><b>U-Zyn Chua</b></a><br><sub>&#64;uzyn</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">109</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">206</td>
+<td><a href="https://github.com/pysolanki"><img src="https://avatars.githubusercontent.com/u/187793645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pysolanki"><b>Abhishek Singh Solanki</b></a><br><sub>&#64;pysolanki</sub></td>
+<td align="right"><b>383</b></td>
+<td align="right">20</td>
+<td><sub>Singapore</sub></td>
+</tr>
+<tr>
+<td align="right">207</td>
 <td><a href="https://github.com/hrishioa"><img src="https://avatars.githubusercontent.com/u/973967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrishioa"><b>Hrishi Olickel</b></a><br><sub>&#64;hrishioa</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">68</td>
 <td><sub>San Francisco / Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
-<td><a href="https://github.com/pysolanki"><img src="https://avatars.githubusercontent.com/u/187793645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pysolanki"><b>Abhishek Singh Solanki</b></a><br><sub>&#64;pysolanki</sub></td>
+<td align="right">208</td>
+<td><a href="https://github.com/darkskygit"><img src="https://avatars.githubusercontent.com/u/25152247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkskygit"><b>DarkSky</b></a><br><sub>&#64;darkskygit</sub></td>
 <td align="right"><b>379</b></td>
-<td align="right">20</td>
-<td><sub>Singapore</sub></td>
+<td align="right">58</td>
+<td><sub>Guangzhou / Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">207</td>
+<td align="right">209</td>
 <td><a href="https://github.com/darvincisec"><img src="https://avatars.githubusercontent.com/u/57146337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darvincisec"><b>Darvin</b></a><br><sub>&#64;darvincisec</sub></td>
 <td align="right"><b>379</b></td>
 <td align="right">19</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">208</td>
+<td align="right">210</td>
 <td><a href="https://github.com/JaredTan95"><img src="https://avatars.githubusercontent.com/u/12468337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaredTan95"><b>Jared Tan</b></a><br><sub>&#64;JaredTan95</sub></td>
 <td align="right"><b>378</b></td>
 <td align="right">138</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
-<td><a href="https://github.com/BenjaminLee-tech"><img src="https://avatars.githubusercontent.com/u/311366625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenjaminLee-tech"><b>Benjamin Lee</b></a><br><sub>&#64;BenjaminLee-tech</sub></td>
+<td align="right">211</td>
+<td><a href="https://github.com/sajithrw"><img src="https://avatars.githubusercontent.com/u/15613576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajithrw"><b>Sajith Warnasooriya</b></a><br><sub>&#64;sajithrw</sub></td>
 <td align="right"><b>377</b></td>
-<td align="right">4</td>
+<td align="right">15</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">210</td>
+<td align="right">212</td>
 <td><a href="https://github.com/iCHAIT"><img src="https://avatars.githubusercontent.com/u/8472314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iCHAIT"><b>Chaitanya Gupta</b></a><br><sub>&#64;iCHAIT</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">49</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">213</td>
 <td><a href="https://github.com/0xkookoo"><img src="https://avatars.githubusercontent.com/u/28261876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xkookoo"><b>0xkookoo</b></a><br><sub>&#64;0xkookoo</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">24</td>
 <td><sub>Singapore, SG</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
-<td><a href="https://github.com/sajithrw"><img src="https://avatars.githubusercontent.com/u/15613576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajithrw"><b>Sajith Warnasooriya</b></a><br><sub>&#64;sajithrw</sub></td>
-<td align="right"><b>374</b></td>
-<td align="right">15</td>
+<td align="right">214</td>
+<td><a href="https://github.com/Ortiz2525"><img src="https://avatars.githubusercontent.com/u/135733065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ortiz2525"><b>Nicolas Ortiz</b></a><br><sub>&#64;Ortiz2525</sub></td>
+<td align="right"><b>371</b></td>
+<td align="right">28</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">215</td>
 <td><a href="https://github.com/IceClear"><img src="https://avatars.githubusercontent.com/u/22350795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IceClear"><b>Jianyi Wang</b></a><br><sub>&#64;IceClear</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">38</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
-<td><a href="https://github.com/tzhangchi"><img src="https://avatars.githubusercontent.com/u/5910926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tzhangchi"><b>Terry Zhang</b></a><br><sub>&#64;tzhangchi</sub></td>
+<td align="right">216</td>
+<td><a href="https://github.com/beonespecial112"><img src="https://avatars.githubusercontent.com/u/4290896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beonespecial112"><b>Be One</b></a><br><sub>&#64;beonespecial112</sub></td>
 <td align="right"><b>369</b></td>
+<td align="right">18</td>
+<td><sub>Singapore</sub></td>
+</tr>
+<tr>
+<td align="right">217</td>
+<td><a href="https://github.com/tzhangchi"><img src="https://avatars.githubusercontent.com/u/5910926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tzhangchi"><b>Terry Zhang</b></a><br><sub>&#64;tzhangchi</sub></td>
+<td align="right"><b>368</b></td>
 <td align="right">47</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
-<td><a href="https://github.com/Ortiz2525"><img src="https://avatars.githubusercontent.com/u/135733065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ortiz2525"><b>Nicolas Ortiz</b></a><br><sub>&#64;Ortiz2525</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">28</td>
-<td><sub>Singapore</sub></td>
-</tr>
-<tr>
-<td align="right">216</td>
+<td align="right">218</td>
 <td><a href="https://github.com/bnjmnt4n"><img src="https://avatars.githubusercontent.com/u/813865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnjmnt4n"><b>Benjamin Tan</b></a><br><sub>&#64;bnjmnt4n</sub></td>
 <td align="right"><b>365</b></td>
 <td align="right">78</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">219</td>
 <td><a href="https://github.com/JNYH"><img src="https://avatars.githubusercontent.com/u/52286325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JNYH"><b>01101010 01101110</b></a><br><sub>&#64;JNYH</sub></td>
 <td align="right"><b>365</b></td>
 <td align="right">55</td>
-<td><sub>Singapore</sub></td>
-</tr>
-<tr>
-<td align="right">218</td>
-<td><a href="https://github.com/darkskygit"><img src="https://avatars.githubusercontent.com/u/25152247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkskygit"><b>DarkSky</b></a><br><sub>&#64;darkskygit</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">57</td>
-<td><sub>Guangzhou / Singapore</sub></td>
-</tr>
-<tr>
-<td align="right">219</td>
-<td><a href="https://github.com/beonespecial112"><img src="https://avatars.githubusercontent.com/u/4290896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beonespecial112"><b>Be One</b></a><br><sub>&#64;beonespecial112</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">18</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
@@ -3183,7 +3183,7 @@
 <td><a href="https://github.com/bestZwei"><img src="https://avatars.githubusercontent.com/u/110226580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestZwei"><b>Zeng Wei</b></a><br><sub>&#64;bestZwei</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">180</td>
-<td><sub>Jurong West, Singapore</sub></td>
+<td><sub>Boon Lay, Singapore</sub></td>
 </tr>
 <tr>
 <td align="right">453</td>
@@ -4680,7 +4680,7 @@
 <td align="right">666</td>
 <td><a href="https://github.com/l2dy"><img src="https://avatars.githubusercontent.com/u/14329097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l2dy"><b>Zero King</b></a><br><sub>&#64;l2dy</sub></td>
 <td align="right"><b>133</b></td>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
@@ -6323,700 +6323,700 @@
 </tr>
 <tr>
 <td align="right">901</td>
-<td><a href="https://github.com/lhyfst"><img src="https://avatars.githubusercontent.com/u/29816816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lhyfst"><b>liheyuan</b></a><br><sub>&#64;lhyfst</sub></td>
+<td><a href="https://github.com/TQTQliu"><img src="https://avatars.githubusercontent.com/u/92019012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TQTQliu"><b>Tianqi Liu</b></a><br><sub>&#64;TQTQliu</sub></td>
 <td align="right"><b>97</b></td>
-<td align="right">0</td>
+<td align="right">6</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
 <td align="right">902</td>
-<td><a href="https://github.com/mcdulltii"><img src="https://avatars.githubusercontent.com/u/30497633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcdulltii"><b>Aaron</b></a><br><sub>&#64;mcdulltii</sub></td>
+<td><a href="https://github.com/jfrolich"><img src="https://avatars.githubusercontent.com/u/579279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfrolich"><b>Jaap Frolich</b></a><br><sub>&#64;jfrolich</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
 <td align="right">903</td>
-<td><a href="https://github.com/mymai91"><img src="https://avatars.githubusercontent.com/u/6791942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mymai91"><b>Jany</b></a><br><sub>&#64;mymai91</sub></td>
+<td><a href="https://github.com/lhyfst"><img src="https://avatars.githubusercontent.com/u/29816816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lhyfst"><b>liheyuan</b></a><br><sub>&#64;lhyfst</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
 <td align="right">904</td>
-<td><a href="https://github.com/RuijieZhu94"><img src="https://avatars.githubusercontent.com/u/63986279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuijieZhu94"><b>Ruijie Zhu</b></a><br><sub>&#64;RuijieZhu94</sub></td>
+<td><a href="https://github.com/mcdulltii"><img src="https://avatars.githubusercontent.com/u/30497633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcdulltii"><b>Aaron</b></a><br><sub>&#64;mcdulltii</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
 <td align="right">905</td>
-<td><a href="https://github.com/TQTQliu"><img src="https://avatars.githubusercontent.com/u/92019012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TQTQliu"><b>Tianqi Liu</b></a><br><sub>&#64;TQTQliu</sub></td>
+<td><a href="https://github.com/mymai91"><img src="https://avatars.githubusercontent.com/u/6791942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mymai91"><b>Jany</b></a><br><sub>&#64;mymai91</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
 <td align="right">906</td>
+<td><a href="https://github.com/RuijieZhu94"><img src="https://avatars.githubusercontent.com/u/63986279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuijieZhu94"><b>Ruijie Zhu</b></a><br><sub>&#64;RuijieZhu94</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">0</td>
+<td><sub>Singapore</sub></td>
+</tr>
+<tr>
+<td align="right">907</td>
 <td><a href="https://github.com/alibabasglab"><img src="https://avatars.githubusercontent.com/u/62317780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alibabasglab"><b>Shengkui Zhao</b></a><br><sub>&#64;alibabasglab</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">907</td>
+<td align="right">908</td>
 <td><a href="https://github.com/JaydenTeoh"><img src="https://avatars.githubusercontent.com/u/90945854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaydenTeoh"><b>Jayden Teoh</b></a><br><sub>&#64;JaydenTeoh</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">908</td>
+<td align="right">909</td>
 <td><a href="https://github.com/mrpeerat"><img src="https://avatars.githubusercontent.com/u/21156980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrpeerat"><b>Mr.P L</b></a><br><sub>&#64;mrpeerat</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">909</td>
+<td align="right">910</td>
 <td><a href="https://github.com/Pamphlett"><img src="https://avatars.githubusercontent.com/u/43575223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pamphlett"><b>Pengyu Yin</b></a><br><sub>&#64;Pamphlett</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">910</td>
+<td align="right">911</td>
 <td><a href="https://github.com/gromgit"><img src="https://avatars.githubusercontent.com/u/215702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gromgit"><b>Adrian Ho</b></a><br><sub>&#64;gromgit</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">117</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">911</td>
+<td align="right">912</td>
 <td><a href="https://github.com/boxiangliu"><img src="https://avatars.githubusercontent.com/u/4122434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boxiangliu"><b>Boxiang Liu</b></a><br><sub>&#64;boxiangliu</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">912</td>
+<td align="right">913</td>
 <td><a href="https://github.com/xkjyeah"><img src="https://avatars.githubusercontent.com/u/2659143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xkjyeah"><b>Daniel Sim</b></a><br><sub>&#64;xkjyeah</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">913</td>
+<td align="right">914</td>
 <td><a href="https://github.com/bryanmylee"><img src="https://avatars.githubusercontent.com/u/42545742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryanmylee"><b>Bryan Lee</b></a><br><sub>&#64;bryanmylee</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">85</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">914</td>
+<td align="right">915</td>
 <td><a href="https://github.com/OpenMediationProject"><img src="https://avatars.githubusercontent.com/u/34333048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OpenMediationProject"><b>OpenMediation</b></a><br><sub>&#64;OpenMediationProject</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">915</td>
+<td align="right">916</td>
 <td><a href="https://github.com/edwardsamuel"><img src="https://avatars.githubusercontent.com/u/3603637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwardsamuel"><b>Edward Samuel Pasaribu</b></a><br><sub>&#64;edwardsamuel</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">38</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">916</td>
+<td align="right">917</td>
 <td><a href="https://github.com/JShollaj"><img src="https://avatars.githubusercontent.com/u/50525460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JShollaj"><b>Xhoni Shollaj</b></a><br><sub>&#64;JShollaj</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">7</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">917</td>
+<td align="right">918</td>
 <td><a href="https://github.com/clvrobj"><img src="https://avatars.githubusercontent.com/u/437388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clvrobj"><b>Chi Zhang</b></a><br><sub>&#64;clvrobj</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">0</td>
 <td><sub>Singapore, Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">918</td>
+<td align="right">919</td>
 <td><a href="https://github.com/sinkingsugar"><img src="https://avatars.githubusercontent.com/u/7008900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinkingsugar"><b>Giovanni Petrantoni</b></a><br><sub>&#64;sinkingsugar</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">153</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">919</td>
+<td align="right">920</td>
 <td><a href="https://github.com/Kishanjvaghela"><img src="https://avatars.githubusercontent.com/u/11232063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kishanjvaghela"><b>Kishan Vaghela</b></a><br><sub>&#64;Kishanjvaghela</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">126</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">920</td>
+<td align="right">921</td>
 <td><a href="https://github.com/krunkosaurus"><img src="https://avatars.githubusercontent.com/u/20738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krunkosaurus"><b>Mauvis Ledford</b></a><br><sub>&#64;krunkosaurus</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">921</td>
+<td align="right">922</td>
 <td><a href="https://github.com/motss"><img src="https://avatars.githubusercontent.com/u/10607759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/motss"><b>The web walker</b></a><br><sub>&#64;motss</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">922</td>
+<td align="right">923</td>
 <td><a href="https://github.com/quangounet"><img src="https://avatars.githubusercontent.com/u/2844158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quangounet"><b>Cuong</b></a><br><sub>&#64;quangounet</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">923</td>
+<td align="right">924</td>
 <td><a href="https://github.com/thtang"><img src="https://avatars.githubusercontent.com/u/15909789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thtang"><b>T.H. Tang</b></a><br><sub>&#64;thtang</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">48</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">924</td>
+<td align="right">925</td>
 <td><a href="https://github.com/LengSicong"><img src="https://avatars.githubusercontent.com/u/55685981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LengSicong"><b>Sicong</b></a><br><sub>&#64;LengSicong</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">36</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">925</td>
+<td align="right">926</td>
 <td><a href="https://github.com/enoche"><img src="https://avatars.githubusercontent.com/u/5653236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enoche"><b>Zhou Xin</b></a><br><sub>&#64;enoche</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">17</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">926</td>
+<td align="right">927</td>
 <td><a href="https://github.com/ansjdnakjdnajkd"><img src="https://avatars.githubusercontent.com/u/1408055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ansjdnakjdnajkd"><b>ver 1.2</b></a><br><sub>&#64;ansjdnakjdnajkd</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">12</td>
 <td><sub>Singapore / 新加坡</sub></td>
 </tr>
 <tr>
-<td align="right">927</td>
+<td align="right">928</td>
 <td><a href="https://github.com/gocanto"><img src="https://avatars.githubusercontent.com/u/5246059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gocanto"><b>Gus</b></a><br><sub>&#64;gocanto</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">928</td>
+<td align="right">929</td>
 <td><a href="https://github.com/techbanca"><img src="https://avatars.githubusercontent.com/u/38743943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techbanca"><b>Banca</b></a><br><sub>&#64;techbanca</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">2</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">929</td>
+<td align="right">930</td>
 <td><a href="https://github.com/furkantokac"><img src="https://avatars.githubusercontent.com/u/10312487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/furkantokac"><b>Furkan Tokac</b></a><br><sub>&#64;furkantokac</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">930</td>
+<td align="right">931</td>
 <td><a href="https://github.com/huuuuusy"><img src="https://avatars.githubusercontent.com/u/32117906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huuuuusy"><b>Shiyu HU (胡世宇)</b></a><br><sub>&#64;huuuuusy</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">931</td>
+<td align="right">932</td>
 <td><a href="https://github.com/tsingqguo"><img src="https://avatars.githubusercontent.com/u/15151719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsingqguo"><b>Qing Guo</b></a><br><sub>&#64;tsingqguo</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">932</td>
+<td align="right">933</td>
 <td><a href="https://github.com/ipraba"><img src="https://avatars.githubusercontent.com/u/4685567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ipraba"><b>Praba</b></a><br><sub>&#64;ipraba</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">31</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">933</td>
+<td align="right">934</td>
 <td><a href="https://github.com/rizemon"><img src="https://avatars.githubusercontent.com/u/26685970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizemon"><b>rizemon</b></a><br><sub>&#64;rizemon</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">24</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">934</td>
+<td align="right">935</td>
 <td><a href="https://github.com/StreetLamb"><img src="https://avatars.githubusercontent.com/u/16421050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StreetLamb"><b>Jerron Lim</b></a><br><sub>&#64;StreetLamb</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">24</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">935</td>
+<td align="right">936</td>
 <td><a href="https://github.com/paul007pl"><img src="https://avatars.githubusercontent.com/u/6849822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paul007pl"><b>paul007pl</b></a><br><sub>&#64;paul007pl</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">936</td>
+<td align="right">937</td>
 <td><a href="https://github.com/reddec"><img src="https://avatars.githubusercontent.com/u/6597086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reddec"><b>Aleksandr Baryshnikov</b></a><br><sub>&#64;reddec</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">937</td>
+<td align="right">938</td>
 <td><a href="https://github.com/chrisvdweth"><img src="https://avatars.githubusercontent.com/u/22168190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvdweth"><b>Chris</b></a><br><sub>&#64;chrisvdweth</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">14</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">938</td>
+<td align="right">939</td>
 <td><a href="https://github.com/yataobian"><img src="https://avatars.githubusercontent.com/u/20504282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yataobian"><b>Yatao Bian</b></a><br><sub>&#64;yataobian</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">6</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">939</td>
+<td align="right">940</td>
 <td><a href="https://github.com/mutoe"><img src="https://avatars.githubusercontent.com/u/9391981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mutoe"><b>Dongsen</b></a><br><sub>&#64;mutoe</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">940</td>
+<td align="right">941</td>
 <td><a href="https://github.com/rifqimfahmi"><img src="https://avatars.githubusercontent.com/u/15305418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rifqimfahmi"><b>Rifqi M Fahmi</b></a><br><sub>&#64;rifqimfahmi</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">941</td>
+<td align="right">942</td>
 <td><a href="https://github.com/depoon"><img src="https://avatars.githubusercontent.com/u/3168294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/depoon"><b>Kenneth Poon</b></a><br><sub>&#64;depoon</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">942</td>
+<td align="right">943</td>
 <td><a href="https://github.com/iynaix"><img src="https://avatars.githubusercontent.com/u/94313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iynaix"><b>Lin Xianyi</b></a><br><sub>&#64;iynaix</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">943</td>
+<td align="right">944</td>
 <td><a href="https://github.com/masouduut94"><img src="https://avatars.githubusercontent.com/u/21217928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masouduut94"><b>Masoud Masoumi Moghadam</b></a><br><sub>&#64;masouduut94</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">944</td>
+<td align="right">945</td>
 <td><a href="https://github.com/liou666"><img src="https://avatars.githubusercontent.com/u/70936517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liou666"><b>liou</b></a><br><sub>&#64;liou666</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">30</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">945</td>
+<td align="right">946</td>
+<td><a href="https://github.com/ZhexinLiang"><img src="https://avatars.githubusercontent.com/u/122451585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhexinLiang"><b>Zhexin Liang</b></a><br><sub>&#64;ZhexinLiang</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">3</td>
+<td><sub>Singapore</sub></td>
+</tr>
+<tr>
+<td align="right">947</td>
 <td><a href="https://github.com/boxme"><img src="https://avatars.githubusercontent.com/u/2226903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boxme"><b>Desmond</b></a><br><sub>&#64;boxme</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">946</td>
+<td align="right">948</td>
 <td><a href="https://github.com/parolkar"><img src="https://avatars.githubusercontent.com/u/4930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parolkar"><b>Abhishek Parolkar</b></a><br><sub>&#64;parolkar</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">0</td>
 <td><sub>Singapore, Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">947</td>
-<td><a href="https://github.com/ZhexinLiang"><img src="https://avatars.githubusercontent.com/u/122451585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhexinLiang"><b>Zhexin Liang</b></a><br><sub>&#64;ZhexinLiang</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">0</td>
-<td><sub>Singapore</sub></td>
-</tr>
-<tr>
-<td align="right">948</td>
+<td align="right">949</td>
 <td><a href="https://github.com/alvinsj"><img src="https://avatars.githubusercontent.com/u/243186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvinsj"><b>Alvin</b></a><br><sub>&#64;alvinsj</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">949</td>
+<td align="right">950</td>
 <td><a href="https://github.com/czg1225"><img src="https://avatars.githubusercontent.com/u/102009315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/czg1225"><b>Zigeng Chen</b></a><br><sub>&#64;czg1225</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">950</td>
+<td align="right">951</td>
 <td><a href="https://github.com/ooibc88"><img src="https://avatars.githubusercontent.com/u/14207834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ooibc88"><b>Beng Chin Ooi</b></a><br><sub>&#64;ooibc88</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">951</td>
+<td align="right">952</td>
 <td><a href="https://github.com/YueLiao"><img src="https://avatars.githubusercontent.com/u/30544357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YueLiao"><b>Yue Liao</b></a><br><sub>&#64;YueLiao</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">14</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">952</td>
+<td align="right">953</td>
 <td><a href="https://github.com/4yn"><img src="https://avatars.githubusercontent.com/u/8877057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4yn"><b>si yuan</b></a><br><sub>&#64;4yn</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">0</td>
 <td><sub>singapore</sub></td>
 </tr>
 <tr>
-<td align="right">953</td>
+<td align="right">954</td>
 <td><a href="https://github.com/dohomi"><img src="https://avatars.githubusercontent.com/u/489221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dohomi"><b>Dominic Garms</b></a><br><sub>&#64;dohomi</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">954</td>
+<td align="right">955</td>
 <td><a href="https://github.com/ViktorAxelsen"><img src="https://avatars.githubusercontent.com/u/48109537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ViktorAxelsen"><b>Haozhen Zhang</b></a><br><sub>&#64;ViktorAxelsen</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">955</td>
+<td align="right">956</td>
 <td><a href="https://github.com/Roxasora"><img src="https://avatars.githubusercontent.com/u/3333149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roxasora"><b>Fan Bin</b></a><br><sub>&#64;Roxasora</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">39</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">956</td>
+<td align="right">957</td>
 <td><a href="https://github.com/SecurityAnalysts01"><img src="https://avatars.githubusercontent.com/u/137676729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SecurityAnalysts01"><b>SecurityAnalysts01</b></a><br><sub>&#64;SecurityAnalysts01</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">6</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">957</td>
+<td align="right">958</td>
 <td><a href="https://github.com/jaychsu"><img src="https://avatars.githubusercontent.com/u/6890034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaychsu"><b>Jyun Hong Su</b></a><br><sub>&#64;jaychsu</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">958</td>
+<td align="right">959</td>
 <td><a href="https://github.com/seanys"><img src="https://avatars.githubusercontent.com/u/32950943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seanys"><b>Yang, Shan</b></a><br><sub>&#64;seanys</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">959</td>
+<td align="right">960</td>
 <td><a href="https://github.com/shamim-akhtar"><img src="https://avatars.githubusercontent.com/u/7691849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamim-akhtar"><b>Shamim Akhtar</b></a><br><sub>&#64;shamim-akhtar</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">960</td>
+<td align="right">961</td>
 <td><a href="https://github.com/txaty"><img src="https://avatars.githubusercontent.com/u/44408451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/txaty"><b>Sam ツ</b></a><br><sub>&#64;txaty</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">961</td>
+<td align="right">962</td>
 <td><a href="https://github.com/kxrt"><img src="https://avatars.githubusercontent.com/u/73589885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kxrt"><b>Kartikeya</b></a><br><sub>&#64;kxrt</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">11</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">962</td>
+<td align="right">963</td>
 <td><a href="https://github.com/bboylyg"><img src="https://avatars.githubusercontent.com/u/34542868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bboylyg"><b>Yige Li</b></a><br><sub>&#64;bboylyg</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">963</td>
+<td align="right">964</td>
 <td><a href="https://github.com/fourjr"><img src="https://avatars.githubusercontent.com/u/28086837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fourjr"><b>Jia Rong</b></a><br><sub>&#64;fourjr</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">0</td>
 <td><sub>singapore</sub></td>
 </tr>
 <tr>
-<td align="right">964</td>
+<td align="right">965</td>
 <td><a href="https://github.com/playgrdstar"><img src="https://avatars.githubusercontent.com/u/6185823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/playgrdstar"><b>Ming &#124; Gary Ang</b></a><br><sub>&#64;playgrdstar</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">965</td>
+<td align="right">966</td>
 <td><a href="https://github.com/remykarem"><img src="https://avatars.githubusercontent.com/u/11023859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/remykarem"><b>Remy</b></a><br><sub>&#64;remykarem</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">966</td>
+<td align="right">967</td>
 <td><a href="https://github.com/zhaojw1998"><img src="https://avatars.githubusercontent.com/u/43949304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhaojw1998"><b>Jingwei Zhao</b></a><br><sub>&#64;zhaojw1998</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">967</td>
+<td align="right">968</td>
 <td><a href="https://github.com/cppla"><img src="https://avatars.githubusercontent.com/u/10623809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cppla"><b>cppla</b></a><br><sub>&#64;cppla</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">10</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">968</td>
+<td align="right">969</td>
+<td><a href="https://github.com/ruili3"><img src="https://avatars.githubusercontent.com/u/22539899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruili3"><b>Rui Li</b></a><br><sub>&#64;ruili3</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">10</td>
+<td><sub>Singapore</sub></td>
+</tr>
+<tr>
+<td align="right">970</td>
 <td><a href="https://github.com/jasonyip184"><img src="https://avatars.githubusercontent.com/u/24970386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonyip184"><b>Jason Yip</b></a><br><sub>&#64;jasonyip184</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">969</td>
+<td align="right">971</td>
 <td><a href="https://github.com/LiewJunTung"><img src="https://avatars.githubusercontent.com/u/4220976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiewJunTung"><b>Liew Jun Tung</b></a><br><sub>&#64;LiewJunTung</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">970</td>
+<td align="right">972</td>
 <td><a href="https://github.com/MrZihan"><img src="https://avatars.githubusercontent.com/u/44093904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrZihan"><b>Zihan Wang</b></a><br><sub>&#64;MrZihan</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">971</td>
+<td align="right">973</td>
 <td><a href="https://github.com/PlatyPew"><img src="https://avatars.githubusercontent.com/u/23520617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PlatyPew"><b>Daryl</b></a><br><sub>&#64;PlatyPew</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">972</td>
+<td align="right">974</td>
 <td><a href="https://github.com/whiteclover"><img src="https://avatars.githubusercontent.com/u/1823391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whiteclover"><b>White Clover</b></a><br><sub>&#64;whiteclover</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">973</td>
+<td align="right">975</td>
 <td><a href="https://github.com/olefirenko"><img src="https://avatars.githubusercontent.com/u/5434459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olefirenko"><b>Dmytro Olefyrenko</b></a><br><sub>&#64;olefirenko</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">61</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">974</td>
+<td align="right">976</td>
 <td><a href="https://github.com/tao-bai"><img src="https://avatars.githubusercontent.com/u/17134970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tao-bai"><b>Tao BAI</b></a><br><sub>&#64;tao-bai</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">55</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">975</td>
+<td align="right">977</td>
 <td><a href="https://github.com/arjunskumar"><img src="https://avatars.githubusercontent.com/u/61345951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arjunskumar"><b>Arjun S Kumar</b></a><br><sub>&#64;arjunskumar</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">31</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">976</td>
+<td align="right">978</td>
 <td><a href="https://github.com/Yaoshicn"><img src="https://avatars.githubusercontent.com/u/5865630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yaoshicn"><b>Xuanliang Cui</b></a><br><sub>&#64;Yaoshicn</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">29</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">977</td>
-<td><a href="https://github.com/ruili3"><img src="https://avatars.githubusercontent.com/u/22539899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruili3"><b>Rui Li</b></a><br><sub>&#64;ruili3</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">10</td>
-<td><sub>Singapore</sub></td>
-</tr>
-<tr>
-<td align="right">978</td>
+<td align="right">979</td>
 <td><a href="https://github.com/snappyJack"><img src="https://avatars.githubusercontent.com/u/16055573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snappyJack"><b>snappyJack</b></a><br><sub>&#64;snappyJack</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">979</td>
+<td align="right">980</td>
 <td><a href="https://github.com/Tristan0318"><img src="https://avatars.githubusercontent.com/u/81761447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tristan0318"><b>Xinyu Yan</b></a><br><sub>&#64;Tristan0318</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">980</td>
+<td align="right">981</td>
 <td><a href="https://github.com/yathit"><img src="https://avatars.githubusercontent.com/u/2137932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yathit"><b>Kyaw Tun</b></a><br><sub>&#64;yathit</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">130</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">981</td>
+<td align="right">982</td>
 <td><a href="https://github.com/BleuBleu"><img src="https://avatars.githubusercontent.com/u/6654334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BleuBleu"><b>BleuBleu</b></a><br><sub>&#64;BleuBleu</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">6</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">982</td>
+<td align="right">983</td>
 <td><a href="https://github.com/brianleect"><img src="https://avatars.githubusercontent.com/u/63389110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianleect"><b>Brian</b></a><br><sub>&#64;brianleect</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">983</td>
+<td align="right">984</td>
 <td><a href="https://github.com/irvinlim"><img src="https://avatars.githubusercontent.com/u/9884746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irvinlim"><b>Irvin Lim</b></a><br><sub>&#64;irvinlim</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">984</td>
+<td align="right">985</td>
 <td><a href="https://github.com/lxyeternal"><img src="https://avatars.githubusercontent.com/u/31911409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lxyeternal"><b>Blue</b></a><br><sub>&#64;lxyeternal</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">985</td>
+<td align="right">986</td>
 <td><a href="https://github.com/santhisenan"><img src="https://avatars.githubusercontent.com/u/14852343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santhisenan"><b>Santhisenan A</b></a><br><sub>&#64;santhisenan</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">986</td>
+<td align="right">987</td>
 <td><a href="https://github.com/zubairhamed"><img src="https://avatars.githubusercontent.com/u/2336402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zubairhamed"><b>Zubair Hamed</b></a><br><sub>&#64;zubairhamed</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">0</td>
 <td><sub>Singapore // Berlin</sub></td>
 </tr>
 <tr>
-<td align="right">987</td>
+<td align="right">988</td>
 <td><a href="https://github.com/smacker"><img src="https://avatars.githubusercontent.com/u/406916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smacker"><b>Maxim Sukharev</b></a><br><sub>&#64;smacker</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">108</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">988</td>
+<td align="right">989</td>
+<td><a href="https://github.com/voyage11"><img src="https://avatars.githubusercontent.com/u/1943839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voyage11"><b>Ricky</b></a><br><sub>&#64;voyage11</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">20</td>
+<td><sub>Singapore</sub></td>
+</tr>
+<tr>
+<td align="right">990</td>
 <td><a href="https://github.com/gigablah"><img src="https://avatars.githubusercontent.com/u/471275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gigablah"><b>Chris Heng</b></a><br><sub>&#64;gigablah</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">989</td>
+<td align="right">991</td>
 <td><a href="https://github.com/sushinoya"><img src="https://avatars.githubusercontent.com/u/23443586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sushinoya"><b>Suyash Shekhar</b></a><br><sub>&#64;sushinoya</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">990</td>
+<td align="right">992</td>
 <td><a href="https://github.com/tizisdeepan"><img src="https://avatars.githubusercontent.com/u/10536684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tizisdeepan"><b>Deepan</b></a><br><sub>&#64;tizisdeepan</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">991</td>
-<td><a href="https://github.com/voyage11"><img src="https://avatars.githubusercontent.com/u/1943839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voyage11"><b>Ricky</b></a><br><sub>&#64;voyage11</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">0</td>
-<td><sub>Singapore</sub></td>
-</tr>
-<tr>
-<td align="right">992</td>
+<td align="right">993</td>
 <td><a href="https://github.com/yuhuan-wu"><img src="https://avatars.githubusercontent.com/u/10758259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuhuan-wu"><b>Yu-Huan Wu</b></a><br><sub>&#64;yuhuan-wu</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">38</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">993</td>
+<td align="right">994</td>
 <td><a href="https://github.com/YUCHEN005"><img src="https://avatars.githubusercontent.com/u/90536618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YUCHEN005"><b>Yuchen Hu</b></a><br><sub>&#64;YUCHEN005</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
+<td align="right">995</td>
 <td><a href="https://github.com/zhaohengyuan1"><img src="https://avatars.githubusercontent.com/u/49486523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhaohengyuan1"><b>zhaohengyuan</b></a><br><sub>&#64;zhaohengyuan1</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">995</td>
+<td align="right">996</td>
 <td><a href="https://github.com/rizkiarm"><img src="https://avatars.githubusercontent.com/u/6576108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizkiarm"><b>Muhammad Rizki Aulia Rahman Maulana</b></a><br><sub>&#64;rizkiarm</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">25</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">996</td>
+<td align="right">997</td>
 <td><a href="https://github.com/zcaicaros"><img src="https://avatars.githubusercontent.com/u/29399076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zcaicaros"><b>AquaAqua</b></a><br><sub>&#64;zcaicaros</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">24</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">997</td>
+<td align="right">998</td>
 <td><a href="https://github.com/dondealban"><img src="https://avatars.githubusercontent.com/u/8576464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dondealban"><b>Don De Alban</b></a><br><sub>&#64;dondealban</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">998</td>
+<td align="right">999</td>
 <td><a href="https://github.com/gyng"><img src="https://avatars.githubusercontent.com/u/370496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gyng"><b>Ng Guoyou</b></a><br><sub>&#64;gyng</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>
 </tr>
 <tr>
-<td align="right">999</td>
-<td><a href="https://github.com/jymcheong"><img src="https://avatars.githubusercontent.com/u/11232021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jymcheong"><b>Jym Cheong</b></a><br><sub>&#64;jymcheong</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">0</td>
-<td><sub>Singapore</sub></td>
-</tr>
-<tr>
 <td align="right">1000</td>
-<td><a href="https://github.com/RichardHGL"><img src="https://avatars.githubusercontent.com/u/20337906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardHGL"><b>Gaole He (何高乐)</b></a><br><sub>&#64;RichardHGL</sub></td>
+<td><a href="https://github.com/jymcheong"><img src="https://avatars.githubusercontent.com/u/11232021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jymcheong"><b>Jym Cheong</b></a><br><sub>&#64;jymcheong</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">0</td>
 <td><sub>Singapore</sub></td>

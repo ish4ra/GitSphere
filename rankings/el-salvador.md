@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/terrakube-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakube-io/terrakube"><b>terrakube-io/terrakube</b></a><br><sub>Open source IaC Automation and Collaboration Software.</sub></td>
-<td align="right"><b>1,020</b></td>
-<td align="right">159</td>
+<td align="right"><b>1,021</b></td>
+<td align="right">161</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -143,8 +143,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/AtlantaBot"><b>Androz2091/AtlantaBot</b></a><br><sub>🤖 Another powerful Discord Bot with a web-dashboard used by more than 130k users!</sub></td>
-<td align="right"><b>918</b></td>
-<td align="right">555</td>
+<td align="right"><b>919</b></td>
+<td align="right">554</td>
 <td>Less</td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/jesseward.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseward/jellyfin-plugin-lastfm"><b>jesseward/jellyfin-plugin-lastfm</b></a> <sub>archived</sub><br><sub>LastFM plugin for the Jellyfin media system. Fork of the Emby Last.FM plug-in</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 122 stars; 123 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 122 stars; 127 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

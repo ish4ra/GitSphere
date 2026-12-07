@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 04 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **33** | 04 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -52,28 +52,28 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Gemail-Hack"><b>Ha3MrX/Gemail-Hack</b></a><br><sub>python script for Hack gmail account brute force</sub></td>
-<td align="right"><b>1,273</b></td>
+<td align="right"><b>1,274</b></td>
 <td align="right">422</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Xoshbin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xoshbin/asyar"><b>Xoshbin/asyar</b></a><br><sub>The power of Raycast. The speed of Alfred. Privacy by design.</sub></td>
-<td align="right"><b>1,097</b></td>
+<td align="right"><b>1,107</b></td>
 <td align="right">86</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/alexcorvi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcorvi/heic2any"><b>alexcorvi/heic2any</b></a><br><sub>Converting HEIF/HEIF image formats to PNG/GIF/JPEG in the browser</sub></td>
-<td align="right"><b>898</b></td>
+<td align="right"><b>899</b></td>
 <td align="right">101</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/facebook-cracker"><b>Ha3MrX/facebook-cracker</b></a><br><sub>Facebook Cracker Version 1.0 can crack into Facebook Database 100% without Interruption By Facebook Firewall</sub></td>
-<td align="right"><b>779</b></td>
+<td align="right"><b>778</b></td>
 <td align="right">391</td>
 <td>Python</td>
 </tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/devmuaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmuaz/CoreDeck"><b>devmuaz/CoreDeck</b></a><br><sub>Engineered for fast, low-overhead workflows, CoreDeck brings a sleek C++20 desktop interface to official Android SDK to…</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">17</td>
 <td>C++</td>
 </tr>
@@ -245,6 +245,13 @@
 <td align="right">10</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/ChatGPT-Official"><b>PawanOsman/ChatGPT-Official</b></a><br><sub>ChatGPT Client using official OpenAI API</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">21</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -253,8 +260,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 112 stars; 32 attributed candidates are tracked.
-- 57 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 100 stars; 33 attributed candidates are tracked.
+- 52 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

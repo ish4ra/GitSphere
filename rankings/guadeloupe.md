@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 04 Dec 2026 | <a href="../data/GP.json">JSON</a> |
+| 🟡 Provisional | **2** | 05 Dec 2026 | <a href="../data/GP.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/iamcryptoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamcryptoki/snowden-archive"><b>iamcryptoki/snowden-archive</b></a><br><sub>💥 A collection of all documents leaked by former NSA contractor and whistleblower Edward Snowden.</sub></td>
-<td align="right"><b>1,443</b></td>
+<td align="right"><b>1,447</b></td>
 <td align="right">204</td>
 <td>—</td>
 </tr>
@@ -44,7 +44,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 533 stars; 2 attributed candidates are tracked.
-- 119 multi-repository owners are queued for expansion.
+- 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 25 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

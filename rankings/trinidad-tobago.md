@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/ZORG-Jailbreak-Prompt-Text"><b>trinib/ZORG-Jailbreak-Prompt-Text</b></a> <sub>archived</sub><br><sub>Bypass restricted and censored content on AI chat prompts 😈</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>323</b></td>
 <td align="right">51</td>
 <td>—</td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/godlyranchdressing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godlyranchdressing/United-GNOME"><b>godlyranchdressing/United-GNOME</b></a> <sub>archived</sub><br><sub>GTK2/3 + GNOME Shell theme based on a Ubuntu 18.04 design concept.</sub></td>
-<td align="right"><b>303</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">15</td>
 <td>CSS</td>
 </tr>
@@ -254,8 +254,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 109 stars; 32 attributed candidates are tracked.
-- 32 multi-repository owners are queued for expansion.
-- **Location discovery:** term 6 of 46 in round 1.
+- 23 multi-repository owners are queued for expansion.
+- **Location discovery:** term 9 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

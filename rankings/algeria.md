@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/abdallahmehiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahmehiz/mpvKt"><b>abdallahmehiz/mpvKt</b></a><br><sub>A media player for android, based on mpv-android and built with Jetpack Compose.</sub></td>
-<td align="right"><b>1,331</b></td>
-<td align="right">92</td>
+<td align="right"><b>1,333</b></td>
+<td align="right">91</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/Leaked-Credentials"><b>h4x0r-dz/Leaked-Credentials</b></a><br><sub>how to look for Leaked Credentials !</sub></td>
-<td align="right"><b>1,171</b></td>
+<td align="right"><b>1,175</b></td>
 <td align="right">153</td>
 <td>—</td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/aissat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aissat/easy_localization"><b>aissat/easy&#95;localization</b></a><br><sub>Easy and Fast internationalizing your Flutter Apps</sub></td>
-<td align="right"><b>1,053</b></td>
+<td align="right"><b>1,052</b></td>
 <td align="right">376</td>
 <td>Dart</td>
 </tr>
@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/pro-sidebar-template"><b>azouaoui-med/pro-sidebar-template</b></a><br><sub>Responsive layout with advanced sidebar menu built with SCSS and vanilla Javascript</sub></td>
 <td align="right"><b>1,011</b></td>
-<td align="right">439</td>
+<td align="right">438</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/SubEnum"><b>bing0o/SubEnum</b></a><br><sub>bash script for Subdomain Enumeration</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>409</b></td>
 <td align="right">75</td>
 <td>Shell</td>
 </tr>
@@ -235,7 +235,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/samirdjelal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samirdjelal/mail-dev"><b>samirdjelal/mail-dev</b></a><br><sub>Cross-platform, Local SMTP Server For Email Testing/Debugging</sub></td>
 <td align="right"><b>360</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -394,17 +394,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/svoboda18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svoboda18/magiskboot"><b>svoboda18/magiskboot</b></a><br><sub>(dirty) MagiskBoot - Boot Image Modification Tool (Windows)</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">36</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/yaqiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaqiin/boycott"><b>yaqiin/boycott</b></a><br><sub>A Web platform that promote ethical consumerism by providing alternatives to non-ethical products.</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/svoboda18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svoboda18/magiskboot"><b>svoboda18/magiskboot</b></a><br><sub>(dirty) MagiskBoot - Boot Image Modification Tool (Windows)</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">37</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -450,17 +450,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">41</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><img src="https://github.com/YasserNull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserNull/setbox"><b>YasserNull/setbox</b></a> <sub>archived</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">10</td>
 <td>HTML</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">41</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 114 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 113 stars; 121 attributed candidates are tracked.
 - 68 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

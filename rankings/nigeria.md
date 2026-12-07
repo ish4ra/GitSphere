@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/fuzzdb"><b>tennc/fuzzdb</b></a><br><sub>Dictionary of attack patterns and primitives for black-box application fault injection and resource discovery.</sub></td>
 <td align="right"><b>1,395</b></td>
-<td align="right">616</td>
+<td align="right">615</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/goodnesskay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goodnesskay/Laravel-Open-Source-Projects"><b>goodnesskay/Laravel-Open-Source-Projects</b></a><br><sub>A Web Artisan list of categorized OPEN SOURCE PROJECTS built with Laravel PHP Framework.</sub></td>
 <td align="right"><b>1,172</b></td>
-<td align="right">377</td>
+<td align="right">376</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -178,14 +178,14 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/sirrobot01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirrobot01/decypharr"><b>sirrobot01/decypharr</b></a><br><sub>Media gateway for Debrid &amp; Usenet.</sub></td>
-<td align="right"><b>949</b></td>
-<td align="right">157</td>
+<td align="right"><b>951</b></td>
+<td align="right">158</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/eyeke04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyeke04/Books"><b>eyeke04/Books</b></a></td>
-<td align="right"><b>944</b></td>
+<td align="right"><b>947</b></td>
 <td align="right">196</td>
 <td>—</td>
 </tr>
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V5"><b>DavidCyrilTech/Anita-V5</b></a><br><sub>Powered by David Cyril Tech</sub></td>
 <td align="right"><b>354</b></td>
-<td align="right">1,007</td>
+<td align="right">1,006</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/pathwatch"><b>xt42io/pathwatch</b></a><br><sub>API observability from the future.</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">32</td>
 <td>TypeScript</td>
 </tr>
@@ -452,7 +452,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/aeroplane"><b>xt42io/aeroplane</b></a><br><sub>Deploy apps and databases on your own server.</sub></td>
 <td align="right"><b>300</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -653,17 +653,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">4</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/GoodyOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoodyOG/Iceraven-OLED"><b>GoodyOG/Iceraven-OLED</b></a><br><sub>CI script that builds patched apks of Iceraven browser to have OLED dark mode support.</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">15</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">4</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -695,31 +695,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/geanlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geanlabs/gean"><b>geanlabs/gean</b></a><br><sub>Lean consensus client for Ethereum node operators</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">11</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><img src="https://github.com/olawanlejoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olawanlejoel/Awesome-Javascript-resources"><b>olawanlejoel/Awesome-Javascript-resources</b></a><br><sub>A Curated list of Awesome JavaScript Resources</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">22</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/mtellect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtellect/Flutter-Ecommerce-App"><b>mtellect/Flutter-Ecommerce-App</b></a></td>
 <td align="right"><b>176</b></td>
 <td align="right">112</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/envii"><b>xt42io/envii</b></a><br><sub>Backup and restore environment variables across machines in seconds</sub></td>
 <td align="right"><b>174</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/Temidtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Temidtech/dart-cheat-sheet"><b>Temidtech/dart-cheat-sheet</b></a><br><sub>A curated list of awesome cheats needed to quickly get started with flutter development.</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">42</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 174 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 170 stars; 149 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 04 Dec 2026 | <a href="../data/KP.json">JSON</a> |
+| 🟡 Provisional | **11** | 05 Dec 2026 | <a href="../data/KP.json">JSON</a> |
 
 </div>
 

@@ -7,11 +7,11 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
 "coverage": {"basis":"partial","cutoffStars":239,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":62,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOKRsgYg","name":"MMAUD","nameWithOwner":"ntu-aris/MMAUD","url":"https://github.com/ntu-aris/MMAUD","description":"[ICRA-2024] MMAUD: A comprehensive multi-modal anti-UAV dataset for modern miniature drone threats","stars":298,"forks":29,"primaryLanguage":"SCSS","license":{"spdxId":"MIT"},"createdAt":"2023-09-10T13:15:30Z","pushedAt":"2026-10-27T19:53:13Z","archived":false,"owner":{"login":"ntu-aris","name":"NTU ARIS","type":"Organization","url":"https://github.com/ntu-aris","location":"S1-B4C-14, NTU, 50 Nanyang Avenue, Singapore 639798","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-04"},
+  {"rank":1,"id":"R_kgDOKRsgYg","name":"MMAUD","nameWithOwner":"ntu-aris/MMAUD","url":"https://github.com/ntu-aris/MMAUD","description":"[ICRA-2024] MMAUD: A comprehensive multi-modal anti-UAV dataset for modern miniature drone threats","stars":297,"forks":30,"primaryLanguage":"SCSS","license":{"spdxId":"MIT"},"createdAt":"2023-09-10T13:15:30Z","pushedAt":"2026-10-27T19:53:13Z","archived":false,"owner":{"login":"ntu-aris","name":"NTU ARIS","type":"Organization","url":"https://github.com/ntu-aris","location":"S1-B4C-14, NTU, 50 Nanyang Avenue, Singapore 639798","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-07"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzMzU1Mzc2ODc=","name":"ntu_viral_dataset","nameWithOwner":"ntu-aris/ntu_viral_dataset","url":"https://github.com/ntu-aris/ntu_viral_dataset","description":null,"stars":239,"forks":19,"primaryLanguage":"SCSS","license":{"spdxId":"MIT"},"createdAt":"2021-02-03T07:07:17Z","pushedAt":"2026-10-25T20:27:37Z","archived":false,"owner":{"login":"ntu-aris","name":"NTU ARIS","type":"Organization","url":"https://github.com/ntu-aris","location":"S1-B4C-14, NTU, 50 Nanyang Avenue, Singapore 639798","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "24677b472938453f",
-"updatedAt": "2026-12-06T19:58:35.882Z",
-"verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"contentHash": "fef03b92913e66b0",
+"updatedAt": "2026-12-07T12:11:36.172Z",
+"verifiedOn": "2026-12-05",
+"generatedAt": "2026-12-07T12:11:36.172Z"
 }

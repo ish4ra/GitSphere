@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/HU.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/HU.json">JSON</a> |
 
 </div>
 
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/szenergy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szenergy/awesome-lidar"><b>szenergy/awesome-lidar</b></a><br><sub>😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud…</sub></td>
-<td align="right"><b>1,382</b></td>
+<td align="right"><b>1,383</b></td>
 <td align="right">145</td>
 <td>—</td>
 </tr>
@@ -283,14 +283,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/csutorasa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csutorasa/XOutput"><b>csutorasa/XOutput</b></a> <sub>archived</sub><br><sub>DirectInput to XInput wrapper</sub></td>
-<td align="right"><b>1,347</b></td>
-<td align="right">120</td>
+<td align="right"><b>1,348</b></td>
+<td align="right">121</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NagyD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NagyD/SDLPoP"><b>NagyD/SDLPoP</b></a><br><sub>An open-source port of Prince of Persia, based on the disassembly of the DOS version.</sub></td>
-<td align="right"><b>1,327</b></td>
+<td align="right"><b>1,329</b></td>
 <td align="right">183</td>
 <td>C</td>
 </tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/gimlet-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gimlet-io/capacitor"><b>gimlet-io/capacitor</b></a><br><sub>A general purpose UI for FluxCD.</sub></td>
-<td align="right"><b>1,203</b></td>
+<td align="right"><b>1,204</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
@@ -325,8 +325,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/foxssake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxssake/netfox"><b>foxssake/netfox</b></a><br><sub>Addons for building multiplayer games with Godot</sub></td>
-<td align="right"><b>1,143</b></td>
-<td align="right">98</td>
+<td align="right"><b>1,145</b></td>
+<td align="right">99</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/fsbolero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fsbolero/Bolero"><b>fsbolero/Bolero</b></a><br><sub>Bolero brings Blazor to F# developers with an easy to use Model-View-Update architecture, HTML combinators, hot reloade…</sub></td>
-<td align="right"><b>1,138</b></td>
+<td align="right"><b>1,139</b></td>
 <td align="right">58</td>
 <td>F#</td>
 </tr>
@@ -352,17 +352,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
+<td align="right"><b>1,106</b></td>
+<td align="right">153</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/l7mp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l7mp/stunner"><b>l7mp/stunner</b></a><br><sub>A Kubernetes media gateway for WebRTC. Contact: info&#64;l7mp.io</sub></td>
 <td align="right"><b>1,074</b></td>
 <td align="right">99</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
-<td align="right"><b>1,072</b></td>
-<td align="right">148</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/astal"><b>Aylur/astal</b></a><br><sub>Building blocks for creating custom desktop shells</sub></td>
-<td align="right"><b>1,011</b></td>
+<td align="right"><b>1,012</b></td>
 <td align="right">108</td>
 <td>Vala</td>
 </tr>
@@ -389,20 +389,20 @@
 <td align="right">53</td>
 <td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/cameractrls"><b>soyersoyer/cameractrls</b></a><br><sub>Camera controls for Linux</sub></td>
 <td align="right"><b>966</b></td>
-<td align="right">55</td>
+<td align="right">54</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/exrex"><b>asciimoo/exrex</b></a><br><sub>Irregular methods on regular expressions</sub></td>
 <td align="right"><b>961</b></td>
-<td align="right">102</td>
+<td align="right">103</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/coderofsalvation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderofsalvation/kanban.bash"><b>coderofsalvation/kanban.bash</b></a><br><sub>commandline asciii kanban board for minimalist productivity hackers &amp; managers (csv-based) #scriptable #nestable #stati…</sub></td>
-<td align="right"><b>958</b></td>
+<td align="right"><b>957</b></td>
 <td align="right">60</td>
 <td>Shell</td>
 </tr>
@@ -431,20 +431,20 @@
 <td align="right">59</td>
 <td><img src="https://github.com/nxrighthere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nxrighthere/ENet-CSharp"><b>nxrighthere/ENet-CSharp</b></a><br><sub>Reliable UDP networking library</sub></td>
 <td align="right"><b>912</b></td>
-<td align="right">136</td>
+<td align="right">137</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/bitrise-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitrise-io/bitrise"><b>bitrise-io/bitrise</b></a><br><sub>Bitrise runner CLI - run your automations on your Mac or Linux machine -</sub></td>
-<td align="right"><b>903</b></td>
+<td align="right"><b>904</b></td>
 <td align="right">134</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/everit-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/everit-org/json-schema"><b>everit-org/json-schema</b></a><br><sub>JSON Schema validator for java, based on the org.json API</sub></td>
-<td align="right"><b>896</b></td>
+<td align="right"><b>897</b></td>
 <td align="right">279</td>
 <td>Java</td>
 </tr>
@@ -486,7 +486,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/patrikx3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrikx3/redis-ui"><b>patrikx3/redis-ui</b></a><br><sub>📡 P3X Redis UI: A highly functional and convenient database GUI that fits in your pocket, accessible on both responsiv…</sub></td>
-<td align="right"><b>811</b></td>
+<td align="right"><b>812</b></td>
 <td align="right">75</td>
 <td>JavaScript</td>
 </tr>
@@ -522,22 +522,22 @@
 <td align="right">72</td>
 <td><img src="https://github.com/UltimateHackingKeyboard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UltimateHackingKeyboard/agent"><b>UltimateHackingKeyboard/agent</b></a><br><sub>Ultimate Hacking Keyboard configurator</sub></td>
 <td align="right"><b>775</b></td>
-<td align="right">98</td>
+<td align="right">99</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/omnetpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnetpp/omnetpp"><b>omnetpp/omnetpp</b></a><br><sub>OMNeT++ Discrete Event Simulator</sub></td>
+<td align="right"><b>774</b></td>
+<td align="right">179</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/cssplot"><b>asciimoo/cssplot</b></a><br><sub>Pure CSS charts</sub></td>
 <td align="right"><b>774</b></td>
 <td align="right">44</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/omnetpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnetpp/omnetpp"><b>omnetpp/omnetpp</b></a><br><sub>OMNeT++ Discrete Event Simulator</sub></td>
-<td align="right"><b>772</b></td>
-<td align="right">179</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">75</td>

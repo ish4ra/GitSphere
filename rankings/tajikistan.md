@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 04 Dec 2026 | <a href="../data/TJ.json">JSON</a> |
+| 🟡 Provisional | **1** | 07 Dec 2026 | <a href="../data/TJ.json">JSON</a> |
 
 </div>
 

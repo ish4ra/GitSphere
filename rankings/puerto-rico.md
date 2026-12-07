@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **62** | 04 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **63** | 04 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/jgmdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgmdev/ddos-deflate"><b>jgmdev/ddos-deflate</b></a><br><sub>Fork of DDoS Deflate with fixes, improvements and new features.</sub></td>
 <td align="right"><b>857</b></td>
-<td align="right">265</td>
+<td align="right">264</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -199,14 +199,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Chain-Love.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chain-Love/chain-love"><b>Chain-Love/chain-love</b></a><br><sub>Open-source collaborative database of all the Web3 infrastructure services. Discover, compare and access Web3 services…</sub></td>
-<td align="right"><b>343</b></td>
-<td align="right">427</td>
+<td align="right"><b>345</b></td>
+<td align="right">430</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/n6617x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n6617x/Fortnitebuilds"><b>n6617x/Fortnitebuilds</b></a><br><sub>The largest Fortnite Builds archive.</sub></td>
-<td align="right"><b>343</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">97</td>
 <td>—</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/ooovenenoso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ooovenenoso/BadUSB-GPT"><b>ooovenenoso/BadUSB-GPT</b></a><br><sub>This repo houses Rubber Ducky scripts integrated with OpenAI&#39;s GPT. Designed for ethical hackers and researchers, it me…</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
@@ -455,6 +455,13 @@
 <td align="right">59</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/clawdbrunner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clawdbrunner/openclaw-graphiti-memory"><b>clawdbrunner/openclaw-graphiti-memory</b></a><br><sub>Hybrid memory system for OpenClaw using Graphiti temporal knowledge graph</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">9</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -463,8 +470,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 105 stars; 62 attributed candidates are tracked.
-- 7 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 102 stars; 63 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

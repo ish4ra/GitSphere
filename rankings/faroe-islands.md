@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 04 Dec 2026 | <a href="../data/FO.json">JSON</a> |
+| 🟡 Provisional | **1** | 07 Dec 2026 | <a href="../data/FO.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/kruseio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kruseio/hygg"><b>kruseio/hygg</b></a><br><sub>📚 Simplifying the way you read. Minimalistic Vim-like TUI document reader.</sub></td>
-<td align="right"><b>362</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">17</td>
 <td>Rust</td>
 </tr>
@@ -36,8 +36,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 362 stars; 1 attributed candidates are tracked.
-- 67 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 364 stars; 1 attributed candidates are tracked.
+- 65 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

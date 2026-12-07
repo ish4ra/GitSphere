@@ -72,17 +72,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>Electron-based Stremio desktop client with support for plugins and themes. This is a community project and is not affil…</sub></td>
-<td align="right"><b>919</b></td>
-<td align="right">49</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><img src="https://github.com/0xfff0800.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfff0800/Brute-force-Instagram-2025"><b>0xfff0800/Brute-force-Instagram-2025</b></a><br><sub>Brute force Instagram 2025 insTof 8.4v</sub></td>
 <td align="right"><b>917</b></td>
 <td align="right">224</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>Electron-based Stremio desktop client with support for plugins and themes. This is a community project and is not affil…</sub></td>
+<td align="right"><b>916</b></td>
+<td align="right">50</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTikTok"><b>BandarHL/BHTikTok</b></a><br><sub>An awesome tweak for TikTok!</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">198</td>
 <td>Objective-C</td>
 </tr>
@@ -290,30 +290,30 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/FatoomRe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FatoomRe/Tech-Books"><b>FatoomRe/Tech-Books</b></a><br><sub>This Repository will contain an updated list of Tech books across various fields</sub></td>
-<td align="right"><b>352</b></td>
-<td align="right">107</td>
+<td align="right"><b>353</b></td>
+<td align="right">109</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/SamiEnazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamiEnazi/infamous2-port"><b>SamiEnazi/infamous2-port</b></a><br><sub>inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilat…</sub></td>
+<td align="right"><b>351</b></td>
+<td align="right">12</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/SaudiOpenSourceCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS"><b>SaudiOpenSourceCommunity/SaudiOSS</b></a><br><sub>قائمة بالمشاريع السعودية المفتوحة المصدر</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">83</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/moalamri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moalamri/vscode-inline-fold"><b>moalamri/vscode-inline-fold</b></a><br><sub>A custom decorator that &quot;fold&quot; matching content in single line</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/SamiEnazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamiEnazi/infamous2-port"><b>SamiEnazi/infamous2-port</b></a><br><sub>inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilat…</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">11</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -325,8 +325,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/OthmanAba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OthmanAba/TeamFortress2"><b>OthmanAba/TeamFortress2</b></a><br><sub>TF2 Source Code leaked on 22/4/2020</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">125</td>
+<td align="right"><b>323</b></td>
+<td align="right">126</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -562,17 +562,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/ChenYuHo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYuHo/handwriting.js"><b>ChenYuHo/handwriting.js</b></a><br><sub>A simple API access to the handwriting recognition service of Google IME</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">43</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><img src="https://github.com/rayed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayed/django_crud"><b>rayed/django&#95;crud</b></a><br><sub>Django CRUD Example Apps</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">121</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/ChenYuHo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYuHo/handwriting.js"><b>ChenYuHo/handwriting.js</b></a><br><sub>A simple API access to the handwriting recognition service of Google IME</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">43</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -612,7 +612,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>

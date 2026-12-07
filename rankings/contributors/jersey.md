@@ -44,10 +44,10 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/elhajahmadj"><img src="https://avatars.githubusercontent.com/u/279557787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhajahmadj"><b>ILikeChicken</b></a><br><sub>&#64;elhajahmadj · 2 followers</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">119</td>
+<td align="right"><b>302</b></td>
+<td align="right">131</td>
 <td align="right">58</td>
-<td align="right">65</td>
+<td align="right">66</td>
 <td align="right">42</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 04 Dec 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **38** | 04 Dec 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -108,14 +108,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Login-Page-3"><b>afgprogrammer/Flutter-Login-Page-3</b></a><br><sub>Flutter Beautiful Login Page Design and Animation - day 14</sub></td>
-<td align="right"><b>308</b></td>
+<td align="right"><b>307</b></td>
 <td align="right">80</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/bwhaley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bwhaley/ssmsh"><b>bwhaley/ssmsh</b></a><br><sub>A shell for the EC2 Parameter Store</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">15</td>
 <td>Go</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/alihussainzada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alihussainzada/BugHunterMethodology"><b>alihussainzada/BugHunterMethodology</b></a><br><sub>A comprehensive bug bounty methodology compiled from extensive research, covering web application reconnaissance, check…</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">42</td>
 <td>—</td>
 </tr>
@@ -212,17 +212,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/shayanheidari01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayanheidari01/ShineNETVPN"><b>shayanheidari01/ShineNETVPN</b></a><br><sub>ShineNET - Android Open-Source VPN</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">15</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Photography-Application"><b>afgprogrammer/Flutter-Photography-Application</b></a><br><sub>Flutter Photography Application Design and Animation - day 22</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">20</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/shayanheidari01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayanheidari01/ShineNETVPN"><b>shayanheidari01/ShineNETVPN</b></a><br><sub>ShineNET - Android Open-Source VPN</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">15</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -280,6 +280,13 @@
 <td align="right">27</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/ahmadjoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter"><b>ahmadjoya/typescript-express-mongoose-starter</b></a><br><sub>The TypeScript Express Mongoose Starter is a powerful boilerplate for TypeScript web applications. It combines Express.…</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">31</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -288,8 +295,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 105 stars; 37 attributed candidates are tracked.
-- 80 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 102 stars; 38 attributed candidates are tracked.
+- 74 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

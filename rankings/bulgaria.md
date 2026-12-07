@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/BG.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/BG.json">JSON</a> |
 
 </div>
 
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/uixmat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uixmat/onborda"><b>uixmat/onborda</b></a><br><sub>An onboarding wizard flow / product tour for Next.js animated by framer motion</sub></td>
-<td align="right"><b>1,416</b></td>
+<td align="right"><b>1,417</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
 </tr>
@@ -353,8 +353,8 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mariostoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariostoev/finviz"><b>mariostoev/finviz</b></a><br><sub>Unofficial API for finviz.com</sub></td>
-<td align="right"><b>1,375</b></td>
-<td align="right">301</td>
+<td align="right"><b>1,377</b></td>
+<td align="right">300</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/webpack-library-starter"><b>krasimir/webpack-library-starter</b></a><br><sub>Webpack based boilerplate for producing libraries (Input: ES6, Output: universal library)</sub></td>
 <td align="right"><b>1,344</b></td>
-<td align="right">282</td>
+<td align="right">281</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/metacraft-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metacraft-labs/codetracer"><b>metacraft-labs/codetracer</b></a><br><sub>CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.</sub></td>
-<td align="right"><b>1,312</b></td>
+<td align="right"><b>1,313</b></td>
 <td align="right">27</td>
 <td>Nim</td>
 </tr>
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/kiwitcms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiwitcms/kiwitcms"><b>kiwitcms/kiwitcms</b></a><br><sub>open source test management system with over 2 million downloads!</sub></td>
 <td align="right"><b>1,305</b></td>
-<td align="right">381</td>
+<td align="right">380</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/Get-Things-Done-with-Prompt-Engineering-and-LangChain"><b>curiousily/Get-Things-Done-with-Prompt-Engineering-and-LangChain</b></a><br><sub>LangChain &amp; Prompt Engineering tutorials on Large Language Models (LLMs) such as ChatGPT with custom data. Jupyter note…</sub></td>
-<td align="right"><b>1,259</b></td>
+<td align="right"><b>1,258</b></td>
 <td align="right">373</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -430,8 +430,8 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/101-linux-commands"><b>bobbyiliev/101-linux-commands</b></a><br><sub>101 Linux commands Open-source eBook and CLI tool</sub></td>
-<td align="right"><b>1,214</b></td>
-<td align="right">153</td>
+<td align="right"><b>1,216</b></td>
+<td align="right">154</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/emacs-lisp-style-guide"><b>bbatsov/emacs-lisp-style-guide</b></a><br><sub>A community-driven Emacs Lisp style guide</sub></td>
-<td align="right"><b>1,139</b></td>
+<td align="right"><b>1,140</b></td>
 <td align="right">54</td>
 <td>—</td>
 </tr>
@@ -479,8 +479,8 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/introduction-to-git-and-github-ebook"><b>bobbyiliev/introduction-to-git-and-github-ebook</b></a><br><sub>Free Introduction to Git and GitHub eBook</sub></td>
-<td align="right"><b>1,128</b></td>
-<td align="right">200</td>
+<td align="right"><b>1,129</b></td>
+<td align="right">201</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/zenburn-emacs"><b>bbatsov/zenburn-emacs</b></a><br><sub>The Zenburn colour theme ported to Emacs</sub></td>
-<td align="right"><b>1,086</b></td>
+<td align="right"><b>1,087</b></td>
 <td align="right">265</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -507,28 +507,28 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/dbrizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbrizov/Unity-CharacterController"><b>dbrizov/Unity-CharacterController</b></a><br><sub>Third Person Controller for Unity</sub></td>
-<td align="right"><b>1,078</b></td>
+<td align="right"><b>1,077</b></td>
 <td align="right">146</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/crux"><b>bbatsov/crux</b></a><br><sub>A Collection of Ridiculously Useful eXtensions for Emacs</sub></td>
-<td align="right"><b>1,048</b></td>
+<td align="right"><b>1,049</b></td>
 <td align="right">52</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Whimfoome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Whimfoome/godot-FirstPersonStarter"><b>Whimfoome/godot-FirstPersonStarter</b></a><br><sub>FPS (First Person Shooter) controller template for Godot 4 to give starter content for a new or already existing projec…</sub></td>
-<td align="right"><b>1,042</b></td>
+<td align="right"><b>1,044</b></td>
 <td align="right">66</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ivandokov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivandokov/phockup"><b>ivandokov/phockup</b></a><br><sub>Media sorting tool to organize photos and videos from your camera in folders by year, month and day.</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,018</b></td>
 <td align="right">111</td>
 <td>Python</td>
 </tr>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/dbrizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbrizov/Unity-WaterBuoyancy"><b>dbrizov/Unity-WaterBuoyancy</b></a><br><sub>Water Buoyancy Simulation for Unity</sub></td>
-<td align="right"><b>968</b></td>
+<td align="right"><b>967</b></td>
 <td align="right">124</td>
 <td>C#</td>
 </tr>
@@ -577,8 +577,8 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/dvmarinoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvmarinoff/Auuki"><b>dvmarinoff/Auuki</b></a><br><sub>Indoor Cycling App for Structured Training</sub></td>
-<td align="right"><b>933</b></td>
-<td align="right">178</td>
+<td align="right"><b>934</b></td>
+<td align="right">179</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -591,14 +591,14 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/djlastnight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djlastnight/KeyboardSplitterXbox"><b>djlastnight/KeyboardSplitterXbox</b></a><br><sub>Creates up to 4 virtual xbox 360 controllers and feeds them via one or more keyboards.</sub></td>
-<td align="right"><b>892</b></td>
-<td align="right">72</td>
+<td align="right"><b>894</b></td>
+<td align="right">73</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/solarized-emacs"><b>bbatsov/solarized-emacs</b></a><br><sub>The Solarized colour theme, ported to Emacs.</sub></td>
-<td align="right"><b>861</b></td>
+<td align="right"><b>862</b></td>
 <td align="right">175</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -634,7 +634,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/AsyncTCP"><b>me-no-dev/AsyncTCP</b></a> <sub>archived</sub><br><sub>Async TCP Library for ESP32</sub></td>
 <td align="right"><b>799</b></td>
-<td align="right">490</td>
+<td align="right">491</td>
 <td>C++</td>
 </tr>
 <tr>

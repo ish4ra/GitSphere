@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg</sub></td>
-<td align="right"><b>4,397</b></td>
+<td align="right"><b>4,399</b></td>
 <td align="right">109</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -100,16 +100,16 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/phpcrazy"><img src="https://avatars.githubusercontent.com/u/2139919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpcrazy"><b>THIHA</b></a><br><sub>&#64;phpcrazy</sub></td>
+<td><a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinKhantNaung"><b>Min Khant Naung</b></a><br><sub>&#64;MinKhantNaung</sub></td>
 <td align="right"><b>388</b></td>
-<td align="right">36</td>
+<td align="right">50</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinKhantNaung"><b>Min Khant Naung</b></a><br><sub>&#64;MinKhantNaung</sub></td>
-<td align="right"><b>376</b></td>
-<td align="right">50</td>
+<td><a href="https://github.com/phpcrazy"><img src="https://avatars.githubusercontent.com/u/2139919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpcrazy"><b>THIHA</b></a><br><sub>&#64;phpcrazy</sub></td>
+<td align="right"><b>388</b></td>
+<td align="right">36</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>

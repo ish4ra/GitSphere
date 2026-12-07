@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 04 Dec 2026 | <a href="../data/GT.json">JSON</a> |
+| 🟡 Provisional | **24** | 05 Dec 2026 | <a href="../data/GT.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/docky"><b>josejuanqm/docky</b></a><br><sub>Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quiet…</sub></td>
-<td align="right"><b>1,447</b></td>
-<td align="right">87</td>
+<td align="right"><b>1,448</b></td>
+<td align="right">88</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/pywal16"><b>eylles/pywal16</b></a><br><sub>16 colors fork of pywal</sub></td>
-<td align="right"><b>835</b></td>
+<td align="right"><b>836</b></td>
 <td align="right">54</td>
 <td>Python</td>
 </tr>
@@ -143,8 +143,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/0xdres.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xdres/astro-devosfera"><b>0xdres/astro-devosfera</b></a><br><sub>Astro v7 theme built on AstroPaper. global search, image galleries with lightbox, custom typography, cursor glow effect…</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">34</td>
+<td align="right"><b>195</b></td>
+<td align="right">33</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -198,7 +198,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 24 attributed candidates are tracked.
-- 71 multi-repository owners are queued for expansion.
+- 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

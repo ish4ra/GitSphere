@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Maksbicoin"><img src="https://avatars.githubusercontent.com/u/55776817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maksbicoin"><b>Cryptopunk13(soon1)</b></a><br><sub>&#64;Maksbicoin</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">16</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
@@ -345,16 +345,16 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/whytdan"><img src="https://avatars.githubusercontent.com/u/43886010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whytdan"><b>whytdan</b></a><br><sub>&#64;whytdan</sub></td>
+<td><a href="https://github.com/esen"><img src="https://avatars.githubusercontent.com/u/150481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esen"><b>Esenbek Kydyr uulu</b></a><br><sub>&#64;esen</sub></td>
 <td align="right"><b>47</b></td>
-<td align="right">44</td>
+<td align="right">20</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/esen"><img src="https://avatars.githubusercontent.com/u/150481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esen"><b>Esenbek Kydyr uulu</b></a><br><sub>&#64;esen</sub></td>
+<td><a href="https://github.com/whytdan"><img src="https://avatars.githubusercontent.com/u/43886010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whytdan"><b>Aktan Rysaliev</b></a><br><sub>&#64;whytdan</sub></td>
 <td align="right"><b>47</b></td>
-<td align="right">20</td>
+<td align="right">1</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>

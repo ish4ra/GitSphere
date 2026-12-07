@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 04 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **44** | 04 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kostafey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kostafey/ejc-sql"><b>kostafey/ejc-sql</b></a><br><sub>Emacs SQL client uses Clojure JDBC.</sub></td>
-<td align="right"><b>321</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">37</td>
 <td>Clojure</td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/goshi-goruma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goshi-goruma/charybdis"><b>goshi-goruma/charybdis</b></a><br><sub>Rust ORM for ScyllaDB and Apache Cassandra</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">13</td>
 <td>Rust</td>
 </tr>
@@ -315,6 +315,20 @@
 <td align="right">18</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/mikha-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikha-dev/mt4-websockets"><b>mikha-dev/mt4-websockets</b></a><br><sub>Turns Metatrader4/MetaTrader5 into web socket client</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">64</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/mikha-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikha-dev/mt5-rest"><b>mikha-dev/mt5-rest</b></a><br><sub>Turns Metatrader5 into REST API server.</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">36</td>
+<td>MQL5</td>
+</tr>
 </tbody>
 </table>
 
@@ -323,7 +337,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 42 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 100 stars; 44 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 04 Dec 2026 | <a href="../data/LR.json">JSON</a> |
+| 🟡 Provisional | **4** | 06 Dec 2026 | <a href="../data/LR.json">JSON</a> |
 
 </div>
 
@@ -23,17 +23,17 @@
 <tbody>
 <tr>
 <td align="right">1</td>
+<td><img src="https://github.com/JimmyLiang-lzm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JimmyLiang-lzm/biliDownloader_GUI"><b>JimmyLiang-lzm/biliDownloader&#95;GUI</b></a><br><sub>B站视频下载程序，BiliBili视频下载器，支持下载B站视频、交互\互动视频，支持下载区域限制视频资源。Bili Downloader GUI Program for Stable.😊</sub></td>
+<td align="right"><b>867</b></td>
+<td align="right">73</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">2</td>
 <td><img src="https://github.com/livingstyleguide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/livingstyleguide/livingstyleguide"><b>livingstyleguide/livingstyleguide</b></a><br><sub>Easily create front-end style guides with Markdown and Sass/SCSS.</sub></td>
 <td align="right"><b>866</b></td>
 <td align="right">81</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">2</td>
-<td><img src="https://github.com/JimmyLiang-lzm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JimmyLiang-lzm/biliDownloader_GUI"><b>JimmyLiang-lzm/biliDownloader&#95;GUI</b></a><br><sub>B站视频下载程序，BiliBili视频下载器，支持下载B站视频、交互\互动视频，支持下载区域限制视频资源。Bili Downloader GUI Program for Stable.😊</sub></td>
-<td align="right"><b>866</b></td>
-<td align="right">73</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ryanmsartor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ryanmsartor/RGXX-Custom-MinUI-Paks"><b>ryanmsartor/RGXX-Custom-MinUI-Paks</b></a><br><sub>A collection of mods for MinUI and the stock OS for Anbernic H700 devices</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
@@ -57,8 +57,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 4 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 102 stars; 4 attributed candidates are tracked.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 42 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

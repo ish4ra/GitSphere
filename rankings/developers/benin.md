@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 30 Nov 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
+| 🟡 Provisional | **22** | 01 Dec 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
 
 </div>
 
@@ -30,22 +30,22 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/yusions"><img src="https://avatars.githubusercontent.com/u/223691277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusions"><b>not very active rn</b></a><br><sub>&#64;yusions</sub></td>
-<td align="right"><b>588</b></td>
+<td><a href="https://github.com/yusions"><img src="https://avatars.githubusercontent.com/u/223691277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusions"><b>yusions</b></a><br><sub>&#64;yusions</sub></td>
+<td align="right"><b>611</b></td>
 <td align="right">1</td>
 <td><sub>・・・・・ hi im ley / cinna / holli</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/rakviyem"><img src="https://avatars.githubusercontent.com/u/205751150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakviyem"><b>the entity&#39;s #1 fan</b></a><br><sub>&#64;rakviyem</sub></td>
-<td align="right"><b>468</b></td>
+<td><a href="https://github.com/rakviyem"><img src="https://avatars.githubusercontent.com/u/205751150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakviyem"><b>probably a starscream fan</b></a><br><sub>&#64;rakviyem</sub></td>
+<td align="right"><b>476</b></td>
 <td align="right">1</td>
-<td><sub>almost always (semi) near the bakery.</sub></td>
+<td><sub>always (semi) near the bakery or the transforme…</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/AvineDev"><img src="https://avatars.githubusercontent.com/u/133253126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AvineDev"><b>Avine Dev</b></a><br><sub>&#64;AvineDev</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">8</td>
 <td><sub>Benin</sub></td>
 </tr>

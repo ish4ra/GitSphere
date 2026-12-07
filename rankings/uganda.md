@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 04 Dec 2026 | <a href="../data/UG.json">JSON</a> |
+| 🟡 Provisional | **22** | 04 Dec 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/grit"><b>MUKE-coder/grit</b></a><br><sub>The Laravel + Filament experience for Go and React. One command scaffolds a production-ready monorepo (API, web, admin,…</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">25</td>
 <td>Go</td>
 </tr>
@@ -107,17 +107,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/mtvbrianking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtvbrianking/laravel-mtn-momo"><b>mtvbrianking/laravel-mtn-momo</b></a><br><sub>Laravel MTN Mobile Money Integration</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">50</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/TimothyMeadows.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore"><b>TimothyMeadows/reCAPTCHA.AspNetCore</b></a><br><sub>Google reCAPTCHA v2/v3 for .NET Core 3.x</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">50</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><img src="https://github.com/mtvbrianking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtvbrianking/laravel-mtn-momo"><b>mtvbrianking/laravel-mtn-momo</b></a><br><sub>Laravel MTN Mobile Money Integration</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">50</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -168,6 +168,13 @@
 <td align="right">34</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/baliksjosay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baliksjosay/audio_recogition_system"><b>baliksjosay/audio&#95;recogition&#95;system</b></a><br><sub>An audio recognition system</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,8 +183,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 110 stars; 21 attributed candidates are tracked.
-- 79 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 100 stars; 22 attributed candidates are tracked.
+- 72 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

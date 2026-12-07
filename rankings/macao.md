@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 04 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **39** | 04 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/VLA-Handbook"><b>sou350121/VLA-Handbook</b></a><br><sub>本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战</sub></td>
-<td align="right"><b>811</b></td>
-<td align="right">49</td>
+<td align="right"><b>814</b></td>
+<td align="right">50</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/speedtest.net-CN-ID"><b>spiritLHLS/speedtest.net-CN-ID</b></a><br><sub>speedtest.net部分地区的测速节点合集(数据每天更新一次)</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/Active-SLAM-Paper-List"><b>DoongLi/Active-SLAM-Paper-List</b></a><br><sub>This repository primarily organizes papers, code, and other relevant materials related to Active SLAM and Robotic Explo…</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">20</td>
 <td>—</td>
 </tr>
@@ -163,31 +163,31 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/JacksonTai2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacksonTai2007/cc-unlock"><b>JacksonTai2007/cc-unlock</b></a></td>
+<td align="right"><b>178</b></td>
+<td align="right">24</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/dainachiba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dainachiba/RiichiBooks"><b>dainachiba/RiichiBooks</b></a><br><sub>A book on riichi mahjong strategies</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">18</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">22</td>
-<td><img src="https://github.com/JacksonTai2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacksonTai2007/cc-unlock"><b>JacksonTai2007/cc-unlock</b></a></td>
-<td align="right"><b>170</b></td>
 <td align="right">23</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/Awesome-Scene-Change-Detection"><b>DoongLi/Awesome-Scene-Change-Detection</b></a><br><sub>This repo contains a curative list of scene change detection(SCD), including papers, videos, codes, and related website…</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">11</td>
+<td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/yczhou001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM"><b>yczhou001/Awesome-Diffusion-LLM</b></a><br><sub>paper list, tutorial, and nano code snippet for Diffusion Large Language Models.</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">16</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/Awesome-Scene-Change-Detection"><b>DoongLi/Awesome-Scene-Change-Detection</b></a><br><sub>This repo contains a curative list of scene change detection(SCD), including papers, videos, codes, and related website…</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">11</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -287,6 +287,13 @@
 <td align="right">13</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/DSYZayn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSYZayn/gopeed-extension-huggingface"><b>DSYZayn/gopeed-extension-huggingface</b></a><br><sub>A gopeed-extension for downloading models and datasets from huggingface, hf-mirror and modelscope. Huggingface download</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -295,7 +302,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 105 stars; 38 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 99 stars; 39 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

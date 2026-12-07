@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/AsmResolver"><b>Washi1337/AsmResolver</b></a><br><sub>A library for creating, reading and editing PE files and .NET modules.</sub></td>
-<td align="right"><b>1,142</b></td>
+<td align="right"><b>1,143</b></td>
 <td align="right">158</td>
 <td>C#</td>
 </tr>
@@ -123,20 +123,20 @@
 <td align="right">15</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/image-template"><b>ublue-os/image-template</b></a><br><sub>Build your own custom Universal Blue Image!</sub></td>
 <td align="right"><b>904</b></td>
-<td align="right">193</td>
+<td align="right">192</td>
 <td>Just</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/state-machines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/state-machines/state_machines"><b>state-machines/state&#95;machines</b></a><br><sub>Adds support for creating state machines for attributes on any Ruby class</sub></td>
-<td align="right"><b>871</b></td>
+<td align="right"><b>870</b></td>
 <td align="right">101</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/aurora"><b>ublue-os/aurora</b></a><br><sub>The ultimate productivity workstation</sub></td>
-<td align="right"><b>850</b></td>
+<td align="right"><b>852</b></td>
 <td align="right">71</td>
 <td>Shell</td>
 </tr>
@@ -256,7 +256,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/MarlinDocumentation"><b>MarlinFirmware/MarlinDocumentation</b></a><br><sub>Marlin Firmware Documentation Project</sub></td>
 <td align="right"><b>407</b></td>
-<td align="right">871</td>
+<td align="right">872</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -269,21 +269,21 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/tuppr"><b>home-operations/tuppr</b></a><br><sub>Kubernetes controller to upgrade Talos and Kubernetes</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite-dx"><b>ublue-os/bazzite-dx</b></a> <sub>archived</sub><br><sub>The Bazzite Developer Experience</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">57</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/tinybits"><b>r-lyeh/tinybits</b></a><br><sub>Tiny bits and useful snippets that I keep using everywhere (C, C++)</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>333</b></td>
 <td align="right">27</td>
 <td>C</td>
 </tr>
@@ -311,8 +311,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/ghidra-nativeaot"><b>Washi1337/ghidra-nativeaot</b></a><br><sub>Ghidra .NET Native AOT Analyzer Plugin</sub></td>
-<td align="right"><b>297</b></td>
-<td align="right">50</td>
+<td align="right"><b>298</b></td>
+<td align="right">51</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -472,7 +472,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/moneropay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneropay/moneropay"><b>moneropay/moneropay</b></a><br><sub>Standalone Monero payment processor for incoming and outgoing transactions.</sub></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">14</td>
 <td>Go</td>
 </tr>
@@ -541,17 +541,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/bootcrew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bootcrew/mono"><b>bootcrew/mono</b></a><br><sub>Mono repository for all bootcrew images</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">23</td>
+<td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/sketch-icons"><b>nvk/sketch-icons</b></a><br><sub>All kinds of icons</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">15</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/bootcrew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bootcrew/mono"><b>bootcrew/mono</b></a><br><sub>Mono repository for all bootcrew images</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">23</td>
-<td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 104 stars; 102 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 104 stars; 105 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 04 Dec 2026 | <a href="../data/PY.json">JSON</a> |
+| 🟡 Provisional | **33** | 04 Dec 2026 | <a href="../data/PY.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/Super-Blur"><b>PavelDoGreat/Super-Blur</b></a><br><sub>Screen and UI gaussian blur for Unity</sub></td>
-<td align="right"><b>1,076</b></td>
+<td align="right"><b>1,075</b></td>
 <td align="right">110</td>
 <td>HLSL</td>
 </tr>
@@ -80,15 +80,15 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/pwh-pwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwh-pwh/douyinVd"><b>pwh-pwh/douyinVd</b></a><br><sub>基于deno的抖音视频图文无水印下载，支持cf worker,vercel,deno deploy,docker部署</sub></td>
-<td align="right"><b>378</b></td>
-<td align="right">201</td>
+<td align="right"><b>380</b></td>
+<td align="right">202</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/joeVenner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joeVenner/FaceRecognition-GUI-APP"><b>joeVenner/FaceRecognition-GUI-APP</b></a><br><sub>&#91;06/2020&#93; A very Simple GUI APP for Face Detection and Recognition</sub></td>
 <td align="right"><b>297</b></td>
-<td align="right">140</td>
+<td align="right">139</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/Gameeky"><b>tchx84/Gameeky</b></a><br><sub>Play, create and learn</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
@@ -245,6 +245,13 @@
 <td align="right">11</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/pwh-pwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwh-pwh/fuck_shake"><b>pwh-pwh/fuck&#95;shake</b></a><br><sub>屏蔽摇一摇广告</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">4</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -253,8 +260,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 104 stars; 32 attributed candidates are tracked.
-- 30 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 101 stars; 33 attributed candidates are tracked.
+- 21 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

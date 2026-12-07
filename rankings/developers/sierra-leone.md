@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/SaiduDev"><img src="https://avatars.githubusercontent.com/u/191396136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaiduDev"><b>Saidu Mohamed Koroma</b></a><br><sub>&#64;SaiduDev</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><sub>Freetown Sierra Leone</sub></td>
 </tr>
 <tr>
@@ -1068,7 +1068,7 @@
 <td align="right">150</td>
 <td><a href="https://github.com/ElktrumElk"><img src="https://avatars.githubusercontent.com/u/131537619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElktrumElk"><b>Elktrum Elk</b></a><br><sub>&#64;ElktrumElk</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Regent, Freetown, Sierra Leone.</sub></td>
 </tr>
 <tr>

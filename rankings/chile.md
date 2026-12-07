@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -87,14 +87,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/alexeyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyw/lot-map"><b>alexeyw/lot-map</b></a><br><sub>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks,…</sub></td>
-<td align="right"><b>1,246</b></td>
-<td align="right">134</td>
+<td align="right"><b>1,269</b></td>
+<td align="right">137</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TriForceX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriForceX/MiyooCFW"><b>TriForceX/MiyooCFW</b></a><br><sub>Custom firmware source code and resources for BittBoy, PocketGo, PowKiddy V90-Q90-Q20 and third party handheld consoles</sub></td>
-<td align="right"><b>1,232</b></td>
+<td align="right"><b>1,231</b></td>
 <td align="right">119</td>
 <td>—</td>
 </tr>
@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/rvera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rvera/image-picker"><b>rvera/image-picker</b></a><br><sub>Image Picker is a simple jQuery plugin that transforms a select element into a more user friendly graphical interface.</sub></td>
 <td align="right"><b>897</b></td>
-<td align="right">210</td>
+<td align="right">209</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/jsgrrchg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsgrrchg/NeverWrite"><b>jsgrrchg/NeverWrite</b></a><br><sub>Your ultimate agentic markdown workspace</sub></td>
-<td align="right"><b>807</b></td>
+<td align="right"><b>810</b></td>
 <td align="right">75</td>
 <td>TypeScript</td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/CoffeSiberian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoffeSiberian/truck-tools"><b>CoffeSiberian/truck-tools</b></a><br><sub>Edit your saves game in Euro Truck Simulator 2 and American Truck Simulator with this simple Desktop App</sub></td>
-<td align="right"><b>381</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
@@ -493,28 +493,28 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/oxfist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oxfist/night-owl.nvim"><b>oxfist/night-owl.nvim</b></a><br><sub>🦉 🌌 Night Owl colorscheme implementation for Neovim with support for Treesitter and semantic tokens</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">32</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/LibTerm-Packages"><b>ColdGrub1384/LibTerm-Packages</b></a><br><sub>A repo where put Python scripts installable in LibTerm</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">87</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><img src="https://github.com/vinavfx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinavfx/ComfyUI-for-Nuke"><b>vinavfx/ComfyUI-for-Nuke</b></a><br><sub>API to be able to use ComfyUI nodes within nuke, only using the ComfyUI server</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">70</td>
+<td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/LibTerm-Packages"><b>ColdGrub1384/LibTerm-Packages</b></a><br><sub>A repo where put Python scripts installable in LibTerm</sub></td>
+<td align="right"><b>348</b></td>
+<td align="right">87</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">71</td>
 <td><img src="https://github.com/Mjrovai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mjrovai/XIAO-ESP32S3-Sense"><b>Mjrovai/XIAO-ESP32S3-Sense</b></a><br><sub>Seeed Studio XIAO ESP32S3 Sense integrates a camera sensor, digital microphone, and SD card support. Combining embedded…</sub></td>
-<td align="right"><b>344</b></td>
+<td align="right"><b>345</b></td>
 <td align="right">59</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -548,17 +548,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
+<td align="right"><b>324</b></td>
+<td align="right">53</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/rgcl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rgcl/jsonpack"><b>rgcl/jsonpack</b></a><br><sub>A compression algorithm for JSON</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">52</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -569,43 +569,43 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>837 CLI commands. Multi-operator C2. 153 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + bu…</sub></td>
+<td align="right"><b>309</b></td>
+<td align="right">66</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/gepd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gepd/Deviot"><b>gepd/Deviot</b></a><br><sub>Sublime Text plugin for IoT development based in PlatformIO ecosystem (Arduino IDE)</sub></td>
 <td align="right"><b>309</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
+<td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/dinorip"><b>maria-rcks/dinorip</b></a><br><sub>Free &amp; Open Source Texture Ripper</sub></td>
+<td align="right"><b>309</b></td>
+<td align="right">11</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/jakeajames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jakeajames/rootlessJB"><b>jakeajames/rootlessJB</b></a></td>
 <td align="right"><b>308</b></td>
 <td align="right">78</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/dinorip"><b>maria-rcks/dinorip</b></a><br><sub>Free &amp; Open Source Texture Ripper</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">11</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>837 CLI commands. Multi-operator C2. 153 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + bu…</sub></td>
-<td align="right"><b>307</b></td>
-<td align="right">66</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">83</td>
 <td><img src="https://github.com/FxxMorgan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxxMorgan/anime1v-api"><b>FxxMorgan/anime1v-api</b></a><br><sub>Sistema de API para scraping de anime desde AnimeAV1.com totalmente open source, de fans para fans.</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">56</td>
+<td align="right"><b>307</b></td>
+<td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/bidah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bidah/react-native-vercel-ai"><b>bidah/react-native-vercel-ai</b></a><br><sub>🤖 ⚛️ Run Vercel AI package on React Native and Expo universal native apps (Mobile and web)</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>

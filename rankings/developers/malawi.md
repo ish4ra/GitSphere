@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Marhardal"><img src="https://avatars.githubusercontent.com/u/114500768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marhardal"><b>Martin Harawa</b></a><br><sub>&#64;Marhardal</sub></td>
-<td align="right"><b>562</b></td>
-<td align="right">23</td>
+<td align="right"><b>563</b></td>
+<td align="right">24</td>
 <td><sub>Lilongwe Malaŵi</sub></td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/JimmyXtesla"><img src="https://avatars.githubusercontent.com/u/152719966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyXtesla"><b>Jimmy Banda</b></a><br><sub>&#64;JimmyXtesla</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">41</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
@@ -317,17 +317,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/zikani"><img src="https://avatars.githubusercontent.com/u/46520540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zikani"><b>Zikani singini</b></a><br><sub>&#64;zikani</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">20</td>
+<td><sub>Malawi, Mzuzu</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/Steven-Nanga"><img src="https://avatars.githubusercontent.com/u/54678999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Steven-Nanga"><b>Steven Nanga</b></a><br><sub>&#64;Steven-Nanga</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">18</td>
 <td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/zikani"><img src="https://avatars.githubusercontent.com/u/46520540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zikani"><b>Zikani singini</b></a><br><sub>&#64;zikani</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">20</td>
-<td><sub>Malawi, Mzuzu</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

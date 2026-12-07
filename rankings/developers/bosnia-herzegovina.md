@@ -2510,7 +2510,7 @@
 <td align="right">356</td>
 <td><a href="https://github.com/EmanHrustemovic"><img src="https://avatars.githubusercontent.com/u/116671880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmanHrustemovic"><b>Eman Hrustemovic</b></a><br><sub>&#64;EmanHrustemovic</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
