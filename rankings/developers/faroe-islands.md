@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **120** | 28 Nov 2026 | <a href="../../data/developers/FO.json">JSON</a> |
+| 🟡 Provisional | **120** | 29 Nov 2026 | <a href="../../data/developers/FO.json">JSON</a> |
 
 </div>
 
@@ -163,30 +163,30 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/MiguelCard0so"><img src="https://avatars.githubusercontent.com/u/131684593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelCard0so"><b>MiguelCard0so</b></a><br><sub>&#64;MiguelCard0so</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">6</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/mashema"><img src="https://avatars.githubusercontent.com/u/2392231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mashema"><b>John Eyðstein Johannesen</b></a><br><sub>&#64;mashema</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">37</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/MaterBater"><img src="https://avatars.githubusercontent.com/u/100362062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaterBater"><b>Mater</b></a><br><sub>&#64;MaterBater</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">9</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/OddmarDam"><img src="https://avatars.githubusercontent.com/u/4441007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OddmarDam"><b>Oddmar Dam</b></a><br><sub>&#64;OddmarDam</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">7</td>
+<td align="right">9</td>
+<td><sub>Faroe Islands</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/MiguelCard0so"><img src="https://avatars.githubusercontent.com/u/131684593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelCard0so"><b>MiguelCard0so</b></a><br><sub>&#64;MiguelCard0so</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">6</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>

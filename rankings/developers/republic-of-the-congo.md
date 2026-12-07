@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **345** | 28 Nov 2026 | <a href="../../data/developers/CG.json">JSON</a> |
+| 🟡 Provisional | **345** | 29 Nov 2026 | <a href="../../data/developers/CG.json">JSON</a> |
 
 </div>
 

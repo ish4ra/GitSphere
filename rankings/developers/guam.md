@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **180** | 28 Nov 2026 | <a href="../../data/developers/GU.json">JSON</a> |
+| 🟡 Provisional | **180** | 29 Nov 2026 | <a href="../../data/developers/GU.json">JSON</a> |
 
 </div>
 
@@ -100,31 +100,31 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/nanodavinci"><img src="https://avatars.githubusercontent.com/u/115047648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nanodavinci"><b>leo</b></a><br><sub>&#64;nanodavinci</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">2</td>
+<td><sub>Hagåtña, Guam</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/cthulhu-uu"><img src="https://avatars.githubusercontent.com/u/38203673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cthulhu-uu"><b>Sky Resendez</b></a><br><sub>&#64;cthulhu-uu</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">41</td>
 <td><sub>Tamuning, Guam</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/GregoryRHart"><img src="https://avatars.githubusercontent.com/u/14315320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GregoryRHart"><b>Gregory R Hart</b></a><br><sub>&#64;GregoryRHart</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">13</td>
 <td><sub>Mangilao, GU</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/laluis1"><img src="https://avatars.githubusercontent.com/u/8938519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laluis1"><b>laluis1</b></a><br><sub>&#64;laluis1</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">10</td>
 <td><sub>Guam</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/nanodavinci"><img src="https://avatars.githubusercontent.com/u/115047648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nanodavinci"><b>leo</b></a><br><sub>&#64;nanodavinci</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td><sub>Hagåtña, Guam</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **395** | 28 Nov 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
+| 🟡 Provisional | **395** | 29 Nov 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
 
 </div>
 
@@ -121,17 +121,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/r4sas"><img src="https://avatars.githubusercontent.com/u/7023612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r4sas"><b>R4SAS</b></a><br><sub>&#64;r4sas</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">54</td>
-<td><sub>Vostok Station, Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/pkasila"><img src="https://avatars.githubusercontent.com/u/17158860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkasila"><b>Pavel Kasila</b></a><br><sub>&#64;pkasila</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">50</td>
 <td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/r4sas"><img src="https://avatars.githubusercontent.com/u/7023612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r4sas"><b>R4SAS</b></a><br><sub>&#64;r4sas</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">54</td>
+<td><sub>Vostok Station, Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>

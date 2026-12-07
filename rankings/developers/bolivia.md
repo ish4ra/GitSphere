@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **409** | 28 Nov 2026 | <a href="../../data/developers/BO.json">JSON</a> |
+| 🟡 Provisional | **409** | 29 Nov 2026 | <a href="../../data/developers/BO.json">JSON</a> |
 
 </div>
 
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/FernandoVCG33"><img src="https://avatars.githubusercontent.com/u/197964541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FernandoVCG33"><b>Fernando Vidal Catacora Gonzales</b></a><br><sub>&#64;FernandoVCG33</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">25</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -282,24 +282,24 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/hrnn"><img src="https://avatars.githubusercontent.com/u/854676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrnn"><b>Hernan Payrumani</b></a><br><sub>&#64;hrnn</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">23</td>
+<td><sub>La Paz, Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/cchura94"><img src="https://avatars.githubusercontent.com/u/15663327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cchura94"><b>Cristian Chura Poma</b></a><br><sub>&#64;cchura94</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">477</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/cr0wg4n"><img src="https://avatars.githubusercontent.com/u/14966182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cr0wg4n"><b>Mauricio Matias C.</b></a><br><sub>&#64;cr0wg4n</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">119</td>
 <td><sub>Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/hrnn"><img src="https://avatars.githubusercontent.com/u/854676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrnn"><b>Hernan Payrumani</b></a><br><sub>&#64;hrnn</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">23</td>
-<td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/0xsissN"><img src="https://avatars.githubusercontent.com/u/100359738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xsissN"><b>Nicolas Sivila</b></a><br><sub>&#64;0xsissN</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>

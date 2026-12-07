@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **59** | 04 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **62** | 04 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -434,6 +434,27 @@
 <td align="right">30</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/DEFCON25_PS_Workshop"><b>darkoperator/DEFCON25&#95;PS&#95;Workshop</b></a><br><sub>Materials of Workshop presented at DEFCON 25</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">39</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/wildcard"><b>EsotericSoftware/wildcard</b></a><br><sub>Efficient file system pattern matching in Java</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">21</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/sontek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sontek/pyramid_celery"><b>sontek/pyramid&#95;celery</b></a><br><sub>Pyramid configuration with celery integration. Allows you to use pyramid .ini files to configure celery and have your p…</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">59</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -442,8 +463,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 108 stars; 59 attributed candidates are tracked.
-- 14 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 105 stars; 62 attributed candidates are tracked.
+- 7 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

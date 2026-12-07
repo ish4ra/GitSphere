@@ -5,7 +5,7 @@
 "country": {"code":"SE","name":"Sweden","slug":"sweden"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":3995,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":131,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":176,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":3995,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":124,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":176,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNTExMTgyMQ==","name":"grafana","nameWithOwner":"grafana/grafana","url":"https://github.com/grafana/grafana","description":"The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elastic…","stars":78463,"forks":15084,"primaryLanguage":"Go","license":{"spdxId":"AGPL-3.0"},"createdAt":"2013-12-11T15:59:56Z","pushedAt":"2026-12-05T18:55:20Z","archived":false,"owner":{"login":"grafana","name":"Grafana Labs","type":"Organization","url":"https://github.com/grafana","location":"Sweden","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxODYxNDU4","name":"reveal.js","nameWithOwner":"hakimel/reveal.js","url":"https://github.com/hakimel/reveal.js","description":"The HTML Presentation Framework","stars":72703,"forks":17008,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2011-06-07T18:54:22Z","pushedAt":"2026-09-30T19:38:13Z","archived":false,"owner":{"login":"hakimel","name":"Hakim El Hattab","type":"User","url":"https://github.com/hakimel","location":"Sweden","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk4NTk4Mzg4OA==","name":"theBeamBook","nameWithOwner":"happi/theBeamBook","url":"https://github.com/happi/theBeamBook","description":"A description of the Erlang Runtime System ERTS and the virtual Machine BEAM.","stars":4116,"forks":267,"primaryLanguage":"Erlang","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-03-23T18:25:31Z","pushedAt":"2026-09-25T20:09:06Z","archived":false,"owner":{"login":"happi","name":"Erik Stenman","type":"User","url":"https://github.com/happi","location":"Stockholm, Sweden","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk5ODk3OTcyMA==","name":"kafkajs","nameWithOwner":"tulios/kafkajs","url":"https://github.com/tulios/kafkajs","description":"A modern Apache Kafka client for node.js","stars":3995,"forks":607,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-08-01T08:44:12Z","pushedAt":"2024-08-02T21:32:46Z","archived":false,"owner":{"login":"tulios","name":"Túlio Ornelas","type":"User","url":"https://github.com/tulios","location":"Stockholm, Sweden","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "016822bb464385a5",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "e24a44968ce3c360",
+"updatedAt": "2026-12-07T02:34:48.804Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T02:34:48.804Z"
 }

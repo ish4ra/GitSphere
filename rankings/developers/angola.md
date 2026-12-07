@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 28 Nov 2026 | <a href="../../data/developers/AO.json">JSON</a> |
+| 🟡 Provisional | **401** | 29 Nov 2026 | <a href="../../data/developers/AO.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/ismaely"><img src="https://avatars.githubusercontent.com/u/14112690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismaely"><b>Gunza Ismael</b></a><br><sub>&#64;ismaely</sub></td>
-<td align="right"><b>1,097</b></td>
+<td align="right"><b>1,102</b></td>
 <td align="right">29</td>
 <td><sub>Luanda - Angola</sub></td>
 </tr>
@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><a href="https://github.com/AngoCredit"><img src="https://avatars.githubusercontent.com/u/265755365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngoCredit"><b>Geral Bytekwanza</b></a><br><sub>&#64;AngoCredit</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>

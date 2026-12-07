@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **483** | 28 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
+| 🟡 Provisional | **483** | 29 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
 
 </div>
 
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/sidahmed-faisal"><img src="https://avatars.githubusercontent.com/u/83870963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidahmed-faisal"><b>Sidahmed</b></a><br><sub>&#64;sidahmed-faisal</sub></td>
-<td align="right"><b>25</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">54</td>
 <td><sub>Khartoum-Sudan</sub></td>
 </tr>
@@ -585,7 +585,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/3bdalla3adil"><img src="https://avatars.githubusercontent.com/u/40760181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3bdalla3adil"><b>abdulla bashir</b></a><br><sub>&#64;3bdalla3adil</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>

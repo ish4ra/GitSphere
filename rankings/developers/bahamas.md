@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 28 Nov 2026 | <a href="../../data/developers/BS.json">JSON</a> |
+| 🟡 Provisional | **405** | 29 Nov 2026 | <a href="../../data/developers/BS.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/btcwoot"><img src="https://avatars.githubusercontent.com/u/221912156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/btcwoot"><b>btcwoot</b></a><br><sub>&#64;btcwoot</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">10</td>
 <td><sub>bahamas</sub></td>
 </tr>

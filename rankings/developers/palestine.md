@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **415** | 28 Nov 2026 | <a href="../../data/developers/PS.json">JSON</a> |
+| 🟡 Provisional | **415** | 29 Nov 2026 | <a href="../../data/developers/PS.json">JSON</a> |
 
 </div>
 
@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/sondosaabed"><img src="https://avatars.githubusercontent.com/u/65151701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondosaabed"><b>Sondos Ahmad Aabed</b></a><br><sub>&#64;sondosaabed</sub></td>
-<td align="right"><b>812</b></td>
+<td align="right"><b>813</b></td>
 <td align="right">127</td>
 <td><sub>Code for Palestine, Al-Bireh</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/heba-mustafa59"><img src="https://avatars.githubusercontent.com/u/163648306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heba-mustafa59"><b>Heba Jalil ☆</b></a><br><sub>&#64;heba-mustafa59</sub></td>
-<td align="right"><b>637</b></td>
+<td align="right"><b>638</b></td>
 <td align="right">59</td>
 <td><sub>𝐒𝐚𝐥𝐟𝐢𝐭&#95;𝐏𝐚𝐥𝐞𝐬𝐭𝐢𝐧𝐞</sub></td>
 </tr>

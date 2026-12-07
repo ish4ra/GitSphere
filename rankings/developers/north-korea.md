@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **443** | 28 Nov 2026 | <a href="../../data/developers/KP.json">JSON</a> |
+| 🟡 Provisional | **443** | 29 Nov 2026 | <a href="../../data/developers/KP.json">JSON</a> |
 
 </div>
 
@@ -877,28 +877,28 @@
 </tr>
 <tr>
 <td align="right">123</td>
-<td><a href="https://github.com/Geistica"><img src="https://avatars.githubusercontent.com/u/13349806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geistica"><b>Samuel Senn</b></a><br><sub>&#64;Geistica</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>North Korea</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
 <td><a href="https://github.com/HuohuoPlaysOpenBSD"><img src="https://avatars.githubusercontent.com/u/257055228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HuohuoPlaysOpenBSD"><b>HuohuoPlaysBSD</b></a><br><sub>&#64;HuohuoPlaysOpenBSD</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Pyongyang, North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">124</td>
 <td><a href="https://github.com/toastminer"><img src="https://avatars.githubusercontent.com/u/153341545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toastminer"><b>toastminer</b></a><br><sub>&#64;toastminer</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Pyongyang General Hospital, 2QHC+FWF, Pyongyang…</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">125</td>
 <td><a href="https://github.com/chotipats2092002"><img src="https://avatars.githubusercontent.com/u/94888395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chotipats2092002"><b>Chotipat&#95;Srisawangpanyakul</b></a><br><sub>&#64;chotipats2092002</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">3</td>
+<td><sub>North Korea</sub></td>
+</tr>
+<tr>
+<td align="right">126</td>
+<td><a href="https://github.com/Geistica"><img src="https://avatars.githubusercontent.com/u/13349806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geistica"><b>Tpghost</b></a><br><sub>&#64;Geistica</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>North Korea</sub></td>

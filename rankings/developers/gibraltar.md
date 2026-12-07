@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **272** | 28 Nov 2026 | <a href="../../data/developers/GI.json">JSON</a> |
+| 🟡 Provisional | **272** | 29 Nov 2026 | <a href="../../data/developers/GI.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/miohtama"><img src="https://avatars.githubusercontent.com/u/49922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miohtama"><b>Mikko Ohtamaa</b></a><br><sub>&#64;miohtama</sub></td>
-<td align="right"><b>573</b></td>
+<td align="right"><b>574</b></td>
 <td align="right">356</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
@@ -205,51 +205,51 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/ernestojpg"><img src="https://avatars.githubusercontent.com/u/2565383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestojpg"><b>Ernesto J. Perez Garcia</b></a><br><sub>&#64;ernestojpg</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">13</td>
-<td><sub>Gibraltar</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/dutchn0mad"><img src="https://avatars.githubusercontent.com/u/8864052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dutchn0mad"><b>PJ</b></a><br><sub>&#64;dutchn0mad</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">7</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/leighadnett"><img src="https://avatars.githubusercontent.com/u/221542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leighadnett"><b>Leigh Adnett</b></a><br><sub>&#64;leighadnett</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/unigib"><img src="https://avatars.githubusercontent.com/u/229180236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unigib"><b>University of Gibraltar</b></a><br><sub>&#64;unigib</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">96</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/llmora"><img src="https://avatars.githubusercontent.com/u/5354429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llmora"><b>Lluis Mora</b></a><br><sub>&#64;llmora</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">23</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/sproates"><img src="https://avatars.githubusercontent.com/u/218187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sproates"><b>sproates</b></a><br><sub>&#64;sproates</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">23</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/psamagal"><img src="https://avatars.githubusercontent.com/u/2006092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psamagal"><b>Paulo Sérgio Magalhães</b></a><br><sub>&#64;psamagal</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">19</td>
+<td><sub>Gibraltar</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/ernestojpg"><img src="https://avatars.githubusercontent.com/u/2565383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestojpg"><b>Ernesto J. Perez Garcia</b></a><br><sub>&#64;ernestojpg</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">13</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>

@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **55** | 24 Nov 2026 | <a href="../../data/contributors/AX.json">JSON</a> |
+| 🟡 Provisional | **55** | 26 Nov 2026 | <a href="../../data/contributors/AX.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>29 Nov 2025</b> to <b>29 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>07 Dec 2025</b> to <b>07 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/TestingWithEdd"><img src="https://avatars.githubusercontent.com/u/174048667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TestingWithEdd"><b>TestingWithEdd</b></a><br><sub>&#64;TestingWithEdd · 0 followers</sub></td>
-<td align="right"><b>7,768</b></td>
-<td align="right">7,768</td>
+<td align="right"><b>7,330</b></td>
+<td align="right">7,330</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -251,9 +251,9 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/MelkerValve"><img src="https://avatars.githubusercontent.com/u/324000143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelkerValve"><b>Edsel</b></a><br><sub>&#64;MelkerValve · 0 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">12</td>
-<td align="right">2</td>
+<td align="right"><b>20</b></td>
+<td align="right">13</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

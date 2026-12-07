@@ -5,7 +5,7 @@
 "country": {"code":"CV","name":"Cape Verde","slug":"cape-verde"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":107,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":18,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":120,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":107,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":78,"candidates":18,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":120,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNjI4ODUwOA==","name":"explorer","nameWithOwner":"blockcypher/explorer","url":"https://github.com/blockcypher/explorer","description":"Block explorer showcasing the BlockCypher APIs.","stars":1195,"forks":791,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-11-06T20:28:27Z","pushedAt":"2024-06-06T11:59:47Z","archived":false,"owner":{"login":"blockcypher","name":"BlockCypher","type":"Organization","url":"https://github.com/blockcypher","location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-04"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMzM0NjQwNDI=","name":"cookiecutter-fastapi","nameWithOwner":"arthurhenrique/cookiecutter-fastapi","url":"https://github.com/arthurhenrique/cookiecutter-fastapi","description":"Cookiecutter template for FastAPI projects using: Machine Learning, uv, Github Actions and Pytests","stars":712,"forks":75,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2020-01-12T21:51:22Z","pushedAt":"2025-08-25T15:58:56Z","archived":false,"owner":{"login":"arthurhenrique","name":"Arthur Henrique","type":"User","url":"https://github.com/arthurhenrique","location":"são paulo, br","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-05"},
@@ -26,8 +26,8 @@
   {"rank":17,"id":"MDEwOlJlcG9zaXRvcnkzNjAzMzcwMDU=","name":"scout","nameWithOwner":"oskitone/scout","url":"https://github.com/oskitone/scout","description":"3D-printed, Arduino-compatible, 17-key mono synth. Squeeeee!","stars":116,"forks":13,"primaryLanguage":"OpenSCAD","license":{"spdxId":"NOASSERTION"},"createdAt":"2021-04-21T23:43:35Z","pushedAt":"2026-03-31T17:53:17Z","archived":false,"owner":{"login":"oskitone","name":"Oskitone","type":"Organization","url":"https://github.com/oskitone","location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-06"},
   {"rank":18,"id":"MDEwOlJlcG9zaXRvcnk1MTcyMjY4Mw==","name":"math","nameWithOwner":"folz/math","url":"https://github.com/folz/math","description":"The missing Math module for Elixir.","stars":107,"forks":12,"primaryLanguage":"Elixir","license":{"spdxId":"NOASSERTION"},"createdAt":"2016-02-15T01:15:12Z","pushedAt":"2026-07-04T16:59:20Z","archived":false,"owner":{"login":"folz","name":"Rodney Folz","type":"User","url":"https://github.com/folz","location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "919d7bb74ca16ed3",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "8d6b750c0512b789",
+"updatedAt": "2026-12-07T02:34:48.804Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T02:34:48.804Z"
 }

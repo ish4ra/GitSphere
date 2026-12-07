@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 28 Nov 2026 | <a href="../../data/developers/AF.json">JSON</a> |
+| 🟡 Provisional | **407** | 29 Nov 2026 | <a href="../../data/developers/AF.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/imranmalakzai"><img src="https://avatars.githubusercontent.com/u/207894927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imranmalakzai"><b>Imran Malakzai</b></a><br><sub>&#64;imranmalakzai</sub></td>
-<td align="right"><b>677</b></td>
+<td align="right"><b>679</b></td>
 <td align="right">10</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/pamzak"><img src="https://avatars.githubusercontent.com/u/145165779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pamzak"><b>Ahmad Pamir</b></a><br><sub>&#64;pamzak</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">27</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/khaledsafee43"><img src="https://avatars.githubusercontent.com/u/199389915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledsafee43"><b>khaledsaifee</b></a><br><sub>&#64;khaledsafee43</sub></td>
-<td align="right"><b>67</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">24</td>
 <td><sub>Herat, Afghanistan</sub></td>
 </tr>

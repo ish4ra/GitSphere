@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **415** | 28 Nov 2026 | <a href="../../data/developers/MT.json">JSON</a> |
+| 🟡 Provisional | **415** | 29 Nov 2026 | <a href="../../data/developers/MT.json">JSON</a> |
 
 </div>
 
@@ -746,14 +746,14 @@
 <td align="right">104</td>
 <td><a href="https://github.com/Jingyuan-Zheng"><img src="https://avatars.githubusercontent.com/u/94727401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jingyuan-Zheng"><b>Jingyuan</b></a><br><sub>&#64;Jingyuan-Zheng</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">105</td>
 <td><a href="https://github.com/tonyputi"><img src="https://avatars.githubusercontent.com/u/8282385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonyputi"><b>Filippo Sallemi</b></a><br><sub>&#64;tonyputi</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>

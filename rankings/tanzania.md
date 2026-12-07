@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 03 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **41** | 04 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/shamiraty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shamiraty/Streamlit-Dashboard-Descriptive-Analytics-with-MYSQL"><b>shamiraty/Streamlit-Dashboard-Descriptive-Analytics-with-MYSQL</b></a><br><sub>Streamlit Dashboard Descriptive Analytics with MYSQL</sub></td>
 <td align="right"><b>202</b></td>
-<td align="right">123</td>
+<td align="right">124</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -294,6 +294,20 @@
 <td align="right">42</td>
 <td>MQL5</td>
 </tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/lykmapipo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lykmapipo/themify-icons"><b>lykmapipo/themify-icons</b></a><br><sub>Pixel-perfect, hand-crafted icons that draw inspiration from Apple iOS 7</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">53</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/mention"><b>gernest/mention</b></a><br><sub>Twitter like mentions and #hashtags parser for Go(Golang)</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">14</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -302,8 +316,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 39 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 105 stars; 41 attributed candidates are tracked.
+- 84 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

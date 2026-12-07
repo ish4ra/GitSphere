@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 04 Dec 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **53** | 04 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -364,6 +364,34 @@
 <td align="right">40</td>
 <td>Vue</td>
 </tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/CustomNavigationBarSample"><b>CrossGeeks/CustomNavigationBarSample</b></a><br><sub>Navigation Bar Customization in Xamarin Forms</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">35</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/FacebookClientPlugin"><b>CrossGeeks/FacebookClientPlugin</b></a><br><sub>Facebook Client Plugin for Xamarin iOS and Android</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">30</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/lab-cosmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab-cosmo/sphericart"><b>lab-cosmo/sphericart</b></a><br><sub>Multi-language library for the calculation of spherical harmonics in Cartesian coordinates</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">17</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/morphx666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morphx666/CoreAudio"><b>morphx666/CoreAudio</b></a><br><sub>Windows CoreAudio wrapper for .NET</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">23</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -372,7 +400,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 49 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 103 stars; 53 attributed candidates are tracked.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

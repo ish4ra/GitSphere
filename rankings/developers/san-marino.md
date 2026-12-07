@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **129** | 28 Nov 2026 | <a href="../../data/developers/SM.json">JSON</a> |
+| 🟡 Provisional | **129** | 29 Nov 2026 | <a href="../../data/developers/SM.json">JSON</a> |
 
 </div>
 
@@ -219,49 +219,49 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/xStaqed"><img src="https://avatars.githubusercontent.com/u/89659872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xStaqed"><b>xStaqed&#95;</b></a><br><sub>&#64;xStaqed</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">6</td>
+<td><sub>San Marino</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/3N37"><img src="https://avatars.githubusercontent.com/u/49634356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3N37"><b>frank</b></a><br><sub>&#64;3N37</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/davidedusi"><img src="https://avatars.githubusercontent.com/u/4066811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidedusi"><b>Davide Dusi</b></a><br><sub>&#64;davidedusi</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/maximtchmil"><img src="https://avatars.githubusercontent.com/u/94842267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximtchmil"><b>STIMA</b></a><br><sub>&#64;maximtchmil</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/elena-sarti"><img src="https://avatars.githubusercontent.com/u/233401460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elena-sarti"><b>Elena Sarti</b></a><br><sub>&#64;elena-sarti</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">18</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/gennaris"><img src="https://avatars.githubusercontent.com/u/43071148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gennaris"><b>Simone Gennari</b></a><br><sub>&#64;gennaris</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><a href="https://github.com/Frikazoid"><img src="https://avatars.githubusercontent.com/u/896428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frikazoid"><b>Fabio Bombi</b></a><br><sub>&#64;Frikazoid</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
 <td align="right">35</td>
-<td><a href="https://github.com/xStaqed"><img src="https://avatars.githubusercontent.com/u/89659872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xStaqed"><b>xStaqed&#95;</b></a><br><sub>&#64;xStaqed</sub></td>
+<td><a href="https://github.com/Frikazoid"><img src="https://avatars.githubusercontent.com/u/896428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frikazoid"><b>Fabio Bombi</b></a><br><sub>&#64;Frikazoid</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>San Marino</sub></td>
@@ -933,7 +933,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 129 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 13 of 21 in round 1.
+- **Location discovery:** term 16 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

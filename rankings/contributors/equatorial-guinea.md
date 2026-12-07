@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 29 Nov 2026 | <a href="../../data/contributors/GQ.json">JSON</a> |
+| 🟡 Provisional | **42** | 30 Nov 2026 | <a href="../../data/contributors/GQ.json">JSON</a> |
 
 </div>
 
@@ -70,6 +70,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/INFO-LSGE"><img src="https://avatars.githubusercontent.com/u/310596583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/INFO-LSGE"><b>Asociación LSGE — Lengua de Signos de Guinea Ecuatorial</b></a><br><sub>&#64;INFO-LSGE · 0 followers</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">47</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/alexis-ngoyi"><img src="https://avatars.githubusercontent.com/u/93914013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexis-ngoyi"><b>Alexis Ngoyi M.</b></a><br><sub>&#64;alexis-ngoyi · 3 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">41</td>
@@ -78,7 +87,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/rodrigobielo"><img src="https://avatars.githubusercontent.com/u/165976001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigobielo"><b>Rodrigo Boichekú Bielo</b></a><br><sub>&#64;rodrigobielo · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">30</td>
@@ -87,7 +96,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/Tranquilino1"><img src="https://avatars.githubusercontent.com/u/153443361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tranquilino1"><b>Tranquilino Mba ncogo Andeme</b></a><br><sub>&#64;Tranquilino1 · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">20</td>
@@ -96,7 +105,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/vicentehmba"><img src="https://avatars.githubusercontent.com/u/48937437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vicentehmba"><b>VIcente Hugo Mba</b></a><br><sub>&#64;vicentehmba · 4 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">32</td>
@@ -105,7 +114,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/Nico-es"><img src="https://avatars.githubusercontent.com/u/210747947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nico-es"><b>Mama Grande Technologies S.L</b></a><br><sub>&#64;Nico-es · 0 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">35</td>
@@ -114,7 +123,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/Adrian-sami"><img src="https://avatars.githubusercontent.com/u/220576636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adrian-sami"><b>Adrian Fernando</b></a><br><sub>&#64;Adrian-sami · 0 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">30</td>
@@ -123,19 +132,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/esomoyogabowno2018"><img src="https://avatars.githubusercontent.com/u/189357380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esomoyogabowno2018"><b>Gabino Owono</b></a><br><sub>&#64;esomoyogabowno2018 · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">29</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/INFO-LSGE"><img src="https://avatars.githubusercontent.com/u/310596583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/INFO-LSGE"><b>Asociación LSGE — Lengua de Signos de Guinea Ecuatorial</b></a><br><sub>&#64;INFO-LSGE · 0 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

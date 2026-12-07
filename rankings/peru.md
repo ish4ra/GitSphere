@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -499,7 +499,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-auth-oauth2"><b>sergiodxa/remix-auth-oauth2</b></a><br><sub>A OAuth2Strategy for Remix Auth</sub></td>
+<td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-auth-oauth2"><b>sergiodxa/remix-auth-oauth2</b></a> <sub>archived</sub><br><sub>A OAuth2Strategy for Remix Auth</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">63</td>
 <td>TypeScript</td>

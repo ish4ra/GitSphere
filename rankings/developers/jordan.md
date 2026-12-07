@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **430** | 28 Nov 2026 | <a href="../../data/developers/JO.json">JSON</a> |
+| 🟡 Provisional | **430** | 29 Nov 2026 | <a href="../../data/developers/JO.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/waelodeh98"><img src="https://avatars.githubusercontent.com/u/170369524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waelodeh98"><b>Wael Samer &#124; Software Engineer</b></a><br><sub>&#64;waelodeh98</sub></td>
-<td align="right"><b>1,137</b></td>
+<td align="right"><b>1,139</b></td>
 <td align="right">8</td>
 <td><sub>Amman , Jordan</sub></td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/se-abdallah"><img src="https://avatars.githubusercontent.com/u/115467806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/se-abdallah"><b>Abdallah Al Magableh</b></a><br><sub>&#64;se-abdallah</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">5</td>
 <td><sub>Amman Jordan</sub></td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/Ahmadalsofi"><img src="https://avatars.githubusercontent.com/u/25546721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadalsofi"><b>Ahmad AlSofi</b></a><br><sub>&#64;Ahmadalsofi</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">0</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/abd5514"><img src="https://avatars.githubusercontent.com/u/115322904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abd5514"><b>Abdallah Ahmad</b></a><br><sub>&#64;abd5514</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>

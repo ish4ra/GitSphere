@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **609** | 28 Nov 2026 | <a href="../../data/developers/LA.json">JSON</a> |
+| 🟡 Provisional | **609** | 29 Nov 2026 | <a href="../../data/developers/LA.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/esticrayon"><img src="https://avatars.githubusercontent.com/u/179394853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esticrayon"><b>. 𝒚𝟑𝒐𝒉𝒘𝒂𝟕 ๑</b></a><br><sub>&#64;esticrayon</sub></td>
-<td align="right"><b>608</b></td>
+<td align="right"><b>610</b></td>
 <td align="right">2</td>
 <td><sub>𝚟𝚒𝚎𝚝&gt;𝚜𝚊𝚏𝚎; 𝚙𝚕𝚜 𝚍𝚘𝚗𝚝 𝚌𝚘𝚙𝚢 𝚖�…</sub></td>
 </tr>
@@ -275,38 +275,38 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/Yingyony0097"><img src="https://avatars.githubusercontent.com/u/32405885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yingyony0097"><b>Saimond</b></a><br><sub>&#64;Yingyony0097</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">38</td>
+<td><sub>Vientaine, Laos</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/loma"><img src="https://avatars.githubusercontent.com/u/1100639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loma"><b>Loma</b></a><br><sub>&#64;loma</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">22</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/kothsada"><img src="https://avatars.githubusercontent.com/u/863760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kothsada"><b>kothsada</b></a><br><sub>&#64;kothsada</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">246</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/med1213"><img src="https://avatars.githubusercontent.com/u/68408358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/med1213"><b>Med</b></a><br><sub>&#64;med1213</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">44</td>
 <td><sub>Laos, Vientaince</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Phoudthavisack"><img src="https://avatars.githubusercontent.com/u/66727427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phoudthavisack"><b>Phoudthavisack</b></a><br><sub>&#64;Phoudthavisack</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">42</td>
 <td><sub>Laos</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/Yingyony0097"><img src="https://avatars.githubusercontent.com/u/32405885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yingyony0097"><b>Saimond</b></a><br><sub>&#64;Yingyony0097</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">38</td>
-<td><sub>Vientaine, Laos</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1129,16 +1129,16 @@
 </tr>
 <tr>
 <td align="right">159</td>
-<td><a href="https://github.com/Kicks-Me"><img src="https://avatars.githubusercontent.com/u/45519441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kicks-Me"><b>Kicks Me</b></a><br><sub>&#64;Kicks-Me</sub></td>
+<td><a href="https://github.com/itne04"><img src="https://avatars.githubusercontent.com/u/168893534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itne04"><b>ITNE</b></a><br><sub>&#64;itne04</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">38</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
 <td align="right">160</td>
-<td><a href="https://github.com/itne04"><img src="https://avatars.githubusercontent.com/u/168893534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itne04"><b>ITNE</b></a><br><sub>&#64;itne04</sub></td>
+<td><a href="https://github.com/Kicks-Me"><img src="https://avatars.githubusercontent.com/u/45519441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kicks-Me"><b>Kicks Me</b></a><br><sub>&#64;Kicks-Me</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
@@ -2706,7 +2706,7 @@
 <td align="right">384</td>
 <td><a href="https://github.com/i0712326"><img src="https://avatars.githubusercontent.com/u/6789356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i0712326"><b>Tikk Wiki</b></a><br><sub>&#64;i0712326</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><sub>LAOS</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 04 Dec 2026 | <a href="../data/SS.json">JSON</a> |
+| 🟡 Provisional | **15** | 04 Dec 2026 | <a href="../data/SS.json">JSON</a> |
 
 </div>
 
@@ -112,6 +112,20 @@
 <td align="right">21</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/naurissteins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naurissteins/Veila"><b>naurissteins/Veila</b></a><br><sub>Secure, elegant and fast Wayland screen locker</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/samccone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samccone/thermal_print"><b>samccone/thermal&#95;print</b></a><br><sub>webusb esc/pos thermal printer driver</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,7 +134,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 118 stars; 13 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 103 stars; 15 attributed candidates are tracked.
 - 126 multi-repository owners are queued for expansion.
 - **Location discovery:** term 11 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

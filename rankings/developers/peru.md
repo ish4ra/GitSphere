@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **562** | 28 Nov 2026 | <a href="../../data/developers/PE.json">JSON</a> |
+| 🟡 Provisional | **562** | 29 Nov 2026 | <a href="../../data/developers/PE.json">JSON</a> |
 
 </div>
 
@@ -73,14 +73,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/jaderytm"><img src="https://avatars.githubusercontent.com/u/44056860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaderytm"><b>Jade</b></a><br><sub>&#64;jaderytm</sub></td>
-<td align="right"><b>1,162</b></td>
+<td align="right"><b>1,163</b></td>
 <td align="right">62</td>
 <td><sub>Lima</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/JinSSJ3"><img src="https://avatars.githubusercontent.com/u/43678736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JinSSJ3"><b>Jin Jose Manuel</b></a><br><sub>&#64;JinSSJ3</sub></td>
-<td align="right"><b>1,048</b></td>
+<td align="right"><b>1,047</b></td>
 <td align="right">24</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -107,44 +107,44 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/joelibaceta"><img src="https://avatars.githubusercontent.com/u/864790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelibaceta"><b>Joel Ibaceta</b></a><br><sub>&#64;joelibaceta</sub></td>
+<td align="right"><b>672</b></td>
+<td align="right">548</td>
+<td><sub>Lima, Peru</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/OmarUTEC"><img src="https://avatars.githubusercontent.com/u/91240794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarUTEC"><b>Om&#64;r</b></a><br><sub>&#64;OmarUTEC</sub></td>
-<td align="right"><b>674</b></td>
+<td align="right"><b>670</b></td>
 <td align="right">103</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
-<td><a href="https://github.com/joelibaceta"><img src="https://avatars.githubusercontent.com/u/864790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelibaceta"><b>Joel Ibaceta</b></a><br><sub>&#64;joelibaceta</sub></td>
-<td align="right"><b>672</b></td>
-<td align="right">547</td>
+<td align="right">15</td>
+<td><a href="https://github.com/jorgemunozl"><img src="https://avatars.githubusercontent.com/u/133463267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgemunozl"><b>jorge-munoz-lar</b></a><br><sub>&#64;jorgemunozl</sub></td>
+<td align="right"><b>642</b></td>
+<td align="right">24</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/CodigoEstudiante"><img src="https://avatars.githubusercontent.com/u/102183275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodigoEstudiante"><b>Codigo Estudiante</b></a><br><sub>&#64;CodigoEstudiante</sub></td>
-<td align="right"><b>638</b></td>
+<td align="right"><b>640</b></td>
 <td align="right">162</td>
 <td><sub>Peru</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/UskoKruM"><img src="https://avatars.githubusercontent.com/u/11650755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UskoKruM"><b>Oscar Alejandro Flavio García Fuentes</b></a><br><sub>&#64;UskoKruM</sub></td>
 <td align="right"><b>634</b></td>
 <td align="right">94</td>
 <td><sub>Chiclayo, Perú</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><a href="https://github.com/jorgemunozl"><img src="https://avatars.githubusercontent.com/u/133463267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgemunozl"><b>jorge-munoz-lar</b></a><br><sub>&#64;jorgemunozl</sub></td>
-<td align="right"><b>624</b></td>
-<td align="right">24</td>
-<td><sub>Lima, Peru</sub></td>
-</tr>
-<tr>
 <td align="right">18</td>
 <td><a href="https://github.com/joedayz"><img src="https://avatars.githubusercontent.com/u/1118135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joedayz"><b>José Díaz</b></a><br><sub>&#64;joedayz</sub></td>
-<td align="right"><b>621</b></td>
-<td align="right">301</td>
+<td align="right"><b>620</b></td>
+<td align="right">303</td>
 <td><sub>Lima - Perú</sub></td>
 </tr>
 <tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/goandreus"><img src="https://avatars.githubusercontent.com/u/24356603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goandreus"><b>Andres Chavez</b></a><br><sub>&#64;goandreus</sub></td>
-<td align="right"><b>545</b></td>
+<td align="right"><b>544</b></td>
 <td align="right">157</td>
 <td><sub>Lima - Peru</sub></td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Lionous"><img src="https://avatars.githubusercontent.com/u/111304665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lionous"><b>Henry Leon</b></a><br><sub>&#64;Lionous</sub></td>
-<td align="right"><b>490</b></td>
+<td align="right"><b>491</b></td>
 <td align="right">14</td>
 <td><sub>Apurímac, Perú</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/carlosal1015"><img src="https://avatars.githubusercontent.com/u/21283014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosal1015"><b>Oromion</b></a><br><sub>&#64;carlosal1015</sub></td>
 <td align="right"><b>436</b></td>
-<td align="right">642</td>
+<td align="right">643</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
@@ -1017,38 +1017,38 @@
 </tr>
 <tr>
 <td align="right">143</td>
-<td><a href="https://github.com/JheysonGalvis"><img src="https://avatars.githubusercontent.com/u/52631238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JheysonGalvis"><b>Jheyson Eduardo Galvis Valencia</b></a><br><sub>&#64;JheysonGalvis</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">268</td>
-<td><sub>Perú</sub></td>
-</tr>
-<tr>
-<td align="right">144</td>
 <td><a href="https://github.com/GxJohan"><img src="https://avatars.githubusercontent.com/u/169015061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GxJohan"><b>Johan López</b></a><br><sub>&#64;GxJohan</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">109</td>
 <td><sub>Perú</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">144</td>
 <td><a href="https://github.com/merunga"><img src="https://avatars.githubusercontent.com/u/211721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/merunga"><b>Mariano Crowe</b></a><br><sub>&#64;merunga</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">78</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">145</td>
 <td><a href="https://github.com/matiskay"><img src="https://avatars.githubusercontent.com/u/203321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiskay"><b>Edgar Marca</b></a><br><sub>&#64;matiskay</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">61</td>
 <td><sub>Arequipa, Perú</sub></td>
 </tr>
 <tr>
-<td align="right">147</td>
+<td align="right">146</td>
 <td><a href="https://github.com/raymi-sm"><img src="https://avatars.githubusercontent.com/u/155753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raymi-sm"><b>Raymi Saldomando</b></a><br><sub>&#64;raymi-sm</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">40</td>
 <td><sub>Lima, Peru</sub></td>
+</tr>
+<tr>
+<td align="right">147</td>
+<td><a href="https://github.com/JheysonGalvis"><img src="https://avatars.githubusercontent.com/u/52631238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JheysonGalvis"><b>Jheyson Eduardo Galvis Valencia</b></a><br><sub>&#64;JheysonGalvis</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">271</td>
+<td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">148</td>

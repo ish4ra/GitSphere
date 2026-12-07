@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **406** | 28 Nov 2026 | <a href="../../data/developers/NE.json">JSON</a> |
+| 🟡 Provisional | **406** | 29 Nov 2026 | <a href="../../data/developers/NE.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/petrozavodsky"><img src="https://avatars.githubusercontent.com/u/2689829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrozavodsky"><b>Vladimir Petrozavodsky</b></a><br><sub>&#64;petrozavodsky</sub></td>
-<td align="right"><b>1,161</b></td>
-<td align="right">170</td>
+<td align="right"><b>1,163</b></td>
+<td align="right">171</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/nottw1st"><img src="https://avatars.githubusercontent.com/u/165652506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nottw1st"><b>Friedrich</b></a><br><sub>&#64;nottw1st</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>🇳🇪Niger</sub></td>
 </tr>
 <tr>
@@ -1138,7 +1138,7 @@
 <td align="right">160</td>
 <td><a href="https://github.com/Giganiggua23"><img src="https://avatars.githubusercontent.com/u/154700761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giganiggua23"><b>GigaNiggua23</b></a><br><sub>&#64;Giganiggua23</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>

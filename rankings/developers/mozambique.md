@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 28 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
+| 🟡 Provisional | **402** | 29 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
 
 </div>
 
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Sitoe"><b>Antonio Sitoe</b></a><br><sub>&#64;Antonio-Sitoe</sub></td>
 <td align="right"><b>93</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
@@ -345,24 +345,24 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">72</td>
-<td><sub>Beira, Sofala, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/emagombe"><img src="https://avatars.githubusercontent.com/u/33861085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emagombe"><b>Edson Magombe</b></a><br><sub>&#64;emagombe</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">11</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/edsonmichaque"><img src="https://avatars.githubusercontent.com/u/6823987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsonmichaque"><b>Edson Michaque</b></a><br><sub>&#64;edsonmichaque</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">157</td>
 <td><sub>Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">71</td>
+<td><sub>Beira, Sofala, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -1383,7 +1383,7 @@
 <td align="right">195</td>
 <td><a href="https://github.com/steliomo"><img src="https://avatars.githubusercontent.com/u/404506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steliomo"><b>Stélio Klésio Adriano Moiane</b></a><br><sub>&#64;steliomo</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><sub>Maputo - Mozambique</sub></td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"RS","name":"Serbia","slug":"serbia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":465,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":4,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":148,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":465,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":14,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":148,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOISbPOg","name":"DevOps-Roadmap","nameWithOwner":"milanm/DevOps-Roadmap","url":"https://github.com/milanm/DevOps-Roadmap","description":"DevOps Roadmap for 2026. with learning resources","stars":21078,"forks":3578,"primaryLanguage":null,"license":{"spdxId":"Apache-2.0"},"createdAt":"2022-10-23T09:19:46Z","pushedAt":"2026-11-23T14:09:30Z","archived":false,"owner":{"login":"milanm","name":"Dr Milan Milanović","type":"User","url":"https://github.com/milanm","location":"Belgrade, Serbia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk2ODkzNjM4","name":"gruvbox","nameWithOwner":"morhetz/gruvbox","url":"https://github.com/morhetz/gruvbox","description":"Retro groove color scheme for Vim","stars":15855,"forks":1121,"primaryLanguage":"Vim Script","license":null,"createdAt":"2012-11-28T00:37:31Z","pushedAt":"2026-09-18T21:03:17Z","archived":false,"owner":{"login":"morhetz","name":"Pavel Pertsev","type":"User","url":"https://github.com/morhetz","location":"Serbia, Belgrade","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMDM3ODg1MDA=","name":"imgui-plot","nameWithOwner":"soulthreads/imgui-plot","url":"https://github.com/soulthreads/imgui-plot","description":"An improved plot widget for Dear ImGui, aimed at displaying audio data","stars":470,"forks":48,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2019-08-22T12:15:47Z","pushedAt":"2023-09-18T18:12:21Z","archived":true,"owner":{"login":"soulthreads","name":"Anton Lobashev","type":"User","url":"https://github.com/soulthreads","location":"Serbia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxODk4MjQ4Njk=","name":"Blender-Texel-Density-Checker","nameWithOwner":"mrven/Blender-Texel-Density-Checker","url":"https://github.com/mrven/Blender-Texel-Density-Checker","description":"Blender Addon: Texel Density Checker","stars":465,"forks":35,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-06-02T08:54:48Z","pushedAt":"2026-07-06T19:15:10Z","archived":false,"owner":{"login":"mrven","name":"Ivan Vostrikov","type":"User","url":"https://github.com/mrven","location":"Serbia, Belgrade","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "84fcebeb97ee5536",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "720bb37682b9c7d1",
+"updatedAt": "2026-12-07T02:34:48.804Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T02:34:48.804Z"
 }

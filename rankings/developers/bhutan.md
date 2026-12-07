@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **598** | 28 Nov 2026 | <a href="../../data/developers/BT.json">JSON</a> |
+| 🟡 Provisional | **598** | 29 Nov 2026 | <a href="../../data/developers/BT.json">JSON</a> |
 
 </div>
 
@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/PravaatChhetri"><img src="https://avatars.githubusercontent.com/u/81762189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PravaatChhetri"><b>Pravaat Chhetri</b></a><br><sub>&#64;PravaatChhetri</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
@@ -422,80 +422,80 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/tenzinjigme576"><img src="https://avatars.githubusercontent.com/u/165493307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tenzinjigme576"><b>Tenzin Jigme</b></a><br><sub>&#64;tenzinjigme576</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">12</td>
+<td><sub>Thimphu, Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/KarmaTensel"><img src="https://avatars.githubusercontent.com/u/42111043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarmaTensel"><b>ice</b></a><br><sub>&#64;KarmaTensel</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">10</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/pemagaley"><img src="https://avatars.githubusercontent.com/u/17139726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pemagaley"><b>Pema Galey</b></a><br><sub>&#64;pemagaley</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>Phuentsholing, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/ps-ruby"><img src="https://avatars.githubusercontent.com/u/23139057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ps-ruby"><b>Prakash Sanyasi</b></a><br><sub>&#64;ps-ruby</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">33</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/rnzdoj"><img src="https://avatars.githubusercontent.com/u/57749259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rnzdoj"><b>Rinzin Dorji</b></a><br><sub>&#64;rnzdoj</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">28</td>
 <td><sub>Thimphu, BHUTAN</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Ugyen00"><img src="https://avatars.githubusercontent.com/u/61900463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ugyen00"><b>Ugyen00</b></a><br><sub>&#64;Ugyen00</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">25</td>
 <td><sub>Thimphu,Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/suzWaks"><img src="https://avatars.githubusercontent.com/u/93968120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suzWaks"><b>Suzal Wakhley</b></a><br><sub>&#64;suzWaks</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Tenzin-06"><img src="https://avatars.githubusercontent.com/u/183214382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tenzin-06"><b>Tenzin Tobgay</b></a><br><sub>&#64;Tenzin-06</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/guruwangchuk7"><img src="https://avatars.githubusercontent.com/u/181871771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guruwangchuk7"><b>Guru Wangchuk</b></a><br><sub>&#64;guruwangchuk7</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">20</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/kinley2-glitch"><img src="https://avatars.githubusercontent.com/u/80943717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinley2-glitch"><b>Kinley Rabgay</b></a><br><sub>&#64;kinley2-glitch</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">15</td>
 <td><sub>Phuetsholing, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/phuens"><img src="https://avatars.githubusercontent.com/u/21346016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phuens"><b>Phuntsho Norbu</b></a><br><sub>&#64;phuens</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">14</td>
 <td><sub>Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/tenzinjigme576"><img src="https://avatars.githubusercontent.com/u/165493307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tenzinjigme576"><b>Tenzin Jigme</b></a><br><sub>&#64;tenzinjigme576</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">12</td>
-<td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -683,7 +683,7 @@
 <td align="right">95</td>
 <td><a href="https://github.com/JigmePwangyel"><img src="https://avatars.githubusercontent.com/u/101735576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JigmePwangyel"><b>Jigme Phuntsho Wangyel</b></a><br><sub>&#64;JigmePwangyel</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>

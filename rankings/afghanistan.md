@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 03 Dec 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **37** | 04 Dec 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Facebook-Redesign"><b>afgprogrammer/Flutter-Facebook-Redesign</b></a><br><sub>Flutter Facebook Redesign Application Design and Animation - day 19</sub></td>
 <td align="right"><b>196</b></td>
-<td align="right">54</td>
+<td align="right">53</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -273,6 +273,13 @@
 <td align="right">37</td>
 <td>SQL</td>
 </tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-trip-app-ui"><b>afgprogrammer/Flutter-trip-app-ui</b></a><br><sub>Flutter Trip Application UI/UX Design - day 2</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">27</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -281,8 +288,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 114 stars; 36 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 105 stars; 37 attributed candidates are tracked.
+- 80 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

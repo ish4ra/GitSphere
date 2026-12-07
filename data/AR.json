@@ -5,7 +5,7 @@
 "country": {"code":"AR","name":"Argentina","slug":"argentina"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":707,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":109,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":707,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":109,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzEyOTQ1OA==","name":"aseprite","nameWithOwner":"aseprite/aseprite","url":"https://github.com/aseprite/aseprite","description":"Animated sprite editor & pixel art tool (Windows, macOS, Linux)","stars":41358,"forks":9639,"primaryLanguage":"C++","license":null,"createdAt":"2014-08-19T23:44:50Z","pushedAt":"2026-12-04T13:54:07Z","archived":false,"owner":{"login":"aseprite","name":"Aseprite","type":"Organization","url":"https://github.com/aseprite","location":"Argentina","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzMzg5NTM3OA==","name":"dragula","nameWithOwner":"bevacqua/dragula","url":"https://github.com/bevacqua/dragula","description":":ok_hand: Drag and drop so simple it hurts","stars":22108,"forks":1909,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2015-04-13T21:35:38Z","pushedAt":"2024-06-07T11:46:14Z","archived":false,"owner":{"login":"bevacqua","name":"Nicolás Bevacqua","type":"User","url":"https://github.com/bevacqua","location":"Buenos Aires, Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNTAxNjU2OTQ=","name":"android_income_sms_gateway_webhook","nameWithOwner":"bogkonstantin/android_income_sms_gateway_webhook","url":"https://github.com/bogkonstantin/android_income_sms_gateway_webhook","description":"Simple Android incoming SMS to URL forwarder","stars":716,"forks":201,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2020-03-26T05:02:12Z","pushedAt":"2026-06-13T19:09:58Z","archived":false,"owner":{"login":"bogkonstantin","name":"Konstantin Bogomolov","type":"User","url":"https://github.com/bogkonstantin","location":"Argentina, BA","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzOTg2MjQwNg==","name":"clip","nameWithOwner":"dacap/clip","url":"https://github.com/dacap/clip","description":"Cross-platform C++ library to copy/paste clipboard content","stars":707,"forks":116,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2015-07-28T23:18:51Z","pushedAt":"2026-10-19T19:17:53Z","archived":false,"owner":{"login":"dacap","name":"David Capello","type":"User","url":"https://github.com/dacap","location":"Argentina","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "03e0d4c0955fa28f",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "2fceb4a74f2ad863",
+"updatedAt": "2026-12-07T02:34:48.804Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T02:34:48.804Z"
 }

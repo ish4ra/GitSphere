@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **422** | 28 Nov 2026 | <a href="../../data/developers/GM.json">JSON</a> |
+| 🟡 Provisional | **422** | 29 Nov 2026 | <a href="../../data/developers/GM.json">JSON</a> |
 
 </div>
 
@@ -382,7 +382,7 @@
 <td align="right">52</td>
 <td><a href="https://github.com/kebba-philip"><img src="https://avatars.githubusercontent.com/u/191925900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-philip"><b>KEBBA NJIE</b></a><br><sub>&#64;kebba-philip</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>

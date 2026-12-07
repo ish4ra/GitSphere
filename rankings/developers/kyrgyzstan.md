@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 28 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
+| 🟡 Provisional | **410** | 29 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
 
 </div>
 
@@ -781,7 +781,7 @@
 <td align="right">109</td>
 <td><a href="https://github.com/DanilkaCrazy"><img src="https://avatars.githubusercontent.com/u/95550202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanilkaCrazy"><b>Danil</b></a><br><sub>&#64;DanilkaCrazy</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
@@ -1754,7 +1754,7 @@
 <td align="right">248</td>
 <td><a href="https://github.com/rinatwebric"><img src="https://avatars.githubusercontent.com/u/258747231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinatwebric"><b>Rinat</b></a><br><sub>&#64;rinatwebric</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><sub>Kyrgyzstan &#124; Bishkek</sub></td>
 </tr>
 <tr>
@@ -2018,283 +2018,283 @@
 </tr>
 <tr>
 <td align="right">286</td>
-<td><a href="https://github.com/Mardon-programm"><img src="https://avatars.githubusercontent.com/u/190729212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mardon-programm"><b>Mardon-programm</b></a><br><sub>&#64;Mardon-programm</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">54</td>
-<td><sub>Osh, Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">287</td>
 <td><a href="https://github.com/AbylovErmek"><img src="https://avatars.githubusercontent.com/u/79511614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbylovErmek"><b>Abylov Ermek</b></a><br><sub>&#64;AbylovErmek</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">51</td>
 <td><sub>Kyrgyzstan, Sokuluk</sub></td>
 </tr>
 <tr>
-<td align="right">288</td>
+<td align="right">287</td>
 <td><a href="https://github.com/0iskak"><img src="https://avatars.githubusercontent.com/u/57086286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0iskak"><b>Iskak</b></a><br><sub>&#64;0iskak</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">44</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">289</td>
+<td align="right">288</td>
 <td><a href="https://github.com/saule-06"><img src="https://avatars.githubusercontent.com/u/115027037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saule-06"><b>Saule Toigonbaeva</b></a><br><sub>&#64;saule-06</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">44</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">290</td>
+<td align="right">289</td>
 <td><a href="https://github.com/sentares"><img src="https://avatars.githubusercontent.com/u/112559290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sentares"><b>Aidar</b></a><br><sub>&#64;sentares</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">43</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">291</td>
+<td align="right">290</td>
 <td><a href="https://github.com/7chyngyz"><img src="https://avatars.githubusercontent.com/u/146520418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7chyngyz"><b>Chyngyz</b></a><br><sub>&#64;7chyngyz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">38</td>
 <td><sub>Bsihkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">292</td>
+<td align="right">291</td>
 <td><a href="https://github.com/Talaybekovna"><img src="https://avatars.githubusercontent.com/u/77164262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Talaybekovna"><b>Kunduz</b></a><br><sub>&#64;Talaybekovna</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">36</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">293</td>
+<td align="right">292</td>
 <td><a href="https://github.com/Oziabr"><img src="https://avatars.githubusercontent.com/u/5451508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oziabr"><b>Yury Tvardovsky</b></a><br><sub>&#64;Oziabr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">32</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">294</td>
+<td align="right">293</td>
 <td><a href="https://github.com/nyrb0"><img src="https://avatars.githubusercontent.com/u/154671887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyrb0"><b>Nurbolot</b></a><br><sub>&#64;nyrb0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">31</td>
 <td><sub>Kyrgyzstan, Bishkek</sub></td>
 </tr>
 <tr>
-<td align="right">295</td>
+<td align="right">294</td>
 <td><a href="https://github.com/Abdumalik04"><img src="https://avatars.githubusercontent.com/u/123452107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdumalik04"><b>Abdumalik Turatbek uulu</b></a><br><sub>&#64;Abdumalik04</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">296</td>
+<td align="right">295</td>
 <td><a href="https://github.com/Aleksandr-Kai"><img src="https://avatars.githubusercontent.com/u/65232655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aleksandr-Kai"><b>Timofeev Aleksandr</b></a><br><sub>&#64;Aleksandr-Kai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">297</td>
+<td align="right">296</td>
 <td><a href="https://github.com/scren2010"><img src="https://avatars.githubusercontent.com/u/32378930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scren2010"><b>Viktor Keane</b></a><br><sub>&#64;scren2010</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">298</td>
+<td align="right">297</td>
 <td><a href="https://github.com/alexpavlo"><img src="https://avatars.githubusercontent.com/u/74762262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexpavlo"><b>Alexander Pavlov</b></a><br><sub>&#64;alexpavlo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">28</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">299</td>
+<td align="right">298</td>
 <td><a href="https://github.com/arsenlenovo"><img src="https://avatars.githubusercontent.com/u/117980043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsenlenovo"><b>Arsen Syrgakov</b></a><br><sub>&#64;arsenlenovo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">28</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">300</td>
+<td align="right">299</td>
 <td><a href="https://github.com/coder-96"><img src="https://avatars.githubusercontent.com/u/62468443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coder-96"><b>Jalga</b></a><br><sub>&#64;coder-96</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">27</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">301</td>
+<td align="right">300</td>
 <td><a href="https://github.com/mmaksitaliev"><img src="https://avatars.githubusercontent.com/u/20371099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmaksitaliev"><b>Mirlan</b></a><br><sub>&#64;mmaksitaliev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">26</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">302</td>
+<td align="right">301</td>
 <td><a href="https://github.com/exzoc"><img src="https://avatars.githubusercontent.com/u/7385304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exzoc"><b>Nikita</b></a><br><sub>&#64;exzoc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">25</td>
 <td><sub>Kyrgyzstan, Bishkek</sub></td>
 </tr>
 <tr>
-<td align="right">303</td>
+<td align="right">302</td>
 <td><a href="https://github.com/AlexFromSiberia"><img src="https://avatars.githubusercontent.com/u/99782375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexFromSiberia"><b>AlexFromSiberia</b></a><br><sub>&#64;AlexFromSiberia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">24</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">304</td>
+<td align="right">303</td>
 <td><a href="https://github.com/smurzaliev"><img src="https://avatars.githubusercontent.com/u/48079026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smurzaliev"><b>Samat Murzaliev</b></a><br><sub>&#64;smurzaliev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">24</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">305</td>
+<td align="right">304</td>
 <td><a href="https://github.com/BogdanSEST2"><img src="https://avatars.githubusercontent.com/u/146580552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BogdanSEST2"><b>Bogdan</b></a><br><sub>&#64;BogdanSEST2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">23</td>
 <td><sub>Kyrgyzstan, Bishkek</sub></td>
 </tr>
 <tr>
-<td align="right">306</td>
+<td align="right">305</td>
 <td><a href="https://github.com/20Maribel22"><img src="https://avatars.githubusercontent.com/u/102648309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/20Maribel22"><b>Marina</b></a><br><sub>&#64;20Maribel22</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Bishkek,Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">307</td>
+<td align="right">306</td>
 <td><a href="https://github.com/Bektur756"><img src="https://avatars.githubusercontent.com/u/23317903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bektur756"><b>Bektur</b></a><br><sub>&#64;Bektur756</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">308</td>
+<td align="right">307</td>
 <td><a href="https://github.com/timdjol"><img src="https://avatars.githubusercontent.com/u/11206816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timdjol"><b>Temirlan Dzholdoshev</b></a><br><sub>&#64;timdjol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">309</td>
+<td align="right">308</td>
 <td><a href="https://github.com/540i"><img src="https://avatars.githubusercontent.com/u/108876046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/540i"><b>Nursultan</b></a><br><sub>&#64;540i</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">21</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">310</td>
+<td align="right">309</td>
 <td><a href="https://github.com/Adilet-front"><img src="https://avatars.githubusercontent.com/u/197759461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adilet-front"><b>Adilet</b></a><br><sub>&#64;Adilet-front</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">311</td>
+<td align="right">310</td>
 <td><a href="https://github.com/Jenishbekov"><img src="https://avatars.githubusercontent.com/u/81307596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jenishbekov"><b>Baktiyar Jenishbekov</b></a><br><sub>&#64;Jenishbekov</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>Bishkek/Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">312</td>
+<td align="right">311</td>
 <td><a href="https://github.com/Wyesumu"><img src="https://avatars.githubusercontent.com/u/34547370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wyesumu"><b>Wyesumu</b></a><br><sub>&#64;Wyesumu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">313</td>
+<td align="right">312</td>
 <td><a href="https://github.com/azimia404"><img src="https://avatars.githubusercontent.com/u/68772236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azimia404"><b>Azim Ryskulov</b></a><br><sub>&#64;azimia404</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">314</td>
+<td align="right">313</td>
 <td><a href="https://github.com/Bayastan01"><img src="https://avatars.githubusercontent.com/u/104631648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bayastan01"><b>Baiastan Baltabaev</b></a><br><sub>&#64;Bayastan01</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">315</td>
+<td align="right">314</td>
 <td><a href="https://github.com/Iskhak04"><img src="https://avatars.githubusercontent.com/u/109889930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iskhak04"><b>Iskhak</b></a><br><sub>&#64;Iskhak04</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">316</td>
+<td align="right">315</td>
 <td><a href="https://github.com/qaradev"><img src="https://avatars.githubusercontent.com/u/71009095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qaradev"><b>Aibek Karataev</b></a><br><sub>&#64;qaradev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">317</td>
+<td align="right">316</td>
 <td><a href="https://github.com/Archezxxx"><img src="https://avatars.githubusercontent.com/u/193789288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Archezxxx"><b>Ariet Saipidinov</b></a><br><sub>&#64;Archezxxx</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">318</td>
+<td align="right">317</td>
 <td><a href="https://github.com/TechnWiz"><img src="https://avatars.githubusercontent.com/u/92837435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechnWiz"><b>TechWiz</b></a><br><sub>&#64;TechnWiz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>Bishkek,Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">319</td>
+<td align="right">318</td>
 <td><a href="https://github.com/1nuraman1"><img src="https://avatars.githubusercontent.com/u/90380466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1nuraman1"><b>Nursultan Amanliev</b></a><br><sub>&#64;1nuraman1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Kyrgyzstan/Bishkek</sub></td>
 </tr>
 <tr>
-<td align="right">320</td>
+<td align="right">319</td>
 <td><a href="https://github.com/bnxwritecat"><img src="https://avatars.githubusercontent.com/u/118419172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnxwritecat"><b>Chingiz Sultanov</b></a><br><sub>&#64;bnxwritecat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
+<td align="right">320</td>
 <td><a href="https://github.com/SergeiMischenko"><img src="https://avatars.githubusercontent.com/u/18660577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergeiMischenko"><b>Сергей Мищенко</b></a><br><sub>&#64;SergeiMischenko</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
+<td align="right">321</td>
 <td><a href="https://github.com/Erjigit-code"><img src="https://avatars.githubusercontent.com/u/72736628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Erjigit-code"><b>Erjigit Abdykaarov</b></a><br><sub>&#64;Erjigit-code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Osh,Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">323</td>
+<td align="right">322</td>
 <td><a href="https://github.com/Ivankvl7"><img src="https://avatars.githubusercontent.com/u/114335713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ivankvl7"><b>Ivan Karvyalis</b></a><br><sub>&#64;Ivankvl7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">324</td>
+<td align="right">323</td>
 <td><a href="https://github.com/AndreiDetenkov"><img src="https://avatars.githubusercontent.com/u/32195682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreiDetenkov"><b>Andrei Detenkov</b></a><br><sub>&#64;AndreiDetenkov</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">325</td>
+<td align="right">324</td>
 <td><a href="https://github.com/lawliet2706"><img src="https://avatars.githubusercontent.com/u/9309554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lawliet2706"><b>Nursultan Bekmuratov</b></a><br><sub>&#64;lawliet2706</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
+</tr>
+<tr>
+<td align="right">325</td>
+<td><a href="https://github.com/Mardon-programm"><img src="https://avatars.githubusercontent.com/u/190729212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mardon-programm"><b>Mardon-programm</b></a><br><sub>&#64;Mardon-programm</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">15</td>
+<td><sub>Osh, Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">326</td>

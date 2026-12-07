@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **413** | 28 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
+| 🟡 Provisional | **413** | 29 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasinsaurralde"><b>Matías Insaurralde</b></a><br><sub>&#64;matiasinsaurralde</sub></td>
-<td align="right"><b>2,053</b></td>
+<td align="right"><b>2,052</b></td>
 <td align="right">455</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -38,21 +38,21 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/biagiola"><img src="https://avatars.githubusercontent.com/u/41311088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biagiola"><b>David Biagiola</b></a><br><sub>&#64;biagiola</sub></td>
-<td align="right"><b>581</b></td>
+<td align="right"><b>583</b></td>
 <td align="right">103</td>
 <td><sub>Asunción</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lexzer42"><img src="https://avatars.githubusercontent.com/u/134535937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lexzer42"><b>Oscar Rojas</b></a><br><sub>&#64;lexzer42</sub></td>
-<td align="right"><b>568</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">42</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/blaszorrilla"><img src="https://avatars.githubusercontent.com/u/37028794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaszorrilla"><b>Blas Zorrilla</b></a><br><sub>&#64;blaszorrilla</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">26</td>
 <td><sub>Paraguay</sub></td>
 </tr>

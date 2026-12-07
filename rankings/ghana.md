@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 04 Dec 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **39** | 04 Dec 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 
@@ -280,6 +280,20 @@
 <td align="right">5</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/bamtak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bamtak/machine-learning-implemetation-python"><b>bamtak/machine-learning-implemetation-python</b></a><br><sub>Basic Machine Learning implementation with python</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">57</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/KwabenBerko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KwabenBerko/OpenWeatherMap-Android-Library"><b>KwabenBerko/OpenWeatherMap-Android-Library</b></a><br><sub>A wrapper for the openweathermap REST API</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">34</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -288,8 +302,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 37 attributed candidates are tracked.
-- 69 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 106 stars; 39 attributed candidates are tracked.
+- 61 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

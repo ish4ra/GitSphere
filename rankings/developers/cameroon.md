@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **419** | 28 Nov 2026 | <a href="../../data/developers/CM.json">JSON</a> |
+| 🟡 Provisional | **419** | 29 Nov 2026 | <a href="../../data/developers/CM.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/chojuninengu"><img src="https://avatars.githubusercontent.com/u/180976849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chojuninengu"><b>JU-NINE NGU CHO</b></a><br><sub>&#64;chojuninengu</sub></td>
-<td align="right"><b>694</b></td>
+<td align="right"><b>695</b></td>
 <td align="right">133</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Kimbohlovette"><img src="https://avatars.githubusercontent.com/u/37558983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kimbohlovette"><b>KIMBOH LOVETTE</b></a><br><sub>&#64;Kimbohlovette</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">72</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/elroykanye"><img src="https://avatars.githubusercontent.com/u/68631069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elroykanye"><b>Elroy Kimbi</b></a><br><sub>&#64;elroykanye</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><sub>Yaoundé, Cameroon</sub></td>
 </tr>
 <tr>

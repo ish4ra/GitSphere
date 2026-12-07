@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 04 Dec 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **37** | 04 Dec 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -266,6 +266,20 @@
 <td align="right">32</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/Lithium876.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lithium876/ConTroll_Remote_Access_Trojan"><b>Lithium876/ConTroll&#95;Remote&#95;Access&#95;Trojan</b></a><br><sub>Created a VERY SIMPLE remote access Trojan that will establish administrative control over any windows machine it compr…</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">24</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/stefanocudini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanocudini/gpx-simplify-optimizer"><b>stefanocudini/gpx-simplify-optimizer</b></a><br><sub>Free Tracks Optimizer Online Service</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">30</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -274,7 +288,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 35 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 104 stars; 37 attributed candidates are tracked.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

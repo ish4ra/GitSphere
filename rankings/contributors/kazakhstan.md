@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **77** | 22 Nov 2026 | <a href="../../data/contributors/KZ.json">JSON</a> |
+| 🟠 Stale | **78** | 22 Nov 2026 | <a href="../../data/contributors/KZ.json">JSON</a> |
 
 </div>
 
@@ -655,6 +655,15 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/Yelpin"><img src="https://avatars.githubusercontent.com/u/100867403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yelpin"><b>Sergey Yelpin</b></a><br><sub>&#64;Yelpin · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/lavcraft"><img src="https://avatars.githubusercontent.com/u/576422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavcraft"><b>Kirill Tolkachev</b></a><br><sub>&#64;lavcraft · 318 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -663,7 +672,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Rocknrostov"><img src="https://avatars.githubusercontent.com/u/84806966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocknrostov"><b>CryptoBelka</b></a><br><sub>&#64;Rocknrostov · 118 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -672,7 +681,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/artemego"><img src="https://avatars.githubusercontent.com/u/32817907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemego"><b>Artem Egorov</b></a><br><sub>&#64;artemego · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -681,7 +690,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Sh3lldon"><img src="https://avatars.githubusercontent.com/u/78950174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sh3lldon"><b>Sh3lldon</b></a><br><sub>&#64;Sh3lldon · 285 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -690,7 +699,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/AwesomeXjs"><img src="https://avatars.githubusercontent.com/u/146631458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AwesomeXjs"><b>AwesomeX</b></a><br><sub>&#64;AwesomeXjs · 114 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -699,7 +708,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/uroboros-st36"><img src="https://avatars.githubusercontent.com/u/230621597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uroboros-st36"><b>Serjik Akhmetov</b></a><br><sub>&#64;uroboros-st36 · 149 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -708,7 +717,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/almasamrin"><img src="https://avatars.githubusercontent.com/u/20254046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almasamrin"><b>Almas Amrin</b></a><br><sub>&#64;almasamrin · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -723,7 +732,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 129 of 481 discovered developers (352 awaiting measurement).
+- **Measured:** 133 of 483 discovered developers (350 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 145 in round 1.

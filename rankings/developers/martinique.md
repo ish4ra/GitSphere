@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **180** | 28 Nov 2026 | <a href="../../data/developers/MQ.json">JSON</a> |
+| 🟡 Provisional | **180** | 29 Nov 2026 | <a href="../../data/developers/MQ.json">JSON</a> |
 
 </div>
 

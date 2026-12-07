@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 04 Dec 2026 | <a href="../data/OM.json">JSON</a> |
+| 🟡 Provisional | **16** | 04 Dec 2026 | <a href="../data/OM.json">JSON</a> |
 
 </div>
 
@@ -126,6 +126,13 @@
 <td align="right">80</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/Aslemammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aslemammad/react-worker-components-plugin"><b>Aslemammad/react-worker-components-plugin</b></a><br><sub>⚡ Something like react server components, but web workers instead of a server</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -134,8 +141,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 134 stars; 15 attributed candidates are tracked.
-- 16 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 105 stars; 16 attributed candidates are tracked.
+- 12 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

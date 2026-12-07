@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **591** | 28 Nov 2026 | <a href="../../data/developers/BI.json">JSON</a> |
+| 🟡 Provisional | **591** | 29 Nov 2026 | <a href="../../data/developers/BI.json">JSON</a> |
 
 </div>
 
@@ -534,58 +534,58 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/Desire1990"><img src="https://avatars.githubusercontent.com/u/55079306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Desire1990"><b>Desos&#95;Wajos</b></a><br><sub>&#64;Desire1990</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">37</td>
+<td><sub>Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/TuyisengeEdgar"><img src="https://avatars.githubusercontent.com/u/103114755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TuyisengeEdgar"><b>Tuyisenge Edgar</b></a><br><sub>&#64;TuyisengeEdgar</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">25</td>
 <td><sub>BURUNDI</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/francisdanzo"><img src="https://avatars.githubusercontent.com/u/173243953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisdanzo"><b>Francis Ndayubaha</b></a><br><sub>&#64;francisdanzo</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">18</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Dev-AKWANINE-Didier"><img src="https://avatars.githubusercontent.com/u/174253555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev-AKWANINE-Didier"><b>Dev-AKWANINE-Didier</b></a><br><sub>&#64;Dev-AKWANINE-Didier</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">14</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/dorian257"><img src="https://avatars.githubusercontent.com/u/60942129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorian257"><b>Rev. Dorian NIYONGABO</b></a><br><sub>&#64;dorian257</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">12</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/JubuNiyokoDev"><img src="https://avatars.githubusercontent.com/u/134217666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JubuNiyokoDev"><b>Jubu Niyoko Dev</b></a><br><sub>&#64;JubuNiyokoDev</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">58</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Fufunahimana"><img src="https://avatars.githubusercontent.com/u/122960699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fufunahimana"><b>Fulgence nahimana</b></a><br><sub>&#64;Fufunahimana</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">51</td>
 <td><sub>BURUNDI</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/b3rking"><img src="https://avatars.githubusercontent.com/u/31207091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b3rking"><b>ISHIMWE Eschyle Bersy</b></a><br><sub>&#64;b3rking</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">44</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/Desire1990"><img src="https://avatars.githubusercontent.com/u/55079306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Desire1990"><b>Desos&#95;Wajos</b></a><br><sub>&#64;Desire1990</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">37</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
@@ -744,24 +744,24 @@
 </tr>
 <tr>
 <td align="right">104</td>
+<td><a href="https://github.com/Evran0"><img src="https://avatars.githubusercontent.com/u/129213161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Evran0"><b>Eddy Poli</b></a><br><sub>&#64;Evran0</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">79</td>
+<td><sub>Bujumbura, Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">105</td>
 <td><a href="https://github.com/DanielCiroy"><img src="https://avatars.githubusercontent.com/u/142291477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielCiroy"><b>Daniel ciroy</b></a><br><sub>&#64;DanielCiroy</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">70</td>
 <td><sub>bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/ericsson048"><img src="https://avatars.githubusercontent.com/u/123806773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericsson048"><b>Ericsson ISHAKA</b></a><br><sub>&#64;ericsson048</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">67</td>
 <td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/Evran0"><img src="https://avatars.githubusercontent.com/u/129213161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Evran0"><b>Eddy Poli</b></a><br><sub>&#64;Evran0</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">64</td>
-<td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">107</td>
@@ -2496,7 +2496,7 @@
 <td align="right">354</td>
 <td><a href="https://github.com/amosndayikeza-dev"><img src="https://avatars.githubusercontent.com/u/237403306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosndayikeza-dev"><b>Amos NDAYIKEZA</b></a><br><sub>&#64;amosndayikeza-dev</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><sub>Bujumbura,Burundi</sub></td>
 </tr>
 <tr>

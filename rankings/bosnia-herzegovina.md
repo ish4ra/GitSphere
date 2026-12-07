@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **70** | 03 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **73** | 04 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -346,7 +346,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/ribice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ribice/goch"><b>ribice/goch</b></a><br><sub>Self hosted live chat server written in Go</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">31</td>
 <td>Go</td>
 </tr>
@@ -511,6 +511,27 @@
 <td align="right">27</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/ribice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ribice/gorsk-gin"><b>ribice/gorsk-gin</b></a><br><sub>🔥 Idiomatic Golang Restful Starter Kit using Gin</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">26</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/Innovic-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Innovic-io/angular-nestjs-rendering"><b>Innovic-io/angular-nestjs-rendering</b></a><br><sub>Angular 5+ server side rendering using NestJS :star: :fire: :boom:</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">14</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/vladotesanovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladotesanovic/typescript-mongoose-express"><b>vladotesanovic/typescript-mongoose-express</b></a><br><sub>Express and Mongoose ( async - await implementation )</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">29</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -519,7 +540,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 70 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 103 stars; 73 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

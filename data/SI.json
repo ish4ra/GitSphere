@@ -5,7 +5,7 @@
 "country": {"code":"SI","name":"Slovenia","slug":"slovenia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":224,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":67,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":220,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":224,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":66,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":220,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOUpvcvQ","name":"Strata","nameWithOwner":"Niko1221/Strata","url":"https://github.com/Niko1221/Strata","description":"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.","stars":51843,"forks":5977,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2026-09-24T16:40:20Z","pushedAt":"2026-12-05T08:58:17Z","archived":false,"owner":{"login":"Niko1221","name":"Niko Veit","type":"User","url":"https://github.com/Niko1221","location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTg4NjEyNzY=","name":"python-cheatsheet","nameWithOwner":"gto76/python-cheatsheet","url":"https://github.com/gto76/python-cheatsheet","description":"Comprehensive Python Cheatsheet","stars":39060,"forks":6689,"primaryLanguage":"Python","license":null,"createdAt":"2018-01-25T04:16:53Z","pushedAt":"2026-07-29T14:56:37Z","archived":false,"owner":{"login":"gto76","name":"Jure Šorn","type":"User","url":"https://github.com/gto76","location":"Ljubljana","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk1MjE0ODIyNw==","name":"huri","nameWithOwner":"sbelak/huri","url":"https://github.com/sbelak/huri","description":"Tools for the lazy data scientist","stars":227,"forks":16,"primaryLanguage":"Clojure","license":{"spdxId":"EPL-1.0"},"createdAt":"2016-02-20T10:31:18Z","pushedAt":"2019-02-05T16:12:15Z","archived":false,"owner":{"login":"sbelak","name":"Simon Belak","type":"User","url":"https://github.com/sbelak","location":"Ljubljana, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"},
   {"rank":100,"id":"R_kgDOIsrIiw","name":"codegpt","nameWithOwner":"timkmecl/codegpt","url":"https://github.com/timkmecl/codegpt","description":"VSCode extension that allows you to use GPT3 inside the IDE","stars":224,"forks":68,"primaryLanguage":"TypeScript","license":null,"createdAt":"2022-12-30T17:07:00Z","pushedAt":"2023-04-15T18:51:47Z","archived":false,"owner":{"login":"timkmecl","name":"Tim Kmecl","type":"User","url":"https://github.com/timkmecl","location":"Ljubljana, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "927f4652a07b544c",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "f3240a3ed4505b84",
+"updatedAt": "2026-12-07T02:34:48.804Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T02:34:48.804Z"
 }

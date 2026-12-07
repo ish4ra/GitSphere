@@ -124,6 +124,15 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/Femfus"><img src="https://avatars.githubusercontent.com/u/165794644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Femfus"><b>Molly</b></a><br><sub>&#64;Femfus · 1 followers</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">229</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/Marimuda"><img src="https://avatars.githubusercontent.com/u/24231136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marimuda"><b>Jákup Svøðstein</b></a><br><sub>&#64;Marimuda · 7 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">197</td>
@@ -132,7 +141,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/samal-rasmussen"><img src="https://avatars.githubusercontent.com/u/1503031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samal-rasmussen"><b>Sámal Rasmussen</b></a><br><sub>&#64;samal-rasmussen · 13 followers</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">115</td>
@@ -141,7 +150,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Theoistic"><img src="https://avatars.githubusercontent.com/u/3510805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theoistic"><b>Theodor Solbjorg</b></a><br><sub>&#64;Theoistic · 8 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">130</td>
@@ -150,20 +159,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/forkh"><img src="https://avatars.githubusercontent.com/u/2886212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forkh"><b>forkh</b></a><br><sub>&#64;forkh · 9 followers</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">101</td>
 <td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/Femfus"><img src="https://avatars.githubusercontent.com/u/165794644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Femfus"><b>Molly</b></a><br><sub>&#64;Femfus · 1 followers</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">94</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -223,7 +223,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/MiguelCard0so"><img src="https://avatars.githubusercontent.com/u/131684593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelCard0so"><b>MiguelCard0so</b></a><br><sub>&#64;MiguelCard0so · 7 followers</sub></td>
+<td><a href="https://github.com/MiguelCard0so"><img src="https://avatars.githubusercontent.com/u/131684593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelCard0so"><b>MiguelCard0so</b></a><br><sub>&#64;MiguelCard0so · 6 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
 <td align="right">0</td>

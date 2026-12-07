@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 04 Dec 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **31** | 04 Dec 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -224,6 +224,20 @@
 <td align="right">22</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/qcri-social.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri-social/AIDR"><b>qcri-social/AIDR</b></a><br><sub>Artificial Intelligence for Digital Response</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">42</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/myofficework000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myofficework000/JetMVI-Template"><b>myofficework000/JetMVI-Template</b></a><br><sub>Simple demo to use jetpack compose with MVI architecture with clean way.</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">13</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,7 +246,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 108 stars; 29 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 103 stars; 31 attributed candidates are tracked.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 04 Dec 2026 | <a href="../data/CF.json">JSON</a> |
+| 🟡 Provisional | **6** | 04 Dec 2026 | <a href="../data/CF.json">JSON</a> |
 
 </div>
 
@@ -56,6 +56,13 @@
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/forest-blog"><b>xusenlin/forest-blog</b></a><br><sub>:seedling:ForestBlog 是基于 go 语言开发的，适合用来学习和展示 markdown 文档的精美博客:)</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">23</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -64,7 +71,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 114 stars; 5 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 105 stars; 6 attributed candidates are tracked.
 - 24 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

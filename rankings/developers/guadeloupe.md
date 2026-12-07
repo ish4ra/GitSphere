@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **269** | 28 Nov 2026 | <a href="../../data/developers/GP.json">JSON</a> |
+| 🟡 Provisional | **269** | 29 Nov 2026 | <a href="../../data/developers/GP.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/khalil-tabbal"><img src="https://avatars.githubusercontent.com/u/417641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalil-tabbal"><b>Khalil TABBAL</b></a><br><sub>&#64;khalil-tabbal</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>38</b></td>
 <td align="right">9</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><a href="https://github.com/YannickSF"><img src="https://avatars.githubusercontent.com/u/25055663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YannickSF"><b>Yannick S. F</b></a><br><sub>&#64;YannickSF</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>

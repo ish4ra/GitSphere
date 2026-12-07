@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 04 Dec 2026 | <a href="../data/CU.json">JSON</a> |
+| 🟡 Provisional | **8** | 04 Dec 2026 | <a href="../data/CU.json">JSON</a> |
 
 </div>
 
@@ -63,6 +63,20 @@
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/geobarrod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geobarrod/KDE-Services"><b>geobarrod/KDE-Services</b></a><br><sub>Full features for Dolphin&#39;s (File Manager) right click contextual menu on KDE Plasma 6. Specially designed for OS based…</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">21</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/sdleffler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdleffler/qp-trie-rs"><b>sdleffler/qp-trie-rs</b></a><br><sub>An idiomatic and fast QP-trie implementation in pure Rust.</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">24</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -71,7 +85,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 138 stars; 6 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 103 stars; 8 attributed candidates are tracked.
 - **Location discovery:** term 0 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

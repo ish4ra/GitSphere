@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **497** | 28 Nov 2026 | <a href="../../data/developers/AD.json">JSON</a> |
+| 🟡 Provisional | **497** | 29 Nov 2026 | <a href="../../data/developers/AD.json">JSON</a> |
 
 </div>
 
@@ -408,30 +408,30 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/1wise"><img src="https://avatars.githubusercontent.com/u/13821744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1wise"><b>Henri W. Sirkia</b></a><br><sub>&#64;1wise</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">32</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/real-felix"><img src="https://avatars.githubusercontent.com/u/18555389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/real-felix"><b>Félix</b></a><br><sub>&#64;real-felix</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">31</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/MiquelOliveros"><img src="https://avatars.githubusercontent.com/u/32848581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiquelOliveros"><b>Miquel Oliveros</b></a><br><sub>&#64;MiquelOliveros</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/aseques"><img src="https://avatars.githubusercontent.com/u/555542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aseques"><b>aseques</b></a><br><sub>&#64;aseques</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">99</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/1wise"><img src="https://avatars.githubusercontent.com/u/13821744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1wise"><b>Henri W. Sirkia</b></a><br><sub>&#64;1wise</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">32</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -443,37 +443,37 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/dj-navarro"><img src="https://avatars.githubusercontent.com/u/56789665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dj-navarro"><b>Kalh</b></a><br><sub>&#64;dj-navarro</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">8</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/psychedel"><img src="https://avatars.githubusercontent.com/u/13717891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psychedel"><b>Anatol Myshkin</b></a><br><sub>&#64;psychedel</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">169</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/lluisfranco"><img src="https://avatars.githubusercontent.com/u/6582934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lluisfranco"><b>Lluis Franco</b></a><br><sub>&#64;lluisfranco</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">29</td>
 <td><sub>Ordino, Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/gneotux"><img src="https://avatars.githubusercontent.com/u/1918857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gneotux"><b>Giancarlo Muñoz Reinoso</b></a><br><sub>&#64;gneotux</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">15</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/jer0m"><img src="https://avatars.githubusercontent.com/u/15550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jer0m"><b>Blanchard Jerome</b></a><br><sub>&#64;jer0m</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">14</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/dj-navarro"><img src="https://avatars.githubusercontent.com/u/56789665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dj-navarro"><b>Kalh</b></a><br><sub>&#64;dj-navarro</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">9</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -1698,7 +1698,7 @@
 <td align="right">240</td>
 <td><a href="https://github.com/zhmailikvadim"><img src="https://avatars.githubusercontent.com/u/56409854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhmailikvadim"><b>SB</b></a><br><sub>&#64;zhmailikvadim</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

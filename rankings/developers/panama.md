@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 28 Nov 2026 | <a href="../../data/developers/PA.json">JSON</a> |
+| 🟡 Provisional | **405** | 29 Nov 2026 | <a href="../../data/developers/PA.json">JSON</a> |
 
 </div>
 
@@ -177,24 +177,24 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/RaulXH"><img src="https://avatars.githubusercontent.com/u/77165035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaulXH"><b>Raul XH</b></a><br><sub>&#64;RaulXH</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">15</td>
+<td><sub>Panama</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/Iardo"><img src="https://avatars.githubusercontent.com/u/6209460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iardo"><b>Ivan Ramos</b></a><br><sub>&#64;Iardo</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">10</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/ytzvan"><img src="https://avatars.githubusercontent.com/u/703873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ytzvan"><b>Ytzvan Mastino</b></a><br><sub>&#64;ytzvan</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">84</td>
 <td><sub>Panama City, Panama</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/RaulXH"><img src="https://avatars.githubusercontent.com/u/77165035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaulXH"><b>Raul XH</b></a><br><sub>&#64;RaulXH</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">15</td>
-<td><sub>Panama</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/Ginazai"><img src="https://avatars.githubusercontent.com/u/67808421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ginazai"><b>Rafael Caballero</b></a><br><sub>&#64;Ginazai</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><sub>Panama city, Panama</sub></td>
 </tr>
 <tr>

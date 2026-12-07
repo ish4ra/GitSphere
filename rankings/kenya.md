@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -619,7 +619,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/Raccoon254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raccoon254/Aviator-Automated-Betika-Bot"><b>Raccoon254/Aviator-Automated-Betika-Bot</b></a><br><sub>Automated Aviator Betting Bot for Betika, Spribe &amp; Other Aviator-style sites &#124; Node.js + Puppeteer &#124; Smart bankroll &amp; M…</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">165</td>
 <td>JavaScript</td>
 </tr>
@@ -634,14 +634,14 @@
 <td align="right">88</td>
 <td><img src="https://github.com/safaricom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/safaricom/mpesa-php-sdk"><b>safaricom/mpesa-php-sdk</b></a><br><sub>A PHP sdk for the new Mpesa RESTful APIs</sub></td>
 <td align="right"><b>198</b></td>
-<td align="right">236</td>
+<td align="right">237</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/Willy-Kimura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Willy-Kimura/SharpClipboard"><b>Willy-Kimura/SharpClipboard</b></a><br><sub>A library for anonymously monitoring clipboard entries.</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">35</td>
+<td align="right"><b>197</b></td>
+<td align="right">34</td>
 <td>C#</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **76** | 22 Nov 2026 | <a href="../../data/contributors/TD.json">JSON</a> |
+| 🟠 Stale | **77** | 22 Nov 2026 | <a href="../../data/contributors/TD.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/AliAttyallahAli"><img src="https://avatars.githubusercontent.com/u/101755510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliAttyallahAli"><b>Ali Attyallah Ali</b></a><br><sub>&#64;AliAttyallahAli · 14 followers</sub></td>
+<td><a href="https://github.com/AliAttyallahAli"><img src="https://avatars.githubusercontent.com/u/101755510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliAttyallahAli"><b>Ali Attyallah Ali</b></a><br><sub>&#64;AliAttyallahAli · 13 followers</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">157</td>
 <td align="right">0</td>
@@ -655,6 +655,15 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/n140289"><img src="https://avatars.githubusercontent.com/u/153727535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n140289"><b>Nassir Idriss ADAM</b></a><br><sub>&#64;n140289 · 1 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/01Hassa"><img src="https://avatars.githubusercontent.com/u/142748244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/01Hassa"><b>Hassa</b></a><br><sub>&#64;01Hassa · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -663,7 +672,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Bobsinging"><img src="https://avatars.githubusercontent.com/u/150949732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bobsinging"><b>Bob</b></a><br><sub>&#64;Bobsinging · 2 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -672,7 +681,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/mahamat-ali"><img src="https://avatars.githubusercontent.com/u/17354297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahamat-ali"><b>Mahamat Ali Youssouf</b></a><br><sub>&#64;mahamat-ali · 10 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -681,7 +690,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/fmarazi"><img src="https://avatars.githubusercontent.com/u/219822104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmarazi"><b>Florian Ndjerie Marazi</b></a><br><sub>&#64;fmarazi · 6 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -690,7 +699,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/DevItnene"><img src="https://avatars.githubusercontent.com/u/218762201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevItnene"><b>Mahamat Hassane Itnene</b></a><br><sub>&#64;DevItnene · 4 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -699,7 +708,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/th-huese"><img src="https://avatars.githubusercontent.com/u/78281885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/th-huese"><b>th0mass</b></a><br><sub>&#64;th-huese · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -714,7 +723,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 140 of 286 discovered developers (146 awaiting measurement).
+- **Measured:** 144 of 286 discovered developers (142 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 12 of 74 in round 1.

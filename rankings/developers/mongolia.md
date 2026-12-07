@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 28 Nov 2026 | <a href="../../data/developers/MN.json">JSON</a> |
+| 🟡 Provisional | **402** | 29 Nov 2026 | <a href="../../data/developers/MN.json">JSON</a> |
 
 </div>
 
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/vonqo"><img src="https://avatars.githubusercontent.com/u/7321444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vonqo"><b>Enkh-Amar Gantulga</b></a><br><sub>&#64;vonqo</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">36</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>

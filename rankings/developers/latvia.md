@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **466** | 28 Nov 2026 | <a href="../../data/developers/LV.json">JSON</a> |
+| 🟡 Provisional | **466** | 29 Nov 2026 | <a href="../../data/developers/LV.json">JSON</a> |
 
 </div>
 
@@ -37,604 +37,604 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/Mistrust12"><img src="https://avatars.githubusercontent.com/u/225989640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mistrust12"><b>Stay forever</b></a><br><sub>&#64;Mistrust12</sub></td>
-<td align="right"><b>1,144</b></td>
-<td align="right">55</td>
-<td><sub>Riga</sub></td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/therceman"><img src="https://avatars.githubusercontent.com/u/13289710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/therceman"><b>Anton</b></a><br><sub>&#64;therceman</sub></td>
 <td align="right"><b>608</b></td>
 <td align="right">3</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">4</td>
 <td><a href="https://github.com/kj89"><img src="https://avatars.githubusercontent.com/u/50621007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kj89"><b>kjnodes</b></a><br><sub>&#64;kj89</sub></td>
 <td align="right"><b>602</b></td>
 <td align="right">90</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bodrovis"><b>Elijah S. Krukowski</b></a><br><sub>&#64;bodrovis</sub></td>
 <td align="right"><b>533</b></td>
 <td align="right">83</td>
 <td><sub>Riga</sub></td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/esneko"><img src="https://avatars.githubusercontent.com/u/64329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esneko"><b>Andrejs Agejevs</b></a><br><sub>&#64;esneko</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">57</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/darjaorlova"><img src="https://avatars.githubusercontent.com/u/31982778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darjaorlova"><b>Darja Orlova</b></a><br><sub>&#64;darjaorlova</sub></td>
 <td align="right"><b>488</b></td>
 <td align="right">24</td>
 <td><sub>Latvia, Riga</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/wonderwhy-er"><img src="https://avatars.githubusercontent.com/u/1150639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonderwhy-er"><b>Eduard Ruzga</b></a><br><sub>&#64;wonderwhy-er</sub></td>
 <td align="right"><b>484</b></td>
 <td align="right">63</td>
 <td><sub>Riga</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/aivars"><img src="https://avatars.githubusercontent.com/u/774359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivars"><b>Aivars</b></a><br><sub>&#64;aivars</sub></td>
 <td align="right"><b>477</b></td>
 <td align="right">45</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/tostercx"><img src="https://avatars.githubusercontent.com/u/4965387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tostercx"><b>tostercx</b></a><br><sub>&#64;tostercx</sub></td>
 <td align="right"><b>458</b></td>
 <td align="right">30</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/sunny250984"><img src="https://avatars.githubusercontent.com/u/113693244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunny250984"><b>Sunny</b></a><br><sub>&#64;sunny250984</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">30</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/dxHubCoin"><img src="https://avatars.githubusercontent.com/u/75174374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dxHubCoin"><b>dxHub</b></a><br><sub>&#64;dxHubCoin</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasparsd"><b>Kaspars Dambis</b></a><br><sub>&#64;kasparsd</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">168</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/arturssmirnovs"><img src="https://avatars.githubusercontent.com/u/7140344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturssmirnovs"><b>Arturs Smirnovs</b></a><br><sub>&#64;arturssmirnovs</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">25</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/arthepsy"><img src="https://avatars.githubusercontent.com/u/7356025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthepsy"><b>Andris Raugulis</b></a><br><sub>&#64;arthepsy</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">66</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/cuu508"><img src="https://avatars.githubusercontent.com/u/661859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuu508"><b>Pēteris Caune</b></a><br><sub>&#64;cuu508</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">45</td>
 <td><sub>Valmiera, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/YahnisElsts"><img src="https://avatars.githubusercontent.com/u/2527434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YahnisElsts"><b>Yahnis Elsts</b></a><br><sub>&#64;YahnisElsts</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">11</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/0ki"><img src="https://avatars.githubusercontent.com/u/3155267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0ki"><b>Кirils Sоlovjоvs</b></a><br><sub>&#64;0ki</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">39</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/LatvianModder"><img src="https://avatars.githubusercontent.com/u/3844385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LatvianModder"><b>Kristiāns Micītis</b></a><br><sub>&#64;LatvianModder</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">11</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/kristapsk"><img src="https://avatars.githubusercontent.com/u/4500994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristapsk"><b>Kristaps Kaupe</b></a><br><sub>&#64;kristapsk</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">117</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/mbrock"><img src="https://avatars.githubusercontent.com/u/8154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbrock"><b>Mikael Brockman</b></a><br><sub>&#64;mbrock</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">185</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/elnormous"><img src="https://avatars.githubusercontent.com/u/1800338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elnormous"><b>Elviss Strazdins</b></a><br><sub>&#64;elnormous</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">105</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/seishun"><img src="https://avatars.githubusercontent.com/u/988441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seishun"><b>Nikolai Vavilov</b></a><br><sub>&#64;seishun</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">38</td>
 <td><sub>Riga</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/qiqt"><img src="https://avatars.githubusercontent.com/u/71264687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qiqt"><b>qiqt</b></a><br><sub>&#64;qiqt</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">9</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/lauris"><img src="https://avatars.githubusercontent.com/u/625264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauris"><b>Lauris Dzilums</b></a><br><sub>&#64;lauris</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">35</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/atiselsts"><img src="https://avatars.githubusercontent.com/u/3797089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atiselsts"><b>Atis Elsts</b></a><br><sub>&#64;atiselsts</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">49</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nezvers"><b>Agnis Aldiņš &quot;NeZvērs&quot;</b></a><br><sub>&#64;nezvers</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">65</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/gsamat"><img src="https://avatars.githubusercontent.com/u/705006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsamat"><b>Samat Galimov</b></a><br><sub>&#64;gsamat</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">39</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/TheWhisp"><img src="https://avatars.githubusercontent.com/u/969416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheWhisp"><b>Dāvis Mālnieks</b></a><br><sub>&#64;TheWhisp</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">39</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/stanislav-web"><img src="https://avatars.githubusercontent.com/u/5216760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanislav-web"><b>Stanislav WEB</b></a><br><sub>&#64;stanislav-web</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">41</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/rsim"><img src="https://avatars.githubusercontent.com/u/4736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rsim"><b>Raimonds Simanovskis</b></a><br><sub>&#64;rsim</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">46</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Maksims"><img src="https://avatars.githubusercontent.com/u/636263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maksims"><b>mrmaxm</b></a><br><sub>&#64;Maksims</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">30</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/duksis"><img src="https://avatars.githubusercontent.com/u/222101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duksis"><b>Hugo Duksis</b></a><br><sub>&#64;duksis</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">77</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/dbalabka"><img src="https://avatars.githubusercontent.com/u/1269372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbalabka"><b>Dmitry Balabka</b></a><br><sub>&#64;dbalabka</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">166</td>
 <td><sub>Latvia, Riga</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/datorium"><img src="https://avatars.githubusercontent.com/u/45357320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datorium"><b>Datorium</b></a><br><sub>&#64;datorium</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">93</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/slikts"><img src="https://avatars.githubusercontent.com/u/137872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slikts"><b>Reinis Ivanovs</b></a><br><sub>&#64;slikts</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">229</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/daGrevis"><img src="https://avatars.githubusercontent.com/u/509529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daGrevis"><b>Raitis Stengrevics</b></a><br><sub>&#64;daGrevis</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">39</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/abdulhakim-altunkaya"><img src="https://avatars.githubusercontent.com/u/83095824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulhakim-altunkaya"><b>Abdulhakim</b></a><br><sub>&#64;abdulhakim-altunkaya</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">116</td>
 <td><sub>Riga</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/KirilDev"><img src="https://avatars.githubusercontent.com/u/126055944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KirilDev"><b>Kirill</b></a><br><sub>&#64;KirilDev</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">8</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/ugisozols"><img src="https://avatars.githubusercontent.com/u/148708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugisozols"><b>Uģis Ozols</b></a><br><sub>&#64;ugisozols</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">42</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Kirlovon"><img src="https://avatars.githubusercontent.com/u/18380935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirlovon"><b>Kirills Reunovs</b></a><br><sub>&#64;Kirlovon</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">14</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/oleg-andreyev"><img src="https://avatars.githubusercontent.com/u/1244112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oleg-andreyev"><b>Oleg Andreyev</b></a><br><sub>&#64;oleg-andreyev</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">234</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/einars"><img src="https://avatars.githubusercontent.com/u/38091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/einars"><b>Einar Lielmanis</b></a><br><sub>&#64;einars</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">45</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/cappelnord"><img src="https://avatars.githubusercontent.com/u/116519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cappelnord"><b>Patrick Borgeat</b></a><br><sub>&#64;cappelnord</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">45</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/rabestro"><img src="https://avatars.githubusercontent.com/u/52966251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rabestro"><b>Jegors Čemisovs</b></a><br><sub>&#64;rabestro</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">153</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/martinsbalodis"><img src="https://avatars.githubusercontent.com/u/890132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinsbalodis"><b>Mārtiņš Balodis</b></a><br><sub>&#64;martinsbalodis</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">43</td>
 <td><sub>Rīga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/ebeigarts"><img src="https://avatars.githubusercontent.com/u/8155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebeigarts"><b>Edgars Beigarts</b></a><br><sub>&#64;ebeigarts</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">100</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/PKRoma"><img src="https://avatars.githubusercontent.com/u/639900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PKRoma"><b>Pēteris Kļaviņš</b></a><br><sub>&#64;PKRoma</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">167</td>
 <td><sub>Rīga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/lafriks"><img src="https://avatars.githubusercontent.com/u/165205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lafriks"><b>Lauris B</b></a><br><sub>&#64;lafriks</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">52</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/reinismx"><img src="https://avatars.githubusercontent.com/u/11248241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reinismx"><b>Reinis</b></a><br><sub>&#64;reinismx</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">10</td>
 <td><sub>Riga</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Marcisbee"><img src="https://avatars.githubusercontent.com/u/16621507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcisbee"><b>Marcis Bergmanis</b></a><br><sub>&#64;Marcisbee</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">92</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/ar2rsawseen"><img src="https://avatars.githubusercontent.com/u/399992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ar2rsawseen"><b>Arturs Sosins</b></a><br><sub>&#64;ar2rsawseen</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">41</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/DEgITx"><img src="https://avatars.githubusercontent.com/u/207785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEgITx"><b>Alexey Kasyanchuk</b></a><br><sub>&#64;DEgITx</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">32</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/EriksRemess"><img src="https://avatars.githubusercontent.com/u/176241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EriksRemess"><b>Ēriks</b></a><br><sub>&#64;EriksRemess</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">92</td>
 <td><sub>Saldus, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/aivarsk"><img src="https://avatars.githubusercontent.com/u/103240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivarsk"><b>Aivars Kalvāns</b></a><br><sub>&#64;aivarsk</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">0</td>
 <td><sub>Jelgava, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Vilsol"><img src="https://avatars.githubusercontent.com/u/1759390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vilsol"><b>Vilsol</b></a><br><sub>&#64;Vilsol</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">0</td>
 <td><sub>Riga, LV</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/serbinskis"><img src="https://avatars.githubusercontent.com/u/66483092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serbinskis"><b>Adrian</b></a><br><sub>&#64;serbinskis</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">27</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Crypt32"><img src="https://avatars.githubusercontent.com/u/6384119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crypt32"><b>Vadims Podāns</b></a><br><sub>&#64;Crypt32</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/PeyTy"><img src="https://avatars.githubusercontent.com/u/3642643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeyTy"><b>Miraculous Ladybugreport</b></a><br><sub>&#64;PeyTy</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/bakape"><img src="https://avatars.githubusercontent.com/u/7851952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakape"><b>bakape</b></a><br><sub>&#64;bakape</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/aik099"><img src="https://avatars.githubusercontent.com/u/1277526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aik099"><b>Alex</b></a><br><sub>&#64;aik099</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">0</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/skibish"><img src="https://avatars.githubusercontent.com/u/5479211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skibish"><b>Sergey Kibish</b></a><br><sub>&#64;skibish</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Druvis-Timma"><img src="https://avatars.githubusercontent.com/u/59503032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Druvis-Timma"><b>Druvis Timma</b></a><br><sub>&#64;Druvis-Timma</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">0</td>
 <td><sub>Riga</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/renat2985"><img src="https://avatars.githubusercontent.com/u/1230815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renat2985"><b>Renats K.</b></a><br><sub>&#64;renat2985</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/yarlson"><img src="https://avatars.githubusercontent.com/u/751584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yarlson"><b>Yar Kravtsov</b></a><br><sub>&#64;yarlson</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">0</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/denis-g"><img src="https://avatars.githubusercontent.com/u/771963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denis-g"><b>Denis G.</b></a><br><sub>&#64;denis-g</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/attenzione"><img src="https://avatars.githubusercontent.com/u/284987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/attenzione"><b>Sergey Margaritov</b></a><br><sub>&#64;attenzione</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">0</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/groovy-sky"><img src="https://avatars.githubusercontent.com/u/40501227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/groovy-sky"><b>Jurijs Fadejevs</b></a><br><sub>&#64;groovy-sky</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/racenis"><img src="https://avatars.githubusercontent.com/u/92914551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/racenis"><b>racenis</b></a><br><sub>&#64;racenis</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">0</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/valters-tomsons"><img src="https://avatars.githubusercontent.com/u/4209639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valters-tomsons"><b>Valters</b></a><br><sub>&#64;valters-tomsons</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/aivis"><img src="https://avatars.githubusercontent.com/u/935577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivis"><b>Aivis Silins</b></a><br><sub>&#64;aivis</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/kekcleader"><img src="https://avatars.githubusercontent.com/u/2365746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kekcleader"><b>Артур Ефимов</b></a><br><sub>&#64;kekcleader</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td><sub>Riga</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/SIA-IOTechnology"><img src="https://avatars.githubusercontent.com/u/229927133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SIA-IOTechnology"><b>IOTechnology</b></a><br><sub>&#64;SIA-IOTechnology</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/WheretIB"><img src="https://avatars.githubusercontent.com/u/7524683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WheretIB"><b>Vjačeslavs Jegorovs</b></a><br><sub>&#64;WheretIB</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/DeveloperMaris"><img src="https://avatars.githubusercontent.com/u/16559687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeveloperMaris"><b>Maris Lagzdins</b></a><br><sub>&#64;DeveloperMaris</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td><sub>Ventspils, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/agrism"><img src="https://avatars.githubusercontent.com/u/33702214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agrism"><b>agris</b></a><br><sub>&#64;agrism</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/skazhy"><img src="https://avatars.githubusercontent.com/u/168427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skazhy"><b>Kārlis Lauva</b></a><br><sub>&#64;skazhy</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">0</td>
+<td align="right">52</td>
 <td><sub>Rīga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/NyashniyVladya"><img src="https://avatars.githubusercontent.com/u/19994753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NyashniyVladya"><b>Vladya</b></a><br><sub>&#64;NyashniyVladya</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/nspavlo"><img src="https://avatars.githubusercontent.com/u/5214134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nspavlo"><b>Jans Pavlovs</b></a><br><sub>&#64;nspavlo</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/klesun"><img src="https://avatars.githubusercontent.com/u/5202330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klesun"><b>Artur Klesun</b></a><br><sub>&#64;klesun</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td><sub>Riga</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/aigarsdz"><img src="https://avatars.githubusercontent.com/u/1450110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aigarsdz"><b>Aigars Dzerviniks</b></a><br><sub>&#64;aigarsdz</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/dnasir"><img src="https://avatars.githubusercontent.com/u/1737051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnasir"><b>Dzulqarnain Nasir</b></a><br><sub>&#64;dnasir</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/jzarzeckis"><img src="https://avatars.githubusercontent.com/u/919350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jzarzeckis"><b>Jānis Zaržeckis</b></a><br><sub>&#64;jzarzeckis</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Anrijs"><img src="https://avatars.githubusercontent.com/u/1076297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anrijs"><b>Anrijs</b></a><br><sub>&#64;Anrijs</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Knagis"><img src="https://avatars.githubusercontent.com/u/8700285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Knagis"><b>Kārlis Gaņģis</b></a><br><sub>&#64;Knagis</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Rīga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/andreyv"><img src="https://avatars.githubusercontent.com/u/397308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreyv"><b>Andrey Vihrov</b></a><br><sub>&#64;andreyv</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">4</td>
+<td><sub>Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/makimenko"><img src="https://avatars.githubusercontent.com/u/11466819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makimenko"><b>Mihail Akimenko</b></a><br><sub>&#64;makimenko</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/makimenko"><img src="https://avatars.githubusercontent.com/u/11466819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makimenko"><b>Mihail Akimenko</b></a><br><sub>&#64;makimenko</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">0</td>
+<td><a href="https://github.com/kintaro00"><img src="https://avatars.githubusercontent.com/u/52887424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kintaro00"><b>Daniils</b></a><br><sub>&#64;kintaro00</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">3</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
@@ -646,7 +646,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/kintaro00"><img src="https://avatars.githubusercontent.com/u/52887424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kintaro00"><b>Daniils</b></a><br><sub>&#64;kintaro00</sub></td>
+<td><a href="https://github.com/richardevcom"><img src="https://avatars.githubusercontent.com/u/17192512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richardevcom"><b>richardevcom</b></a><br><sub>&#64;richardevcom</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
@@ -1024,17 +1024,17 @@
 </tr>
 <tr>
 <td align="right">144</td>
+<td><a href="https://github.com/LucyferYX"><img src="https://avatars.githubusercontent.com/u/81748500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LucyferYX"><b>Liene Krista Neimane</b></a><br><sub>&#64;LucyferYX</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">40</td>
+<td><sub>Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">145</td>
 <td><a href="https://github.com/Artifiction1"><img src="https://avatars.githubusercontent.com/u/104498651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artifiction1"><b>Agris Engelis</b></a><br><sub>&#64;Artifiction1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">39</td>
 <td><sub>Latvia Riga</sub></td>
-</tr>
-<tr>
-<td align="right">145</td>
-<td><a href="https://github.com/LucyferYX"><img src="https://avatars.githubusercontent.com/u/81748500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LucyferYX"><b>Liene Krista Neimane</b></a><br><sub>&#64;LucyferYX</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">39</td>
-<td><sub>Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">146</td>

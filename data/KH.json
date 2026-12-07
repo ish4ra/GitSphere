@@ -5,7 +5,7 @@
 "country": {"code":"KH","name":"Cambodia","slug":"cambodia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":107,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":17,"candidates":28,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":107,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":12,"candidates":28,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":174,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjY2Njg5NTE=","name":"react-native-raw-bottom-sheet","nameWithOwner":"nysamnang/react-native-raw-bottom-sheet","url":"https://github.com/nysamnang/react-native-raw-bottom-sheet","description":"Add Your Own Component To Bottom Sheet Whatever You Want (Android and iOS)","stars":1202,"forks":191,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2019-01-20T14:12:34Z","pushedAt":"2024-05-02T04:21:59Z","archived":false,"owner":{"login":"nysamnang","name":"NY Samnang","type":"User","url":"https://github.com/nysamnang","location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
   {"rank":2,"id":"R_kgDOGnj9pg","name":"storypad","nameWithOwner":"theachoem/storypad","url":"https://github.com/theachoem/storypad","description":"An open source diary & journal app with over 100k downloads 🪴","stars":1053,"forks":134,"primaryLanguage":"Dart","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-01-03T16:59:26Z","pushedAt":"2026-12-04T03:44:24Z","archived":false,"owner":{"login":"theachoem","name":"Thea Choem","type":"User","url":"https://github.com/theachoem","location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-04"},
@@ -36,8 +36,8 @@
   {"rank":27,"id":"R_kgDOOfGU-w","name":"sone","nameWithOwner":"seanghay/sone","url":"https://github.com/seanghay/sone","description":"A layout engine for image generation in JavaScript. Compose images like you write components.","stars":118,"forks":9,"primaryLanguage":"TypeScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-04-24T15:30:13Z","pushedAt":"2026-08-07T02:58:48Z","archived":false,"owner":{"login":"seanghay","name":"Seanghay Yath","type":"User","url":"https://github.com/seanghay","location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"},
   {"rank":28,"id":"R_kgDOJtr7Fg","name":"swing-toast-notifications","nameWithOwner":"DJ-Raven/swing-toast-notifications","url":"https://github.com/DJ-Raven/swing-toast-notifications","description":"Swing toast notifications use for java desktop application","stars":107,"forks":19,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2023-06-10T11:44:39Z","pushedAt":"2024-11-20T10:03:56Z","archived":false,"owner":{"login":"DJ-Raven","name":"Raven Laing","type":"User","url":"https://github.com/DJ-Raven","location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "3bc4d742764acd64",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "bd1d5511ea98660e",
+"updatedAt": "2026-12-07T02:34:48.804Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T02:34:48.804Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 28 Nov 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
+| 🟡 Provisional | **400** | 29 Nov 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
 
 </div>
 
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/Geekmaxxer"><img src="https://avatars.githubusercontent.com/u/83255316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geekmaxxer"><b>Pew</b></a><br><sub>&#64;Geekmaxxer</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
@@ -788,7 +788,7 @@
 <td align="right">110</td>
 <td><a href="https://github.com/grey0758"><img src="https://avatars.githubusercontent.com/u/110289906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grey0758"><b>徐业辉</b></a><br><sub>&#64;grey0758</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">37</td>
+<td align="right">40</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>

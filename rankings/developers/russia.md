@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1,000** | 28 Nov 2026 | <a href="../../data/developers/RU.json">JSON</a> |
+| 🟡 Provisional | **1,000** | 29 Nov 2026 | <a href="../../data/developers/RU.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Kwynto"><img src="https://avatars.githubusercontent.com/u/31433211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kwynto"><b>Constantine Zavezeon</b></a><br><sub>&#64;Kwynto</sub></td>
-<td align="right"><b>14,106</b></td>
+<td align="right"><b>14,114</b></td>
 <td align="right">20</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/alexey-goloburdin"><img src="https://avatars.githubusercontent.com/u/1895747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexey-goloburdin"><b>Alexey Goloburdin</b></a><br><sub>&#64;alexey-goloburdin</sub></td>
-<td align="right"><b>2,341</b></td>
+<td align="right"><b>2,342</b></td>
 <td align="right">37</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
@@ -227,42 +227,42 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/GlitchFisher"><img src="https://avatars.githubusercontent.com/u/136115919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GlitchFisher"><b>Bogdan Klimov</b></a><br><sub>&#64;GlitchFisher</sub></td>
-<td align="right"><b>1,171</b></td>
+<td align="right"><b>1,169</b></td>
 <td align="right">5</td>
 <td><sub>St. Petersburg</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/Sega757"><img src="https://avatars.githubusercontent.com/u/110115549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sega757"><b>Sega</b></a><br><sub>&#64;Sega757</sub></td>
-<td align="right"><b>1,124</b></td>
-<td align="right">23</td>
+<td align="right"><b>1,150</b></td>
+<td align="right">26</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/antonkomarev"><img src="https://avatars.githubusercontent.com/u/1849174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonkomarev"><b>Anton Komarev</b></a><br><sub>&#64;antonkomarev</sub></td>
-<td align="right"><b>1,062</b></td>
+<td align="right"><b>1,060</b></td>
 <td align="right">27</td>
 <td><sub>Mother Russia</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/RomanK2311"><img src="https://avatars.githubusercontent.com/u/134511491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomanK2311"><b>Roman Kunshin</b></a><br><sub>&#64;RomanK2311</sub></td>
+<td align="right"><b>1,051</b></td>
+<td align="right">2,993</td>
+<td><sub>Russian Federation, Republic of Udmurtia</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/NeilAlishev"><img src="https://avatars.githubusercontent.com/u/13526045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeilAlishev"><b>Neil Alishev</b></a><br><sub>&#64;NeilAlishev</sub></td>
 <td align="right"><b>1,044</b></td>
 <td align="right">42</td>
 <td><sub>Kazan</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><a href="https://github.com/RomanK2311"><img src="https://avatars.githubusercontent.com/u/134511491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomanK2311"><b>Roman Kunshin</b></a><br><sub>&#64;RomanK2311</sub></td>
-<td align="right"><b>1,043</b></td>
-<td align="right">2,904</td>
-<td><sub>Russian Federation, Republic of Udmurtia</sub></td>
-</tr>
-<tr>
 <td align="right">35</td>
 <td><a href="https://github.com/swabird"><img src="https://avatars.githubusercontent.com/u/2717140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swabird"><b>Maksim Viazovski</b></a><br><sub>&#64;swabird</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>963</b></td>
 <td align="right">78</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -276,8 +276,8 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/1t1sCooL"><img src="https://avatars.githubusercontent.com/u/137305666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1t1sCooL"><b>Mikhail Alabugin</b></a><br><sub>&#64;1t1sCooL</sub></td>
-<td align="right"><b>891</b></td>
-<td align="right">175</td>
+<td align="right"><b>893</b></td>
+<td align="right">177</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
@@ -304,28 +304,28 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/splincode"><img src="https://avatars.githubusercontent.com/u/12021443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/splincode"><b>Максим Иванов</b></a><br><sub>&#64;splincode</sub></td>
-<td align="right"><b>775</b></td>
-<td align="right">149</td>
+<td align="right"><b>785</b></td>
+<td align="right">150</td>
 <td><sub>Онега</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/extremecodetv"><img src="https://avatars.githubusercontent.com/u/16631907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/extremecodetv"><b>Artem Dontsov</b></a><br><sub>&#64;extremecodetv</sub></td>
-<td align="right"><b>773</b></td>
-<td align="right">35</td>
+<td align="right"><b>774</b></td>
+<td align="right">36</td>
 <td><sub>Russia, Novosibirsk</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/artdeell"><img src="https://avatars.githubusercontent.com/u/45949002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artdeell"><b>Maksim Belov</b></a><br><sub>&#64;artdeell</sub></td>
-<td align="right"><b>758</b></td>
+<td align="right"><b>759</b></td>
 <td align="right">57</td>
 <td><sub>Kostroma, Russia</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/nshmyrev"><img src="https://avatars.githubusercontent.com/u/2886672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nshmyrev"><b>Nickolay V. Shmyrev</b></a><br><sub>&#64;nshmyrev</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>754</b></td>
 <td align="right">0</td>
 <td><sub>Astrakhan, Russia</sub></td>
 </tr>
@@ -374,21 +374,21 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/demidovakatya"><img src="https://avatars.githubusercontent.com/u/5788652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demidovakatya"><b>Katya Demidova</b></a><br><sub>&#64;demidovakatya</sub></td>
-<td align="right"><b>635</b></td>
+<td align="right"><b>634</b></td>
 <td align="right">51</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/dkurt"><img src="https://avatars.githubusercontent.com/u/25801568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dkurt"><b>Dmitry Kurtaev</b></a><br><sub>&#64;dkurt</sub></td>
-<td align="right"><b>628</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">92</td>
 <td><sub>Nizhny Novgorod, Russia</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/FilimonovAlexey"><img src="https://avatars.githubusercontent.com/u/102375152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FilimonovAlexey"><b>Filimonov Alexey</b></a><br><sub>&#64;FilimonovAlexey</sub></td>
-<td align="right"><b>621</b></td>
+<td align="right"><b>618</b></td>
 <td align="right">45</td>
 <td><sub>Russia, Novosibirsk</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/AlexGladkov"><img src="https://avatars.githubusercontent.com/u/17588191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexGladkov"><b>Alex</b></a><br><sub>&#64;AlexGladkov</sub></td>
 <td align="right"><b>609</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/bravekirty"><img src="https://avatars.githubusercontent.com/u/120595999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bravekirty"><b>Kirill Tarasov</b></a><br><sub>&#64;bravekirty</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>588</b></td>
 <td align="right">111</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/HopelessCompass"><img src="https://avatars.githubusercontent.com/u/31845754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HopelessCompass"><b>Kristina Rustaveli</b></a><br><sub>&#64;HopelessCompass</sub></td>
-<td align="right"><b>576</b></td>
+<td align="right"><b>577</b></td>
 <td align="right">45</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/Domaman202"><img src="https://avatars.githubusercontent.com/u/51743763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Domaman202"><b>DomamaN202</b></a><br><sub>&#64;Domaman202</sub></td>
-<td align="right"><b>572</b></td>
+<td align="right"><b>574</b></td>
 <td align="right">99</td>
 <td><sub>Russia, Donetsk</sub></td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/Kamil665"><img src="https://avatars.githubusercontent.com/u/212176676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kamil665"><b>Kamil665</b></a><br><sub>&#64;Kamil665</sub></td>
-<td align="right"><b>562</b></td>
+<td align="right"><b>563</b></td>
 <td align="right">41</td>
 <td><sub>Krasnodar</sub></td>
 </tr>
@@ -471,150 +471,150 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/cinic"><img src="https://avatars.githubusercontent.com/u/67061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cinic"><b>Alexandr Andreev</b></a><br><sub>&#64;cinic</sub></td>
+<td align="right"><b>549</b></td>
+<td align="right">64</td>
+<td><sub>Russia, Saint-Petersburg</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/Kerminator1973"><img src="https://avatars.githubusercontent.com/u/32524563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kerminator1973"><b>Maksim Rozhkov</b></a><br><sub>&#64;Kerminator1973</sub></td>
+<td align="right"><b>546</b></td>
+<td align="right">18</td>
+<td><sub>Moscow, Russia</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/harryheman"><img src="https://avatars.githubusercontent.com/u/59837819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harryheman"><b>Igor Agapov</b></a><br><sub>&#64;harryheman</sub></td>
 <td align="right"><b>544</b></td>
 <td align="right">16</td>
 <td><sub>Ekaterinburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><a href="https://github.com/tg-bomze"><img src="https://avatars.githubusercontent.com/u/48222107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tg-bomze"><b>Denis Malimonov</b></a><br><sub>&#64;tg-bomze</sub></td>
 <td align="right"><b>543</b></td>
 <td align="right">26</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><a href="https://github.com/Kerminator1973"><img src="https://avatars.githubusercontent.com/u/32524563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kerminator1973"><b>Maksim Rozhkov</b></a><br><sub>&#64;Kerminator1973</sub></td>
-<td align="right"><b>541</b></td>
-<td align="right">18</td>
-<td><sub>Moscow, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/HoShiMin"><img src="https://avatars.githubusercontent.com/u/3404752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HoShiMin"><b>Александр</b></a><br><sub>&#64;HoShiMin</sub></td>
 <td align="right"><b>537</b></td>
 <td align="right">13</td>
 <td><sub>Нижний Новгород, Россия</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Quarx2k"><img src="https://avatars.githubusercontent.com/u/508314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quarx2k"><b>Nickolai Semendiaev</b></a><br><sub>&#64;Quarx2k</sub></td>
 <td align="right"><b>534</b></td>
 <td align="right">97</td>
 <td><sub>Russia, Omsk</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><a href="https://github.com/developer01234"><img src="https://avatars.githubusercontent.com/u/78211556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer01234"><b>Ruslan Shvetsov</b></a><br><sub>&#64;developer01234</sub></td>
+<td align="right">71</td>
+<td><a href="https://github.com/alalek"><img src="https://avatars.githubusercontent.com/u/4981219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alalek"><b>Alexander Alekhin</b></a><br><sub>&#64;alalek</sub></td>
 <td align="right"><b>534</b></td>
-<td align="right">1</td>
-<td><sub>Russia</sub></td>
+<td align="right">20</td>
+<td><sub>Nizhny Novgorod, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/mahenzon"><img src="https://avatars.githubusercontent.com/u/20804158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahenzon"><b>Suren Khorenyan</b></a><br><sub>&#64;mahenzon</sub></td>
 <td align="right"><b>533</b></td>
 <td align="right">157</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><a href="https://github.com/alalek"><img src="https://avatars.githubusercontent.com/u/4981219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alalek"><b>Alexander Alekhin</b></a><br><sub>&#64;alalek</sub></td>
-<td align="right"><b>532</b></td>
-<td align="right">20</td>
-<td><sub>Nizhny Novgorod, Russia</sub></td>
+<td align="right">73</td>
+<td><a href="https://github.com/developer01234"><img src="https://avatars.githubusercontent.com/u/78211556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer01234"><b>Ruslan Shvetsov</b></a><br><sub>&#64;developer01234</sub></td>
+<td align="right"><b>533</b></td>
+<td align="right">1</td>
+<td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/mrDIMAS"><img src="https://avatars.githubusercontent.com/u/2785135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrDIMAS"><b>Dmitry Stepanov</b></a><br><sub>&#64;mrDIMAS</sub></td>
 <td align="right"><b>529</b></td>
 <td align="right">36</td>
 <td><sub>Saint-Petersburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/floatdrop"><img src="https://avatars.githubusercontent.com/u/365089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/floatdrop"><b>Vsevolod Strukchinsky</b></a><br><sub>&#64;floatdrop</sub></td>
 <td align="right"><b>528</b></td>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><sub>Russia, Yekaterinburg</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
+<td><a href="https://github.com/cs2-dma"><img src="https://avatars.githubusercontent.com/u/330042266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cs2-dma"><b>CS2 DMA</b></a><br><sub>&#64;cs2-dma</sub></td>
+<td align="right"><b>525</b></td>
+<td align="right">1</td>
+<td><sub>Moscow, Russia</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/MzHmO"><img src="https://avatars.githubusercontent.com/u/92790655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MzHmO"><b>Michael Zhmaylo</b></a><br><sub>&#64;MzHmO</sub></td>
 <td align="right"><b>513</b></td>
 <td align="right">36</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><a href="https://github.com/adw0rd"><img src="https://avatars.githubusercontent.com/u/546889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adw0rd"><b>Mikhail Andreev</b></a><br><sub>&#64;adw0rd</sub></td>
-<td align="right"><b>508</b></td>
+<td align="right"><b>510</b></td>
 <td align="right">78</td>
 <td><sub>Russian, Saint-Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><a href="https://github.com/cinic"><img src="https://avatars.githubusercontent.com/u/67061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cinic"><b>Alexandr Andreev</b></a><br><sub>&#64;cinic</sub></td>
-<td align="right"><b>505</b></td>
-<td align="right">64</td>
-<td><sub>Russia, Saint-Petersburg</sub></td>
+<td align="right">79</td>
+<td><a href="https://github.com/Kurganov1993"><img src="https://avatars.githubusercontent.com/u/148395751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kurganov1993"><b>Kurganov Andrew</b></a><br><sub>&#64;Kurganov1993</sub></td>
+<td align="right"><b>510</b></td>
+<td align="right">9</td>
+<td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><a href="https://github.com/shwanoff"><img src="https://avatars.githubusercontent.com/u/1025114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shwanoff"><b>shwanoff</b></a><br><sub>&#64;shwanoff</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">89</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><a href="https://github.com/ellen-simonyan"><img src="https://avatars.githubusercontent.com/u/166033548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellen-simonyan"><b>Ellen</b></a><br><sub>&#64;ellen-simonyan</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">1</td>
 <td><sub>Nizhny Novgorod, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><a href="https://github.com/VladimirBalun"><img src="https://avatars.githubusercontent.com/u/28264438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladimirBalun"><b>Balun Vladimir</b></a><br><sub>&#64;VladimirBalun</sub></td>
 <td align="right"><b>482</b></td>
 <td align="right">26</td>
 <td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><a href="https://github.com/cs2-dma"><img src="https://avatars.githubusercontent.com/u/330042266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cs2-dma"><b>CS2 DMA</b></a><br><sub>&#64;cs2-dma</sub></td>
-<td align="right"><b>482</b></td>
-<td align="right">1</td>
-<td><sub>Moscow, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/Kurganov1993"><img src="https://avatars.githubusercontent.com/u/148395751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kurganov1993"><b>Kurganov Andrew</b></a><br><sub>&#64;Kurganov1993</sub></td>
-<td align="right"><b>473</b></td>
-<td align="right">9</td>
-<td><sub>Russia, Moscow</sub></td>
-</tr>
-<tr>
 <td align="right">83</td>
+<td><a href="https://github.com/TheAndreyZakharov"><img src="https://avatars.githubusercontent.com/u/184459733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheAndreyZakharov"><b>Andrey Zakharov</b></a><br><sub>&#64;TheAndreyZakharov</sub></td>
+<td align="right"><b>478</b></td>
+<td align="right">25</td>
+<td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/tazjin"><img src="https://avatars.githubusercontent.com/u/1552853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tazjin"><b>tazjin</b></a><br><sub>&#64;tazjin</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">145</td>
 <td><sub>Kazan</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Irina-Smol"><img src="https://avatars.githubusercontent.com/u/112115002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Irina-Smol"><b>Irina</b></a><br><sub>&#64;Irina-Smol</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>470</b></td>
 <td align="right">64</td>
 <td><sub>Moscow, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/TheAndreyZakharov"><img src="https://avatars.githubusercontent.com/u/184459733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheAndreyZakharov"><b>Andrey Zakharov</b></a><br><sub>&#64;TheAndreyZakharov</sub></td>
-<td align="right"><b>468</b></td>
-<td align="right">24</td>
-<td><sub>Russia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -653,17 +653,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/veged"><img src="https://avatars.githubusercontent.com/u/15365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veged"><b>Sergey Berezhnoy</b></a><br><sub>&#64;veged</sub></td>
-<td align="right"><b>440</b></td>
-<td align="right">91</td>
-<td><sub>Moscow, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/simplesmiler"><img src="https://avatars.githubusercontent.com/u/550229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simplesmiler"><b>Denis Karabaza</b></a><br><sub>&#64;simplesmiler</sub></td>
 <td align="right"><b>440</b></td>
 <td align="right">42</td>
 <td><sub>Dubna, Russian Federation</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/veged"><img src="https://avatars.githubusercontent.com/u/15365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veged"><b>Sergey Berezhnoy</b></a><br><sub>&#64;veged</sub></td>
+<td align="right"><b>439</b></td>
+<td align="right">91</td>
+<td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/ilyhalight"><img src="https://avatars.githubusercontent.com/u/62353659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyhalight"><b>Toil</b></a><br><sub>&#64;ilyhalight</sub></td>
-<td align="right"><b>414</b></td>
+<td align="right"><b>417</b></td>
 <td align="right">56</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -725,7 +725,7 @@
 <td align="right">101</td>
 <td><a href="https://github.com/timscriptov"><img src="https://avatars.githubusercontent.com/u/31324315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timscriptov"><b>timscriptov</b></a><br><sub>&#64;timscriptov</sub></td>
 <td align="right"><b>410</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Kurgan(Russia)</sub></td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 <tr>
 <td align="right">104</td>
 <td><a href="https://github.com/poma"><img src="https://avatars.githubusercontent.com/u/2109710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poma"><b>Roman Semenov</b></a><br><sub>&#64;poma</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">114</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
@@ -766,7 +766,7 @@
 <tr>
 <td align="right">107</td>
 <td><a href="https://github.com/alexander-ladygin"><img src="https://avatars.githubusercontent.com/u/29593338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexander-ladygin"><b>Alexander Ladygin</b></a><br><sub>&#64;alexander-ladygin</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">3</td>
 <td><sub>Russia, Cheboksary</sub></td>
 </tr>
@@ -857,7 +857,7 @@
 <tr>
 <td align="right">120</td>
 <td><a href="https://github.com/nukeykt"><img src="https://avatars.githubusercontent.com/u/15833655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nukeykt"><b>nukeykt</b></a><br><sub>&#64;nukeykt</sub></td>
-<td align="right"><b>359</b></td>
+<td align="right"><b>360</b></td>
 <td align="right">48</td>
 <td><sub>Russia, Yakutsk</sub></td>
 </tr>
@@ -1591,24 +1591,24 @@
 </tr>
 <tr>
 <td align="right">225</td>
+<td><a href="https://github.com/sergree"><img src="https://avatars.githubusercontent.com/u/43672811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergree"><b>Сергей Гришаков</b></a><br><sub>&#64;sergree</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">12</td>
+<td><sub>Москва, Российская Федерация</sub></td>
+</tr>
+<tr>
+<td align="right">226</td>
 <td><a href="https://github.com/fagci"><img src="https://avatars.githubusercontent.com/u/8795970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fagci"><b>Mikhail</b></a><br><sub>&#64;fagci</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">152</td>
 <td><sub>Novosibirsk</sub></td>
 </tr>
 <tr>
-<td align="right">226</td>
+<td align="right">227</td>
 <td><a href="https://github.com/dv0retsky"><img src="https://avatars.githubusercontent.com/u/202595533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dv0retsky"><b>Artur Dvoretsky</b></a><br><sub>&#64;dv0retsky</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">16</td>
 <td><sub>Russia, Moscow</sub></td>
-</tr>
-<tr>
-<td align="right">227</td>
-<td><a href="https://github.com/sergree"><img src="https://avatars.githubusercontent.com/u/43672811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergree"><b>Сергей Гришаков</b></a><br><sub>&#64;sergree</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">12</td>
-<td><sub>Москва, Российская Федерация</sub></td>
 </tr>
 <tr>
 <td align="right">228</td>
@@ -2739,45 +2739,45 @@
 </tr>
 <tr>
 <td align="right">389</td>
+<td><a href="https://github.com/slacky1965"><img src="https://avatars.githubusercontent.com/u/28629969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slacky1965"><b>Fedor Lizunkov</b></a><br><sub>&#64;slacky1965</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">59</td>
+<td><sub>Moscow</sub></td>
+</tr>
+<tr>
+<td align="right">390</td>
 <td><a href="https://github.com/Vagif85"><img src="https://avatars.githubusercontent.com/u/79307419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vagif85"><b>Vagif Babaev</b></a><br><sub>&#64;Vagif85</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">25</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">390</td>
+<td align="right">391</td>
 <td><a href="https://github.com/Eiden-one"><img src="https://avatars.githubusercontent.com/u/59832484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eiden-one"><b>Eiden-one</b></a><br><sub>&#64;Eiden-one</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">6</td>
 <td><sub>russia</sub></td>
 </tr>
 <tr>
-<td align="right">391</td>
+<td align="right">392</td>
 <td><a href="https://github.com/dvv"><img src="https://avatars.githubusercontent.com/u/211335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvv"><b>Vladimir Dronnikov</b></a><br><sub>&#64;dvv</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">141</td>
 <td><sub>Russia, Tver</sub></td>
 </tr>
 <tr>
-<td align="right">392</td>
+<td align="right">393</td>
 <td><a href="https://github.com/vjik"><img src="https://avatars.githubusercontent.com/u/525501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjik"><b>Sergei Predvoditelev</b></a><br><sub>&#64;vjik</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">71</td>
 <td><sub>Russia, Voronezh</sub></td>
 </tr>
 <tr>
-<td align="right">393</td>
+<td align="right">394</td>
 <td><a href="https://github.com/ingarbi"><img src="https://avatars.githubusercontent.com/u/104501854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingarbi"><b>Arby Sayid-Ibrakhimi</b></a><br><sub>&#64;ingarbi</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">69</td>
 <td><sub>Russia, Sunzha</sub></td>
-</tr>
-<tr>
-<td align="right">394</td>
-<td><a href="https://github.com/slacky1965"><img src="https://avatars.githubusercontent.com/u/28629969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slacky1965"><b>Fedor Lizunkov</b></a><br><sub>&#64;slacky1965</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">59</td>
-<td><sub>Moscow</sub></td>
 </tr>
 <tr>
 <td align="right">395</td>
@@ -4811,38 +4811,38 @@
 </tr>
 <tr>
 <td align="right">685</td>
+<td><a href="https://github.com/michaelbel"><img src="https://avatars.githubusercontent.com/u/16020628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelbel"><b>Michael Bely</b></a><br><sub>&#64;michaelbel</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">37</td>
+<td><sub>Moscow</sub></td>
+</tr>
+<tr>
+<td align="right">686</td>
 <td><a href="https://github.com/bozaro"><img src="https://avatars.githubusercontent.com/u/2458138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bozaro"><b>Artem V. Navrotskiy</b></a><br><sub>&#64;bozaro</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">686</td>
+<td align="right">687</td>
 <td><a href="https://github.com/pr701"><img src="https://avatars.githubusercontent.com/u/82527127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pr701"><b>pr701</b></a><br><sub>&#64;pr701</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">687</td>
+<td align="right">688</td>
 <td><a href="https://github.com/DC-SWAT"><img src="https://avatars.githubusercontent.com/u/5593563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DC-SWAT"><b>Ruslan Rostovtsev</b></a><br><sub>&#64;DC-SWAT</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">3</td>
 <td><sub>Russia, Novosibirsk</sub></td>
 </tr>
 <tr>
-<td align="right">688</td>
+<td align="right">689</td>
 <td><a href="https://github.com/alkoleft"><img src="https://avatars.githubusercontent.com/u/13838250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alkoleft"><b>Koryakin Aleksey</b></a><br><sub>&#64;alkoleft</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">0</td>
 <td><sub>SPb</sub></td>
-</tr>
-<tr>
-<td align="right">689</td>
-<td><a href="https://github.com/michaelbel"><img src="https://avatars.githubusercontent.com/u/16020628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelbel"><b>Michael Bely</b></a><br><sub>&#64;michaelbel</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">0</td>
-<td><sub>Moscow</sub></td>
 </tr>
 <tr>
 <td align="right">690</td>
@@ -4896,8 +4896,8 @@
 <tr>
 <td align="right">697</td>
 <td><a href="https://github.com/LazarenkoA"><img src="https://avatars.githubusercontent.com/u/15386101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazarenkoA"><b>Артем</b></a><br><sub>&#64;LazarenkoA</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">0</td>
+<td align="right"><b>85</b></td>
+<td align="right">49</td>
 <td><sub>Москва</sub></td>
 </tr>
 <tr>
@@ -4909,17 +4909,17 @@
 </tr>
 <tr>
 <td align="right">699</td>
-<td><a href="https://github.com/jointime1"><img src="https://avatars.githubusercontent.com/u/96395085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jointime1"><b>Alexander Starodubtsev</b></a><br><sub>&#64;jointime1</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">0</td>
-<td><sub>Russia</sub></td>
+<td><a href="https://github.com/viclovsky"><img src="https://avatars.githubusercontent.com/u/20776437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viclovsky"><b>Victor Orlovsky</b></a><br><sub>&#64;viclovsky</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">36</td>
+<td><sub>Saint Petersburg</sub></td>
 </tr>
 <tr>
 <td align="right">700</td>
-<td><a href="https://github.com/viclovsky"><img src="https://avatars.githubusercontent.com/u/20776437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viclovsky"><b>Victor Orlovsky</b></a><br><sub>&#64;viclovsky</sub></td>
+<td><a href="https://github.com/jointime1"><img src="https://avatars.githubusercontent.com/u/96395085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jointime1"><b>Alexander Starodubtsev</b></a><br><sub>&#64;jointime1</sub></td>
 <td align="right"><b>84</b></td>
-<td align="right">0</td>
-<td><sub>Saint Petersburg</sub></td>
+<td align="right">12</td>
+<td><sub>Russia</sub></td>
 </tr>
 <tr>
 <td align="right">701</td>
@@ -4930,24 +4930,24 @@
 </tr>
 <tr>
 <td align="right">702</td>
+<td><a href="https://github.com/pasaran"><img src="https://avatars.githubusercontent.com/u/43973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pasaran"><b>Sergey Nikitin</b></a><br><sub>&#64;pasaran</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">31</td>
+<td><sub>Moscow, Russia</sub></td>
+</tr>
+<tr>
+<td align="right">703</td>
 <td><a href="https://github.com/egormkn"><img src="https://avatars.githubusercontent.com/u/7170781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egormkn"><b>Egor Makarenko</b></a><br><sub>&#64;egormkn</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">0</td>
 <td><sub>Moscow / Tyumen, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">703</td>
+<td align="right">704</td>
 <td><a href="https://github.com/MichaelPilyavskiy"><img src="https://avatars.githubusercontent.com/u/12525837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelPilyavskiy"><b>MPL</b></a><br><sub>&#64;MichaelPilyavskiy</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
-</tr>
-<tr>
-<td align="right">704</td>
-<td><a href="https://github.com/pasaran"><img src="https://avatars.githubusercontent.com/u/43973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pasaran"><b>Sergey Nikitin</b></a><br><sub>&#64;pasaran</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">0</td>
-<td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
 <td align="right">705</td>
@@ -4993,38 +4993,38 @@
 </tr>
 <tr>
 <td align="right">711</td>
+<td><a href="https://github.com/akardapolov"><img src="https://avatars.githubusercontent.com/u/537977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akardapolov"><b>Alexander Kardapolov</b></a><br><sub>&#64;akardapolov</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">28</td>
+<td><sub>Yekaterinburg</sub></td>
+</tr>
+<tr>
+<td align="right">712</td>
 <td><a href="https://github.com/Kakadu"><img src="https://avatars.githubusercontent.com/u/438226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kakadu"><b>Dmitrii Kosarev</b></a><br><sub>&#64;Kakadu</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">0</td>
 <td><sub>Saint-Petersburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">712</td>
+<td align="right">713</td>
 <td><a href="https://github.com/nmayorov"><img src="https://avatars.githubusercontent.com/u/7074023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmayorov"><b>Nikolay Mayorov</b></a><br><sub>&#64;nmayorov</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Perm</sub></td>
 </tr>
 <tr>
-<td align="right">713</td>
+<td align="right">714</td>
 <td><a href="https://github.com/VN0"><img src="https://avatars.githubusercontent.com/u/37180264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VN0"><b>Young Developer</b></a><br><sub>&#64;VN0</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">714</td>
+<td align="right">715</td>
 <td><a href="https://github.com/kas-elvirov"><img src="https://avatars.githubusercontent.com/u/11409186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kas-elvirov"><b>Кас Элвиров</b></a><br><sub>&#64;kas-elvirov</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">21</td>
 <td><sub>Russia</sub></td>
-</tr>
-<tr>
-<td align="right">715</td>
-<td><a href="https://github.com/akardapolov"><img src="https://avatars.githubusercontent.com/u/537977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akardapolov"><b>Alexander Kardapolov</b></a><br><sub>&#64;akardapolov</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">0</td>
-<td><sub>Yekaterinburg</sub></td>
 </tr>
 <tr>
 <td align="right">716</td>
@@ -5035,59 +5035,59 @@
 </tr>
 <tr>
 <td align="right">717</td>
+<td><a href="https://github.com/antoninab4"><img src="https://avatars.githubusercontent.com/u/112638447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoninab4"><b>WingsNodeTeam</b></a><br><sub>&#64;antoninab4</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">104</td>
+<td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">718</td>
+<td><a href="https://github.com/zmactep"><img src="https://avatars.githubusercontent.com/u/1034785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmactep"><b>Pavel Yakovlev</b></a><br><sub>&#64;zmactep</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">66</td>
+<td><sub>St-Petersburg</sub></td>
+</tr>
+<tr>
+<td align="right">719</td>
 <td><a href="https://github.com/Tourenathan-G5organisation"><img src="https://avatars.githubusercontent.com/u/6596467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tourenathan-G5organisation"><b>Toure Nathan</b></a><br><sub>&#64;Tourenathan-G5organisation</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">62</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">718</td>
+<td align="right">720</td>
 <td><a href="https://github.com/kvyatkovskys"><img src="https://avatars.githubusercontent.com/u/8233076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kvyatkovskys"><b>Kviatkovskii Sergei</b></a><br><sub>&#64;kvyatkovskys</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">43</td>
 <td><sub>Russia, Pskov</sub></td>
 </tr>
 <tr>
-<td align="right">719</td>
-<td><a href="https://github.com/antoninab4"><img src="https://avatars.githubusercontent.com/u/112638447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoninab4"><b>WingsNodeTeam</b></a><br><sub>&#64;antoninab4</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">0</td>
-<td><sub>Russia</sub></td>
-</tr>
-<tr>
-<td align="right">720</td>
+<td align="right">721</td>
 <td><a href="https://github.com/rmrevin"><img src="https://avatars.githubusercontent.com/u/803507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmrevin"><b>Revin Roman</b></a><br><sub>&#64;rmrevin</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">721</td>
-<td><a href="https://github.com/zmactep"><img src="https://avatars.githubusercontent.com/u/1034785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmactep"><b>Pavel Yakovlev</b></a><br><sub>&#64;zmactep</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">0</td>
-<td><sub>St-Petersburg</sub></td>
+<td align="right">722</td>
+<td><a href="https://github.com/ia-stepanov"><img src="https://avatars.githubusercontent.com/u/86494748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ia-stepanov"><b>Igor Stepanov</b></a><br><sub>&#64;ia-stepanov</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">40</td>
+<td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">722</td>
+<td align="right">723</td>
 <td><a href="https://github.com/Maloy-Android"><img src="https://avatars.githubusercontent.com/u/177887593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maloy-Android"><b>Makson?</b></a><br><sub>&#64;Maloy-Android</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">23</td>
 <td><sub>Russian (Mordovia)</sub></td>
 </tr>
 <tr>
-<td align="right">723</td>
+<td align="right">724</td>
 <td><a href="https://github.com/Grawl"><img src="https://avatars.githubusercontent.com/u/846774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grawl"><b>Даниил Пронин</b></a><br><sub>&#64;Grawl</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td><sub>Vladivostok</sub></td>
-</tr>
-<tr>
-<td align="right">724</td>
-<td><a href="https://github.com/ia-stepanov"><img src="https://avatars.githubusercontent.com/u/86494748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ia-stepanov"><b>Igor Stepanov</b></a><br><sub>&#64;ia-stepanov</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">0</td>
-<td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
 <td align="right">725</td>
@@ -5128,7 +5128,7 @@
 <td align="right">730</td>
 <td><a href="https://github.com/darky"><img src="https://avatars.githubusercontent.com/u/1832800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darky"><b>Vladislav Botvin</b></a><br><sub>&#64;darky</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">0</td>
+<td align="right">194</td>
 <td><sub>Odintsovo</sub></td>
 </tr>
 <tr>
@@ -5238,31 +5238,31 @@
 </tr>
 <tr>
 <td align="right">746</td>
+<td><a href="https://github.com/Maxx53"><img src="https://avatars.githubusercontent.com/u/5123763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maxx53"><b>Maxx53</b></a><br><sub>&#64;Maxx53</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">20</td>
+<td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">747</td>
 <td><a href="https://github.com/playmean"><img src="https://avatars.githubusercontent.com/u/29231088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/playmean"><b>Aleksey Korolev</b></a><br><sub>&#64;playmean</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">19</td>
 <td><sub>Russia, Saint-Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">747</td>
+<td align="right">748</td>
 <td><a href="https://github.com/kaajjo"><img src="https://avatars.githubusercontent.com/u/87094439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaajjo"><b>kaajjo</b></a><br><sub>&#64;kaajjo</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">10</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">748</td>
+<td align="right">749</td>
 <td><a href="https://github.com/fbkcs"><img src="https://avatars.githubusercontent.com/u/44971422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fbkcs"><b>FBK CyberSecurity</b></a><br><sub>&#64;fbkcs</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">3</td>
 <td><sub>Moscow</sub></td>
-</tr>
-<tr>
-<td align="right">749</td>
-<td><a href="https://github.com/Maxx53"><img src="https://avatars.githubusercontent.com/u/5123763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maxx53"><b>Maxx53</b></a><br><sub>&#64;Maxx53</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">0</td>
-<td><sub>Russia</sub></td>
 </tr>
 <tr>
 <td align="right">750</td>
@@ -5301,17 +5301,17 @@
 </tr>
 <tr>
 <td align="right">755</td>
+<td><a href="https://github.com/artwist-polyakov"><img src="https://avatars.githubusercontent.com/u/42345388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artwist-polyakov"><b>Aleksandr Poliakov</b></a><br><sub>&#64;artwist-polyakov</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">57</td>
+<td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">756</td>
 <td><a href="https://github.com/azhirnov"><img src="https://avatars.githubusercontent.com/u/2104977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azhirnov"><b>Andrey</b></a><br><sub>&#64;azhirnov</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">18</td>
 <td><sub>Russia, Saint-Petersburg</sub></td>
-</tr>
-<tr>
-<td align="right">756</td>
-<td><a href="https://github.com/artwist-polyakov"><img src="https://avatars.githubusercontent.com/u/42345388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artwist-polyakov"><b>Aleksandr Poliakov</b></a><br><sub>&#64;artwist-polyakov</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">0</td>
-<td><sub>Russia</sub></td>
 </tr>
 <tr>
 <td align="right">757</td>
@@ -5455,10 +5455,10 @@
 </tr>
 <tr>
 <td align="right">777</td>
-<td><a href="https://github.com/vaban-ru"><img src="https://avatars.githubusercontent.com/u/31979423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vaban-ru"><b>Vladimir Banduristov</b></a><br><sub>&#64;vaban-ru</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">0</td>
-<td><sub>Russia, Moscow</sub></td>
+<td><a href="https://github.com/h4"><img src="https://avatars.githubusercontent.com/u/430023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h4"><b>Mikhail Baranov</b></a><br><sub>&#64;h4</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">165</td>
+<td><sub>St-Petersburg, Russia</sub></td>
 </tr>
 <tr>
 <td align="right">778</td>
@@ -5483,59 +5483,59 @@
 </tr>
 <tr>
 <td align="right">781</td>
+<td><a href="https://github.com/vaban-ru"><img src="https://avatars.githubusercontent.com/u/31979423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vaban-ru"><b>Vladimir Banduristov</b></a><br><sub>&#64;vaban-ru</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">22</td>
+<td><sub>Russia, Moscow</sub></td>
+</tr>
+<tr>
+<td align="right">782</td>
+<td><a href="https://github.com/Serg-Norseman"><img src="https://avatars.githubusercontent.com/u/11569274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Serg-Norseman"><b>Sergey Zhdanovskih</b></a><br><sub>&#64;Serg-Norseman</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">16</td>
+<td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">783</td>
+<td><a href="https://github.com/Shestak"><img src="https://avatars.githubusercontent.com/u/168703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shestak"><b>Michael</b></a><br><sub>&#64;Shestak</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">5</td>
+<td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">784</td>
 <td><a href="https://github.com/capissimo"><img src="https://avatars.githubusercontent.com/u/1763549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/capissimo"><b>Andrey Logunov</b></a><br><sub>&#64;capissimo</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">782</td>
-<td><a href="https://github.com/h4"><img src="https://avatars.githubusercontent.com/u/430023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h4"><b>Mikhail Baranov</b></a><br><sub>&#64;h4</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">0</td>
-<td><sub>St-Petersburg, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">783</td>
+<td align="right">785</td>
 <td><a href="https://github.com/Its-Kaizen"><img src="https://avatars.githubusercontent.com/u/72175468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Its-Kaizen"><b>InFamous 王</b></a><br><sub>&#64;Its-Kaizen</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td><sub>Saint-Pétersbourg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">784</td>
-<td><a href="https://github.com/Serg-Norseman"><img src="https://avatars.githubusercontent.com/u/11569274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Serg-Norseman"><b>Sergey Zhdanovskih</b></a><br><sub>&#64;Serg-Norseman</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">0</td>
-<td><sub>Russia</sub></td>
-</tr>
-<tr>
-<td align="right">785</td>
-<td><a href="https://github.com/Shestak"><img src="https://avatars.githubusercontent.com/u/168703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shestak"><b>Michael</b></a><br><sub>&#64;Shestak</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">0</td>
-<td><sub>Russia</sub></td>
-</tr>
-<tr>
 <td align="right">786</td>
+<td><a href="https://github.com/SevereCloud"><img src="https://avatars.githubusercontent.com/u/14944123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SevereCloud"><b>Daniil Suvorov</b></a><br><sub>&#64;SevereCloud</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">66</td>
+<td><sub>Russia, Arkhangelsk</sub></td>
+</tr>
+<tr>
+<td align="right">787</td>
 <td><a href="https://github.com/Kostr"><img src="https://avatars.githubusercontent.com/u/2064127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kostr"><b>Konstantin Aladyshev</b></a><br><sub>&#64;Kostr</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">32</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">787</td>
+<td align="right">788</td>
 <td><a href="https://github.com/alexpevzner"><img src="https://avatars.githubusercontent.com/u/28671745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexpevzner"><b>Alexander Pevzner</b></a><br><sub>&#64;alexpevzner</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">18</td>
 <td><sub>Moscow, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">788</td>
-<td><a href="https://github.com/SevereCloud"><img src="https://avatars.githubusercontent.com/u/14944123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SevereCloud"><b>Daniil Suvorov</b></a><br><sub>&#64;SevereCloud</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">0</td>
-<td><sub>Russia, Arkhangelsk</sub></td>
 </tr>
 <tr>
 <td align="right">789</td>
@@ -5560,87 +5560,87 @@
 </tr>
 <tr>
 <td align="right">792</td>
+<td><a href="https://github.com/blackbirdstudiorus"><img src="https://avatars.githubusercontent.com/u/99161257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackbirdstudiorus"><b>Loganet IPTV</b></a><br><sub>&#64;blackbirdstudiorus</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">3</td>
+<td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">793</td>
 <td><a href="https://github.com/Crazy-Geeks"><img src="https://avatars.githubusercontent.com/u/39135096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crazy-Geeks"><b>Dmitriy Semenov</b></a><br><sub>&#64;Crazy-Geeks</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">793</td>
+<td align="right">794</td>
 <td><a href="https://github.com/ivlevAstef"><img src="https://avatars.githubusercontent.com/u/5517599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivlevAstef"><b>Ivlev Alexander</b></a><br><sub>&#64;ivlevAstef</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">60</td>
 <td><sub>Russia, Novosibirsk</sub></td>
 </tr>
 <tr>
-<td align="right">794</td>
+<td align="right">795</td>
 <td><a href="https://github.com/3s3s"><img src="https://avatars.githubusercontent.com/u/6649319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3s3s"><b>3s3s</b></a><br><sub>&#64;3s3s</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">57</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">795</td>
+<td align="right">796</td>
 <td><a href="https://github.com/uvarov-frontend"><img src="https://avatars.githubusercontent.com/u/82662379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uvarov-frontend"><b>Yury Uvarov</b></a><br><sub>&#64;uvarov-frontend</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">19</td>
 <td><sub>Russian Federation</sub></td>
 </tr>
 <tr>
-<td align="right">796</td>
-<td><a href="https://github.com/blackbirdstudiorus"><img src="https://avatars.githubusercontent.com/u/99161257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackbirdstudiorus"><b>Loganet IPTV</b></a><br><sub>&#64;blackbirdstudiorus</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">0</td>
-<td><sub>Russia</sub></td>
-</tr>
-<tr>
 <td align="right">797</td>
-<td><a href="https://github.com/Iam1337"><img src="https://avatars.githubusercontent.com/u/1789116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iam1337"><b>Vladimir Sigalkin</b></a><br><sub>&#64;Iam1337</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">0</td>
-<td><sub>Moscow</sub></td>
-</tr>
-<tr>
-<td align="right">798</td>
 <td><a href="https://github.com/makzimi"><img src="https://avatars.githubusercontent.com/u/2886476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makzimi"><b>Maxim Kachinkin</b></a><br><sub>&#64;makzimi</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">799</td>
+<td align="right">798</td>
 <td><a href="https://github.com/nof1000"><img src="https://avatars.githubusercontent.com/u/1691762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nof1000"><b>Denis Maslennikov</b></a><br><sub>&#64;nof1000</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">0</td>
 <td><sub>St. Petersburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">800</td>
+<td align="right">799</td>
 <td><a href="https://github.com/vova7878"><img src="https://avatars.githubusercontent.com/u/46866705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vova7878"><b>Vladimir</b></a><br><sub>&#64;vova7878</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">0</td>
 <td><sub>Russian Federation, Novosibirsk</sub></td>
 </tr>
 <tr>
-<td align="right">801</td>
+<td align="right">800</td>
 <td><a href="https://github.com/wizi4d"><img src="https://avatars.githubusercontent.com/u/1905733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizi4d"><b>Evgeniy Pavlyuk</b></a><br><sub>&#64;wizi4d</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">802</td>
+<td align="right">801</td>
 <td><a href="https://github.com/SlavikMIPT"><img src="https://avatars.githubusercontent.com/u/6923936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SlavikMIPT"><b>SlavikMIPT</b></a><br><sub>&#64;SlavikMIPT</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">40</td>
 <td><sub>Russian Federation</sub></td>
 </tr>
 <tr>
-<td align="right">803</td>
+<td align="right">802</td>
 <td><a href="https://github.com/btimofeev"><img src="https://avatars.githubusercontent.com/u/1546407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/btimofeev"><b>Boris Timofeev</b></a><br><sub>&#64;btimofeev</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">28</td>
 <td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">803</td>
+<td><a href="https://github.com/Iam1337"><img src="https://avatars.githubusercontent.com/u/1789116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iam1337"><b>Vladimir Sigalkin</b></a><br><sub>&#64;Iam1337</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">16</td>
+<td><sub>Moscow</sub></td>
 </tr>
 <tr>
 <td align="right">804</td>
@@ -5665,493 +5665,493 @@
 </tr>
 <tr>
 <td align="right">807</td>
+<td><a href="https://github.com/vxlabinfo"><img src="https://avatars.githubusercontent.com/u/10077311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vxlabinfo"><b>VxLab</b></a><br><sub>&#64;vxlabinfo</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">5</td>
+<td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">808</td>
 <td><a href="https://github.com/DmitriySalnikov"><img src="https://avatars.githubusercontent.com/u/7782218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DmitriySalnikov"><b>Дмитрий Сальников</b></a><br><sub>&#64;DmitriySalnikov</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">0</td>
 <td><sub>Russian Federation</sub></td>
 </tr>
 <tr>
-<td align="right">808</td>
+<td align="right">809</td>
 <td><a href="https://github.com/jehy"><img src="https://avatars.githubusercontent.com/u/2296742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jehy"><b>Evgeny Bondarenko</b></a><br><sub>&#64;jehy</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">809</td>
+<td align="right">810</td>
 <td><a href="https://github.com/Pixelsuft"><img src="https://avatars.githubusercontent.com/u/68371847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pixelsuft"><b>pixelsuft</b></a><br><sub>&#64;Pixelsuft</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Krasnoyarskiy Kray, Krasnoyarsk</sub></td>
 </tr>
 <tr>
-<td align="right">810</td>
+<td align="right">811</td>
+<td><a href="https://github.com/plastinin"><img src="https://avatars.githubusercontent.com/u/11910528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plastinin"><b>Artem Plastinin</b></a><br><sub>&#64;plastinin</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">0</td>
+<td><sub>Moscow, Russia</sub></td>
+</tr>
+<tr>
+<td align="right">812</td>
 <td><a href="https://github.com/reverse-ex"><img src="https://avatars.githubusercontent.com/u/77421345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reverse-ex"><b>Sergey Senin</b></a><br><sub>&#64;reverse-ex</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">811</td>
-<td><a href="https://github.com/vxlabinfo"><img src="https://avatars.githubusercontent.com/u/10077311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vxlabinfo"><b>VxLab</b></a><br><sub>&#64;vxlabinfo</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">0</td>
-<td><sub>Russia</sub></td>
-</tr>
-<tr>
-<td align="right">812</td>
+<td align="right">813</td>
 <td><a href="https://github.com/evgps"><img src="https://avatars.githubusercontent.com/u/5622095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evgps"><b>Evgeny Ponomarev</b></a><br><sub>&#64;evgps</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">44</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">813</td>
+<td align="right">814</td>
 <td><a href="https://github.com/nDmitry"><img src="https://avatars.githubusercontent.com/u/2134568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nDmitry"><b>Dmitry Nikitenko</b></a><br><sub>&#64;nDmitry</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">36</td>
 <td><sub>Omsk, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">814</td>
+<td align="right">815</td>
+<td><a href="https://github.com/copych"><img src="https://avatars.githubusercontent.com/u/70332557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/copych"><b>copych</b></a><br><sub>&#64;copych</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">31</td>
+<td><sub>Moscow, Russia</sub></td>
+</tr>
+<tr>
+<td align="right">816</td>
 <td><a href="https://github.com/MYSOREZ"><img src="https://avatars.githubusercontent.com/u/69631925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MYSOREZ"><b>MYSOREZ</b></a><br><sub>&#64;MYSOREZ</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">30</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">815</td>
+<td align="right">817</td>
 <td><a href="https://github.com/k-code"><img src="https://avatars.githubusercontent.com/u/1827611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-code"><b>Vladimir Kornev</b></a><br><sub>&#64;k-code</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">16</td>
 <td><sub>Russian Federation, Omsk</sub></td>
 </tr>
 <tr>
-<td align="right">816</td>
-<td><a href="https://github.com/copych"><img src="https://avatars.githubusercontent.com/u/70332557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/copych"><b>copych</b></a><br><sub>&#64;copych</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">0</td>
-<td><sub>Moscow, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">817</td>
+<td align="right">818</td>
 <td><a href="https://github.com/jwadow"><img src="https://avatars.githubusercontent.com/u/47058724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jwadow"><b>Max Jwadow</b></a><br><sub>&#64;jwadow</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">818</td>
+<td align="right">819</td>
 <td><a href="https://github.com/kuzia15"><img src="https://avatars.githubusercontent.com/u/196674872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuzia15"><b>Vadim</b></a><br><sub>&#64;kuzia15</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">0</td>
 <td><sub>Tula, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">819</td>
+<td align="right">820</td>
 <td><a href="https://github.com/skeeks-semenov"><img src="https://avatars.githubusercontent.com/u/9209305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skeeks-semenov"><b>Semenov Alexander</b></a><br><sub>&#64;skeeks-semenov</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">820</td>
+<td align="right">821</td>
 <td><a href="https://github.com/uralbash"><img src="https://avatars.githubusercontent.com/u/619015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uralbash"><b>☮</b></a><br><sub>&#64;uralbash</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">0</td>
 <td><sub>Yekaterinburg</sub></td>
 </tr>
 <tr>
-<td align="right">821</td>
+<td align="right">822</td>
 <td><a href="https://github.com/vshakitskiy"><img src="https://avatars.githubusercontent.com/u/54102609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vshakitskiy"><b>Vladislav Shakitskiy</b></a><br><sub>&#64;vshakitskiy</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">0</td>
 <td><sub>Russian Federation</sub></td>
 </tr>
 <tr>
-<td align="right">822</td>
+<td align="right">823</td>
 <td><a href="https://github.com/ermouth"><img src="https://avatars.githubusercontent.com/u/1540047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ermouth"><b>ermouth</b></a><br><sub>&#64;ermouth</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">52</td>
 <td><sub>Arkhangelsk, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">823</td>
+<td align="right">824</td>
 <td><a href="https://github.com/victor-yacovlev"><img src="https://avatars.githubusercontent.com/u/1440088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victor-yacovlev"><b>Victor Yacovlev</b></a><br><sub>&#64;victor-yacovlev</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">26</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">824</td>
+<td align="right">825</td>
 <td><a href="https://github.com/antiden"><img src="https://avatars.githubusercontent.com/u/6802145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antiden"><b>antiden</b></a><br><sub>&#64;antiden</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">0</td>
 <td><sub>Kazan</sub></td>
 </tr>
 <tr>
-<td align="right">825</td>
+<td align="right">826</td>
 <td><a href="https://github.com/tie"><img src="https://avatars.githubusercontent.com/u/14792994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tie"><b>Ivan Trubach</b></a><br><sub>&#64;tie</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">826</td>
+<td align="right">827</td>
 <td><a href="https://github.com/BadKiko"><img src="https://avatars.githubusercontent.com/u/53761278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BadKiko"><b>【Ｋｉｋｏ】</b></a><br><sub>&#64;BadKiko</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">64</td>
 <td><sub>Saint-Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">827</td>
+<td align="right">828</td>
 <td><a href="https://github.com/trufanov-nok"><img src="https://avatars.githubusercontent.com/u/5746456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trufanov-nok"><b>Alexander Trufanov</b></a><br><sub>&#64;trufanov-nok</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">64</td>
 <td><sub>Russian Federation</sub></td>
 </tr>
 <tr>
-<td align="right">828</td>
+<td align="right">829</td>
 <td><a href="https://github.com/v1tzor"><img src="https://avatars.githubusercontent.com/u/116388544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1tzor"><b>Stanislav Aleshin</b></a><br><sub>&#64;v1tzor</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">9</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">829</td>
+<td align="right">830</td>
 <td><a href="https://github.com/misha-tgshv"><img src="https://avatars.githubusercontent.com/u/15308581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/misha-tgshv"><b>Misha Tugushev</b></a><br><sub>&#64;misha-tgshv</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">5</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">830</td>
+<td align="right">831</td>
 <td><a href="https://github.com/fserg"><img src="https://avatars.githubusercontent.com/u/10930692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fserg"><b>Sergey Filkin</b></a><br><sub>&#64;fserg</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">831</td>
+<td align="right">832</td>
 <td><a href="https://github.com/IsFilimonov"><img src="https://avatars.githubusercontent.com/u/26282294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsFilimonov"><b>Ilia Filimonov</b></a><br><sub>&#64;IsFilimonov</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russian Federation</sub></td>
 </tr>
 <tr>
-<td align="right">832</td>
+<td align="right">833</td>
 <td><a href="https://github.com/Limych"><img src="https://avatars.githubusercontent.com/u/8019701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Limych"><b>Andrey &quot;Limych&quot; Khrolenok</b></a><br><sub>&#64;Limych</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">833</td>
+<td align="right">834</td>
 <td><a href="https://github.com/mishamyrt"><img src="https://avatars.githubusercontent.com/u/19162401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mishamyrt"><b>Mikhael Khrustik</b></a><br><sub>&#64;mishamyrt</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">0</td>
 <td><sub>Armavir, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">834</td>
+<td align="right">835</td>
 <td><a href="https://github.com/visavi"><img src="https://avatars.githubusercontent.com/u/826831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visavi"><b>Alexander Grigorev</b></a><br><sub>&#64;visavi</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">835</td>
+<td align="right">836</td>
+<td><a href="https://github.com/dmishin"><img src="https://avatars.githubusercontent.com/u/132643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmishin"><b>Dmitry</b></a><br><sub>&#64;dmishin</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">45</td>
+<td><sub>SPb</sub></td>
+</tr>
+<tr>
+<td align="right">837</td>
 <td><a href="https://github.com/versilov"><img src="https://avatars.githubusercontent.com/u/669812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/versilov"><b>Stas Versilov</b></a><br><sub>&#64;versilov</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">34</td>
 <td><sub>Samara, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">836</td>
+<td align="right">838</td>
 <td><a href="https://github.com/Antoshidza"><img src="https://avatars.githubusercontent.com/u/19982288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antoshidza"><b>TonyMax</b></a><br><sub>&#64;Antoshidza</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">20</td>
 <td><sub>Rostov-on-Don, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">837</td>
+<td align="right">839</td>
 <td><a href="https://github.com/AlexeyBoiko"><img src="https://avatars.githubusercontent.com/u/29090032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexeyBoiko"><b>Alexey Boyko</b></a><br><sub>&#64;AlexeyBoiko</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">13</td>
 <td><sub>Russian Federation</sub></td>
 </tr>
 <tr>
-<td align="right">838</td>
-<td><a href="https://github.com/dmishin"><img src="https://avatars.githubusercontent.com/u/132643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmishin"><b>Dmitry</b></a><br><sub>&#64;dmishin</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">0</td>
-<td><sub>SPb</sub></td>
-</tr>
-<tr>
-<td align="right">839</td>
+<td align="right">840</td>
 <td><a href="https://github.com/InfiniteC0re"><img src="https://avatars.githubusercontent.com/u/41500931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InfiniteC0re"><b>Ilya Sebulke</b></a><br><sub>&#64;InfiniteC0re</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">840</td>
+<td align="right">841</td>
 <td><a href="https://github.com/MassonNN"><img src="https://avatars.githubusercontent.com/u/35528949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MassonNN"><b>Ilya Lyapin</b></a><br><sub>&#64;MassonNN</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">841</td>
+<td align="right">842</td>
 <td><a href="https://github.com/Peopl3s"><img src="https://avatars.githubusercontent.com/u/28685107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peopl3s"><b>Максим Мельников</b></a><br><sub>&#64;Peopl3s</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">842</td>
+<td align="right">843</td>
 <td><a href="https://github.com/thekvs"><img src="https://avatars.githubusercontent.com/u/217860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thekvs"><b>Konstantin Sorokin</b></a><br><sub>&#64;thekvs</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">843</td>
+<td align="right">844</td>
 <td><a href="https://github.com/tmp64"><img src="https://avatars.githubusercontent.com/u/20199236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmp64"><b>tmp64</b></a><br><sub>&#64;tmp64</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">844</td>
+<td align="right">845</td>
 <td><a href="https://github.com/vladislav805"><img src="https://avatars.githubusercontent.com/u/10882576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladislav805"><b>Vladislav Veluga</b></a><br><sub>&#64;vladislav805</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">0</td>
 <td><sub>Saint-Petersburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">845</td>
+<td align="right">846</td>
 <td><a href="https://github.com/kaparray"><img src="https://avatars.githubusercontent.com/u/31259204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaparray"><b>Kirill Adeshchenko</b></a><br><sub>&#64;kaparray</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">25</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">846</td>
+<td align="right">847</td>
+<td><a href="https://github.com/kunjara"><img src="https://avatars.githubusercontent.com/u/3120040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kunjara"><b>Kunjara</b></a><br><sub>&#64;kunjara</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">3</td>
+<td><sub>Saratov</sub></td>
+</tr>
+<tr>
+<td align="right">848</td>
 <td><a href="https://github.com/evolutionleo"><img src="https://avatars.githubusercontent.com/u/44549380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evolutionleo"><b>Evoleo</b></a><br><sub>&#64;evolutionleo</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">0</td>
 <td><sub>Innopolis, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">847</td>
+<td align="right">849</td>
 <td><a href="https://github.com/jugatsu"><img src="https://avatars.githubusercontent.com/u/2243323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jugatsu"><b>Anton Kvashenkin</b></a><br><sub>&#64;jugatsu</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">848</td>
-<td><a href="https://github.com/kunjara"><img src="https://avatars.githubusercontent.com/u/3120040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kunjara"><b>Kunjara</b></a><br><sub>&#64;kunjara</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">0</td>
-<td><sub>Saratov</sub></td>
-</tr>
-<tr>
-<td align="right">849</td>
+<td align="right">850</td>
 <td><a href="https://github.com/minikarma"><img src="https://avatars.githubusercontent.com/u/1187141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minikarma"><b>Andrey</b></a><br><sub>&#64;minikarma</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">850</td>
+<td align="right">851</td>
 <td><a href="https://github.com/rekryt"><img src="https://avatars.githubusercontent.com/u/181338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rekryt"><b>Sergey Krupkin</b></a><br><sub>&#64;rekryt</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Krasnogorsk</sub></td>
 </tr>
 <tr>
-<td align="right">851</td>
+<td align="right">852</td>
 <td><a href="https://github.com/ser94mor"><img src="https://avatars.githubusercontent.com/u/2496083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ser94mor"><b>Sergey Morozov</b></a><br><sub>&#64;ser94mor</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">852</td>
+<td align="right">853</td>
 <td><a href="https://github.com/avilliai"><img src="https://avatars.githubusercontent.com/u/99066610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avilliai"><b>Alpherg</b></a><br><sub>&#64;avilliai</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">108</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">853</td>
+<td align="right">854</td>
 <td><a href="https://github.com/labdmitriy"><img src="https://avatars.githubusercontent.com/u/9625027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/labdmitriy"><b>Dmitry Labazkin</b></a><br><sub>&#64;labdmitriy</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">43</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">854</td>
+<td align="right">855</td>
 <td><a href="https://github.com/ujifgc"><img src="https://avatars.githubusercontent.com/u/108798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ujifgc"><b>Igor Bochkariov</b></a><br><sub>&#64;ujifgc</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">43</td>
 <td><sub>Izhevsk, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">855</td>
+<td align="right">856</td>
 <td><a href="https://github.com/CatcherITGF"><img src="https://avatars.githubusercontent.com/u/1439183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CatcherITGF"><b>Catcher In The Grain Field</b></a><br><sub>&#64;CatcherITGF</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">32</td>
 <td><sub>Krasnodar, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">856</td>
+<td align="right">857</td>
 <td><a href="https://github.com/lavr"><img src="https://avatars.githubusercontent.com/u/129239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavr"><b>Sergey Lavrinenko</b></a><br><sub>&#64;lavr</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">30</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">857</td>
+<td align="right">858</td>
+<td><a href="https://github.com/Perfomer"><img src="https://avatars.githubusercontent.com/u/16479387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Perfomer"><b>Denis Balchugov</b></a><br><sub>&#64;Perfomer</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">18</td>
+<td><sub>Russia, Krasnoyarsk</sub></td>
+</tr>
+<tr>
+<td align="right">859</td>
 <td><a href="https://github.com/TBXin"><img src="https://avatars.githubusercontent.com/u/1242348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TBXin"><b>ReikoKitsune</b></a><br><sub>&#64;TBXin</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">14</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">858</td>
+<td align="right">860</td>
 <td><a href="https://github.com/Stigmatoz"><img src="https://avatars.githubusercontent.com/u/23387046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stigmatoz"><b>Alex Khrisanfov</b></a><br><sub>&#64;Stigmatoz</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">5</td>
 <td><sub>Saint Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">859</td>
+<td align="right">861</td>
 <td><a href="https://github.com/jjewuz"><img src="https://avatars.githubusercontent.com/u/53698992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjewuz"><b>Maxim Denisov</b></a><br><sub>&#64;jjewuz</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">0</td>
 <td><sub>Saratov, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">860</td>
+<td align="right">862</td>
 <td><a href="https://github.com/nick-nh"><img src="https://avatars.githubusercontent.com/u/11758539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nick-nh"><b>nnh</b></a><br><sub>&#64;nick-nh</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">0</td>
 <td><sub>Russia, St. Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">861</td>
+<td align="right">863</td>
 <td><a href="https://github.com/obartunov"><img src="https://avatars.githubusercontent.com/u/6375650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obartunov"><b>Oleg Bartunov</b></a><br><sub>&#64;obartunov</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">862</td>
-<td><a href="https://github.com/Perfomer"><img src="https://avatars.githubusercontent.com/u/16479387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Perfomer"><b>Denis Balchugov</b></a><br><sub>&#64;Perfomer</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">0</td>
-<td><sub>Russia, Krasnoyarsk</sub></td>
-</tr>
-<tr>
-<td align="right">863</td>
+<td align="right">864</td>
 <td><a href="https://github.com/wizardjedi"><img src="https://avatars.githubusercontent.com/u/36065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizardjedi"><b>Sayapin Alexander</b></a><br><sub>&#64;wizardjedi</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">864</td>
+<td align="right">865</td>
 <td><a href="https://github.com/MrRefactoring"><img src="https://avatars.githubusercontent.com/u/10329528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrRefactoring"><b>Vladislav Tupikin</b></a><br><sub>&#64;MrRefactoring</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">111</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">865</td>
+<td align="right">866</td>
 <td><a href="https://github.com/raitonoberu"><img src="https://avatars.githubusercontent.com/u/64320078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raitonoberu"><b>Denis</b></a><br><sub>&#64;raitonoberu</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">31</td>
 <td><sub>Russia, Yekaterinburg</sub></td>
 </tr>
 <tr>
-<td align="right">866</td>
+<td align="right">867</td>
 <td><a href="https://github.com/maks-sh"><img src="https://avatars.githubusercontent.com/u/17473095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maks-sh"><b>Maksim Shevchenko</b></a><br><sub>&#64;maks-sh</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">12</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">867</td>
+<td align="right">868</td>
 <td><a href="https://github.com/deceptions"><img src="https://avatars.githubusercontent.com/u/90317356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deceptions"><b>deceptions</b></a><br><sub>&#64;deceptions</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">3</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">868</td>
+<td align="right">869</td>
 <td><a href="https://github.com/AJIEKCX"><img src="https://avatars.githubusercontent.com/u/18354891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AJIEKCX"><b>Alex Panov</b></a><br><sub>&#64;AJIEKCX</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">0</td>
 <td><sub>Yekaterinburg</sub></td>
 </tr>
 <tr>
-<td align="right">869</td>
+<td align="right">870</td>
 <td><a href="https://github.com/apsavin"><img src="https://avatars.githubusercontent.com/u/632171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apsavin"><b>Alexander Savin</b></a><br><sub>&#64;apsavin</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">870</td>
+<td align="right">871</td>
 <td><a href="https://github.com/bbrodriges"><img src="https://avatars.githubusercontent.com/u/871322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbrodriges"><b>bbrodriges</b></a><br><sub>&#64;bbrodriges</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">871</td>
+<td align="right">872</td>
 <td><a href="https://github.com/BiteDasher"><img src="https://avatars.githubusercontent.com/u/48867887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BiteDasher"><b>Artemii NaeekovVSky</b></a><br><sub>&#64;BiteDasher</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">872</td>
+<td align="right">873</td>
 <td><a href="https://github.com/alexanderk23"><img src="https://avatars.githubusercontent.com/u/1713462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderk23"><b>Alexander Kovalenko</b></a><br><sub>&#64;alexanderk23</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">52</td>
 <td><sub>Krasnodar, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">873</td>
+<td align="right">874</td>
 <td><a href="https://github.com/ifsmirnov"><img src="https://avatars.githubusercontent.com/u/1241053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ifsmirnov"><b>Ivan Smirnov</b></a><br><sub>&#64;ifsmirnov</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">25</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">874</td>
+<td align="right">875</td>
 <td><a href="https://github.com/devote"><img src="https://avatars.githubusercontent.com/u/367691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devote"><b>Dmitrii Pakhtinov</b></a><br><sub>&#64;devote</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">15</td>
 <td><sub>Russia, Saint-Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">875</td>
+<td align="right">876</td>
 <td><a href="https://github.com/foxweb"><img src="https://avatars.githubusercontent.com/u/51654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foxweb"><b>Aleksey Kurepin</b></a><br><sub>&#64;foxweb</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">876</td>
-<td><a href="https://github.com/rcd27"><img src="https://avatars.githubusercontent.com/u/20042955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcd27"><b>Stanislav Zemlyakov</b></a><br><sub>&#64;rcd27</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">0</td>
-<td><sub>Russian Federation</sub></td>
 </tr>
 <tr>
 <td align="right">877</td>
@@ -6169,857 +6169,857 @@
 </tr>
 <tr>
 <td align="right">879</td>
+<td><a href="https://github.com/rcd27"><img src="https://avatars.githubusercontent.com/u/20042955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcd27"><b>Stanislav Zemlyakov</b></a><br><sub>&#64;rcd27</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">69</td>
+<td><sub>Russian Federation</sub></td>
+</tr>
+<tr>
+<td align="right">880</td>
+<td><a href="https://github.com/chadlrnsn"><img src="https://avatars.githubusercontent.com/u/82889297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chadlrnsn"><b>chad</b></a><br><sub>&#64;chadlrnsn</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">24</td>
+<td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">881</td>
 <td><a href="https://github.com/shuhart"><img src="https://avatars.githubusercontent.com/u/5305278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shuhart"><b>Bogdan Kornev</b></a><br><sub>&#64;shuhart</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">23</td>
 <td><sub>Kazan</sub></td>
 </tr>
 <tr>
-<td align="right">880</td>
+<td align="right">882</td>
 <td><a href="https://github.com/justdanpo"><img src="https://avatars.githubusercontent.com/u/94048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justdanpo"><b>Denis Porfiryev</b></a><br><sub>&#64;justdanpo</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">22</td>
 <td><sub>St.Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">881</td>
+<td align="right">883</td>
 <td><a href="https://github.com/R3CI"><img src="https://avatars.githubusercontent.com/u/139361332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R3CI"><b>r3ci</b></a><br><sub>&#64;R3CI</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">9</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">882</td>
+<td align="right">884</td>
 <td><a href="https://github.com/askerov"><img src="https://avatars.githubusercontent.com/u/1781442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/askerov"><b>Alex Askerov</b></a><br><sub>&#64;askerov</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">1</td>
 <td><sub>Saint Petersburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">883</td>
-<td><a href="https://github.com/chadlrnsn"><img src="https://avatars.githubusercontent.com/u/82889297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chadlrnsn"><b>chad</b></a><br><sub>&#64;chadlrnsn</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">0</td>
-<td><sub>Russia</sub></td>
-</tr>
-<tr>
-<td align="right">884</td>
+<td align="right">885</td>
 <td><a href="https://github.com/Computershik73"><img src="https://avatars.githubusercontent.com/u/31623340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Computershik73"><b>Ilya Vysotsky</b></a><br><sub>&#64;Computershik73</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Ульяновск</sub></td>
 </tr>
 <tr>
-<td align="right">885</td>
+<td align="right">886</td>
 <td><a href="https://github.com/gongled"><img src="https://avatars.githubusercontent.com/u/2451611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gongled"><b>Gleb Goncharov</b></a><br><sub>&#64;gongled</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Ulyanovsk, Russian Federation</sub></td>
 </tr>
 <tr>
-<td align="right">886</td>
+<td align="right">887</td>
 <td><a href="https://github.com/krikun98"><img src="https://avatars.githubusercontent.com/u/54907805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krikun98"><b>Alexander Krikun</b></a><br><sub>&#64;krikun98</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Saint-Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">887</td>
+<td align="right">888</td>
 <td><a href="https://github.com/sadcitizen"><img src="https://avatars.githubusercontent.com/u/5613376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadcitizen"><b>Eugene Abrosimov</b></a><br><sub>&#64;sadcitizen</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Chelyabinsk</sub></td>
 </tr>
 <tr>
-<td align="right">888</td>
+<td align="right">889</td>
+<td><a href="https://github.com/juks"><img src="https://avatars.githubusercontent.com/u/147685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juks"><b>Igor Askarov</b></a><br><sub>&#64;juks</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">14</td>
+<td><sub>Moscow</sub></td>
+</tr>
+<tr>
+<td align="right">890</td>
 <td><a href="https://github.com/SansNope"><img src="https://avatars.githubusercontent.com/u/115600357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SansNope"><b>Ivan Nikitenko</b></a><br><sub>&#64;SansNope</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">4</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">889</td>
+<td align="right">891</td>
 <td><a href="https://github.com/dzaytsev91"><img src="https://avatars.githubusercontent.com/u/20444664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dzaytsev91"><b>Logovskii Dmitrii</b></a><br><sub>&#64;dzaytsev91</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">890</td>
+<td align="right">892</td>
 <td><a href="https://github.com/epicarchitect"><img src="https://avatars.githubusercontent.com/u/40714382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/epicarchitect"><b>Alexander Kolmachikhin</b></a><br><sub>&#64;epicarchitect</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td><sub>Novosibirsk</sub></td>
 </tr>
 <tr>
-<td align="right">891</td>
+<td align="right">893</td>
 <td><a href="https://github.com/gch1p"><img src="https://avatars.githubusercontent.com/u/18737999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gch1p"><b>Evgeny Sorokin</b></a><br><sub>&#64;gch1p</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">892</td>
-<td><a href="https://github.com/juks"><img src="https://avatars.githubusercontent.com/u/147685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juks"><b>Igor Askarov</b></a><br><sub>&#64;juks</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">0</td>
-<td><sub>Moscow</sub></td>
-</tr>
-<tr>
-<td align="right">893</td>
+<td align="right">894</td>
 <td><a href="https://github.com/lusever"><img src="https://avatars.githubusercontent.com/u/185282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lusever"><b>Pavel Kornilov</b></a><br><sub>&#64;lusever</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">894</td>
+<td align="right">895</td>
 <td><a href="https://github.com/m4dEngi"><img src="https://avatars.githubusercontent.com/u/8540109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m4dEngi"><b>Local Nobody</b></a><br><sub>&#64;m4dEngi</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">895</td>
+<td align="right">896</td>
 <td><a href="https://github.com/osminogin"><img src="https://avatars.githubusercontent.com/u/102770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osminogin"><b>Vladimir Osintsev</b></a><br><sub>&#64;osminogin</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td><sub>Mozhaysk, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">896</td>
+<td align="right">897</td>
 <td><a href="https://github.com/Pestov"><img src="https://avatars.githubusercontent.com/u/290724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pestov"><b>Ilya Pestov</b></a><br><sub>&#64;Pestov</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">897</td>
+<td align="right">898</td>
+<td><a href="https://github.com/neonxp"><img src="https://avatars.githubusercontent.com/u/190940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neonxp"><b>Alex</b></a><br><sub>&#64;neonxp</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">82</td>
+<td><sub>Kazan, Russian Federation</sub></td>
+</tr>
+<tr>
+<td align="right">899</td>
 <td><a href="https://github.com/andreynovikov"><img src="https://avatars.githubusercontent.com/u/2943625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreynovikov"><b>Andrey Novikov</b></a><br><sub>&#64;andreynovikov</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">0</td>
+<td align="right">43</td>
 <td><sub>St.Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">898</td>
+<td align="right">900</td>
 <td><a href="https://github.com/claygod"><img src="https://avatars.githubusercontent.com/u/8122120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claygod"><b>Eduard</b></a><br><sub>&#64;claygod</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">0</td>
 <td><sub>Saint Petersburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">899</td>
+<td align="right">901</td>
 <td><a href="https://github.com/leoneedpro"><img src="https://avatars.githubusercontent.com/u/5937307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoneedpro"><b>LEONEED Pro</b></a><br><sub>&#64;leoneedpro</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">0</td>
 <td><sub>Vladivostok, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">900</td>
-<td><a href="https://github.com/neonxp"><img src="https://avatars.githubusercontent.com/u/190940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neonxp"><b>Alex</b></a><br><sub>&#64;neonxp</sub></td>
+<td align="right">902</td>
+<td><a href="https://github.com/Solexofficial"><img src="https://avatars.githubusercontent.com/u/69854985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Solexofficial"><b>solexofficial</b></a><br><sub>&#64;Solexofficial</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">0</td>
-<td><sub>Kazan, Russian Federation</sub></td>
+<td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">901</td>
+<td align="right">903</td>
 <td><a href="https://github.com/voronkovich"><img src="https://avatars.githubusercontent.com/u/2299535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voronkovich"><b>Oleg Voronkovich</b></a><br><sub>&#64;voronkovich</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Petrozavodsk</sub></td>
 </tr>
 <tr>
-<td align="right">902</td>
+<td align="right">904</td>
 <td><a href="https://github.com/anru"><img src="https://avatars.githubusercontent.com/u/130013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anru"><b>Andrey Rublev</b></a><br><sub>&#64;anru</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">78</td>
 <td><sub>Novosibirsk, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">903</td>
+<td align="right">905</td>
 <td><a href="https://github.com/daskol"><img src="https://avatars.githubusercontent.com/u/9336514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daskol"><b>Daniel Bershatsky</b></a><br><sub>&#64;daskol</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">41</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">904</td>
+<td align="right">906</td>
+<td><a href="https://github.com/matacoder"><img src="https://avatars.githubusercontent.com/u/67960818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matacoder"><b>Denis Matakov</b></a><br><sub>&#64;matacoder</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">40</td>
+<td><sub>Moscow</sub></td>
+</tr>
+<tr>
+<td align="right">907</td>
 <td><a href="https://github.com/deliro"><img src="https://avatars.githubusercontent.com/u/5829154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deliro"><b>Roman Kitaev</b></a><br><sub>&#64;deliro</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">33</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">905</td>
+<td align="right">908</td>
 <td><a href="https://github.com/creati8e"><img src="https://avatars.githubusercontent.com/u/10930232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creati8e"><b>Sergey Chuprin</b></a><br><sub>&#64;creati8e</sub></td>
 <td align="right"><b>47</b></td>
-<td align="right">0</td>
+<td align="right">14</td>
 <td><sub>Russia, Krasnodar</sub></td>
 </tr>
 <tr>
-<td align="right">906</td>
-<td><a href="https://github.com/matacoder"><img src="https://avatars.githubusercontent.com/u/67960818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matacoder"><b>Denis Matakov</b></a><br><sub>&#64;matacoder</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">0</td>
-<td><sub>Moscow</sub></td>
-</tr>
-<tr>
-<td align="right">907</td>
+<td align="right">909</td>
 <td><a href="https://github.com/Misaka0x2730"><img src="https://avatars.githubusercontent.com/u/26044988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Misaka0x2730"><b>Dmitry Rezvanov</b></a><br><sub>&#64;Misaka0x2730</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">0</td>
 <td><sub>Orenburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">908</td>
+<td align="right">910</td>
 <td><a href="https://github.com/tx00100xt"><img src="https://avatars.githubusercontent.com/u/105300480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tx00100xt"><b>Alexander Pavlov</b></a><br><sub>&#64;tx00100xt</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">909</td>
+<td align="right">911</td>
+<td><a href="https://github.com/prostomarkeloff"><img src="https://avatars.githubusercontent.com/u/28061158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prostomarkeloff"><b>prostomarkeloff</b></a><br><sub>&#64;prostomarkeloff</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">77</td>
+<td><sub>saint-petersburg</sub></td>
+</tr>
+<tr>
+<td align="right">912</td>
 <td><a href="https://github.com/Untru"><img src="https://avatars.githubusercontent.com/u/60393326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Untru"><b>Pavel</b></a><br><sub>&#64;Untru</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">73</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">910</td>
+<td align="right">913</td>
+<td><a href="https://github.com/ukko"><img src="https://avatars.githubusercontent.com/u/125308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ukko"><b>Max Kamashev</b></a><br><sub>&#64;ukko</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">36</td>
+<td><sub>Russia, Moscow</sub></td>
+</tr>
+<tr>
+<td align="right">914</td>
 <td><a href="https://github.com/Archinamon"><img src="https://avatars.githubusercontent.com/u/6616695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Archinamon"><b>Eduard</b></a><br><sub>&#64;Archinamon</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">34</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">911</td>
+<td align="right">915</td>
 <td><a href="https://github.com/omarsahl"><img src="https://avatars.githubusercontent.com/u/20464116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarsahl"><b>Omar Sahl</b></a><br><sub>&#64;omarsahl</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">29</td>
 <td><sub>Novosibirsk, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">912</td>
+<td align="right">916</td>
+<td><a href="https://github.com/SCratORS"><img src="https://avatars.githubusercontent.com/u/24729719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SCratORS"><b>SCratORS</b></a><br><sub>&#64;SCratORS</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">23</td>
+<td><sub>Vologda</sub></td>
+</tr>
+<tr>
+<td align="right">917</td>
+<td><a href="https://github.com/rmbashirov"><img src="https://avatars.githubusercontent.com/u/14248814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmbashirov"><b>Renat Bashirov</b></a><br><sub>&#64;rmbashirov</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">13</td>
+<td><sub>Moscow</sub></td>
+</tr>
+<tr>
+<td align="right">918</td>
 <td><a href="https://github.com/DimaKoz"><img src="https://avatars.githubusercontent.com/u/3092276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DimaKoz"><b>Dmitrii Kozhevin</b></a><br><sub>&#64;DimaKoz</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, USSR</sub></td>
 </tr>
 <tr>
-<td align="right">913</td>
+<td align="right">919</td>
 <td><a href="https://github.com/novvember"><img src="https://avatars.githubusercontent.com/u/54956270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novvember"><b>Dmitry</b></a><br><sub>&#64;novvember</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">914</td>
+<td align="right">920</td>
 <td><a href="https://github.com/PavelMinenkov"><img src="https://avatars.githubusercontent.com/u/9501753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PavelMinenkov"><b>Pavel Minenkov</b></a><br><sub>&#64;PavelMinenkov</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Saint-Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">915</td>
-<td><a href="https://github.com/prostomarkeloff"><img src="https://avatars.githubusercontent.com/u/28061158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prostomarkeloff"><b>prostomarkeloff</b></a><br><sub>&#64;prostomarkeloff</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">0</td>
-<td><sub>saint-petersburg</sub></td>
-</tr>
-<tr>
-<td align="right">916</td>
+<td align="right">921</td>
 <td><a href="https://github.com/Rarmash"><img src="https://avatars.githubusercontent.com/u/62994051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rarmash"><b>Andrew</b></a><br><sub>&#64;Rarmash</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">0</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">917</td>
-<td><a href="https://github.com/rmbashirov"><img src="https://avatars.githubusercontent.com/u/14248814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmbashirov"><b>Renat Bashirov</b></a><br><sub>&#64;rmbashirov</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">0</td>
-<td><sub>Moscow</sub></td>
-</tr>
-<tr>
-<td align="right">918</td>
-<td><a href="https://github.com/SCratORS"><img src="https://avatars.githubusercontent.com/u/24729719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SCratORS"><b>SCratORS</b></a><br><sub>&#64;SCratORS</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">0</td>
-<td><sub>Vologda</sub></td>
-</tr>
-<tr>
-<td align="right">919</td>
-<td><a href="https://github.com/ukko"><img src="https://avatars.githubusercontent.com/u/125308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ukko"><b>Max Kamashev</b></a><br><sub>&#64;ukko</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">0</td>
-<td><sub>Russia, Moscow</sub></td>
-</tr>
-<tr>
-<td align="right">920</td>
+<td align="right">922</td>
 <td><a href="https://github.com/automation-stack"><img src="https://avatars.githubusercontent.com/u/1343600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/automation-stack"><b>Aleksandr Komlev</b></a><br><sub>&#64;automation-stack</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">921</td>
+<td align="right">923</td>
 <td><a href="https://github.com/himiklab"><img src="https://avatars.githubusercontent.com/u/6266409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/himiklab"><b>himiklab</b></a><br><sub>&#64;himiklab</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">0</td>
 <td><sub>Russian Federation</sub></td>
 </tr>
 <tr>
-<td align="right">922</td>
+<td align="right">924</td>
 <td><a href="https://github.com/StranikS-Scan"><img src="https://avatars.githubusercontent.com/u/9452878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StranikS-Scan"><b>StranikS&#95;Scan</b></a><br><sub>&#64;StranikS-Scan</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">923</td>
+<td align="right">925</td>
 <td><a href="https://github.com/tarmolov"><img src="https://avatars.githubusercontent.com/u/366419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarmolov"><b>Alexander Tarmolov</b></a><br><sub>&#64;tarmolov</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">924</td>
+<td align="right">926</td>
 <td><a href="https://github.com/thedenisnikulin"><img src="https://avatars.githubusercontent.com/u/46903210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedenisnikulin"><b>Denis</b></a><br><sub>&#64;thedenisnikulin</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">925</td>
+<td align="right">927</td>
+<td><a href="https://github.com/slothfk"><img src="https://avatars.githubusercontent.com/u/16452185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slothfk"><b>Alexey Y. Fedotov</b></a><br><sub>&#64;slothfk</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">13</td>
+<td><sub>Kaluga, Russia</sub></td>
+</tr>
+<tr>
+<td align="right">928</td>
 <td><a href="https://github.com/melanchall"><img src="https://avatars.githubusercontent.com/u/26361185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melanchall"><b>Maxim Dobroselsky</b></a><br><sub>&#64;melanchall</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">10</td>
 <td><sub>Saint Petersburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">926</td>
+<td align="right">929</td>
 <td><a href="https://github.com/4B4DB4B3"><img src="https://avatars.githubusercontent.com/u/72896991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4B4DB4B3"><b>4B4DB4B3</b></a><br><sub>&#64;4B4DB4B3</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">927</td>
+<td align="right">930</td>
 <td><a href="https://github.com/aerohub"><img src="https://avatars.githubusercontent.com/u/16353578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aerohub"><b>Pavel Kanyshev</b></a><br><sub>&#64;aerohub</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">0</td>
 <td><sub>St.Petersburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">928</td>
+<td align="right">931</td>
 <td><a href="https://github.com/flameshikari"><img src="https://avatars.githubusercontent.com/u/17804422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flameshikari"><b>Evgeny</b></a><br><sub>&#64;flameshikari</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">929</td>
+<td align="right">932</td>
 <td><a href="https://github.com/pomo-mondreganto"><img src="https://avatars.githubusercontent.com/u/9827200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pomo-mondreganto"><b>Roman Nikitin</b></a><br><sub>&#64;pomo-mondreganto</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">930</td>
-<td><a href="https://github.com/slothfk"><img src="https://avatars.githubusercontent.com/u/16452185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slothfk"><b>Alexey Y. Fedotov</b></a><br><sub>&#64;slothfk</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">0</td>
-<td><sub>Kaluga, Russia</sub></td>
+<td align="right">933</td>
+<td><a href="https://github.com/ns3777k"><img src="https://avatars.githubusercontent.com/u/4613880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ns3777k"><b>Nikita Safonov</b></a><br><sub>&#64;ns3777k</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">37</td>
+<td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">931</td>
+<td align="right">934</td>
 <td><a href="https://github.com/kartavkun"><img src="https://avatars.githubusercontent.com/u/69749101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kartavkun"><b>Kartav&#95;&#95;</b></a><br><sub>&#64;kartavkun</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">31</td>
 <td><sub>Orenburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">932</td>
+<td align="right">935</td>
 <td><a href="https://github.com/LowderPlay"><img src="https://avatars.githubusercontent.com/u/22765741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LowderPlay"><b>LowderPlay</b></a><br><sub>&#64;LowderPlay</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">28</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">933</td>
+<td align="right">936</td>
 <td><a href="https://github.com/KonstantinChizhov"><img src="https://avatars.githubusercontent.com/u/221590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KonstantinChizhov"><b>Konstantin Chizhov</b></a><br><sub>&#64;KonstantinChizhov</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Saratov</sub></td>
 </tr>
 <tr>
-<td align="right">934</td>
+<td align="right">937</td>
 <td><a href="https://github.com/koshev-msk"><img src="https://avatars.githubusercontent.com/u/66990040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koshev-msk"><b>Konstantine Shevlakov</b></a><br><sub>&#64;koshev-msk</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td><sub>Russian Federation, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">935</td>
-<td><a href="https://github.com/ns3777k"><img src="https://avatars.githubusercontent.com/u/4613880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ns3777k"><b>Nikita Safonov</b></a><br><sub>&#64;ns3777k</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">0</td>
-<td><sub>Russia, Moscow</sub></td>
-</tr>
-<tr>
-<td align="right">936</td>
+<td align="right">938</td>
 <td><a href="https://github.com/SinyavtsevIlya"><img src="https://avatars.githubusercontent.com/u/43283381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SinyavtsevIlya"><b>Sinyavtsev Ilya</b></a><br><sub>&#64;SinyavtsevIlya</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td><sub>Rostov-on-Don, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">937</td>
+<td align="right">939</td>
 <td><a href="https://github.com/wearetyomsmnv"><img src="https://avatars.githubusercontent.com/u/129667548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wearetyomsmnv"><b>wearetyomsmnv</b></a><br><sub>&#64;wearetyomsmnv</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">938</td>
+<td align="right">940</td>
 <td><a href="https://github.com/11111000000"><img src="https://avatars.githubusercontent.com/u/977130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/11111000000"><b>Peter</b></a><br><sub>&#64;11111000000</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">110</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">939</td>
+<td align="right">941</td>
 <td><a href="https://github.com/Houdini"><img src="https://avatars.githubusercontent.com/u/17762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Houdini"><b>Dmitrii Golub</b></a><br><sub>&#64;Houdini</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">71</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">940</td>
+<td align="right">942</td>
+<td><a href="https://github.com/akalend"><img src="https://avatars.githubusercontent.com/u/196049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalend"><b>Alexandre</b></a><br><sub>&#64;akalend</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">64</td>
+<td><sub>Saint-Petersburg Russia</sub></td>
+</tr>
+<tr>
+<td align="right">943</td>
 <td><a href="https://github.com/unclead"><img src="https://avatars.githubusercontent.com/u/2351719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unclead"><b>Evgeny Tupikov</b></a><br><sub>&#64;unclead</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">29</td>
 <td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">941</td>
+<td align="right">944</td>
+<td><a href="https://github.com/thecrazymage"><img src="https://avatars.githubusercontent.com/u/66633214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thecrazymage"><b>Mishan Aliev</b></a><br><sub>&#64;thecrazymage</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">23</td>
+<td><sub>Moscow, Russia</sub></td>
+</tr>
+<tr>
+<td align="right">945</td>
 <td><a href="https://github.com/JustKappaMan"><img src="https://avatars.githubusercontent.com/u/54501945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustKappaMan"><b>Kirill Volozhanin</b></a><br><sub>&#64;JustKappaMan</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">21</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">942</td>
+<td align="right">946</td>
 <td><a href="https://github.com/EikeiDev"><img src="https://avatars.githubusercontent.com/u/93055930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EikeiDev"><b>NotDev</b></a><br><sub>&#64;EikeiDev</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">18</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">943</td>
-<td><a href="https://github.com/akalend"><img src="https://avatars.githubusercontent.com/u/196049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalend"><b>Alexandre</b></a><br><sub>&#64;akalend</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">0</td>
-<td><sub>Saint-Petersburg Russia</sub></td>
-</tr>
-<tr>
-<td align="right">944</td>
+<td align="right">947</td>
 <td><a href="https://github.com/dalexeev"><img src="https://avatars.githubusercontent.com/u/47700418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalexeev"><b>Danil Alexeev</b></a><br><sub>&#64;dalexeev</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">945</td>
+<td align="right">948</td>
 <td><a href="https://github.com/entitybtw"><img src="https://avatars.githubusercontent.com/u/68101241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/entitybtw"><b>entitybtw</b></a><br><sub>&#64;entitybtw</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Penza</sub></td>
 </tr>
 <tr>
-<td align="right">946</td>
+<td align="right">949</td>
 <td><a href="https://github.com/kutuluk"><img src="https://avatars.githubusercontent.com/u/5966195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kutuluk"><b>Evgeniy Pavlov</b></a><br><sub>&#64;kutuluk</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td><sub>Samara, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">947</td>
+<td align="right">950</td>
 <td><a href="https://github.com/newagebegins"><img src="https://avatars.githubusercontent.com/u/1111291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/newagebegins"><b>Vyacheslav Rachek</b></a><br><sub>&#64;newagebegins</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td><sub>Komsomolsk-on-Amur, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">948</td>
-<td><a href="https://github.com/thecrazymage"><img src="https://avatars.githubusercontent.com/u/66633214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thecrazymage"><b>Mishan Aliev</b></a><br><sub>&#64;thecrazymage</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">0</td>
-<td><sub>Moscow, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">949</td>
+<td align="right">951</td>
 <td><a href="https://github.com/TravMurav"><img src="https://avatars.githubusercontent.com/u/22081178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TravMurav"><b>Nikita Travkin</b></a><br><sub>&#64;TravMurav</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">950</td>
+<td align="right">952</td>
 <td><a href="https://github.com/x11-repo"><img src="https://avatars.githubusercontent.com/u/61265099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x11-repo"><b>x11-repo</b></a><br><sub>&#64;x11-repo</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">951</td>
+<td align="right">953</td>
 <td><a href="https://github.com/L2jLiga"><img src="https://avatars.githubusercontent.com/u/11780854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/L2jLiga"><b>Andrey Chalkin</b></a><br><sub>&#64;L2jLiga</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">73</td>
 <td><sub>Kaliningrad</sub></td>
 </tr>
 <tr>
-<td align="right">952</td>
+<td align="right">954</td>
 <td><a href="https://github.com/ihippik"><img src="https://avatars.githubusercontent.com/u/7252016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihippik"><b>Konstantin</b></a><br><sub>&#64;ihippik</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">54</td>
 <td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">953</td>
+<td align="right">955</td>
 <td><a href="https://github.com/klirichek"><img src="https://avatars.githubusercontent.com/u/3593673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klirichek"><b>Aleksey N. Vinogradov</b></a><br><sub>&#64;klirichek</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">29</td>
 <td><sub>Novosibirsk, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">954</td>
+<td align="right">956</td>
+<td><a href="https://github.com/shkhln"><img src="https://avatars.githubusercontent.com/u/4892265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shkhln"><b>Alex</b></a><br><sub>&#64;shkhln</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">14</td>
+<td><sub>Voronezh, Russia</sub></td>
+</tr>
+<tr>
+<td align="right">957</td>
 <td><a href="https://github.com/alaltitov"><img src="https://avatars.githubusercontent.com/u/137920178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaltitov"><b>Alexey Titov</b></a><br><sub>&#64;alaltitov</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">13</td>
 <td><sub>Odintsovo</sub></td>
 </tr>
 <tr>
-<td align="right">955</td>
+<td align="right">958</td>
 <td><a href="https://github.com/Firemoon777"><img src="https://avatars.githubusercontent.com/u/1552576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Firemoon777"><b>Vladimir Turov</b></a><br><sub>&#64;Firemoon777</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td><sub>Russia, SPb</sub></td>
 </tr>
 <tr>
-<td align="right">956</td>
+<td align="right">959</td>
 <td><a href="https://github.com/maisvendoo"><img src="https://avatars.githubusercontent.com/u/5387928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maisvendoo"><b>Dmitry Pritykin</b></a><br><sub>&#64;maisvendoo</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td><sub>Rostov-on-Don</sub></td>
 </tr>
 <tr>
-<td align="right">957</td>
+<td align="right">960</td>
 <td><a href="https://github.com/pahanini"><img src="https://avatars.githubusercontent.com/u/898663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pahanini"><b>Pavel Tetyaev</b></a><br><sub>&#64;pahanini</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td><sub>Yekaterinburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">958</td>
-<td><a href="https://github.com/shkhln"><img src="https://avatars.githubusercontent.com/u/4892265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shkhln"><b>Alex</b></a><br><sub>&#64;shkhln</sub></td>
+<td align="right">961</td>
+<td><a href="https://github.com/semyon422"><img src="https://avatars.githubusercontent.com/u/9976948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/semyon422"><b>Semyon</b></a><br><sub>&#64;semyon422</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
-<td><sub>Voronezh, Russia</sub></td>
+<td><sub>Chelyabinsk</sub></td>
 </tr>
 <tr>
-<td align="right">959</td>
+<td align="right">962</td>
 <td><a href="https://github.com/tonku321"><img src="https://avatars.githubusercontent.com/u/33498670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonku321"><b>Anton Kurtin</b></a><br><sub>&#64;tonku321</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td><sub>Nizhniy Novgorod, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">960</td>
+<td align="right">963</td>
 <td><a href="https://github.com/ua1arn"><img src="https://avatars.githubusercontent.com/u/34999007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ua1arn"><b>Genadi V. Zawidowski</b></a><br><sub>&#64;ua1arn</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td><sub>St. Petersburg, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">961</td>
+<td align="right">964</td>
 <td><a href="https://github.com/yse"><img src="https://avatars.githubusercontent.com/u/1775230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yse"><b>Sergey Yagovtsev</b></a><br><sub>&#64;yse</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td><sub>Zhukovskiy, Moskovskaya Oblast, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">962</td>
+<td align="right">965</td>
 <td><a href="https://github.com/zerobig"><img src="https://avatars.githubusercontent.com/u/3147314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zerobig"><b>Ilya Bushin</b></a><br><sub>&#64;zerobig</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Voronezh</sub></td>
 </tr>
 <tr>
-<td align="right">963</td>
+<td align="right">966</td>
 <td><a href="https://github.com/fual"><img src="https://avatars.githubusercontent.com/u/3529507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fual"><b>Alexey Khlebaev</b></a><br><sub>&#64;fual</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">61</td>
 <td><sub>Russia, Saint-Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">964</td>
+<td align="right">967</td>
 <td><a href="https://github.com/IvanSobolev"><img src="https://avatars.githubusercontent.com/u/147433062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvanSobolev"><b>Ivan</b></a><br><sub>&#64;IvanSobolev</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">35</td>
 <td><sub>Saint-Petersburg</sub></td>
 </tr>
 <tr>
-<td align="right">965</td>
+<td align="right">968</td>
 <td><a href="https://github.com/MrBoomDeveloper"><img src="https://avatars.githubusercontent.com/u/92123190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrBoomDeveloper"><b>MrBoomDev</b></a><br><sub>&#64;MrBoomDeveloper</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">28</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">966</td>
+<td align="right">969</td>
 <td><a href="https://github.com/strannick-ru"><img src="https://avatars.githubusercontent.com/u/18719896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strannick-ru"><b>Eugene Chaykin</b></a><br><sub>&#64;strannick-ru</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">18</td>
 <td><sub>Russia, Ulan-Ude</sub></td>
 </tr>
 <tr>
-<td align="right">967</td>
+<td align="right">970</td>
+<td><a href="https://github.com/Egor-Skriptunoff"><img src="https://avatars.githubusercontent.com/u/19153610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Egor-Skriptunoff"><b>Egor-Skriptunoff</b></a><br><sub>&#64;Egor-Skriptunoff</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">5</td>
+<td><sub>Moscow, Russia</sub></td>
+</tr>
+<tr>
+<td align="right">971</td>
 <td><a href="https://github.com/a11exe"><img src="https://avatars.githubusercontent.com/u/3251338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a11exe"><b>Abramov Aleksandr</b></a><br><sub>&#64;a11exe</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">968</td>
-<td><a href="https://github.com/Egor-Skriptunoff"><img src="https://avatars.githubusercontent.com/u/19153610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Egor-Skriptunoff"><b>Egor-Skriptunoff</b></a><br><sub>&#64;Egor-Skriptunoff</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">0</td>
-<td><sub>Moscow, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">969</td>
+<td align="right">972</td>
 <td><a href="https://github.com/MarkCavalli"><img src="https://avatars.githubusercontent.com/u/36066060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarkCavalli"><b>MarkCavalli</b></a><br><sub>&#64;MarkCavalli</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">970</td>
+<td align="right">973</td>
 <td><a href="https://github.com/SoulNaturalist"><img src="https://avatars.githubusercontent.com/u/58743402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoulNaturalist"><b>SoulNaturalist</b></a><br><sub>&#64;SoulNaturalist</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">971</td>
+<td align="right">974</td>
 <td><a href="https://github.com/to4ko"><img src="https://avatars.githubusercontent.com/u/45161980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/to4ko"><b>Dmitry</b></a><br><sub>&#64;to4ko</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">972</td>
+<td align="right">975</td>
 <td><a href="https://github.com/un1t"><img src="https://avatars.githubusercontent.com/u/440376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/un1t"><b>Ilya Shalyapin</b></a><br><sub>&#64;un1t</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Ekaterinburg</sub></td>
 </tr>
 <tr>
-<td align="right">973</td>
+<td align="right">976</td>
 <td><a href="https://github.com/kriomant"><img src="https://avatars.githubusercontent.com/u/494406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kriomant"><b>Mikhail Trishchenkov</b></a><br><sub>&#64;kriomant</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">57</td>
 <td><sub>Novosibirsk, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">974</td>
+<td align="right">977</td>
 <td><a href="https://github.com/SokoloffA"><img src="https://avatars.githubusercontent.com/u/854935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SokoloffA"><b>Alexander Sokolov</b></a><br><sub>&#64;SokoloffA</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">56</td>
 <td><sub>Moscow, Russa</sub></td>
 </tr>
 <tr>
-<td align="right">975</td>
+<td align="right">978</td>
 <td><a href="https://github.com/pashkov256"><img src="https://avatars.githubusercontent.com/u/94466508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pashkov256"><b>Artem</b></a><br><sub>&#64;pashkov256</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">47</td>
 <td><sub>Nizhny Novgorod</sub></td>
 </tr>
 <tr>
-<td align="right">976</td>
+<td align="right">979</td>
+<td><a href="https://github.com/vypivshiy"><img src="https://avatars.githubusercontent.com/u/59173419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vypivshiy"><b>Georgiy</b></a><br><sub>&#64;vypivshiy</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">20</td>
+<td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">980</td>
 <td><a href="https://github.com/eakoriakin"><img src="https://avatars.githubusercontent.com/u/2555923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eakoriakin"><b>Evgenii Koriakin</b></a><br><sub>&#64;eakoriakin</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">13</td>
 <td><sub>Magnitogorsk</sub></td>
 </tr>
 <tr>
-<td align="right">977</td>
+<td align="right">981</td>
 <td><a href="https://github.com/papyrussolution"><img src="https://avatars.githubusercontent.com/u/5463825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papyrussolution"><b>sobolev</b></a><br><sub>&#64;papyrussolution</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">9</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">978</td>
+<td align="right">982</td>
 <td><a href="https://github.com/joycecurcirt539-dot"><img src="https://avatars.githubusercontent.com/u/261274831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joycecurcirt539-dot"><b>R1Xern</b></a><br><sub>&#64;joycecurcirt539-dot</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">6</td>
 <td><sub>irkutsk</sub></td>
 </tr>
 <tr>
-<td align="right">979</td>
+<td align="right">983</td>
+<td><a href="https://github.com/tacacsgui"><img src="https://avatars.githubusercontent.com/u/36842652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tacacsgui"><b>tacacsGui</b></a><br><sub>&#64;tacacsgui</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">4</td>
+<td><sub>Moscow</sub></td>
+</tr>
+<tr>
+<td align="right">984</td>
 <td><a href="https://github.com/Doliman100"><img src="https://avatars.githubusercontent.com/u/5512376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doliman100"><b>Anton Dorozhkin</b></a><br><sub>&#64;Doliman100</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Tomsk</sub></td>
 </tr>
 <tr>
-<td align="right">980</td>
+<td align="right">985</td>
 <td><a href="https://github.com/eldaroid"><img src="https://avatars.githubusercontent.com/u/50487976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eldaroid"><b>Попов Эльдар</b></a><br><sub>&#64;eldaroid</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">981</td>
+<td align="right">986</td>
 <td><a href="https://github.com/leegarchat"><img src="https://avatars.githubusercontent.com/u/29154488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leegarchat"><b>Alexey Merzlyakov</b></a><br><sub>&#64;leegarchat</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">982</td>
+<td align="right">987</td>
 <td><a href="https://github.com/mrustaa"><img src="https://avatars.githubusercontent.com/u/24859101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrustaa"><b>Rustam Moty</b></a><br><sub>&#64;mrustaa</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Tatarstan</sub></td>
 </tr>
 <tr>
-<td align="right">983</td>
-<td><a href="https://github.com/tacacsgui"><img src="https://avatars.githubusercontent.com/u/36842652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tacacsgui"><b>tacacsGui</b></a><br><sub>&#64;tacacsgui</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">0</td>
-<td><sub>Moscow</sub></td>
-</tr>
-<tr>
-<td align="right">984</td>
-<td><a href="https://github.com/vypivshiy"><img src="https://avatars.githubusercontent.com/u/59173419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vypivshiy"><b>Georgiy</b></a><br><sub>&#64;vypivshiy</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">0</td>
-<td><sub>Russia</sub></td>
-</tr>
-<tr>
-<td align="right">985</td>
+<td align="right">988</td>
 <td><a href="https://github.com/Chi-teck"><img src="https://avatars.githubusercontent.com/u/673139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chi-teck"><b>Ivan</b></a><br><sub>&#64;Chi-teck</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">108</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">986</td>
+<td align="right">989</td>
+<td><a href="https://github.com/andre487"><img src="https://avatars.githubusercontent.com/u/1009104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andre487"><b>Andrey Prokopyuk</b></a><br><sub>&#64;andre487</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">71</td>
+<td><sub>Moscow</sub></td>
+</tr>
+<tr>
+<td align="right">990</td>
 <td><a href="https://github.com/zpix1"><img src="https://avatars.githubusercontent.com/u/23358981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zpix1"><b>Ivan Baksheev</b></a><br><sub>&#64;zpix1</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">69</td>
 <td><sub>Russia, Novosibirsk</sub></td>
 </tr>
 <tr>
-<td align="right">987</td>
+<td align="right">991</td>
 <td><a href="https://github.com/4xes"><img src="https://avatars.githubusercontent.com/u/3606758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4xes"><b>Alexey</b></a><br><sub>&#64;4xes</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">34</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">988</td>
+<td align="right">992</td>
 <td><a href="https://github.com/BrasD99"><img src="https://avatars.githubusercontent.com/u/36342074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrasD99"><b>Denis Braslavskiy</b></a><br><sub>&#64;BrasD99</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">4</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">989</td>
-<td><a href="https://github.com/andre487"><img src="https://avatars.githubusercontent.com/u/1009104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andre487"><b>Andrey Prokopyuk</b></a><br><sub>&#64;andre487</sub></td>
+<td align="right">993</td>
+<td><a href="https://github.com/cig-skoltech"><img src="https://avatars.githubusercontent.com/u/36701396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cig-skoltech"><b>CIG Lab &#64; Skoltech</b></a><br><sub>&#64;cig-skoltech</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
-<td><sub>Moscow</sub></td>
+<td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">990</td>
+<td align="right">994</td>
 <td><a href="https://github.com/dnyashkin"><img src="https://avatars.githubusercontent.com/u/503845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnyashkin"><b>Dmitriy Nyashkin</b></a><br><sub>&#64;dnyashkin</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">991</td>
+<td align="right">995</td>
 <td><a href="https://github.com/mureev"><img src="https://avatars.githubusercontent.com/u/277148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mureev"><b>Constantine Mureev</b></a><br><sub>&#64;mureev</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">992</td>
+<td align="right">996</td>
 <td><a href="https://github.com/Primetalk"><img src="https://avatars.githubusercontent.com/u/4862992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Primetalk"><b>Arseniy Zhizhelev</b></a><br><sub>&#64;Primetalk</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>Voronezh, Russia</sub></td>
 </tr>
 <tr>
-<td align="right">993</td>
+<td align="right">997</td>
 <td><a href="https://github.com/SteelMorgan"><img src="https://avatars.githubusercontent.com/u/203952165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SteelMorgan"><b>Владимир Акимов</b></a><br><sub>&#64;SteelMorgan</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
+<td align="right">998</td>
 <td><a href="https://github.com/YanSergey"><img src="https://avatars.githubusercontent.com/u/24665801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YanSergey"><b>Yanygin Sergey</b></a><br><sub>&#64;YanSergey</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>Russia, Tula</sub></td>
 </tr>
 <tr>
-<td align="right">995</td>
+<td align="right">999</td>
+<td><a href="https://github.com/OlegYurchik"><img src="https://avatars.githubusercontent.com/u/8088382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlegYurchik"><b>Oleg Yurchik</b></a><br><sub>&#64;OlegYurchik</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">41</td>
+<td><sub>Russian Federation, Saint-Petersburg</sub></td>
+</tr>
+<tr>
+<td align="right">1000</td>
 <td><a href="https://github.com/hywax"><img src="https://avatars.githubusercontent.com/u/149865959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hywax"><b>Alex</b></a><br><sub>&#64;hywax</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">32</td>
 <td><sub>Russia</sub></td>
-</tr>
-<tr>
-<td align="right">996</td>
-<td><a href="https://github.com/summerstyle"><img src="https://avatars.githubusercontent.com/u/1592636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/summerstyle"><b>Vera Lobacheva</b></a><br><sub>&#64;summerstyle</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">10</td>
-<td><sub>Moscow, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">997</td>
-<td><a href="https://github.com/artem78"><img src="https://avatars.githubusercontent.com/u/8585304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artem78"><b>Artem</b></a><br><sub>&#64;artem78</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
-<td><sub>Russia</sub></td>
-</tr>
-<tr>
-<td align="right">998</td>
-<td><a href="https://github.com/ga2mer"><img src="https://avatars.githubusercontent.com/u/1492335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ga2mer"><b>Nikita Savyolov</b></a><br><sub>&#64;ga2mer</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
-<td><sub>Russia, Alexandrov</sub></td>
-</tr>
-<tr>
-<td align="right">999</td>
-<td><a href="https://github.com/kitsuned"><img src="https://avatars.githubusercontent.com/u/80879390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitsuned"><b>Andrey Smirnov</b></a><br><sub>&#64;kitsuned</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
-<td><sub>Ekaterinburg, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">1000</td>
-<td><a href="https://github.com/OlegYurchik"><img src="https://avatars.githubusercontent.com/u/8088382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlegYurchik"><b>Oleg Yurchik</b></a><br><sub>&#64;OlegYurchik</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
-<td><sub>Russian Federation, Saint-Petersburg</sub></td>
 </tr>
 </tbody>
 </table>

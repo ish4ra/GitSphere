@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 28 Nov 2026 | <a href="../../data/developers/LY.json">JSON</a> |
+| 🟡 Provisional | **399** | 29 Nov 2026 | <a href="../../data/developers/LY.json">JSON</a> |
 
 </div>
 
@@ -536,7 +536,7 @@
 <td align="right">74</td>
 <td><a href="https://github.com/CollCaz"><img src="https://avatars.githubusercontent.com/u/62307305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CollCaz"><b>Yassen Tombokti</b></a><br><sub>&#64;CollCaz</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
@@ -592,7 +592,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/arousi"><img src="https://avatars.githubusercontent.com/u/41429866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arousi"><b>Sanad AlArousi</b></a><br><sub>&#64;arousi</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Tripoly,Libya</sub></td>
 </tr>
 <tr>
@@ -611,23 +611,23 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Nick-800"><img src="https://avatars.githubusercontent.com/u/114080498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-800"><b>Sohaib Kamash</b></a><br><sub>&#64;Nick-800</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">50</td>
-<td><sub>Libya</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/erabti"><img src="https://avatars.githubusercontent.com/u/18039922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erabti"><b>Ahmed Erabti</b></a><br><sub>&#64;erabti</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">48</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Anas-taleb99"><img src="https://avatars.githubusercontent.com/u/63151459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anas-taleb99"><b>Anas-taleb99</b></a><br><sub>&#64;Anas-taleb99</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">20</td>
+<td><sub>Libya</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/Nick-800"><img src="https://avatars.githubusercontent.com/u/114080498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-800"><b>Sohaib Kamash</b></a><br><sub>&#64;Nick-800</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">18</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
@@ -660,24 +660,24 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/Hasan-AbouMinyar"><img src="https://avatars.githubusercontent.com/u/121964099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasan-AbouMinyar"><b>حسن أحمد أبومنيار</b></a><br><sub>&#64;Hasan-AbouMinyar</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">19</td>
-<td><sub>Tripoli - Libya</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/ABD2005LY"><img src="https://avatars.githubusercontent.com/u/178286980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABD2005LY"><b>Abdul Rahman Rushdi</b></a><br><sub>&#64;ABD2005LY</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">18</td>
 <td><sub>Benghazi, Libya 🇱🇾</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/alhaponyfaraj"><img src="https://avatars.githubusercontent.com/u/16123855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alhaponyfaraj"><b>Faraj Alhapony</b></a><br><sub>&#64;alhaponyfaraj</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
 <td><sub>Benghazi, Libya</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/Hasan-AbouMinyar"><img src="https://avatars.githubusercontent.com/u/121964099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasan-AbouMinyar"><b>حسن أحمد أبومنيار</b></a><br><sub>&#64;Hasan-AbouMinyar</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">5</td>
+<td><sub>Tripoli - Libya</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -786,24 +786,24 @@
 </tr>
 <tr>
 <td align="right">110</td>
+<td><a href="https://github.com/AbobkerElaghel"><img src="https://avatars.githubusercontent.com/u/57757187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbobkerElaghel"><b>Abobker Elaghel</b></a><br><sub>&#64;AbobkerElaghel</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">53</td>
+<td><sub>Libya</sub></td>
+</tr>
+<tr>
+<td align="right">111</td>
 <td><a href="https://github.com/habberrih"><img src="https://avatars.githubusercontent.com/u/77550038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habberrih"><b>Abdullah Habberrih</b></a><br><sub>&#64;habberrih</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">32</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/alzubair-alojali"><img src="https://avatars.githubusercontent.com/u/191679535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alzubair-alojali"><b>alzubair alojali</b></a><br><sub>&#64;alzubair-alojali</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">27</td>
 <td><sub>libya-benghazi</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/AbobkerElaghel"><img src="https://avatars.githubusercontent.com/u/57757187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbobkerElaghel"><b>Abobker Elaghel</b></a><br><sub>&#64;AbobkerElaghel</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">53</td>
-<td><sub>Libya</sub></td>
 </tr>
 <tr>
 <td align="right">113</td>
@@ -1306,7 +1306,7 @@
 <td align="right">184</td>
 <td><a href="https://github.com/3shadow7"><img src="https://avatars.githubusercontent.com/u/79174609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3shadow7"><b>ilyas ramadhan</b></a><br><sub>&#64;3shadow7</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><sub>libya - AL Zawia</sub></td>
 </tr>
 <tr>

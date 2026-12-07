@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **393** | 28 Nov 2026 | <a href="../../data/developers/CU.json">JSON</a> |
+| 🟡 Provisional | **393** | 29 Nov 2026 | <a href="../../data/developers/CU.json">JSON</a> |
 
 </div>
 
@@ -1089,7 +1089,7 @@
 <td align="right">153</td>
 <td><a href="https://github.com/SrDyw"><img src="https://avatars.githubusercontent.com/u/96890386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SrDyw"><b>Dayniel Martinez</b></a><br><sub>&#64;SrDyw</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><sub>Habana, Cuba</sub></td>
 </tr>
 <tr>

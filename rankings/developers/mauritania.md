@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **365** | 28 Nov 2026 | <a href="../../data/developers/MR.json">JSON</a> |
+| 🟡 Provisional | **365** | 29 Nov 2026 | <a href="../../data/developers/MR.json">JSON</a> |
 
 </div>
 
@@ -93,17 +93,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-abdat"><b>Ahmed Abdellahi Abdat</b></a><br><sub>&#64;ahmed-abdat</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">10</td>
+<td><sub>Nouakchott, Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/LeminEly"><img src="https://avatars.githubusercontent.com/u/208537302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeminEly"><b>Lemin</b></a><br><sub>&#64;LeminEly</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">46</td>
 <td><sub>Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-abdat"><b>Ahmed Abdellahi Abdat</b></a><br><sub>&#64;ahmed-abdat</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">9</td>
-<td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -366,17 +366,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/sidiya-dev"><img src="https://avatars.githubusercontent.com/u/228447209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidiya-dev"><b>Sidiya</b></a><br><sub>&#64;sidiya-dev</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">13</td>
+<td><sub>mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/Saleck07"><img src="https://avatars.githubusercontent.com/u/185401166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saleck07"><b>Saleck Med Vadel Ameine</b></a><br><sub>&#64;Saleck07</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td><sub>Nouakchott-Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/sidiya-dev"><img src="https://avatars.githubusercontent.com/u/228447209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidiya-dev"><b>Sidiya</b></a><br><sub>&#64;sidiya-dev</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">9</td>
-<td><sub>mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -585,7 +585,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/souleymanbaba"><img src="https://avatars.githubusercontent.com/u/130310505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/souleymanbaba"><b>souleyman baba</b></a><br><sub>&#64;souleymanbaba</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
@@ -1229,7 +1229,7 @@
 <td align="right">173</td>
 <td><a href="https://github.com/Abdallahi-Nah"><img src="https://avatars.githubusercontent.com/u/184514869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdallahi-Nah"><b>Abdallahi Nah</b></a><br><sub>&#64;Abdallahi-Nah</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><sub>ZR 120, Nouakchott, Mauritanie</sub></td>
 </tr>
 <tr>

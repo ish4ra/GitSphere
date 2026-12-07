@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **275** | 28 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
+| 🟡 Provisional | **275** | 29 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **397** | 28 Nov 2026 | <a href="../../data/developers/BH.json">JSON</a> |
+| 🟡 Provisional | **397** | 29 Nov 2026 | <a href="../../data/developers/BH.json">JSON</a> |
 
 </div>
 
@@ -1208,7 +1208,7 @@
 <td align="right">170</td>
 <td><a href="https://github.com/RahulKirtoniya"><img src="https://avatars.githubusercontent.com/u/111060462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahulKirtoniya"><b>Rahul Kirtoniya</b></a><br><sub>&#64;RahulKirtoniya</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>

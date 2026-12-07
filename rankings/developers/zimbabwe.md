@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 28 Nov 2026 | <a href="../../data/developers/ZW.json">JSON</a> |
+| 🟡 Provisional | **410** | 29 Nov 2026 | <a href="../../data/developers/ZW.json">JSON</a> |
 
 </div>
 
@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/mrfr8nk"><img src="https://avatars.githubusercontent.com/u/206129473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfr8nk"><b>𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡</b></a><br><sub>&#64;mrfr8nk</sub></td>
-<td align="right"><b>621</b></td>
-<td align="right">93</td>
+<td align="right"><b>623</b></td>
+<td align="right">98</td>
 <td><sub>Zimbabwe, Harare</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/nelsonnzou-crypt"><img src="https://avatars.githubusercontent.com/u/259183177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonnzou-crypt"><b>Tapiwanashe Nelson Nzou</b></a><br><sub>&#64;nelsonnzou-crypt</sub></td>
-<td align="right"><b>600</b></td>
+<td align="right"><b>593</b></td>
 <td align="right">43</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/GoldenEye37"><img src="https://avatars.githubusercontent.com/u/79993313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GoldenEye37"><b>Leon Dhimba</b></a><br><sub>&#64;GoldenEye37</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">46</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
@@ -569,199 +569,199 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/kofiephram"><img src="https://avatars.githubusercontent.com/u/200762281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kofiephram"><b>kofi ephram</b></a><br><sub>&#64;kofiephram</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">15</td>
+<td><sub>harare zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/munachaps"><img src="https://avatars.githubusercontent.com/u/38790458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munachaps"><b>Munashe Chapata</b></a><br><sub>&#64;munachaps</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">15</td>
 <td><sub>Harare , Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/ezhuwao"><img src="https://avatars.githubusercontent.com/u/49071354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezhuwao"><b>Emmanuel</b></a><br><sub>&#64;ezhuwao</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">13</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Alfred-Samanga"><img src="https://avatars.githubusercontent.com/u/19703025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfred-Samanga"><b>Alfred Samanga</b></a><br><sub>&#64;Alfred-Samanga</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">12</td>
 <td><sub>Borrowdale, Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/chits-nema"><img src="https://avatars.githubusercontent.com/u/172042123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chits-nema"><b>Chitsidzo Varaidzo Nemazuwa</b></a><br><sub>&#64;chits-nema</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">12</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Edgias"><img src="https://avatars.githubusercontent.com/u/13200317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edgias"><b>Edgias Mudzukwa</b></a><br><sub>&#64;Edgias</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">12</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/KellzBeezy"><img src="https://avatars.githubusercontent.com/u/53474483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KellzBeezy"><b>Kelvin Gwari</b></a><br><sub>&#64;KellzBeezy</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">12</td>
 <td><sub>Zimbabwe, Harare</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/tinashh2000"><img src="https://avatars.githubusercontent.com/u/6961518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinashh2000"><b>Tinashe Mutandagayi</b></a><br><sub>&#64;tinashh2000</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">11</td>
 <td><sub>Zimbabwe, Harare</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/AnesuPhiri521"><img src="https://avatars.githubusercontent.com/u/48619476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnesuPhiri521"><b>Anesu Phiri</b></a><br><sub>&#64;AnesuPhiri521</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">10</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Tinazhedube"><img src="https://avatars.githubusercontent.com/u/18667776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tinazhedube"><b>Tinashe Dube</b></a><br><sub>&#64;Tinazhedube</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">9</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Takunda17-coder"><img src="https://avatars.githubusercontent.com/u/174008056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Takunda17-coder"><b>Takunda Kabvunye</b></a><br><sub>&#64;Takunda17-coder</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/abbeygift"><img src="https://avatars.githubusercontent.com/u/25742598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbeygift"><b>abbey&#95;gift</b></a><br><sub>&#64;abbeygift</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td><sub>Harare ,Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/dobrik"><img src="https://avatars.githubusercontent.com/u/9682017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dobrik"><b>Alexey Dobrovolsky</b></a><br><sub>&#64;dobrik</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Marsonthebeat"><img src="https://avatars.githubusercontent.com/u/144035708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marsonthebeat"><b>Mars On The Beat</b></a><br><sub>&#64;Marsonthebeat</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Rvelcrval"><img src="https://avatars.githubusercontent.com/u/29438657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rvelcrval"><b>Rex Anderson (R3H4CK3R)</b></a><br><sub>&#64;Rvelcrval</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Alfy-zw"><img src="https://avatars.githubusercontent.com/u/55195461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfy-zw"><b>Alfred Tanaka Kudiwahove</b></a><br><sub>&#64;Alfy-zw</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td><sub>Zimbabwe, Harare</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/shepherdmakasa06"><img src="https://avatars.githubusercontent.com/u/187109161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shepherdmakasa06"><b>Shepherd Makasa</b></a><br><sub>&#64;shepherdmakasa06</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Harare,Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/anesu-rirwa"><img src="https://avatars.githubusercontent.com/u/77898938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anesu-rirwa"><b>Anesu Rirwa</b></a><br><sub>&#64;anesu-rirwa</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/prido1"><img src="https://avatars.githubusercontent.com/u/80042110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prido1"><b>Pride Mutumbami</b></a><br><sub>&#64;prido1</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Zimbabwe, Harare</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/SpringtrapISZ"><img src="https://avatars.githubusercontent.com/u/104942176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpringtrapISZ"><b>Honest Marie</b></a><br><sub>&#64;SpringtrapISZ</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Zimbabwe, Zimbabwe, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/anthenchirume"><img src="https://avatars.githubusercontent.com/u/28575788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthenchirume"><b>Anthen</b></a><br><sub>&#64;anthenchirume</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Bulawayo, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/RAMJIZ02"><img src="https://avatars.githubusercontent.com/u/115400468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RAMJIZ02"><b>Ramjiz02</b></a><br><sub>&#64;RAMJIZ02</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/Mr-Nyaruviro"><img src="https://avatars.githubusercontent.com/u/178805823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Nyaruviro"><b>Mr Nyaruviro</b></a><br><sub>&#64;Mr-Nyaruviro</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/brianmahove"><img src="https://avatars.githubusercontent.com/u/110036031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianmahove"><b>Brian Mahove</b></a><br><sub>&#64;brianmahove</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">59</td>
 <td><sub>Harare Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/innotauzeni"><img src="https://avatars.githubusercontent.com/u/195961397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innotauzeni"><b>Innocent Tauzeni</b></a><br><sub>&#64;innotauzeni</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">37</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/keith-ufumeli"><img src="https://avatars.githubusercontent.com/u/94365600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keith-ufumeli"><b>Keith Ufumeli</b></a><br><sub>&#64;keith-ufumeli</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">25</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/Michael-Craft01"><img src="https://avatars.githubusercontent.com/u/206071940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Michael-Craft01"><b>Michael Ragu</b></a><br><sub>&#64;Michael-Craft01</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">22</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/maru-ins"><img src="https://avatars.githubusercontent.com/u/77144359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maru-ins"><b>Ko</b></a><br><sub>&#64;maru-ins</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">17</td>
 <td><sub>Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/kofiephram"><img src="https://avatars.githubusercontent.com/u/200762281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kofiephram"><b>kofi ephram</b></a><br><sub>&#64;kofiephram</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">15</td>
-<td><sub>harare zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">107</td>

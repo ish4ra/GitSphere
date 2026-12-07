@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **281** | 28 Nov 2026 | <a href="../../data/developers/GY.json">JSON</a> |
+| 🟡 Provisional | **281** | 29 Nov 2026 | <a href="../../data/developers/GY.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Valmpyre"><img src="https://avatars.githubusercontent.com/u/105160904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valmpyre"><b>🎴 Val/ Vix</b></a><br><sub>&#64;Valmpyre</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>525</b></td>
 <td align="right">0</td>
 <td><sub>Safe: Cafe/ Tree ✛ 18+: W/ friends!</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC</sub></td>
-<td align="right"><b>512</b></td>
+<td align="right"><b>520</b></td>
 <td align="right">1</td>
 <td><sub>( ୨୧ ) southpark area or w/ friends</sub></td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Akanjiro"><img src="https://avatars.githubusercontent.com/u/150699528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akanjiro"><b>Calaffe Christian</b></a><br><sub>&#64;Akanjiro</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">9</td>
 <td><sub>French Guyana</sub></td>
 </tr>

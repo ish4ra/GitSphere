@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **73** | 22 Nov 2026 | <a href="../../data/contributors/PG.json">JSON</a> |
+| 🟠 Stale | **74** | 22 Nov 2026 | <a href="../../data/contributors/PG.json">JSON</a> |
 
 </div>
 
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/mohsinalimat"><img src="https://avatars.githubusercontent.com/u/973676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsinalimat"><b>MohsinAli</b></a><br><sub>&#64;mohsinalimat · 653 followers</sub></td>
+<td><a href="https://github.com/mohsinalimat"><img src="https://avatars.githubusercontent.com/u/973676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsinalimat"><b>MohsinAli</b></a><br><sub>&#64;mohsinalimat · 652 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">13</td>
 <td align="right">14</td>
@@ -592,6 +592,15 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/31stmarketingmedia"><img src="https://avatars.githubusercontent.com/u/220572799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/31stmarketingmedia"><b>Malcolm Kewa</b></a><br><sub>&#64;31stmarketingmedia · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/lesmart13"><img src="https://avatars.githubusercontent.com/u/108889853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesmart13"><b>Lester Martin</b></a><br><sub>&#64;lesmart13 · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -600,7 +609,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/mbetasolo"><img src="https://avatars.githubusercontent.com/u/23436889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbetasolo"><b>Mirzi Betasolo</b></a><br><sub>&#64;mbetasolo · 1 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -609,7 +618,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/EzekielDujambi"><img src="https://avatars.githubusercontent.com/u/82182069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EzekielDujambi"><b>Ezekiel Dujambi</b></a><br><sub>&#64;EzekielDujambi · 2 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -618,7 +627,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/Huonvilleprimaryschool"><img src="https://avatars.githubusercontent.com/u/228874733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Huonvilleprimaryschool"><b>Huonvilleprimaryschool</b></a><br><sub>&#64;Huonvilleprimaryschool · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -627,7 +636,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Olivempa"><img src="https://avatars.githubusercontent.com/u/190001322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Olivempa"><b>Numunepe Buk Club</b></a><br><sub>&#64;Olivempa · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -636,7 +645,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/AndersonMosiu"><img src="https://avatars.githubusercontent.com/u/170390249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndersonMosiu"><b>Anderson Mosiu</b></a><br><sub>&#64;AndersonMosiu · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -645,7 +654,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/jonathan-aru45"><img src="https://avatars.githubusercontent.com/u/115216381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathan-aru45"><b>Jonathan Aru</b></a><br><sub>&#64;jonathan-aru45 · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -654,7 +663,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Jarnen"><img src="https://avatars.githubusercontent.com/u/44821530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jarnen"><b>Jarnen Richard</b></a><br><sub>&#64;Jarnen · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -663,7 +672,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/JohnMcLaren"><img src="https://avatars.githubusercontent.com/u/10256841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMcLaren"><b>JML</b></a><br><sub>&#64;JohnMcLaren · 6 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -672,7 +681,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/akay47d1u82c162"><img src="https://avatars.githubusercontent.com/u/183052707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akay47d1u82c162"><b>Samuel Wini Kila</b></a><br><sub>&#64;akay47d1u82c162 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -686,11 +695,11 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 121 of 549 discovered developers (428 awaiting measurement).
+- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Measured:** 125 of 549 discovered developers (424 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 9 of 68 in round 1.
+- **Location discovery:** term 12 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

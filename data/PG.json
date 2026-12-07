@@ -5,10 +5,10 @@
 "country": {"code":"PG","name":"Papua New Guinea","slug":"papua-new-guinea"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":125,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":68,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":125,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":68,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "77c0162673faf109",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "c7c45b69f4ed6b44",
+"updatedAt": "2026-12-07T02:34:48.804Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T02:34:48.804Z"
 }

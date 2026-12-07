@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 03 Dec 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -639,17 +639,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/domains-lookup"><b>xt42io/domains-lookup</b></a></td>
-<td align="right"><b>201</b></td>
-<td align="right">34</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><img src="https://github.com/AlienUI-Org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlienUI-Org/AlienUI"><b>AlienUI-Org/AlienUI</b></a><br><sub>A lightweight open-source UI component library that provides free Nativewind UI components for react native mobile apps.</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/domains-lookup"><b>xt42io/domains-lookup</b></a></td>
+<td align="right"><b>200</b></td>
+<td align="right">34</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 174 stars; 150 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

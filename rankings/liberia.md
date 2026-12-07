@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 04 Dec 2026 | <a href="../data/LR.json">JSON</a> |
+| 🟡 Provisional | **4** | 04 Dec 2026 | <a href="../data/LR.json">JSON</a> |
 
 </div>
 
@@ -42,6 +42,13 @@
 <td align="right">0</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/ryanmsartor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ryanmsartor/RGXX-Custom-MinUI-Paks"><b>ryanmsartor/RGXX-Custom-MinUI-Paks</b></a><br><sub>A collection of mods for MinUI and the stock OS for Anbernic H700 devices</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">7</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -50,8 +57,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 117 stars; 3 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 103 stars; 4 attributed candidates are tracked.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 42 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

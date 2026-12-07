@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **116** | 28 Nov 2026 | <a href="../../data/developers/TO.json">JSON</a> |
+| 🟡 Provisional | **116** | 29 Nov 2026 | <a href="../../data/developers/TO.json">JSON</a> |
 
 </div>
 
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><a href="https://github.com/heberholanda"><img src="https://avatars.githubusercontent.com/u/715547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heberholanda"><b>Heber Holanda</b></a><br><sub>&#64;heberholanda</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/gigadigito"><img src="https://avatars.githubusercontent.com/u/3842084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gigadigito"><b>Gigadigito</b></a><br><sub>&#64;gigadigito</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>

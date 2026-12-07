@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **98** | 03 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -707,15 +707,29 @@
 <td align="right">191</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/cryptostorm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptostorm/cstorm_deepDNS"><b>cryptostorm/cstorm&#95;deepDNS</b></a><br><sub>cryptostorm&#39;s DeepDNS, a decentralized, crypto-hardened, DNS framework</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">13</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/infinity-universal-router"><b>pancakeswap/infinity-universal-router</b></a></td>
+<td align="right"><b>104</b></td>
+<td align="right">53</td>
+<td>Solidity</td>
+</tr>
 </tbody>
 </table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 98 attributed candidates are tracked.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 104 stars; 102 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

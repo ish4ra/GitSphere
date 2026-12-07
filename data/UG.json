@@ -5,7 +5,7 @@
 "country": {"code":"UG","name":"Uganda","slug":"uganda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":110,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":81,"candidates":21,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":169,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":110,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":79,"candidates":21,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":169,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4OTI3NjY5Mg==","name":"plotnine","nameWithOwner":"has2k1/plotnine","url":"https://github.com/has2k1/plotnine","description":"A Grammar of Graphics for Python","stars":4787,"forks":273,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2017-04-24T19:00:44Z","pushedAt":"2026-11-03T12:08:34Z","archived":false,"owner":{"login":"has2k1","name":"Hassan Kibirige","type":"User","url":"https://github.com/has2k1","location":"Kampala, Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDOLYzwrA","name":"fastapi-beyond-CRUD","nameWithOwner":"jod35/fastapi-beyond-CRUD","url":"https://github.com/jod35/fastapi-beyond-CRUD","description":"This is source code for my FastAPI Beyond CRUD course. A free course I intend on updating very often.","stars":485,"forks":185,"primaryLanguage":"Python","license":null,"createdAt":"2024-02-27T17:16:30Z","pushedAt":"2026-12-02T13:15:33Z","archived":false,"owner":{"login":"jod35","name":"Jonathan Ssali Kiggundu","type":"User","url":"https://github.com/jod35","location":"Bombo Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"},
@@ -29,8 +29,8 @@
   {"rank":20,"id":"MDEwOlJlcG9zaXRvcnkzMzI3MTE1Mzk=","name":"rn-contacts-youtube","nameWithOwner":"CryceTruly/rn-contacts-youtube","url":"https://github.com/CryceTruly/rn-contacts-youtube","description":"react native contacts app youtube tutorial for beginners","stars":113,"forks":69,"primaryLanguage":"JavaScript","license":null,"createdAt":"2021-01-25T10:35:26Z","pushedAt":"2021-03-16T13:10:54Z","archived":false,"owner":{"login":"CryceTruly","name":"cryce truly","type":"User","url":"https://github.com/CryceTruly","location":"Kampala","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-06"},
   {"rank":21,"id":"R_kgDOQPPEYw","name":"Kylie","nameWithOwner":"jonathanmuk/Kylie","url":"https://github.com/jonathanmuk/Kylie","description":"Whatsap Agent","stars":110,"forks":34,"primaryLanguage":"Python","license":null,"createdAt":"2025-11-04T18:03:40Z","pushedAt":"2025-11-07T00:01:45Z","archived":false,"owner":{"login":"jonathanmuk","name":"Jonathan Muk","type":"User","url":"https://github.com/jonathanmuk","location":"Kampala, Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "2f6743c2418f5e66",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "8ab4d090e356a147",
+"updatedAt": "2026-12-07T02:34:48.804Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T02:34:48.804Z"
 }

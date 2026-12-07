@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **948** | 28 Nov 2026 | <a href="../../data/developers/MK.json">JSON</a> |
+| 🟡 Provisional | **948** | 29 Nov 2026 | <a href="../../data/developers/MK.json">JSON</a> |
 
 </div>
 
@@ -1838,7 +1838,7 @@
 <td align="right">260</td>
 <td><a href="https://github.com/GligorcoGligorov"><img src="https://avatars.githubusercontent.com/u/86534989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GligorcoGligorov"><b>Gligorco Gligorov</b></a><br><sub>&#64;GligorcoGligorov</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Skopje, North Macedonia</sub></td>
 </tr>
 <tr>

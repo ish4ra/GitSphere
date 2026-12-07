@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 28 Nov 2026 | <a href="../../data/developers/MW.json">JSON</a> |
+| 🟡 Provisional | **407** | 29 Nov 2026 | <a href="../../data/developers/MW.json">JSON</a> |
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Marhardal"><img src="https://avatars.githubusercontent.com/u/114500768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marhardal"><b>Martin Harawa</b></a><br><sub>&#64;Marhardal</sub></td>
-<td align="right"><b>553</b></td>
-<td align="right">22</td>
+<td align="right"><b>562</b></td>
+<td align="right">23</td>
 <td><sub>Lilongwe Malaŵi</sub></td>
 </tr>
 <tr>
@@ -373,30 +373,30 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/cchamangwana"><img src="https://avatars.githubusercontent.com/u/67837544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cchamangwana"><b>Chimwemwe Chamangwana</b></a><br><sub>&#64;cchamangwana</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">42</td>
+<td><sub>Blantyre, Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/ChawerKamanga"><img src="https://avatars.githubusercontent.com/u/45778411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChawerKamanga"><b>Chawer Kamanga</b></a><br><sub>&#64;ChawerKamanga</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">38</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/MMphepo"><img src="https://avatars.githubusercontent.com/u/164493503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MMphepo"><b>Maath Mphepo</b></a><br><sub>&#64;MMphepo</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">23</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/jairosnyirenda19"><img src="https://avatars.githubusercontent.com/u/76614971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jairosnyirenda19"><b>Jairos Nyirenda</b></a><br><sub>&#64;jairosnyirenda19</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">45</td>
-<td><sub>Blantyre, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/cchamangwana"><img src="https://avatars.githubusercontent.com/u/67837544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cchamangwana"><b>Chimwemwe Chamangwana</b></a><br><sub>&#64;cchamangwana</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">42</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>

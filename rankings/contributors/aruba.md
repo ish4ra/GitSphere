@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **53** | 22 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
+| 🟠 Stale | **54** | 22 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
 
 </div>
 
@@ -500,6 +500,15 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/shivas-gold-gems"><img src="https://avatars.githubusercontent.com/u/250078925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shivas-gold-gems"><b>Shiva&#39;s Gold and Gems</b></a><br><sub>&#64;shivas-gold-gems · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -507,7 +516,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 144 of 156 discovered developers (12 awaiting measurement).
+- **Measured:** 149 of 156 discovered developers (7 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 20 in round 1.

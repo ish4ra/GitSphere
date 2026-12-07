@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1,000** | 28 Nov 2026 | <a href="../../data/developers/CD.json">JSON</a> |
+| 🟡 Provisional | **1,000** | 29 Nov 2026 | <a href="../../data/developers/CD.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Mardo-k12"><img src="https://avatars.githubusercontent.com/u/193703333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mardo-k12"><b>Mardo</b></a><br><sub>&#64;Mardo-k12</sub></td>
-<td align="right"><b>689</b></td>
+<td align="right"><b>694</b></td>
 <td align="right">10</td>
 <td><sub>kinshasa</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/geniruphin-junior"><img src="https://avatars.githubusercontent.com/u/285590520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geniruphin-junior"><b>Ruphin Developer</b></a><br><sub>&#64;geniruphin-junior</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>495</b></td>
 <td align="right">22</td>
 <td><sub>DRC,goma</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/Bienfait-ijambo"><img src="https://avatars.githubusercontent.com/u/83658692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bienfait-ijambo"><b>Bienfait-Ijambo</b></a><br><sub>&#64;Bienfait-ijambo</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><sub>Goma/DRC</sub></td>
 </tr>
 <tr>
@@ -4043,7 +4043,7 @@
 <td align="right">575</td>
 <td><a href="https://github.com/emmanuelkubiha"><img src="https://avatars.githubusercontent.com/u/134739327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuelkubiha"><b>EMMANUEL KUBIHA - BARAKA</b></a><br><sub>&#64;emmanuelkubiha</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>DRC</sub></td>
 </tr>
 <tr>
@@ -4587,192 +4587,192 @@
 </tr>
 <tr>
 <td align="right">653</td>
+<td><a href="https://github.com/toussaintMushamuka"><img src="https://avatars.githubusercontent.com/u/181422847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toussaintMushamuka"><b>ToussaintMushamuka</b></a><br><sub>&#64;toussaintMushamuka</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>DRC</sub></td>
+</tr>
+<tr>
+<td align="right">654</td>
 <td><a href="https://github.com/855778966"><img src="https://avatars.githubusercontent.com/u/167142055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/855778966"><b>Germain</b></a><br><sub>&#64;855778966</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Congo Kinshasa</sub></td>
 </tr>
 <tr>
-<td align="right">654</td>
+<td align="right">655</td>
 <td><a href="https://github.com/aristote11"><img src="https://avatars.githubusercontent.com/u/173453755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aristote11"><b>aristote11</b></a><br><sub>&#64;aristote11</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kinshasa, DRC</sub></td>
 </tr>
 <tr>
-<td align="right">655</td>
+<td align="right">656</td>
 <td><a href="https://github.com/Avillasjohn29"><img src="https://avatars.githubusercontent.com/u/187389859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Avillasjohn29"><b>ISIRO CULTURES</b></a><br><sub>&#64;Avillasjohn29</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>DRC</sub></td>
 </tr>
 <tr>
-<td align="right">656</td>
+<td align="right">657</td>
 <td><a href="https://github.com/BarakaJoachim4"><img src="https://avatars.githubusercontent.com/u/130586700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarakaJoachim4"><b>Baraka&#95;Joachim</b></a><br><sub>&#64;BarakaJoachim4</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Goma-DRC</sub></td>
 </tr>
 <tr>
-<td align="right">657</td>
+<td align="right">658</td>
 <td><a href="https://github.com/DivinMusila"><img src="https://avatars.githubusercontent.com/u/192699407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DivinMusila"><b>DivinMusila</b></a><br><sub>&#64;DivinMusila</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Congo Kinshasa (République Démocratique du Cong…</sub></td>
 </tr>
 <tr>
-<td align="right">658</td>
+<td align="right">659</td>
 <td><a href="https://github.com/Erickbenoit337"><img src="https://avatars.githubusercontent.com/u/199059719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Erickbenoit337"><b>Erickbenoit337</b></a><br><sub>&#64;Erickbenoit337</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>DRC</sub></td>
 </tr>
 <tr>
-<td align="right">659</td>
+<td align="right">660</td>
 <td><a href="https://github.com/ezechias463"><img src="https://avatars.githubusercontent.com/u/84549317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezechias463"><b>Ezéchias Mirindi</b></a><br><sub>&#64;ezechias463</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kinshasa - DRC</sub></td>
 </tr>
 <tr>
-<td align="right">660</td>
+<td align="right">661</td>
 <td><a href="https://github.com/hibaigle-SAS"><img src="https://avatars.githubusercontent.com/u/289712558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hibaigle-SAS"><b>Hibaigle</b></a><br><sub>&#64;hibaigle-SAS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Goma, DRC</sub></td>
 </tr>
 <tr>
-<td align="right">661</td>
+<td align="right">662</td>
 <td><a href="https://github.com/Ir-Michel-Dev"><img src="https://avatars.githubusercontent.com/u/292192924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ir-Michel-Dev"><b>Michel Jules Kabinda</b></a><br><sub>&#64;Ir-Michel-Dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kinshasa, République Démocratique du Congo</sub></td>
 </tr>
 <tr>
-<td align="right">662</td>
+<td align="right">663</td>
 <td><a href="https://github.com/Iswevivo"><img src="https://avatars.githubusercontent.com/u/120344598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iswevivo"><b>Isaac Wakilongo Eugène</b></a><br><sub>&#64;Iswevivo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bukavu</sub></td>
 </tr>
 <tr>
-<td align="right">663</td>
+<td align="right">664</td>
 <td><a href="https://github.com/JaredKIZA"><img src="https://avatars.githubusercontent.com/u/104637618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaredKIZA"><b>KIZA DIM Jacques</b></a><br><sub>&#64;JaredKIZA</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>DRC</sub></td>
 </tr>
 <tr>
-<td align="right">664</td>
+<td align="right">665</td>
 <td><a href="https://github.com/jasonkayeye123-cloud"><img src="https://avatars.githubusercontent.com/u/260300740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonkayeye123-cloud"><b>jason kayeye</b></a><br><sub>&#64;jasonkayeye123-cloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>congo drc</sub></td>
 </tr>
 <tr>
-<td align="right">665</td>
+<td align="right">666</td>
 <td><a href="https://github.com/JeanMarcMbayaMukadi"><img src="https://avatars.githubusercontent.com/u/83156849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanMarcMbayaMukadi"><b>Jean Marc Mbaya</b></a><br><sub>&#64;JeanMarcMbayaMukadi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>DRC</sub></td>
 </tr>
 <tr>
-<td align="right">666</td>
+<td align="right">667</td>
 <td><a href="https://github.com/Johnsonkis"><img src="https://avatars.githubusercontent.com/u/106980689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johnsonkis"><b>Johnson Kisamba</b></a><br><sub>&#64;Johnsonkis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Goma, DRC</sub></td>
 </tr>
 <tr>
-<td align="right">667</td>
+<td align="right">668</td>
 <td><a href="https://github.com/Jospin-Tyler"><img src="https://avatars.githubusercontent.com/u/164804239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jospin-Tyler"><b>Jospin KWIZERA</b></a><br><sub>&#64;Jospin-Tyler</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>GOMA/DRC</sub></td>
 </tr>
 <tr>
-<td align="right">668</td>
+<td align="right">669</td>
 <td><a href="https://github.com/Juniorhhb"><img src="https://avatars.githubusercontent.com/u/19637609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorhhb"><b>Hangi Hungu Binini Junior</b></a><br><sub>&#64;Juniorhhb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kinshasa, DRC</sub></td>
 </tr>
 <tr>
-<td align="right">669</td>
+<td align="right">670</td>
 <td><a href="https://github.com/methy-dev"><img src="https://avatars.githubusercontent.com/u/149224940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/methy-dev"><b>Methychella Panga</b></a><br><sub>&#64;methy-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>RD Congo/ Kinshasa</sub></td>
 </tr>
 <tr>
-<td align="right">670</td>
+<td align="right">671</td>
 <td><a href="https://github.com/Mrjohngit"><img src="https://avatars.githubusercontent.com/u/140849892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mrjohngit"><b>Jean Chabwire</b></a><br><sub>&#64;Mrjohngit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Goma, DRC</sub></td>
 </tr>
 <tr>
-<td align="right">671</td>
+<td align="right">672</td>
 <td><a href="https://github.com/NICK01-maker"><img src="https://avatars.githubusercontent.com/u/203960665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NICK01-maker"><b>Yannick Dunia</b></a><br><sub>&#64;NICK01-maker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lubumbashi, DRC</sub></td>
 </tr>
 <tr>
-<td align="right">672</td>
+<td align="right">673</td>
 <td><a href="https://github.com/niyorich"><img src="https://avatars.githubusercontent.com/u/66095379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niyorich"><b>Niyimpa Richard</b></a><br><sub>&#64;niyorich</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bukavu DRC</sub></td>
 </tr>
 <tr>
-<td align="right">673</td>
+<td align="right">674</td>
 <td><a href="https://github.com/pagao"><img src="https://avatars.githubusercontent.com/u/43783432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pagao"><b>PatWit</b></a><br><sub>&#64;pagao</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bukave DRC</sub></td>
 </tr>
 <tr>
-<td align="right">674</td>
+<td align="right">675</td>
 <td><a href="https://github.com/Paulder-droid"><img src="https://avatars.githubusercontent.com/u/200508319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paulder-droid"><b>Paulka</b></a><br><sub>&#64;Paulder-droid</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kinshasa, République démocratique du Congo</sub></td>
 </tr>
 <tr>
-<td align="right">675</td>
+<td align="right">676</td>
 <td><a href="https://github.com/Promessemushagalusa"><img src="https://avatars.githubusercontent.com/u/109543414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Promessemushagalusa"><b>Promesse Mushagalusa</b></a><br><sub>&#64;Promessemushagalusa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>DR Congo - Kinshasa</sub></td>
 </tr>
 <tr>
-<td align="right">676</td>
+<td align="right">677</td>
 <td><a href="https://github.com/reaganmulendamwamba"><img src="https://avatars.githubusercontent.com/u/302210283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reaganmulendamwamba"><b>Reagan Mulenda</b></a><br><sub>&#64;reaganmulendamwamba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lubumbashi-DRC</sub></td>
 </tr>
 <tr>
-<td align="right">677</td>
+<td align="right">678</td>
 <td><a href="https://github.com/serge-wenga"><img src="https://avatars.githubusercontent.com/u/238448156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serge-wenga"><b>Serge Wenga – Data Manager</b></a><br><sub>&#64;serge-wenga</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Democratic Republic of the Congo</sub></td>
 </tr>
 <tr>
-<td align="right">678</td>
+<td align="right">679</td>
 <td><a href="https://github.com/T55Design"><img src="https://avatars.githubusercontent.com/u/311735935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T55Design"><b>Jonathan Talondola</b></a><br><sub>&#64;T55Design</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Goma, DRC</sub></td>
-</tr>
-<tr>
-<td align="right">679</td>
-<td><a href="https://github.com/toussaintMushamuka"><img src="https://avatars.githubusercontent.com/u/181422847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toussaintMushamuka"><b>ToussaintMushamuka</b></a><br><sub>&#64;toussaintMushamuka</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>DRC</sub></td>
 </tr>
 <tr>
 <td align="right">680</td>

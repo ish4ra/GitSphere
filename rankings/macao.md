@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 04 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **38** | 04 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -280,6 +280,13 @@
 <td align="right">5</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/kenchan0226.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kenchan0226/keyphrase-generation-rl"><b>kenchan0226/keyphrase-generation-rl</b></a><br><sub>Code for the ACL 19 paper &quot;Neural Keyphrase Generation via Reinforcement Learning with Adaptive Rewards&quot;</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -288,7 +295,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 37 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 105 stars; 38 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

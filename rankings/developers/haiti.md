@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **676** | 28 Nov 2026 | <a href="../../data/developers/HT.json">JSON</a> |
+| 🟡 Provisional | **676** | 29 Nov 2026 | <a href="../../data/developers/HT.json">JSON</a> |
 
 </div>
 
@@ -149,16 +149,16 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/bogosla"><img src="https://avatars.githubusercontent.com/u/61813748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bogosla"><b>James Destiné</b></a><br><sub>&#64;bogosla</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">60</td>
+<td><a href="https://github.com/djtrueway"><img src="https://avatars.githubusercontent.com/u/33996384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djtrueway"><b>peterson saint-aime</b></a><br><sub>&#64;djtrueway</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">45</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/djtrueway"><img src="https://avatars.githubusercontent.com/u/33996384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djtrueway"><b>peterson saint-aime</b></a><br><sub>&#64;djtrueway</sub></td>
+<td><a href="https://github.com/bogosla"><img src="https://avatars.githubusercontent.com/u/61813748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bogosla"><b>James Destiné</b></a><br><sub>&#64;bogosla</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">45</td>
+<td align="right">60</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
@@ -1829,31 +1829,31 @@
 </tr>
 <tr>
 <td align="right">259</td>
-<td><a href="https://github.com/RoodHym"><img src="https://avatars.githubusercontent.com/u/44792745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoodHym"><b>Rood-Hymbert Saintil</b></a><br><sub>&#64;RoodHym</sub></td>
+<td><a href="https://github.com/Rocky1324"><img src="https://avatars.githubusercontent.com/u/160816092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocky1324"><b>Rock Khyshnert</b></a><br><sub>&#64;Rocky1324</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">260</td>
-<td><a href="https://github.com/wclervilus"><img src="https://avatars.githubusercontent.com/u/46202539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wclervilus"><b>Wisly CLERVILUS</b></a><br><sub>&#64;wclervilus</sub></td>
+<td><a href="https://github.com/RoodHym"><img src="https://avatars.githubusercontent.com/u/44792745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoodHym"><b>Rood-Hymbert Saintil</b></a><br><sub>&#64;RoodHym</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">261</td>
+<td><a href="https://github.com/wclervilus"><img src="https://avatars.githubusercontent.com/u/46202539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wclervilus"><b>Wisly CLERVILUS</b></a><br><sub>&#64;wclervilus</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">17</td>
+<td><sub>Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">262</td>
 <td><a href="https://github.com/frantzsolaguerre17"><img src="https://avatars.githubusercontent.com/u/44315281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frantzsolaguerre17"><b>Frantzso Laguerre</b></a><br><sub>&#64;frantzsolaguerre17</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">16</td>
 <td><sub>Port-au-prince - Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">262</td>
-<td><a href="https://github.com/Rocky1324"><img src="https://avatars.githubusercontent.com/u/160816092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocky1324"><b>Rock Khyshnert</b></a><br><sub>&#64;Rocky1324</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">16</td>
-<td><sub>Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">263</td>

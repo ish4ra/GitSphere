@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 28 Nov 2026 | <a href="../../data/developers/CI.json">JSON</a> |
+| 🟡 Provisional | **407** | 29 Nov 2026 | <a href="../../data/developers/CI.json">JSON</a> |
 
 </div>
 
@@ -128,17 +128,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/karimalik"><img src="https://avatars.githubusercontent.com/u/40320510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimalik"><b>Karim Kompissi</b></a><br><sub>&#64;karimalik</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">88</td>
+<td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/philemongloblehi"><img src="https://avatars.githubusercontent.com/u/20558479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philemongloblehi"><b>PHILEMON GLOBLEHI</b></a><br><sub>&#64;philemongloblehi</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">116</td>
 <td><sub>Ivory Coast</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/karimalik"><img src="https://avatars.githubusercontent.com/u/40320510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimalik"><b>Karim Kompissi</b></a><br><sub>&#64;karimalik</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">88</td>
-<td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -1005,7 +1005,7 @@
 <td align="right">141</td>
 <td><a href="https://github.com/MALICK-GITH"><img src="https://avatars.githubusercontent.com/u/189680425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MALICK-GITH"><b>SOLITAIRE HACK</b></a><br><sub>&#64;MALICK-GITH</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><sub>Ivory coast 🇨🇮</sub></td>
 </tr>
 <tr>

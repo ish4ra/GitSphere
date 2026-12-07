@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **444** | 28 Nov 2026 | <a href="../../data/developers/LU.json">JSON</a> |
+| 🟡 Provisional | **444** | 29 Nov 2026 | <a href="../../data/developers/LU.json">JSON</a> |
 
 </div>
 
@@ -1444,21 +1444,21 @@
 </tr>
 <tr>
 <td align="right">204</td>
+<td><a href="https://github.com/LA-Silva"><img src="https://avatars.githubusercontent.com/u/113252287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LA-Silva"><b>Louis</b></a><br><sub>&#64;LA-Silva</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">32</td>
+<td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">205</td>
 <td><a href="https://github.com/JuliiaSotnichenko"><img src="https://avatars.githubusercontent.com/u/70888707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuliiaSotnichenko"><b>Yuliia Sotnichenko</b></a><br><sub>&#64;JuliiaSotnichenko</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">30</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
-<td><a href="https://github.com/BoghosYouseef"><img src="https://avatars.githubusercontent.com/u/43525406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoghosYouseef"><b>Boghos Youseef</b></a><br><sub>&#64;BoghosYouseef</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">29</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
 <td align="right">206</td>
-<td><a href="https://github.com/LA-Silva"><img src="https://avatars.githubusercontent.com/u/113252287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LA-Silva"><b>Louis</b></a><br><sub>&#64;LA-Silva</sub></td>
+<td><a href="https://github.com/BoghosYouseef"><img src="https://avatars.githubusercontent.com/u/43525406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoghosYouseef"><b>Boghos Youseef</b></a><br><sub>&#64;BoghosYouseef</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>Luxembourg</sub></td>

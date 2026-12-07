@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **215** | 28 Nov 2026 | <a href="../../data/developers/TL.json">JSON</a> |
+| 🟡 Provisional | **215** | 29 Nov 2026 | <a href="../../data/developers/TL.json">JSON</a> |
 
 </div>
 
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/jefri-web"><img src="https://avatars.githubusercontent.com/u/188697818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jefri-web"><b>Jefri Tadlon</b></a><br><sub>&#64;jefri-web</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>

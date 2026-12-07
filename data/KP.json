@@ -5,7 +5,7 @@
 "country": {"code":"KP","name":"North Korea","slug":"north-korea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":107,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":130,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":107,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":11,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":130,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOJSHucg","name":"awesome-open-gpt","nameWithOwner":"EwingYangs/awesome-open-gpt","url":"https://github.com/EwingYangs/awesome-open-gpt","description":"Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥","stars":6077,"forks":542,"primaryLanguage":"Python","license":null,"createdAt":"2023-04-03T13:05:07Z","pushedAt":"2025-05-16T10:55:24Z","archived":false,"owner":{"login":"EwingYangs","name":"Ewing","type":"User","url":"https://github.com/EwingYangs","location":"Guang Dong","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDOMq2RnQ","name":"go-emby2openlist","nameWithOwner":"AmbitiousJun/go-emby2openlist","url":"https://github.com/AmbitiousJun/go-emby2openlist","description":"Go 语言编写的 Emby + OpenList (Alist) 网盘直链反向代理服务，深度适配阿里云盘转码播放，支持 OpenList 本地目录树生成，配置简单，DockerCompose 一键部署","stars":674,"forks":71,"primaryLanguage":"Go","license":{"spdxId":"GPL-3.0"},"createdAt":"2024-08-31T08:15:43Z","pushedAt":"2026-09-29T12:30:49Z","archived":false,"owner":{"login":"AmbitiousJun","name":"小陈","type":"User","url":"https://github.com/AmbitiousJun","location":"Guang Dong","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
@@ -19,8 +19,8 @@
   {"rank":10,"id":"MDEwOlJlcG9zaXRvcnk4NDE1MjcxOQ==","name":"weixin-order","nameWithOwner":"EwingYangs/weixin-order","url":"https://github.com/EwingYangs/weixin-order","description":"基于微信公众号的点餐系统","stars":157,"forks":67,"primaryLanguage":"PHP","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-03-07T03:58:57Z","pushedAt":"2019-02-14T15:09:18Z","archived":false,"owner":{"login":"EwingYangs","name":"Ewing","type":"User","url":"https://github.com/EwingYangs","location":"Guang Dong","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"},
   {"rank":11,"id":"MDEwOlJlcG9zaXRvcnkyNzQxNzA5Nzc=","name":"large-file-upload","nameWithOwner":"zhuchangwu/large-file-upload","url":"https://github.com/zhuchangwu/large-file-upload","description":"大文件切片上传、断点续传、秒传、vue golang large-file-upload","stars":107,"forks":31,"primaryLanguage":"Go","license":null,"createdAt":"2020-06-22T15:12:31Z","pushedAt":"2022-12-07T21:46:58Z","archived":false,"owner":{"login":"zhuchangwu","name":"赐我白日梦","type":"User","url":"https://github.com/zhuchangwu","location":"Shan Dong Province","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "b7ecf40fc8129d5d",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "5f02ec8b407d76ef",
+"updatedAt": "2026-12-07T02:34:48.804Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-07T02:34:48.804Z"
 }

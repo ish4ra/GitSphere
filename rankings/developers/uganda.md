@@ -32,13 +32,13 @@
 <td align="right">2</td>
 <td><a href="https://github.com/uthumany"><img src="https://avatars.githubusercontent.com/u/129793568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uthumany"><b>Uthuman Moody</b></a><br><sub>&#64;uthumany</sub></td>
 <td align="right"><b>1,055</b></td>
-<td align="right">139</td>
+<td align="right">144</td>
 <td><sub>uthuman 7H6P+H8, Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judeotine"><b>Judeotine</b></a><br><sub>&#64;judeotine</sub></td>
-<td align="right"><b>922</b></td>
+<td align="right"><b>924</b></td>
 <td align="right">68</td>
 <td><sub>Uganda</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/jod35"><img src="https://avatars.githubusercontent.com/u/47812529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jod35"><b>Jonathan Ssali Kiggundu</b></a><br><sub>&#64;jod35</sub></td>
 <td align="right"><b>737</b></td>
-<td align="right">417</td>
+<td align="right">419</td>
 <td><sub>Bombo Uganda</sub></td>
 </tr>
 <tr>

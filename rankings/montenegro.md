@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **40** | 03 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **42** | 04 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -301,6 +301,20 @@
 <td align="right">30</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/ivanderbu2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanderbu2/angular-redux"><b>ivanderbu2/angular-redux</b></a><br><sub>Angular 4 and Redux simplified + Live Demo</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">60</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/itrcz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itrcz/calab"><b>itrcz/calab</b></a><br><sub>Open-source workspace for teams: chat, voice &amp; video calls, task boards, wiki, file drive, calendar and even emails — i…</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">18</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -309,7 +323,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 40 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 103 stars; 42 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

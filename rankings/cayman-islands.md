@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 04 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **27** | 04 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -196,6 +196,20 @@
 <td align="right">93</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/polaris-examples"><b>berachain/polaris-examples</b></a> <sub>archived</sub><br><sub>Various examples for Polaris smart contract &amp; dApp development.</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">12</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/paean-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paean-ai/zero-graph"><b>paean-ai/zero-graph</b></a><br><sub>Zero Graph – Minimalist LLM framework designed for AI Agent programming</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">12</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,7 +218,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 25 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 104 stars; 27 attributed candidates are tracked.
 - 59 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 04 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **68** | 04 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -476,6 +476,27 @@
 <td align="right">2</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/tylergannon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tylergannon/toastr-rails"><b>tylergannon/toastr-rails</b></a> <sub>archived</sub><br><sub>Rails engine for https://github.com/CodeSeven/toastr</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">42</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/fabianabarca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabianabarca/kalouk-cli"><b>fabianabarca/kalouk-cli</b></a><br><sub>Command line interface for interacting with Kalouk tools and services.</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/fabianabarca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabianabarca/kalouk-xyz"><b>fabianabarca/kalouk-xyz</b></a><br><sub>Sitio web con presentaciones interactivas usando Kalouk.</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -484,8 +505,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 106 stars; 65 attributed candidates are tracked.
-- 40 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 104 stars; 68 attributed candidates are tracked.
+- 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

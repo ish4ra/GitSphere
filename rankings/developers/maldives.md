@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **878** | 28 Nov 2026 | <a href="../../data/developers/MV.json">JSON</a> |
+| 🟡 Provisional | **878** | 29 Nov 2026 | <a href="../../data/developers/MV.json">JSON</a> |
 
 </div>
 
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/thoaif"><img src="https://avatars.githubusercontent.com/u/20909409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thoaif"><b>Ibrahim Thoaif Ahmed</b></a><br><sub>&#64;thoaif</sub></td>
 <td align="right"><b>27</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -415,16 +415,16 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500</sub></td>
+<td><a href="https://github.com/WovenCoast"><img src="https://avatars.githubusercontent.com/u/44475239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WovenCoast"><b>FlameXode</b></a><br><sub>&#64;WovenCoast</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">20</td>
+<td align="right">48</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/WovenCoast"><img src="https://avatars.githubusercontent.com/u/44475239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WovenCoast"><b>FlameXode</b></a><br><sub>&#64;WovenCoast</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">48</td>
+<td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">20</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 <td align="right">102</td>
 <td><a href="https://github.com/mafuth"><img src="https://avatars.githubusercontent.com/u/57235839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafuth"><b>Mohamed Mafaaz</b></a><br><sub>&#64;mafuth</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

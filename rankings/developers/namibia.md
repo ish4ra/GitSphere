@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 28 Nov 2026 | <a href="../../data/developers/NA.json">JSON</a> |
+| 🟡 Provisional | **401** | 29 Nov 2026 | <a href="../../data/developers/NA.json">JSON</a> |
 
 </div>
 
@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/Amunwe-ENE"><img src="https://avatars.githubusercontent.com/u/34211340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amunwe-ENE"><b>Erastus Amunwe</b></a><br><sub>&#64;Amunwe-ENE</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
@@ -760,7 +760,7 @@
 <td align="right">106</td>
 <td><a href="https://github.com/freeman-ipumbu"><img src="https://avatars.githubusercontent.com/u/314159354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freeman-ipumbu"><b>Freeman Ipumbu</b></a><br><sub>&#64;freeman-ipumbu</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>

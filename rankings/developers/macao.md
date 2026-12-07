@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **533** | 28 Nov 2026 | <a href="../../data/developers/MO.json">JSON</a> |
+| 🟡 Provisional | **533** | 29 Nov 2026 | <a href="../../data/developers/MO.json">JSON</a> |
 
 </div>
 
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Ruiyang-061X"><img src="https://avatars.githubusercontent.com/u/48590144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ruiyang-061X"><b>Ruiyang Zhang</b></a><br><sub>&#64;Ruiyang-061X</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">25</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -1390,7 +1390,7 @@
 <td align="right">196</td>
 <td><a href="https://github.com/wuzhenhuo"><img src="https://avatars.githubusercontent.com/u/42853310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wuzhenhuo"><b>wuzhenhuo</b></a><br><sub>&#64;wuzhenhuo</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
@@ -1684,7 +1684,7 @@
 <td align="right">238</td>
 <td><a href="https://github.com/nkuzjh"><img src="https://avatars.githubusercontent.com/u/50908853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkuzjh"><b>Zhang Jiahao</b></a><br><sub>&#64;nkuzjh</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>

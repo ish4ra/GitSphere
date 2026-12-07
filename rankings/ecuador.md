@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 04 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **73** | 04 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -497,6 +497,41 @@
 <td align="right">18</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/moonstar-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonstar-x/discord-tts-bot"><b>moonstar-x/discord-tts-bot</b></a><br><sub>A Text-to-Speech bot for Discord.</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">92</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/br-programmer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/br-programmer/flutter-samples"><b>br-programmer/flutter-samples</b></a><br><sub>Flutter Samples</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">44</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/Patio"><b>asantibanez/Patio</b></a><br><sub>A minimalistic Android view widget for selecting multiple images</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">18</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/mat1520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mat1520/telegram-bot-cc-checker-"><b>mat1520/telegram-bot-cc-checker-</b></a><br><sub>Bot de Telegram diseñado con fines educativos para validar medeiante gateways números de tarjetas generadas medainte el…</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">75</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/Magody.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Magody/Umaplay"><b>Magody/Umaplay</b></a> <sub>archived</sub><br><sub>Umamusume bot that auto trains any uma. You can use it either in Steam or Android through scrcpy.exe (undetectable chea…</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">35</td>
+<td>Jupyter Notebook</td>
+</tr>
 </tbody>
 </table>
 
@@ -505,8 +540,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 106 stars; 68 attributed candidates are tracked.
-- 58 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 103 stars; 73 attributed candidates are tracked.
+- 50 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

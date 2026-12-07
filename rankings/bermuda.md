@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 04 Dec 2026 | <a href="../data/BM.json">JSON</a> |
+| 🟡 Provisional | **14** | 04 Dec 2026 | <a href="../data/BM.json">JSON</a> |
 
 </div>
 
@@ -105,6 +105,20 @@
 <td align="right">30</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/nvelden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvelden/geneviewer"><b>nvelden/geneviewer</b></a><br><sub>An R package designed for drawing gene arrow maps</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">6</td>
+<td>R</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/trixie.apk"><b>DesktopECHO/trixie.apk</b></a><br><sub>Debian 13 (Trixie) Server/Desktop container for rooted Android 5.0+ devices</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">5</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,8 +127,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 146 stars; 12 attributed candidates are tracked.
-- 89 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 103 stars; 14 attributed candidates are tracked.
+- 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

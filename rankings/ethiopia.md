@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 03 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **33** | 04 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/BisratYalew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BisratYalew/python-cheatsheet"><b>BisratYalew/python-cheatsheet</b></a><br><sub>Collection of Python code snippets and cheatsheets (made for humans)</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">29</td>
 <td>—</td>
 </tr>
@@ -261,7 +261,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 108 stars; 33 attributed candidates are tracked.
-- 69 multi-repository owners are queued for expansion.
+- 64 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

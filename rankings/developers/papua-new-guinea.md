@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **549** | 28 Nov 2026 | <a href="../../data/developers/PG.json">JSON</a> |
+| 🟡 Provisional | **549** | 29 Nov 2026 | <a href="../../data/developers/PG.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/mohsinalimat"><img src="https://avatars.githubusercontent.com/u/973676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsinalimat"><b>MohsinAli</b></a><br><sub>&#64;mohsinalimat</sub></td>
-<td align="right"><b>653</b></td>
-<td align="right">11,519</td>
+<td align="right"><b>652</b></td>
+<td align="right">11,520</td>
 <td><sub>ilol</sub></td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/jm0535"><img src="https://avatars.githubusercontent.com/u/11036831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jm0535"><b>Jimmy Moses</b></a><br><sub>&#64;jm0535</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
@@ -3873,7 +3873,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 549 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 9 of 68 in round 1.
+- **Location discovery:** term 12 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

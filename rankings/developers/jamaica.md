@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **415** | 28 Nov 2026 | <a href="../../data/developers/JM.json">JSON</a> |
+| 🟡 Provisional | **415** | 29 Nov 2026 | <a href="../../data/developers/JM.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/j0shua-daniel"><img src="https://avatars.githubusercontent.com/u/191962673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j0shua-daniel"><b>Joshua Daniel</b></a><br><sub>&#64;j0shua-daniel</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">17</td>
 <td><sub>Reading, Berkshire</sub></td>
 </tr>
@@ -1033,7 +1033,7 @@
 <td align="right">145</td>
 <td><a href="https://github.com/emperorjm"><img src="https://avatars.githubusercontent.com/u/1245772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emperorjm"><b>Adrian Thompson</b></a><br><sub>&#64;emperorjm</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>

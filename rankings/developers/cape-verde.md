@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **431** | 28 Nov 2026 | <a href="../../data/developers/CV.json">JSON</a> |
+| 🟡 Provisional | **431** | 29 Nov 2026 | <a href="../../data/developers/CV.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Shipow"><img src="https://avatars.githubusercontent.com/u/976175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shipow"><b>Kevin Granger</b></a><br><sub>&#64;Shipow</sub></td>
-<td align="right"><b>904</b></td>
+<td align="right"><b>902</b></td>
 <td align="right">161</td>
 <td><sub>Paris – SF</sub></td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/cdfortes"><img src="https://avatars.githubusercontent.com/u/8411016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdfortes"><b>Carlos Fortes</b></a><br><sub>&#64;cdfortes</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">33</td>
 <td><sub>Praia - Cabo Verde</sub></td>
 </tr>
@@ -660,45 +660,45 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/erilshackle"><img src="https://avatars.githubusercontent.com/u/74083037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erilshackle"><b>Eril TS Carvalho</b></a><br><sub>&#64;erilshackle</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">34</td>
-<td><sub>Cape Verde</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/SilvaMoreno"><img src="https://avatars.githubusercontent.com/u/17097140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SilvaMoreno"><b>Elton Moreno</b></a><br><sub>&#64;SilvaMoreno</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">23</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/luistava"><img src="https://avatars.githubusercontent.com/u/56049204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luistava"><b>Luis Tavares</b></a><br><sub>&#64;luistava</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/marcosmbbrito"><img src="https://avatars.githubusercontent.com/u/8974462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosmbbrito"><b>Marcos M. B. Brito</b></a><br><sub>&#64;marcosmbbrito</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td><sub>Praia, Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/crispadjas"><img src="https://avatars.githubusercontent.com/u/65461463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crispadjas"><b>crispiniano</b></a><br><sub>&#64;crispadjas</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td><sub>Cabo-Verde</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/jorgeeg11"><img src="https://avatars.githubusercontent.com/u/73262046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgeeg11"><b>Elton Rodrigues</b></a><br><sub>&#64;jorgeeg11</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td><sub>Praia, Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/erilshackle"><img src="https://avatars.githubusercontent.com/u/74083037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erilshackle"><b>Eril TS Carvalho</b></a><br><sub>&#64;erilshackle</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">34</td>
+<td><sub>Cape Verde</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>

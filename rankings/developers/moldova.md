@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **416** | 28 Nov 2026 | <a href="../../data/developers/MD.json">JSON</a> |
+| 🟡 Provisional | **416** | 29 Nov 2026 | <a href="../../data/developers/MD.json">JSON</a> |
 
 </div>
 
@@ -241,8 +241,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/slash3b"><img src="https://avatars.githubusercontent.com/u/3269573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slash3b"><b>ilya</b></a><br><sub>&#64;slash3b</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">36</td>
+<td align="right"><b>72</b></td>
+<td align="right">37</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
@@ -1831,7 +1831,7 @@
 <td align="right">259</td>
 <td><a href="https://github.com/gridinwork"><img src="https://avatars.githubusercontent.com/u/242687385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gridinwork"><b>Oleg Gridin</b></a><br><sub>&#64;gridinwork</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>

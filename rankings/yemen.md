@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 04 Dec 2026 | <a href="../data/YE.json">JSON</a> |
+| 🟡 Provisional | **8** | 04 Dec 2026 | <a href="../data/YE.json">JSON</a> |
 
 </div>
 
@@ -70,6 +70,13 @@
 <td align="right">18</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/arduia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arduia/ProExpense"><b>arduia/ProExpense</b></a><br><sub>Simple free finance note for daily expenses</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">21</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -78,7 +85,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 108 stars; 7 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 104 stars; 8 attributed candidates are tracked.
 - **Location discovery:** term 0 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
