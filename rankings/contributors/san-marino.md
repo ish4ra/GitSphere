@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **57** | 22 Nov 2026 | <a href="../../data/contributors/SM.json">JSON</a> |
+| 🟠 Stale | **58** | 22 Nov 2026 | <a href="../../data/contributors/SM.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -34,10 +34,10 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/alessandrorebosio"><img src="https://avatars.githubusercontent.com/u/117686165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alessandrorebosio"><b>Rebo</b></a><br><sub>&#64;alessandrorebosio · 8 followers</sub></td>
-<td align="right"><b>767</b></td>
-<td align="right">746</td>
-<td align="right">13</td>
+<td><a href="https://github.com/alessandrorebosio"><img src="https://avatars.githubusercontent.com/u/117686165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alessandrorebosio"><b>Rebo</b></a><br><sub>&#64;alessandrorebosio · 9 followers</sub></td>
+<td align="right"><b>970</b></td>
+<td align="right">942</td>
+<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -529,6 +529,15 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/TaraNico"><img src="https://avatars.githubusercontent.com/u/31731900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaraNico"><b>Nicola Lazzari</b></a><br><sub>&#64;TaraNico · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/Uff182"><img src="https://avatars.githubusercontent.com/u/11455502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uff182"><b>Andrea Candini</b></a><br><sub>&#64;Uff182 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -543,7 +552,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 126 of 129 discovered developers (3 awaiting measurement).
+- **Measured:** 129 of 129 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 21 in round 1.

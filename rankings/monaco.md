@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 04 Dec 2026 | <a href="../data/MC.json">JSON</a> |
+| 🟡 Provisional | **5** | 07 Dec 2026 | <a href="../data/MC.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/flowkeeper-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowkeeper-org/fk-desktop"><b>flowkeeper-org/fk-desktop</b></a><br><sub>Flowkeeper desktop application</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
@@ -49,6 +49,13 @@
 <td align="right">25</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/node_rrd"><b>Orion98MC/node&#95;rrd</b></a><br><sub>A node.js native binding for RRDtool (node rrd)</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">24</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -57,8 +64,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 131 stars; 4 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 97 stars; 5 attributed candidates are tracked.
+- 85 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

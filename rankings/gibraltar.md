@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 04 Dec 2026 | <a href="../data/GI.json">JSON</a> |
+| 🟡 Provisional | **27** | 05 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/ios-app"><b>ivpn/ios-app</b></a><br><sub>Official IVPN iOS app</sub></td>
-<td align="right"><b>577</b></td>
+<td align="right"><b>578</b></td>
 <td align="right">114</td>
 <td>Swift</td>
 </tr>
@@ -203,6 +203,13 @@
 <td align="right">28</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/TokenMarketNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenMarketNet/sto"><b>TokenMarketNet/sto</b></a><br><sub>Security Token Manager is an open source project for a command line tool and Python API to interact and integrate secur…</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">49</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,8 +218,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 100 stars; 26 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 99 stars; 27 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

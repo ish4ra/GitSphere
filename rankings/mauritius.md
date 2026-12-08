@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 04 Dec 2026 | <a href="../data/MU.json">JSON</a> |
+| 🟡 Provisional | **26** | 05 Dec 2026 | <a href="../data/MU.json">JSON</a> |
 
 </div>
 
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/Abdur-rahmaanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdur-rahmaanJ/shopcube"><b>Abdur-rahmaanJ/shopcube</b></a><br><sub>🛒 POS &amp; ecommerce solution for Shops. (Woo-commerce for Python) Complete with cart and wishlist.</sub></td>
 <td align="right"><b>277</b></td>
-<td align="right">133</td>
+<td align="right">132</td>
 <td>HTML</td>
 </tr>
 <tr>

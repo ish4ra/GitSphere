@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/containerum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/containerum/containerum"><b>containerum/containerum</b></a><br><sub>Web UI for Kubernetes with teamwork and CI/CD support</sub></td>
-<td align="right"><b>717</b></td>
+<td align="right"><b>716</b></td>
 <td align="right">51</td>
 <td>Smarty</td>
 </tr>
@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/evanca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanca/flutter-ai-rules"><b>evanca/flutter-ai-rules</b></a><br><sub>Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs</sub></td>
 <td align="right"><b>678</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -311,8 +311,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/SIA-IOTechnology.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIA-IOTechnology/Kittysploit-framework"><b>SIA-IOTechnology/Kittysploit-framework</b></a><br><sub>Python Exploitation Framework, V8 Engine Debugger, Proxy interceptor, marketplace, post-exploitation, backdoor generato…</sub></td>
-<td align="right"><b>636</b></td>
-<td align="right">102</td>
+<td align="right"><b>638</b></td>
+<td align="right">103</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/evanca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanca/quick-portfolio"><b>evanca/quick-portfolio</b></a><br><sub>&#91;DISCONTINUED&#93; Use this template if you need a quick developer / data science portfolio! Based on a Minimal Jekyll them…</sub></td>
 <td align="right"><b>598</b></td>
-<td align="right">5,697</td>
+<td align="right">5,694</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -597,16 +597,16 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DocSpace"><b>ONLYOFFICE/DocSpace</b></a><br><sub>ONLYOFFICE Apps are modular building blocks that extend ONLYOFFICE Docs: AI agents, Forms, Rooms, and Files. Apps and e…</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">123</td>
+<td><img src="https://github.com/agrism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agrism/books"><b>agrism/books</b></a><br><sub>must read</sub></td>
+<td align="right"><b>285</b></td>
+<td align="right">72</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/agrism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agrism/books"><b>agrism/books</b></a><br><sub>must read</sub></td>
-<td align="right"><b>283</b></td>
-<td align="right">72</td>
+<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DocSpace"><b>ONLYOFFICE/DocSpace</b></a><br><sub>ONLYOFFICE Apps are modular building blocks that extend ONLYOFFICE Docs: AI agents, Forms, Rooms, and Files. Apps and e…</sub></td>
+<td align="right"><b>284</b></td>
+<td align="right">123</td>
 <td>—</td>
 </tr>
 <tr>
@@ -646,44 +646,44 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/watch-devtube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watch-devtube/contrib"><b>watch-devtube/contrib</b></a> <sub>archived</sub><br><sub>Data for dev.tube – 🍿 a free and open-source tech video hub.</sub></td>
-<td align="right"><b>273</b></td>
-<td align="right">190</td>
+<td><img src="https://github.com/desktop-commander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desktop-commander/remote-desktop-commander"><b>desktop-commander/remote-desktop-commander</b></a><br><sub>Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer ove…</sub></td>
+<td align="right"><b>277</b></td>
+<td align="right">44</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/watch-devtube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watch-devtube/contrib"><b>watch-devtube/contrib</b></a> <sub>archived</sub><br><sub>Data for dev.tube – 🍿 a free and open-source tech video hub.</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">190</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
+<td align="right"><b>270</b></td>
+<td align="right">40</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice.github.io"><b>ONLYOFFICE/onlyoffice.github.io</b></a><br><sub>ONLYOFFICE plugins. Code, resources, and styling for the Plugin Marketplace and Plugins Manager.</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">513</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/desktop-commander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desktop-commander/remote-desktop-commander"><b>desktop-commander/remote-desktop-commander</b></a><br><sub>Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer ove…</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">44</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ruzrobert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruzrobert/ShowDesktopOneMonitor"><b>ruzrobert/ShowDesktopOneMonitor</b></a><br><sub>Win + D for One Monitor (Show Desktop only for One Monitor)</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">27</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/skibish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skibish/ddns"><b>skibish/ddns</b></a><br><sub>Personal DDNS client with Digital Ocean Networking DNS as backend.</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">24</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
-<td align="right"><b>267</b></td>
-<td align="right">38</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/gsamat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamat/amanu"><b>gsamat/amanu</b></a><br><sub>Records and transcribes online meetings. Automatically</sub></td>
 <td align="right"><b>262</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td>Swift</td>
 </tr>
 <tr>

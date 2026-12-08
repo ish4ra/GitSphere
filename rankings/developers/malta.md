@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **416** | 29 Nov 2026 | <a href="../../data/developers/MT.json">JSON</a> |
+| 🟡 Provisional | **416** | 30 Nov 2026 | <a href="../../data/developers/MT.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar</sub></td>
-<td align="right"><b>4,106</b></td>
+<td align="right"><b>4,107</b></td>
 <td align="right">138</td>
 <td><sub>Malta</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PaulKabyn"><img src="https://avatars.githubusercontent.com/u/239605457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulKabyn"><b>Paul Kabyn</b></a><br><sub>&#64;PaulKabyn</sub></td>
-<td align="right"><b>419</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">0</td>
 <td><sub>Frankfurt am Main, Malta</sub></td>
 </tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/justinfar"><img src="https://avatars.githubusercontent.com/u/26432097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justinfar"><b>Justin Farrugia</b></a><br><sub>&#64;justinfar</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">15</td>
 <td><sub>Malta</sub></td>
 </tr>
@@ -1054,7 +1054,7 @@
 <td align="right">148</td>
 <td><a href="https://github.com/mgalea"><img src="https://avatars.githubusercontent.com/u/14042836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgalea"><b>Random Systems</b></a><br><sub>&#64;mgalea</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>

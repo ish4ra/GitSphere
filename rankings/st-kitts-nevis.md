@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 04 Dec 2026 | <a href="../data/KN.json">JSON</a> |
+| 🟡 Provisional | **6** | 05 Dec 2026 | <a href="../data/KN.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/btcli"><b>RaoFoundation/btcli</b></a> <sub>archived</sub><br><sub>Bittensor command line tool</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">94</td>
 <td>Python</td>
 </tr>

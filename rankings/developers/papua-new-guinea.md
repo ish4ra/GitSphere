@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **549** | 29 Nov 2026 | <a href="../../data/developers/PG.json">JSON</a> |
+| 🟡 Provisional | **549** | 30 Nov 2026 | <a href="../../data/developers/PG.json">JSON</a> |
 
 </div>
 
@@ -1955,108 +1955,108 @@
 </tr>
 <tr>
 <td align="right">277</td>
+<td><a href="https://github.com/foxterella"><img src="https://avatars.githubusercontent.com/u/38653010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foxterella"><b>Christopher Vagalia</b></a><br><sub>&#64;foxterella</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Port Moresby, Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">278</td>
 <td><a href="https://github.com/Jachhi"><img src="https://avatars.githubusercontent.com/u/87789026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jachhi"><b>Jachill Kingsley</b></a><br><sub>&#64;Jachhi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Papua New Guinea, Port ,Moresby</sub></td>
 </tr>
 <tr>
-<td align="right">278</td>
+<td align="right">279</td>
 <td><a href="https://github.com/Olivempa"><img src="https://avatars.githubusercontent.com/u/190001322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Olivempa"><b>Numunepe Buk Club</b></a><br><sub>&#64;Olivempa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Goroka</sub></td>
 </tr>
 <tr>
-<td align="right">279</td>
+<td align="right">280</td>
 <td><a href="https://github.com/ReynoldsL2025"><img src="https://avatars.githubusercontent.com/u/201843245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReynoldsL2025"><b>Reynolds Lyakisa</b></a><br><sub>&#64;ReynoldsL2025</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">280</td>
+<td align="right">281</td>
 <td><a href="https://github.com/ronnisnai-frog"><img src="https://avatars.githubusercontent.com/u/292002763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronnisnai-frog"><b>Ronnis Nai</b></a><br><sub>&#64;ronnisnai-frog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">281</td>
+<td align="right">282</td>
 <td><a href="https://github.com/support8420"><img src="https://avatars.githubusercontent.com/u/115881322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/support8420"><b>Hubert Wamugl</b></a><br><sub>&#64;support8420</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">282</td>
+<td align="right">283</td>
 <td><a href="https://github.com/22201367keko"><img src="https://avatars.githubusercontent.com/u/227278523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/22201367keko"><b>Kerry Kombeke</b></a><br><sub>&#64;22201367keko</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lae Morobe, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">283</td>
+<td align="right">284</td>
 <td><a href="https://github.com/31stmarketingmedia"><img src="https://avatars.githubusercontent.com/u/220572799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/31stmarketingmedia"><b>Malcolm Kewa</b></a><br><sub>&#64;31stmarketingmedia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">284</td>
+<td align="right">285</td>
 <td><a href="https://github.com/AkoA777Seneki"><img src="https://avatars.githubusercontent.com/u/115049316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkoA777Seneki"><b>Ako777E-Wolf</b></a><br><sub>&#64;AkoA777Seneki</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">285</td>
+<td align="right">286</td>
 <td><a href="https://github.com/Amargoni240569"><img src="https://avatars.githubusercontent.com/u/261065215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amargoni240569"><b>Abel Margoni</b></a><br><sub>&#64;Amargoni240569</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Madang Province, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">286</td>
+<td align="right">287</td>
 <td><a href="https://github.com/Baella022"><img src="https://avatars.githubusercontent.com/u/109559366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baella022"><b>Baella Bakes</b></a><br><sub>&#64;Baella022</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>papua new guinea</sub></td>
 </tr>
 <tr>
-<td align="right">287</td>
+<td align="right">288</td>
 <td><a href="https://github.com/bambeul"><img src="https://avatars.githubusercontent.com/u/204671195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bambeul"><b>Bam Beul</b></a><br><sub>&#64;bambeul</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">288</td>
+<td align="right">289</td>
 <td><a href="https://github.com/cliffordwhites"><img src="https://avatars.githubusercontent.com/u/145956094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliffordwhites"><b>Clifford Whites</b></a><br><sub>&#64;cliffordwhites</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">289</td>
+<td align="right">290</td>
 <td><a href="https://github.com/dalzie675"><img src="https://avatars.githubusercontent.com/u/278886321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalzie675"><b>Dulcie Sangin</b></a><br><sub>&#64;dalzie675</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Lae, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">290</td>
+<td align="right">291</td>
 <td><a href="https://github.com/Falco03-99"><img src="https://avatars.githubusercontent.com/u/215445206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Falco03-99"><b>Ako Murray</b></a><br><sub>&#64;Falco03-99</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">291</td>
-<td><a href="https://github.com/foxterella"><img src="https://avatars.githubusercontent.com/u/38653010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foxterella"><b>Christopher Vagalia</b></a><br><sub>&#64;foxterella</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">292</td>

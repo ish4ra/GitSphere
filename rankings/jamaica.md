@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **41** | 04 Dec 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **43** | 05 Dec 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -308,6 +308,20 @@
 <td align="right">80</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/stefanocudini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanocudini/bootstrap-list-filter"><b>stefanocudini/bootstrap-list-filter</b></a><br><sub>Search widget to filter Bootstrap lists</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">30</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/lab11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab11/signpost"><b>lab11/signpost</b></a><br><sub>Exploring what happens when you put computers on sign posts.</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">6</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -316,7 +330,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 100 stars; 41 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 97 stars; 43 attributed candidates are tracked.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

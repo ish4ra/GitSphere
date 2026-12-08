@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 04 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **39** | 05 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -52,28 +52,28 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Nature-Paper-Skills"><b>Boom5426/Nature-Paper-Skills</b></a><br><sub>An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style…</sub></td>
-<td align="right"><b>715</b></td>
+<td align="right"><b>722</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/gpt-aggregated-edition"><b>1595901624/gpt-aggregated-edition</b></a><br><sub>聚合ChatGPT官方版、ChatGPT免费版、文心一言、Poe、chatchat等多平台，支持自定义导入平台</sub></td>
-<td align="right"><b>712</b></td>
+<td align="right"><b>713</b></td>
 <td align="right">53</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/Hang-up-items"><b>spiritLHLS/Hang-up-items</b></a><br><sub>问卷调查项目，云服务器推荐，挂机项目，免费代理，各种脚本收集。欢迎右上角点铃铛及时收取更新信息。(不要fork，低调) Questionnaire project, cloud server recommendation, hanging…</sub></td>
-<td align="right"><b>647</b></td>
+<td align="right"><b>648</b></td>
 <td align="right">64</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/greatzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/greatzh/Papers"><b>greatzh/Papers</b></a><br><sub>Image Forgery Detection and Localization (and related) Papers List</sub></td>
-<td align="right"><b>574</b></td>
+<td align="right"><b>575</b></td>
 <td align="right">51</td>
 <td>HTML</td>
 </tr>

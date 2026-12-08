@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 04 Dec 2026 | <a href="../data/CV.json">JSON</a> |
+| 🟡 Provisional | **21** | 05 Dec 2026 | <a href="../data/CV.json">JSON</a> |
 
 </div>
 
@@ -156,6 +156,13 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/bdbergeron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bdbergeron/BDBOAuth1Manager"><b>bdbergeron/BDBOAuth1Manager</b></a> <sub>archived</sub><br><sub>OAuth 1.0a library for AFNetworking 2.x</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">33</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/Rikinshah787.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rikinshah787/dotpals"><b>Rikinshah787/dotpals</b></a><br><sub>See what your coding agent actually did. A desktop pal and notch for Claude Code, Codex, Cursor, Gemini CLI and any age…</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">9</td>
@@ -169,8 +176,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 99 stars; 20 attributed candidates are tracked.
-- 75 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 99 stars; 21 attributed candidates are tracked.
+- 74 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

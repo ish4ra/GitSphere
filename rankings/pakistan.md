@@ -618,44 +618,44 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/thsnkhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thsnkhn/harbor"><b>thsnkhn/harbor</b></a><br><sub>Beautiful native macOS download manager for direct links, magnets, and torrents.</sub></td>
+<td align="right"><b>798</b></td>
+<td align="right">33</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/mubaidr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mubaidr/vite-vue3-browser-extension-v3"><b>mubaidr/vite-vue3-browser-extension-v3</b></a><br><sub>Another vite powered web extension (chrome, firefox, etc.) starter template.</sub></td>
 <td align="right"><b>791</b></td>
 <td align="right">92</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/msrbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msrbuilds/elementor-mcp"><b>msrbuilds/elementor-mcp</b></a><br><sub>WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating you…</sub></td>
 <td align="right"><b>778</b></td>
 <td align="right">164</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/github_"><b>byted-technologies/github&#95;</b></a><br><sub>Official Fractal Compute Orchestrations ecosystem hub (v3.1 non-commercial source-available): FractalWorkspace, Fractal…</sub></td>
 <td align="right"><b>769</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/thsnkhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thsnkhn/harbor"><b>thsnkhn/harbor</b></a><br><sub>Beautiful native macOS download manager for direct links, magnets, and torrents.</sub></td>
-<td align="right"><b>740</b></td>
-<td align="right">33</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">90</td>
 <td><img src="https://github.com/rehmatworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rehmatworks/gplaydl"><b>rehmatworks/gplaydl</b></a><br><sub>Command Line Google Play APK downloader. Download APK files to your PC directly from Google Play Store.</sub></td>
-<td align="right"><b>714</b></td>
-<td align="right">84</td>
+<td align="right"><b>716</b></td>
+<td align="right">83</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/mahrtayyab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahrtayyab/tweety"><b>mahrtayyab/tweety</b></a><br><sub>Twitter Scraper</sub></td>
-<td align="right"><b>674</b></td>
-<td align="right">99</td>
+<td align="right"><b>675</b></td>
+<td align="right">98</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/waseefakhtar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waseefakhtar/dose-android"><b>waseefakhtar/dose-android</b></a><br><sub>💊⏰ Dose is a medication reminder app for Android, built entirely using Kotlin and Jetpack Compose with MVVM + Clean Ar…</sub></td>
-<td align="right"><b>634</b></td>
+<td align="right"><b>633</b></td>
 <td align="right">107</td>
 <td>Kotlin</td>
 </tr>
@@ -703,8 +703,8 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/Shahrayar123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shahrayar123/Python-Projects"><b>Shahrayar123/Python-Projects</b></a><br><sub>A comprehensive list of Python projects</sub></td>
-<td align="right"><b>596</b></td>
-<td align="right">440</td>
+<td align="right"><b>597</b></td>
+<td align="right">441</td>
 <td>Python</td>
 </tr>
 <tr>

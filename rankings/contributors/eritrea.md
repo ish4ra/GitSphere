@@ -14,17 +14,26 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 30 Nov 2026 | <a href="../../data/contributors/ER.json">JSON</a> |
+| 🟡 Provisional | **6** | 02 Dec 2026 | <a href="../../data/contributors/ER.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
+<td><a href="https://github.com/rami-star"><img src="https://avatars.githubusercontent.com/u/64677074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rami-star"><b>ራሚኖ</b></a><br><sub>&#64;rami-star · 0 followers</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">77</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">2</td>
 <td><a href="https://github.com/AbelNebay"><img src="https://avatars.githubusercontent.com/u/169599642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbelNebay"><b>Abel Nebay</b></a><br><sub>&#64;AbelNebay · 0 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">53</td>
@@ -33,19 +42,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
-<td><a href="https://github.com/rami-star"><img src="https://avatars.githubusercontent.com/u/64677074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rami-star"><b>ራሚኖ</b></a><br><sub>&#64;rami-star · 0 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">60</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Utikeles"><img src="https://avatars.githubusercontent.com/u/142643953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Utikeles"><b>Utikeles</b></a><br><sub>&#64;Utikeles · 0 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">21</td>
+<td align="right"><b>21</b></td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

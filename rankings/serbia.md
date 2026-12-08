@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
-<td align="right"><b>716</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">105</td>
 <td>JavaScript</td>
 </tr>
@@ -506,17 +506,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/open-bamboo-networking"><b>ClusterM/open-bamboo-networking</b></a><br><sub>Open-source drop-in replacement for Bambu Studio&#39;s proprietary &#96;bambu&#95;networking&#96; plugin.</sub></td>
+<td align="right"><b>648</b></td>
+<td align="right">156</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/go-fitz"><b>gen2brain/go-fitz</b></a><br><sub>Golang wrapper for the MuPDF Fitz library</sub></td>
 <td align="right"><b>648</b></td>
 <td align="right">138</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/open-bamboo-networking"><b>ClusterM/open-bamboo-networking</b></a><br><sub>Open-source drop-in replacement for Bambu Studio&#39;s proprietary &#96;bambu&#95;networking&#96; plugin.</sub></td>
-<td align="right"><b>646</b></td>
-<td align="right">153</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -528,15 +528,15 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/bojanz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bojanz/currency"><b>bojanz/currency</b></a><br><sub>Currency handling for Go.</sub></td>
-<td align="right"><b>643</b></td>
+<td align="right"><b>644</b></td>
 <td align="right">59</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/itechmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itechmeat/open-second-brain"><b>itechmeat/open-second-brain</b></a><br><sub>Local-first 🧠 memory for Hermes Agent that lives in your Obsidian vault and remembers project context. Nightly 😴 drea…</sub></td>
-<td align="right"><b>639</b></td>
-<td align="right">89</td>
+<td align="right"><b>643</b></td>
+<td align="right">90</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/slevithan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevithan/regex"><b>slevithan/regex</b></a><br><sub>JS regexes ➕ future. A template tag for readable, high-performance, native JS regexes with extended syntax, context-awa…</sub></td>
 <td align="right"><b>636</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -564,13 +564,13 @@
 <td align="right">78</td>
 <td><img src="https://github.com/Tenderly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tenderly/tenderly-cli"><b>Tenderly/tenderly-cli</b></a><br><sub>CLI tool for Smart Contract error tracking, monitoring and alerting.</sub></td>
 <td align="right"><b>588</b></td>
-<td align="right">184</td>
+<td align="right">185</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/stn1slv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stn1slv/awesome-integration"><b>stn1slv/awesome-integration</b></a><br><sub>A curated list of awesome system integration software and resources.</sub></td>
-<td align="right"><b>573</b></td>
+<td align="right"><b>575</b></td>
 <td align="right">96</td>
 <td>Markdown</td>
 </tr>

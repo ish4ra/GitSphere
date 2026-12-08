@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **72** | 04 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **73** | 05 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/imspinner"><b>dalerank/imspinner</b></a><br><sub>Set of nice spinners for imgui</sub></td>
-<td align="right"><b>617</b></td>
+<td align="right"><b>616</b></td>
 <td align="right">47</td>
 <td>C++</td>
 </tr>
@@ -156,17 +156,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/DeepGamingAI_FIFARL"><b>ChintanTrivedi/DeepGamingAI&#95;FIFARL</b></a><br><sub>Using Reinforcement Learning to play FIFA</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">69</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/CM2Walki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CM2Walki/steamcmd"><b>CM2Walki/steamcmd</b></a><br><sub>Minimal image containing Valve&#39;s SteamCMD binary: https://hub.docker.com/r/cm2network/steamcmd/</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">66</td>
 <td>Dockerfile</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/DeepGamingAI_FIFARL"><b>ChintanTrivedi/DeepGamingAI&#95;FIFARL</b></a><br><sub>Using Reinforcement Learning to play FIFA</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">69</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -415,16 +415,16 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/BatuhanYilmaz26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BatuhanYilmaz26/Auto-Subtitled-Video-Generator"><b>BatuhanYilmaz26/Auto-Subtitled-Video-Generator</b></a><br><sub>Input a YouTube video link or upload a video file and get a video with subtitles.</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">29</td>
+<td><img src="https://github.com/terranc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terranc/claude-telegram-bot-bridge"><b>terranc/claude-telegram-bot-bridge</b></a><br><sub>A lightweight Telegram bot that bridges Claude Code to any local folder, with autostart support for remote mobile devel…</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/terranc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terranc/claude-telegram-bot-bridge"><b>terranc/claude-telegram-bot-bridge</b></a><br><sub>A lightweight Telegram bot that bridges Claude Code to any local folder, with autostart support for remote mobile devel…</sub></td>
+<td><img src="https://github.com/BatuhanYilmaz26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BatuhanYilmaz26/Auto-Subtitled-Video-Generator"><b>BatuhanYilmaz26/Auto-Subtitled-Video-Generator</b></a><br><sub>Input a YouTube video link or upload a video file and get a video with subtitles.</sub></td>
 <td align="right"><b>137</b></td>
-<td align="right">16</td>
+<td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -525,6 +525,13 @@
 <td align="right">21</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/JuxhinDB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuxhinDB/synner"><b>JuxhinDB/synner</b></a><br><sub>A TCP SYN flood client written in Rust, powered by libpnet</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">20</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -533,7 +540,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 101 stars; 72 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 96 stars; 73 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

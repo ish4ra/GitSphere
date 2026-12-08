@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 29 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
+| 🟡 Provisional | **410** | 30 Nov 2026 | <a href="../../data/developers/KG.json">JSON</a> |
 
 </div>
 
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/YaiLung"><img src="https://avatars.githubusercontent.com/u/124432226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaiLung"><b>Олег Владимирович</b></a><br><sub>&#64;YaiLung</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">21</td>
 <td><sub>Bishkek</sub></td>
 </tr>
@@ -276,8 +276,8 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/edzen12"><img src="https://avatars.githubusercontent.com/u/45586276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edzen12"><b>EDZEN OICHIEV</b></a><br><sub>&#64;edzen12</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">41</td>
+<td align="right"><b>63</b></td>
+<td align="right">43</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>

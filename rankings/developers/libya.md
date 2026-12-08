@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 29 Nov 2026 | <a href="../../data/developers/LY.json">JSON</a> |
+| 🟡 Provisional | **399** | 30 Nov 2026 | <a href="../../data/developers/LY.json">JSON</a> |
 
 </div>
 
@@ -1446,7 +1446,7 @@
 <td align="right">204</td>
 <td><a href="https://github.com/eiadoumer"><img src="https://avatars.githubusercontent.com/u/79578395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eiadoumer"><b>Eiad Oumer</b></a><br><sub>&#64;eiadoumer</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>Tripoli/Libya</sub></td>
 </tr>
 <tr>

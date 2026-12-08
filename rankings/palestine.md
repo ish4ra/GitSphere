@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 04 Dec 2026 | <a href="../data/PS.json">JSON</a> |
+| 🟡 Provisional | **18** | 05 Dec 2026 | <a href="../data/PS.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/abozanona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abozanona/pacman-contribution-graph"><b>abozanona/pacman-contribution-graph</b></a><br><sub>👻🧱🚀 Turn your GitHub contribution graph into an arcade game SVG animation! Easy to integrate into your profile with…</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">94</td>
 <td>TypeScript</td>
 </tr>
@@ -140,6 +140,13 @@
 <td align="right">42</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/obadakhalili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obadakhalili/visual-filter"><b>obadakhalili/visual-filter</b></a><br><sub>:male&#95;detective: A headless unopinionated advanced visual filtering component for Vue 2 and 3</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">17</td>
+<td>Vue</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +155,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 106 stars; 17 attributed candidates are tracked.
-- 26 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 99 stars; 18 attributed candidates are tracked.
+- 23 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

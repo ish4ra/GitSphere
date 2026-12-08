@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 04 Dec 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **39** | 05 Dec 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-rejects"><b>AntiCope/meteor-rejects</b></a><br><sub>An addon to Meteor Client with features that won&#39;t be added to Meteor. Because they were either rejected or are ports f…</sub></td>
-<td align="right"><b>697</b></td>
+<td align="right"><b>699</b></td>
 <td align="right">227</td>
 <td>Java</td>
 </tr>
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/ssahibsingh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssahibsingh/React_E-Commerce"><b>ssahibsingh/React&#95;E-Commerce</b></a><br><sub>🛒 An Ecommerce website made with Reactjs Framework</sub></td>
 <td align="right"><b>287</b></td>
-<td align="right">199</td>
+<td align="right">197</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -287,6 +287,13 @@
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/esnz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esnz/react-weather-app"><b>esnz/react-weather-app</b></a><br><sub>Weather App built with React &amp; TypeScript</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">19</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -295,8 +302,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 102 stars; 38 attributed candidates are tracked.
-- 74 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 98 stars; 39 attributed candidates are tracked.
+- 52 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/andresaraujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresaraujo/timeago.dart"><b>andresaraujo/timeago.dart</b></a><br><sub>A library useful for creating fuzzy timestamps. (e.g. &quot;5 minutes ago&quot;)</sub></td>
-<td align="right"><b>675</b></td>
+<td align="right"><b>674</b></td>
 <td align="right">232</td>
 <td>Dart</td>
 </tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/i-Haklab"><b>ivam3/i-Haklab</b></a><br><sub>i-Haklab is a hacking laboratory for Termux that contains open source tools for pentesting, scan/find vulnerabilities,…</sub></td>
-<td align="right"><b>667</b></td>
+<td align="right"><b>669</b></td>
 <td align="right">70</td>
 <td>JavaScript</td>
 </tr>
@@ -438,13 +438,13 @@
 <td align="right">60</td>
 <td><img src="https://github.com/digitros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitros/nextjs-fastapi"><b>digitros/nextjs-fastapi</b></a></td>
 <td align="right"><b>608</b></td>
-<td align="right">158</td>
+<td align="right">160</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ONElua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONElua/AutoPlugin2"><b>ONElua/AutoPlugin2</b></a><br><sub>Next AutoPlugin 2</sub></td>
-<td align="right"><b>597</b></td>
+<td align="right"><b>599</b></td>
 <td align="right">53</td>
 <td>Lua</td>
 </tr>
@@ -466,7 +466,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/samacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samacs/simple_html_dom"><b>samacs/simple&#95;html&#95;dom</b></a><br><sub>Just a Simple HTML DOM library fork. (http://simplehtmldom.sourceforge.net/)</sub></td>
 <td align="right"><b>582</b></td>
-<td align="right">521</td>
+<td align="right">522</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/maquina-app.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maquina-app/rails-mcp-server"><b>maquina-app/rails-mcp-server</b></a><br><sub>A Ruby gem implementation of a Model Context Protocol (MCP) server for Rails projects. This server allows LLMs (Large L…</sub></td>
+<td><img src="https://github.com/maquina-app.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maquina-app/rails-mcp-server"><b>maquina-app/rails-mcp-server</b></a> <sub>archived</sub><br><sub>A Ruby gem implementation of a Model Context Protocol (MCP) server for Rails projects. This server allows LLMs (Large L…</sub></td>
 <td align="right"><b>574</b></td>
 <td align="right">37</td>
 <td>Ruby</td>

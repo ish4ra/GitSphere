@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/klendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klendi/react-top-loading-bar"><b>klendi/react-top-loading-bar</b></a><br><sub>A very simple, highly customisable youtube-like react loader component.</sub></td>
 <td align="right"><b>749</b></td>
-<td align="right">65</td>
+<td align="right">64</td>
 <td>TypeScript</td>
 </tr>
 <tr>

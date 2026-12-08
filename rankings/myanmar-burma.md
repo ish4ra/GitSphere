@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 04 Dec 2026 | <a href="../data/MM.json">JSON</a> |
+| 🟡 Provisional | **30** | 05 Dec 2026 | <a href="../data/MM.json">JSON</a> |
 
 </div>
 
@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild"><b>sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</b></a><br><sub>Windows 10 UAC bypass for all executable files which are autoelevate true .</sub></td>
-<td align="right"><b>639</b></td>
+<td align="right"><b>640</b></td>
 <td align="right">108</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/awesome_windows_logical_bugs"><b>sailay1996/awesome&#95;windows&#95;logical&#95;bugs</b></a><br><sub>collect for learning cases</sub></td>
-<td align="right"><b>603</b></td>
+<td align="right"><b>604</b></td>
 <td align="right">78</td>
 <td>VBScript</td>
 </tr>
@@ -224,6 +224,13 @@
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/lwinmoepaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook"><b>lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook</b></a></td>
+<td align="right"><b>97</b></td>
+<td align="right">13</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,7 +239,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 29 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 97 stars; 30 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

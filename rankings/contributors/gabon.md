@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **93** | 22 Nov 2026 | <a href="../../data/contributors/GA.json">JSON</a> |
+| 🟠 Stale | **94** | 22 Nov 2026 | <a href="../../data/contributors/GA.json">JSON</a> |
 
 </div>
 
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/haminatoucoulibaly"><img src="https://avatars.githubusercontent.com/u/210665596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haminatoucoulibaly"><b>Haminatou Coulibaly</b></a><br><sub>&#64;haminatoucoulibaly · 2 followers</sub></td>
+<td><a href="https://github.com/daniela-MOUANDA"><img src="https://avatars.githubusercontent.com/u/134448985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniela-MOUANDA"><b>MOUSSOUNDA MOUANDA Daniela</b></a><br><sub>&#64;daniela-MOUANDA · 2 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -781,6 +781,15 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/haminatoucoulibaly"><img src="https://avatars.githubusercontent.com/u/210665596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haminatoucoulibaly"><b>Haminatou Coulibaly</b></a><br><sub>&#64;haminatoucoulibaly · 2 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/ebelemignonne"><img src="https://avatars.githubusercontent.com/u/104303428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebelemignonne"><b>EBELE MEFOUE Gaspard</b></a><br><sub>&#64;ebelemignonne · 3 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -789,7 +798,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/nguie2"><img src="https://avatars.githubusercontent.com/u/96788027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nguie2"><b>jean roch</b></a><br><sub>&#64;nguie2 · 2 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -798,7 +807,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/davcode92"><img src="https://avatars.githubusercontent.com/u/146979485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davcode92"><b>Davy Methe Nzeng</b></a><br><sub>&#64;davcode92 · 109 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -807,7 +816,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/hamiltondarryl"><img src="https://avatars.githubusercontent.com/u/44721587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamiltondarryl"><b>MAHANGA BOULINGUI Hamilton Darryl</b></a><br><sub>&#64;hamiltondarryl · 27 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -816,7 +825,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/StrikeG2"><img src="https://avatars.githubusercontent.com/u/97973752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StrikeG2"><b>Jérémie M.</b></a><br><sub>&#64;StrikeG2 · 5 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -825,7 +834,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Symphori"><img src="https://avatars.githubusercontent.com/u/139792048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Symphori"><b>NGOUA BEKALE Symphorien</b></a><br><sub>&#64;Symphori · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -834,7 +843,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Arthur241g"><img src="https://avatars.githubusercontent.com/u/139811684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arthur241g"><b>Arthur Crown</b></a><br><sub>&#64;Arthur241g · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -843,7 +852,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/EbamcoDjatto"><img src="https://avatars.githubusercontent.com/u/20635097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EbamcoDjatto"><b>Ebamco Djatto</b></a><br><sub>&#64;EbamcoDjatto · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -852,7 +861,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/esperanceengineer"><img src="https://avatars.githubusercontent.com/u/40761920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esperanceengineer"><b>Espérance Engineer</b></a><br><sub>&#64;esperanceengineer · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -867,7 +876,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 141 of 360 discovered developers (219 awaiting measurement).
+- **Measured:** 146 of 360 discovered developers (214 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 14 of 45 in round 1.

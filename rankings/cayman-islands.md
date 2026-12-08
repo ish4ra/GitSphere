@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 04 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **27** | 05 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/guhhhhaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guhhhhaa/wula-scifi"><b>guhhhhaa/wula-scifi</b></a><br><sub>chinese NLP corpus of chinese science fiction, chinese science fiction corpus: Archive of the Ark Plan of Ula Science F…</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">35</td>
 <td>—</td>
 </tr>

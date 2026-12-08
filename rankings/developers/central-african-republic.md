@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 30 Nov 2026 | <a href="../../data/developers/CF.json">JSON</a> |
+| 🟡 Provisional | **33** | 01 Dec 2026 | <a href="../../data/developers/CF.json">JSON</a> |
 
 </div>
 

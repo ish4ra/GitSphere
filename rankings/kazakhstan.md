@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/desktop"><b>raindropio/desktop</b></a><br><sub>Official Raindrop.io Desktop App</sub></td>
-<td align="right"><b>708</b></td>
+<td align="right"><b>709</b></td>
 <td align="right">78</td>
 <td>JavaScript</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Nai64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nai64/Nai64Patches"><b>Nai64/Nai64Patches</b></a><br><sub>A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks,…</sub></td>
-<td align="right"><b>625</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">15</td>
 <td>Kotlin</td>
 </tr>
@@ -472,7 +472,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/itsezlife.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsezlife/flutter-instagram-offline-first-clone"><b>itsezlife/flutter-instagram-offline-first-clone</b></a><br><sub>Production-ready Flutter Instagram clone with complete offline-first architecture using PowerSync &amp; Supabase. Features…</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">99</td>
 <td>Dart</td>
 </tr>
@@ -487,22 +487,22 @@
 <td align="right">67</td>
 <td><img src="https://github.com/sultan99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sultan99/react-on-lambda"><b>sultan99/react-on-lambda</b></a><br><sub>A JavaScript library for building React applications in more functional way. Alternative to JSX.</sub></td>
 <td align="right"><b>263</b></td>
-<td align="right">55</td>
+<td align="right">54</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/AGGIB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AGGIB/Stroq"><b>AGGIB/Stroq</b></a><br><sub>Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local ho…</sub></td>
+<td align="right"><b>261</b></td>
+<td align="right">23</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/talgautb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talgautb/frontenders"><b>talgautb/frontenders</b></a><br><sub>List of awesome frontenders</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">38</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/AGGIB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AGGIB/Stroq"><b>AGGIB/Stroq</b></a><br><sub>Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local ho…</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">23</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>

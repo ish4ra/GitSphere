@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **288** | 29 Nov 2026 | <a href="../../data/developers/MM.json">JSON</a> |
+| 🟡 Provisional | **288** | 30 Nov 2026 | <a href="../../data/developers/MM.json">JSON</a> |
 
 </div>
 
@@ -136,14 +136,14 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkarmin-gg"><b>Arkar Min</b></a><br><sub>&#64;arkarmin-gg</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">261</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/sanlinhtik3"><img src="https://avatars.githubusercontent.com/u/73860592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanlinhtik3"><b>San Lin Htike</b></a><br><sub>&#64;sanlinhtik3</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">75</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -508,7 +508,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/thitlwincoder"><img src="https://avatars.githubusercontent.com/u/56439210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thitlwincoder"><b>Thit Lwin</b></a><br><sub>&#64;thitlwincoder</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><sub>Yangon, Myanmar(Burma)</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **70** | 22 Nov 2026 | <a href="../../data/contributors/NC.json">JSON</a> |
+| 🟠 Stale | **73** | 22 Nov 2026 | <a href="../../data/contributors/NC.json">JSON</a> |
 
 </div>
 
@@ -493,6 +493,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/KelThr"><img src="https://avatars.githubusercontent.com/u/245849218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KelThr"><b>Kelyan</b></a><br><sub>&#64;KelThr · 0 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">3</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/pijunhuis"><img src="https://avatars.githubusercontent.com/u/24618917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pijunhuis"><b>Edmund Jenkins</b></a><br><sub>&#64;pijunhuis · 3 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
@@ -501,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/olivejp"><img src="https://avatars.githubusercontent.com/u/8486119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olivejp"><b>OLIVE Jean Paul</b></a><br><sub>&#64;olivejp · 6 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
@@ -510,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/hde08"><img src="https://avatars.githubusercontent.com/u/148919113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hde08"><b>Hugo D</b></a><br><sub>&#64;hde08 · 4 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
@@ -519,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/ebzao"><img src="https://avatars.githubusercontent.com/u/674102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebzao"><b>Nicolas Aupetit</b></a><br><sub>&#64;ebzao · 4 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
@@ -528,7 +537,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/fescoffier"><img src="https://avatars.githubusercontent.com/u/17423677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fescoffier"><b>Fabien ESCOFFIER</b></a><br><sub>&#64;fescoffier · 3 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
@@ -537,7 +546,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/CyrilJODAR"><img src="https://avatars.githubusercontent.com/u/65950891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyrilJODAR"><b>Cyril Jodar</b></a><br><sub>&#64;CyrilJODAR · 6 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -546,7 +555,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/eparama"><img src="https://avatars.githubusercontent.com/u/15098674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eparama"><b>Eparama Loganimoce</b></a><br><sub>&#64;eparama · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -555,7 +564,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
+<td><a href="https://github.com/demersonl"><img src="https://avatars.githubusercontent.com/u/51559848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demersonl"><b>demersonl</b></a><br><sub>&#64;demersonl · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/5048tea"><img src="https://avatars.githubusercontent.com/u/112912491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5048tea"><b>Mara</b></a><br><sub>&#64;5048tea · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -564,7 +582,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><a href="https://github.com/LaProDZz"><img src="https://avatars.githubusercontent.com/u/214738965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaProDZz"><b>WW</b></a><br><sub>&#64;LaProDZz · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -573,7 +591,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><a href="https://github.com/darwiin"><img src="https://avatars.githubusercontent.com/u/318998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darwiin"><b>Christophe ROGER</b></a><br><sub>&#64;darwiin · 41 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -582,7 +600,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><a href="https://github.com/AviMcCartney"><img src="https://avatars.githubusercontent.com/u/109052589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AviMcCartney"><b>CATALA Alexandre</b></a><br><sub>&#64;AviMcCartney · 9 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -591,7 +609,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><a href="https://github.com/etiennetack"><img src="https://avatars.githubusercontent.com/u/5456949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/etiennetack"><b>Etienne Tack</b></a><br><sub>&#64;etiennetack · 3 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -600,7 +618,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><a href="https://github.com/tamere-allo-peter"><img src="https://avatars.githubusercontent.com/u/85658105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamere-allo-peter"><b>Jérôme Alet</b></a><br><sub>&#64;tamere-allo-peter · 1 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -609,7 +627,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><a href="https://github.com/Dougniel"><img src="https://avatars.githubusercontent.com/u/39691264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dougniel"><b>Daniel Santos</b></a><br><sub>&#64;Dougniel · 6 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -618,7 +636,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><a href="https://github.com/nikhelnc"><img src="https://avatars.githubusercontent.com/u/21002872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikhelnc"><b>Nicolas HELLOUIN</b></a><br><sub>&#64;nikhelnc · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -627,7 +645,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><a href="https://github.com/StefanSpeter"><img src="https://avatars.githubusercontent.com/u/32258096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanSpeter"><b>Stefan Speter</b></a><br><sub>&#64;StefanSpeter · 7 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -636,7 +654,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><a href="https://github.com/ZoeThivet"><img src="https://avatars.githubusercontent.com/u/15658793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZoeThivet"><b>Zoé</b></a><br><sub>&#64;ZoeThivet · 8 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -645,8 +663,17 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><a href="https://github.com/xd390"><img src="https://avatars.githubusercontent.com/u/61261298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xd390"><b>Anthony Ng pan</b></a><br><sub>&#64;xd390 · 2 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/enumanc"><img src="https://avatars.githubusercontent.com/u/1041828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enumanc"><b>Numa NC</b></a><br><sub>&#64;enumanc · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -660,7 +687,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 129 of 247 discovered developers (118 awaiting measurement).
+- **Measured:** 134 of 247 discovered developers (113 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 15 of 65 in round 1.

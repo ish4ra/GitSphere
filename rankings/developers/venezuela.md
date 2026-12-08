@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **432** | 29 Nov 2026 | <a href="../../data/developers/VE.json">JSON</a> |
+| 🟡 Provisional | **432** | 30 Nov 2026 | <a href="../../data/developers/VE.json">JSON</a> |
 
 </div>
 
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mardous"><b>Christian</b></a><br><sub>&#64;mardous</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">4</td>
 <td><sub>Venezuela</sub></td>
 </tr>
@@ -282,24 +282,24 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">31</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/dbriceno10"><img src="https://avatars.githubusercontent.com/u/77646379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbriceno10"><b>Daniel Briceño</b></a><br><sub>&#64;dbriceno10</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">89</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/MoonJeWoong"><img src="https://avatars.githubusercontent.com/u/31722737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoonJeWoong"><b>hiiro</b></a><br><sub>&#64;MoonJeWoong</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">47</td>
 <td><sub>Hanyang Univ (ERICA). CSE</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">31</td>
-<td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>

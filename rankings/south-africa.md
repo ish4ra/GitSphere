@@ -254,31 +254,31 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
+<td align="right"><b>796</b></td>
+<td align="right">30</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/micah5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micah5/ace-attorney-reddit-bot"><b>micah5/ace-attorney-reddit-bot</b></a><br><sub>👨🏼⚖️ reddit bot that turns comment chains into ace attorney scenes</sub></td>
 <td align="right"><b>770</b></td>
 <td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/laurenwaller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laurenwaller/cssco"><b>laurenwaller/cssco</b></a><br><sub>Photographic filters made with CSS, inspired by VSCO and CSSgram</sub></td>
 <td align="right"><b>762</b></td>
 <td align="right">29</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/ckurtm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckurtm/FabButton"><b>ckurtm/FabButton</b></a> <sub>archived</sub><br><sub>Android Floating ActionButton with a progress indicator ring</sub></td>
 <td align="right"><b>756</b></td>
 <td align="right">148</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
-<td align="right"><b>748</b></td>
-<td align="right">29</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -290,14 +290,14 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/smarzban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarzban/herdr-file-viewer"><b>smarzban/herdr-file-viewer</b></a><br><sub>A git-aware, read-only file viewer for herdr. Mouse friendly, keyboard-driven TUI: tree + content pane with diffs, rend…</sub></td>
-<td align="right"><b>731</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">68</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/bookdash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bookdash/bookdash-android-app"><b>bookdash/bookdash-android-app</b></a><br><sub>An Android app that lets you download free children&#39;s books in different languages from non-profit publisher Book Dash</sub></td>
-<td align="right"><b>711</b></td>
+<td align="right"><b>712</b></td>
 <td align="right">256</td>
 <td>Java</td>
 </tr>
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/AbsaOSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbsaOSS/spline"><b>AbsaOSS/spline</b></a><br><sub>Data Lineage Tracking And Visualization Solution</sub></td>
 <td align="right"><b>669</b></td>
-<td align="right">154</td>
+<td align="right">153</td>
 <td>Scala</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/ej52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ej52/proxmox-scripts"><b>ej52/proxmox-scripts</b></a></td>
 <td align="right"><b>663</b></td>
-<td align="right">306</td>
+<td align="right">304</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -374,8 +374,8 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/ZubeidHendricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZubeidHendricks/youtube-mcp-server"><b>ZubeidHendricks/youtube-mcp-server</b></a><br><sub>MCP Server for YouTube API, enabling video management, Shorts creation, and advanced analytics</sub></td>
-<td align="right"><b>617</b></td>
-<td align="right">149</td>
+<td align="right"><b>618</b></td>
+<td align="right">150</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -395,8 +395,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/williamhunter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/williamhunter/topy"><b>williamhunter/topy</b></a><br><sub>Topology Optimization using Python</sub></td>
-<td align="right"><b>582</b></td>
-<td align="right">141</td>
+<td align="right"><b>583</b></td>
+<td align="right">140</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **398** | 29 Nov 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
+| 🟡 Provisional | **398** | 30 Nov 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/abdullokhonz"><img src="https://avatars.githubusercontent.com/u/153506949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullokhonz"><b>Abdullokhon Ghaibulloev</b></a><br><sub>&#64;abdullokhonz</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">23</td>
 <td><sub>Khujand, Tajikistan</sub></td>
 </tr>
@@ -662,7 +662,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/nurmuhamad1201"><img src="https://avatars.githubusercontent.com/u/154346826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurmuhamad1201"><b>Nurmuhamad1201</b></a><br><sub>&#64;nurmuhamad1201</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><sub>Dushanbe,Tajikistan</sub></td>
 </tr>
 <tr>
@@ -1297,143 +1297,143 @@
 </tr>
 <tr>
 <td align="right">183</td>
-<td><a href="https://github.com/Isozoda"><img src="https://avatars.githubusercontent.com/u/244171906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Isozoda"><b>isomusoev&#95;dev</b></a><br><sub>&#64;Isozoda</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">42</td>
-<td><sub>Tajikistan, Dushanbe</sub></td>
-</tr>
-<tr>
-<td align="right">184</td>
 <td><a href="https://github.com/wisedev99"><img src="https://avatars.githubusercontent.com/u/86822394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisedev99"><b>Aliakbar Boistov</b></a><br><sub>&#64;wisedev99</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">41</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">184</td>
 <td><a href="https://github.com/Ibrohim-farsi"><img src="https://avatars.githubusercontent.com/u/265815694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibrohim-farsi"><b>Tilakmurodov Ibrohim</b></a><br><sub>&#64;Ibrohim-farsi</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">37</td>
 <td><sub>Tajikistan / Dushanbe</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">185</td>
 <td><a href="https://github.com/mnozilshoev-rgb"><img src="https://avatars.githubusercontent.com/u/281970454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnozilshoev-rgb"><b>Muhammadjon</b></a><br><sub>&#64;mnozilshoev-rgb</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">27</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">186</td>
 <td><a href="https://github.com/Bob142403"><img src="https://avatars.githubusercontent.com/u/93668645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bob142403"><b>Bobokhon Mahmudzoda</b></a><br><sub>&#64;Bob142403</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">23</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">187</td>
 <td><a href="https://github.com/bilolcs"><img src="https://avatars.githubusercontent.com/u/122629606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilolcs"><b>Камолзода Билол</b></a><br><sub>&#64;bilolcs</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">22</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
+<td align="right">188</td>
 <td><a href="https://github.com/Nazirjon02"><img src="https://avatars.githubusercontent.com/u/93354849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nazirjon02"><b>Nazirjon</b></a><br><sub>&#64;Nazirjon02</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">18</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">190</td>
+<td align="right">189</td>
 <td><a href="https://github.com/ibodzoda-001"><img src="https://avatars.githubusercontent.com/u/73328742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibodzoda-001"><b>Ibodzoda Ibodullo</b></a><br><sub>&#64;ibodzoda-001</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">17</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">191</td>
+<td align="right">190</td>
 <td><a href="https://github.com/jkhurshed"><img src="https://avatars.githubusercontent.com/u/119507081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkhurshed"><b>Khurshed</b></a><br><sub>&#64;jkhurshed</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">15</td>
 <td><sub>Tajikistan, Sogd region, Khujand</sub></td>
 </tr>
 <tr>
-<td align="right">192</td>
+<td align="right">191</td>
 <td><a href="https://github.com/chillakhon"><img src="https://avatars.githubusercontent.com/u/139670044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillakhon"><b>Chillakhon Shoev</b></a><br><sub>&#64;chillakhon</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">14</td>
 <td><sub>Tajikistan,Dushanbe</sub></td>
 </tr>
 <tr>
-<td align="right">193</td>
+<td align="right">192</td>
 <td><a href="https://github.com/avazik"><img src="https://avatars.githubusercontent.com/u/39781268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avazik"><b>Avazkhon Sidykov</b></a><br><sub>&#64;avazik</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">13</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">194</td>
+<td align="right">193</td>
 <td><a href="https://github.com/behruzbahromzoda97"><img src="https://avatars.githubusercontent.com/u/57538178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/behruzbahromzoda97"><b>Behruz Bahromzoda</b></a><br><sub>&#64;behruzbahromzoda97</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">11</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">195</td>
+<td align="right">194</td>
 <td><a href="https://github.com/AbdulAzizi"><img src="https://avatars.githubusercontent.com/u/4471163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulAzizi"><b>abdulAziz Nurov</b></a><br><sub>&#64;AbdulAzizi</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">9</td>
 <td><sub>Dushanbe Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">196</td>
+<td align="right">195</td>
 <td><a href="https://github.com/yusupkhemraev"><img src="https://avatars.githubusercontent.com/u/82462593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusupkhemraev"><b>Yusup Khemraev</b></a><br><sub>&#64;yusupkhemraev</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">8</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>
-<td align="right">197</td>
+<td align="right">196</td>
 <td><a href="https://github.com/amirashurov"><img src="https://avatars.githubusercontent.com/u/11478049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirashurov"><b>amirashurov</b></a><br><sub>&#64;amirashurov</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">198</td>
+<td align="right">197</td>
 <td><a href="https://github.com/davlatsultonov"><img src="https://avatars.githubusercontent.com/u/46365107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davlatsultonov"><b>Davlat Sultonov</b></a><br><sub>&#64;davlatsultonov</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">198</td>
 <td><a href="https://github.com/Akmal-5"><img src="https://avatars.githubusercontent.com/u/228930034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akmal-5"><b>Akmal Mirzokhanov</b></a><br><sub>&#64;Akmal-5</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Khujand , Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">199</td>
 <td><a href="https://github.com/HuseinAbdullozoda"><img src="https://avatars.githubusercontent.com/u/195396139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HuseinAbdullozoda"><b>Husein</b></a><br><sub>&#64;HuseinAbdullozoda</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">200</td>
 <td><a href="https://github.com/Dodikhudoev-Ahmad"><img src="https://avatars.githubusercontent.com/u/250576467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dodikhudoev-Ahmad"><b>Ahmad</b></a><br><sub>&#64;Dodikhudoev-Ahmad</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">100</td>
 <td><sub>Duwanbe Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">201</td>
 <td><a href="https://github.com/firdavs-projects"><img src="https://avatars.githubusercontent.com/u/67782167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firdavs-projects"><b>Firdavs Abdulloev</b></a><br><sub>&#64;firdavs-projects</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">46</td>
 <td><sub>Tajikistan, Khujand</sub></td>
+</tr>
+<tr>
+<td align="right">202</td>
+<td><a href="https://github.com/Isozoda"><img src="https://avatars.githubusercontent.com/u/244171906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Isozoda"><b>isomusoev&#95;dev</b></a><br><sub>&#64;Isozoda</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">42</td>
+<td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>
 <td align="right">203</td>

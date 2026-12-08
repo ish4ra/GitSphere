@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **423** | 29 Nov 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
+| 🟡 Provisional | **423** | 30 Nov 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Ha3MrX"><img src="https://avatars.githubusercontent.com/u/33704360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ha3MrX"><b>Ha3MrX</b></a><br><sub>&#64;Ha3MrX</sub></td>
-<td align="right"><b>2,078</b></td>
+<td align="right"><b>2,082</b></td>
 <td align="right">14</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/FardinRastakhiz"><img src="https://avatars.githubusercontent.com/u/11357723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FardinRastakhiz"><b>Fardin Rastakhiz</b></a><br><sub>&#64;FardinRastakhiz</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>308</b></td>
 <td align="right">19</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -534,17 +534,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/sa4hnd"><img src="https://avatars.githubusercontent.com/u/78606291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sa4hnd"><b>Sehind Hemzani</b></a><br><sub>&#64;sa4hnd</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">0</td>
+<td><sub>Iraq</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/MohamadOday"><img src="https://avatars.githubusercontent.com/u/56949948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamadOday"><b>Mohamad Oday</b></a><br><sub>&#64;MohamadOday</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td><sub>Iraq/Diyala</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/sa4hnd"><img src="https://avatars.githubusercontent.com/u/78606291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sa4hnd"><b>Sehind Hemzani</b></a><br><sub>&#64;sa4hnd</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
-<td><sub>Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>

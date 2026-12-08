@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 04 Dec 2026 | <a href="../data/PY.json">JSON</a> |
+| 🟡 Provisional | **33** | 05 Dec 2026 | <a href="../data/PY.json">JSON</a> |
 
 </div>
 
@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/vito-go.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vito-go/mywords"><b>vito-go/mywords</b></a><br><sub>通过在线浏览或手动输入网址，自动提取网页中的单词及其上下文。软件会对单词进行去重、统计，并筛选出陌生的单词。作为一款开源字典工具，它将成为您英语学习的得力助手。</sub></td>
-<td align="right"><b>282</b></td>
+<td align="right"><b>283</b></td>
 <td align="right">34</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/Unity-Android-Live-Wallpaper"><b>PavelDoGreat/Unity-Android-Live-Wallpaper</b></a><br><sub>Run your Unity game as live wallpaper on Android</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">64</td>
 <td>Java</td>
 </tr>
@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/awesome-ai-pentesting"><b>skyvanguard/awesome-ai-pentesting</b></a><br><sub>A curated list of AI-powered pentesting tools, frameworks, MCP servers, and resources for autonomous cybersecurity oper…</sub></td>
 <td align="right"><b>139</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -261,7 +261,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 101 stars; 33 attributed candidates are tracked.
-- 21 multi-repository owners are queued for expansion.
+- 16 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

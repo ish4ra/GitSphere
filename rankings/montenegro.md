@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 04 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **44** | 05 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -241,15 +241,15 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">20</td>
+<td align="right"><b>138</b></td>
+<td align="right">21</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ArthurGareginyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArthurGareginyan/privacy-policy-template"><b>ArthurGareginyan/privacy-policy-template</b></a><br><sub>Privacy Policy Template for website or app</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">603</td>
+<td align="right">602</td>
 <td>—</td>
 </tr>
 <tr>

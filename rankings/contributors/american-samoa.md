@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 30 Nov 2026 | <a href="../../data/contributors/AS.json">JSON</a> |
+| 🟡 Provisional | **11** | 01 Dec 2026 | <a href="../../data/contributors/AS.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/lazzydisa"><img src="https://avatars.githubusercontent.com/u/210579037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazzydisa"><b>DiSa</b></a><br><sub>&#64;lazzydisa · 7 followers</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">68</td>
+<td align="right">66</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Ban-Brian"><img src="https://avatars.githubusercontent.com/u/201294812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ban-Brian"><b>Brian</b></a><br><sub>&#64;Ban-Brian · 1 followers</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">61</td>
+<td align="right"><b>59</b></td>
+<td align="right">57</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -132,7 +132,7 @@
 - **Measured:** 27 of 27 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 16 of 34 in round 1.
+- **Location discovery:** term 19 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

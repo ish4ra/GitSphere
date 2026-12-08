@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **431** | 29 Nov 2026 | <a href="../../data/developers/JO.json">JSON</a> |
+| 🟡 Provisional | **431** | 30 Nov 2026 | <a href="../../data/developers/JO.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliOsm"><b>Ali Hamdi Ali Fadel</b></a><br><sub>&#64;AliOsm</sub></td>
-<td align="right"><b>449</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">84</td>
 <td><sub>Amman - Jordan</sub></td>
 </tr>
@@ -87,14 +87,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/OmarSalhab"><img src="https://avatars.githubusercontent.com/u/79935424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarSalhab"><b>Omar Marouf</b></a><br><sub>&#64;OmarSalhab</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">30</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/nancyalaswad90"><img src="https://avatars.githubusercontent.com/u/36210723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nancyalaswad90"><b>Ms. Nancy Al Aswad</b></a><br><sub>&#64;nancyalaswad90</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">154</td>
 <td><sub>Jordan</sub></td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/rakanalh"><img src="https://avatars.githubusercontent.com/u/195829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakanalh"><b>Rakan Al-Huneiti</b></a><br><sub>&#64;rakanalh</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">25</td>
 <td><sub>Jordan</sub></td>
 </tr>

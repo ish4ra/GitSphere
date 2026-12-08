@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 04 Dec 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **33** | 05 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/aub-mind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aub-mind/arabert"><b>aub-mind/arabert</b></a><br><sub>Pre-trained Transformers for Arabic Language Understanding and Generation (Arabic BERT, Arabic GPT2, Arabic ELECTRA)</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>741</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>
@@ -238,6 +238,20 @@
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/KABBOUCHI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KABBOUCHI/adonisjs-scheduler"><b>KABBOUCHI/adonisjs-scheduler</b></a><br><sub>Task scheduler for AdonisJS</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/AmmarMohanna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarMohanna/oreilly-mlops-bootcamp"><b>AmmarMohanna/oreilly-mlops-bootcamp</b></a></td>
+<td align="right"><b>96</b></td>
+<td align="right">94</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,8 +260,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 101 stars; 31 attributed candidates are tracked.
-- 78 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 96 stars; 33 attributed candidates are tracked.
+- 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

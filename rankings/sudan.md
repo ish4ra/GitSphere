@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 05 Dec 2026 | <a href="../data/SD.json">JSON</a> |
+| 🟡 Provisional | **4** | 06 Dec 2026 | <a href="../data/SD.json">JSON</a> |
 
 </div>
 

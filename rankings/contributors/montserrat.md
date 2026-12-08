@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **5** | 01 Dec 2026 | <a href="../../data/contributors/MS.json">JSON</a> |
+| 🟢 Published | **4** | 02 Dec 2026 | <a href="../../data/contributors/MS.json">JSON</a> |
 
 </div>
 
@@ -43,15 +43,6 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/SpicePayne"><img src="https://avatars.githubusercontent.com/u/7762568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpicePayne"><b>Sasha Payne</b></a><br><sub>&#64;SpicePayne · 0 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">8</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/wake-up-sluts"><img src="https://avatars.githubusercontent.com/u/295654581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wake-up-sluts"><b>Cosmosnaut</b></a><br><sub>&#64;wake-up-sluts · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -60,7 +51,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">4</td>
 <td><a href="https://github.com/copcaress"><img src="https://avatars.githubusercontent.com/u/78507270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/copcaress"><b>Nikita Copcar</b></a><br><sub>&#64;copcaress · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>

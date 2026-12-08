@@ -611,24 +611,24 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/acmbpdc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acmbpdc/openlib.cs"><b>acmbpdc/openlib.cs</b></a><br><sub>📚 A Collection of Free &amp; Open Resources for University Coursework in Computer Science.</sub></td>
+<td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
 <td align="right"><b>743</b></td>
-<td align="right">130</td>
+<td align="right">274</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/acmbpdc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acmbpdc/openlib.cs"><b>acmbpdc/openlib.cs</b></a><br><sub>📚 A Collection of Free &amp; Open Resources for University Coursework in Computer Science.</sub></td>
+<td align="right"><b>742</b></td>
+<td align="right">130</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/Patrick-Kladek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Patrick-Kladek/ScreenshotFramer"><b>Patrick-Kladek/ScreenshotFramer</b></a><br><sub>Create localized App Store screenshots</sub></td>
 <td align="right"><b>740</b></td>
 <td align="right">42</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
-<td align="right"><b>737</b></td>
-<td align="right">273</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -655,7 +655,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Sudoku-GUI-Solver"><b>techwithtim/Sudoku-GUI-Solver</b></a><br><sub>This is a sudoku solver using the backtracking algorithm. It includes a graphical GUI as well as a text based version.</sub></td>
 <td align="right"><b>721</b></td>
-<td align="right">337</td>
+<td align="right">336</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -710,7 +710,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/rinvex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinvex/laravel-repositories"><b>rinvex/laravel-repositories</b></a> <sub>archived</sub><br><sub>⚠️ &#91;ABANDONED&#93; Rinvex Repository is a simple, intuitive, and smart implementation of Active Repository with extremely f…</sub></td>
-<td align="right"><b>666</b></td>
+<td align="right"><b>665</b></td>
 <td align="right">110</td>
 <td>PHP</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 654 stars; 150 attributed candidates are tracked.
-- 119 multi-repository owners are queued for expansion.
+- 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

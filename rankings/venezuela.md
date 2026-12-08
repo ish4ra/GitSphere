@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 04 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **52** | 05 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -66,15 +66,15 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/maxsteeel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxsteeel/nomount"><b>maxsteeel/nomount</b></a><br><sub>NoMount is a VFS (Virtual File System) path redirection framework for Android kernels.</sub></td>
-<td align="right"><b>791</b></td>
+<td align="right"><b>805</b></td>
 <td align="right">102</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mardous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mardous/BoomingMusic"><b>mardous/BoomingMusic</b></a><br><sub>Clean, fast, and Material-driven Android music player with powerful features.</sub></td>
-<td align="right"><b>643</b></td>
-<td align="right">64</td>
+<td align="right"><b>647</b></td>
+<td align="right">66</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -129,14 +129,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/engeldlgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engeldlgado/toshllm"><b>engeldlgado/toshllm</b></a><br><sub>Run large language models locally on Intel Macs with AMD GPUs - native macOS app with Metal acceleration</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">31</td>
+<td align="right"><b>295</b></td>
+<td align="right">32</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/cabrerahector.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cabrerahector/wordpress-popular-posts"><b>cabrerahector/wordpress-popular-posts</b></a><br><sub>WP Popular Posts - A highly customizable WordPress widget that displays your most popular posts.</sub></td>
-<td align="right"><b>281</b></td>
+<td align="right"><b>282</b></td>
 <td align="right">81</td>
 <td>PHP</td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/angel-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angel-rs/css-color-filter-generator"><b>angel-rs/css-color-filter-generator</b></a><br><sub>Generate custom css filter property to achieve any target color :art:</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">52</td>
 <td>CSS</td>
 </tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/NTBBloodbath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NTBBloodbath/doom-one.nvim"><b>NTBBloodbath/doom-one.nvim</b></a><br><sub>doom-emacs&#39; doom-one Lua port for Neovim</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>252</b></td>
 <td align="right">34</td>
 <td>Lua</td>
 </tr>
@@ -268,17 +268,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/andersonjoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersonjoseph/jailed-agents"><b>andersonjoseph/jailed-agents</b></a><br><sub>Secure Nix sandbox for LLM agents</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">14</td>
+<td>Nix</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/zhanglichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhanglichao/updatenet"><b>zhanglichao/updatenet</b></a><br><sub>Learning the Model Update for Siamese Trackers (ICCV 2019)</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">23</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/andersonjoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersonjoseph/jailed-agents"><b>andersonjoseph/jailed-agents</b></a><br><sub>Secure Nix sandbox for LLM agents</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">14</td>
-<td>Nix</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -378,6 +378,13 @@
 <td align="right">14</td>
 <td>Lua</td>
 </tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/Dockershelf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dockershelf/dockershelf"><b>Dockershelf/dockershelf</b></a><br><sub>A repository containing useful, lightweight and reliable dockerfiles.</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">13</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,8 +393,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 51 attributed candidates are tracked.
-- 51 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 98 stars; 52 attributed candidates are tracked.
+- 48 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

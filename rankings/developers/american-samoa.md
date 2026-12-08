@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 30 Nov 2026 | <a href="../../data/developers/AS.json">JSON</a> |
+| 🟡 Provisional | **27** | 01 Dec 2026 | <a href="../../data/developers/AS.json">JSON</a> |
 
 </div>
 
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><a href="https://github.com/lazzydisa"><img src="https://avatars.githubusercontent.com/u/210579037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazzydisa"><b>DiSa</b></a><br><sub>&#64;lazzydisa</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><sub>American Samoa</sub></td>
 </tr>
 <tr>
@@ -121,24 +121,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/EptLov8936"><img src="https://avatars.githubusercontent.com/u/201343368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EptLov8936"><b>Lov Ept</b></a><br><sub>&#64;EptLov8936</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>美属萨摩亚</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/oplbbs"><img src="https://avatars.githubusercontent.com/u/317838155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oplbbs"><b>oplbbs</b></a><br><sub>&#64;oplbbs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>American Samoa</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/sweetypieredhulk"><img src="https://avatars.githubusercontent.com/u/181569321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweetypieredhulk"><b>sweetypieredhulk</b></a><br><sub>&#64;sweetypieredhulk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Amerikaans-Samoa (AS)</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/EptLov8936"><img src="https://avatars.githubusercontent.com/u/201343368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EptLov8936"><b>Lov Ept</b></a><br><sub>&#64;EptLov8936</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>美属萨摩亚</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -219,7 +219,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 27 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 16 of 34 in round 1.
+- **Location discovery:** term 19 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

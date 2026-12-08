@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/SilentGhostX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SilentGhostX/HT-WPS-Breaker"><b>SilentGhostX/HT-WPS-Breaker</b></a><br><sub>HT-WPS Breaker (High Touch WPS Breaker)</sub></td>
-<td align="right"><b>729</b></td>
+<td align="right"><b>730</b></td>
 <td align="right">361</td>
 <td>Shell</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/YT-Navigator"><b>wassim249/YT-Navigator</b></a><br><sub>YT Navigator: AI-powered YouTube content explorer that lets you search and chat with channel videos using AI agents. Ex…</sub></td>
-<td align="right"><b>609</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">78</td>
 <td>Python</td>
 </tr>
@@ -528,7 +528,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/yassinemaaroufi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinemaaroufi/MibianLib"><b>yassinemaaroufi/MibianLib</b></a><br><sub>Python Options Pricing Library</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">84</td>
 <td>Python</td>
 </tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/ai-template"><b>yezz123/ai-template</b></a><br><sub>Multi-tenant SaaS boilerplate built on FastAPI &amp; Authx :sparkles:</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>

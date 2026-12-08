@@ -275,23 +275,23 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/refaktor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/refaktor/rye"><b>refaktor/rye</b></a><br><sub>Programming and interaction language. Flexible about syntax, strict about state.</sub></td>
+<td align="right"><b>721</b></td>
+<td align="right">33</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/alekseykulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alekseykulikov/backbone-offline"><b>alekseykulikov/backbone-offline</b></a><br><sub>&#91;Deprecated&#93; Allows your Backbone.js app to work offline</sub></td>
 <td align="right"><b>712</b></td>
 <td align="right">48</td>
 <td>CoffeeScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><img src="https://github.com/refaktor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/refaktor/rye"><b>refaktor/rye</b></a><br><sub>Programming and interaction language. Flexible about syntax, strict about state.</sub></td>
-<td align="right"><b>712</b></td>
-<td align="right">33</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/Hardware.Info"><b>Jinjinov/Hardware.Info</b></a><br><sub>Battery, BIOS, CPU - processor, storage drive, keyboard, RAM - memory, monitor, motherboard, mouse, NIC - network adapt…</sub></td>
 <td align="right"><b>708</b></td>
-<td align="right">105</td>
+<td align="right">104</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -304,21 +304,21 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/metayeti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metayeti/mINI"><b>metayeti/mINI</b></a><br><sub>INI file reader and writer</sub></td>
-<td align="right"><b>661</b></td>
+<td align="right"><b>662</b></td>
 <td align="right">119</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/blazsolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazsolar/android-collapse-calendar-view"><b>blazsolar/android-collapse-calendar-view</b></a><br><sub>Android calendar view that can be toggled between week and month view.</sub></td>
-<td align="right"><b>626</b></td>
+<td align="right"><b>625</b></td>
 <td align="right">201</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/swift-graphql"><b>maticzav/swift-graphql</b></a><br><sub>A GraphQL client that lets you forget about GraphQL.</sub></td>
-<td align="right"><b>622</b></td>
+<td align="right"><b>623</b></td>
 <td align="right">68</td>
 <td>Swift</td>
 </tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/RedPitaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedPitaya/RedPitaya"><b>RedPitaya/RedPitaya</b></a><br><sub>Red Pitaya Ecosystem and Applications</sub></td>
-<td align="right"><b>572</b></td>
+<td align="right"><b>573</b></td>
 <td align="right">652</td>
 <td>C++</td>
 </tr>
@@ -550,22 +550,22 @@
 <td align="right">76</td>
 <td><img src="https://github.com/MoffKalast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoffKalast/vizanti"><b>MoffKalast/vizanti</b></a><br><sub>A mission planner and visualizer for controlling outdoor ROS robots.</sub></td>
 <td align="right"><b>276</b></td>
-<td align="right">67</td>
+<td align="right">68</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/Vaskivskyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaskivskyi/ha-asusrouter"><b>Vaskivskyi/ha-asusrouter</b></a><br><sub>Monitor and control your AsusWRT-powered router from Home Assistant</sub></td>
+<td align="right"><b>266</b></td>
+<td align="right">33</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/tinrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinrab/meower"><b>tinrab/meower</b></a><br><sub>Social network for cats</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">44</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/Vaskivskyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaskivskyi/ha-asusrouter"><b>Vaskivskyi/ha-asusrouter</b></a><br><sub>Monitor and control your AsusWRT-powered router from Home Assistant</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">32</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>

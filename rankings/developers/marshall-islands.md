@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/Charles-Hello"><img src="https://avatars.githubusercontent.com/u/73318286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Charles-Hello"><b>Charles</b></a><br><sub>&#64;Charles-Hello</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><sub>10327 ,Reynolds Meadows ,West Ilana ,Wyoming ,M…</sub></td>
 </tr>
 <tr>

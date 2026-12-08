@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **828** | 29 Nov 2026 | <a href="../../data/developers/LR.json">JSON</a> |
+| 🟡 Provisional | **828** | 30 Nov 2026 | <a href="../../data/developers/LR.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/mdsomah"><img src="https://avatars.githubusercontent.com/u/104660325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdsomah"><b>Mesheal D. Somah Sr.</b></a><br><sub>&#64;mdsomah</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">6</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Prodigy-J"><img src="https://avatars.githubusercontent.com/u/59250149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prodigy-J"><b>Jerome N Tokpa</b></a><br><sub>&#64;Prodigy-J</sub></td>
+<td><a href="https://github.com/Prodigy-J"><img src="https://avatars.githubusercontent.com/u/59250149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prodigy-J"><b>Jerome N. Tokpa</b></a><br><sub>&#64;Prodigy-J</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">26</td>
 <td><sub>Monrovia, Liberia</sub></td>

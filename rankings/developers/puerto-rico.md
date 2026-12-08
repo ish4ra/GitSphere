@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **415** | 29 Nov 2026 | <a href="../../data/developers/PR.json">JSON</a> |
+| 🟡 Provisional | **415** | 30 Nov 2026 | <a href="../../data/developers/PR.json">JSON</a> |
 
 </div>
 
@@ -254,16 +254,16 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/pedrocruzio"><img src="https://avatars.githubusercontent.com/u/25227327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrocruzio"><b>Pedro Cruz</b></a><br><sub>&#64;pedrocruzio</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">80</td>
+<td><a href="https://github.com/bombillazo"><img src="https://avatars.githubusercontent.com/u/44002321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bombillazo"><b>Hector Ayala</b></a><br><sub>&#64;bombillazo</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">12</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/bombillazo"><img src="https://avatars.githubusercontent.com/u/44002321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bombillazo"><b>Hector Ayala</b></a><br><sub>&#64;bombillazo</sub></td>
+<td><a href="https://github.com/pedrocruzio"><img src="https://avatars.githubusercontent.com/u/25227327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrocruzio"><b>Pedro Cruz</b></a><br><sub>&#64;pedrocruzio</sub></td>
 <td align="right"><b>70</b></td>
-<td align="right">12</td>
+<td align="right">80</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

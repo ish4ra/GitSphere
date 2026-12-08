@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 04 Dec 2026 | <a href="../data/VG.json">JSON</a> |
+| 🟡 Provisional | **6** | 05 Dec 2026 | <a href="../data/VG.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ForetagInc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ForetagInc/alchemy"><b>ForetagInc/alchemy</b></a><br><sub>Archived - High performance, realtime BaaS with RBAC, graphing, full text search, S3 / B2 Storage and GIS with a GraphQ…</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">3</td>
 <td>Rust</td>
 </tr>

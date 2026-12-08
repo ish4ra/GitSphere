@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 04 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **37** | 05 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/adilmohak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adilmohak/django-lms"><b>adilmohak/django-lms</b></a> <sub>archived</sub><br><sub>A learning management system using django web framework. Course add and drop, grade and assessment result management, o…</sub></td>
 <td align="right"><b>732</b></td>
-<td align="right">309</td>
+<td align="right">308</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Eul45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eul45/omni-search"><b>Eul45/omni-search</b></a><br><sub>High-performance Windows file search + duplicate finder using NTFS USN/MFT, with Android LAN sync. Built with Tauri, Ru…</sub></td>
-<td align="right"><b>618</b></td>
-<td align="right">48</td>
+<td align="right"><b>619</b></td>
+<td align="right">50</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/yohannesgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yohannesgk/blacksmith"><b>yohannesgk/blacksmith</b></a><br><sub>BlacksmithAI is an OPEN-SOURCE advanced penetration testing framework that leverages multiple AI agents to automate sec…</sub></td>
 <td align="right"><b>271</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -273,6 +273,13 @@
 <td align="right">16</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/Ananya-Addisu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ananya-Addisu/Endless-OS"><b>Ananya-Addisu/Endless-OS</b></a><br><sub>EndlessOS - Ananya Addisu &#124; BDU1600957</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -281,8 +288,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 99 stars; 36 attributed candidates are tracked.
-- 56 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 96 stars; 37 attributed candidates are tracked.
+- 54 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

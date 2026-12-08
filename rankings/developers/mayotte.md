@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 30 Nov 2026 | <a href="../../data/developers/YT.json">JSON</a> |
+| 🟡 Provisional | **65** | 30 Nov 2026 | <a href="../../data/developers/YT.json">JSON</a> |
 
 </div>
 
@@ -37,52 +37,52 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/gbourel"><img src="https://avatars.githubusercontent.com/u/6011579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gbourel"><b>gbourel</b></a><br><sub>&#64;gbourel</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">45</td>
-<td><sub>Mamoudzou, Mayotte</sub></td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/bacardeveloper"><img src="https://avatars.githubusercontent.com/u/63006659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bacardeveloper"><b>niwradCodera</b></a><br><sub>&#64;bacardeveloper</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">38</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">4</td>
 <td><a href="https://github.com/nykopol"><img src="https://avatars.githubusercontent.com/u/2706685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nykopol"><b>nykopol</b></a><br><sub>&#64;nykopol</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">40</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><a href="https://github.com/toiha"><img src="https://avatars.githubusercontent.com/u/2870833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toiha"><b>Issihaca Toiha</b></a><br><sub>&#64;toiha</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">14</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/anniou21"><img src="https://avatars.githubusercontent.com/u/24396289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anniou21"><b>Anniou</b></a><br><sub>&#64;anniou21</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">19</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/nuthered"><img src="https://avatars.githubusercontent.com/u/5990077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nuthered"><b>nuthered</b></a><br><sub>&#64;nuthered</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">16</td>
 <td><sub>East Kevinbury, Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/tuthur9A"><img src="https://avatars.githubusercontent.com/u/46686324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuthur9A"><b>tuthur9A</b></a><br><sub>&#64;tuthur9A</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">10</td>
 <td><sub>Mamoudzou, Mayotte</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/feycoil"><img src="https://avatars.githubusercontent.com/u/774948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feycoil"><b>Feyçoil Mouhoussoune</b></a><br><sub>&#64;feycoil</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
+<td><sub>Mamoudzou</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -317,153 +317,160 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/Hlopon"><img src="https://avatars.githubusercontent.com/u/26056073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hlopon"><b>Héloïse Pontillo</b></a><br><sub>&#64;Hlopon</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Mamoudzou</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/ibn-ambbas"><img src="https://avatars.githubusercontent.com/u/33886743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibn-ambbas"><b>salimini ibn-ambbas</b></a><br><sub>&#64;ibn-ambbas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>sada, mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/issihaka"><img src="https://avatars.githubusercontent.com/u/36981860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/issihaka"><b>Issihaka HALIDI</b></a><br><sub>&#64;issihaka</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>17A routes des badamiers, 97615, DZAOUDZI, MAYO…</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/MAY97670"><img src="https://avatars.githubusercontent.com/u/208523191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAY97670"><b>Langue&#95;Mahoraise</b></a><br><sub>&#64;MAY97670</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/michelc976"><img src="https://avatars.githubusercontent.com/u/16043080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michelc976"><b>michel</b></a><br><sub>&#64;michelc976</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/mirghaneoussenisamirdine-create"><img src="https://avatars.githubusercontent.com/u/335596210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirghaneoussenisamirdine-create"><b>Dessnay2.0</b></a><br><sub>&#64;mirghaneoussenisamirdine-create</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/naoufalitp"><img src="https://avatars.githubusercontent.com/u/178904189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naoufalitp"><b>Naoufal CM</b></a><br><sub>&#64;naoufalitp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mayotte, FR</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/rodman976-hue"><img src="https://avatars.githubusercontent.com/u/322513921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodman976-hue"><b>DigitalYlang Solutions</b></a><br><sub>&#64;rodman976-hue</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/tadjiddine"><img src="https://avatars.githubusercontent.com/u/61819516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tadjiddine"><b>halifa</b></a><br><sub>&#64;tadjiddine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/w6srgsssbs-ai"><img src="https://avatars.githubusercontent.com/u/251293476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w6srgsssbs-ai"><b>ALTER6</b></a><br><sub>&#64;w6srgsssbs-ai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/29032"><img src="https://avatars.githubusercontent.com/u/87662192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/29032"><b>Zidini</b></a><br><sub>&#64;29032</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/alphadev-ia"><img src="https://avatars.githubusercontent.com/u/36703128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alphadev-ia"><b>AlphaFs</b></a><br><sub>&#64;alphadev-ia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/ClaireG26"><img src="https://avatars.githubusercontent.com/u/180916781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClaireG26"><b>ClaireG26</b></a><br><sub>&#64;ClaireG26</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Dembeni, Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/DaJeDerneD"><img src="https://avatars.githubusercontent.com/u/196958295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaJeDerneD"><b>Cerlya FÏERANE</b></a><br><sub>&#64;DaJeDerneD</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/fhalidi"><img src="https://avatars.githubusercontent.com/u/30458382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fhalidi"><b>fhalidi</b></a><br><sub>&#64;fhalidi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/gmartinez-ttg"><img src="https://avatars.githubusercontent.com/u/119834277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmartinez-ttg"><b>Guillaume Martinez</b></a><br><sub>&#64;gmartinez-ttg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Ibn0u"><img src="https://avatars.githubusercontent.com/u/294519232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibn0u"><b>HATIBOU Ibnou Massoundi</b></a><br><sub>&#64;Ibn0u</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Ikballive70-hash"><img src="https://avatars.githubusercontent.com/u/304641354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ikballive70-hash"><b>MOUSSA BEN</b></a><br><sub>&#64;Ikballive70-hash</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/ismaelmadipro-ship-it"><img src="https://avatars.githubusercontent.com/u/333168599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismaelmadipro-ship-it"><b>Ismael MADI</b></a><br><sub>&#64;ismaelmadipro-ship-it</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/lihadjijohakim-spec"><img src="https://avatars.githubusercontent.com/u/339737536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lihadjijohakim-spec"><b>Keinjiro</b></a><br><sub>&#64;lihadjijohakim-spec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/maitresaxe"><img src="https://avatars.githubusercontent.com/u/121348325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maitresaxe"><b>maitresaxe</b></a><br><sub>&#64;maitresaxe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/rbnlepeti72"><img src="https://avatars.githubusercontent.com/u/92257872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbnlepeti72"><b>Rbnlepeti72</b></a><br><sub>&#64;rbnlepeti72</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Syl20-Ghysens"><img src="https://avatars.githubusercontent.com/u/88830312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syl20-Ghysens"><b>SYLVAIN GHYSENS</b></a><br><sub>&#64;Syl20-Ghysens</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -477,8 +484,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 64 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 14 of 56 in round 1.
+- Organizations are excluded. 65 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 17 of 56 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

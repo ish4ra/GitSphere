@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **163** | 29 Nov 2026 | <a href="../../data/developers/GL.json">JSON</a> |
+| 🟡 Provisional | **163** | 30 Nov 2026 | <a href="../../data/developers/GL.json">JSON</a> |
 
 </div>
 

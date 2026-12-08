@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **98** | 29 Nov 2026 | <a href="../../data/developers/VA.json">JSON</a> |
+| 🟡 Provisional | **98** | 30 Nov 2026 | <a href="../../data/developers/VA.json">JSON</a> |
 
 </div>
 
@@ -464,7 +464,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/revero1"><img src="https://avatars.githubusercontent.com/u/202078880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revero1"><b>revero1</b></a><br><sub>&#64;revero1</sub></td>
+<td><a href="https://github.com/revero1"><img src="https://avatars.githubusercontent.com/u/202078880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revero1"><b>revero</b></a><br><sub>&#64;revero1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Vatican</sub></td>

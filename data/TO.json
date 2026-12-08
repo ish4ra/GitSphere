@@ -7,11 +7,11 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
 "coverage": {"basis":"partial","cutoffStars":435,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":60,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":29,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzODQ0NDgxMTk=","name":"Automated-Fact-Checking-Resources","nameWithOwner":"Cartus/Automated-Fact-Checking-Resources","url":"https://github.com/Cartus/Automated-Fact-Checking-Resources","description":"Links to conference/journal publications in automated fact-checking (resources for the TACL22/EMNLP23 paper).","stars":579,"forks":62,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2021-07-09T13:38:36Z","pushedAt":"2025-02-23T07:56:47Z","archived":false,"owner":{"login":"Cartus","name":"Zhijiang","type":"User","url":"https://github.com/Cartus","location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzODQ0NDgxMTk=","name":"Automated-Fact-Checking-Resources","nameWithOwner":"Cartus/Automated-Fact-Checking-Resources","url":"https://github.com/Cartus/Automated-Fact-Checking-Resources","description":"Links to conference/journal publications in automated fact-checking (resources for the TACL22/EMNLP23 paper).","stars":578,"forks":62,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2021-07-09T13:38:36Z","pushedAt":"2025-02-23T07:56:47Z","archived":false,"owner":{"login":"Cartus","name":"Zhijiang","type":"User","url":"https://github.com/Cartus","location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxODgzNzkyMzE=","name":"AGGCN","nameWithOwner":"Cartus/AGGCN","url":"https://github.com/Cartus/AGGCN","description":"Attention Guided Graph Convolutional Networks for Relation Extraction (authors' PyTorch implementation for the ACL19 paper)","stars":435,"forks":88,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2019-05-24T07:59:48Z","pushedAt":"2022-03-22T18:07:16Z","archived":false,"owner":{"login":"Cartus","name":"Zhijiang","type":"User","url":"https://github.com/Cartus","location":"Tonga","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "3548a2828f009ab5",
-"updatedAt": "2026-12-07T12:11:36.172Z",
-"verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-07T12:11:36.172Z"
+"contentHash": "6d54f6c87ba109c1",
+"updatedAt": "2026-12-08T02:38:46.782Z",
+"verifiedOn": "2026-12-06",
+"generatedAt": "2026-12-08T02:38:46.782Z"
 }

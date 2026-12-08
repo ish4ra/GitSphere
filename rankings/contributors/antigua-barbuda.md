@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 30 Nov 2026 | <a href="../../data/contributors/AG.json">JSON</a> |
+| 🟡 Provisional | **24** | 01 Dec 2026 | <a href="../../data/contributors/AG.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/jeantkg"><img src="https://avatars.githubusercontent.com/u/102908437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeantkg"><b>Jean</b></a><br><sub>&#64;jeantkg · 11 followers</sub></td>
+<td><a href="https://github.com/jeantkg"><img src="https://avatars.githubusercontent.com/u/102908437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeantkg"><b>Jean</b></a><br><sub>&#64;jeantkg · 12 followers</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">247</td>
 <td align="right">8</td>
@@ -62,8 +62,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Gesille"><img src="https://avatars.githubusercontent.com/u/123176172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gesille"><b>Giselle Georges</b></a><br><sub>&#64;Gesille · 0 followers</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">31</td>
+<td align="right"><b>43</b></td>
+<td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -79,15 +79,6 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/CasperJasper"><img src="https://avatars.githubusercontent.com/u/115446979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CasperJasper"><b>Kemier F. FRANCIS</b></a><br><sub>&#64;CasperJasper · 0 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">28</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/lerontonge"><img src="https://avatars.githubusercontent.com/u/73184944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lerontonge"><b>Leron T</b></a><br><sub>&#64;lerontonge · 12 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">19</td>
@@ -96,11 +87,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/TZF-365"><img src="https://avatars.githubusercontent.com/u/83666532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TZF-365"><b>Technologically Zealous Family</b></a><br><sub>&#64;TZF-365 · 2 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">17</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/CasperJasper"><img src="https://avatars.githubusercontent.com/u/115446979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CasperJasper"><b>Kemier F. FRANCIS</b></a><br><sub>&#64;CasperJasper · 0 followers</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">20</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -142,15 +142,6 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/autumnToT"><img src="https://avatars.githubusercontent.com/u/144826429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/autumnToT"><b>Autumn M. Charles</b></a><br><sub>&#64;autumnToT · 3 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/peyssoa"><img src="https://avatars.githubusercontent.com/u/20736070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peyssoa"><b>Christiane Celeste</b></a><br><sub>&#64;peyssoa · 24 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -159,10 +150,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Diegoc32"><img src="https://avatars.githubusercontent.com/u/331827949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diegoc32"><b>Tobias Berger</b></a><br><sub>&#64;Diegoc32 · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/autumnToT"><img src="https://avatars.githubusercontent.com/u/144826429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/autumnToT"><b>Autumn M. Charles</b></a><br><sub>&#64;autumnToT · 3 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -223,6 +223,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/michaeljosephaoc-lgtm"><img src="https://avatars.githubusercontent.com/u/306820342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeljosephaoc-lgtm"><b>Auckland Joseph</b></a><br><sub>&#64;michaeljosephaoc-lgtm · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/mjackson952019-blip"><img src="https://avatars.githubusercontent.com/u/282047758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjackson952019-blip"><b>Michael Jackson</b></a><br><sub>&#64;mjackson952019-blip · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -237,10 +246,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 60 of 60 discovered developers (0 awaiting measurement).
+- **Measured:** 62 of 62 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 17 of 34 in round 1.
+- **Location discovery:** term 20 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

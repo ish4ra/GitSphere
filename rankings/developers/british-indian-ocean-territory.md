@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 30 Nov 2026 | <a href="../../data/developers/IO.json">JSON</a> |
+| 🟡 Provisional | **8** | 06 Dec 2026 | <a href="../../data/developers/IO.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/linuxdistribution"><img src="https://avatars.githubusercontent.com/u/124876844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxdistribution"><b>linuxdistribution</b></a><br><sub>&#64;linuxdistribution</sub></td>
-<td align="right"><b>8</b></td>
+<td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td><sub>British Indian Ocean Territory</sub></td>
 </tr>

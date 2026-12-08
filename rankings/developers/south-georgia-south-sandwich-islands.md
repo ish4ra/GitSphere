@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 30 Nov 2026 | <a href="../../data/developers/GS.json">JSON</a> |
+| 🟡 Provisional | **15** | 04 Dec 2026 | <a href="../../data/developers/GS.json">JSON</a> |
 
 </div>
 
@@ -23,24 +23,24 @@
 <tbody>
 <tr>
 <td align="right">1</td>
+<td><a href="https://github.com/Voblit"><img src="https://avatars.githubusercontent.com/u/246580686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Voblit"><b>Voblit</b></a><br><sub>&#64;Voblit</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">26</td>
+<td><sub>SIQQ 1ZZ, South Georgia &amp; South Sandwich Islands</sub></td>
+</tr>
+<tr>
+<td align="right">2</td>
 <td><a href="https://github.com/PlewaHugo"><img src="https://avatars.githubusercontent.com/u/90031766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PlewaHugo"><b>HugoPlewa</b></a><br><sub>&#64;PlewaHugo</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">17</td>
 <td><sub>Georgia Południowa i Sandwich Południowy</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">3</td>
 <td><a href="https://github.com/yuptune"><img src="https://avatars.githubusercontent.com/u/106561594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuptune"><b>yuptune</b></a><br><sub>&#64;yuptune</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">26</td>
 <td><sub>South Georgia and South Sandwich Islands</sub></td>
-</tr>
-<tr>
-<td align="right">3</td>
-<td><a href="https://github.com/Voblit"><img src="https://avatars.githubusercontent.com/u/246580686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Voblit"><b>Voblit</b></a><br><sub>&#64;Voblit</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">25</td>
-<td><sub>SIQQ 1ZZ, South Georgia &amp; South Sandwich Islands</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>

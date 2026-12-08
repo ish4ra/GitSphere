@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -100,17 +100,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/visualkeras"><b>paulgavrikov/visualkeras</b></a><br><sub>Visualkeras is a Python package to help visualize Keras (either standalone or included in TensorFlow) neural network ar…</sub></td>
+<td align="right"><b>663</b></td>
+<td align="right">77</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/zaidalyafeai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaidalyafeai/ml-projects"><b>zaidalyafeai/ml-projects</b></a><br><sub>Implementation of web friendly ML models using TensorFlow.js. pix2pix, face segmentation, fast style transfer and many…</sub></td>
 <td align="right"><b>662</b></td>
 <td align="right">252</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/visualkeras"><b>paulgavrikov/visualkeras</b></a><br><sub>Visualkeras is a Python package to help visualize Keras (either standalone or included in TensorFlow) neural network ar…</sub></td>
-<td align="right"><b>662</b></td>
-<td align="right">77</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -339,14 +339,14 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Mosaibah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mosaibah/oreilly-ingest"><b>Mosaibah/oreilly-ingest</b></a><br><sub>Oreilly Downloader (PDF, EPUB, Markdown, JSON, Text)</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">71</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/drmakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drmakerr/DrPasswords"><b>drmakerr/DrPasswords</b></a><br><sub>Open-source physical password manager built with ESP32-S3 with HID typing and TOTP support.</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">48</td>
 <td>C++</td>
 </tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/mcanini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcanini/SysML-reading-list"><b>mcanini/SysML-reading-list</b></a><br><sub>Systems for ML/AI &amp; ML/AI for Systems paper reading list: A curated reading list of computer science research for work…</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">40</td>
 <td>—</td>
 </tr>

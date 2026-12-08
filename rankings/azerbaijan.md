@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 04 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **38** | 05 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/skills"><b>kamranbekirovyz/skills</b></a><br><sub>🤖 Agentic skills for building beautiful Flutter apps</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
@@ -273,6 +273,20 @@
 <td align="right">4</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/rashidovich2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rashidovich2/TelegramGoodsInbot"><b>rashidovich2/TelegramGoodsInbot</b></a><br><sub>Бот на Python, магазин с каталогом и автопродажей товаров, методы пополнения: карты, USDT, TRX, LTC, BTC. Реализован i1…</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">22</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/BrightNights-Structured-Kenan-Modpack"><b>Kenan2000/BrightNights-Structured-Kenan-Modpack</b></a><br><sub>Kenan&#39;s personal modpack for Bright Nights version of CDDA by Coolcthulhu</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">47</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -281,8 +295,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 100 stars; 36 attributed candidates are tracked.
-- 67 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 96 stars; 38 attributed candidates are tracked.
+- 7 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

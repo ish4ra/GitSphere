@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **43** | 22 Nov 2026 | <a href="../../data/contributors/SC.json">JSON</a> |
+| 🟠 Stale | **44** | 22 Nov 2026 | <a href="../../data/contributors/SC.json">JSON</a> |
 
 </div>
 
@@ -304,6 +304,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/PropLynqDev"><img src="https://avatars.githubusercontent.com/u/265448265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PropLynqDev"><b>PropLynq Developer</b></a><br><sub>&#64;PropLynqDev · 8 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/nidhogg-1"><img src="https://avatars.githubusercontent.com/u/80361127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nidhogg-1"><b>nidhogg-1</b></a><br><sub>&#64;nidhogg-1 · 1 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -312,7 +321,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/claude38715"><img src="https://avatars.githubusercontent.com/u/26138996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claude38715"><b>Claude Runolfsson</b></a><br><sub>&#64;claude38715 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -321,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/QTXLabs"><img src="https://avatars.githubusercontent.com/u/236947955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QTXLabs"><b>QTX Labs</b></a><br><sub>&#64;QTXLabs · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -330,7 +339,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/smichalowski"><img src="https://avatars.githubusercontent.com/u/3269993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smichalowski"><b>Sebastian Michalowski</b></a><br><sub>&#64;smichalowski · 17 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -339,7 +348,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/konstantin1722"><img src="https://avatars.githubusercontent.com/u/55327489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konstantin1722"><b>Konstantin</b></a><br><sub>&#64;konstantin1722 · 7 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -348,7 +357,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/finessed"><img src="https://avatars.githubusercontent.com/u/7689000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finessed"><b>Delroy Finesse</b></a><br><sub>&#64;finessed · 1 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -357,7 +366,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/bnqglobalofficial"><img src="https://avatars.githubusercontent.com/u/317498928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnqglobalofficial"><b>BNQ GLOBQAL</b></a><br><sub>&#64;bnqglobalofficial · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -366,7 +375,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/localusdt-hq"><img src="https://avatars.githubusercontent.com/u/283897625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/localusdt-hq"><b>LocalUSDT</b></a><br><sub>&#64;localusdt-hq · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -375,7 +384,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/IDevelopes"><img src="https://avatars.githubusercontent.com/u/26610487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDevelopes"><b>Jeanluc Rotolo</b></a><br><sub>&#64;IDevelopes · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -384,7 +393,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/PandaVPN"><img src="https://avatars.githubusercontent.com/u/49056551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PandaVPN"><b>PandaVPN®</b></a><br><sub>&#64;PandaVPN · 129 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -393,7 +402,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Ebixx-Dracion"><img src="https://avatars.githubusercontent.com/u/192394520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ebixx-Dracion"><b>Ebixx</b></a><br><sub>&#64;Ebixx-Dracion · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -402,7 +411,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/seychellestrusts11-byte"><img src="https://avatars.githubusercontent.com/u/245182198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seychellestrusts11-byte"><b>Seychellestrusts</b></a><br><sub>&#64;seychellestrusts11-byte · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -417,7 +426,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 126 of 194 discovered developers (68 awaiting measurement).
+- **Measured:** 131 of 194 discovered developers (63 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 39 in round 1.

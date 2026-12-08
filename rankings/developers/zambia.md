@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 29 Nov 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
+| 🟡 Provisional | **402** | 30 Nov 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
 
 </div>
 
@@ -219,16 +219,16 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Lembani"><img src="https://avatars.githubusercontent.com/u/30483991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lembani"><b>Lembani Sakala</b></a><br><sub>&#64;Lembani</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">115</td>
+<td><a href="https://github.com/emmanuel39hanks"><img src="https://avatars.githubusercontent.com/u/36555309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuel39hanks"><b>Emmanuel Haankwenda</b></a><br><sub>&#64;emmanuel39hanks</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">53</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/emmanuel39hanks"><img src="https://avatars.githubusercontent.com/u/36555309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuel39hanks"><b>Emmanuel Haankwenda</b></a><br><sub>&#64;emmanuel39hanks</sub></td>
+<td><a href="https://github.com/Lembani"><img src="https://avatars.githubusercontent.com/u/30483991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lembani"><b>Lembani Sakala</b></a><br><sub>&#64;Lembani</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">53</td>
+<td align="right">115</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/Isaac-Zimba-J"><img src="https://avatars.githubusercontent.com/u/74758329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Isaac-Zimba-J"><b>Isaac J Zimba</b></a><br><sub>&#64;Isaac-Zimba-J</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">53</td>
 <td><sub>Lusaka Zambia</sub></td>
 </tr>
@@ -905,17 +905,17 @@
 </tr>
 <tr>
 <td align="right">127</td>
+<td><a href="https://github.com/PaulChola"><img src="https://avatars.githubusercontent.com/u/81908304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulChola"><b>Paul Mumbi</b></a><br><sub>&#64;PaulChola</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">54</td>
+<td><sub>Lusaka,Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">128</td>
 <td><a href="https://github.com/1234567-glitch"><img src="https://avatars.githubusercontent.com/u/74264500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1234567-glitch"><b>Bayanojr#22</b></a><br><sub>&#64;1234567-glitch</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">53</td>
 <td><sub>zambia</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/PaulChola"><img src="https://avatars.githubusercontent.com/u/81908304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulChola"><b>Paul Mumbi</b></a><br><sub>&#64;PaulChola</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">53</td>
-<td><sub>Lusaka,Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">129</td>

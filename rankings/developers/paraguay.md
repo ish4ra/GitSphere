@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **413** | 29 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
+| 🟡 Provisional | **413** | 30 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
 
 </div>
 
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/prolic"><img src="https://avatars.githubusercontent.com/u/394428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prolic"><b>Sascha-Oliver Prolić</b></a><br><sub>&#64;prolic</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">229</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/skyvanguard"><img src="https://avatars.githubusercontent.com/u/237478962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyvanguard"><b>skyvanguard</b></a><br><sub>&#64;skyvanguard</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">26</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/davidruizdiaz"><img src="https://avatars.githubusercontent.com/u/6656831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidruizdiaz"><b>David Ruiz Diaz</b></a><br><sub>&#64;davidruizdiaz</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">45</td>
 <td><sub>Paraguay</sub></td>
 </tr>

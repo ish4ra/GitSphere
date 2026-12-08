@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 30 Nov 2026 | <a href="../../data/contributors/VC.json">JSON</a> |
+| 🟡 Provisional | **14** | 01 Dec 2026 | <a href="../../data/contributors/VC.json">JSON</a> |
 
 </div>
 
@@ -35,9 +35,9 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/livecoded"><img src="https://avatars.githubusercontent.com/u/152079282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/livecoded"><b>Roshan Andrews</b></a><br><sub>&#64;livecoded · 0 followers</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">241</td>
-<td align="right">14</td>
+<td align="right"><b>274</b></td>
+<td align="right">249</td>
+<td align="right">15</td>
 <td align="right">1</td>
 <td align="right">5</td>
 </tr>

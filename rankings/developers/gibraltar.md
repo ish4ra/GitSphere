@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **272** | 29 Nov 2026 | <a href="../../data/developers/GI.json">JSON</a> |
+| 🟡 Provisional | **272** | 30 Nov 2026 | <a href="../../data/developers/GI.json">JSON</a> |
 
 </div>
 
@@ -751,14 +751,14 @@
 </tr>
 <tr>
 <td align="right">105</td>
-<td><a href="https://github.com/breakingintocyberr"><img src="https://avatars.githubusercontent.com/u/217491208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/breakingintocyberr"><b>Jay</b></a><br><sub>&#64;breakingintocyberr</sub></td>
+<td><a href="https://github.com/martanovi"><img src="https://avatars.githubusercontent.com/u/184364783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martanovi"><b>Marta Novikova</b></a><br><sub>&#64;martanovi</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
 <td align="right">106</td>
-<td><a href="https://github.com/martanovi"><img src="https://avatars.githubusercontent.com/u/184364783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martanovi"><b>Marta Novikova</b></a><br><sub>&#64;martanovi</sub></td>
+<td><a href="https://github.com/breakingintocyberr"><img src="https://avatars.githubusercontent.com/u/217491208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/breakingintocyberr"><b>Jay</b></a><br><sub>&#64;breakingintocyberr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Gibraltar</sub></td>

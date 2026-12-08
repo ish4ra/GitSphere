@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **442** | 29 Nov 2026 | <a href="../../data/developers/KP.json">JSON</a> |
+| 🟡 Provisional | **442** | 30 Nov 2026 | <a href="../../data/developers/KP.json">JSON</a> |
 
 </div>
 
@@ -1395,63 +1395,63 @@
 </tr>
 <tr>
 <td align="right">197</td>
+<td><a href="https://github.com/stupiddev23"><img src="https://avatars.githubusercontent.com/u/257037844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stupiddev23"><b>stupiddev</b></a><br><sub>&#64;stupiddev23</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>North Korea</sub></td>
+</tr>
+<tr>
+<td align="right">198</td>
 <td><a href="https://github.com/torpschezov"><img src="https://avatars.githubusercontent.com/u/150861485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/torpschezov"><b>torpschezov</b></a><br><sub>&#64;torpschezov</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Pyongyang, North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">198</td>
+<td align="right">199</td>
 <td><a href="https://github.com/whoismtrzk"><img src="https://avatars.githubusercontent.com/u/88877951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whoismtrzk"><b>mtrzk</b></a><br><sub>&#64;whoismtrzk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Pyongyang, DPRK</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">200</td>
 <td><a href="https://github.com/34r90i342iwefnwd"><img src="https://avatars.githubusercontent.com/u/240210017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/34r90i342iwefnwd"><b>7984578459u34rfugyhocfjh83492c n709283729784623iuhrhibfdhg7f823</b></a><br><sub>&#64;34r90i342iwefnwd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">201</td>
 <td><a href="https://github.com/cuddliesbyloka"><img src="https://avatars.githubusercontent.com/u/183512797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuddliesbyloka"><b>cuddliesbyloka</b></a><br><sub>&#64;cuddliesbyloka</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>North Korea (KP)</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">202</td>
 <td><a href="https://github.com/kjj07dev"><img src="https://avatars.githubusercontent.com/u/268797198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjj07dev"><b>kjj07dev</b></a><br><sub>&#64;kjj07dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Democratic People&#39;s Republic of Korea</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><a href="https://github.com/noor200plays"><img src="https://avatars.githubusercontent.com/u/35674709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noor200plays"><b>Noor</b></a><br><sub>&#64;noor200plays</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">204</td>
 <td><a href="https://github.com/revyian"><img src="https://avatars.githubusercontent.com/u/157729677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revyian"><b>Revy</b></a><br><sub>&#64;revyian</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>North korea</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
-<td><a href="https://github.com/rmit-3686078-Yuhui-Tong"><img src="https://avatars.githubusercontent.com/u/31432668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmit-3686078-Yuhui-Tong"><b>Toxic&#95;TT</b></a><br><sub>&#64;rmit-3686078-Yuhui-Tong</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>North Korea</sub></td>
-</tr>
-<tr>
 <td align="right">205</td>
-<td><a href="https://github.com/stupiddev23"><img src="https://avatars.githubusercontent.com/u/257037844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stupiddev23"><b>stupiddev</b></a><br><sub>&#64;stupiddev23</sub></td>
+<td><a href="https://github.com/rmit-3686078-Yuhui-Tong"><img src="https://avatars.githubusercontent.com/u/31432668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmit-3686078-Yuhui-Tong"><b>Toxic&#95;TT</b></a><br><sub>&#64;rmit-3686078-Yuhui-Tong</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>North Korea</sub></td>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **47** | 30 Nov 2026 | <a href="../../data/developers/BQ.json">JSON</a> |
+| 🟢 Published | **48** | 01 Dec 2026 | <a href="../../data/developers/BQ.json">JSON</a> |
 
 </div>
 
@@ -303,48 +303,55 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/mixxedpost"><img src="https://avatars.githubusercontent.com/u/89260239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mixxedpost"><b>mixxedpost</b></a><br><sub>&#64;mixxedpost</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>From The Bottom</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/MKHurlburt"><img src="https://avatars.githubusercontent.com/u/141751480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKHurlburt"><b>Mary Kay Hurlburt</b></a><br><sub>&#64;MKHurlburt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Bonaire, GA</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/NiekSealdedeal"><img src="https://avatars.githubusercontent.com/u/193939375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiekSealdedeal"><b>Niek Kamer</b></a><br><sub>&#64;NiekSealdedeal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Bonaire, Kralendijk</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/pennparsons"><img src="https://avatars.githubusercontent.com/u/229592371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pennparsons"><b>Mark Parsons</b></a><br><sub>&#64;pennparsons</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Bonaire, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/riveromarco"><img src="https://avatars.githubusercontent.com/u/22718741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riveromarco"><b>Marco Rivero</b></a><br><sub>&#64;riveromarco</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kralendijk, Bonaire CN</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Shawnajade"><img src="https://avatars.githubusercontent.com/u/170354400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shawnajade"><b>Shawna Jade</b></a><br><sub>&#64;Shawnajade</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Bonaire, GA</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/shulovesrebels"><img src="https://avatars.githubusercontent.com/u/182440720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shulovesrebels"><b>Lord Shu X</b></a><br><sub>&#64;shulovesrebels</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Bonaire</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/winst0gc"><img src="https://avatars.githubusercontent.com/u/50624236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winst0gc"><b>Loubiere</b></a><br><sub>&#64;winst0gc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -356,10 +363,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
-- Organizations are excluded. 47 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 18 of 20 in round 1.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
+- Organizations are excluded. 48 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

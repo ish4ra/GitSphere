@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **73** | 04 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **73** | 05 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/esensar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esensar/nvim-dev-container"><b>esensar/nvim-dev-container</b></a> <sub>archived</sub><br><sub>Neovim dev container support - Mirror of https://codeberg.org/esensar/nvim-dev-container</sub></td>
-<td align="right"><b>743</b></td>
+<td align="right"><b>742</b></td>
 <td align="right">23</td>
 <td>Lua</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/nenadg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nenadg/docker-unity3d"><b>nenadg/docker-unity3d</b></a> <sub>archived</sub><br><sub>Docker container for Unity</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">18</td>
 <td>Shell</td>
 </tr>
@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Nbc66.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nbc66/source-sdk-2013-ce"><b>Nbc66/source-sdk-2013-ce</b></a><br><sub>Source SDK 2013 Community Edition is a fork of the 2013 sdk repo of the source engine which fixes most of the things th…</sub></td>
 <td align="right"><b>266</b></td>
-<td align="right">91</td>
+<td align="right">92</td>
 <td>C++</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **403** | 29 Nov 2026 | <a href="../../data/developers/QA.json">JSON</a> |
+| 🟡 Provisional | **403** | 30 Nov 2026 | <a href="../../data/developers/QA.json">JSON</a> |
 
 </div>
 
@@ -1836,17 +1836,17 @@
 </tr>
 <tr>
 <td align="right">260</td>
+<td><a href="https://github.com/0xOmarA"><img src="https://avatars.githubusercontent.com/u/97489629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xOmarA"><b>Omar</b></a><br><sub>&#64;0xOmarA</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">41</td>
+<td><sub>Doha, Qatar</sub></td>
+</tr>
+<tr>
+<td align="right">261</td>
 <td><a href="https://github.com/Thahsina"><img src="https://avatars.githubusercontent.com/u/50306556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thahsina"><b>Thahsina</b></a><br><sub>&#64;Thahsina</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">41</td>
 <td><sub>Qatar</sub></td>
-</tr>
-<tr>
-<td align="right">261</td>
-<td><a href="https://github.com/0xOmarA"><img src="https://avatars.githubusercontent.com/u/97489629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xOmarA"><b>Omar</b></a><br><sub>&#64;0xOmarA</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">40</td>
-<td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">262</td>

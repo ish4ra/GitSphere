@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 29 Nov 2026 | <a href="../../data/developers/NA.json">JSON</a> |
+| 🟡 Provisional | **401** | 30 Nov 2026 | <a href="../../data/developers/NA.json">JSON</a> |
 
 </div>
 
@@ -627,7 +627,7 @@
 <td align="right">87</td>
 <td><a href="https://github.com/Blackjuiceplug"><img src="https://avatars.githubusercontent.com/u/175978464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blackjuiceplug"><b>Mundjele Felix</b></a><br><sub>&#64;Blackjuiceplug</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>

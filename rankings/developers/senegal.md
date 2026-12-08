@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **412** | 29 Nov 2026 | <a href="../../data/developers/SN.json">JSON</a> |
+| 🟡 Provisional | **412** | 30 Nov 2026 | <a href="../../data/developers/SN.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/daoodaba975"><img src="https://avatars.githubusercontent.com/u/46088908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daoodaba975"><b>Daouda BA</b></a><br><sub>&#64;daoodaba975</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">64</td>
 <td><sub>Dakar, SN</sub></td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/mamour-dx"><img src="https://avatars.githubusercontent.com/u/149331871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamour-dx"><b>Mamour Dieng</b></a><br><sub>&#64;mamour-dx</sub></td>
-<td align="right"><b>185</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">45</td>
 <td><sub>Dakar</sub></td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/kasali"><img src="https://avatars.githubusercontent.com/u/37219446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasali"><b>kasali</b></a><br><sub>&#64;kasali</sub></td>
-<td align="right"><b>153</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">45</td>
 <td><sub>Dakar Sénégal</sub></td>
 </tr>
@@ -261,17 +261,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/pro12x"><img src="https://avatars.githubusercontent.com/u/94647573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pro12x"><b>Franchis Janel MOKOMBA</b></a><br><sub>&#64;pro12x</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">88</td>
+<td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/khadimshiny2-beep"><img src="https://avatars.githubusercontent.com/u/254786202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadimshiny2-beep"><b>CirnoFlame221</b></a><br><sub>&#64;khadimshiny2-beep</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">9</td>
 <td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/pro12x"><img src="https://avatars.githubusercontent.com/u/94647573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pro12x"><b>Franchis Janel MOKOMBA</b></a><br><sub>&#64;pro12x</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">88</td>
-<td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1101,59 +1101,59 @@
 </tr>
 <tr>
 <td align="right">155</td>
-<td><a href="https://github.com/abdoulDaff"><img src="https://avatars.githubusercontent.com/u/69810054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulDaff"><b>abdoulDaff</b></a><br><sub>&#64;abdoulDaff</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">79</td>
-<td><sub>Dakar, senegal</sub></td>
-</tr>
-<tr>
-<td align="right">156</td>
 <td><a href="https://github.com/A-San96"><img src="https://avatars.githubusercontent.com/u/52506038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-San96"><b>Assane DIATTA</b></a><br><sub>&#64;A-San96</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">48</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">156</td>
 <td><a href="https://github.com/APACGAMONDE"><img src="https://avatars.githubusercontent.com/u/64008203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APACGAMONDE"><b>Amadou Cire MBENGUE</b></a><br><sub>&#64;APACGAMONDE</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">36</td>
 <td><sub>Fass, Dakar/ SENEGAL</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">157</td>
 <td><a href="https://github.com/abdoukarim"><img src="https://avatars.githubusercontent.com/u/589039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoukarim"><b>Abdou Karim KANDJI</b></a><br><sub>&#64;abdoukarim</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">28</td>
 <td><sub>Dakar,SENEGAL</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">158</td>
 <td><a href="https://github.com/Pba23"><img src="https://avatars.githubusercontent.com/u/122419110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pba23"><b>Papa Alassane BA</b></a><br><sub>&#64;Pba23</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">23</td>
 <td><sub>Dakar(Senegal)</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">159</td>
 <td><a href="https://github.com/moha528"><img src="https://avatars.githubusercontent.com/u/103385777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moha528"><b>Mouhamadou Tidiane Seck</b></a><br><sub>&#64;moha528</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">15</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">160</td>
 <td><a href="https://github.com/Sall99"><img src="https://avatars.githubusercontent.com/u/50052665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sall99"><b>Sall Abou</b></a><br><sub>&#64;Sall99</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">13</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">161</td>
 <td><a href="https://github.com/fassane"><img src="https://avatars.githubusercontent.com/u/90392006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fassane"><b>fassane</b></a><br><sub>&#64;fassane</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">162</td>
+<td><a href="https://github.com/abdoulDaff"><img src="https://avatars.githubusercontent.com/u/69810054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulDaff"><b>abdoulDaff</b></a><br><sub>&#64;abdoulDaff</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">79</td>
+<td><sub>Dakar, senegal</sub></td>
 </tr>
 <tr>
 <td align="right">163</td>

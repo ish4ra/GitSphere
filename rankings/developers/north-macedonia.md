@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **948** | 29 Nov 2026 | <a href="../../data/developers/MK.json">JSON</a> |
+| 🟡 Provisional | **948** | 30 Nov 2026 | <a href="../../data/developers/MK.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/callibra"><img src="https://avatars.githubusercontent.com/u/16694600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/callibra"><b>Ivan Gjorcev</b></a><br><sub>&#64;callibra</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">7</td>
 <td><sub>Sveti Nikole, Macedonia 🌎 🗺️</sub></td>
 </tr>
@@ -900,7 +900,7 @@
 <td align="right">126</td>
 <td><a href="https://github.com/GoranStefanovski"><img src="https://avatars.githubusercontent.com/u/61983117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GoranStefanovski"><b>Goran Stefanovski</b></a><br><sub>&#64;GoranStefanovski</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><sub>Bitola</sub></td>
 </tr>
 <tr>

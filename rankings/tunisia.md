@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmedmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedmani/pairipfix"><b>ahmedmani/pairipfix</b></a><br><sub>A simple LSPosed module to bypass signature checks for apks installed from outside google play</sub></td>
-<td align="right"><b>731</b></td>
-<td align="right">55</td>
+<td align="right"><b>732</b></td>
+<td align="right">56</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -130,7 +130,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/Mino260806.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mino260806/KeyboardGPT"><b>Mino260806/KeyboardGPT</b></a><br><sub>LSPosed Module to integrate Generative AI like ChatGPT in keyboard.</sub></td>
 <td align="right"><b>706</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/TikTokStreamKeyGenerator"><b>Loukious/TikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/svelte-dashboards"><b>salvia-kit/svelte-dashboards</b></a><br><sub>Salvia-kit Svelte dashboards templates</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">22</td>
 <td>Svelte</td>
 </tr>
@@ -618,17 +618,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/node-api-postgres"><b>JawherKl/node-api-postgres</b></a><br><sub>This is a modern RESTful API built with Node.js and Express, designed to interact with a PostgreSQL database.</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">41</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/Goodnight77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goodnight77/Just-RAG"><b>Goodnight77/Just-RAG</b></a><br><sub>A collection of some RAG tutorials where i share what i learned in my own way.</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">16</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/node-api-postgres"><b>JawherKl/node-api-postgres</b></a><br><sub>This is a modern RESTful API built with Node.js and Express, designed to interact with a PostgreSQL database.</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">41</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 112 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 111 stars; 116 attributed candidates are tracked.
 - 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

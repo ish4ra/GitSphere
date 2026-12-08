@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 05 Dec 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **32** | 05 Dec 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -231,6 +231,20 @@
 <td align="right">37</td>
 <td>Vue</td>
 </tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/chunlee-thong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chunlee-thong/flutter_event_app"><b>chunlee-thong/flutter&#95;event&#95;app</b></a><br><sub>Flutter Event app UI design from Dribbble</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">30</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/putheakhem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/putheakhem/laravel-awesome"><b>putheakhem/laravel-awesome</b></a><br><sub>The best place for getting started with Laravel</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -239,7 +253,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 99 stars; 30 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 99 stars; 32 attributed candidates are tracked.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

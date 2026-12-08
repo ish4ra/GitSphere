@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -375,35 +375,35 @@
 <td align="right">51</td>
 <td><img src="https://github.com/pandora-analysis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pandora-analysis/pandora"><b>pandora-analysis/pandora</b></a><br><sub>Pandora is an analysis framework to discover if a file is suspicious and conveniently show the results</sub></td>
 <td align="right"><b>290</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/godevcontainer"><b>qdm12/godevcontainer</b></a><br><sub>Golang development container for Visual Studio Code Remote Containers Development</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">52</td>
-<td>Dockerfile</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/eLvErDe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eLvErDe/hwraid"><b>eLvErDe/hwraid</b></a><br><sub>HWRaid: Free code from http://hwraid.le-vert.net</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">107</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><img src="https://github.com/jdel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdel/sspks"><b>jdel/sspks</b></a><br><sub>A very simple Synology Package Server, reverse engineered from the official Synology package repository and SynoCommuni…</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">66</td>
 <td>PHP</td>
 </tr>
 <tr>
+<td align="right">54</td>
+<td><img src="https://github.com/eLvErDe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eLvErDe/hwraid"><b>eLvErDe/hwraid</b></a><br><sub>HWRaid: Free code from http://hwraid.le-vert.net</sub></td>
+<td align="right"><b>283</b></td>
+<td align="right">107</td>
+<td>C</td>
+</tr>
+<tr>
 <td align="right">55</td>
 <td><img src="https://github.com/hgourvest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hgourvest/node-firebird"><b>hgourvest/node-firebird</b></a><br><sub>Pure javascript and asynchronous Firebird client for Node.js.</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">145</td>
+<td align="right"><b>281</b></td>
+<td align="right">146</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -416,8 +416,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/TokenySolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenySolutions/T-REX"><b>TokenySolutions/T-REX</b></a> <sub>archived</sub><br><sub>T-REX is a suite of smart contracts implementing the EIP 3643 and developed by Tokeny to manage and transfer financial…</sub></td>
-<td align="right"><b>270</b></td>
-<td align="right">247</td>
+<td align="right"><b>269</b></td>
+<td align="right">248</td>
 <td>Solidity</td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/kissalexandra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kissalexandra/Kayoko"><b>kissalexandra/Kayoko</b></a> <sub>archived</sub><br><sub>Clipboard manager for iOS.</sub></td>
 <td align="right"><b>160</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
 - 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

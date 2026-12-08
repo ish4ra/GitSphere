@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **398** | 29 Nov 2026 | <a href="../../data/developers/TG.json">JSON</a> |
+| 🟡 Provisional | **398** | 30 Nov 2026 | <a href="../../data/developers/TG.json">JSON</a> |
 
 </div>
 
@@ -478,24 +478,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/MaximeKELI"><img src="https://avatars.githubusercontent.com/u/172617927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaximeKELI"><b>Maxime KELI</b></a><br><sub>&#64;MaximeKELI</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">74</td>
+<td><sub>Lome,TOGO</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/thedoombee"><img src="https://avatars.githubusercontent.com/u/200649435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedoombee"><b>nethaneel</b></a><br><sub>&#64;thedoombee</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">9</td>
 <td><sub>Lomé,Togo</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henocn"><b>Henoc N&#39;GASAMA</b></a><br><sub>&#64;henocn</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><sub>Kara, Togo</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/MaximeKELI"><img src="https://avatars.githubusercontent.com/u/172617927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaximeKELI"><b>Maxime KELI</b></a><br><sub>&#64;MaximeKELI</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">74</td>
-<td><sub>Lome,TOGO</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>

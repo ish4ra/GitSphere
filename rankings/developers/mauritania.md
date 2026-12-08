@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **365** | 29 Nov 2026 | <a href="../../data/developers/MR.json">JSON</a> |
+| 🟡 Provisional | **365** | 30 Nov 2026 | <a href="../../data/developers/MR.json">JSON</a> |
 
 </div>
 
@@ -879,7 +879,7 @@
 <td align="right">123</td>
 <td><a href="https://github.com/Oussoufi"><img src="https://avatars.githubusercontent.com/u/34141328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oussoufi"><b>Oussoufi Camara</b></a><br><sub>&#64;Oussoufi</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
@@ -1339,24 +1339,24 @@
 </tr>
 <tr>
 <td align="right">189</td>
+<td><a href="https://github.com/MouhamedMoukhtarval"><img src="https://avatars.githubusercontent.com/u/160268861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MouhamedMoukhtarval"><b>Mohamed El Moctarval</b></a><br><sub>&#64;MouhamedMoukhtarval</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">10</td>
+<td><sub>Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">190</td>
 <td><a href="https://github.com/24606-eng"><img src="https://avatars.githubusercontent.com/u/239041786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/24606-eng"><b>Kamaranka kawou</b></a><br><sub>&#64;24606-eng</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">190</td>
+<td align="right">191</td>
 <td><a href="https://github.com/AbEl22041"><img src="https://avatars.githubusercontent.com/u/122621970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbEl22041"><b>Abdellahi Elemin vall</b></a><br><sub>&#64;AbEl22041</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">191</td>
-<td><a href="https://github.com/MouhamedMoukhtarval"><img src="https://avatars.githubusercontent.com/u/160268861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MouhamedMoukhtarval"><b>Mohamed El Moctarval</b></a><br><sub>&#64;MouhamedMoukhtarval</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">9</td>
-<td><sub>Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">192</td>

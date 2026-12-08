@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **409** | 29 Nov 2026 | <a href="../../data/developers/LB.json">JSON</a> |
+| 🟡 Provisional | **409** | 30 Nov 2026 | <a href="../../data/developers/LB.json">JSON</a> |
 
 </div>
 
@@ -59,21 +59,21 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhaledSaeed18"><b>Khaled Saeed</b></a><br><sub>&#64;KhaledSaeed18</sub></td>
-<td align="right"><b>403</b></td>
-<td align="right">91</td>
+<td align="right"><b>406</b></td>
+<td align="right">88</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/mhdhaidarah"><img src="https://avatars.githubusercontent.com/u/204281022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhdhaidarah"><b>Mohammed Haidar</b></a><br><sub>&#64;mhdhaidarah</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>343</b></td>
 <td align="right">17</td>
 <td><sub>Beirut Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MuhamadCheaito"><img src="https://avatars.githubusercontent.com/u/19533834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhamadCheaito"><b>Muhamad Cheaito</b></a><br><sub>&#64;MuhamadCheaito</sub></td>
-<td align="right"><b>299</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">41</td>
 <td><sub>Beirut,Lebanon</sub></td>
 </tr>

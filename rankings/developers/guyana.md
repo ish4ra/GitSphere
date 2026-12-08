@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **281** | 29 Nov 2026 | <a href="../../data/developers/GY.json">JSON</a> |
+| 🟡 Provisional | **281** | 30 Nov 2026 | <a href="../../data/developers/GY.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/the-divine-feminine"><img src="https://avatars.githubusercontent.com/u/190650565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-divine-feminine"><b>saiko</b></a><br><sub>&#64;the-divine-feminine</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">2</td>
 <td><sub>docks ⠀⠀ down spawn ⠀⠀w/ friends</sub></td>
 </tr>

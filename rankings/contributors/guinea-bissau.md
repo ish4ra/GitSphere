@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 30 Nov 2026 | <a href="../../data/contributors/GW.json">JSON</a> |
+| 🟡 Provisional | **23** | 01 Dec 2026 | <a href="../../data/contributors/GW.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>30 Nov 2025</b> to <b>30 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,9 +26,9 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/atchutchi"><img src="https://avatars.githubusercontent.com/u/127081619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atchutchi"><b>Atchutchi B Ferreira</b></a><br><sub>&#64;atchutchi · 8 followers</sub></td>
-<td align="right"><b>788</b></td>
-<td align="right">664</td>
-<td align="right">102</td>
+<td align="right"><b>814</b></td>
+<td align="right">682</td>
+<td align="right">110</td>
 <td align="right">0</td>
 <td align="right">5</td>
 </tr>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Samsilva64"><img src="https://avatars.githubusercontent.com/u/141943000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samsilva64"><b>Daltonsilva</b></a><br><sub>&#64;Samsilva64 · 4 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">61</td>
+<td align="right"><b>73</b></td>
+<td align="right">68</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

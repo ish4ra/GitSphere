@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -164,8 +164,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Dovakiin0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dovakiin0/Kitsune"><b>Dovakiin0/Kitsune</b></a><br><sub>Stream anime with no Ads</sub></td>
-<td align="right"><b>590</b></td>
-<td align="right">246</td>
+<td align="right"><b>589</b></td>
+<td align="right">247</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -380,16 +380,16 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/SajidAnTechie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SajidAnTechie/ShopPoint"><b>SajidAnTechie/ShopPoint</b></a><br><sub>:loudspeaker: A mern stack e-commerce app</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">93</td>
+<td><img src="https://github.com/mesaugat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesaugat/express-api-es6-starter"><b>mesaugat/express-api-es6-starter</b></a> <sub>archived</sub><br><sub>Build APIs with Express.js in no time using ES6/ES7/ESNext goodness.</sub></td>
+<td align="right"><b>289</b></td>
+<td align="right">87</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/mesaugat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesaugat/express-api-es6-starter"><b>mesaugat/express-api-es6-starter</b></a> <sub>archived</sub><br><sub>Build APIs with Express.js in no time using ES6/ES7/ESNext goodness.</sub></td>
+<td><img src="https://github.com/SajidAnTechie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SajidAnTechie/ShopPoint"><b>SajidAnTechie/ShopPoint</b></a><br><sub>:loudspeaker: A mern stack e-commerce app</sub></td>
 <td align="right"><b>288</b></td>
-<td align="right">87</td>
+<td align="right">93</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/vijaythapa333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaythapa333/web-design-course-restaurant"><b>vijaythapa333/web-design-course-restaurant</b></a><br><sub>This is a Restaurant Theme Website Template, designed using html and css.</sub></td>
 <td align="right"><b>274</b></td>
-<td align="right">199</td>
+<td align="right">200</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -683,7 +683,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
 <td align="right"><b>161</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 155 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **72** | 04 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **73** | 05 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/crsolver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crsolver/claude-pxl"><b>crsolver/claude-pxl</b></a></td>
-<td align="right"><b>761</b></td>
+<td align="right"><b>771</b></td>
 <td align="right">102</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/mas-talento"><b>Klerith/mas-talento</b></a><br><sub>Repositorio con las hojas de atajo y presentaciones de mis cursos</sub></td>
-<td align="right"><b>751</b></td>
+<td align="right"><b>752</b></td>
 <td align="right">206</td>
 <td>JavaScript</td>
 </tr>
@@ -164,14 +164,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/skylartaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skylartaylor/gbos-vm"><b>skylartaylor/gbos-vm</b></a><br><sub>Run Googlebook OS in a GPU-accelerated VM on Apple Silicon Macs</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>275</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/nest-heroes-backend"><b>Klerith/nest-heroes-backend</b></a></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/ixpantia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ixpantia/faucet"><b>ixpantia/faucet</b></a><br><sub>Fast and scalable R application deployment and orchestration</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">18</td>
 <td>Rust</td>
 </tr>
@@ -312,7 +312,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/legion-del-mal"><b>Klerith/legion-del-mal</b></a><br><sub>Un repositorio para conquistar el mundo</sub></td>
 <td align="right"><b>138</b></td>
-<td align="right">5,230</td>
+<td align="right">5,229</td>
 <td>—</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/CodingAleCR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodingAleCR/http_interceptor"><b>CodingAleCR/http&#95;interceptor</b></a><br><sub>A lightweight, simple plugin that allows you to intercept request and response objects and modify them if desired.</sub></td>
 <td align="right"><b>137</b></td>
-<td align="right">71</td>
+<td align="right">70</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -525,6 +525,13 @@
 <td align="right">145</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus"><b>simovilab/infobus</b></a><br><sub>Information distribution platform for passenger transit information services using GTFS Schedule and GTFS Realtime</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -533,8 +540,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 99 stars; 72 attributed candidates are tracked.
-- 23 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 98 stars; 73 attributed candidates are tracked.
+- 21 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

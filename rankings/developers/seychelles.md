@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **194** | 29 Nov 2026 | <a href="../../data/developers/SC.json">JSON</a> |
+| 🟡 Provisional | **194** | 30 Nov 2026 | <a href="../../data/developers/SC.json">JSON</a> |
 
 </div>
 
@@ -93,38 +93,38 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/PropLynqDev"><img src="https://avatars.githubusercontent.com/u/265448265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PropLynqDev"><b>PropLynq Developer</b></a><br><sub>&#64;PropLynqDev</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td><sub>Seychelles</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/ceased-ebc"><img src="https://avatars.githubusercontent.com/u/7057144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceased-ebc"><b>&#91;CEASED&#93; E.B.C</b></a><br><sub>&#64;ceased-ebc</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/SeychellesDev"><img src="https://avatars.githubusercontent.com/u/70610958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeychellesDev"><b>Seychelles</b></a><br><sub>&#64;SeychellesDev</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">30</td>
 <td><sub>seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/AnonymousGhost-SC"><img src="https://avatars.githubusercontent.com/u/87562583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnonymousGhost-SC"><b>Adrian Noel</b></a><br><sub>&#64;AnonymousGhost-SC</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/xmm-7"><img src="https://avatars.githubusercontent.com/u/21696022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xmm-7"><b>MM</b></a><br><sub>&#64;xmm-7</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td><sub>Victoria, Seychelles</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/PropLynqDev"><img src="https://avatars.githubusercontent.com/u/265448265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PropLynqDev"><b>PropLynq Developer</b></a><br><sub>&#64;PropLynqDev</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td><sub>Seychelles</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

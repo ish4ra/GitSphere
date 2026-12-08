@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 04 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **67** | 05 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/visual-skills"><b>smixs/visual-skills</b></a><br><sub>AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance…</sub></td>
-<td align="right"><b>829</b></td>
-<td align="right">97</td>
+<td align="right"><b>849</b></td>
+<td align="right">102</td>
 <td>—</td>
 </tr>
 <tr>
@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ramziddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramziddin/solid-skills"><b>ramziddin/solid-skills</b></a><br><sub>AI agent skill for writing senior-engineer quality code through SOLID principles, TDD, and clean architecture</sub></td>
-<td align="right"><b>650</b></td>
-<td align="right">76</td>
+<td align="right"><b>652</b></td>
+<td align="right">77</td>
 <td>—</td>
 </tr>
 <tr>
@@ -310,17 +310,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">38</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/DASAR-zz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DASAR-zz/ShiftColorPicker"><b>DASAR-zz/ShiftColorPicker</b></a><br><sub>Simple color picker view for Android</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">41</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">39</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -345,51 +345,51 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/Acadbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acadbek/lumabar"><b>Acadbek/lumabar</b></a><br><sub>lumabar: a taskbar alternative for Windows 11 and 10. One live widget dock with your apps and 100+ widgets, including A…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/kozalosev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kozalosev/DickGrowerBot"><b>kozalosev/DickGrowerBot</b></a><br><sub>Who has the biggest dick ever? A game bot for Telegram</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">54</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/ismoilovdevml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoilovdevml/devops-journey"><b>ismoilovdevml/devops-journey</b></a><br><sub>DevOps Journey is an open-source educational platform dedicated to advancing the DevOps industry.</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">29</td>
 <td>MDX</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/mukammal-bot-paid"><b>anvarnarz/mukammal-bot-paid</b></a><br><sub>Mukammal telegram bot kursi darslari</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">147</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/arch-dotfiles"><b>Andrey0189/arch-dotfiles</b></a><br><sub>A collection of my personal dotfiles for a consistent and beautiful Ayu-themed experience on Arch Linux with the Niri c…</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">10</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/anvarnarz.github.io"><b>anvarnarz/anvarnarz.github.io</b></a></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">10</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/Acadbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acadbek/lumabar"><b>Acadbek/lumabar</b></a><br><sub>lumabar: a taskbar alternative for Windows 11 and 10. One live widget dock with your apps and 100+ widgets, including A…</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">2</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/nickisnotgaara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickisnotgaara/ozon-parser"><b>nickisnotgaara/ozon-parser</b></a><br><sub>Ozon Parser - мощный инструмент для парсинга товаров с Ozon.ru. Извлекает данные о товарах, ценах и продавцах через API…</sub></td>
 <td align="right"><b>131</b></td>
-<td align="right">26</td>
+<td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -483,6 +483,13 @@
 <td align="right">25</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/getspherelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/getspherelabs/cosmo-kmp"><b>getspherelabs/cosmo-kmp</b></a><br><sub>Cosmo: Kotlin Multiplatform App using Jetpack Compose and SwiftUI</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">5</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -491,8 +498,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 66 attributed candidates are tracked.
-- 49 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 96 stars; 67 attributed candidates are tracked.
+- 48 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

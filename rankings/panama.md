@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 04 Dec 2026 | <a href="../data/PA.json">JSON</a> |
+| 🟡 Provisional | **16** | 05 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/Webm-QuickLook-Plug-In"><b>Oil3/Webm-QuickLook-Plug-In</b></a><br><sub>Updated November 12th - The original free MacOS plugin to play .webm movies in Quick Look Preview.</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">4</td>
 <td>Swift</td>
 </tr>
@@ -119,6 +119,20 @@
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/fdvj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fdvj/wolfpack"><b>fdvj/wolfpack</b></a> <sub>archived</sub><br><sub>SailsJS Model Testing Library</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">9</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/issaiass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/issaiass/realsense2_description"><b>issaiass/realsense2&#95;description</b></a><br><sub>&#124;&#124; Bring up of intel realsense d435 camera in rviz and gazebo &#124;&#124;</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">48</td>
+<td>CMake</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,7 +141,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 110 stars; 14 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 96 stars; 16 attributed candidates are tracked.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

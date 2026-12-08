@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **415** | 29 Nov 2026 | <a href="../../data/developers/PS.json">JSON</a> |
+| 🟡 Provisional | **415** | 30 Nov 2026 | <a href="../../data/developers/PS.json">JSON</a> |
 
 </div>
 
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/abozanona"><img src="https://avatars.githubusercontent.com/u/12738028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abozanona"><b>Abdulhamid Abuzanunah</b></a><br><sub>&#64;abozanona</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td><sub>Palestine</sub></td>
 </tr>
@@ -1269,66 +1269,66 @@
 </tr>
 <tr>
 <td align="right">179</td>
-<td><a href="https://github.com/Osama-Qonaibe"><img src="https://avatars.githubusercontent.com/u/250896073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Osama-Qonaibe"><b>Osama Qonaibe</b></a><br><sub>&#64;Osama-Qonaibe</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">15</td>
-<td><sub>Palestine 🇵🇸 &#124;</sub></td>
-</tr>
-<tr>
-<td align="right">180</td>
 <td><a href="https://github.com/Raghad-Deraweh"><img src="https://avatars.githubusercontent.com/u/104530951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raghad-Deraweh"><b>Raghad Taqatqa</b></a><br><sub>&#64;Raghad-Deraweh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">181</td>
+<td align="right">180</td>
 <td><a href="https://github.com/ShahdAl-Khaldi"><img src="https://avatars.githubusercontent.com/u/119631880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShahdAl-Khaldi"><b>Shahd Al-Khaldi</b></a><br><sub>&#64;ShahdAl-Khaldi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">182</td>
+<td align="right">181</td>
 <td><a href="https://github.com/Aabedalla"><img src="https://avatars.githubusercontent.com/u/44431800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aabedalla"><b>Abedalla Emara</b></a><br><sub>&#64;Aabedalla</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
+<td align="right">182</td>
 <td><a href="https://github.com/Alaa9Hijazi"><img src="https://avatars.githubusercontent.com/u/139643472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alaa9Hijazi"><b>Alaa Hijazi</b></a><br><sub>&#64;Alaa9Hijazi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Gaza, Palestine 🇵🇸</sub></td>
 </tr>
 <tr>
-<td align="right">184</td>
+<td align="right">183</td>
 <td><a href="https://github.com/AnasKhraim20"><img src="https://avatars.githubusercontent.com/u/79458646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnasKhraim20"><b>Anas Khraim</b></a><br><sub>&#64;AnasKhraim20</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Palestine &#124; Nablus</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">184</td>
 <td><a href="https://github.com/baraa2132"><img src="https://avatars.githubusercontent.com/u/87538470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baraa2132"><b>Bary</b></a><br><sub>&#64;baraa2132</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>palestine-gaza</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">185</td>
 <td><a href="https://github.com/daniasaqqa"><img src="https://avatars.githubusercontent.com/u/49654167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniasaqqa"><b>Dania Alsaqqa</b></a><br><sub>&#64;daniasaqqa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>palestine-gaza</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">186</td>
 <td><a href="https://github.com/khawla8"><img src="https://avatars.githubusercontent.com/u/50848285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khawla8"><b>Khawla Jayousi</b></a><br><sub>&#64;khawla8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>palestine</sub></td>
+</tr>
+<tr>
+<td align="right">187</td>
+<td><a href="https://github.com/Osama-Qonaibe"><img src="https://avatars.githubusercontent.com/u/250896073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Osama-Qonaibe"><b>Osama Qonaibe</b></a><br><sub>&#64;Osama-Qonaibe</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">14</td>
+<td><sub>Palestine 🇵🇸 &#124;</sub></td>
 </tr>
 <tr>
 <td align="right">188</td>

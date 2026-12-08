@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 30 Nov 2026 | <a href="../../data/contributors/CF.json">JSON</a> |
+| 🟡 Provisional | **13** | 02 Dec 2026 | <a href="../../data/contributors/CF.json">JSON</a> |
 
 </div>
 

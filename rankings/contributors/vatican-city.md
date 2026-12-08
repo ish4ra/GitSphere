@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 24 Nov 2026 | <a href="../../data/contributors/VA.json">JSON</a> |
+| 🟡 Provisional | **42** | 27 Nov 2026 | <a href="../../data/contributors/VA.json">JSON</a> |
 
 </div>
 
@@ -187,6 +187,15 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/revero1"><img src="https://avatars.githubusercontent.com/u/202078880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revero1"><b>revero</b></a><br><sub>&#64;revero1 · 0 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/game-web-maker"><img src="https://avatars.githubusercontent.com/u/267652295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/game-web-maker"><b>Ayan The Alpha 2655</b></a><br><sub>&#64;game-web-maker · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
@@ -195,7 +204,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/saymymeme"><img src="https://avatars.githubusercontent.com/u/319082449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saymymeme"><b>Say My Meme</b></a><br><sub>&#64;saymymeme · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
@@ -204,17 +213,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/EddCova11"><img src="https://avatars.githubusercontent.com/u/80143867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EddCova11"><b>Eduardo Cova</b></a><br><sub>&#64;EddCova11 · 1 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">22</td>
-<td><a href="https://github.com/revero1"><img src="https://avatars.githubusercontent.com/u/202078880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revero1"><b>revero1</b></a><br><sub>&#64;revero1 · 0 followers</sub></td>
+<td><a href="https://github.com/EddCova11"><img src="https://avatars.githubusercontent.com/u/80143867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EddCova11"><b>Eduardo Cova</b></a><br><sub>&#64;EddCova11 · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td align="right">0</td>

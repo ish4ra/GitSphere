@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **551** | 29 Nov 2026 | <a href="../../data/developers/LS.json">JSON</a> |
+| 🟡 Provisional | **551** | 30 Nov 2026 | <a href="../../data/developers/LS.json">JSON</a> |
 
 </div>
 
@@ -310,17 +310,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/MissPurrple"><img src="https://avatars.githubusercontent.com/u/116587666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MissPurrple"><b>Miss Purple</b></a><br><sub>&#64;MissPurrple</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">11</td>
+<td><sub>Lesotho</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/LM411"><img src="https://avatars.githubusercontent.com/u/19763316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LM411"><b>Lehlohonolo Makoti</b></a><br><sub>&#64;LM411</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">10</td>
 <td><sub>Maseru, Lesotho</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/MissPurrple"><img src="https://avatars.githubusercontent.com/u/116587666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MissPurrple"><b>Miss Purple</b></a><br><sub>&#64;MissPurrple</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">10</td>
-<td><sub>Lesotho</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -949,7 +949,7 @@
 <td align="right">133</td>
 <td><a href="https://github.com/Hominox"><img src="https://avatars.githubusercontent.com/u/241191611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hominox"><b>Neo Limema</b></a><br><sub>&#64;Hominox</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>

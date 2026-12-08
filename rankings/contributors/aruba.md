@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,37 +26,37 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Miernixmarnix"><img src="https://avatars.githubusercontent.com/u/166621958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miernixmarnix"><b>Marnix</b></a><br><sub>&#64;Miernixmarnix · 0 followers</sub></td>
-<td align="right"><b>632</b></td>
-<td align="right">630</td>
+<td align="right"><b>681</b></td>
+<td align="right">679</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/willem4130"><img src="https://avatars.githubusercontent.com/u/138158260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willem4130"><b>Willem4130</b></a><br><sub>&#64;willem4130 · 4 followers</sub></td>
-<td align="right"><b>567</b></td>
-<td align="right">520</td>
-<td align="right">9</td>
+<td><a href="https://github.com/rendell"><img src="https://avatars.githubusercontent.com/u/10668732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rendell"><b>Rendell de Kort</b></a><br><sub>&#64;rendell · 9 followers</sub></td>
+<td align="right"><b>515</b></td>
+<td align="right">510</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/rendell"><img src="https://avatars.githubusercontent.com/u/10668732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rendell"><b>Rendell de Kort</b></a><br><sub>&#64;rendell · 9 followers</sub></td>
-<td align="right"><b>527</b></td>
-<td align="right">522</td>
-<td align="right">0</td>
+<td><a href="https://github.com/willem4130"><img src="https://avatars.githubusercontent.com/u/138158260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willem4130"><b>Willem4130</b></a><br><sub>&#64;willem4130 · 4 followers</sub></td>
+<td align="right"><b>480</b></td>
+<td align="right">433</td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/EstherPlomp"><img src="https://avatars.githubusercontent.com/u/46314469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstherPlomp"><b>Esther Plomp</b></a><br><sub>&#64;EstherPlomp · 69 followers</sub></td>
-<td align="right"><b>298</b></td>
-<td align="right">247</td>
-<td align="right">20</td>
+<td align="right"><b>294</b></td>
+<td align="right">243</td>
 <td align="right">22</td>
+<td align="right">21</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -516,10 +516,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 154 of 156 discovered developers (2 awaiting measurement).
+- **Measured:** 156 of 156 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 16 of 20 in round 1.
+- **Location discovery:** term 19 of 20 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

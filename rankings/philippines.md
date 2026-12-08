@@ -304,21 +304,21 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
-<td align="right"><b>755</b></td>
+<td align="right"><b>760</b></td>
 <td align="right">57</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/baudm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baudm/parseq"><b>baudm/parseq</b></a><br><sub>Scene Text Recognition with Permuted Autoregressive Sequence Models (ECCV 2022)</sub></td>
-<td align="right"><b>751</b></td>
-<td align="right">161</td>
+<td align="right"><b>754</b></td>
+<td align="right">162</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/seroval"><b>lxsmnsyc/seroval</b></a><br><sub>Stringify JS values</sub></td>
-<td align="right"><b>743</b></td>
+<td align="right"><b>745</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
@@ -403,7 +403,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/glennraya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glennraya/vscode-settings-json"><b>glennraya/vscode-settings-json</b></a><br><sub>VS Code settings JSON, CSS, and JS files for IDE minimalist.</sub></td>
 <td align="right"><b>647</b></td>
-<td align="right">183</td>
+<td align="right">182</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -415,17 +415,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/FN-FAL113.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FN-FAL113/cs2-server-picker"><b>FN-FAL113/cs2-server-picker</b></a><br><sub>A portable and lightweight server picker windows app for Counter Strike 2 or even Deadlock! (Legacy)</sub></td>
+<td align="right"><b>629</b></td>
+<td align="right">31</td>
+<td>Visual Basic .NET</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/4regab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4regab/TaskSync"><b>4regab/TaskSync</b></a> <sub>archived</sub></td>
 <td align="right"><b>628</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/FN-FAL113.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FN-FAL113/cs2-server-picker"><b>FN-FAL113/cs2-server-picker</b></a><br><sub>A portable and lightweight server picker windows app for Counter Strike 2 or even Deadlock! (Legacy)</sub></td>
-<td align="right"><b>628</b></td>
-<td align="right">31</td>
-<td>Visual Basic .NET</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -438,7 +438,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/alvincrisuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvincrisuy/clashX"><b>alvincrisuy/clashX</b></a><br><sub>A rule based shadowsocks proxy with GUI for Mac base on clash.</sub></td>
 <td align="right"><b>600</b></td>
-<td align="right">4,679</td>
+<td align="right">4,682</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 355 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 355 stars; 150 attributed candidates are tracked.
 - 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 29 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
+| 🟡 Provisional | **402** | 30 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmahota"><b>Guimaraes Mahota Jr.</b></a><br><sub>&#64;gmahota</sub></td>
-<td align="right"><b>315</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">194</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/EdgarJFA"><img src="https://avatars.githubusercontent.com/u/62776977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarJFA"><b>Edgar Amado</b></a><br><sub>&#64;EdgarJFA</sub></td>
-<td align="right"><b>299</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">35</td>
 <td><sub>Mozambique</sub></td>
 </tr>

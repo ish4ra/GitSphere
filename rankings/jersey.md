@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 04 Dec 2026 | <a href="../data/JE.json">JSON</a> |
+| 🟡 Provisional | **11** | 05 Dec 2026 | <a href="../data/JE.json">JSON</a> |
 
 </div>
 
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/rhoopr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhoopr/kei"><b>rhoopr/kei</b></a><br><sub>Fast, parallel backups for cloud-hosted photos and videos - one-time exports, local mirrors, and unattended Docker runs.</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">16</td>
+<td align="right"><b>166</b></td>
+<td align="right">17</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -107,7 +107,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 104 stars; 11 attributed candidates are tracked.
-- 57 multi-repository owners are queued for expansion.
+- 56 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 17 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

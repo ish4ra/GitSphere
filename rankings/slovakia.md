@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/Kin69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kin69/Athena"><b>Kin69/Athena</b></a><br><sub>Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devic…</sub></td>
-<td align="right"><b>756</b></td>
+<td align="right"><b>757</b></td>
 <td align="right">45</td>
 <td>Kotlin</td>
 </tr>
@@ -290,14 +290,14 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/lalinsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lalinsky/zio"><b>lalinsky/zio</b></a><br><sub>Async I/O framework for Zig</sub></td>
-<td align="right"><b>714</b></td>
+<td align="right"><b>715</b></td>
 <td align="right">56</td>
 <td>Zig</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Dialer"><b>SimpleMobileTools/Simple-Dialer</b></a><br><sub>A handy phone call manager with phonebook, number blocking and multi-SIM support</sub></td>
-<td align="right"><b>701</b></td>
+<td align="right"><b>700</b></td>
 <td align="right">276</td>
 <td>Kotlin</td>
 </tr>
@@ -305,34 +305,34 @@
 <td align="right">41</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-SMS-Messenger"><b>SimpleMobileTools/Simple-SMS-Messenger</b></a><br><sub>An easy and quick way of managing SMS and MMS messages without ads.</sub></td>
 <td align="right"><b>671</b></td>
-<td align="right">231</td>
+<td align="right">232</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/NightMean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightMean/OlliteRT"><b>NightMean/OlliteRT</b></a><br><sub>Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source</sub></td>
+<td align="right"><b>669</b></td>
+<td align="right">102</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/henrichg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrichg/PhoneProfilesPlus"><b>henrichg/PhoneProfilesPlus</b></a><br><sub>Profile manager for Android - event triggered</sub></td>
 <td align="right"><b>669</b></td>
 <td align="right">36</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">43</td>
-<td><img src="https://github.com/NightMean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightMean/OlliteRT"><b>NightMean/OlliteRT</b></a><br><sub>Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source</sub></td>
-<td align="right"><b>665</b></td>
-<td align="right">101</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">44</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/kinetics"><b>ckissi/kinetics</b></a><br><sub>A library of interface animations built on spring physics instead of fixed-duration easing.</sub></td>
-<td align="right"><b>651</b></td>
+<td align="right"><b>653</b></td>
 <td align="right">63</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Clock"><b>SimpleMobileTools/Simple-Clock</b></a><br><sub>Combination of a beautiful clock with widget, alarm, stopwatch &amp; timer, no ads</sub></td>
-<td align="right"><b>626</b></td>
+<td align="right"><b>625</b></td>
 <td align="right">227</td>
 <td>Kotlin</td>
 </tr>
@@ -340,14 +340,14 @@
 <td align="right">46</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/flow"><b>totaljs/flow</b></a><br><sub>Visual Programming Interface</sub></td>
 <td align="right"><b>606</b></td>
-<td align="right">139</td>
+<td align="right">138</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/gabonator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabonator/LA104"><b>gabonator/LA104</b></a><br><sub>LA104 logic analyser alternative firmware and experiments</sub></td>
-<td align="right"><b>601</b></td>
-<td align="right">94</td>
+<td align="right"><b>602</b></td>
+<td align="right">95</td>
 <td>C</td>
 </tr>
 <tr>
@@ -366,23 +366,23 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/mrshu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrshu/github-statuses"><b>mrshu/github-statuses</b></a><br><sub>The &quot;Missing GitHub Status Page&quot; -- a Flat Data attempt at historically documenting GitHub statuses</sub></td>
+<td align="right"><b>583</b></td>
+<td align="right">27</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/darsain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darsain/fpsmeter"><b>darsain/fpsmeter</b></a><br><sub>Sexy, fast, and themable FPS meter.</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><img src="https://github.com/mrshu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrshu/github-statuses"><b>mrshu/github-statuses</b></a><br><sub>The &quot;Missing GitHub Status Page&quot; -- a Flat Data attempt at historically documenting GitHub statuses</sub></td>
-<td align="right"><b>581</b></td>
-<td align="right">27</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">52</td>
 <td><img src="https://github.com/oliver-kriska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliver-kriska/claude-elixir-phoenix"><b>oliver-kriska/claude-elixir-phoenix</b></a><br><sub>Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integrat…</sub></td>
-<td align="right"><b>580</b></td>
-<td align="right">46</td>
+<td align="right"><b>581</b></td>
+<td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>

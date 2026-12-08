@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **712** | 29 Nov 2026 | <a href="../../data/developers/BF.json">JSON</a> |
+| 🟡 Provisional | **712** | 30 Nov 2026 | <a href="../../data/developers/BF.json">JSON</a> |
 
 </div>
 
@@ -443,44 +443,44 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Aziz-dev-disign"><img src="https://avatars.githubusercontent.com/u/61060643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-dev-disign"><b>Abdoul Aziz BANDE</b></a><br><sub>&#64;Aziz-dev-disign</sub></td>
+<td><a href="https://github.com/avatGit"><img src="https://avatars.githubusercontent.com/u/210160304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avatGit"><b>Dan Kafando</b></a><br><sub>&#64;avatGit</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">29</td>
+<td align="right">33</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/Aziz-dev-disign"><img src="https://avatars.githubusercontent.com/u/61060643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-dev-disign"><b>Abdoul Aziz BANDE</b></a><br><sub>&#64;Aziz-dev-disign</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">30</td>
+<td><sub>Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/Zeh-Eox"><img src="https://avatars.githubusercontent.com/u/181515642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeh-Eox"><b>Arnold Jonas CONVOLBO</b></a><br><sub>&#64;Zeh-Eox</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">22</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/syounoussa"><img src="https://avatars.githubusercontent.com/u/70523872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syounoussa"><b>SIDIBE YOUNOUSSA</b></a><br><sub>&#64;syounoussa</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td><sub>Bobo Dioulasso</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/gosse123"><img src="https://avatars.githubusercontent.com/u/139598947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gosse123"><b>Nahounou gosse</b></a><br><sub>&#64;gosse123</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">45</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/ouedraogo-ousmane"><img src="https://avatars.githubusercontent.com/u/79582881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouedraogo-ousmane"><b>Ousmane OUEDRAOGO</b></a><br><sub>&#64;ouedraogo-ousmane</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">33</td>
-<td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/avatGit"><img src="https://avatars.githubusercontent.com/u/210160304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avatGit"><b>Dan Kafando</b></a><br><sub>&#64;avatGit</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">32</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
@@ -520,38 +520,38 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/mareaugustin"><img src="https://avatars.githubusercontent.com/u/148946708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareaugustin"><b>Augustin Maré MILLOGO</b></a><br><sub>&#64;mareaugustin</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">32</td>
-<td><sub>BURKINA FASO</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/jramde"><img src="https://avatars.githubusercontent.com/u/120802223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jramde"><b>Juldas RAMDE</b></a><br><sub>&#64;jramde</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">21</td>
 <td><sub>Burkina Faso, Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Rafik226"><img src="https://avatars.githubusercontent.com/u/130479987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafik226"><b>Oumar Abdoul Rafik Sawadogo</b></a><br><sub>&#64;Rafik226</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">16</td>
 <td><sub>Burkina Faso, Kadiogo, Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/TALLHAMADOU"><img src="https://avatars.githubusercontent.com/u/104475228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TALLHAMADOU"><b>TALL</b></a><br><sub>&#64;TALLHAMADOU</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">15</td>
 <td><sub>Burkina Faso , Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Eff4real"><img src="https://avatars.githubusercontent.com/u/19754488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eff4real"><b>Effren Ouedraogo</b></a><br><sub>&#64;Eff4real</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">193</td>
 <td><sub>Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/mareaugustin"><img src="https://avatars.githubusercontent.com/u/148946708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareaugustin"><b>Augustin Maré MILLOGO</b></a><br><sub>&#64;mareaugustin</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">32</td>
+<td><sub>BURKINA FASO</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -5014,7 +5014,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 712 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 10 of 115 in round 1.
+- **Location discovery:** term 13 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **156** | 29 Nov 2026 | <a href="../../data/developers/AW.json">JSON</a> |
+| 🟡 Provisional | **156** | 30 Nov 2026 | <a href="../../data/developers/AW.json">JSON</a> |
 
 </div>
 
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/hfsyung"><img src="https://avatars.githubusercontent.com/u/25619002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfsyung"><b>hfsyung</b></a><br><sub>&#64;hfsyung</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">206</td>
+<td align="right">208</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
@@ -1122,7 +1122,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 156 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 16 of 20 in round 1.
+- **Location discovery:** term 19 of 20 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

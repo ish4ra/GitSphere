@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **393** | 29 Nov 2026 | <a href="../../data/developers/CU.json">JSON</a> |
+| 🟡 Provisional | **393** | 30 Nov 2026 | <a href="../../data/developers/CU.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/jr20xx"><img src="https://avatars.githubusercontent.com/u/72922477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jr20xx"><b>José Ricardo</b></a><br><sub>&#64;jr20xx</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>390</b></td>
 <td align="right">20</td>
 <td><sub>Cuba</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <td align="right">93</td>
 <td><a href="https://github.com/xcaim04"><img src="https://avatars.githubusercontent.com/u/157396371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcaim04"><b>Carlos Blanco</b></a><br><sub>&#64;xcaim04</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
@@ -681,72 +681,72 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/A4GOD-AMHG"><img src="https://avatars.githubusercontent.com/u/96553784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A4GOD-AMHG"><b>Alexis Manuel Hurtado García</b></a><br><sub>&#64;A4GOD-AMHG</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">34</td>
+<td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/sanjuli14"><img src="https://avatars.githubusercontent.com/u/176976856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjuli14"><b>Julio Cesar García García</b></a><br><sub>&#64;sanjuli14</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">34</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Arlan00101"><img src="https://avatars.githubusercontent.com/u/101346062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arlan00101"><b>Arlan</b></a><br><sub>&#64;Arlan00101</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">31</td>
 <td><sub>Holguín, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/CfM47"><img src="https://avatars.githubusercontent.com/u/127993286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CfM47"><b>Jossué Arteche Muñoz</b></a><br><sub>&#64;CfM47</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">30</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/MazMorrDev"><img src="https://avatars.githubusercontent.com/u/122071151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MazMorrDev"><b>Marco Antonio Romero Albanez</b></a><br><sub>&#64;MazMorrDev</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">26</td>
 <td><sub>Cárdenas, Matanzas, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/KITEG21"><img src="https://avatars.githubusercontent.com/u/150097269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KITEG21"><b>Gabriel Esteban Rodríguez Delgado</b></a><br><sub>&#64;KITEG21</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">22</td>
 <td><sub>La Habana, CUba</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/Walkercito"><img src="https://avatars.githubusercontent.com/u/98364425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Walkercito"><b>Walkercito</b></a><br><sub>&#64;Walkercito</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">20</td>
 <td><sub>🌍 Coding from Cienfuegos, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/pedrydev"><img src="https://avatars.githubusercontent.com/u/54073823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrydev"><b>Pedro Velázquez Borrero</b></a><br><sub>&#64;pedrydev</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">14</td>
 <td><sub>Habana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/dmguezjaviersnet"><img src="https://avatars.githubusercontent.com/u/54940830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmguezjaviersnet"><b>Javier Domínguez</b></a><br><sub>&#64;dmguezjaviersnet</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/Mistixx"><img src="https://avatars.githubusercontent.com/u/47088016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mistixx"><b>MistiX</b></a><br><sub>&#64;Mistixx</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/A4GOD-AMHG"><img src="https://avatars.githubusercontent.com/u/96553784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A4GOD-AMHG"><b>Alexis Manuel Hurtado García</b></a><br><sub>&#64;A4GOD-AMHG</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">34</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>

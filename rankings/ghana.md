@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **40** | 04 Dec 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **46** | 05 Dec 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/akornor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akornor/playlistor"><b>akornor/playlistor</b></a><br><sub>🎶Apple Music ↔️ Spotify playlist convertor.</sub></td>
-<td align="right"><b>676</b></td>
+<td align="right"><b>675</b></td>
 <td align="right">50</td>
 <td>Python</td>
 </tr>
@@ -87,14 +87,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/finixbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finixbit/elf-parser"><b>finixbit/elf-parser</b></a><br><sub>Lightweight elf binary parser with no external dependencies - Sections, Symbols, Relocations, Segments</sub></td>
-<td align="right"><b>277</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">45</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr"><b>MusheAbdulHakim/Laravel-Smarthr</b></a><br><sub>A complete hr management system developed with the laravel framework.</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">123</td>
 <td>PHP</td>
 </tr>
@@ -301,6 +301,48 @@
 <td align="right">56</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/crazzyghost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crazzyghost/alphavantage-java"><b>crazzyghost/alphavantage-java</b></a><br><sub>Fluent Java wrapper for Alpha Vantage API</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">38</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/creativeambition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creativeambition/React_Portfolio"><b>creativeambition/React&#95;Portfolio</b></a></td>
+<td align="right"><b>98</b></td>
+<td align="right">48</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/Tech-Watt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tech-Watt/YOUTUBE-TUTORIAL-CODES"><b>Tech-Watt/YOUTUBE-TUTORIAL-CODES</b></a><br><sub>How to Use the Repository You can browse the code for each playlist and episode by navigating to the corresponding fold…</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">47</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/mesrenyamedogbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesrenyamedogbe/made-in-ghana"><b>mesrenyamedogbe/made-in-ghana</b></a><br><sub>A curated awesome list of tech folks, resources, communities and more by Ghanaians.</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">39</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/noelzappy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noelzappy/chatgpt-whatsapp"><b>noelzappy/chatgpt-whatsapp</b></a><br><sub>A simple WhatsApp bot that uses OpenAI&#39;s ChatGPT to respond to user inputs. Includes a cron to enable ChatGPT to send m…</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">36</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/thecodealer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodealer/vue-panzoom"><b>thecodealer/vue-panzoom</b></a><br><sub>Vue plugin to zoom/pan dom elements</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">19</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -309,8 +351,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 102 stars; 40 attributed candidates are tracked.
-- 56 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 96 stars; 46 attributed candidates are tracked.
+- 50 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

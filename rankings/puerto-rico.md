@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **63** | 04 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **64** | 05 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/elving.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elving/swag"><b>elving/swag</b></a><br><sub>Swag is a growing collection of helpers for handlebars templates.</sub></td>
-<td align="right"><b>672</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">71</td>
 <td>CoffeeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Cuperino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cuperino/QPrompt-Teleprompter"><b>Cuperino/QPrompt-Teleprompter</b></a><br><sub>Teleprompter software for all video creators. Built with ease of use, productivity, control accuracy, and smooth perfor…</sub></td>
-<td align="right"><b>627</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">63</td>
 <td>QML</td>
 </tr>
@@ -462,6 +462,13 @@
 <td align="right">9</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/jsonbeans"><b>EsotericSoftware/jsonbeans</b></a><br><sub>Java object graphs, to and from JSON automatically</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">29</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -470,7 +477,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 102 stars; 63 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 98 stars; 64 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

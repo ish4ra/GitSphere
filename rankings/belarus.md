@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -171,15 +171,15 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/gojuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gojuno/minimock"><b>gojuno/minimock</b></a><br><sub>Powerful mock generation tool for Go programming language</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>753</b></td>
 <td align="right">49</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
-<td align="right"><b>714</b></td>
-<td align="right">60</td>
+<td align="right"><b>720</b></td>
+<td align="right">63</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Bayselonarrend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayselonarrend/OpenIntegrations"><b>Bayselonarrend/OpenIntegrations</b></a><br><sub>Набор инструментов интеграции с популярными сервисами и технологиями для 1С:Предприятие, OneScript и CLI+MCP (Telegram,…</sub></td>
-<td align="right"><b>703</b></td>
+<td align="right"><b>704</b></td>
 <td align="right">85</td>
 <td>1C Enterprise</td>
 </tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Mixaill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mixaill/FakePDB"><b>Mixaill/FakePDB</b></a><br><sub>Tool for PDB generation from IDA Pro database</sub></td>
-<td align="right"><b>659</b></td>
+<td align="right"><b>658</b></td>
 <td align="right">98</td>
 <td>C++</td>
 </tr>
@@ -367,28 +367,28 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/beatportdl"><b>unspok3n/beatportdl</b></a><br><sub>Beatport &amp; Beatsource downloader (FLAC, AAC)</sub></td>
-<td align="right"><b>277</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">65</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/github-contributions"><b>BEPb/github-contributions</b></a><br><sub>If you want to beautify your GitHub activity history</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/npupko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npupko/awesome-helix"><b>npupko/awesome-helix</b></a><br><sub>A curated list of awesome Helix editor resources, plugins, themes, and tools.</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>267</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/LBox"><b>Lolendor/LBox</b></a><br><sub>A native iOS repository manager and downloader offering seamless integration with LiveContainer. Browse public sources,…</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">20</td>
 <td>Swift</td>
 </tr>
@@ -653,10 +653,10 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/androidbroadcast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/androidbroadcast/Android-Notification-DSL"><b>androidbroadcast/Android-Notification-DSL</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
 <td align="right"><b>162</b></td>
-<td align="right">5</td>
-<td>Kotlin</td>
+<td align="right">16</td>
+<td>ASL</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -674,10 +674,10 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">16</td>
-<td>ASL</td>
+<td><img src="https://github.com/androidbroadcast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/androidbroadcast/Android-Notification-DSL"><b>androidbroadcast/Android-Notification-DSL</b></a> <sub>archived</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">4</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 138 attributed candidates are tracked.
-- 86 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 154 stars; 144 attributed candidates are tracked.
+- 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

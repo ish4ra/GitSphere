@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **415** | 29 Nov 2026 | <a href="../../data/developers/JM.json">JSON</a> |
+| 🟡 Provisional | **415** | 30 Nov 2026 | <a href="../../data/developers/JM.json">JSON</a> |
 
 </div>
 
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/profConradi"><img src="https://avatars.githubusercontent.com/u/17752153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profConradi"><b>Simone Conradi</b></a><br><sub>&#64;profConradi</sub></td>
 <td align="right"><b>427</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Alps</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **878** | 29 Nov 2026 | <a href="../../data/developers/MV.json">JSON</a> |
+| 🟡 Provisional | **878** | 30 Nov 2026 | <a href="../../data/developers/MV.json">JSON</a> |
 
 </div>
 
@@ -268,31 +268,31 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/ismailshuaau"><img src="https://avatars.githubusercontent.com/u/10438384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismailshuaau"><b>Ismail Shuaau</b></a><br><sub>&#64;ismailshuaau</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">39</td>
+<td><sub>Male&#39;, Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/Anjum9694"><img src="https://avatars.githubusercontent.com/u/31078090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anjum9694"><b>Anjum9694</b></a><br><sub>&#64;Anjum9694</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">38</td>
 <td><sub>Male&#39; Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/dash8x"><img src="https://avatars.githubusercontent.com/u/6671720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dash8x"><b>Arushad Ahmed</b></a><br><sub>&#64;dash8x</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">22</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/wadday"><img src="https://avatars.githubusercontent.com/u/194339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wadday"><b>Wadday hassan</b></a><br><sub>&#64;wadday</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">77</td>
 <td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/ismailshuaau"><img src="https://avatars.githubusercontent.com/u/10438384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismailshuaau"><b>Ismail Shuaau</b></a><br><sub>&#64;ismailshuaau</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">39</td>
-<td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -422,31 +422,31 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/72sevenzy2"><img src="https://avatars.githubusercontent.com/u/226295089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/72sevenzy2"><b>72</b></a><br><sub>&#64;72sevenzy2</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">41</td>
+<td><sub>malé, maldives</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">20</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Wibblist"><img src="https://avatars.githubusercontent.com/u/61879722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wibblist"><b>Ahmed Yaniu Areef</b></a><br><sub>&#64;Wibblist</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/dhivehi"><img src="https://avatars.githubusercontent.com/u/18715293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhivehi"><b>DhivehiMv</b></a><br><sub>&#64;dhivehi</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">103</td>
 <td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/72sevenzy2"><img src="https://avatars.githubusercontent.com/u/226295089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/72sevenzy2"><b>72</b></a><br><sub>&#64;72sevenzy2</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">41</td>
-<td><sub>malé, maldives</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

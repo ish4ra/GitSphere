@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 04 Dec 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **35** | 05 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/logos-apps"><b>ln-dev7/logos-apps</b></a><br><sub>🎨 A free, open collection of 15,000+ clean SVG logos for apps, tools &amp; tech brands.</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">32</td>
 <td>HTML</td>
 </tr>
@@ -157,8 +157,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/Formation-Devops"><b>donaldte/Formation-Devops</b></a><br><sub>Formation DevOps DevOps avec Linux, Shell, Git/GitHub, AWS et CI/CD, Jenkins, Terraform, K8s, Ansible, ArgoCD, Projet,…</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">192</td>
+<td align="right"><b>163</b></td>
+<td align="right">193</td>
 <td>Python</td>
 </tr>
 <tr>

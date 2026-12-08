@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **286** | 29 Nov 2026 | <a href="../../data/developers/TD.json">JSON</a> |
+| 🟡 Provisional | **286** | 30 Nov 2026 | <a href="../../data/developers/TD.json">JSON</a> |
 
 </div>
 
@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/Wusa01"><img src="https://avatars.githubusercontent.com/u/252774550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wusa01"><b>MAHAMAT HAMID</b></a><br><sub>&#64;Wusa01</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>Tchad</sub></td>
 </tr>
 <tr>

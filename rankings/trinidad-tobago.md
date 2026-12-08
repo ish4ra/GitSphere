@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 04 Dec 2026 | <a href="../data/TT.json">JSON</a> |
+| 🟡 Provisional | **32** | 05 Dec 2026 | <a href="../data/TT.json">JSON</a> |
 
 </div>
 
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/pitot"><b>labstack/pitot</b></a><br><sub>Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB.</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
@@ -254,7 +254,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 109 stars; 32 attributed candidates are tracked.
-- 23 multi-repository owners are queued for expansion.
+- 21 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

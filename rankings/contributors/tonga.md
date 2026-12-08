@@ -52,6 +52,15 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/quorvaep-oss"><img src="https://avatars.githubusercontent.com/u/238707471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quorvaep-oss"><b>JP</b></a><br><sub>&#64;quorvaep-oss · 1 followers</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">47</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">33</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/AyumiBotOficial"><img src="https://avatars.githubusercontent.com/u/167991708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AyumiBotOficial"><b>AyumiBotOficial</b></a><br><sub>&#64;AyumiBotOficial · 2 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">89</td>
@@ -60,7 +69,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/JonLiki"><img src="https://avatars.githubusercontent.com/u/132885131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonLiki"><b>Sione Folaumoetu&#39;i Likiliki</b></a><br><sub>&#64;JonLiki · 13 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">45</td>
@@ -69,22 +78,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/staumoepeau"><img src="https://avatars.githubusercontent.com/u/22511666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/staumoepeau"><b>Sione Taumoepeau</b></a><br><sub>&#64;staumoepeau · 7 followers</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">38</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/quorvaep-oss"><img src="https://avatars.githubusercontent.com/u/238707471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quorvaep-oss"><b>JP</b></a><br><sub>&#64;quorvaep-oss · 1 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">7</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">33</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -98,8 +98,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Pace417"><img src="https://avatars.githubusercontent.com/u/181229466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pace417"><b>AH</b></a><br><sub>&#64;Pace417 · 1 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">16</td>
+<td align="right"><b>20</b></td>
+<td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>

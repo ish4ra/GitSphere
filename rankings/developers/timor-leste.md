@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **216** | 29 Nov 2026 | <a href="../../data/developers/TL.json">JSON</a> |
+| 🟡 Provisional | **216** | 30 Nov 2026 | <a href="../../data/developers/TL.json">JSON</a> |
 
 </div>
 
@@ -576,31 +576,31 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/AbereWEB13"><img src="https://avatars.githubusercontent.com/u/173797961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbereWEB13"><b>Salvador Gomes</b></a><br><sub>&#64;AbereWEB13</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">8</td>
+<td><sub>Timor-Leste,Dili,Manleuana</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/blossombuttlamb"><img src="https://avatars.githubusercontent.com/u/183373669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blossombuttlamb"><b>blossombuttlamb</b></a><br><sub>&#64;blossombuttlamb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Oost-Timor (TL)</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/ninokoba91"><img src="https://avatars.githubusercontent.com/u/128244097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ninokoba91"><b>Eugenio Baptista Miguel</b></a><br><sub>&#64;ninokoba91</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/ZeffersonSavio10"><img src="https://avatars.githubusercontent.com/u/114089702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeffersonSavio10"><b>Zefferson Savio Quintas</b></a><br><sub>&#64;ZeffersonSavio10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Timor Leste</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/AbereWEB13"><img src="https://avatars.githubusercontent.com/u/173797961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbereWEB13"><b>Salvador Gomes</b></a><br><sub>&#64;AbereWEB13</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Timor-Leste,Dili,Manleuana</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>

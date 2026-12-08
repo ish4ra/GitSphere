@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **616** | 29 Nov 2026 | <a href="../../data/developers/TM.json">JSON</a> |
+| 🟡 Provisional | **616** | 30 Nov 2026 | <a href="../../data/developers/TM.json">JSON</a> |
 
 </div>
 
@@ -564,7 +564,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/Nephys222"><img src="https://avatars.githubusercontent.com/u/59939839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nephys222"><b>Nephys</b></a><br><sub>&#64;Nephys222</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
@@ -1131,7 +1131,7 @@
 <td align="right">159</td>
 <td><a href="https://github.com/Mekan-developer"><img src="https://avatars.githubusercontent.com/u/120546057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mekan-developer"><b>Mekan Agamyradov</b></a><br><sub>&#64;Mekan-developer</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Turkmenistan, Ashgabat</sub></td>
 </tr>
 <tr>
@@ -1656,7 +1656,7 @@
 <td align="right">234</td>
 <td><a href="https://github.com/focusdev2024"><img src="https://avatars.githubusercontent.com/u/124024132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/focusdev2024"><b>FocusDev</b></a><br><sub>&#64;focusdev2024</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><sub>Turkmenistan, Ashgabat</sub></td>
 </tr>
 <tr>

@@ -5,12 +5,12 @@
 "country": {"code":"BS","name":"Bahamas","slug":"bahamas"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":152,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":86,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":61,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":152,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":85,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":61,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOP3XgwA","name":"poe_overlay","nameWithOwner":"XileHUD/poe_overlay","url":"https://github.com/XileHUD/poe_overlay","description":"XileHUD is an advanced Path of Exile overlay with instant access to modifiers, bases, uniques, crafting currencies, gems, keystones, quest passives, and mercha…","stars":152,"forks":18,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2025-09-26T12:07:10Z","pushedAt":"2026-07-28T23:52:49Z","archived":false,"owner":{"login":"XileHUD","name":"XileHUD","type":"Organization","url":"https://github.com/XileHUD","location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "c54ac4597c6be0c9",
-"updatedAt": "2026-12-07T12:11:36.172Z",
+"contentHash": "1cde046565362011",
+"updatedAt": "2026-12-08T02:38:46.782Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-07T12:11:36.172Z"
+"generatedAt": "2026-12-08T02:38:46.782Z"
 }

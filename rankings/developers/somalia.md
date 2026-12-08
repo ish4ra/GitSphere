@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 29 Nov 2026 | <a href="../../data/developers/SO.json">JSON</a> |
+| 🟡 Provisional | **405** | 30 Nov 2026 | <a href="../../data/developers/SO.json">JSON</a> |
 
 </div>
 
@@ -205,17 +205,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/AflaxCade"><img src="https://avatars.githubusercontent.com/u/116007622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AflaxCade"><b>AFLAH</b></a><br><sub>&#64;AflaxCade</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">58</td>
-<td><sub>Mogadishu-Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/Mohamedali678"><img src="https://avatars.githubusercontent.com/u/88269367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamedali678"><b>Mohamed Ali</b></a><br><sub>&#64;Mohamedali678</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">75</td>
 <td><sub>Mogadishu, Somalia</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/AflaxCade"><img src="https://avatars.githubusercontent.com/u/116007622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AflaxCade"><b>AFLAH</b></a><br><sub>&#64;AflaxCade</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">58</td>
+<td><sub>Mogadishu-Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

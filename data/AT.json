@@ -5,7 +5,7 @@
 "country": {"code":"AT","name":"Austria","slug":"austria"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":2043,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":127,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":148,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":2043,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":148,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOPbFNkw","name":"pi","nameWithOwner":"earendil-works/pi","url":"https://github.com/earendil-works/pi","description":"AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI","stars":125751,"forks":16295,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-08-09T14:03:50Z","pushedAt":"2026-12-05T12:36:34Z","archived":false,"owner":{"login":"earendil-works","name":"Earendil Works","type":"Organization","url":"https://github.com/earendil-works","location":"Austria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxOTE0ODk0OQ==","name":"MPAndroidChart","nameWithOwner":"PhilJay/MPAndroidChart","url":"https://github.com/PhilJay/MPAndroidChart","description":"A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animati…","stars":38183,"forks":8957,"primaryLanguage":"Kotlin","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-04-25T14:29:47Z","pushedAt":"2026-10-09T22:20:14Z","archived":false,"owner":{"login":"PhilJay","name":"Philipp Jahoda","type":"User","url":"https://github.com/PhilJay","location":"Austria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMTQ3NDA2NjQ=","name":"fbs-tutorial","nameWithOwner":"mherrmann/fbs-tutorial","url":"https://github.com/mherrmann/fbs-tutorial","description":"Tutorial for creating Python/Qt GUIs with fbs","stars":2044,"forks":153,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2017-12-19T08:43:43Z","pushedAt":"2021-09-16T14:22:05Z","archived":false,"owner":{"login":"mherrmann","name":"Michael Herrmann","type":"User","url":"https://github.com/mherrmann","location":"Vienna, Austria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk1MTMwNzExOA==","name":"opensheetmusicdisplay","nameWithOwner":"opensheetmusicdisplay/opensheetmusicdisplay","url":"https://github.com/opensheetmusicdisplay/opensheetmusicdisplay","description":"OpenSheetMusicDisplay renders sheet music in MusicXML format in browsers and headless with NodeJS. Based on VexFlow, OSMD is brought to you by PhonicScore.com.","stars":2043,"forks":392,"primaryLanguage":"TypeScript","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2016-02-08T15:47:01Z","pushedAt":"2026-12-02T13:27:09Z","archived":false,"owner":{"login":"opensheetmusicdisplay","name":"Open Sheet Music Display","type":"Organization","url":"https://github.com/opensheetmusicdisplay","location":"Vienna, Austria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "a71826a4b0bd820d",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "e1e7cf860909e17f",
+"updatedAt": "2026-12-08T02:38:46.782Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-08T02:38:46.782Z"
 }

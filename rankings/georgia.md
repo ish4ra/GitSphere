@@ -171,30 +171,30 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/DuckDB.NET"><b>Giorgi/DuckDB.NET</b></a><br><sub>Bindings and ADO.NET Provider for DuckDB</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">97</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EFCore.Visualizer"><b>Giorgi/EFCore.Visualizer</b></a><br><sub>Entity Framework Core queries debugger visualizer for Visual Studio, VS Code, Rider and LINQPad.</sub></td>
+<td align="right"><b>703</b></td>
+<td align="right">23</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/andy-landy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andy-landy/traceback_with_variables"><b>andy-landy/traceback&#95;with&#95;variables</b></a><br><sub>Adds variables to python traceback. Simple, lightweight, controllable. Customize formats and colors. Debug reasons of e…</sub></td>
 <td align="right"><b>702</b></td>
 <td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/laravel-vue-ecommerce"><b>thecodeholic/laravel-vue-ecommerce</b></a><br><sub>E-commerce project with Laravel and Vue.js</sub></td>
 <td align="right"><b>701</b></td>
 <td align="right">211</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EFCore.Visualizer"><b>Giorgi/EFCore.Visualizer</b></a><br><sub>Entity Framework Core queries debugger visualizer for Visual Studio, VS Code, Rider and LINQPad.</sub></td>
-<td align="right"><b>701</b></td>
-<td align="right">23</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -213,14 +213,14 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/themidnightgospel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themidnightgospel/Imposter"><b>themidnightgospel/Imposter</b></a><br><sub>Mocking library with the perfect balance of Performance and Intuitive API</sub></td>
-<td align="right"><b>649</b></td>
+<td align="right"><b>650</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Nikita-Filonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nikita-Filonov/ai-review"><b>Nikita-Filonov/ai-review</b></a><br><sub>🚀 AI-powered code review tool for GitHub, GitLab, Bitbucket Cloud, Bitbucket Server, Azure DevOps and Gitea — built wi…</sub></td>
-<td align="right"><b>621</b></td>
+<td align="right"><b>622</b></td>
 <td align="right">105</td>
 <td>Python</td>
 </tr>
@@ -249,7 +249,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-server"><b>h-mdm/hmdm-server</b></a><br><sub>Mobile Device Management System for Android: web control panel. Manage Android devices, install and update apps, get de…</sub></td>
 <td align="right"><b>574</b></td>
-<td align="right">277</td>
+<td align="right">276</td>
 <td>Java</td>
 </tr>
 <tr>

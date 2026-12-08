@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **53** | 04 Dec 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **56** | 05 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -392,6 +392,27 @@
 <td align="right">23</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/sgermosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgermosen/Spacegame"><b>sgermosen/Spacegame</b></a></td>
+<td align="right"><b>99</b></td>
+<td align="right">79</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/MultilingualPlugin"><b>CrossGeeks/MultilingualPlugin</b></a><br><sub>Multilingual Plugin for Xamarin and Windows</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">37</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/Alexandro521.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexandro521/Tanko"><b>Alexandro521/Tanko</b></a><br><sub>Tanko is a tool for reading and downloading manga from the terminal</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -400,7 +421,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 53 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 97 stars; 56 attributed candidates are tracked.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

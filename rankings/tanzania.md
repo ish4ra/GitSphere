@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 04 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **43** | 05 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/3nock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3nock/OTE"><b>3nock/OTE</b></a> <sub>archived</sub><br><sub>OSINT Template Engine</sub></td>
-<td align="right"><b>580</b></td>
+<td align="right"><b>581</b></td>
 <td align="right">63</td>
 <td>C</td>
 </tr>
@@ -129,14 +129,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/MaarifaMaarifa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaarifaMaarifa/series-troxide"><b>MaarifaMaarifa/series-troxide</b></a><br><sub>A Simple and Modern Series Tracker</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">9</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/MegaJoctan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MegaJoctan/ML5"><b>MegaJoctan/ML5</b></a><br><sub>Machine Learning repository for MQL5</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">92</td>
 <td>MQL5</td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/plandev"><b>NASA-AMMOS/plandev</b></a><br><sub>PlanDev - A software framework for modeling spacecraft.</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">35</td>
 <td>Java</td>
 </tr>
@@ -315,6 +315,13 @@
 <td align="right">28</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/criss-vevo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/criss-vevo/CRISS-AI"><b>criss-vevo/CRISS-AI</b></a><br><sub>ENJOY USING CRISS AI</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">509</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -323,8 +330,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 102 stars; 42 attributed candidates are tracked.
-- 79 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 98 stars; 43 attributed candidates are tracked.
+- 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

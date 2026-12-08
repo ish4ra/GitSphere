@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 04 Dec 2026 | <a href="../data/BO.json">JSON</a> |
+| 🟡 Provisional | **18** | 05 Dec 2026 | <a href="../data/BO.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/carlitux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlitux/deoplete-ternjs"><b>carlitux/deoplete-ternjs</b></a><br><sub>deoplete.nvim source for javascript</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/SergioRibera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioRibera/sss"><b>SergioRibera/sss</b></a><br><sub>SSS (Super ScreenShot): CLI/Lib to take amazing screenshot of code or screen with selector ui and OCR built-in</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/pablonoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pablonoya/awesomewm-configuration"><b>pablonoya/awesomewm-configuration</b></a><br><sub>My personal AwesomeWM configuration</sub></td>
 <td align="right"><b>130</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -140,6 +140,13 @@
 <td align="right">23</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/nicobytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicobytes/interview-full-stack"><b>nicobytes/interview-full-stack</b></a><br><sub>AI Interview Simulator is an web application designed to improve your interview preparation.</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">35</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +155,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 17 attributed candidates are tracked.
-- 33 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 96 stars; 18 attributed candidates are tracked.
+- 15 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

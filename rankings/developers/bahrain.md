@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **397** | 29 Nov 2026 | <a href="../../data/developers/BH.json">JSON</a> |
+| 🟡 Provisional | **397** | 30 Nov 2026 | <a href="../../data/developers/BH.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mufarrah"><img src="https://avatars.githubusercontent.com/u/67714308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mufarrah"><b>A.Rahman Mufarrah</b></a><br><sub>&#64;mufarrah</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">36</td>
 <td><sub>Bahrain</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/aldoyh"><img src="https://avatars.githubusercontent.com/u/5215449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldoyh"><b>Hasan AlDoy</b></a><br><sub>&#64;aldoyh</sub></td>
 <td align="right"><b>90</b></td>
-<td align="right">327</td>
+<td align="right">329</td>
 <td><sub>Al Muharraq, Bahrain</sub></td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/SouvikChoudhury360"><img src="https://avatars.githubusercontent.com/u/72061687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouvikChoudhury360"><b>Souvik Choudhury</b></a><br><sub>&#64;SouvikChoudhury360</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">37</td>
 <td><sub>Manama, Bahrain</sub></td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/akhaled01"><img src="https://avatars.githubusercontent.com/u/138540696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akhaled01"><b>Abdulrahman Idrees</b></a><br><sub>&#64;akhaled01</sub></td>
-<td align="right"><b>42</b></td>
+<td align="right"><b>43</b></td>
 <td align="right">42</td>
 <td><sub>Manama, Bahrain</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/haqbany"><img src="https://avatars.githubusercontent.com/u/20121451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haqbany"><b>Rashid Al Haqbany</b></a><br><sub>&#64;haqbany</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>

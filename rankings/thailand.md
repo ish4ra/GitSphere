@@ -584,8 +584,8 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/dendritic"><b>mightyiam/dendritic</b></a><br><sub>A Nixpkgs module system usage pattern</sub></td>
-<td align="right"><b>688</b></td>
-<td align="right">15</td>
+<td align="right"><b>690</b></td>
+<td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
@@ -598,14 +598,14 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/bongtrop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bongtrop/hbctool"><b>bongtrop/hbctool</b></a><br><sub>Hermes Bytecode Reverse Engineering Tool (Assemble/Disassemble Hermes Bytecode)</sub></td>
-<td align="right"><b>651</b></td>
+<td align="right"><b>653</b></td>
 <td align="right">103</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/DevL0rd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevL0rd/SkyNX"><b>DevL0rd/SkyNX</b></a><br><sub>Stream your PC games to your Nintendo Switch without Android!</sub></td>
-<td align="right"><b>646</b></td>
+<td align="right"><b>647</b></td>
 <td align="right">46</td>
 <td>C</td>
 </tr>
@@ -633,8 +633,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/vkruglikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vkruglikov/react-telegram-web-app"><b>vkruglikov/react-telegram-web-app</b></a> <sub>archived</sub><br><sub>React components for Telegram Mini Apps</sub></td>
-<td align="right"><b>612</b></td>
-<td align="right">73</td>
+<td align="right"><b>613</b></td>
+<td align="right">72</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -647,7 +647,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/zdk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zdk/lowfat"><b>zdk/lowfat</b></a><br><sub>lowfat - slim your command output. strips noise, saves tokens.</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
@@ -683,7 +683,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/jomei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomei/notionapi"><b>jomei/notionapi</b></a><br><sub>A Notion API SDK, written in Golang</sub></td>
 <td align="right"><b>573</b></td>
-<td align="right">85</td>
+<td align="right">84</td>
 <td>Go</td>
 </tr>
 <tr>

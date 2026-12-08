@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 04 Dec 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **29** | 05 Dec 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-harness"><b>ericrisco/rsc-harness</b></a><br><sub>Your agent invents things because it has no memory, and can&#39;t touch your database because it has no arms. rsc is the me…</sub></td>
-<td align="right"><b>707</b></td>
-<td align="right">97</td>
+<td align="right"><b>718</b></td>
+<td align="right">99</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -121,17 +121,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
+<td align="right"><b>294</b></td>
+<td align="right">38</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/loixlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loixlab/gstore-node"><b>loixlab/gstore-node</b></a><br><sub>Google Datastore Entities Modeling for Node.js</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">38</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -217,6 +217,13 @@
 <td align="right">61</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/hedgehog"><b>Cinderella-Man/hedgehog</b></a><br><sub>Source code for the &quot;Hands-on Elixir &amp; OTP: Cryptocurrency Trading Bot&quot; course</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">18</td>
+<td>Elixir</td>
+</tr>
 </tbody>
 </table>
 
@@ -225,9 +232,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 101 stars; 28 attributed candidates are tracked.
-- 22 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 23 in round 1.
+- **Cutoff:** the last listed repository has 97 stars; 29 attributed candidates are tracked.
+- 20 multi-repository owners are queued for expansion.
+- **Location discovery:** term 15 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

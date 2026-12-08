@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 04 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **70** | 05 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -108,14 +108,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/btdu"><b>CyberShadow/btdu</b></a><br><sub>sampling disk usage profiler for btrfs</sub></td>
-<td align="right"><b>693</b></td>
+<td align="right"><b>694</b></td>
 <td align="right">11</td>
 <td>D</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/bussin"><b>face-hh/bussin</b></a><br><sub>An esolang in TypeScript, for heaven&#39;s sake.</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/trimcheck"><b>CyberShadow/trimcheck</b></a><br><sub>SSD TRIM check tool for Windows</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">25</td>
 <td>D</td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/imodeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imodeveloper/dskit"><b>imodeveloper/dskit</b></a><br><sub>A design system with a collection of reusable components, guided by clear standards, that can be assembled together to…</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">24</td>
 <td>Swift</td>
 </tr>
@@ -380,17 +380,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/subterfuge"><b>face-hh/subterfuge</b></a><br><sub>A CLI tool designed to gamify your TypeScript learning.</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">17</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/DustMite"><b>CyberShadow/DustMite</b></a><br><sub>General-purpose data reduction tool</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">19</td>
 <td>D</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/subterfuge"><b>face-hh/subterfuge</b></a><br><sub>A CLI tool designed to gamify your TypeScript learning.</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">17</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -504,6 +504,13 @@
 <td align="right">6</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/mikecoj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikecoj/MCDatepicker"><b>mikecoj/MCDatepicker</b></a><br><sub>A vanilla JavaScript Datepicker</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">20</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -512,7 +519,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 100 stars; 69 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 99 stars; 70 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

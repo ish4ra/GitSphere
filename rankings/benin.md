@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 04 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
+| 🟡 Provisional | **22** | 05 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
 
 </div>
 
@@ -168,6 +168,13 @@
 <td align="right">22</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/kevindegila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevindegila/data-analyst"><b>kevindegila/data-analyst</b></a><br><sub>Bootcamp Data Analyst avec Python: Des bases de Python à l&#39;analyse et visualisation de données pour l&#39;extraction de con…</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">82</td>
+<td>Jupyter Notebook</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,7 +183,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 102 stars; 21 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 96 stars; 22 attributed candidates are tracked.
+- 4 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,17 +26,17 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/ferrucci-franco"><img src="https://avatars.githubusercontent.com/u/49470755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferrucci-franco"><b>Franco N. Ferrucci</b></a><br><sub>&#64;ferrucci-franco · 2 followers</sub></td>
-<td align="right"><b>2,138</b></td>
-<td align="right">1,508</td>
-<td align="right">545</td>
+<td align="right"><b>2,303</b></td>
+<td align="right">1,604</td>
+<td align="right">613</td>
 <td align="right">0</td>
-<td align="right">81</td>
+<td align="right">82</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/ono7"><img src="https://avatars.githubusercontent.com/u/20385388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ono7"><b>ono7</b></a><br><sub>&#64;ono7 · 1 followers</sub></td>
-<td align="right"><b>1,745</b></td>
-<td align="right">1,741</td>
+<td align="right"><b>1,633</b></td>
+<td align="right">1,629</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -489,7 +489,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 141 of 144 discovered developers (3 awaiting measurement).
+- **Measured:** 144 of 144 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 17 of 55 in round 1.

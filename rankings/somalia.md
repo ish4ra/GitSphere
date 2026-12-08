@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/NullHooks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullHooks/NullHooks"><b>NullHooks/NullHooks</b></a> <sub>archived</sub><br><sub>Based CS:GO internal cheat</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">28</td>
 <td>C++</td>
 </tr>

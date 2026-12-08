@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **404** | 29 Nov 2026 | <a href="../../data/developers/MU.json">JSON</a> |
+| 🟡 Provisional | **404** | 30 Nov 2026 | <a href="../../data/developers/MU.json">JSON</a> |
 
 </div>
 
@@ -408,58 +408,58 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/codarrenvelvindron"><img src="https://avatars.githubusercontent.com/u/4686416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codarrenvelvindron"><b>Codarren Velvindron</b></a><br><sub>&#64;codarrenvelvindron</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">53</td>
-<td><sub>Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/vandriodd"><img src="https://avatars.githubusercontent.com/u/110431271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vandriodd"><b>Luz Saavedra</b></a><br><sub>&#64;vandriodd</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">52</td>
 <td><sub>Port Louis, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/512banque"><img src="https://avatars.githubusercontent.com/u/3962578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/512banque"><b>Kevin Richard</b></a><br><sub>&#64;512banque</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">29</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/wakhay"><img src="https://avatars.githubusercontent.com/u/207004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wakhay"><b>Khayrattee Wasseem</b></a><br><sub>&#64;wakhay</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">13</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Dilane-Kamga"><img src="https://avatars.githubusercontent.com/u/67242777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dilane-Kamga"><b>Dilane</b></a><br><sub>&#64;Dilane-Kamga</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">52</td>
 <td><sub>Flic en Flac, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Saamiyah"><img src="https://avatars.githubusercontent.com/u/7201256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saamiyah"><b>Saamiyah</b></a><br><sub>&#64;Saamiyah</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">44</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/astroseger"><img src="https://avatars.githubusercontent.com/u/3442052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astroseger"><b>Sergey Rodionov</b></a><br><sub>&#64;astroseger</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">30</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Sunhaloo"><img src="https://avatars.githubusercontent.com/u/81152771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sunhaloo"><b>SUNHALOO Shehzaad</b></a><br><sub>&#64;Sunhaloo</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">22</td>
+<td><sub>Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/codarrenvelvindron"><img src="https://avatars.githubusercontent.com/u/4686416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codarrenvelvindron"><b>Codarren Velvindron</b></a><br><sub>&#64;codarrenvelvindron</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">53</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>

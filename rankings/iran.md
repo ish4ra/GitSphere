@@ -283,14 +283,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/icubaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icubaby/SideRail"><b>icubaby/SideRail</b></a><br><sub>Bold control panel for your server, one-click deploy on Railway</sub></td>
-<td align="right"><b>600</b></td>
-<td align="right">1,592</td>
+<td align="right"><b>603</b></td>
+<td align="right">1,593</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/mavinoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mavinoo/laravelBatch"><b>mavinoo/laravelBatch</b></a><br><sub>insert batch and update batch in laravel</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">124</td>
 <td>PHP</td>
 </tr>

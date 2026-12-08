@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **676** | 29 Nov 2026 | <a href="../../data/developers/HT.json">JSON</a> |
+| 🟡 Provisional | **676** | 30 Nov 2026 | <a href="../../data/developers/HT.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/DEVPRIMIS"><img src="https://avatars.githubusercontent.com/u/210495525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEVPRIMIS"><b>DsPrimis</b></a><br><sub>&#64;DEVPRIMIS</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>315</b></td>
 <td align="right">5</td>
 <td><sub>Port-de-Paix</sub></td>
 </tr>
@@ -1411,7 +1411,7 @@
 <td align="right">199</td>
 <td><a href="https://github.com/Devfritz"><img src="https://avatars.githubusercontent.com/u/50135831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Devfritz"><b>Fritz Gerlin Senat</b></a><br><sub>&#64;Devfritz</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>

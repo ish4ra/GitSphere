@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 30 Nov 2026 | <a href="../../data/contributors/JE.json">JSON</a> |
+| 🟡 Provisional | **19** | 01 Dec 2026 | <a href="../../data/contributors/JE.json">JSON</a> |
 
 </div>
 
@@ -35,7 +35,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje · 766 followers</sub></td>
-<td align="right"><b>707</b></td>
+<td align="right"><b>706</b></td>
 <td align="right">692</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -61,21 +61,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/markjfine"><img src="https://avatars.githubusercontent.com/u/28349323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markjfine"><b>markjfine</b></a><br><sub>&#64;markjfine · 8 followers</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">27</td>
+<td align="right">5</td>
+<td align="right">3</td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/acewave"><img src="https://avatars.githubusercontent.com/u/9142943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acewave"><b>acewave</b></a><br><sub>&#64;acewave · 0 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">42</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">6</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/markjfine"><img src="https://avatars.githubusercontent.com/u/28349323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markjfine"><b>markjfine</b></a><br><sub>&#64;markjfine · 8 followers</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">24</td>
-<td align="right">4</td>
-<td align="right">3</td>
-<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">7</td>

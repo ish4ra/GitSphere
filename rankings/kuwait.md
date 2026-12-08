@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 04 Dec 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **45** | 05 Dec 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -240,17 +240,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">9</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/FastQL"><b>obytes/FastQL</b></a> <sub>archived</sub><br><sub>⚙️ Full stack, Modern Web Application Generator. ✨ Using FastAPI, GraphQL, PostgreSQL as database, Docker, automatic HT…</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">20</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">9</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -329,6 +329,13 @@
 <td align="right">25</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/MaaSTaaR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaaSTaaR/SSFS"><b>MaaSTaaR/SSFS</b></a><br><sub>Simple &amp; Stupid Filesystem (Using FUSE)</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">36</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -337,7 +344,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 102 stars; 44 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 97 stars; 45 attributed candidates are tracked.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

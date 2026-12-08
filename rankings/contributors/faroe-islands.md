@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **56** | 22 Nov 2026 | <a href="../../data/contributors/FO.json">JSON</a> |
+| 🟠 Stale | **56** | 23 Nov 2026 | <a href="../../data/contributors/FO.json">JSON</a> |
 
 </div>
 
@@ -224,29 +224,29 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/MiguelCard0so"><img src="https://avatars.githubusercontent.com/u/131684593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelCard0so"><b>MiguelCard0so</b></a><br><sub>&#64;MiguelCard0so · 6 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">24</td>
+<td align="right"><b>34</b></td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/eydunn"><img src="https://avatars.githubusercontent.com/u/9845199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eydunn"><b>Eyðun Nielsen</b></a><br><sub>&#64;eydunn · 11 followers</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/hansjd"><img src="https://avatars.githubusercontent.com/u/6782043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hansjd"><b>Hans Jákup Danielsen</b></a><br><sub>&#64;hansjd · 1 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">2</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/eydunn"><img src="https://avatars.githubusercontent.com/u/9845199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eydunn"><b>Eyðun Nielsen</b></a><br><sub>&#64;eydunn · 11 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">26</td>

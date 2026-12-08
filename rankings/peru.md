@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/godofredoninja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godofredoninja/Mapache"><b>godofredoninja/Mapache</b></a><br><sub>You can use the theme Mapache for ghost in: Blog - Magazine - Landing page - Personal page - Photographers. and in many…</sub></td>
 <td align="right"><b>638</b></td>
-<td align="right">208</td>
+<td align="right">207</td>
 <td>Handlebars</td>
 </tr>
 <tr>
@@ -303,72 +303,72 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
+<td align="right"><b>364</b></td>
+<td align="right">48</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">10</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/emacs-pe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emacs-pe/docker-tramp.el"><b>emacs-pe/docker-tramp.el</b></a> <sub>archived</sub><br><sub>TRAMP integration for docker containers</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">25</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Frave07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Frave07/Flutter-Delivery-App"><b>Frave07/Flutter-Delivery-App</b></a><br><sub>Delivery APP - Flutter</sub></td>
 <td align="right"><b>337</b></td>
 <td align="right">179</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/rodyuzuriaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark"><b>rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark</b></a><br><sub>StarUML Full License &amp; Exporting Diagrams in High Resolution</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/continuum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/continuum/active_importer"><b>continuum/active&#95;importer</b></a> <sub>archived</sub><br><sub>Define importers that load tabular data from spreadsheets or CSV files into any ActiveRecord-like ORM.</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">19</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/eyllanesc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyllanesc/stackoverflow"><b>eyllanesc/stackoverflow</b></a><br><sub>my answers in Stack Overflow :bowtie: :octocat:</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">297</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/ericktijerou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericktijerou/koleton"><b>ericktijerou/koleton</b></a><br><sub>The easiest library to show skeleton screens in an Android app.</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">28</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Ender-Wang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ender-Wang/EdgeMark"><b>Ender-Wang/EdgeMark</b></a><br><sub>A native macOS side-panel Markdown notes app. Always one edge away.</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">30</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/CodigoCristo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodigoCristo/sublimepatch"><b>CodigoCristo/sublimepatch</b></a><br><sub>Crack para Sublime Text y Merge</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">71</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 9-billion-parameter language model running on a PS4 GPU. Offline.</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">43</td>
 <td>C</td>
 </tr>
 <tr>
@@ -604,17 +604,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/soymichaelpacheco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soymichaelpacheco/flores-amarillas-tres"><b>soymichaelpacheco/flores-amarillas-tres</b></a><br><sub>PROYECTO 2: FLORES AMARILLAS</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">362</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><img src="https://github.com/gerardokaztro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardokaztro/cloudsec-ninja"><b>gerardokaztro/cloudsec-ninja</b></a><br><sub>Become a CloudSecurity Engineer using the AWS Cloud for free. ☁️🔐🥷</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">22</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/soymichaelpacheco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soymichaelpacheco/flores-amarillas-tres"><b>soymichaelpacheco/flores-amarillas-tres</b></a><br><sub>PROYECTO 2: FLORES AMARILLAS</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">362</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 139 stars; 146 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 139 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

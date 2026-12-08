@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/YasserNull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserNull/shappky"><b>YasserNull/shappky</b></a><br><sub>A simple app to boost performance by stopping background apps, relying on Root/Shizuku permissions.</sub></td>
-<td align="right"><b>670</b></td>
+<td align="right"><b>673</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -130,13 +130,13 @@
 <td align="right">16</td>
 <td><img src="https://github.com/yaminncco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaminncco/vue-sidebar-menu"><b>yaminncco/vue-sidebar-menu</b></a><br><sub>A Vue.js Sidebar Menu Component</sub></td>
 <td align="right"><b>667</b></td>
-<td align="right">190</td>
+<td align="right">189</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/codiume.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codiume/orbit"><b>codiume/orbit</b></a><br><sub>Collection of useful integrations &amp; components for the Astro ecosystem. ⭐️ Star to support our work!</sub></td>
-<td align="right"><b>628</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/syvixor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syvixor/skills-icons"><b>syvixor/skills-icons</b></a><br><sub>showcase skills in projects or profiles effortlessly.</sub></td>
 <td align="right"><b>286</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -304,8 +304,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/skuza-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skuza-oss/downhill-revived"><b>skuza-oss/downhill-revived</b></a><br><sub>A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">40</td>
+<td align="right"><b>273</b></td>
+<td align="right">42</td>
 <td>C</td>
 </tr>
 <tr>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/abdoutech19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoutech19/shop-app"><b>abdoutech19/shop-app</b></a><br><sub>A shopping mobile application made with react native for Android.</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">35</td>
 <td>JavaScript</td>
 </tr>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/Adel-Qusay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adel-Qusay/Codeigniter-4-CRUD-generator"><b>Adel-Qusay/Codeigniter-4-CRUD-generator</b></a><br><sub>ADEL CCG is an easy open-source intuitive web app to create AdminLTE4 -Bootstrap 5- dashboards with CRUD operations in…</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">87</td>
+<td align="right">85</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 121 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 113 stars; 124 attributed candidates are tracked.
 - 68 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

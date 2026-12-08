@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **483** | 29 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
+| 🟡 Provisional | **483** | 30 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
 
 </div>
 
@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/demonbell3"><img src="https://avatars.githubusercontent.com/u/243238607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demonbell3"><b>🪓 . 𝓒𝓱𝓪𝓻𝓵𝓸𝓽𝓽𝓮 ⸝⸝ &gt;ᴗ&lt;</b></a><br><sub>&#64;demonbell3</sub></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>374</b></td>
 <td align="right">3</td>
 <td><sub>Hellaverse, Forsaken/DW, CRK or Fnaf ! &#124; 🌈</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Sapsfi"><img src="https://avatars.githubusercontent.com/u/159664792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sapsfi"><b>Sapsfi</b></a><br><sub>&#64;Sapsfi</sub></td>
-<td align="right"><b>340</b></td>
+<td align="right"><b>349</b></td>
 <td align="right">3</td>
 <td><sub>Spanish + Eng ノ mcyt/ DW / jjk /roblox ⠀ ⠀⠀⠀ ⠀⠀…</sub></td>
 </tr>
@@ -128,16 +128,16 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/phr3nzy"><img src="https://avatars.githubusercontent.com/u/16164793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phr3nzy"><b>Osama Adil</b></a><br><sub>&#64;phr3nzy</sub></td>
+<td><a href="https://github.com/Muawia24"><img src="https://avatars.githubusercontent.com/u/121751565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muawia24"><b>Ahmed Muawia</b></a><br><sub>&#64;Muawia24</sub></td>
 <td align="right"><b>88</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Muawia24"><img src="https://avatars.githubusercontent.com/u/121751565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muawia24"><b>Ahmed Muawia</b></a><br><sub>&#64;Muawia24</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">40</td>
+<td><a href="https://github.com/phr3nzy"><img src="https://avatars.githubusercontent.com/u/16164793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phr3nzy"><b>Osama Adil</b></a><br><sub>&#64;phr3nzy</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">39</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
@@ -1150,24 +1150,24 @@
 </tr>
 <tr>
 <td align="right">162</td>
+<td><a href="https://github.com/Alexeidragovich"><img src="https://avatars.githubusercontent.com/u/245873259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexeidragovich"><b>Ahmed El-tayeb</b></a><br><sub>&#64;Alexeidragovich</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">18</td>
+<td><sub>Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">163</td>
 <td><a href="https://github.com/EslamFaroug"><img src="https://avatars.githubusercontent.com/u/63267476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EslamFaroug"><b>Eslam Faroug</b></a><br><sub>&#64;EslamFaroug</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">164</td>
 <td><a href="https://github.com/Ibrahim-Lbib"><img src="https://avatars.githubusercontent.com/u/137198173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibrahim-Lbib"><b>Ibrahim Labib</b></a><br><sub>&#64;Ibrahim-Lbib</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Juba, South - Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">164</td>
-<td><a href="https://github.com/Alexeidragovich"><img src="https://avatars.githubusercontent.com/u/245873259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexeidragovich"><b>Ahmed El-tayeb</b></a><br><sub>&#64;Alexeidragovich</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">15</td>
-<td><sub>Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">165</td>

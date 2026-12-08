@@ -282,17 +282,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/yccheok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yccheok/jstock"><b>yccheok/jstock</b></a><br><sub>JStock is a free stock market software for 28 countries.</sub></td>
+<td align="right"><b>683</b></td>
+<td align="right">352</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/nextjs-dashboard"><b>kitloong/nextjs-dashboard</b></a><br><sub>A Next.JS boilerplate with the famous Open Source Boostrap Admin Template, CoreUI.</sub></td>
 <td align="right"><b>683</b></td>
 <td align="right">240</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/yccheok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yccheok/jstock"><b>yccheok/jstock</b></a><br><sub>JStock is a free stock market software for 28 countries.</sub></td>
-<td align="right"><b>682</b></td>
-<td align="right">352</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -304,14 +304,14 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-Adfree"><b>EXALAB/AnLinux-Adfree</b></a><br><sub>AnLinux, Ad free version.</sub></td>
-<td align="right"><b>632</b></td>
-<td align="right">60</td>
+<td align="right"><b>633</b></td>
+<td align="right">61</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/NightFurySL2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightFurySL2001/CJK-character-count"><b>NightFurySL2001/CJK-character-count</b></a><br><sub>Program that counts the amount of CJK characters based on Unicode ranges and Chinese encoding standards 字体汉字计数软件</sub></td>
-<td align="right"><b>620</b></td>
+<td align="right"><b>621</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
@@ -583,31 +583,31 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS5PKGTool"><b>pearlxcore/PS5PKGTool</b></a><br><sub>A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.</sub></td>
+<td align="right"><b>313</b></td>
+<td align="right">30</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/xiesuichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiesuichao/KLineView"><b>xiesuichao/KLineView</b></a><br><sub>Android股票走势图K线控件</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">72</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/rc-chuah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rc-chuah/Kali-Nethunter-In-Termux"><b>rc-chuah/Kali-Nethunter-In-Termux</b></a> <sub>archived</sub><br><sub>This is a script by which you can install Kali Nethunter (Kali Linux) in your termux application without rooted phone.</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">50</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/platform"><b>orchestral/platform</b></a><br><sub>Orchestra Platform Application Skeleton</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">32</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS5PKGTool"><b>pearlxcore/PS5PKGTool</b></a><br><sub>A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">27</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -640,14 +640,14 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/software-engineering"><b>drshahizan/software-engineering</b></a><br><sub>This course is designed to give students an introduction to an engineering approach in the development of high-quality…</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">84</td>
+<td align="right"><b>288</b></td>
+<td align="right">83</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/rklyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rklyz/MyRice"><b>rklyz/MyRice</b></a><br><sub>:rice: Beras</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">24</td>
 <td>Lua</td>
 </tr>
@@ -669,7 +669,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/zernonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zernonia/madewithsupabase"><b>zernonia/madewithsupabase</b></a><br><sub>A collection of projects made with Supabase – Websites, Mobile Apps, SaaS, Plugins and more!</sub></td>
 <td align="right"><b>284</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -683,7 +683,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/asyraf9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asyraf9/bootstrap-sidebar"><b>asyraf9/bootstrap-sidebar</b></a><br><sub>A responsive sidebar plugin for bootstrap 3. if your menus are too big to fit into a horizontal menubar, or you need to…</sub></td>
 <td align="right"><b>275</b></td>
-<td align="right">70</td>
+<td align="right">69</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -716,10 +716,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/govtechmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/govtechmy/myds"><b>govtechmy/myds</b></a><br><sub>A design system for Malaysian government</sub></td>
+<td><img src="https://github.com/katiehuangx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/katiehuangx/Portfolio-Guide"><b>katiehuangx/Portfolio-Guide</b></a><br><sub>A guide and summary to my projects and case studies.</sub></td>
 <td align="right"><b>268</b></td>
-<td align="right">31</td>
-<td>TypeScript</td>
+<td align="right">100</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **275** | 29 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
+| 🟡 Provisional | **275** | 30 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">289</td>
 <td><sub>Bermuda</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><a href="https://github.com/carlosf"><img src="https://avatars.githubusercontent.com/u/979478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosf"><b>Carlos Ferreira</b></a><br><sub>&#64;carlosf</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">455</td>
+<td align="right">456</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <td align="right">67</td>
 <td><a href="https://github.com/Hamza-ELAKLY"><img src="https://avatars.githubusercontent.com/u/65505094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza-ELAKLY"><b>Hamza-ELAKLY</b></a><br><sub>&#64;Hamza-ELAKLY</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
@@ -1955,7 +1955,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 275 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 15 of 21 in round 1.
+- **Location discovery:** term 18 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

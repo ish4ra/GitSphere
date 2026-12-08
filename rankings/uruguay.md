@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 04 Dec 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/httpdss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/httpdss/collectd-web"><b>httpdss/collectd-web</b></a><br><sub>Modern, customizable web frontend for Collectd. Visualize system metrics through a responsive dashboard, deploy in minu…</sub></td>
 <td align="right"><b>257</b></td>
-<td align="right">73</td>
+<td align="right">72</td>
 <td>Perl</td>
 </tr>
 <tr>
@@ -409,8 +409,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/atarallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atarallo/TECMINT_MONITOR"><b>atarallo/TECMINT&#95;MONITOR</b></a><br><sub>A Shell Script to Monitor Network, Disk Usage, Uptime, Load Average and RAM Usage in Linux. Originally published on htt…</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">148</td>
+<td align="right"><b>252</b></td>
+<td align="right">147</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 139 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 153 stars; 142 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
