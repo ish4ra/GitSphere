@@ -849,17 +849,17 @@
 </tr>
 <tr>
 <td align="right">119</td>
+<td><a href="https://github.com/Malaikamadi"><img src="https://avatars.githubusercontent.com/u/183289995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Malaikamadi"><b>Malaika~madi</b></a><br><sub>&#64;Malaikamadi</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">40</td>
+<td><sub>Freetown, Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">120</td>
 <td><a href="https://github.com/velbon"><img src="https://avatars.githubusercontent.com/u/8957923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/velbon"><b>Gerald Thomas</b></a><br><sub>&#64;velbon</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">39</td>
 <td><sub>Sierra Leone</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/Malaikamadi"><img src="https://avatars.githubusercontent.com/u/183289995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Malaikamadi"><b>Malaika~madi</b></a><br><sub>&#64;Malaikamadi</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">38</td>
-<td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">121</td>

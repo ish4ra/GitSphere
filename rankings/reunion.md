@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 05 Dec 2026 | <a href="../data/RE.json">JSON</a> |
+| 🟡 Provisional | **9** | 05 Dec 2026 | <a href="../data/RE.json">JSON</a> |
 
 </div>
 
@@ -77,6 +77,13 @@
 <td align="right">19</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/jonathan-pyt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathan-pyt/pepite"><b>jonathan-pyt/pepite</b></a><br><sub>Pépite 💎 Extension Chrome d&#39;analyse de biens immobiliers (France) : prix vs marché DVF, analyse IA multi-provider, nég…</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">9</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -85,7 +92,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 100 stars; 8 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 95 stars; 9 attributed candidates are tracked.
 - 76 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

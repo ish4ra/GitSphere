@@ -5,7 +5,7 @@
 "country": {"code":"EG","name":"Egypt","slug":"egypt"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":578,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":578,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":111,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOM_t66Q","name":"Scrapling","nameWithOwner":"D4Vinci/Scrapling","url":"https://github.com/D4Vinci/Scrapling","description":"🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ…","stars":108163,"forks":11395,"primaryLanguage":"Python","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2024-10-13T20:29:53Z","pushedAt":"2026-12-05T19:28:00Z","archived":false,"owner":{"login":"D4Vinci","name":"Karim shoair","type":"User","url":"https://github.com/D4Vinci","location":"Egypt","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk0ODAxMDY3Nw==","name":"Sublist3r","nameWithOwner":"aboul3la/Sublist3r","url":"https://github.com/aboul3la/Sublist3r","description":"Fast subdomains enumeration tool for penetration testers","stars":11108,"forks":2207,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2015-12-15T00:55:25Z","pushedAt":"2024-08-02T00:00:30Z","archived":false,"owner":{"login":"aboul3la","name":"Ahmed Aboul-Ela","type":"User","url":"https://github.com/aboul3la","location":"Egypt","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMDgwNDg3NjE=","name":"References_Books","nameWithOwner":"mkassm/References_Books","url":"https://github.com/mkassm/References_Books","description":"My awseome reference books library","stars":585,"forks":27,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2019-09-12T12:42:27Z","pushedAt":"2026-01-30T16:35:41Z","archived":false,"owner":{"login":"mkassm","name":"Mohamed Kassem","type":"User","url":"https://github.com/mkassm","location":"Egypt, Cairo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-08"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk3MzUzNDAyMw==","name":"DNC-tensorflow","nameWithOwner":"Mostafa-Samir/DNC-tensorflow","url":"https://github.com/Mostafa-Samir/DNC-tensorflow","description":"A TensorFlow implementation of DeepMind's Differential Neural Computers (DNC)","stars":578,"forks":160,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"MIT"},"createdAt":"2016-11-12T05:42:31Z","pushedAt":"2020-01-08T01:24:50Z","archived":false,"owner":{"login":"Mostafa-Samir","name":"Mostafa Samir","type":"User","url":"https://github.com/Mostafa-Samir","location":"Egypt","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "c34e3e5c14a0be3e",
-"updatedAt": "2026-12-08T02:38:46.782Z",
+"contentHash": "0d7d665369ca8434",
+"updatedAt": "2026-12-08T13:52:07.613Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-08T02:38:46.782Z"
+"generatedAt": "2026-12-08T13:52:07.613Z"
 }

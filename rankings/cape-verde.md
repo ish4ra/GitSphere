@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 05 Dec 2026 | <a href="../data/CV.json">JSON</a> |
+| 🟡 Provisional | **24** | 05 Dec 2026 | <a href="../data/CV.json">JSON</a> |
 
 </div>
 
@@ -168,6 +168,27 @@
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/Gonzih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gonzih/crabler"><b>Gonzih/crabler</b></a><br><sub>Web Crawler for Crabs</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">6</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/aakatev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aakatev/three-js-webpack"><b>aakatev/three-js-webpack</b></a><br><sub>Boilerplate for Three JS project</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">23</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/oskitone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oskitone/poly555"><b>oskitone/poly555</b></a><br><sub>The POLY555 is a polyphonic, analog, square wave synth based on the 555 timer chip.</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">8</td>
+<td>OpenSCAD</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,9 +197,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 99 stars; 21 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 93 stars; 24 attributed candidates are tracked.
 - 74 multi-repository owners are queued for expansion.
-- **Location discovery:** term 14 of 120 in round 1.
+- **Location discovery:** term 17 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

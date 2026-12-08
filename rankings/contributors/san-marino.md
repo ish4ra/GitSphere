@@ -53,8 +53,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/simorina"><img src="https://avatars.githubusercontent.com/u/44091399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simorina"><b>Simone Rinaldi</b></a><br><sub>&#64;simorina · 14 followers</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">404</td>
+<td align="right"><b>458</b></td>
+<td align="right">453</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -62,8 +62,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/simooooone"><img src="https://avatars.githubusercontent.com/u/926141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simooooone"><b>Simos</b></a><br><sub>&#64;simooooone · 6 followers</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">284</td>
+<td align="right"><b>305</b></td>
+<td align="right">305</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -71,7 +71,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Matt2309"><img src="https://avatars.githubusercontent.com/u/32431933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matt2309"><b>Mattia Mularoni</b></a><br><sub>&#64;Matt2309 · 0 followers</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">245</td>
 <td align="right">1</td>
 <td align="right">2</td>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/elena-sarti"><img src="https://avatars.githubusercontent.com/u/233401460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elena-sarti"><b>Elena Sarti</b></a><br><sub>&#64;elena-sarti · 2 followers</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">177</td>
+<td align="right"><b>215</b></td>
+<td align="right">188</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>

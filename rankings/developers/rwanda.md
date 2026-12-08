@@ -178,8 +178,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/PATRICKNDIZEYE"><img src="https://avatars.githubusercontent.com/u/116964464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PATRICKNDIZEYE"><b>PATRICKNDIZEYE</b></a><br><sub>&#64;PATRICKNDIZEYE</sub></td>
-<td align="right"><b>277</b></td>
-<td align="right">74</td>
+<td align="right"><b>275</b></td>
+<td align="right">79</td>
 <td><sub>rwanda</sub></td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"TN","name":"Tunisia","slug":"tunisia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":111,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":66,"candidates":116,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":154,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":111,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":66,"candidates":119,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":154,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOK_MChg","name":"RyTuneX","nameWithOwner":"rayenghanmi/RyTuneX","url":"https://github.com/rayenghanmi/RyTuneX","description":"RyTuneX is an advanced system tuning engine built with WinUI 3 and .NET, designed to debloat, optimize, and maximize performance on Windows 10 and 11.","stars":5673,"forks":187,"primaryLanguage":"C#","license":{"spdxId":"AGPL-3.0"},"createdAt":"2023-12-30T17:41:41Z","pushedAt":"2026-10-21T22:15:40Z","archived":false,"owner":{"login":"rayenghanmi","name":"Rayen Ghanmi","type":"User","url":"https://github.com/rayenghanmi","location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDOPdMhcA","name":"lazyssh","nameWithOwner":"Adembc/lazyssh","url":"https://github.com/Adembc/lazyssh","description":"A terminal-based SSH manager inspired by lazydocker and k9s - Written in go","stars":4033,"forks":162,"primaryLanguage":"Go","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-08-13T09:33:09Z","pushedAt":"2025-10-09T20:37:29Z","archived":false,"owner":{"login":"Adembc","name":"Adem Baccara","type":"User","url":"https://github.com/Adembc","location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNTAxMzc5MDQ=","name":"forredditors","nameWithOwner":"ennouri0maak/forredditors","url":"https://github.com/ennouri0maak/forredditors","description":"the project that 1.9k redditors reclamed me to do, everything on the txt file","stars":112,"forks":21,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2021-03-21T22:39:31Z","pushedAt":"2025-01-10T23:17:47Z","archived":false,"owner":{"login":"ennouri0maak","name":"Med amine Ennouri","type":"User","url":"https://github.com/ennouri0maak","location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzMjEzODU2","name":"AliDatatableBundle","nameWithOwner":"AliHichem/AliDatatableBundle","url":"https://github.com/AliHichem/AliDatatableBundle","description":"Symfony2 Ajax Datagrid Bundle for doctrine2 entities","stars":111,"forks":68,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2012-01-19T00:16:25Z","pushedAt":"2022-12-07T14:22:59Z","archived":true,"owner":{"login":"AliHichem","name":"ali hichem","type":"User","url":"https://github.com/AliHichem","location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "5eeb058e58a4f9b1",
-"updatedAt": "2026-12-08T02:38:46.782Z",
+"contentHash": "f680996c58479acd",
+"updatedAt": "2026-12-08T13:52:07.613Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-08T02:38:46.782Z"
+"generatedAt": "2026-12-08T13:52:07.613Z"
 }

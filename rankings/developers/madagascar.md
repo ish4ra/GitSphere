@@ -72,22 +72,22 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/lahatra3"><img src="https://avatars.githubusercontent.com/u/89080737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahatra3"><b>Lahatra Anjara RAVELONARIVO</b></a><br><sub>&#64;lahatra3</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">117</td>
-<td><sub>Madagascar-Antananarivo</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/julkwel"><img src="https://avatars.githubusercontent.com/u/30557565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julkwel"><b>Julien Rajerison</b></a><br><sub>&#64;julkwel</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">99</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
+<td align="right">9</td>
+<td><a href="https://github.com/lahatra3"><img src="https://avatars.githubusercontent.com/u/89080737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahatra3"><b>Lahatra Anjara RAVELONARIVO</b></a><br><sub>&#64;lahatra3</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">117</td>
+<td><sub>Madagascar-Antananarivo</sub></td>
+</tr>
+<tr>
 <td align="right">10</td>
 <td><a href="https://github.com/TsitouhRanjafy"><img src="https://avatars.githubusercontent.com/u/133124263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsitouhRanjafy"><b>Tsitohaina</b></a><br><sub>&#64;TsitouhRanjafy</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">48</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -954,17 +954,17 @@
 </tr>
 <tr>
 <td align="right">134</td>
+<td><a href="https://github.com/root-andry"><img src="https://avatars.githubusercontent.com/u/62354200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/root-andry"><b>roOt-andry</b></a><br><sub>&#64;root-andry</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">21</td>
+<td><sub>Ambohidratrimo / Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">135</td>
 <td><a href="https://github.com/HarentsoaNOTOAVINA"><img src="https://avatars.githubusercontent.com/u/9460184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HarentsoaNOTOAVINA"><b>ANJARANOTOAVINA Harentsoa Mahery</b></a><br><sub>&#64;HarentsoaNOTOAVINA</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">20</td>
 <td><sub>Antananarivo, MADAGASCAR</sub></td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/root-andry"><img src="https://avatars.githubusercontent.com/u/62354200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/root-andry"><b>roOt-andry</b></a><br><sub>&#64;root-andry</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">20</td>
-<td><sub>Ambohidratrimo / Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">136</td>
@@ -2067,14 +2067,14 @@
 </tr>
 <tr>
 <td align="right">293</td>
-<td><a href="https://github.com/mblitmanager"><img src="https://avatars.githubusercontent.com/u/201953015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mblitmanager"><b>MBL It Manager</b></a><br><sub>&#64;mblitmanager</sub></td>
+<td><a href="https://github.com/Rjvfelix"><img src="https://avatars.githubusercontent.com/u/17922401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rjvfelix"><b>Rjvfelix</b></a><br><sub>&#64;Rjvfelix</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">294</td>
-<td><a href="https://github.com/Rjvfelix"><img src="https://avatars.githubusercontent.com/u/17922401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rjvfelix"><b>Rjvfelix</b></a><br><sub>&#64;Rjvfelix</sub></td>
+<td><a href="https://github.com/mblitmanager"><img src="https://avatars.githubusercontent.com/u/201953015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mblitmanager"><b>MBL It Manager</b></a><br><sub>&#64;mblitmanager</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>Madagascar</sub></td>

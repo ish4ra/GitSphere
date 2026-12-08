@@ -6,9 +6,9 @@
 "terms": {"count":112,"fingerprint":"112:d2dbd9f9"},
 "termIndex": 4,
 "specIndex": 1,
-"active": {"term":"Congo-Kinshasa","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-05T19:33:21.964Z","stats":{"pages":3}},
+"active": {"term":"Congo-Kinshasa","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-05T19:33:21.964Z","stats":{"pages":9}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":36,"pages":36,"accounts":1507},
+"stats": {"requests":42,"pages":42,"accounts":1807},
 "updatedAt": "2026-12-05T19:33:21.964Z"
 }

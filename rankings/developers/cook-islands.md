@@ -93,17 +93,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/timotick"><img src="https://avatars.githubusercontent.com/u/9239041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timotick"><b>Timoti Tangiruaine</b></a><br><sub>&#64;timotick</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Rarotonga, Cook Islands</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/stoneworkerlopd"><img src="https://avatars.githubusercontent.com/u/183258364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stoneworkerlopd"><b>stoneworkerlopd</b></a><br><sub>&#64;stoneworkerlopd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Cook Islands (CK)</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/timotick"><img src="https://avatars.githubusercontent.com/u/9239041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timotick"><b>Timoti Tangiruaine</b></a><br><sub>&#64;timotick</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Rarotonga, Cook Islands</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -254,7 +254,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 32 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 18 of 29 in round 1.
+- **Location discovery:** term 21 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

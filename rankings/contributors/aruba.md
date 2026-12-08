@@ -62,8 +62,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/alejandraco0109"><img src="https://avatars.githubusercontent.com/u/234026545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandraco0109"><b>alejandraco0109</b></a><br><sub>&#64;alejandraco0109 · 1 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">64</td>
+<td align="right"><b>68</b></td>
+<td align="right">62</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/GeraldR12"><img src="https://avatars.githubusercontent.com/u/62218042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeraldR12"><b>Nathan R</b></a><br><sub>&#64;GeraldR12 · 1 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">51</td>
+<td align="right"><b>62</b></td>
+<td align="right">48</td>
 <td align="right">4</td>
 <td align="right">1</td>
 <td align="right">5</td>
@@ -89,8 +89,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/blonkm"><img src="https://avatars.githubusercontent.com/u/9397116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blonkm"><b>Michiel van der Blonk</b></a><br><sub>&#64;blonkm · 5 followers</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">60</td>
+<td align="right"><b>59</b></td>
+<td align="right">56</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -98,11 +98,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/waterkip"><img src="https://avatars.githubusercontent.com/u/6317502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waterkip"><b>Wesley Schwengle</b></a><br><sub>&#64;waterkip · 18 followers</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">6</td>
 <td align="right">12</td>
 <td align="right">10</td>
-<td align="right">14</td>
+<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">10</td>

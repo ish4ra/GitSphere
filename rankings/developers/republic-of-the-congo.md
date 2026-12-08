@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/OrionWambert"><img src="https://avatars.githubusercontent.com/u/31405783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OrionWambert"><b>Orion WAMBERT</b></a><br><sub>&#64;OrionWambert</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><sub>Brazzaville - Congo</sub></td>
 </tr>
 <tr>
@@ -585,7 +585,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/HACKCHITECTE"><img src="https://avatars.githubusercontent.com/u/186731051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HACKCHITECTE"><b>Providence Serdy NDZODZOUO KIMOUNI</b></a><br><sub>&#64;HACKCHITECTE</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Brazzaville, Congo</sub></td>
 </tr>
 <tr>
@@ -1003,31 +1003,31 @@
 </tr>
 <tr>
 <td align="right">141</td>
+<td><a href="https://github.com/bobntantu"><img src="https://avatars.githubusercontent.com/u/223118553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobntantu"><b>BOB Z NTANTU</b></a><br><sub>&#64;bobntantu</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">6</td>
+<td><sub>Kinshasa, Dem Rep of the Congo</sub></td>
+</tr>
+<tr>
+<td align="right">142</td>
 <td><a href="https://github.com/emmanuelbilombosilaho"><img src="https://avatars.githubusercontent.com/u/271759509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuelbilombosilaho"><b>Emmanuel BILOMBO-SILAHO</b></a><br><sub>&#64;emmanuelbilombosilaho</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>brazzaville, congo république</sub></td>
 </tr>
 <tr>
-<td align="right">142</td>
+<td align="right">143</td>
 <td><a href="https://github.com/evrard-c"><img src="https://avatars.githubusercontent.com/u/23173851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evrard-c"><b>evrard-c</b></a><br><sub>&#64;evrard-c</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Kinshasa, D. R. Congo</sub></td>
 </tr>
 <tr>
-<td align="right">143</td>
+<td align="right">144</td>
 <td><a href="https://github.com/gracefulnes-lag"><img src="https://avatars.githubusercontent.com/u/264639379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gracefulnes-lag"><b>gracefulnes-lag</b></a><br><sub>&#64;gracefulnes-lag</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Republic of the Congo</sub></td>
-</tr>
-<tr>
-<td align="right">144</td>
-<td><a href="https://github.com/bobntantu"><img src="https://avatars.githubusercontent.com/u/223118553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobntantu"><b>BOB Z NTANTU</b></a><br><sub>&#64;bobntantu</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Kinshasa, Dem Rep of the Congo</sub></td>
 </tr>
 <tr>
 <td align="right">145</td>

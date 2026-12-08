@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darula-hpp"><b>Olebogeng Mbedzi</b></a><br><sub>&#64;darula-hpp</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">19</td>
 <td><sub>Gaborone</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/kalungia"><img src="https://avatars.githubusercontent.com/u/85731451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalungia"><b>Abraham Kalungi</b></a><br><sub>&#64;kalungia</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><sub>Botswana, Gaborone</sub></td>
 </tr>
 <tr>

@@ -394,31 +394,31 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/sozo"><b>professorDeveloper/sozo</b></a><br><sub>Sozo focuses on a cinematic mobile experience: fast browsing, clean visuals, smooth playback, and a layout that feels m…</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">16</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/dilshod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilshod/36-choc-key-ortholinear-split"><b>dilshod/36-choc-key-ortholinear-split</b></a><br><sub>36 (choc/kailhx) key ortholinear split keyboard</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/selectel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selectel/yawndb"><b>selectel/yawndb</b></a><br><sub>In-memory circular array database</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">12</td>
 <td>Erlang</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/aislam23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aislam23/links"><b>aislam23/links</b></a><br><sub>Набор самых необходимых программ, сервисов и ссылок для работы. Вы можете дополнять репозиторий полезными ссылками чере…</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">106</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/sozo"><b>professorDeveloper/sozo</b></a><br><sub>Sozo focuses on a cinematic mobile experience: fast browsing, clean visuals, smooth playback, and a layout that feels m…</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">17</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">58</td>

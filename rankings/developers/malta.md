@@ -1066,14 +1066,14 @@
 </tr>
 <tr>
 <td align="right">150</td>
-<td><a href="https://github.com/eldrad294"><img src="https://avatars.githubusercontent.com/u/18676578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eldrad294"><b>Gabriel Sammut</b></a><br><sub>&#64;eldrad294</sub></td>
+<td><a href="https://github.com/Koshux"><img src="https://avatars.githubusercontent.com/u/21141573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koshux"><b>James</b></a><br><sub>&#64;Koshux</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">151</td>
-<td><a href="https://github.com/Koshux"><img src="https://avatars.githubusercontent.com/u/21141573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koshux"><b>James</b></a><br><sub>&#64;Koshux</sub></td>
+<td><a href="https://github.com/eldrad294"><img src="https://avatars.githubusercontent.com/u/18676578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eldrad294"><b>Gabriel Sammut</b></a><br><sub>&#64;eldrad294</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">30</td>
 <td><sub>Malta</sub></td>

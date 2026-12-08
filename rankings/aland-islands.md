@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 05 Dec 2026 | <a href="../data/AX.json">JSON</a> |
+| 🟡 Provisional | **9** | 05 Dec 2026 | <a href="../data/AX.json">JSON</a> |
 
 </div>
 
@@ -77,6 +77,13 @@
 <td align="right">404</td>
 <td>Jinja</td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/hkarlstrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hkarlstrom/openapi-validation-middleware"><b>hkarlstrom/openapi-validation-middleware</b></a><br><sub>PSR-7 and PSR-15 OpenAPI Validation Middleware</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">18</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -85,7 +92,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 116 stars; 8 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 94 stars; 9 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/Mkv-Quicklook"><b>Oil3/Mkv-Quicklook</b></a><br><sub>Update November 3rd 2025: free macOS plugin to play mkv movies in Quick Look Preview.</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>

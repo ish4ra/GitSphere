@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/didierganthier"><img src="https://avatars.githubusercontent.com/u/45739963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/didierganthier"><b>Didier Peran Ganthier</b></a><br><sub>&#64;didierganthier</sub></td>
-<td align="right"><b>265</b></td>
+<td align="right"><b>264</b></td>
 <td align="right">495</td>
 <td><sub>Port-au-prince, Haïti</sub></td>
 </tr>

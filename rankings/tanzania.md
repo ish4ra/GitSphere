@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | 05 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **45** | 05 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -322,6 +322,20 @@
 <td align="right">509</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/ApimorLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApimorLabs/Reluct"><b>ApimorLabs/Reluct</b></a><br><sub>Digital Wellbeing and Productivity Manager</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">12</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/wickerlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wickerlabs/maintenance"><b>wickerlabs/maintenance</b></a><br><sub>A simple maintenance page in a simple docker image.</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">30</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -330,7 +344,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 98 stars; 43 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 94 stars; 45 attributed candidates are tracked.
 - 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

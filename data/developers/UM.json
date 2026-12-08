@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":29,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDOCArewA","login":"IiDxmon","name":"Isolated Island Demon 𓄋","url":"https://github.com/IiDxmon","avatarUrl":"https://avatars.githubusercontent.com/u/134930112?s=80&v=4","followers":90,"publicRepos":1,"location":"Wake Island","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-01"},
+  {"rank":1,"id":"U_kgDOCArewA","login":"IiDxmon","name":"Isolated Island Demon 𓄋","url":"https://github.com/IiDxmon","avatarUrl":"https://avatars.githubusercontent.com/u/134930112?s=80&v=4","followers":90,"publicRepos":1,"location":"Wake Island","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-08"},
   {"rank":2,"id":"MDQ6VXNlcjcyNjE4ODg=","login":"OgJAkFy8","name":"Erik JA","url":"https://github.com/OgJAkFy8","avatarUrl":"https://avatars.githubusercontent.com/u/7261888?s=80&v=4","followers":4,"publicRepos":9,"location":"Navassa Island","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-07"},
   {"rank":3,"id":"U_kgDOBmhfAg","login":"BakingLiberteZ","name":"LibertéZ Baker","url":"https://github.com/BakingLiberteZ","avatarUrl":"https://avatars.githubusercontent.com/u/107503362?s=80&v=4","followers":4,"publicRepos":2,"location":"Baker Island","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-08"},
   {"rank":4,"id":"U_kgDODWplYA","login":"realjarvis69","name":"real_jarvis","url":"https://github.com/realjarvis69","avatarUrl":"https://avatars.githubusercontent.com/u/225076576?s=80&v=4","followers":3,"publicRepos":4,"location":"Jarvis Island","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-08"},
@@ -19,12 +19,12 @@
   {"rank":10,"id":"U_kgDOCt9PBg","login":"sliperrealistics","name":null,"url":"https://github.com/sliperrealistics","avatarUrl":"https://avatars.githubusercontent.com/u/182406918?s=80&v=4","followers":0,"publicRepos":3,"location":"Kleine afgelegen eilanden van de Verenigde Staten (UM)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
   {"rank":11,"id":"MDQ6VXNlcjI2MTM3MjY2","login":"lavada65098","name":"Lavada Jacobson","url":"https://github.com/lavada65098","avatarUrl":"https://avatars.githubusercontent.com/u/26137266?s=80&v=4","followers":0,"publicRepos":1,"location":"United States Minor Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
   {"rank":12,"id":"U_kgDOB6MZtQ","login":"pikaqiu1001","name":"Patrick Rosario","url":"https://github.com/pikaqiu1001","avatarUrl":"https://avatars.githubusercontent.com/u/128129461?s=80&v=4","followers":0,"publicRepos":1,"location":"6096 ,Hans Walks ,Francescoshire ,Arkansas ,United States Minor Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
-  {"rank":13,"id":"U_kgDOCeIugw","login":"RanchoSM","name":"Frederic Avila","url":"https://github.com/RanchoSM","avatarUrl":"https://avatars.githubusercontent.com/u/165817987?s=80&v=4","followers":0,"publicRepos":1,"location":"U.S. Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
+  {"rank":13,"id":"U_kgDOCeIugw","login":"RanchoSM","name":"Frederic Avila","url":"https://github.com/RanchoSM","avatarUrl":"https://avatars.githubusercontent.com/u/165817987?s=80&v=4","followers":0,"publicRepos":1,"location":"U.S. Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
   {"rank":14,"id":"MDQ6VXNlcjIyMzk4MjM5","login":"kaylie30","name":"Schmidt","url":"https://github.com/kaylie30","avatarUrl":"https://avatars.githubusercontent.com/u/22398239?s=80&v=4","followers":0,"publicRepos":0,"location":"United States Minor Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
   {"rank":15,"id":"U_kgDOBdv9yQ","login":"session96706","name":"Jordan S.","url":"https://github.com/session96706","avatarUrl":"https://avatars.githubusercontent.com/u/98303433?s=80&v=4","followers":0,"publicRepos":0,"location":"U.S. Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03"}
 ],
-"contentHash": "87a3eeda452c06e4",
-"updatedAt": "2026-12-08T02:38:46.782Z",
+"contentHash": "f678c2f8050713e0",
+"updatedAt": "2026-12-08T13:52:07.613Z",
 "verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-08T02:38:46.782Z"
+"generatedAt": "2026-12-08T13:52:07.613Z"
 }

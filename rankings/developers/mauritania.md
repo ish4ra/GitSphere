@@ -352,38 +352,38 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/amarjedou1993"><img src="https://avatars.githubusercontent.com/u/31528768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarjedou1993"><b>Amar</b></a><br><sub>&#64;amarjedou1993</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">10</td>
+<td><sub>Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/cheikh-sadbouh"><img src="https://avatars.githubusercontent.com/u/23532672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheikh-sadbouh"><b>J-developer</b></a><br><sub>&#64;cheikh-sadbouh</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/medballa7"><img src="https://avatars.githubusercontent.com/u/106741754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medballa7"><b>Med Balla</b></a><br><sub>&#64;medballa7</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/sidiya-dev"><img src="https://avatars.githubusercontent.com/u/228447209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidiya-dev"><b>Sidiya</b></a><br><sub>&#64;sidiya-dev</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">13</td>
 <td><sub>mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Saleck07"><img src="https://avatars.githubusercontent.com/u/185401166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saleck07"><b>Saleck Med Vadel Ameine</b></a><br><sub>&#64;Saleck07</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td><sub>Nouakchott-Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/amarjedou1993"><img src="https://avatars.githubusercontent.com/u/31528768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarjedou1993"><b>Amar</b></a><br><sub>&#64;amarjedou1993</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">8</td>
-<td><sub>Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>

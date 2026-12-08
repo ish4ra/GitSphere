@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **32** | 23 Nov 2026 | <a href="../../data/contributors/GU.json">JSON</a> |
+| 🟠 Stale | **33** | 23 Nov 2026 | <a href="../../data/contributors/GU.json">JSON</a> |
 
 </div>
 
@@ -304,6 +304,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/JohndeoBulatao"><img src="https://avatars.githubusercontent.com/u/348307619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohndeoBulatao"><b>Johndeo Celorio Bulatao</b></a><br><sub>&#64;JohndeoBulatao · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/Judge671"><img src="https://avatars.githubusercontent.com/u/220466105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Judge671"><b>HANDLE LLC</b></a><br><sub>&#64;Judge671 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -318,7 +327,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 144 of 180 discovered developers (36 awaiting measurement).
+- **Measured:** 149 of 180 discovered developers (31 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 34 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **73** | 05 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **81** | 05 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -532,6 +532,62 @@
 <td align="right">2</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/ElNinjaGaiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories"><b>ElNinjaGaiden/Dapper.DataRepositories</b></a><br><sub>Base structures to implement Data Repository pattern upon Dapper as MicroOrm.</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">31</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/pymt"><b>tito/pymt</b></a> <sub>archived</sub><br><sub>A multitouch python framework</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">30</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/flutter-cinemapedia"><b>Klerith/flutter-cinemapedia</b></a><br><sub>Aplicación de películas de Flutter - Riverpod</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">44</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-mcp"><b>simovilab/infobus-mcp</b></a><br><sub>Model Context Protocol server enabling AI assistants to access transit information through standardized interfaces</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus-app"><b>simovilab/databus-app</b></a><br><sub>Cross-platform mobile application for bus drivers and fleet operators to collect real-time vehicle telemetry and GPS tr…</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/django-app-gtfs"><b>simovilab/django-app-gtfs</b></a><br><sub>Reusable Django application providing GTFS data models, import/export utilities, and validation services</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-cms"><b>simovilab/infobus-cms</b></a><br><sub>Passenger-focused content management platform for creating transit information with scheduled publishing and template m…</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-screens"><b>simovilab/infobus-screens</b></a><br><sub>Digital signage system for displaying real-time transit information</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -540,8 +596,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 98 stars; 73 attributed candidates are tracked.
-- 21 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 93 stars; 81 attributed candidates are tracked.
+- 3 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

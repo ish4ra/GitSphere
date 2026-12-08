@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>523</b></td>
 <td align="right">1</td>
 <td><sub>( ୨୧ ) southpark area or w/ friends</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/frillette"><img src="https://avatars.githubusercontent.com/u/213782635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frillette"><b>ᶠʳⁱˡˡʸ</b></a><br><sub>&#64;frillette</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">0</td>
 <td><sub>𝘔𝘏𝘈 𝘢𝘳𝘦𝘢, 𝘸/ 𝘧𝘳𝘪𝘦𝘯𝘥𝘴, 𝘢𝘯𝘥, 𝘰…</sub></td>
 </tr>
@@ -79,17 +79,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/nortsplant"><img src="https://avatars.githubusercontent.com/u/215615293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nortsplant"><b>﹒florescental</b></a><br><sub>&#64;nortsplant</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">1</td>
+<td><sub>ㅤfound at docks (mainly w/ friends) usually in…</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/starfelltraveler"><img src="https://avatars.githubusercontent.com/u/178031920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starfelltraveler"><b>⑅ ． haruヽzai</b></a><br><sub>&#64;starfelltraveler</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">0</td>
 <td><sub>𓂅 docks・mcyt・gi area・w/ friends</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/nortsplant"><img src="https://avatars.githubusercontent.com/u/215615293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nortsplant"><b>﹒florescental</b></a><br><sub>&#64;nortsplant</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">1</td>
-<td><sub>ㅤfound at docks (mainly w/ friends) usually in…</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -107,17 +107,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/ExpiredBeanz"><img src="https://avatars.githubusercontent.com/u/223079244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExpiredBeanz"><b>todd!!!🐶&#42;. : ･ DNC.</b></a><br><sub>&#64;ExpiredBeanz</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">1</td>
+<td><sub>&#91; ★╭ You will probably find me &#64; kingdom rps so…</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/panoply"><img src="https://avatars.githubusercontent.com/u/7041324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panoply"><b>ΝΙΚΟΛΑΣ</b></a><br><sub>&#64;panoply</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">95</td>
 <td><sub>Stockholm • Amsterdam</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/ExpiredBeanz"><img src="https://avatars.githubusercontent.com/u/223079244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExpiredBeanz"><b>todd!!!😸&#42;. : ･ DNC.</b></a><br><sub>&#64;ExpiredBeanz</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">1</td>
-<td><sub>&#91; ★╭ You will probably find me &#64; kingdom rps so…</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>

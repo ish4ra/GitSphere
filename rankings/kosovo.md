@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/opendatakosovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opendatakosovo/cyrillic-transliteration"><b>opendatakosovo/cyrillic-transliteration</b></a><br><sub>Transliterate Cyrillic script to Latin script and vice versa.</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>

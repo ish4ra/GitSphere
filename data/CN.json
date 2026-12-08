@@ -5,7 +5,7 @@
 "country": {"code":"CN","name":"China","slug":"china"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":30561,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":111,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":30561,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1ODAyODAzOA==","name":"HelloGitHub","nameWithOwner":"521xueweihan/HelloGitHub","url":"https://github.com/521xueweihan/HelloGitHub","description":":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.","stars":193182,"forks":13476,"primaryLanguage":"Python","license":null,"createdAt":"2016-05-04T06:24:11Z","pushedAt":"2026-11-27T12:50:49Z","archived":false,"owner":{"login":"521xueweihan","name":"削微寒","type":"User","url":"https://github.com/521xueweihan","location":"Beijing, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMjM0NTg1NTE=","name":"Python-100-Days","nameWithOwner":"jackfrued/Python-100-Days","url":"https://github.com/jackfrued/Python-100-Days","description":"Python - 100天从新手到大师","stars":188129,"forks":55631,"primaryLanguage":"Jupyter Notebook","license":null,"createdAt":"2018-03-01T16:05:52Z","pushedAt":"2026-07-29T15:18:29Z","archived":false,"owner":{"login":"jackfrued","name":"骆昊","type":"User","url":"https://github.com/jackfrued","location":"Chengdu Sichuan, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk0MjkyMDQ3Nw==","name":"layui","nameWithOwner":"layui/layui","url":"https://github.com/layui/layui","description":"一套遵循浏览器原生态开发模式的 Web UI 组件库。","stars":30602,"forks":7332,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2015-09-22T08:12:03Z","pushedAt":"2026-11-24T09:31:02Z","archived":false,"owner":{"login":"layui","name":"layui","type":"Organization","url":"https://github.com/layui","location":"Hangzhou China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk4MjM1OTkxMA==","name":"Tvlist-awesome-m3u-m3u8","nameWithOwner":"imDazui/Tvlist-awesome-m3u-m3u8","url":"https://github.com/imDazui/Tvlist-awesome-m3u-m3u8","description":"直播源相关资源汇总 📺 💯 IPTV、M3U —— 勤洗手、戴口罩，祝愿所有人百毒不侵","stars":30561,"forks":3486,"primaryLanguage":null,"license":null,"createdAt":"2017-02-18T03:59:25Z","pushedAt":"2025-11-14T10:50:50Z","archived":false,"owner":{"login":"imDazui","name":"Dazui","type":"User","url":"https://github.com/imDazui","location":"Beijing","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "590fe25dbb3df986",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "6ebebcc7322b487e",
+"updatedAt": "2026-12-08T13:52:07.613Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-08T13:52:07.613Z"
 }

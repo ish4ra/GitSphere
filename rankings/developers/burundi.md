@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/joffreynk"><img src="https://avatars.githubusercontent.com/u/68817603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joffreynk"><b>Joffrey NKESHIMANA</b></a><br><sub>&#64;joffreynk</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">114</td>
+<td align="right"><b>31</b></td>
+<td align="right">113</td>
 <td><sub>Bujumbura-BURUNDI</sub></td>
 </tr>
 <tr>
@@ -240,17 +240,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/kiddocoder"><img src="https://avatars.githubusercontent.com/u/160187183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiddocoder"><b>Trésor Ndayikeza</b></a><br><sub>&#64;kiddocoder</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">27</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/AngeFlower"><img src="https://avatars.githubusercontent.com/u/79456539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngeFlower"><b>Ineza Ange Fleurisse</b></a><br><sub>&#64;AngeFlower</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td><sub>Bujumbura-Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/kiddocoder"><img src="https://avatars.githubusercontent.com/u/160187183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiddocoder"><b>Trésor Ndayikeza</b></a><br><sub>&#64;kiddocoder</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">27</td>
+<td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/JoshNzighali"><img src="https://avatars.githubusercontent.com/u/79741804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshNzighali"><b>Nzighali</b></a><br><sub>&#64;JoshNzighali</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>

@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/YaserZarifi"><img src="https://avatars.githubusercontent.com/u/109222371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaserZarifi"><b>Yaser Zarifi</b></a><br><sub>&#64;YaserZarifi</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">62</td>
+<td align="right"><b>316</b></td>
+<td align="right">65</td>
 <td><sub>Kabul</sub></td>
 </tr>
 <tr>

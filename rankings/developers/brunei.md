@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/izdiwho"><img src="https://avatars.githubusercontent.com/u/5587598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izdiwho"><b>Iz</b></a><br><sub>&#64;izdiwho</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">8</td>
 <td><sub>Brunei</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/Qoyyuum"><img src="https://avatars.githubusercontent.com/u/971309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoyyuum"><b>Abdul Qoyyuum</b></a><br><sub>&#64;Qoyyuum</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">142</td>
+<td align="right">143</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
@@ -121,23 +121,23 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/wfspr"><img src="https://avatars.githubusercontent.com/u/25943507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wfspr"><b>wfspr</b></a><br><sub>&#64;wfspr</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">8</td>
-<td><sub>Brunei Darussalam</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/bahit"><img src="https://avatars.githubusercontent.com/u/508511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahit"><b>Bahit Hamid</b></a><br><sub>&#64;bahit</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">22</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/amirulmenjeni"><img src="https://avatars.githubusercontent.com/u/10721152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirulmenjeni"><b>Amirul Menjeni</b></a><br><sub>&#64;amirulmenjeni</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
+<td><sub>Brunei Darussalam</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/wfspr"><img src="https://avatars.githubusercontent.com/u/25943507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wfspr"><b>wfspr</b></a><br><sub>&#64;wfspr</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">8</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>

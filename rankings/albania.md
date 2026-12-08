@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 05 Dec 2026 | <a href="../data/AL.json">JSON</a> |
+| 🟡 Provisional | **33** | 05 Dec 2026 | <a href="../data/AL.json">JSON</a> |
 
 </div>
 
@@ -245,6 +245,13 @@
 <td align="right">14</td>
 <td>Zig</td>
 </tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/Orest-Z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orest-Z/OmniCam"><b>Orest-Z/OmniCam</b></a><br><sub>Use your phone as a webcam on Windows — a virtual camera fed by your phone&#39;s browser over your own Wi-Fi. Nothing to in…</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">9</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -253,7 +260,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 105 stars; 32 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 93 stars; 33 attributed candidates are tracked.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Captain-iiro"><img src="https://avatars.githubusercontent.com/u/104092245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captain-iiro"><b>Captain iiro (Abdourahman)</b></a><br><sub>&#64;Captain-iiro</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">92</td>
+<td align="right"><b>27</b></td>
+<td align="right">93</td>
 <td><sub>Djibouti</sub></td>
 </tr>
 <tr>
@@ -1451,7 +1451,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 203 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 16 of 37 in round 1.
+- **Location discovery:** term 19 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

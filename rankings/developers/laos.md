@@ -1152,14 +1152,14 @@
 <td align="right">162</td>
 <td><a href="https://github.com/maxontorres"><img src="https://avatars.githubusercontent.com/u/228872386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxontorres"><b>Maxon Torres</b></a><br><sub>&#64;maxontorres</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
 <td align="right">163</td>
 <td><a href="https://github.com/Phounn"><img src="https://avatars.githubusercontent.com/u/86190698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phounn"><b>Phounn</b></a><br><sub>&#64;Phounn</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>

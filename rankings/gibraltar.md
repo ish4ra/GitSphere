@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 05 Dec 2026 | <a href="../data/GI.json">JSON</a> |
+| 🟡 Provisional | **29** | 05 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
 
@@ -210,6 +210,20 @@
 <td align="right">49</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/dex-contracts"><b>gnosis/dex-contracts</b></a><br><sub>Smart contracts for the Gnosis Protocol v1</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">36</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/canonical-weth"><b>gnosis/canonical-weth</b></a><br><sub>Canonical WETH package (see https://blog.0xproject.com/canonical-weth-a9aa7d0279dd)</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">82</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -218,7 +232,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 99 stars; 27 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 94 stars; 29 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

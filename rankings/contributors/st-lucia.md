@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **58** | 22 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
+| 🟠 Stale | **61** | 22 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
 
 </div>
 
@@ -511,6 +511,15 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/Uptrendfp"><img src="https://avatars.githubusercontent.com/u/262564093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uptrendfp"><b>uptrendfp</b></a><br><sub>&#64;Uptrendfp · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/BaileyDwyer711"><img src="https://avatars.githubusercontent.com/u/228658464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaileyDwyer711"><b>Bailey Mitchell Dwyer</b></a><br><sub>&#64;BaileyDwyer711 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -519,7 +528,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
+<td><a href="https://github.com/WattLucy"><img src="https://avatars.githubusercontent.com/u/272399631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WattLucy"><b>Lucy Watt</b></a><br><sub>&#64;WattLucy · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/Sjnfrancois"><img src="https://avatars.githubusercontent.com/u/52932247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sjnfrancois"><b>Sigidi Jn Francois</b></a><br><sub>&#64;Sjnfrancois · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -528,7 +546,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><a href="https://github.com/crispinblasse"><img src="https://avatars.githubusercontent.com/u/35371253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crispinblasse"><b>Crispin Blasse</b></a><br><sub>&#64;crispinblasse · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -537,13 +555,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><a href="https://github.com/sakib1646"><img src="https://avatars.githubusercontent.com/u/87639417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakib1646"><b>tanvir</b></a><br><sub>&#64;sakib1646 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/uqjohart"><img src="https://avatars.githubusercontent.com/u/85085437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uqjohart"><b>Joshua Hartmann</b></a><br><sub>&#64;uqjohart · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 </tbody>
 </table>
@@ -552,7 +579,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 131 of 205 discovered developers (74 awaiting measurement).
+- **Measured:** 136 of 205 discovered developers (69 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 15 of 30 in round 1.

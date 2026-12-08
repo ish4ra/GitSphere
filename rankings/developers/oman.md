@@ -627,7 +627,7 @@
 <td align="right">87</td>
 <td><a href="https://github.com/AhmedTheNetCoder"><img src="https://avatars.githubusercontent.com/u/182951581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedTheNetCoder"><b>Ahmed Al-Khaldi</b></a><br><sub>&#64;AhmedTheNetCoder</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>

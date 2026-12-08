@@ -7,10 +7,10 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
 "coverage": {"basis":"partial","cutoffStars":127,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":23,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":20,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOGUpEIQ","name":"WildChickenUniversity","nameWithOwner":"WildChickenUniversity/WildChickenUniversity","url":"https://github.com/WildChickenUniversity/WildChickenUniversity","description":"The official repo for Wild Chicken University","stars":127,"forks":15,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-11-03T16:21:10Z","pushedAt":"2026-10-27T06:23:54Z","archived":false,"owner":{"login":"WildChickenUniversity","name":"Wild Chicken University","type":"Organization","url":"https://github.com/WildChickenUniversity","location":"Heard and McDonald Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
+  {"rank":1,"id":"R_kgDOGUpEIQ","name":"WildChickenUniversity","nameWithOwner":"WildChickenUniversity/WildChickenUniversity","url":"https://github.com/WildChickenUniversity/WildChickenUniversity","description":"The official repo for Wild Chicken University","stars":127,"forks":15,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-11-03T16:21:10Z","pushedAt":"2026-10-27T06:23:54Z","archived":false,"owner":{"login":"WildChickenUniversity","name":"Wild Chicken University","type":"Organization","url":"https://github.com/WildChickenUniversity","location":"Heard and McDonald Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "32240fde2ac250f6",
-"updatedAt": "2026-12-06T11:01:01.050Z",
-"verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-06T11:01:01.050Z"
+"contentHash": "00730d9d0c550e62",
+"updatedAt": "2026-12-08T13:52:07.613Z",
+"verifiedOn": "2026-12-08",
+"generatedAt": "2026-12-08T13:52:07.613Z"
 }

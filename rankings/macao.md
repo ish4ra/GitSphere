@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 05 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **40** | 05 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/HydroSophy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HydroSophy/ToxiMol"><b>HydroSophy/ToxiMol</b></a><br><sub>📄 ACM SIGKDD 2026 Oral</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -294,6 +294,13 @@
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/shanghai-news-insight"><b>HeCC928/shanghai-news-insight</b></a><br><sub>Interactive Shanghai A-share research terminal with DeepSeek agents, evidence-linked news analysis, and a reproducible…</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -302,7 +309,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 99 stars; 39 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 94 stars; 40 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/temuulennibno"><img src="https://avatars.githubusercontent.com/u/111716909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temuulennibno"><b>Temuulen</b></a><br><sub>&#64;temuulennibno</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
@@ -380,170 +380,170 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/theod0154"><img src="https://avatars.githubusercontent.com/u/211312010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theod0154"><b>theod</b></a><br><sub>&#64;theod0154</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">27</td>
-<td><sub>Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/mnkhbldd"><img src="https://avatars.githubusercontent.com/u/136554405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnkhbldd"><b>mnkhbldd</b></a><br><sub>&#64;mnkhbldd</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">26</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Monho12"><img src="https://avatars.githubusercontent.com/u/92088341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Monho12"><b>Monho12</b></a><br><sub>&#64;Monho12</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">26</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/ulziiburend"><img src="https://avatars.githubusercontent.com/u/7325885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulziiburend"><b>Ulziiburen Dojrpurev</b></a><br><sub>&#64;ulziiburend</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">25</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/batdorj-s"><img src="https://avatars.githubusercontent.com/u/215383951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batdorj-s"><b>batdorj</b></a><br><sub>&#64;batdorj-s</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">18</td>
 <td><sub>mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/nyambayar0613"><img src="https://avatars.githubusercontent.com/u/11640765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyambayar0613"><b>Nyambayar</b></a><br><sub>&#64;nyambayar0613</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">17</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/oderdene07"><img src="https://avatars.githubusercontent.com/u/69565961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oderdene07"><b>Od-Erdene</b></a><br><sub>&#64;oderdene07</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">16</td>
 <td><sub>Mongolia, Ulan-Bator</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Nomuundalai119"><img src="https://avatars.githubusercontent.com/u/68609233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nomuundalai119"><b>Nomuundalai Bat-Erdene</b></a><br><sub>&#64;Nomuundalai119</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">15</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/batsoyombo-dev"><img src="https://avatars.githubusercontent.com/u/81015577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batsoyombo-dev"><b>Batsoyombo Khishigbaatar</b></a><br><sub>&#64;batsoyombo-dev</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">14</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/BulganRdn"><img src="https://avatars.githubusercontent.com/u/163758718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BulganRdn"><b>Bulgan-Erdene Altankhuyag</b></a><br><sub>&#64;BulganRdn</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">12</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Amgalan1999"><img src="https://avatars.githubusercontent.com/u/48343569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amgalan1999"><b>Enkh-Amgalan Bayarsaikhan</b></a><br><sub>&#64;Amgalan1999</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">9</td>
 <td><sub>UB Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/makearesolution"><img src="https://avatars.githubusercontent.com/u/38814916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makearesolution"><b>Tuvshinsaikhan</b></a><br><sub>&#64;makearesolution</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">9</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/ankhbold"><img src="https://avatars.githubusercontent.com/u/18606558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ankhbold"><b>B.Ankhbold</b></a><br><sub>&#64;ankhbold</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td><sub>Bayangol District, Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/ulirenge"><img src="https://avatars.githubusercontent.com/u/77294780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulirenge"><b>Enkjargal</b></a><br><sub>&#64;ulirenge</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>Ulaanbaatar,Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/0xallblue0x"><img src="https://avatars.githubusercontent.com/u/136306274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xallblue0x"><b>Allblue</b></a><br><sub>&#64;0xallblue0x</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/signal451"><img src="https://avatars.githubusercontent.com/u/104696355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/signal451"><b>Enkhtugs</b></a><br><sub>&#64;signal451</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/tulga870911"><img src="https://avatars.githubusercontent.com/u/29786557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tulga870911"><b>Erdenetulga Bat</b></a><br><sub>&#64;tulga870911</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/DogFoxX"><img src="https://avatars.githubusercontent.com/u/61309726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DogFoxX"><b>DogFoxX</b></a><br><sub>&#64;DogFoxX</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/b1lguun"><img src="https://avatars.githubusercontent.com/u/79351139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b1lguun"><b>Bilguun Batkhuyag</b></a><br><sub>&#64;b1lguun</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Ulan-Bator, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Lkhagvaa77"><img src="https://avatars.githubusercontent.com/u/47980514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lkhagvaa77"><b>Lkhagva-Ochir</b></a><br><sub>&#64;Lkhagvaa77</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/bbatjargal"><img src="https://avatars.githubusercontent.com/u/7670952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbatjargal"><b>Batjargal Bayarsaikhan</b></a><br><sub>&#64;bbatjargal</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">111</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Syntax404-coder"><img src="https://avatars.githubusercontent.com/u/111761717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syntax404-coder"><b>Domenic Taganahan</b></a><br><sub>&#64;Syntax404-coder</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">57</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/bsunduibazrr"><img src="https://avatars.githubusercontent.com/u/226437018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsunduibazrr"><b>mf</b></a><br><sub>&#64;bsunduibazrr</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">33</td>
 <td><sub>ub, mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/4ngarag"><img src="https://avatars.githubusercontent.com/u/9353972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4ngarag"><b>Angarag Gantumur</b></a><br><sub>&#64;4ngarag</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">29</td>
+<td><sub>Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/theod0154"><img src="https://avatars.githubusercontent.com/u/211312010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theod0154"><b>theod</b></a><br><sub>&#64;theod0154</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">27</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>

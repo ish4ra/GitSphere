@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/jbalbalosa"><img src="https://avatars.githubusercontent.com/u/31784615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbalbalosa"><b>Jeffrey Balbalosa</b></a><br><sub>&#64;jbalbalosa</sub></td>
-<td align="right"><b>16</b></td>
+<td align="right"><b>17</b></td>
 <td align="right">176</td>
 <td><sub>Koror, Palau</sub></td>
 </tr>

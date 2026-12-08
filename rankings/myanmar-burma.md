@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 05 Dec 2026 | <a href="../data/MM.json">JSON</a> |
+| 🟡 Provisional | **31** | 05 Dec 2026 | <a href="../data/MM.json">JSON</a> |
 
 </div>
 
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/delete2SYSTEM"><b>sailay1996/delete2SYSTEM</b></a><br><sub>Weaponizing for Arbitrary Files/Directories Delete bugs to Get NT AUTHORITY\SYSTEM</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">31</td>
 <td>C</td>
 </tr>
@@ -231,6 +231,13 @@
 <td align="right">13</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/phyohtetarkar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phyohtetarkar/tiptap-block-editor"><b>phyohtetarkar/tiptap-block-editor</b></a><br><sub>Notion style AI-powered block editor.</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">16</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -239,7 +246,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 97 stars; 30 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 95 stars; 31 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/antirez"><img src="https://avatars.githubusercontent.com/u/65632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antirez"><b>Salvatore Sanfilippo</b></a><br><sub>&#64;antirez</sub></td>
-<td align="right"><b>32,919</b></td>
+<td align="right"><b>32,923</b></td>
 <td align="right">115</td>
 <td><sub>Catania, Sicily, Italy</sub></td>
 </tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/FiloSottile"><img src="https://avatars.githubusercontent.com/u/1225294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FiloSottile"><b>Filippo Valsorda</b></a><br><sub>&#64;FiloSottile</sub></td>
-<td align="right"><b>9,721</b></td>
+<td align="right"><b>9,723</b></td>
 <td align="right">132</td>
 <td><sub>Rome, Italy</sub></td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mudler"><b>Ettore Di Giacinto</b></a><br><sub>&#64;mudler</sub></td>
-<td align="right"><b>2,656</b></td>
+<td align="right"><b>2,657</b></td>
 <td align="right">309</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Rinnegatamante"><img src="https://avatars.githubusercontent.com/u/9152710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rinnegatamante"><b>Alessio Tosto</b></a><br><sub>&#64;Rinnegatamante</sub></td>
-<td align="right"><b>1,761</b></td>
+<td align="right"><b>1,766</b></td>
 <td align="right">393</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/as-cii"><img src="https://avatars.githubusercontent.com/u/482957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/as-cii"><b>Antonio Scandurra</b></a><br><sub>&#64;as-cii</sub></td>
-<td align="right"><b>1,639</b></td>
+<td align="right"><b>1,640</b></td>
 <td align="right">53</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -725,7 +725,7 @@
 <td align="right">101</td>
 <td><a href="https://github.com/rock3r"><img src="https://avatars.githubusercontent.com/u/153802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rock3r"><b>Sebastiano Poggi</b></a><br><sub>&#64;rock3r</sub></td>
 <td align="right"><b>646</b></td>
-<td align="right">143</td>
+<td align="right">144</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
@@ -1466,21 +1466,21 @@
 <tr>
 <td align="right">207</td>
 <td><a href="https://github.com/GiorgioAntonelli94"><img src="https://avatars.githubusercontent.com/u/147610770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiorgioAntonelli94"><b>Giorgio Antonelli</b></a><br><sub>&#64;GiorgioAntonelli94</sub></td>
-<td align="right"><b>344</b></td>
+<td align="right"><b>343</b></td>
 <td align="right">13</td>
 <td><sub>Turin, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">208</td>
 <td><a href="https://github.com/oscerd"><img src="https://avatars.githubusercontent.com/u/5106647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscerd"><b>Andrea Cosentino</b></a><br><sub>&#64;oscerd</sub></td>
-<td align="right"><b>343</b></td>
+<td align="right"><b>342</b></td>
 <td align="right">404</td>
 <td><sub>Rome, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">209</td>
 <td><a href="https://github.com/matteobruni"><img src="https://avatars.githubusercontent.com/u/176620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteobruni"><b>Matteo Bruni</b></a><br><sub>&#64;matteobruni</sub></td>
-<td align="right"><b>340</b></td>
+<td align="right"><b>339</b></td>
 <td align="right">181</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -1514,30 +1514,30 @@
 </tr>
 <tr>
 <td align="right">214</td>
+<td><a href="https://github.com/nank1ro"><img src="https://avatars.githubusercontent.com/u/60045235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nank1ro"><b>Alexandru Mariuti</b></a><br><sub>&#64;nank1ro</sub></td>
+<td align="right"><b>332</b></td>
+<td align="right">64</td>
+<td><sub>Turin, Italy</sub></td>
+</tr>
+<tr>
+<td align="right">215</td>
 <td><a href="https://github.com/paoloricciuti"><img src="https://avatars.githubusercontent.com/u/26281609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paoloricciuti"><b>Paolo Ricciuti</b></a><br><sub>&#64;paoloricciuti</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">188</td>
 <td><sub>Campobasso</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">216</td>
 <td><a href="https://github.com/cagnulein"><img src="https://avatars.githubusercontent.com/u/48216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cagnulein"><b>Roberto Viola</b></a><br><sub>&#64;cagnulein</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">109</td>
 <td><sub>Maranello, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
-<td><a href="https://github.com/nank1ro"><img src="https://avatars.githubusercontent.com/u/60045235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nank1ro"><b>Alexandru Mariuti</b></a><br><sub>&#64;nank1ro</sub></td>
-<td align="right"><b>331</b></td>
-<td align="right">64</td>
-<td><sub>Turin, Italy</sub></td>
-</tr>
-<tr>
 <td align="right">217</td>
 <td><a href="https://github.com/lucab"><img src="https://avatars.githubusercontent.com/u/98086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucab"><b>Luca Bruno</b></a><br><sub>&#64;lucab</sub></td>
 <td align="right"><b>329</b></td>
-<td align="right">344</td>
+<td align="right">345</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
@@ -1550,23 +1550,23 @@
 <tr>
 <td align="right">219</td>
 <td><a href="https://github.com/drakkan"><img src="https://avatars.githubusercontent.com/u/553263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drakkan"><b>Nicola Murino</b></a><br><sub>&#64;drakkan</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">55</td>
+<td align="right"><b>327</b></td>
+<td align="right">56</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">220</td>
-<td><a href="https://github.com/gloriag-dev"><img src="https://avatars.githubusercontent.com/u/64480994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gloriag-dev"><b>Gloria Giannascoli</b></a><br><sub>&#64;gloriag-dev</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">17</td>
-<td><sub>Milan, Italy</sub></td>
-</tr>
-<tr>
-<td align="right">221</td>
 <td><a href="https://github.com/Faless"><img src="https://avatars.githubusercontent.com/u/1687918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faless"><b>Fabio Alessandrelli</b></a><br><sub>&#64;Faless</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">105</td>
 <td><sub>Italy</sub></td>
+</tr>
+<tr>
+<td align="right">221</td>
+<td><a href="https://github.com/gloriag-dev"><img src="https://avatars.githubusercontent.com/u/64480994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gloriag-dev"><b>Gloria Giannascoli</b></a><br><sub>&#64;gloriag-dev</sub></td>
+<td align="right"><b>322</b></td>
+<td align="right">17</td>
+<td><sub>Milan, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">222</td>
@@ -1599,37 +1599,37 @@
 <tr>
 <td align="right">226</td>
 <td><a href="https://github.com/aliivaezii"><img src="https://avatars.githubusercontent.com/u/108915113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliivaezii"><b>Ali Vaezi</b></a><br><sub>&#64;aliivaezii</sub></td>
-<td align="right"><b>312</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">17</td>
 <td><sub>Turin, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">227</td>
+<td><a href="https://github.com/francescopace"><img src="https://avatars.githubusercontent.com/u/11478455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francescopace"><b>Francesco Pace</b></a><br><sub>&#64;francescopace</sub></td>
+<td align="right"><b>310</b></td>
+<td align="right">19</td>
+<td><sub>Rome, Italy</sub></td>
+</tr>
+<tr>
+<td align="right">228</td>
 <td><a href="https://github.com/mauroservienti"><img src="https://avatars.githubusercontent.com/u/1325611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauroservienti"><b>Mauro Servienti</b></a><br><sub>&#64;mauroservienti</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">69</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">228</td>
-<td><a href="https://github.com/diamond2016"><img src="https://avatars.githubusercontent.com/u/17258319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diamond2016"><b>RichardG</b></a><br><sub>&#64;diamond2016</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">32</td>
-<td><sub>Italy</sub></td>
-</tr>
-<tr>
 <td align="right">229</td>
-<td><a href="https://github.com/francescopace"><img src="https://avatars.githubusercontent.com/u/11478455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francescopace"><b>Francesco Pace</b></a><br><sub>&#64;francescopace</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">19</td>
-<td><sub>Rome, Italy</sub></td>
-</tr>
-<tr>
-<td align="right">230</td>
 <td><a href="https://github.com/federicobartoli"><img src="https://avatars.githubusercontent.com/u/27234034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/federicobartoli"><b>Federico Bartoli</b></a><br><sub>&#64;federicobartoli</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">73</td>
 <td><sub>Grosseto, Italia</sub></td>
+</tr>
+<tr>
+<td align="right">230</td>
+<td><a href="https://github.com/diamond2016"><img src="https://avatars.githubusercontent.com/u/17258319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diamond2016"><b>RichardG</b></a><br><sub>&#64;diamond2016</sub></td>
+<td align="right"><b>307</b></td>
+<td align="right">32</td>
+<td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">231</td>
@@ -1641,7 +1641,7 @@
 <tr>
 <td align="right">232</td>
 <td><a href="https://github.com/BlockRockAdmin"><img src="https://avatars.githubusercontent.com/u/4179048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlockRockAdmin"><b>&#95;wolfffff34&#95;</b></a><br><sub>&#64;BlockRockAdmin</sub></td>
-<td align="right"><b>307</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">5</td>
 <td><sub>Roma</sub></td>
 </tr>
@@ -1698,7 +1698,7 @@
 <td align="right">240</td>
 <td><a href="https://github.com/paolo-rossi"><img src="https://avatars.githubusercontent.com/u/4686497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paolo-rossi"><b>Paolo Rossi</b></a><br><sub>&#64;paolo-rossi</sub></td>
 <td align="right"><b>297</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><sub>Piacenza, Italy</sub></td>
 </tr>
 <tr>
@@ -1759,38 +1759,38 @@
 </tr>
 <tr>
 <td align="right">249</td>
+<td><a href="https://github.com/FrancescoGrazioso"><img src="https://avatars.githubusercontent.com/u/40018163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancescoGrazioso"><b>Francesco Grazioso</b></a><br><sub>&#64;FrancescoGrazioso</sub></td>
+<td align="right"><b>288</b></td>
+<td align="right">17</td>
+<td><sub>Pistoia, Italy</sub></td>
+</tr>
+<tr>
+<td align="right">250</td>
 <td><a href="https://github.com/rcardin"><img src="https://avatars.githubusercontent.com/u/1671697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcardin"><b>Riccardo Cardin</b></a><br><sub>&#64;rcardin</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">117</td>
 <td><sub>Padova, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">251</td>
 <td><a href="https://github.com/luca020400"><img src="https://avatars.githubusercontent.com/u/3950785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luca020400"><b>Luca Stefani</b></a><br><sub>&#64;luca020400</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">174</td>
 <td><sub>Genoa, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">252</td>
 <td><a href="https://github.com/matrix"><img src="https://avatars.githubusercontent.com/u/15381185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matrix"><b>Gabriele Gristina</b></a><br><sub>&#64;matrix</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">49</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">253</td>
 <td><a href="https://github.com/GiulioRossetti"><img src="https://avatars.githubusercontent.com/u/13123607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiulioRossetti"><b>Giulio Rossetti</b></a><br><sub>&#64;GiulioRossetti</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">89</td>
 <td><sub>Italy</sub></td>
-</tr>
-<tr>
-<td align="right">253</td>
-<td><a href="https://github.com/FrancescoGrazioso"><img src="https://avatars.githubusercontent.com/u/40018163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancescoGrazioso"><b>Francesco Grazioso</b></a><br><sub>&#64;FrancescoGrazioso</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">17</td>
-<td><sub>Pistoia, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">254</td>
@@ -1808,71 +1808,71 @@
 </tr>
 <tr>
 <td align="right">256</td>
+<td><a href="https://github.com/robertsLando"><img src="https://avatars.githubusercontent.com/u/11502495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertsLando"><b>Daniel Lando</b></a><br><sub>&#64;robertsLando</sub></td>
+<td align="right"><b>279</b></td>
+<td align="right">85</td>
+<td><sub>Italy</sub></td>
+</tr>
+<tr>
+<td align="right">257</td>
+<td><a href="https://github.com/danielecampione"><img src="https://avatars.githubusercontent.com/u/5232523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielecampione"><b>Daniele Campione</b></a><br><sub>&#64;danielecampione</sub></td>
+<td align="right"><b>279</b></td>
+<td align="right">45</td>
+<td><sub>Milan, Italy</sub></td>
+</tr>
+<tr>
+<td align="right">258</td>
 <td><a href="https://github.com/roberto-butti"><img src="https://avatars.githubusercontent.com/u/678434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roberto-butti"><b>Roberto Butti</b></a><br><sub>&#64;roberto-butti</sub></td>
 <td align="right"><b>278</b></td>
 <td align="right">183</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">257</td>
-<td><a href="https://github.com/robertsLando"><img src="https://avatars.githubusercontent.com/u/11502495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertsLando"><b>Daniel Lando</b></a><br><sub>&#64;robertsLando</sub></td>
-<td align="right"><b>278</b></td>
-<td align="right">85</td>
-<td><sub>Italy</sub></td>
-</tr>
-<tr>
-<td align="right">258</td>
+<td align="right">259</td>
 <td><a href="https://github.com/AlbertoOlla"><img src="https://avatars.githubusercontent.com/u/16539636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbertoOlla"><b>Alberto Olla</b></a><br><sub>&#64;AlbertoOlla</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">13</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">260</td>
 <td><a href="https://github.com/parro-it"><img src="https://avatars.githubusercontent.com/u/11197111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parro-it"><b>Andrea Parodi</b></a><br><sub>&#64;parro-it</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">143</td>
 <td><sub>Genoa, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">261</td>
+<td><a href="https://github.com/stefanocasazza"><img src="https://avatars.githubusercontent.com/u/107614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanocasazza"><b>stefano casazza</b></a><br><sub>&#64;stefanocasazza</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">3</td>
+<td><sub>florence - italy</sub></td>
+</tr>
+<tr>
+<td align="right">262</td>
 <td><a href="https://github.com/Auties00"><img src="https://avatars.githubusercontent.com/u/28218457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Auties00"><b>Alessandro Autiero</b></a><br><sub>&#64;Auties00</sub></td>
 <td align="right"><b>273</b></td>
 <td align="right">105</td>
 <td><sub>Milan, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">261</td>
-<td><a href="https://github.com/danielecampione"><img src="https://avatars.githubusercontent.com/u/5232523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielecampione"><b>Daniele Campione</b></a><br><sub>&#64;danielecampione</sub></td>
-<td align="right"><b>273</b></td>
-<td align="right">45</td>
-<td><sub>Milan, Italy</sub></td>
-</tr>
-<tr>
-<td align="right">262</td>
-<td><a href="https://github.com/stefanocasazza"><img src="https://avatars.githubusercontent.com/u/107614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanocasazza"><b>stefano casazza</b></a><br><sub>&#64;stefanocasazza</sub></td>
-<td align="right"><b>273</b></td>
-<td align="right">3</td>
-<td><sub>florence - italy</sub></td>
-</tr>
-<tr>
 <td align="right">263</td>
 <td><a href="https://github.com/erfanghorbanee"><img src="https://avatars.githubusercontent.com/u/49264993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erfanghorbanee"><b>E</b></a><br><sub>&#64;erfanghorbanee</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">43</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">264</td>
 <td><a href="https://github.com/berdav"><img src="https://avatars.githubusercontent.com/u/1332095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berdav"><b>Davide Berardi</b></a><br><sub>&#64;berdav</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">41</td>
 <td><sub>Budrio, Bologna, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">265</td>
 <td><a href="https://github.com/mrs83"><img src="https://avatars.githubusercontent.com/u/349166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrs83"><b>Massimo R. S.</b></a><br><sub>&#64;mrs83</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">41</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -1885,10 +1885,10 @@
 </tr>
 <tr>
 <td align="right">267</td>
-<td><a href="https://github.com/rikyoz"><img src="https://avatars.githubusercontent.com/u/1334291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rikyoz"><b>Riccardo</b></a><br><sub>&#64;rikyoz</sub></td>
+<td><a href="https://github.com/bytesAIren"><img src="https://avatars.githubusercontent.com/u/229730953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bytesAIren"><b>BytesAIren</b></a><br><sub>&#64;bytesAIren</sub></td>
 <td align="right"><b>269</b></td>
-<td align="right">14</td>
-<td><sub>Rome, Italy</sub></td>
+<td align="right">18</td>
+<td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">268</td>
@@ -1899,37 +1899,37 @@
 </tr>
 <tr>
 <td align="right">269</td>
+<td><a href="https://github.com/rikyoz"><img src="https://avatars.githubusercontent.com/u/1334291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rikyoz"><b>Riccardo</b></a><br><sub>&#64;rikyoz</sub></td>
+<td align="right"><b>268</b></td>
+<td align="right">14</td>
+<td><sub>Rome, Italy</sub></td>
+</tr>
+<tr>
+<td align="right">270</td>
 <td><a href="https://github.com/albertodev01"><img src="https://avatars.githubusercontent.com/u/2848696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertodev01"><b>Alberto</b></a><br><sub>&#64;albertodev01</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">6</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">271</td>
 <td><a href="https://github.com/eloquentarduino"><img src="https://avatars.githubusercontent.com/u/58848053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eloquentarduino"><b>Simone Salerno</b></a><br><sub>&#64;eloquentarduino</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">50</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">271</td>
+<td align="right">272</td>
 <td><a href="https://github.com/niedev"><img src="https://avatars.githubusercontent.com/u/32955129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niedev"><b>niedev</b></a><br><sub>&#64;niedev</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">34</td>
 <td><sub>Europe, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">272</td>
+<td align="right">273</td>
 <td><a href="https://github.com/LemonPower21"><img src="https://avatars.githubusercontent.com/u/167875380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LemonPower21"><b>Francesco Vito Giotta</b></a><br><sub>&#64;LemonPower21</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">31</td>
-<td><sub>Italy</sub></td>
-</tr>
-<tr>
-<td align="right">273</td>
-<td><a href="https://github.com/bytesAIren"><img src="https://avatars.githubusercontent.com/u/229730953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bytesAIren"><b>BytesAIren</b></a><br><sub>&#64;bytesAIren</sub></td>
-<td align="right"><b>267</b></td>
-<td align="right">18</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
@@ -2228,17 +2228,17 @@
 </tr>
 <tr>
 <td align="right">316</td>
+<td><a href="https://github.com/cozis"><img src="https://avatars.githubusercontent.com/u/80131537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cozis"><b>Francesco Cozzuto</b></a><br><sub>&#64;cozis</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">61</td>
+<td><sub>Naples, Italy</sub></td>
+</tr>
+<tr>
+<td align="right">317</td>
 <td><a href="https://github.com/albertosantini"><img src="https://avatars.githubusercontent.com/u/328179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertosantini"><b>Alberto Santini</b></a><br><sub>&#64;albertosantini</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">21</td>
 <td><sub>Milan, Italy</sub></td>
-</tr>
-<tr>
-<td align="right">317</td>
-<td><a href="https://github.com/cozis"><img src="https://avatars.githubusercontent.com/u/80131537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cozis"><b>Francesco Cozzuto</b></a><br><sub>&#64;cozis</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">61</td>
-<td><sub>Naples, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">318</td>
@@ -2263,24 +2263,24 @@
 </tr>
 <tr>
 <td align="right">321</td>
+<td><a href="https://github.com/veeso"><img src="https://avatars.githubusercontent.com/u/27995909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veeso"><b>Christian Visintin</b></a><br><sub>&#64;veeso</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">142</td>
+<td><sub>Udine, Italy</sub></td>
+</tr>
+<tr>
+<td align="right">322</td>
 <td><a href="https://github.com/gmazzap"><img src="https://avatars.githubusercontent.com/u/2208282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmazzap"><b>Giuseppe Mazzapica</b></a><br><sub>&#64;gmazzap</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">72</td>
 <td><sub>Catania, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
+<td align="right">323</td>
 <td><a href="https://github.com/acuoci"><img src="https://avatars.githubusercontent.com/u/3610292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acuoci"><b>Alberto Cuoci</b></a><br><sub>&#64;acuoci</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">40</td>
 <td><sub>Milano, Italy</sub></td>
-</tr>
-<tr>
-<td align="right">323</td>
-<td><a href="https://github.com/veeso"><img src="https://avatars.githubusercontent.com/u/27995909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veeso"><b>Christian Visintin</b></a><br><sub>&#64;veeso</sub></td>
-<td align="right"><b>234</b></td>
-<td align="right">142</td>
-<td><sub>Udine, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">324</td>
@@ -2354,31 +2354,31 @@
 </tr>
 <tr>
 <td align="right">334</td>
-<td><a href="https://github.com/loicdtx"><img src="https://avatars.githubusercontent.com/u/5638829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loicdtx"><b>Loïc Dutrieux</b></a><br><sub>&#64;loicdtx</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">52</td>
-<td><sub>Ispra</sub></td>
-</tr>
-<tr>
-<td align="right">335</td>
 <td><a href="https://github.com/paciosdev"><img src="https://avatars.githubusercontent.com/u/77334862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paciosdev"><b>Francesco - iOS Developer</b></a><br><sub>&#64;paciosdev</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">43</td>
 <td><sub>Italy, Naples</sub></td>
 </tr>
 <tr>
-<td align="right">336</td>
+<td align="right">335</td>
 <td><a href="https://github.com/WizardOfMenlo"><img src="https://avatars.githubusercontent.com/u/9511741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WizardOfMenlo"><b>Giacomo Fenzi</b></a><br><sub>&#64;WizardOfMenlo</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">41</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">337</td>
+<td align="right">336</td>
 <td><a href="https://github.com/mebeim"><img src="https://avatars.githubusercontent.com/u/14198070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mebeim"><b>Marco Bonelli</b></a><br><sub>&#64;mebeim</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">20</td>
 <td><sub>Italy</sub></td>
+</tr>
+<tr>
+<td align="right">337</td>
+<td><a href="https://github.com/loicdtx"><img src="https://avatars.githubusercontent.com/u/5638829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loicdtx"><b>Loïc Dutrieux</b></a><br><sub>&#64;loicdtx</sub></td>
+<td align="right"><b>229</b></td>
+<td align="right">52</td>
+<td><sub>Ispra</sub></td>
 </tr>
 <tr>
 <td align="right">338</td>
@@ -2410,24 +2410,24 @@
 </tr>
 <tr>
 <td align="right">342</td>
+<td><a href="https://github.com/CarloLucibello"><img src="https://avatars.githubusercontent.com/u/7014210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarloLucibello"><b>Carlo Lucibello</b></a><br><sub>&#64;CarloLucibello</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">145</td>
+<td><sub>Torino (Italy)</sub></td>
+</tr>
+<tr>
+<td align="right">343</td>
 <td><a href="https://github.com/leogr"><img src="https://avatars.githubusercontent.com/u/3390997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leogr"><b>Leonardo Grasso</b></a><br><sub>&#64;leogr</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">102</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">343</td>
+<td align="right">344</td>
 <td><a href="https://github.com/makinhs"><img src="https://avatars.githubusercontent.com/u/5439353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makinhs"><b>Marcos Silva</b></a><br><sub>&#64;makinhs</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">59</td>
 <td><sub>Lecco - IT</sub></td>
-</tr>
-<tr>
-<td align="right">344</td>
-<td><a href="https://github.com/CarloLucibello"><img src="https://avatars.githubusercontent.com/u/7014210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarloLucibello"><b>Carlo Lucibello</b></a><br><sub>&#64;CarloLucibello</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">145</td>
-<td><sub>Torino (Italy)</sub></td>
 </tr>
 <tr>
 <td align="right">345</td>
@@ -2543,58 +2543,58 @@
 </tr>
 <tr>
 <td align="right">361</td>
+<td><a href="https://github.com/andreaferretti"><img src="https://avatars.githubusercontent.com/u/1962818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreaferretti"><b>Andrea Ferretti</b></a><br><sub>&#64;andreaferretti</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">73</td>
+<td><sub>Milano</sub></td>
+</tr>
+<tr>
+<td align="right">362</td>
 <td><a href="https://github.com/FrancescoPaoloL"><img src="https://avatars.githubusercontent.com/u/47259713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancescoPaoloL"><b>Francesco Paolo Lezza</b></a><br><sub>&#64;FrancescoPaoloL</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">44</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">362</td>
+<td align="right">363</td>
 <td><a href="https://github.com/drak3hft7"><img src="https://avatars.githubusercontent.com/u/86606985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drak3hft7"><b>drak3hft7</b></a><br><sub>&#64;drak3hft7</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">19</td>
 <td><sub>Bergamo, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">363</td>
+<td align="right">364</td>
 <td><a href="https://github.com/mcostalba"><img src="https://avatars.githubusercontent.com/u/1099265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcostalba"><b>Marco Costalba</b></a><br><sub>&#64;mcostalba</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">9</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">364</td>
+<td align="right">365</td>
 <td><a href="https://github.com/francescobianco"><img src="https://avatars.githubusercontent.com/u/472171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francescobianco"><b>Francesco Bianco (yafb)</b></a><br><sub>&#64;francescobianco</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">409</td>
 <td><sub>Sicily, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">365</td>
+<td align="right">366</td>
 <td><a href="https://github.com/rawnly"><img src="https://avatars.githubusercontent.com/u/16429579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rawnly"><b>Federico</b></a><br><sub>&#64;rawnly</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">353</td>
 <td><sub>Milan, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">366</td>
+<td align="right">367</td>
 <td><a href="https://github.com/simoneb"><img src="https://avatars.githubusercontent.com/u/20181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simoneb"><b>Simone Busoli</b></a><br><sub>&#64;simoneb</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">215</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">367</td>
+<td align="right">368</td>
 <td><a href="https://github.com/teknoraver"><img src="https://avatars.githubusercontent.com/u/230946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teknoraver"><b>Matteo Croce</b></a><br><sub>&#64;teknoraver</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">84</td>
-<td><sub>Milano</sub></td>
-</tr>
-<tr>
-<td align="right">368</td>
-<td><a href="https://github.com/andreaferretti"><img src="https://avatars.githubusercontent.com/u/1962818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreaferretti"><b>Andrea Ferretti</b></a><br><sub>&#64;andreaferretti</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">73</td>
 <td><sub>Milano</sub></td>
 </tr>
 <tr>
@@ -2725,17 +2725,17 @@
 </tr>
 <tr>
 <td align="right">387</td>
-<td><a href="https://github.com/paolomainardi"><img src="https://avatars.githubusercontent.com/u/8747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paolomainardi"><b>Paolo Mainardi</b></a><br><sub>&#64;paolomainardi</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">145</td>
-<td><sub>Milano, Italy</sub></td>
-</tr>
-<tr>
-<td align="right">388</td>
 <td><a href="https://github.com/Ashnar2602"><img src="https://avatars.githubusercontent.com/u/161518051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashnar2602"><b>YouDontNeedToKnow</b></a><br><sub>&#64;Ashnar2602</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">9</td>
 <td><sub>Italy</sub></td>
+</tr>
+<tr>
+<td align="right">388</td>
+<td><a href="https://github.com/paolomainardi"><img src="https://avatars.githubusercontent.com/u/8747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paolomainardi"><b>Paolo Mainardi</b></a><br><sub>&#64;paolomainardi</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">145</td>
+<td><sub>Milano, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">389</td>
@@ -3096,17 +3096,17 @@
 </tr>
 <tr>
 <td align="right">440</td>
+<td><a href="https://github.com/kubealex"><img src="https://avatars.githubusercontent.com/u/4215912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kubealex"><b>Alessandro Rossi</b></a><br><sub>&#64;kubealex</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">234</td>
+<td><sub>Rome - Italy</sub></td>
+</tr>
+<tr>
+<td align="right">441</td>
 <td><a href="https://github.com/seregonwar"><img src="https://avatars.githubusercontent.com/u/109359355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seregonwar"><b>Seregon</b></a><br><sub>&#64;seregonwar</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">74</td>
 <td><sub>italy</sub></td>
-</tr>
-<tr>
-<td align="right">441</td>
-<td><a href="https://github.com/kubealex"><img src="https://avatars.githubusercontent.com/u/4215912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kubealex"><b>Alessandro Rossi</b></a><br><sub>&#64;kubealex</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">234</td>
-<td><sub>Rome - Italy</sub></td>
 </tr>
 <tr>
 <td align="right">442</td>
@@ -3257,45 +3257,45 @@
 </tr>
 <tr>
 <td align="right">463</td>
+<td><a href="https://github.com/mohmmadi123"><img src="https://avatars.githubusercontent.com/u/149402714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohmmadi123"><b>mohmmadi123</b></a><br><sub>&#64;mohmmadi123</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">146</td>
+<td><sub>Italy</sub></td>
+</tr>
+<tr>
+<td align="right">464</td>
 <td><a href="https://github.com/alessandropellegrini"><img src="https://avatars.githubusercontent.com/u/9987447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alessandropellegrini"><b>Alessandro Pellegrini</b></a><br><sub>&#64;alessandropellegrini</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">38</td>
 <td><sub>Italia</sub></td>
 </tr>
 <tr>
-<td align="right">464</td>
+<td align="right">465</td>
 <td><a href="https://github.com/omorandi"><img src="https://avatars.githubusercontent.com/u/406862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omorandi"><b>Olivier Morandi</b></a><br><sub>&#64;omorandi</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">36</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">465</td>
+<td align="right">466</td>
 <td><a href="https://github.com/Slamdunk"><img src="https://avatars.githubusercontent.com/u/152236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Slamdunk"><b>Filippo Tessarotto</b></a><br><sub>&#64;Slamdunk</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">308</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">466</td>
+<td align="right">467</td>
 <td><a href="https://github.com/rebelot"><img src="https://avatars.githubusercontent.com/u/36300441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelot"><b>Tommaso Laurenzi</b></a><br><sub>&#64;rebelot</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">15</td>
 <td><sub>Milan, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">467</td>
+<td align="right">468</td>
 <td><a href="https://github.com/wilk"><img src="https://avatars.githubusercontent.com/u/647020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilk"><b>Vincenzo Ferrari</b></a><br><sub>&#64;wilk</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">181</td>
 <td><sub>Reggio Emilia, Italy</sub></td>
-</tr>
-<tr>
-<td align="right">468</td>
-<td><a href="https://github.com/mohmmadi123"><img src="https://avatars.githubusercontent.com/u/149402714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohmmadi123"><b>mohmmadi123</b></a><br><sub>&#64;mohmmadi123</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">146</td>
-<td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">469</td>
@@ -6855,17 +6855,17 @@
 </tr>
 <tr>
 <td align="right">977</td>
+<td><a href="https://github.com/iamleot"><img src="https://avatars.githubusercontent.com/u/6260382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamleot"><b>Leonardo Taccari</b></a><br><sub>&#64;iamleot</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">33</td>
+<td><sub>Pollenza, Macerata, Italy</sub></td>
+</tr>
+<tr>
+<td align="right">978</td>
 <td><a href="https://github.com/Simizfo"><img src="https://avatars.githubusercontent.com/u/29689637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simizfo"><b>Simone Franco</b></a><br><sub>&#64;Simizfo</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">18</td>
 <td><sub>Italy</sub></td>
-</tr>
-<tr>
-<td align="right">978</td>
-<td><a href="https://github.com/iamleot"><img src="https://avatars.githubusercontent.com/u/6260382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamleot"><b>Leonardo Taccari</b></a><br><sub>&#64;iamleot</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">0</td>
-<td><sub>Pollenza, Macerata, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">979</td>
@@ -6960,31 +6960,31 @@
 </tr>
 <tr>
 <td align="right">992</td>
+<td><a href="https://github.com/Nokse22"><img src="https://avatars.githubusercontent.com/u/44558032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nokse22"><b>Nokse</b></a><br><sub>&#64;Nokse22</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">35</td>
+<td><sub>Italy</sub></td>
+</tr>
+<tr>
+<td align="right">993</td>
 <td><a href="https://github.com/marcocesarato"><img src="https://avatars.githubusercontent.com/u/36447518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcocesarato"><b>Marco Cesarato</b></a><br><sub>&#64;marcocesarato</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">28</td>
 <td><sub>Padua, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">993</td>
+<td align="right">994</td>
 <td><a href="https://github.com/dmarro89"><img src="https://avatars.githubusercontent.com/u/13660007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmarro89"><b>Davide Marro</b></a><br><sub>&#64;dmarro89</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">23</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
+<td align="right">995</td>
 <td><a href="https://github.com/brunoscopelliti"><img src="https://avatars.githubusercontent.com/u/3489757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunoscopelliti"><b>Bruno Scopelliti</b></a><br><sub>&#64;brunoscopelliti</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">0</td>
 <td><sub>Bologna, Italy</sub></td>
-</tr>
-<tr>
-<td align="right">995</td>
-<td><a href="https://github.com/Nokse22"><img src="https://avatars.githubusercontent.com/u/44558032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nokse22"><b>Nokse</b></a><br><sub>&#64;Nokse22</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">0</td>
-<td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">996</td>

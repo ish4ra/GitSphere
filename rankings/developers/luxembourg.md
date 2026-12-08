@@ -95,14 +95,14 @@
 <td align="right">11</td>
 <td><a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmind"><b>Médéric Hurier (Fmind)</b></a><br><sub>&#64;fmind</sub></td>
 <td align="right"><b>315</b></td>
-<td align="right">172</td>
+<td align="right">173</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/SvenGDK"><img src="https://avatars.githubusercontent.com/u/84620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SvenGDK"><b>SvenGDK</b></a><br><sub>&#64;SvenGDK</sub></td>
 <td align="right"><b>311</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -1523,7 +1523,7 @@
 <td align="right">215</td>
 <td><a href="https://github.com/ThR3742"><img src="https://avatars.githubusercontent.com/u/25226917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThR3742"><b>ThR3742</b></a><br><sub>&#64;ThR3742</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>

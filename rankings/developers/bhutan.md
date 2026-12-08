@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/pemtshewang"><img src="https://avatars.githubusercontent.com/u/77913595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pemtshewang"><b>PemTshewang</b></a><br><sub>&#64;pemtshewang</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">104</td>
+<td align="right">106</td>
 <td><sub>Rinchending : Bhutan</sub></td>
 </tr>
 <tr>

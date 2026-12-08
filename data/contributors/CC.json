@@ -5,12 +5,12 @@
 "country": {"code":"CC","name":"Cocos (Keeling) Islands","slug":"cocos-keeling-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":3,"measuredAccounts":3,"measurementBacklog":0,"window":{"from":"2025-12-06T19:00:00Z","to":"2026-12-06T19:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":21,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":3,"measuredAccounts":3,"measurementBacklog":0,"window":{"from":"2025-12-06T19:00:00Z","to":"2026-12-06T19:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":21,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjk0NDc0Mzk=","login":"rohwid","name":"Rohman Widiyanto","url":"https://github.com/rohwid","avatarUrl":"https://avatars.githubusercontent.com/u/9447439?s=80&v=4","followers":146,"publicRepos":55,"location":"Cocos (Keeling) Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06","contributions":{"public":5,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":5,"windowFrom":"2025-12-06T19:00:00Z","windowTo":"2026-12-06T19:00:00Z","measuredOn":"2026-12-06"}}
 ],
-"contentHash": "70eb89edc6776a0d",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "e3bd6d7ef878a9a2",
+"updatedAt": "2026-12-08T13:52:07.613Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-08T13:52:07.613Z"
 }

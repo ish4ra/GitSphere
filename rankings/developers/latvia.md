@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasparsd"><b>Kaspars Dambis</b></a><br><sub>&#64;kasparsd</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">168</td>
+<td align="right">169</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
@@ -758,14 +758,14 @@
 </tr>
 <tr>
 <td align="right">106</td>
-<td><a href="https://github.com/curious-odd-man"><img src="https://avatars.githubusercontent.com/u/10796252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curious-odd-man"><b>curious-odd-man</b></a><br><sub>&#64;curious-odd-man</sub></td>
+<td><a href="https://github.com/joniks"><img src="https://avatars.githubusercontent.com/u/1027393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joniks"><b>Jānis Kepulis</b></a><br><sub>&#64;joniks</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">0</td>
+<td align="right">46</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">107</td>
-<td><a href="https://github.com/joniks"><img src="https://avatars.githubusercontent.com/u/1027393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joniks"><b>Jānis Kepulis</b></a><br><sub>&#64;joniks</sub></td>
+<td><a href="https://github.com/curious-odd-man"><img src="https://avatars.githubusercontent.com/u/10796252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curious-odd-man"><b>curious-odd-man</b></a><br><sub>&#64;curious-odd-man</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
@@ -1080,31 +1080,31 @@
 </tr>
 <tr>
 <td align="right">152</td>
-<td><a href="https://github.com/jilvins"><img src="https://avatars.githubusercontent.com/u/59861669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jilvins"><b>Juris Kucinskis</b></a><br><sub>&#64;jilvins</sub></td>
+<td><a href="https://github.com/aleksis-udris"><img src="https://avatars.githubusercontent.com/u/196842839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleksis-udris"><b>Aleksis Ūdris</b></a><br><sub>&#64;aleksis-udris</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">153</td>
+<td><a href="https://github.com/jilvins"><img src="https://avatars.githubusercontent.com/u/59861669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jilvins"><b>Juris Kucinskis</b></a><br><sub>&#64;jilvins</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">29</td>
+<td><sub>Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">154</td>
 <td><a href="https://github.com/ReinisD3"><img src="https://avatars.githubusercontent.com/u/75832959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReinisD3"><b>Reinis Detlavs</b></a><br><sub>&#64;ReinisD3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/TAJKING10"><img src="https://avatars.githubusercontent.com/u/113707264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TAJKING10"><b>Toufic Jandah</b></a><br><sub>&#64;TAJKING10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>LATVIA,RIGA</sub></td>
-</tr>
-<tr>
-<td align="right">155</td>
-<td><a href="https://github.com/aleksis-udris"><img src="https://avatars.githubusercontent.com/u/196842839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleksis-udris"><b>Aleksis Ūdris</b></a><br><sub>&#64;aleksis-udris</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">28</td>
-<td><sub>Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">156</td>

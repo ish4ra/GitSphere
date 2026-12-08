@@ -1192,17 +1192,17 @@
 </tr>
 <tr>
 <td align="right">168</td>
+<td><a href="https://github.com/ZeroTR-2003"><img src="https://avatars.githubusercontent.com/u/180048588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeroTR-2003"><b>Thurston Somseb</b></a><br><sub>&#64;ZeroTR-2003</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">31</td>
+<td><sub>Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">169</td>
 <td><a href="https://github.com/Datalani-Technology"><img src="https://avatars.githubusercontent.com/u/220585857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Datalani-Technology"><b>Datalani Technology CC</b></a><br><sub>&#64;Datalani-Technology</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">30</td>
 <td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">169</td>
-<td><a href="https://github.com/ZeroTR-2003"><img src="https://avatars.githubusercontent.com/u/180048588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeroTR-2003"><b>Thurston Somseb</b></a><br><sub>&#64;ZeroTR-2003</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">29</td>
-<td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">170</td>

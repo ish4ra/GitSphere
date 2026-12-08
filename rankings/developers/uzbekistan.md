@@ -172,13 +172,13 @@
 <td align="right">22</td>
 <td><a href="https://github.com/smixs"><img src="https://avatars.githubusercontent.com/u/32239508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smixs"><b>serge shima</b></a><br><sub>&#64;smixs</sub></td>
 <td align="right"><b>343</b></td>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/shahnozahaydarova"><img src="https://avatars.githubusercontent.com/u/107291995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahnozahaydarova"><b>Shakhnoza</b></a><br><sub>&#64;shahnozahaydarova</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">38</td>
 <td><sub>Navoi,Uzbekistan</sub></td>
 </tr>
@@ -234,22 +234,22 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/KhujamovCodes"><img src="https://avatars.githubusercontent.com/u/151366013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhujamovCodes"><b>Khujamov Codes</b></a><br><sub>&#64;KhujamovCodes</sub></td>
-<td align="right"><b>277</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">57</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/aeshakhzod"><img src="https://avatars.githubusercontent.com/u/37299109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aeshakhzod"><b>Shakhzod Kudratov</b></a><br><sub>&#64;aeshakhzod</sub></td>
-<td align="right"><b>277</b></td>
-<td align="right">56</td>
+<td><a href="https://github.com/ShoiraTa"><img src="https://avatars.githubusercontent.com/u/77038610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShoiraTa"><b>Shoira</b></a><br><sub>&#64;ShoiraTa</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">67</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/ShoiraTa"><img src="https://avatars.githubusercontent.com/u/77038610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShoiraTa"><b>Shoira</b></a><br><sub>&#64;ShoiraTa</sub></td>
+<td><a href="https://github.com/aeshakhzod"><img src="https://avatars.githubusercontent.com/u/37299109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aeshakhzod"><b>Shakhzod Kudratov</b></a><br><sub>&#64;aeshakhzod</sub></td>
 <td align="right"><b>276</b></td>
-<td align="right">67</td>
+<td align="right">56</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/akbariin"><img src="https://avatars.githubusercontent.com/u/122404466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akbariin"><b>Akbar Fayzen</b></a><br><sub>&#64;akbariin</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">9</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -338,24 +338,24 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/cristianoronaldo22092011-dev"><img src="https://avatars.githubusercontent.com/u/226124205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristianoronaldo22092011-dev"><b>Asadbek&#95;cw</b></a><br><sub>&#64;cristianoronaldo22092011-dev</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">8</td>
-<td><sub>Uzbekistan, Namangan</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/ZiyovuddinTolipov"><img src="https://avatars.githubusercontent.com/u/86546933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZiyovuddinTolipov"><b>Ziyovuddin</b></a><br><sub>&#64;ZiyovuddinTolipov</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">102</td>
 <td><sub>Fergana Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/khusanmeliev"><img src="https://avatars.githubusercontent.com/u/84919026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khusanmeliev"><b>Khusan</b></a><br><sub>&#64;khusanmeliev</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">33</td>
 <td><sub>Uzbekistan, Samarkand</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/cristianoronaldo22092011-dev"><img src="https://avatars.githubusercontent.com/u/226124205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristianoronaldo22092011-dev"><b>Asadbek&#95;cw</b></a><br><sub>&#64;cristianoronaldo22092011-dev</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">8</td>
+<td><sub>Uzbekistan, Namangan</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -380,17 +380,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/oldiberezkoo"><img src="https://avatars.githubusercontent.com/u/178552474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oldiberezkoo"><b>Danil T.</b></a><br><sub>&#64;oldiberezkoo</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">9</td>
-<td><sub>Tashkent</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/aslbekDev07"><img src="https://avatars.githubusercontent.com/u/163289772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aslbekDev07"><b>Asilbek</b></a><br><sub>&#64;aslbekDev07</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">7</td>
 <td><sub>Karshi, Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/oldiberezkoo"><img src="https://avatars.githubusercontent.com/u/178552474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oldiberezkoo"><b>Danil T.</b></a><br><sub>&#64;oldiberezkoo</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">9</td>
+<td><sub>Tashkent</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **570** | 30 Nov 2026 | <a href="../../data/developers/PE.json">JSON</a> |
+| 🟡 Provisional | **570** | 01 Dec 2026 | <a href="../../data/developers/PE.json">JSON</a> |
 
 </div>
 
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Lionous"><img src="https://avatars.githubusercontent.com/u/111304665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lionous"><b>Henry Leon</b></a><br><sub>&#64;Lionous</sub></td>
-<td align="right"><b>492</b></td>
+<td align="right"><b>493</b></td>
 <td align="right">14</td>
 <td><sub>Apurímac, Perú</sub></td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/gianbdev"><img src="https://avatars.githubusercontent.com/u/174745552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gianbdev"><b>Giancarlo Silva</b></a><br><sub>&#64;gianbdev</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">36</td>
 <td><sub>Peru</sub></td>
 </tr>
@@ -360,14 +360,14 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/ivandevp"><img src="https://avatars.githubusercontent.com/u/9284690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivandevp"><b>Ivan Medina</b></a><br><sub>&#64;ivandevp</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">294</td>
 <td><sub>Borned in Lima, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/ambarja"><img src="https://avatars.githubusercontent.com/u/23284899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ambarja"><b>Antony Barja</b></a><br><sub>&#64;ambarja</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>268</b></td>
 <td align="right">197</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <td align="right">51</td>
 <td><a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UltiRequiem"><b>Eliaz Bobadilla</b></a><br><sub>&#64;UltiRequiem</sub></td>
 <td align="right"><b>265</b></td>
-<td align="right">328</td>
+<td align="right">329</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
 <tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/edelveart"><img src="https://avatars.githubusercontent.com/u/106992045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edelveart"><b>Edgar Delgado Vega</b></a><br><sub>&#64;edelveart</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">15</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -807,17 +807,17 @@
 </tr>
 <tr>
 <td align="right">113</td>
+<td><a href="https://github.com/diegomc365"><img src="https://avatars.githubusercontent.com/u/31108731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegomc365"><b>Diego Matienzo</b></a><br><sub>&#64;diegomc365</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">13</td>
+<td><sub>Lima-Perú</sub></td>
+</tr>
+<tr>
+<td align="right">114</td>
 <td><a href="https://github.com/geraldmoreno993"><img src="https://avatars.githubusercontent.com/u/171409258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geraldmoreno993"><b>Gerald Moreno Morales</b></a><br><sub>&#64;geraldmoreno993</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">41</td>
 <td><sub>Lima, Peru</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/diegomc365"><img src="https://avatars.githubusercontent.com/u/31108731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegomc365"><b>Diego Matienzo</b></a><br><sub>&#64;diegomc365</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">13</td>
-<td><sub>Lima-Perú</sub></td>
 </tr>
 <tr>
 <td align="right">115</td>

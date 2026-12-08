@@ -296,17 +296,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/jburckel"><img src="https://avatars.githubusercontent.com/u/11768758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jburckel"><b>jburckel</b></a><br><sub>&#64;jburckel</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/JeanWenc"><img src="https://avatars.githubusercontent.com/u/32452561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanWenc"><b>Jean Wencélius</b></a><br><sub>&#64;JeanWenc</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Moorea, French Polynesia</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/jburckel"><img src="https://avatars.githubusercontent.com/u/11768758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jburckel"><b>jburckel</b></a><br><sub>&#64;jburckel</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">5</td>
+<td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -625,37 +625,37 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/Freezermod"><img src="https://avatars.githubusercontent.com/u/71080485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freezermod"><b>Freezermod</b></a><br><sub>&#64;Freezermod</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>French Polynesia</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/ArnaudZeh"><img src="https://avatars.githubusercontent.com/u/271862511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnaudZeh"><b>Arnaud Seven</b></a><br><sub>&#64;ArnaudZeh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/torbeckattsp"><img src="https://avatars.githubusercontent.com/u/111618308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/torbeckattsp"><b>Teura ORBECK(pro)</b></a><br><sub>&#64;torbeckattsp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/WinkieV"><img src="https://avatars.githubusercontent.com/u/126134096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WinkieV"><b>Winkie</b></a><br><sub>&#64;WinkieV</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/WPxKuba"><img src="https://avatars.githubusercontent.com/u/169447362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WPxKuba"><b>WPxKuba</b></a><br><sub>&#64;WPxKuba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/Freezermod"><img src="https://avatars.githubusercontent.com/u/71080485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freezermod"><b>Freezermod</b></a><br><sub>&#64;Freezermod</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>

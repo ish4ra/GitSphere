@@ -115,15 +115,6 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/ronova-nexus"><img src="https://avatars.githubusercontent.com/u/299859925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronova-nexus"><b>Ronova</b></a><br><sub>&#64;ronova-nexus · 1 followers</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">7</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/FortuneDev1"><img src="https://avatars.githubusercontent.com/u/114457630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FortuneDev1"><b>FortuneDev</b></a><br><sub>&#64;FortuneDev1 · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -132,7 +123,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/Makmont"><img src="https://avatars.githubusercontent.com/u/111459362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makmont"><b>Magdiel Paz-Montiel</b></a><br><sub>&#64;Makmont · 1 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -141,7 +132,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/pedrofernandezso28"><img src="https://avatars.githubusercontent.com/u/225292787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrofernandezso28"><b>Pedro Fernandez Solis</b></a><br><sub>&#64;pedrofernandezso28 · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -150,7 +141,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/byte315"><img src="https://avatars.githubusercontent.com/u/334482680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byte315"><b>Cyber</b></a><br><sub>&#64;byte315 · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -159,13 +150,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/zayronnn"><img src="https://avatars.githubusercontent.com/u/45888349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zayronnn"><b>Zayron</b></a><br><sub>&#64;zayronnn · 1 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/ronova-nexus"><img src="https://avatars.githubusercontent.com/u/299859925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronova-nexus"><b>Ronova</b></a><br><sub>&#64;ronova-nexus · 1 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>

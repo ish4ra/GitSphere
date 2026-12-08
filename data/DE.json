@@ -5,7 +5,7 @@
 "country": {"code":"DE","name":"Germany","slug":"germany"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":12273,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":124,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":137,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":12273,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":137,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTMyMTU1NTQ=","name":"n8n","nameWithOwner":"n8n-io/n8n","url":"https://github.com/n8n-io/n8n","description":"Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.","stars":213195,"forks":61758,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2019-06-22T09:24:21Z","pushedAt":"2026-12-05T19:13:37Z","archived":false,"owner":{"login":"n8n-io","name":"n8n - Workflow Automation","type":"Organization","url":"https://github.com/n8n-io","location":"Germany","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"R_kgDORUQ5bw","name":"taste-skill","nameWithOwner":"Leonxlnx/taste-skill","url":"https://github.com/Leonxlnx/taste-skill","description":"Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages","stars":125910,"forks":8537,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-02-19T21:44:05Z","pushedAt":"2026-12-04T13:41:16Z","archived":false,"owner":{"login":"Leonxlnx","name":"Leon Lin","type":"User","url":"https://github.com/Leonxlnx","location":"Munich","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMDc3NTYyODU=","name":"obsidian-git","nameWithOwner":"Vinzent03/obsidian-git","url":"https://github.com/Vinzent03/obsidian-git","description":"Integrate Git version control with automatic commit-and-sync and other advanced features in Obsidian.md","stars":12383,"forks":686,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2020-10-27T16:08:16Z","pushedAt":"2026-11-29T19:40:57Z","archived":false,"owner":{"login":"Vinzent03","name":"Vinzent","type":"User","url":"https://github.com/Vinzent03","location":"Aachen, Germany","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMjU2NDI4ODU=","name":"night","nameWithOwner":"talkgo/night","url":"https://github.com/talkgo/night","description":"Weekly Go Online Meetup via Bilibili｜Go 夜读｜通过 bilibili 在线直播的方式分享 Go 相关的技术话题，每天大家在微信/telegram/Slack 上及时沟通交流编程技术话题。","stars":12273,"forks":1153,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2018-03-17T15:28:14Z","pushedAt":"2026-09-15T11:32:25Z","archived":false,"owner":{"login":"talkgo","name":"TalkGo","type":"Organization","url":"https://github.com/talkgo","location":"China && Germany","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "6b1932edb3d7c4c5",
-"updatedAt": "2026-12-06T02:20:32.235Z",
+"contentHash": "0ac8754a7d0ee7fa",
+"updatedAt": "2026-12-08T13:52:07.613Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-06T02:20:32.235Z"
+"generatedAt": "2026-12-08T13:52:07.613Z"
 }

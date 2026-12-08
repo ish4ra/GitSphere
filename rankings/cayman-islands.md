@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 05 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **28** | 05 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -210,6 +210,13 @@
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/paean-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paean-ai/openpaean"><b>paean-ai/openpaean</b></a><br><sub>Paean Agent CLI</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">15</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -218,7 +225,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 104 stars; 27 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 94 stars; 28 attributed candidates are tracked.
 - 58 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

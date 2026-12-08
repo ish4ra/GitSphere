@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/rubenlagus"><img src="https://avatars.githubusercontent.com/u/2874352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenlagus"><b>Ruben Bermudez</b></a><br><sub>&#64;rubenlagus</sub></td>
-<td align="right"><b>667</b></td>
+<td align="right"><b>668</b></td>
 <td align="right">25</td>
 <td><sub>Granada</sub></td>
 </tr>

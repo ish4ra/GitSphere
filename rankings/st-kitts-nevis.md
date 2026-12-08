@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 05 Dec 2026 | <a href="../data/KN.json">JSON</a> |
+| 🟡 Provisional | **6** | 06 Dec 2026 | <a href="../data/KN.json">JSON</a> |
 
 </div>
 
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/bittensor-subnet-template"><b>RaoFoundation/bittensor-subnet-template</b></a> <sub>archived</sub><br><sub>Template Design for a Bittensor subnetwork</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">202</td>
+<td align="right"><b>129</b></td>
+<td align="right">201</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -71,7 +71,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 128 stars; 6 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 129 stars; 6 attributed candidates are tracked.
 - 38 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

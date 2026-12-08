@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 05 Dec 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **35** | 05 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -252,6 +252,20 @@
 <td align="right">94</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/quran-extension"><b>shahednasser/quran-extension</b></a><br><sub>Replace the new tab page with Quran verses and beautiful nature pictures.</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">20</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-smart-ratelimit"><b>YasserShkeir/django-smart-ratelimit</b></a><br><sub>A flexible and efficient rate limiting library for Django applications</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,7 +274,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 96 stars; 33 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 94 stars; 35 attributed candidates are tracked.
 - 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

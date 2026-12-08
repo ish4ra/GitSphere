@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **73** | 05 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **77** | 05 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/schembriaiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schembriaiden/helium-browser-nix-flake"><b>schembriaiden/helium-browser-nix-flake</b></a><br><sub>Nix Flake for Helium Browser</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">13</td>
 <td>Nix</td>
 </tr>
@@ -532,6 +532,34 @@
 <td align="right">20</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/rl-bot-football"><b>ChintanTrivedi/rl-bot-football</b></a><br><sub>An RL agent for the Google Football environment</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">27</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/ianharrigan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ianharrigan/hxWebSockets"><b>ianharrigan/hxWebSockets</b></a><br><sub>hxWebSockets - websockets for all haxe platforms</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">23</td>
+<td>Haxe</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/puppet-reportprint"><b>ripienaar/puppet-reportprint</b></a> <sub>archived</sub><br><sub>CLI Viewer for Puppet Reports</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">19</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/marian2js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marian2js/commun"><b>marian2js/commun</b></a> <sub>archived</sub><br><sub>🎩 Fully-featured framework for REST APIs and GraphQL from JSON Schema with TypeScript and MongoDB</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -540,7 +568,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 96 stars; 73 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 94 stars; 77 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

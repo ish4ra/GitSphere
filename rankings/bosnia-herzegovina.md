@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **73** | 05 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **75** | 05 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/penumbra23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penumbra23/pura"><b>penumbra23/pura</b></a><br><sub>Easy to use, extendable, OCI-compliant container runtime written in pure Rust</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
@@ -532,6 +532,20 @@
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/seo-tools"><b>code-forge-io/seo-tools</b></a><br><sub>Set of helpers designed to help you create, maintain and develop your SEO</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">9</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/ssaaffaakk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssaaffaakk/Lilly"><b>ssaaffaakk/Lilly</b></a><br><sub>Bosnian-first offline assistant: type, speak, and snap street text → English. FastAPI app + Kaggle-trained listen/read…</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -540,7 +554,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 73 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 94 stars; 75 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

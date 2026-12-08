@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/antonelladev"><img src="https://avatars.githubusercontent.com/u/118008601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonelladev"><b>Linda Antonella</b></a><br><sub>&#64;antonelladev</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">29</td>
+<td align="right"><b>270</b></td>
+<td align="right">30</td>
 <td><sub>Santa Cruz de la Sierra</sub></td>
 </tr>
 <tr>
@@ -534,108 +534,108 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/sandorclavijo"><img src="https://avatars.githubusercontent.com/u/11720900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandorclavijo"><b>Jose Sandor Clavijo Aguilar</b></a><br><sub>&#64;sandorclavijo</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">10</td>
+<td><sub>Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/abastoflor"><img src="https://avatars.githubusercontent.com/u/65566186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abastoflor"><b>Rafael Abastoflor Gonzales</b></a><br><sub>&#64;abastoflor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Sucre, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Adalit26"><img src="https://avatars.githubusercontent.com/u/103544068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adalit26"><b>Adalit Moya</b></a><br><sub>&#64;Adalit26</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Cochabamba-Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/AleSalazar14"><img src="https://avatars.githubusercontent.com/u/189943320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleSalazar14"><b>Alexandra Cristal Salazar Gisberth</b></a><br><sub>&#64;AleSalazar14</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>La Paz-Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/alexanderbismark007"><img src="https://avatars.githubusercontent.com/u/10523544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderbismark007"><b>Alexander Bismark</b></a><br><sub>&#64;alexanderbismark007</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Alexpc94"><img src="https://avatars.githubusercontent.com/u/89411577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexpc94"><b>Alex Herland Perez Castillo</b></a><br><sub>&#64;Alexpc94</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/ALpaca369"><img src="https://avatars.githubusercontent.com/u/196002139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALpaca369"><b>ALpaca369</b></a><br><sub>&#64;ALpaca369</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Tarija Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/anazenteno"><img src="https://avatars.githubusercontent.com/u/38270791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anazenteno"><b>Ana MMZ</b></a><br><sub>&#64;anazenteno</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Cochabamba - Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/AndreeAng"><img src="https://avatars.githubusercontent.com/u/58123107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreeAng"><b>Andree Angulo</b></a><br><sub>&#64;AndreeAng</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Cochabamba, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/andresSQxs"><img src="https://avatars.githubusercontent.com/u/77827140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresSQxs"><b>CodeGrin</b></a><br><sub>&#64;andresSQxs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Caleb-Acarapi"><img src="https://avatars.githubusercontent.com/u/156492405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Caleb-Acarapi"><b>Caleb-Acarapi</b></a><br><sub>&#64;Caleb-Acarapi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Bolivia-La Paz</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/carlosFFR"><img src="https://avatars.githubusercontent.com/u/179501691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosFFR"><b>CarlosFFR</b></a><br><sub>&#64;carlosFFR</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Josuex777"><img src="https://avatars.githubusercontent.com/u/189383958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josuex777"><b>Josué Gabriel Siles Ticona</b></a><br><sub>&#64;Josuex777</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Marcos-Var"><img src="https://avatars.githubusercontent.com/u/88392893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcos-Var"><b>Marcos Vargas Azero</b></a><br><sub>&#64;Marcos-Var</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>La Paz-Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/RmedranoCh"><img src="https://avatars.githubusercontent.com/u/244554293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RmedranoCh"><b>Rodrigo Medrano Challapa</b></a><br><sub>&#64;RmedranoCh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Oruro, Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/sandorclavijo"><img src="https://avatars.githubusercontent.com/u/11720900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandorclavijo"><b>Jose Sandor Clavijo Aguilar</b></a><br><sub>&#64;sandorclavijo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

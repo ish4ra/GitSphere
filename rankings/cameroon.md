@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 05 Dec 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **36** | 05 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -266,6 +266,13 @@
 <td align="right">14</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/clementbouni-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clementbouni-arch/hilton-yaounde-rag-concierge"><b>clementbouni-arch/hilton-yaounde-rag-concierge</b></a><br><sub>A Retrieval-Augmented Generation assistant for hotel guest support — case study on the Hilton Yaounde, built with Huggi…</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -274,7 +281,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 101 stars; 35 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 94 stars; 36 attributed candidates are tracked.
+- 2 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

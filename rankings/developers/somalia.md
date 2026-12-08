@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/afnaan4"><img src="https://avatars.githubusercontent.com/u/153844372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afnaan4"><b>Afnan mustafe Mohamed</b></a><br><sub>&#64;afnaan4</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">25</td>
 <td><sub>hargeisa somalia</sub></td>
 </tr>

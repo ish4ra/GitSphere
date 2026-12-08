@@ -44,18 +44,18 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/smortex"><img src="https://avatars.githubusercontent.com/u/148721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smortex"><b>Romain Tartière</b></a><br><sub>&#64;smortex · 167 followers</sub></td>
-<td align="right"><b>1,071</b></td>
-<td align="right">680</td>
-<td align="right">216</td>
-<td align="right">149</td>
+<td align="right"><b>1,077</b></td>
+<td align="right">681</td>
+<td align="right">223</td>
+<td align="right">147</td>
 <td align="right">15</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/jburckel"><img src="https://avatars.githubusercontent.com/u/11768758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jburckel"><b>jburckel</b></a><br><sub>&#64;jburckel · 2 followers</sub></td>
-<td align="right"><b>766</b></td>
-<td align="right">597</td>
-<td align="right">167</td>
+<td align="right"><b>890</b></td>
+<td align="right">679</td>
+<td align="right">210</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -71,8 +71,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ch4mpy"><img src="https://avatars.githubusercontent.com/u/5754307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ch4mpy"><b>Jérôme Wacongne</b></a><br><sub>&#64;ch4mpy · 113 followers</sub></td>
-<td align="right"><b>393</b></td>
-<td align="right">331</td>
+<td align="right"><b>404</b></td>
+<td align="right">342</td>
 <td align="right">31</td>
 <td align="right">2</td>
 <td align="right">23</td>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/marsender"><img src="https://avatars.githubusercontent.com/u/279979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marsender"><b>Didier Corbière</b></a><br><sub>&#64;marsender · 15 followers</sub></td>
-<td align="right"><b>371</b></td>
-<td align="right">337</td>
+<td align="right"><b>375</b></td>
+<td align="right">341</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">25</td>

@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/CSharp-RunPE"><b>NYAN-x-CAT/CSharp-RunPE</b></a><br><sub>Hide malware behind a legit process C#</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">40</td>
 <td>C#</td>
 </tr>

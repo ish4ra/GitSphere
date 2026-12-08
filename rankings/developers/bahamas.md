@@ -422,17 +422,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/evilcore29"><img src="https://avatars.githubusercontent.com/u/37900445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilcore29"><b>Dmitry</b></a><br><sub>&#64;evilcore29</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">7</td>
-<td><sub>The Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/carlswann"><img src="https://avatars.githubusercontent.com/u/11665573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlswann"><b>Carl Swann</b></a><br><sub>&#64;carlswann</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>Freeport, Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/evilcore29"><img src="https://avatars.githubusercontent.com/u/37900445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilcore29"><b>Dmitry</b></a><br><sub>&#64;evilcore29</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">6</td>
+<td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>

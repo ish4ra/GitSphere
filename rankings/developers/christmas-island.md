@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 01 Dec 2026 | <a href="../../data/developers/CX.json">JSON</a> |
+| 🟡 Provisional | **66** | 01 Dec 2026 | <a href="../../data/developers/CX.json">JSON</a> |
 
 </div>
 
@@ -373,104 +373,111 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/cyh20100625"><img src="https://avatars.githubusercontent.com/u/273579456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyh20100625"><b>凉弦</b></a><br><sub>&#64;cyh20100625</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>圣诞岛</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/dahdood"><img src="https://avatars.githubusercontent.com/u/125232778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dahdood"><b>dahdood</b></a><br><sub>&#64;dahdood</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/duckspiders"><img src="https://avatars.githubusercontent.com/u/246406308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duckspiders"><b>duckspiders</b></a><br><sub>&#64;duckspiders</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/falak-maheshkr"><img src="https://avatars.githubusercontent.com/u/60086476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falak-maheshkr"><b>Mojo man</b></a><br><sub>&#64;falak-maheshkr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/IsakWinqvist"><img src="https://avatars.githubusercontent.com/u/43164168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsakWinqvist"><b>IsakWinqvist</b></a><br><sub>&#64;IsakWinqvist</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>christmas island</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/jonass1337"><img src="https://avatars.githubusercontent.com/u/173181949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonass1337"><b>jonass1337</b></a><br><sub>&#64;jonass1337</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/kirej"><img src="https://avatars.githubusercontent.com/u/3063731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirej"><b>Kirej</b></a><br><sub>&#64;kirej</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/MqpNB"><img src="https://avatars.githubusercontent.com/u/152233081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MqpNB"><b>Arlecchino</b></a><br><sub>&#64;MqpNB</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Nightmare333"><img src="https://avatars.githubusercontent.com/u/46341527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nightmare333"><b>Nightmare</b></a><br><sub>&#64;Nightmare333</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/saturngodfreyy"><img src="https://avatars.githubusercontent.com/u/79239385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saturngodfreyy"><b>mxtt &lt;/3</b></a><br><sub>&#64;saturngodfreyy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>christmas island</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/SCDevCrewGuy"><img src="https://avatars.githubusercontent.com/u/204249099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SCDevCrewGuy"><b>SCDevCrewGuy</b></a><br><sub>&#64;SCDevCrewGuy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/StarlightsDreamland"><img src="https://avatars.githubusercontent.com/u/95742636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StarlightsDreamland"><b>Star Light</b></a><br><sub>&#64;StarlightsDreamland</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/The-Crooked-Man"><img src="https://avatars.githubusercontent.com/u/33832315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The-Crooked-Man"><b>The-Crooked-Man</b></a><br><sub>&#64;The-Crooked-Man</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/TheDomoHunter"><img src="https://avatars.githubusercontent.com/u/152659488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheDomoHunter"><b>Github Domo</b></a><br><sub>&#64;TheDomoHunter</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/unshapedbeast24"><img src="https://avatars.githubusercontent.com/u/129569325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unshapedbeast24"><b>unshapedbeast24</b></a><br><sub>&#64;unshapedbeast24</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Christmas Island</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/zedgaming"><img src="https://avatars.githubusercontent.com/u/56710244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zedgaming"><b>zedgaming</b></a><br><sub>&#64;zedgaming</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -484,8 +491,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 65 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 17 of 21 in round 1.
+- Organizations are excluded. 66 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 20 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 07 Dec 2026 | <a href="../data/BW.json">JSON</a> |
+| 🟡 Provisional | **3** | 07 Dec 2026 | <a href="../data/BW.json">JSON</a> |
 
 </div>
 
@@ -28,6 +28,20 @@
 <td align="right">20</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/darula-hpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darula-hpp/uigen"><b>darula-hpp/uigen</b></a><br><sub>Runtime-rendered UI for web, IoT, and embedded systems. Zero codegen</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td><img src="https://github.com/Fuzzworth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fuzzworth/alx_test_suite"><b>Fuzzworth/alx&#95;test&#95;suite</b></a><br><sub>ALX TEST SUITE</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">44</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -36,7 +50,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,140 stars; 1 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 93 stars; 3 attributed candidates are tracked.
 - 49 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

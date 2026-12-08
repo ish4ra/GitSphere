@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/toniblyx"><img src="https://avatars.githubusercontent.com/u/3985464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toniblyx"><b>Toni de la Fuente</b></a><br><sub>&#64;toniblyx</sub></td>
-<td align="right"><b>854</b></td>
+<td align="right"><b>855</b></td>
 <td align="right">56</td>
 <td><sub>GRX-SFO</sub></td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/msanatan"><img src="https://avatars.githubusercontent.com/u/2119378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msanatan"><b>Marcus Sanatan</b></a><br><sub>&#64;msanatan</sub></td>
-<td align="right"><b>97</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">40</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>

@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/gdarko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdarko/wp-batch-processing"><b>gdarko/wp-batch-processing</b></a><br><sub>🚈 Easily process large batches of data in WordPress. Provide the data, setup the processing procedure, run the batch p…</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">25</td>
 <td>PHP</td>
 </tr>

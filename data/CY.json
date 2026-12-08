@@ -5,7 +5,7 @@
 "country": {"code":"CY","name":"Cyprus","slug":"cyprus"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":328,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":105,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":328,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":78,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":105,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2MjcxMjg5OQ==","name":"AdGuardHome","nameWithOwner":"AdguardTeam/AdGuardHome","url":"https://github.com/AdguardTeam/AdGuardHome","description":"Network-wide ads & trackers blocking DNS server","stars":39078,"forks":2653,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-07-06T10:31:47Z","pushedAt":"2026-12-03T13:41:14Z","archived":false,"owner":{"login":"AdguardTeam","name":"AdGuard","type":"Organization","url":"https://github.com/AdguardTeam","location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTQ4MTMzOA==","name":"core-js","nameWithOwner":"zloirock/core-js","url":"https://github.com/zloirock/core-js","description":"Standard Library","stars":25511,"forks":1670,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2013-07-17T16:32:27Z","pushedAt":"2026-12-05T19:40:09Z","archived":false,"owner":{"login":"zloirock","name":"Denis Pushkarev","type":"User","url":"https://github.com/zloirock","location":"Cyprus, Larnaca","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOTRTWAQ","name":"luci-theme-footstrap","nameWithOwner":"VizzleTF/luci-theme-footstrap","url":"https://github.com/VizzleTF/luci-theme-footstrap","description":"A faster, better-looking LuCI. Theme for OpenWrt 24.10+ with SPA navigation and real mobile layout","stars":330,"forks":21,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-07-08T07:20:08Z","pushedAt":"2026-12-04T22:41:57Z","archived":false,"owner":{"login":"VizzleTF","name":"Ivan K","type":"User","url":"https://github.com/VizzleTF","location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-07"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzNjc4NzE3MzA=","name":"Bug_Bounty_Tools_and_Methodology","nameWithOwner":"blackhatethicalhacking/Bug_Bounty_Tools_and_Methodology","url":"https://github.com/blackhatethicalhacking/Bug_Bounty_Tools_and_Methodology","description":"Bug Bounty Tools used on Twitch - Recon","stars":328,"forks":85,"primaryLanguage":null,"license":{"spdxId":"GPL-3.0"},"createdAt":"2021-05-16T12:17:44Z","pushedAt":"2026-07-23T12:38:19Z","archived":false,"owner":{"login":"blackhatethicalhacking","name":"Black Hat Ethical Hacking","type":"User","url":"https://github.com/blackhatethicalhacking","location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "46fe95a93295f9b2",
-"updatedAt": "2026-12-08T02:38:46.782Z",
+"contentHash": "066411c7e457ab1f",
+"updatedAt": "2026-12-08T13:52:07.613Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-08T02:38:46.782Z"
+"generatedAt": "2026-12-08T13:52:07.613Z"
 }

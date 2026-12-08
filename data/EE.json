@@ -5,7 +5,7 @@
 "country": {"code":"EE","name":"Estonia","slug":"estonia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":487,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":107,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":142,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":487,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":142,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNDk2NDQ3NQ==","name":"Avalonia","nameWithOwner":"AvaloniaUI/Avalonia","url":"https://github.com/AvaloniaUI/Avalonia","description":"Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI","stars":31912,"forks":2923,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2013-12-05T20:13:21Z","pushedAt":"2026-12-04T17:11:11Z","archived":false,"owner":{"login":"AvaloniaUI","name":"Avalonia UI","type":"Organization","url":"https://github.com/AvaloniaUI","location":"Estonia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMjcyNDI0","name":"nodemailer","nameWithOwner":"nodemailer/nodemailer","url":"https://github.com/nodemailer/nodemailer","description":"✉️ Send e-mails with Node.JS – easy as cake!","stars":17720,"forks":1457,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2011-01-19T21:17:36Z","pushedAt":"2026-12-03T14:27:04Z","archived":false,"owner":{"login":"nodemailer","name":"nodemailer","type":"Organization","url":"https://github.com/nodemailer","location":"Tallinn, Estonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMzkyNzE1OTc=","name":"dom","nameWithOwner":"dennwc/dom","url":"https://github.com/dennwc/dom","description":"DOM library for Go and WASM","stars":506,"forks":61,"primaryLanguage":"Go","license":{"spdxId":"Apache-2.0"},"createdAt":"2018-06-30T18:37:35Z","pushedAt":"2019-09-26T14:33:41Z","archived":false,"owner":{"login":"dennwc","name":"Denys Smirnov","type":"User","url":"https://github.com/dennwc","location":"Tallinn","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-06"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMDA4MzY3OTA=","name":"django-rest-framework-rusdoc","nameWithOwner":"ilyachch/django-rest-framework-rusdoc","url":"https://github.com/ilyachch/django-rest-framework-rusdoc","description":"Russian Translation of official Django REST Framework documentation / Русский перевод документации Django REST Framework","stars":487,"forks":161,"primaryLanguage":"Python","license":null,"createdAt":"2017-08-20T03:53:41Z","pushedAt":"2026-11-08T03:09:32Z","archived":false,"owner":{"login":"ilyachch","name":"Ilya Chichak","type":"User","url":"https://github.com/ilyachch","location":"Estonia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "8366652d8295dcf7",
-"updatedAt": "2026-12-08T02:38:46.782Z",
+"contentHash": "f3d41973a9895aac",
+"updatedAt": "2026-12-08T13:52:07.613Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-08T02:38:46.782Z"
+"generatedAt": "2026-12-08T13:52:07.613Z"
 }

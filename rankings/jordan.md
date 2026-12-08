@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | 05 Dec 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **60** | 05 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -427,6 +427,20 @@
 <td align="right">18</td>
 <td>Jupyter Notebook</td>
 </tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/casp3r0x0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casp3r0x0/LoaderGate"><b>casp3r0x0/LoaderGate</b></a><br><sub>a C# implementation for a shellcode loader that capable to bypass Cortex XDR and Sophos EDR.</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">13</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/TheChipMaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheChipMaker/VHDL-100-Projects"><b>TheChipMaker/VHDL-100-Projects</b></a><br><sub>A progressive set of 100 VHDL projects, from logic gates to a simple CPU and SoC.</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">3</td>
+<td>VHDL</td>
+</tr>
 </tbody>
 </table>
 
@@ -435,7 +449,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 99 stars; 58 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 93 stars; 60 attributed candidates are tracked.
 - 68 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

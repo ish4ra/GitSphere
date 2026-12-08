@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 05 Dec 2026 | <a href="../data/PS.json">JSON</a> |
+| 🟡 Provisional | **19** | 05 Dec 2026 | <a href="../data/PS.json">JSON</a> |
 
 </div>
 
@@ -147,6 +147,13 @@
 <td align="right">17</td>
 <td>Vue</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/moayedharazeen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moayedharazeen/Flutter-Food-App"><b>moayedharazeen/Flutter-Food-App</b></a><br><sub>This is a food app using flutter. This app includes the category, filter food, mark as favorite, etc.</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">18</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,7 +162,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 99 stars; 18 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 95 stars; 19 attributed candidates are tracked.
 - 23 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
